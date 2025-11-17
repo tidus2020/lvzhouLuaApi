@@ -1,0 +1,3 @@
+---@class ULevelSequenceDirector:UObject
+---@field OnCreated:fun()
+---@field Player ULevelSequencePlayer

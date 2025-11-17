@@ -1,0 +1,65 @@
+---@class BP_VehicleRoom_C:AActivityBaseActor
+---@field GetLuaModule:fun():FString
+---@field CanTriggerButtom:fun(GISCCF_InParam:FGISCCF_Param):bool
+---@field SetVehicleArr:fun(NewParam:bool)
+---@field CheckDistance:fun(RequestController:ASTExtraPlayerController):bool
+---@field ChangeCDState:fun()
+---@field ChangeVehicleState:fun(NewParam:ASTExtraVehicleBase)
+---@field SpawnCarWithClass:fun(NewParam:int32,NewParam1:ASTExtraPlayerController)
+---@field OpenChooseUI:fun(NewParam:FGISCCF_Param)
+---@field TimeOutDestroyCar:fun()
+---@field TeleportCharacters:fun()
+---@field TeleportCharacter:fun(NewParam:ASTExtraBaseCharacter)
+---@field GetTeleportScenes:fun():ULuaArrayHelper
+---@field DeleteVehicle:fun(NewParam:AActor)
+---@field SetHasVehicle:fun(NewParam:bool)
+---@field AddVehicle:fun(NewParam:AActor)
+---@field SpawnCar:fun(NewParam:UClass)
+---@field UserConstructionScript:fun()
+---@field CG022_ShootingRange_Garage_door UStaticMeshComponent
+---@field CG022_ShootingRange_Garage_door02 UStaticMeshComponent
+---@field CG022_ShootingRange_Garage_doorB UStaticMeshComponent
+---@field CG022_ShootingRange_Garage_door02A UStaticMeshComponent
+---@field CG022_ShootingRange_Garage_door02B UStaticMeshComponent
+---@field CG022_ShootingRange_Garage_doorA UStaticMeshComponent
+---@field P_CG22_Garage_01 UParticleSystemComponent
+---@field BP_RearrangeDropComponent BP_RearrangeDropComponent_C
+---@field RemoveUI USphereComponent
+---@field GISActorComponentBase UGISActorComponentBase
+---@field TreasureTeleport3 TreasureTeleport_C
+---@field TreasureTeleport2 TreasureTeleport_C
+---@field TreasureTeleport1 TreasureTeleport_C
+---@field TreasureTeleport TreasureTeleport_C
+---@field MoveCharacter UBoxComponent
+---@field TrigerCollision USphereComponent
+---@field CarLocation USphereComponent
+---@field DoorClose UActorSequenceComponent
+---@field DoorOpen UActorSequenceComponent
+---@field CG022_ShootingRange_Garage_2 UStaticMeshComponent
+---@field CG022_ShootingRange_Garage UStaticMeshComponent
+---@field DefaultSceneRoot USceneComponent
+---@field VehicleTriggerArea BP_VehicleRoomTriggerArea_C
+---@field DestroyCarTimerHandle FTimerHandle
+---@field VehicleList ULuaArrayHelper
+---@field DestroyCarTimes float
+---@field InTimeDestroy bool
+---@field bIdel bool
+---@field bOpening bool
+---@field bOpened bool
+---@field bClosing bool
+---@field TipsID int32
+---@field VehicleArray ULuaArrayHelper
+---@field CD int32
+---@field bInCD bool
+---@field bNotTrainingMode bool
+---@field VehicleArrayForTraining ULuaArrayHelper
+---@field VehicleArrayForOther ULuaArrayHelper
+---@field CDTipsID int32
+---@field TimeForCD int64
+---@field TlogID int32
+---@field MaterialInstance UMaterialInstance
+---@field CanGenerateNum int32
+---@field bAutoTeleportPlayers bool
+---@field AutoTeleportPlayersCD float
+---@field AutoTeleportPlayersTimerHandle FTimerHandle
+---@field DisableStates ULuaArrayHelper

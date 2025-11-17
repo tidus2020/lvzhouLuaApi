@@ -1,0 +1,5 @@
+---@class FIntMargin
+---@field Left int32
+---@field Top int32
+---@field Right int32
+---@field Bottom int32

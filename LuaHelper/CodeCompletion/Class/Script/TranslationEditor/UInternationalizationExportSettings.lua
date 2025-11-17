@@ -1,0 +1,11 @@
+---@class UInternationalizationExportSettings:UObject
+---@field CulturesToGenerate ULuaArrayHelper
+---@field CommandletClass FString
+---@field SourcePath FString
+---@field DestinationPath FString
+---@field PortableObjectName FString
+---@field ManifestName FString
+---@field ArchiveName FString
+---@field bExportLoc bool
+---@field bImportLoc bool
+---@field bUseCultureDirectory bool

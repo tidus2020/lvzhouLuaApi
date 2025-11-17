@@ -1,0 +1,4 @@
+---@class FDeathMatchMedalTableData
+---@field ID int32
+---@field Priority int32
+---@field IsAvailable bool

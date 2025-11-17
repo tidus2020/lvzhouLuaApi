@@ -1,0 +1,2 @@
+---@class FNoticeInfos
+---@field Infos ULuaArrayHelper

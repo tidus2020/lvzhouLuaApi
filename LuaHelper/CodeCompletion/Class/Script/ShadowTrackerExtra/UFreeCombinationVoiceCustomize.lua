@@ -1,0 +1,8 @@
+---@class UFreeCombinationVoiceCustomize:UObject
+---@field BP_GetVoicePriority:fun(RuleID:int32,VoiceID:int32):int32
+---@field GetVoicePriority:fun(RuleID:int32,VoiceID:int32):int32
+---@field Tick:fun(DeltaTime:float)
+---@field OnInit:fun()
+---@field Init:fun(Comp:UFreeCombinationVoiceComponent)
+---@field Component UFreeCombinationVoiceComponent
+---@field RuleGroup UFreeCombinationVoiceRuleGroup

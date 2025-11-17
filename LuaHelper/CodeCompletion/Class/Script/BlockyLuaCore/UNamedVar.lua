@@ -1,0 +1,25 @@
+---@class UNamedVar:UVarBase
+---@field UpdateColor:fun(color:FLinearColor)
+---@field GetNameVarColor:fun():FLinearColor
+---@field GetColorStr:fun():FString
+---@field IsCustomColor:fun():bool
+---@field GetNameVarColorDesc:fun():UColorDesc
+---@field CallCustomSelectObject:fun()
+---@field SetInitValueString:fun(value:FString)
+---@field SetIsArray:fun(isArray:bool)
+---@field SetDefiner:fun(definer:UVarDefiner)
+---@field SetAccessType:fun(access:EBlockyAccessType)
+---@field GetInitValueString:fun():FString
+---@field IsArray:fun():bool
+---@field GetDefiner:fun():UVarDefiner
+---@field GetAccessType:fun():EBlockyAccessType
+---@field Name FText
+---@field NameInCode FString
+---@field IsValueValid bool
+---@field CopiedChildVarCache ULuaArrayHelper
+---@field bIsArray bool
+---@field InitValueString FString
+---@field Description FString
+---@field ColorDesc UColorDesc
+---@field Source UNamedVar
+---@field CopyBrush UBrushData

@@ -1,0 +1,7 @@
+---@class EParticleSubUVInterpMethod
+---@field PSUVIM_None int32
+---@field PSUVIM_Linear int32
+---@field PSUVIM_Linear_Blend int32
+---@field PSUVIM_Random int32
+---@field PSUVIM_Random_Blend int32
+---@field PSUVIM_MAX int32

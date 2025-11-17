@@ -1,0 +1,5 @@
+---@class FMonsterAnimPhaseData
+---@field PosType EMonsterPoseType
+---@field PhaseName FName
+---@field PhaseAnimSoftPtr UAnimationAsset
+---@field PhaseAnimHardPtr UAnimationAsset

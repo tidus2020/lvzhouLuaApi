@@ -1,0 +1,3 @@
+---@class EStaticMeshLODType
+---@field Reduction int32
+---@field Proxy int32

@@ -1,0 +1,4 @@
+---@class ELightspeedPolyOperationPreference
+---@field Speed int32
+---@field Quality int32
+---@field Inherited int32

@@ -1,0 +1,14 @@
+---@class EMenuPlacement
+---@field MenuPlacement_BelowAnchor int32
+---@field MenuPlacement_CenteredBelowAnchor int32
+---@field MenuPlacement_BelowRightAnchor int32
+---@field MenuPlacement_ComboBox int32
+---@field MenuPlacement_ComboBoxRight int32
+---@field MenuPlacement_MenuRight int32
+---@field MenuPlacement_AboveAnchor int32
+---@field MenuPlacement_CenteredAboveAnchor int32
+---@field MenuPlacement_AboveRightAnchor int32
+---@field MenuPlacement_MenuLeft int32
+---@field MenuPlacement_Center int32
+---@field MenuPlacement_RightLeftCenter int32
+---@field MenuPlacement_MatchBottomLeft int32

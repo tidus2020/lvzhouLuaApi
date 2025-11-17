@@ -1,0 +1,3 @@
+---@class FGISComponentConfigGroupWrapper
+---@field ComponentConfigGroup UGISComponentConfigGroup
+---@field AssetDataPath FName

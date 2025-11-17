@@ -1,0 +1,23 @@
+---@class AHomelandActivityActor:AActivityBaseActor
+---@field OnHomelandDataFinishPostInit:fun(HomeData:UHomelandData)
+---@field OnRep_ConstructData:fun()
+---@field GetActivityActorName:fun():FString
+---@field OnHomeInteractAnimStateChange:fun(Player:ASTExtraCharacter,Name:FString,State:uint8)
+---@field SetEnableInteract:fun(IsEnable:bool)
+---@field SetInteractCheckSwitch:fun(IsCheck:bool)
+---@field CheckBlockWithShape:fun(Component:UPrimitiveComponent,ComponentTransform:FTransform,ObjectTypes:ULuaArrayHelper,ActorsToIgnore:ULuaArrayHelper,IgnoreTags:ULuaArrayHelper,OutActors:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field TraceSingleForObjectByCapsule:fun(Start:FVector,End:FVector,Orientation:FRotator,Radius:float,HalfHeight:float,ObjectTypes:ULuaArrayHelper,bTraceComplex:bool,ActorsToIgnore:ULuaArrayHelper,OutHit:FHitResult,bIgnoreSelf:bool):bool,FHitResult
+---@field CheckIsInConstruction:fun(PC:ASTExtraPlayerController):bool
+---@field OnPlayerTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector):bool
+---@field OnPlayerTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector):bool
+---@field UnBindPlayerTouchInput:fun(PC:ASTExtraPlayerController)
+---@field BindPlayerTouchInput:fun(PC:ASTExtraPlayerController)
+---@field CheckIsHomeOwner:fun(PC:APlayerController):bool
+---@field HasSomethingAbove:fun():bool
+---@field IsUnderGround:fun():bool
+---@field SetActivitySwitch:fun(PC:ASTExtraPlayerController):bool
+---@field ResetMesh:fun()
+---@field PlayShow:fun(State:EHomelandActivityState)
+---@field OnRep_ActivitySwitch:fun()
+---@field ActivitySwitch EHomelandActivityState
+---@field ConstructData FConstructActorData

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDMServer_OnGlobalNotifyDelegate
+---@field Add:fun(Callback:fun(KillerKey:uint32,VictimKey:uint32,GlobalNotifyReason:EDeathMatchGlobalNotifyReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerKey:uint32,VictimKey:uint32,GlobalNotifyReason:EDeathMatchGlobalNotifyReason),DelegateWrapper:UObject)

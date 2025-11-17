@@ -1,0 +1,7 @@
+---@class FBoneValueRangeInfo
+---@field PositionMinValue FVector
+---@field PositionMaxValue FVector
+---@field RotationMinValue FVector
+---@field RotationMaxValue FVector
+---@field ScaleMinValue FVector
+---@field ScaleMaxValue FVector

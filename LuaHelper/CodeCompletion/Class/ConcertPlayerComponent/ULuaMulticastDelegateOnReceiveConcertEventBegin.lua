@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveConcertEventBegin
+---@field Add:fun(Callback:fun(IsSyncData:bool,InParamData:FConcertSequenceEventData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsSyncData:bool,InParamData:FConcertSequenceEventData),DelegateWrapper:UObject)

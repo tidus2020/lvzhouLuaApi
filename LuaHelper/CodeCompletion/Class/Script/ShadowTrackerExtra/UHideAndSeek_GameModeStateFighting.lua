@@ -1,0 +1,6 @@
+---@class UHideAndSeek_GameModeStateFighting:UBRGameModeStateFighting_DeathMatch
+---@field GM_SetStageTime:fun(Stage:int32,Time:float)
+---@field LuaExecute:fun()
+---@field LuaExit:fun()
+---@field LuaEnter:fun()
+---@field RoundConfig FHideAndSeek_RoundConfig

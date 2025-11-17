@@ -1,0 +1,3 @@
+---@class FClothCollisionPrim_Convex
+---@field Planes ULuaArrayHelper
+---@field BoneIndex int32

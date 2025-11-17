@@ -1,0 +1,12 @@
+---@class ASkeletalMeshActor:AActor
+---@field OnRep_ReplicatedMaterial1:fun()
+---@field OnRep_ReplicatedMaterial0:fun()
+---@field OnRep_ReplicatedPhysAsset:fun()
+---@field OnRep_ReplicatedMesh:fun()
+---@field bShouldDoAnimNotifies uint8
+---@field bWakeOnLevelStart_DEPRECATED uint8
+---@field SkeletalMeshComponent USkeletalMeshComponent
+---@field ReplicatedMesh USkeletalMesh
+---@field ReplicatedPhysAsset UPhysicsAsset
+---@field ReplicatedMaterial0 UMaterialInterface
+---@field ReplicatedMaterial1 UMaterialInterface

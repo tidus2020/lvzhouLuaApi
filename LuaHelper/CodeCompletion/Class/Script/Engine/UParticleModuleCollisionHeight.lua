@@ -1,0 +1,3 @@
+---@class UParticleModuleCollisionHeight:UParticleModuleCollisionBase
+---@field CollisionTypes ULuaArrayHelper
+---@field CollisionStep uint32

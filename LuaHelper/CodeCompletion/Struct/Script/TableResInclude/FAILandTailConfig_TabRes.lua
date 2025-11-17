@@ -1,0 +1,6 @@
+---@class FAILandTailConfig_TabRes
+---@field ID int32
+---@field X int32
+---@field Y int32
+---@field AreaName_n FName
+---@field TileType int32

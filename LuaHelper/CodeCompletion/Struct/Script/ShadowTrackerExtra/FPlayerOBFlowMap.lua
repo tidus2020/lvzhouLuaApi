@@ -1,0 +1,3 @@
+---@class FPlayerOBFlowMap
+---@field SrcOBPlayerUID uint64
+---@field ObserveFlow EObserveFlowState

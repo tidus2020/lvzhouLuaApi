@@ -1,0 +1,2 @@
+---@class FSkillFlowSchemaAction_AddAction
+---@field AddSkillActionType EAddSkillActionType

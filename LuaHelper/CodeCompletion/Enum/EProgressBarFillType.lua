@@ -1,0 +1,6 @@
+---@class EProgressBarFillType
+---@field LeftToRight int32
+---@field RightToLeft int32
+---@field FillFromCenter int32
+---@field TopToBottom int32
+---@field BottomToTop int32

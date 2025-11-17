@@ -1,0 +1,3 @@
+---@class ASecretRoom:AUAERegionActor
+---@field SpawnItems:fun()
+---@field Root USceneComponent

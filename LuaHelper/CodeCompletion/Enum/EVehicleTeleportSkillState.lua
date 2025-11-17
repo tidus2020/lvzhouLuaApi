@@ -1,0 +1,5 @@
+---@class EVehicleTeleportSkillState
+---@field None int32
+---@field StartTeleport int32
+---@field Teleporting int32
+---@field EndTeleport int32

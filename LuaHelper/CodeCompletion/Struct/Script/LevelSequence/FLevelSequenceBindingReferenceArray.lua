@@ -1,0 +1,2 @@
+---@class FLevelSequenceBindingReferenceArray
+---@field References ULuaArrayHelper

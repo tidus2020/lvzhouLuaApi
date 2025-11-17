@@ -1,0 +1,2 @@
+---@class UPEBuffAttributeModify:UPEBuffEffectBase
+---@field AttributeModify FPESkillAttributeItem

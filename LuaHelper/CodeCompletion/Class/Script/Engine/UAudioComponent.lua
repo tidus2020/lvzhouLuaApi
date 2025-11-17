@@ -1,0 +1,52 @@
+---@class UAudioComponent:USceneComponent
+---@field BP_GetAttenuationSettingsToApply:fun(OutAttenuationSettings:FSoundAttenuationSettings):bool,FSoundAttenuationSettings
+---@field SetLowPassFilterFrequency:fun(InLowPassFilterFrequency:float)
+---@field SetLowPassFilterEnabled:fun(InLowPassFilterEnabled:bool)
+---@field SetSubmixSend:fun(Submix:USoundSubmix,SendLevel:float)
+---@field AdjustAttenuation:fun(InAttenuationSettings:FSoundAttenuationSettings)
+---@field SetUISound:fun(bInUISound:bool)
+---@field SetPitchMultiplier:fun(NewPitchMultiplier:float)
+---@field SetVolumeMultiplier:fun(NewVolumeMultiplier:float)
+---@field SetIntParameter:fun(InName:FName,InInt:int32)
+---@field SetBoolParameter:fun(InName:FName,InBool:bool)
+---@field SetWaveParameter:fun(InName:FName,InWave:USoundWave)
+---@field SetFloatParameter:fun(InName:FName,InFloat:float)
+---@field AdjustVolume:fun(AdjustVolumeDuration:float,AdjustVolumeLevel:float)
+---@field IsPlaying:fun():bool
+---@field SetPaused:fun(bPause:bool)
+---@field Stop:fun()
+---@field Play:fun(StartTime:float)
+---@field FadeOut:fun(FadeOutDuration:float,FadeVolumeLevel:float)
+---@field FadeIn:fun(FadeInDuration:float,FadeVolumeLevel:float,StartTime:float)
+---@field SetSound:fun(NewSound:USoundBase)
+---@field Sound USoundBase
+---@field InstanceParameters ULuaArrayHelper
+---@field SoundClassOverride USoundClass
+---@field bAutoDestroy uint8
+---@field bStopWhenOwnerDestroyed uint8
+---@field bShouldRemainActiveIfDropped uint8
+---@field bAllowSpatialization uint8
+---@field bOverrideAttenuation uint8
+---@field bOverrideSubtitlePriority uint8
+---@field bIsUISound uint8
+---@field bEnableLowPassFilter uint8
+---@field bOverridePriority uint8
+---@field bSuppressSubtitles uint8
+---@field AudioComponentUserID FName
+---@field PitchModulationMin float
+---@field PitchModulationMax float
+---@field VolumeModulationMin float
+---@field VolumeModulationMax float
+---@field VolumeMultiplier float
+---@field Priority float
+---@field SubtitlePriority float
+---@field VolumeWeightedPriorityScale_DEPRECATED float
+---@field PitchMultiplier float
+---@field HighFrequencyGainMultiplier_DEPRECATED float
+---@field LowPassFilterFrequency float
+---@field AttenuationSettings USoundAttenuation
+---@field AttenuationOverrides FSoundAttenuationSettings
+---@field ConcurrencySettings USoundConcurrency
+---@field OnAudioFinished ULuaMulticastDelegateOnAudioFinished
+---@field OnAudioPlaybackPercent ULuaMulticastDelegateOnAudioPlaybackPercent
+---@field OnQueueSubtitles ULuaDelegateOnQueueSubtitles

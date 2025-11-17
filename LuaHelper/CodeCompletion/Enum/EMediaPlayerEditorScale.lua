@@ -1,0 +1,4 @@
+---@class EMediaPlayerEditorScale
+---@field Fill int32
+---@field Fit int32
+---@field Original int32

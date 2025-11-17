@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOverlapCheck
+---@field Add:fun(Callback:fun(CheckActorArray:FOverlapActorArray),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CheckActorArray:FOverlapActorArray),DelegateWrapper:UObject)

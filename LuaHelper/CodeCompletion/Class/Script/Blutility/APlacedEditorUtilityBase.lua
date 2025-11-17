@@ -1,0 +1,9 @@
+---@class APlacedEditorUtilityBase:AActor
+---@field GetActorReference:fun(PathToActor:FString):AActor
+---@field SetActorSelectionState:fun(Actor:AActor,bShouldBeSelected:bool)
+---@field SelectNothing:fun()
+---@field ClearActorSelectionSet:fun()
+---@field SetLevelViewportCameraInfo:fun(CameraLocation:FVector,CameraRotation:FRotator)
+---@field GetLevelViewportCameraInfo:fun(CameraLocation:FVector,CameraRotation:FRotator):bool,FVector,FRotator
+---@field GetSelectionSet:fun():ULuaArrayHelper
+---@field HelpText FString

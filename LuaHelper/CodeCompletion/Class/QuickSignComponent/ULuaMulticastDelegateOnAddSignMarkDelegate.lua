@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAddSignMarkDelegate
+---@field Add:fun(Callback:fun(MarkInfo:FQuickSignMark),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MarkInfo:FQuickSignMark),DelegateWrapper:UObject)

@@ -1,0 +1,13 @@
+---@class UMovieSceneToolsProjectSettings:UObject
+---@field DefaultStartTime float
+---@field DefaultDuration float
+---@field ShotDirectory FString
+---@field ShotPrefix FString
+---@field FirstShotNumber uint32
+---@field ShotIncrement uint32
+---@field ShotNumDigits uint32
+---@field TakeNumDigits uint32
+---@field FirstTakeNumber uint32
+---@field TakeSeparator FString
+---@field SubSequenceSeparator FString
+---@field FbxSettings ULuaArrayHelper

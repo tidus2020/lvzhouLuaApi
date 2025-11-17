@@ -1,0 +1,3 @@
+---@class ALightmassPortal:AActor
+---@field PortalComponent ULightmassPortalComponent
+---@field SpriteComponent UBillboardComponent

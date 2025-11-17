@@ -1,0 +1,3 @@
+---@class FBlueprintEntityInfo
+---@field EntityId int32
+---@field StateText FString

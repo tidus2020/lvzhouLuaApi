@@ -1,0 +1,6 @@
+---@class UTriggerAction:UObject
+---@field DataSource UVariableSet
+---@field bEnableActionTick bool
+---@field ExecPolicy EUAETriggerActionExecPolicy
+---@field ParentTrigger UUAETriggerObject
+---@field ActionOuterActor AUAELevelDirector

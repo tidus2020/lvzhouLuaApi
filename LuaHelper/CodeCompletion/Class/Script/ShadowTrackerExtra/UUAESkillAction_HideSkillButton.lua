@@ -1,0 +1,3 @@
+---@class UUAESkillAction_HideSkillButton:UUAESkillAction
+---@field bCheckTriggerRole bool
+---@field NotHideStageNames ULuaArrayHelper

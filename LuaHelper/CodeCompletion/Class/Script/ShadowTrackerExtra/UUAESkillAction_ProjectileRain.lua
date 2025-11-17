@@ -1,0 +1,27 @@
+---@class UUAESkillAction_ProjectileRain:UUAESkillAction
+---@field bLaunchManyProjectile bool
+---@field ProjectileSpawnOffset ULuaArrayHelper
+---@field ProjectileActorTemplate UClass
+---@field DamagePicker UUAESkillPicker
+---@field bUseCharacterHeadLocation bool
+---@field bUseHitLocation bool
+---@field ProjectileLineOffset FVector
+---@field TargetActorOffset FVector
+---@field bAttachToTargetActorCenter bool
+---@field ProjectileGravityScale float
+---@field Speed float
+---@field MaxDistance float
+---@field AttachSocketName FName
+---@field DelayFlyTime float
+---@field bDelayTimeHide bool
+---@field MaxLifeSpan float
+---@field bUseHighArc bool
+---@field HighArcGravityScales ULuaArrayHelper
+---@field bIsHoming bool
+---@field HomingAccelerationMagnitude float
+---@field bIsRay bool
+---@field bIsHorizontal bool
+---@field VerifyStartDistance float
+---@field VerifyStartForwardDot float
+---@field TargetActor AActor
+---@field CachedTargetLocation FVector

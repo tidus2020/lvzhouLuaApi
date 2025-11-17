@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnItemSpawned
+---@field Add:fun(Callback:fun(SpawnedItems:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnedItems:ULuaArrayHelper),DelegateWrapper:UObject)

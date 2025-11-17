@@ -1,0 +1,6 @@
+---@class UTweenText:UTweenBase
+---@field DoColor fun(TweenName:FString,EndColorAndOpacity:FSlateColor,DurTime:float,TextBlock:UTextBlock,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenText
+---@field DoText fun(TweenName:FString,DeltaTime:float,TextBlock:UTextBlock,TargetText:FString):UTweenText
+---@field OnFirst ULuaMulticastDelegateOnFirst
+---@field OnUpdate ULuaMulticastDelegateOnUpdate
+---@field OnComplete ULuaMulticastDelegateOnComplete

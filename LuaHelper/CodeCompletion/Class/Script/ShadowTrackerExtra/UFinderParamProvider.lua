@@ -1,0 +1,3 @@
+---@class UFinderParamProvider:UObject
+---@field bReturnPhysMaterial uint8
+---@field MaskFilter uint8

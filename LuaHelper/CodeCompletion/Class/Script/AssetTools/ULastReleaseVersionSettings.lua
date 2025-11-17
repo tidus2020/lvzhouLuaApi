@@ -1,0 +1,2 @@
+---@class ULastReleaseVersionSettings:UObject
+---@field LastReleaseVersions ULuaArrayHelper

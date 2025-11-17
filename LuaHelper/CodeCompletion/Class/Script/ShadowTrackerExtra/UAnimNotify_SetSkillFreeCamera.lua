@@ -1,0 +1,4 @@
+---@class UAnimNotify_SetSkillFreeCamera:UAnimNotify
+---@field bFreeCamera bool
+---@field bEndTouchScreen bool
+---@field AutoEnableMoveExitTime float

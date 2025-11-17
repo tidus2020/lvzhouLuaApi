@@ -1,0 +1,6 @@
+---@class FDropPlanLimitData
+---@field PlanID int32
+---@field ItemTypeNum int32
+---@field DroppedTypeNum int32
+---@field LimitType EDropItmeLimitType
+---@field PeriodLimts ULuaArrayHelper

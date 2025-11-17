@@ -1,0 +1,5 @@
+---@class FCharLikeMonsterAnimData
+---@field AnimType ECharLikeMonsterAnimType
+---@field StateType ECharLikeMonsterStateType
+---@field SoftPtr UAnimationAsset
+---@field Ptr UAnimationAsset

@@ -1,0 +1,4 @@
+---@class FMultipleInstanceVehiclePendantConfig
+---@field bIsMultipleInstance bool
+---@field MainInstanceSlotID EVehicleAvatarSlot
+---@field CloneInstanceList ULuaArrayHelper

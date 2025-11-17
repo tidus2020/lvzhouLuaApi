@@ -1,0 +1,1 @@
+---@class UNewFPPAnimFMObj_SubAnimMapReplacer_Weapon:USTExtraAnimFMObj_SubAnimMapReplacer_Weapon

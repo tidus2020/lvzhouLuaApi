@@ -1,0 +1,10 @@
+---@class EDecompressionType
+---@field DTYPE_Setup int32
+---@field DTYPE_Invalid int32
+---@field DTYPE_Preview int32
+---@field DTYPE_Native int32
+---@field DTYPE_RealTime int32
+---@field DTYPE_Procedural int32
+---@field DTYPE_Xenon int32
+---@field DTYPE_Streaming int32
+---@field DTYPE_MAX int32

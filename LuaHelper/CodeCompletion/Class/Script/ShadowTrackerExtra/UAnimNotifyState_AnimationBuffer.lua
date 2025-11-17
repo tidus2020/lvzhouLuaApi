@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_AnimationBuffer:UAnimNotifyState
+---@field StopAnimSlotName FName
+---@field StopAnimPawnState EPawnState
+---@field bIsStopWeaponAnimation bool
+---@field WeaponStopAnimSlotName FName
+---@field BlendOutTimeWhenStop float

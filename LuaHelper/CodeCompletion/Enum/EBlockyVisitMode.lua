@@ -1,0 +1,5 @@
+---@class EBlockyVisitMode
+---@field BVM_Public int32
+---@field BVM_Protected int32
+---@field BVM_Private int32
+---@field BVM_Local int32

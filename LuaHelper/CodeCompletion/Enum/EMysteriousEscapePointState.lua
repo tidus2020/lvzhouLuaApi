@@ -1,0 +1,5 @@
+---@class EMysteriousEscapePointState
+---@field Born int32
+---@field Dormant int32
+---@field Active int32
+---@field Finish int32

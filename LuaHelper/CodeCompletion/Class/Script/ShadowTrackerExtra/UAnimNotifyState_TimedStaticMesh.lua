@@ -1,0 +1,14 @@
+---@class UAnimNotifyState_TimedStaticMesh:UAnimNotifyState
+---@field StaticMesh UStaticMesh
+---@field DeviceMeshSelectorCollection FTimedStaticMesh_DeviceMeshSelectorCollection
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field ComponentTag FName
+---@field ShouldCastShadow bool
+---@field CacheStaticComponent UStaticMeshComponent
+---@field AttachedComponent USkeletalMeshComponent
+---@field PreviousStaticMeshes ULuaArrayHelper
+---@field PreviousSocketNames ULuaArrayHelper
+---@field PreviousComponentTags ULuaArrayHelper
+---@field Material UMaterialInterface
+---@field SpawnedMeshCached ULuaMapHelper

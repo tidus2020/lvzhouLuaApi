@@ -1,0 +1,3 @@
+---@class FVehicleUpgradeSync
+---@field upgradeType int32
+---@field upgradeLevel int32

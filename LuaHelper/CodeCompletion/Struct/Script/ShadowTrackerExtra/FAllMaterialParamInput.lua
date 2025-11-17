@@ -1,0 +1,13 @@
+---@class FAllMaterialParamInput
+---@field MatSlotName FString
+---@field MatParamName FString
+---@field SlotID EAvatarSlotType
+---@field bUseFloatCurve bool
+---@field ValueLinearColorCurve UCurveLinearColor
+---@field ValueFloatCurve UCurveFloat
+---@field bUseLoopTime bool
+---@field LoopTime float
+---@field CurrentPlatformTime float
+---@field DynamicMatInstanceArray ULuaArrayHelper
+---@field OriginalCurveFloatValue float
+---@field OriginalCurveLinearColor FLinearColor

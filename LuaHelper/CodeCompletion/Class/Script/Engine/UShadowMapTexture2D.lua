@@ -1,0 +1,2 @@
+---@class UShadowMapTexture2D:UTexture2D
+---@field ShadowmapFlags EShadowMapFlags

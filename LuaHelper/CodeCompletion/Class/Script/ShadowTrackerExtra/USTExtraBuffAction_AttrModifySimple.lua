@@ -1,0 +1,13 @@
+---@class USTExtraBuffAction_AttrModifySimple:USTExtraBuffAction
+---@field AuthorityOnly bool
+---@field GameAttribute FGameAttributeContainer
+---@field ModifierOp EAttrOperator
+---@field bUseAttrCalculation bool
+---@field DefaultModifierValue float
+---@field CalculatorClass UClass
+---@field OptionalModifyItemNameID FString
+---@field bResetRemove bool
+---@field bAutoRemove bool
+---@field PawnStateListDisableModify ULuaArrayHelper
+---@field bRemoveBeforeAdd bool
+---@field bIncludeTeammates bool

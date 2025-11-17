@@ -1,0 +1,20 @@
+---@class MobileEditor_SkyBox_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnMouseWheel:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field Button_Mask UButton
+---@field CanvasPanel_IPX UCanvasPanel
+---@field HorizontalBox_Tab UHorizontalBox
+---@field MobileEditor_SkyBox_But_UIBP MobileEditor_SkyBox_But_UIBP_C
+---@field MobileEditor_SkyBox_Transform_UIBP MobileEditor_SkyBox_Transform_UIBP_C
+---@field NewButton_Bg UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_My UNewButton
+---@field NewButton_Official UNewButton
+---@field NewButton_Transform UNewButton
+---@field SetAdvanced_HelpTips_UIBP SetAdvanced_HelpTips_UIBP_C
+---@field Switcher_Official UWidgetSwitcher
+---@field WidgetSwitcher_Bg UWidgetSwitcher
+---@field WidgetSwitcher_My UWidgetSwitcher
+---@field WidgetSwitcher_Tab UWidgetSwitcher
+---@field WidgetSwitcher_Transform UWidgetSwitcher
+---@field WrapGroupBox_Sky UWrapGroupBox

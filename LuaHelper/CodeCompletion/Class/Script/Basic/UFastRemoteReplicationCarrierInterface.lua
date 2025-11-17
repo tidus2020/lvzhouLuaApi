@@ -1,0 +1,1 @@
+---@class UFastRemoteReplicationCarrierInterface:UInterface

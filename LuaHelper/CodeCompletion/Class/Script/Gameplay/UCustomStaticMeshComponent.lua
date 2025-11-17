@@ -1,0 +1,2 @@
+---@class UCustomStaticMeshComponent:UStaticMeshComponent
+---@field bOneFrameOnlyAddImpulseByDamage bool

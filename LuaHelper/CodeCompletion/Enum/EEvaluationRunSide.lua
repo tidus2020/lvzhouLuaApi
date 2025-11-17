@@ -1,0 +1,19 @@
+---@class EEvaluationRunSide
+---@field None int32
+---@field Client int32
+---@field Server int32
+---@field LowDevice int32
+---@field MiddleDevice int32
+---@field HighDevice int32
+---@field LowMemory int32
+---@field MiddleMemory int32
+---@field HighMemory int32
+---@field OnlyViewTarget int32
+---@field ExposedAvatar int32
+---@field NonExposedAvatar int32
+---@field SuperDevice int32
+---@field OnlyNotViewTarget int32
+---@field ALLDevice int32
+---@field ALLMemory int32
+---@field AllAvatar int32
+---@field All int32

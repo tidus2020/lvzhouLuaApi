@@ -1,0 +1,19 @@
+---@class APeaceMemoryActor:AActivityBaseActor
+---@field InitParams:fun(InIndex:int32,Describe:FString,AccupyTime:int64,InUID:uint64,InType:EPeaceMemorySubType,InPosition:FVector,InAvatarList:ULuaArrayHelper,InName:FString,InLikeNum:int32)
+---@field OnRep_MyIndex:fun()
+---@field OnRep_IsGlobale:fun()
+---@field OnRep_RecordUID:fun()
+---@field OnRep_MyType:fun()
+---@field StaticMeshComponent UStaticMeshComponent
+---@field MyIndex int32
+---@field DescribeInfo FString
+---@field RecordName FString
+---@field RecordTimes int64
+---@field LikeNum int32
+---@field MyRealPosition FVector
+---@field AvatarList ULuaArrayHelper
+---@field RecordPlayerUID uint64
+---@field MyType EPeaceMemorySubType
+---@field bIsGlobal bool
+---@field MyState EPeaceMemoryActorState
+---@field OwnerTeamID int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMoveBlockDelegate
+---@field Add:fun(Callback:fun(SelfRef:AGenericCharacter,HitResult:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:AGenericCharacter,HitResult:FHitResult),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class UScriptContextComponent:UActorComponent
+---@field FetchAllScriptPropertyValues:fun()
+---@field PushAllScriptPropertyValues:fun()
+---@field FetchOneScriptPropertyValues:fun(ParamName:FString)
+---@field PushOneScriptPropertyValues:fun(ParamName:FString)
+---@field CallScriptFunctionWithoutFetch:fun(FunctionName:FString)
+---@field CallScriptFunction:fun(FunctionName:FString)
+---@field OwningLuaStateWrapper ULuaStateWrapper

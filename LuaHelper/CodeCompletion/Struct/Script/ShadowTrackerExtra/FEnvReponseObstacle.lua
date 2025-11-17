@@ -1,0 +1,8 @@
+---@class FEnvReponseObstacle
+---@field Actor AActor
+---@field ActorLocation FVector
+---@field ActorRotator FRotator
+---@field RelativeHeight float
+---@field Distance float
+---@field HitNormal FVector
+---@field TopPoint FVector

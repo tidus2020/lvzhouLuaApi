@@ -1,0 +1,2 @@
+---@class APhotonDestructibleSurfaceActor:AActor
+---@field SurfaceComponent UPhotonDestructibleSurfaceComponent

@@ -1,0 +1,17 @@
+---@class UAvatarBehaviorFeature_ParticleHidden:UAvatarBehaviorFeature_UtilFuncLayer
+---@field SetParticleHidden:fun(InParticleSystem:UParticleSystem,InRuntimePSC:UParticleSystemComponent,InSocketName:FName,InIsHidden:bool):bool
+---@field ReMatchParticleHiddenState:fun(InCallTag:FString)
+---@field OnSimulateCharStateChanged:fun(InCurrentStates:uint64,InPrevStates:uint64)
+---@field OnStateInterrupted:fun(stateID:int32,interruptedBy:int32)
+---@field HandleStateChanged:fun(EnteredState:EPawnState)
+---@field bOverride_HandleCameraModeChange bool
+---@field bOverride_ReMatchParticleHiddenState bool
+---@field bOverride_IsParticleInBuffByFastShape bool
+---@field bOverride_SetParticleHidden bool
+---@field ParticleHiddenBehaviorParam FParticleHiddenBehaviorParam
+---@field bBuffStateDirty bool
+---@field bConcernCameraModeChange bool
+---@field bConcernStateChange bool
+---@field bConcernBuffChange bool
+---@field bIsSwimState bool
+---@field TickCounter int32

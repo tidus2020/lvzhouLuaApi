@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlaneBannerInfoReplicated
+---@field Add:fun(Callback:fun(Plane:APlaneCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Plane:APlaneCharacter),DelegateWrapper:UObject)

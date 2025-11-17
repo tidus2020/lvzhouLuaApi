@@ -1,0 +1,7 @@
+---@class FExternalToolDefinition
+---@field ToolName FString
+---@field ExecutablePath FFilePath
+---@field CommandLineOptions FString
+---@field WorkingDirectory FDirectoryPath
+---@field ScriptExtension FString
+---@field ScriptDirectory FDirectoryPath

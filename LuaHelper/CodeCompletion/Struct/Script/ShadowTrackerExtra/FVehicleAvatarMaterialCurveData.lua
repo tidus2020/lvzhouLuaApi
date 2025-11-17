@@ -1,0 +1,11 @@
+---@class FVehicleAvatarMaterialCurveData
+---@field NamePair FVehicleAvatarMaterialName
+---@field CurveRef UCurveFloat
+---@field IsLoop bool
+---@field IsPingPong bool
+---@field AverageLerpSpeed float
+---@field CurValue float
+---@field LerpCurTime float
+---@field LerpTotalTime float
+---@field LerpStartValue float
+---@field LerpEndValue float

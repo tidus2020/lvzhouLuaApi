@@ -1,0 +1,5 @@
+---@class EAvatarAsyncLoadRequestState
+---@field Wait int32
+---@field Executing int32
+---@field Complete int32
+---@field Error int32

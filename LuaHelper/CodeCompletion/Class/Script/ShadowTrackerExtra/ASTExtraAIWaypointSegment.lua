@@ -1,0 +1,19 @@
+---@class ASTExtraAIWaypointSegment:AActor
+---@field SplitFromKey:fun()
+---@field SplineSimpleAllPoints:fun()
+---@field SplineAdaptation:fun()
+---@field DrawDebug:fun(DrawTime:float)
+---@field bEnabled bool
+---@field bAlwaysDrawDebug bool
+---@field WaypointsSpline USplineComponent
+---@field ConnectedSegments ULuaMapHelper
+---@field TargetSpeedOverridesMap ULuaMapHelper
+---@field PawnsOnForwardPath ULuaArrayHelper
+---@field PawnsOnReversePath ULuaArrayHelper
+---@field SelectedKey int32
+---@field SimplePoints bool
+---@field MaxDistanceInterPoints float
+---@field ParallelCosineThreshold float
+---@field fDisToTerrain float
+---@field fRayLength float
+---@field MaxHeight float

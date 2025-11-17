@@ -1,0 +1,1 @@
+---@class BP_MachineGun_P90CG24_BattleItemHandle_IPAB_C_C:BP_MachineGun_P90CG17_BattleItemHandle_C

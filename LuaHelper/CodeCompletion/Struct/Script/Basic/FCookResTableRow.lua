@@ -1,0 +1,3 @@
+---@class FCookResTableRow
+---@field resId FString
+---@field resPath FString

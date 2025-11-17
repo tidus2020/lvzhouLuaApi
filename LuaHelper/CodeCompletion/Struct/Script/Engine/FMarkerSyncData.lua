@@ -1,0 +1,2 @@
+---@class FMarkerSyncData
+---@field AuthoredSyncMarkers ULuaArrayHelper

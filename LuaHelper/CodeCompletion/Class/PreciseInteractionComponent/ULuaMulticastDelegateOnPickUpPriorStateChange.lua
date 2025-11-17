@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPickUpPriorStateChange
+---@field Add:fun(Callback:fun(bIsPickUpPrior:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsPickUpPrior:bool),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FSTBaseBuffTemplateItem
+---@field ID int32
+---@field Name FName
+---@field bPreloadingOnClient bool
+---@field BuffTemplate USTBaseBuff
+---@field BuffListName FString
+---@field LoadedBuffTemplate USTBaseBuff

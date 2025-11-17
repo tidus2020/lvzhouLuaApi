@@ -1,0 +1,7 @@
+---@class UK2Node_Select:UK2Node
+---@field NumOptionPins int32
+---@field IndexPinType FEdGraphPinType
+---@field Enum UEnum
+---@field EnumEntries ULuaArrayHelper
+---@field EnumEntryFriendlyNames ULuaArrayHelper
+---@field bReconstructNode bool

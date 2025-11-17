@@ -1,0 +1,4 @@
+---@class USimpleOBCameraComponent:UCameraComponent
+---@field bFlipControlRotation bool
+---@field CameraRotatorOffset FRotator
+---@field bActiveCameraRotatorOffset bool

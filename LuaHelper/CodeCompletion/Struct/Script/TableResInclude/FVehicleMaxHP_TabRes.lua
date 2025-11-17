@@ -1,0 +1,7 @@
+---@class FVehicleMaxHP_TabRes
+---@field ID int32
+---@field ModuleTypeID FString
+---@field VehicleItemID int32
+---@field StartTime FString
+---@field EndTime FString
+---@field HPNum int32

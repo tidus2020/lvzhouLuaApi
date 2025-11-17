@@ -1,0 +1,6 @@
+---@class UBTTask_PxgFindTargetPoint:UBTTaskNode
+---@field AlwaysSuccess bool
+---@field TagWithoutTeamID FString
+---@field InverseTeamID bool
+---@field HasTeamID bool
+---@field OutTargetPoint FBlackboardKeySelector

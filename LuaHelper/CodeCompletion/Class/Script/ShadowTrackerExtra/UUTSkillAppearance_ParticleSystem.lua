@@ -1,0 +1,4 @@
+---@class UUTSkillAppearance_ParticleSystem:UUTSkillAction
+---@field OnAppearanceParticleSystemFinished:fun(PSC:UParticleSystemComponent)
+---@field RealDoHurtAppearance:fun(SkillManagerComponent:UUTSkillManagerComponent)
+---@field Item FUTSkillAppearance_ParticleSystem_Item

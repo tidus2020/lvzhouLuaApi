@@ -1,0 +1,4 @@
+---@class AUtilityTickActor:AActor
+---@field CheckComponentPHXError:fun(InComponent:UPrimitiveComponent,InErrorTag:FString):bool
+---@field AddCheckData:fun(InCheckData:FPHXCheckData)
+---@field CheckData ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FAIStatisticKnockDownInfo
+---@field PlayerType int32
+---@field KONumber int32

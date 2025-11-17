@@ -1,0 +1,7 @@
+---@class FAttrRowData
+---@field AttrGroup int32
+---@field AttrName FString
+---@field AttrVariableType EAttrVariableType
+---@field OriginalValue float
+---@field MinValue float
+---@field MaxValue float

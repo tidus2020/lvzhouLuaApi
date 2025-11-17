@@ -1,0 +1,39 @@
+---@class USightActionLerpNode:USightActionNode
+---@field GetFadeOutTotalTime:fun():float
+---@field GetLerpTotalTime:fun():float
+---@field GetLerpCurrentTime:fun():float
+---@field GetStartLerpInEnter:fun():bool
+---@field GetIsLeavStopLerp:fun():bool
+---@field GetLerpRate:fun():float
+---@field SetLerpRate:fun(InRate:float)
+---@field ResetAlpha:fun(InAlpha:float)
+---@field GetLinearLerpAlpha:fun():float
+---@field GetLerpAlpha:fun():float
+---@field GetIsLerppingFadeOut:fun():bool
+---@field GetIsIsLerpping:fun():bool
+---@field SetLerpToEnd:fun(NodeOwner:USightScopeMgr)
+---@field StopLerp:fun(NodeOwner:USightScopeMgr)
+---@field StartLerp:fun(NodeOwner:USightScopeMgr,InStartTime:float,Restart:bool):bool
+---@field GetNeedTickNode:fun():bool
+---@field bIsLeavStopLerp bool
+---@field bLerp01 bool
+---@field bNeedExeLerpEndLeavStop bool
+---@field bStartLerpInEnter bool
+---@field bLerpOnStart bool
+---@field bNotTickLerpEnd bool
+---@field bIsLerpping bool
+---@field bIsLerppingFadeOut bool
+---@field LerpTimeConfig float
+---@field FadeOutTimeConfig float
+---@field LerpTime float
+---@field FadeOutTime float
+---@field LerpCurrentTime float
+---@field LerpAlpha float
+---@field LinearLerpAlpha float
+---@field LerpRate float
+---@field bUseCurveNormal bool
+---@field bUseCurveFirst bool
+---@field LerpCurve UCurveFloat
+---@field FadeOutCurve UCurveFloat
+---@field CurrentLerpCurve UCurveFloat
+---@field CurrentFadeOutCurve UCurveFloat

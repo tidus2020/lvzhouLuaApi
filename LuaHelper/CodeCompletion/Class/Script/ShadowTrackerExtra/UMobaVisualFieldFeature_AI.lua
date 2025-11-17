@@ -1,0 +1,11 @@
+---@class UMobaVisualFieldFeature_AI:UVisualFieldFeature_AI
+---@field GenerateClientFrame:fun(PlayerController:AController,PlayerUIDList:ULuaArrayHelper,MinionIDList:ULuaArrayHelper,MonsterIDList:ULuaArrayHelper):FMobaVisualFieldFrame
+---@field MobaVisualFieldFrame FMobaVisualFieldFrame
+---@field HeroVisualDistance float
+---@field MinionVisualDistance float
+---@field MonsterVisualDistance float
+---@field HurtHeroVisibleDuration float
+---@field AllPlayers ULuaArrayHelper
+---@field AllMinions ULuaArrayHelper
+---@field AllMonsters ULuaArrayHelper
+---@field HurtHeroTimerDelegates ULuaMapHelper

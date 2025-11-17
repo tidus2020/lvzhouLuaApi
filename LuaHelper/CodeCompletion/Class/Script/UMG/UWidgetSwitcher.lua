@@ -1,0 +1,14 @@
+---@class UWidgetSwitcher:UPanelWidget
+---@field ActiveIndexChangeDelegate__DelegateSignature:fun(Percent:int32)
+---@field GetActiveWidget:fun():UWidget
+---@field GetWidgetAtIndex:fun(Index:int32):UWidget
+---@field SetActiveWidget:fun(Widget:UWidget)
+---@field SetActiveWidgetIndex:fun(Index:int32)
+---@field GetLocalActiveWidgetIndex:fun():int32
+---@field GetActiveWidgetIndex:fun():int32
+---@field GetNumWidgets:fun():int32
+---@field ActiveWidgetIndex int32
+---@field bHideInactiveWidgets bool
+---@field ActiveWidgetIndexDelegate ULuaDelegateActiveWidgetIndexDelegate
+---@field OnActiveIndexChanged ULuaMulticastDelegateOnActiveIndexChanged
+---@field OnActiveIndexChangeDelegate ULuaMulticastDelegateOnActiveIndexChangeDelegate

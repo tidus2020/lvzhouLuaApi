@@ -1,0 +1,5 @@
+---@class EBlockyLuaParamType
+---@field None int32
+---@field Common int32
+---@field EventParam int32
+---@field ReturnItem int32

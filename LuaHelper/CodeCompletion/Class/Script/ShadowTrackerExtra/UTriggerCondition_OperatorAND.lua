@@ -1,0 +1,1 @@
+---@class UTriggerCondition_OperatorAND:UTriggerCondition_Operator

@@ -1,0 +1,4 @@
+---@class EAdManagerDelegate
+---@field AMD_ClickedBanner int32
+---@field AMD_UserClosedAd int32
+---@field AMD_MAX int32

@@ -1,0 +1,4 @@
+---@class FInstanceBaseInfo
+---@field InstanceID uint64
+---@field NumPlayers int32
+---@field NoPlayerTimer float

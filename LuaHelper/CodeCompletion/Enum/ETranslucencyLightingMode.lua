@@ -1,0 +1,8 @@
+---@class ETranslucencyLightingMode
+---@field TLM_VolumetricNonDirectional int32
+---@field TLM_VolumetricDirectional int32
+---@field TLM_VolumetricPerVertexNonDirectional int32
+---@field TLM_VolumetricPerVertexDirectional int32
+---@field TLM_Surface int32
+---@field TLM_SurfacePerPixelLighting int32
+---@field TLM_MAX int32

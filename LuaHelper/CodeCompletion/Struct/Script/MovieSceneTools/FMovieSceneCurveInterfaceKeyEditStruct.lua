@@ -1,0 +1,2 @@
+---@class FMovieSceneCurveInterfaceKeyEditStruct
+---@field bBenignPropertyToEnsurePropertyCustomization bool

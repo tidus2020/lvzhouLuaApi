@@ -1,0 +1,6 @@
+---@class FCameraLensSettings
+---@field MinFocalLength float
+---@field MaxFocalLength float
+---@field MinFStop float
+---@field MaxFStop float
+---@field MinimumFocusDistance float

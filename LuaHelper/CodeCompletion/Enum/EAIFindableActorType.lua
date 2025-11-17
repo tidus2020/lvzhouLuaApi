@@ -1,0 +1,5 @@
+---@class EAIFindableActorType
+---@field Invalid int32
+---@field DamageableActor int32
+---@field KarakinMinder int32
+---@field EscapeHelicopter_GunMaster int32

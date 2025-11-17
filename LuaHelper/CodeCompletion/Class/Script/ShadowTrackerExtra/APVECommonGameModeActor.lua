@@ -1,0 +1,57 @@
+---@class APVECommonGameModeActor:AGameModeActor
+---@field ConstructLevelInstances:fun()
+---@field GetMiniMapConfig:fun():FPVEMiniMap
+---@field OnRep_CurrentStage:fun()
+---@field OnRep_RefreshTeleportPoint:fun()
+---@field OnRep_TeamScore:fun()
+---@field RefreshTeleportPoint:fun()
+---@field OnResetData:fun()
+---@field OnLevelSettlementFinished:fun(InstanceID:uint64)
+---@field OnLevelRewardFinished:fun(InstanceID:uint64)
+---@field OnLevelReward:fun()
+---@field ConfirmInstanceSettlement:fun()
+---@field OnSettlement:fun(IsFinish:bool)
+---@field NeedGameSettlement:fun():bool
+---@field SetCurrentStage:fun(Stage:int32)
+---@field SetGameActivate:fun(Activate:bool)
+---@field PreLoadNextScene:fun():bool
+---@field GetNextSceneIndex:fun():int32
+---@field NeedGotoNextScene:fun():bool
+---@field GoToNextSceneForPlayer:fun(PC:ASTExtraPlayerController):bool
+---@field GotoNextScene:fun()
+---@field OnAddScore:fun(NewTeamId:int32,Score:int32)
+---@field CollectPlayerStarts:fun()
+---@field FindLevelBounds:fun()
+---@field FindPlayerStart:fun(Controller:AController):APlayerStart
+---@field LuaSceneLoadComplete:fun():bool
+---@field GameTotalScore int32
+---@field TeleportType EPVETeleportType
+---@field ConditionClassList ULuaArrayHelper
+---@field SettlementType ESettlementType
+---@field bLevelReward bool
+---@field LevelRewardClass UClass
+---@field bLevelSettlement bool
+---@field SettlementClass UClass
+---@field bResetData bool
+---@field ResetDataClass UClass
+---@field MiniMapConfig FPVEMiniMap
+---@field OnMiniMapSwitched ULuaMulticastDelegateOnMiniMapSwitched
+---@field OnTeamDataChange ULuaMulticastDelegateOnTeamDataChange
+---@field OnLevelSettlement ULuaMulticastDelegateOnLevelSettlement
+---@field OnRefreshTeleportPoint ULuaMulticastDelegateOnRefreshTeleportPoint
+---@field OnRefreshStage ULuaMulticastDelegateOnRefreshStage
+---@field GameInstanceID int64
+---@field ConstantPlayerStarts ULuaArrayHelper
+---@field bPlayerStartsInitialized bool
+---@field bGameActivate bool
+---@field bInstanceSettled bool
+---@field bIsSettled bool
+---@field bIsEndReward bool
+---@field TeamScore ULuaArrayHelper
+---@field CurrentStage int32
+---@field GameSettlementPtr UPVESettlement
+---@field GameLevelRewardPtr UPVELevelReward
+---@field ConditionList ULuaArrayHelper
+---@field GameResetDataPtr UPVEResetData
+---@field bRefreshTeleportPoint bool
+---@field PVEDelayToggleLevelInstancesTimerHandle FTimerHandle

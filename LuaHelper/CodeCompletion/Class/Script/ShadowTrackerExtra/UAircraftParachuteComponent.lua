@@ -1,0 +1,4 @@
+---@class UAircraftParachuteComponent:UBaseParachuteComponent
+---@field GetOwnerController:fun():ASTExtraPlayerController
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter
+---@field GetOwnerAircraft:fun():AAircraftCharacter

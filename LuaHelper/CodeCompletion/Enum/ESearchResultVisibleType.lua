@@ -1,0 +1,4 @@
+---@class ESearchResultVisibleType
+---@field SRVT_ShowAll int32
+---@field SRVT_OnlyBlocks int32
+---@field SRVT_OnlyGraphs int32

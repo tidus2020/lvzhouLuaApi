@@ -1,0 +1,10 @@
+---@class EOPType
+---@field EOP_BASE_MAT int32
+---@field EOP_FEMALE_CUT_COPY int32
+---@field EOP_WRAPPER_COPY int32
+---@field EOP_PARACHUTE_ANIM_COPY int32
+---@field EOP_WEAPON_PARENTLIST_COPY int32
+---@field EOP_AUTO_CREATE_HANDLE int32
+---@field EOP_COPY_FEMALEHIDDENFLAG int32
+---@field EOP_CHECK_RES_VALID int32
+---@field EOP_CHECK_FEMALEHIDDEN_VALID int32

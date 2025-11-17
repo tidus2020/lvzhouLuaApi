@@ -1,0 +1,5 @@
+---@class UBPTable:UObject
+---@field GetPath:fun(ID:int32):FString
+---@field GetClass:fun(ID:int32):UClass
+---@field BPTableName FString
+---@field BPTableItemMap ULuaMapHelper

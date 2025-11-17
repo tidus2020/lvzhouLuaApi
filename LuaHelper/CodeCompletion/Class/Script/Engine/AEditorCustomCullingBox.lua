@@ -1,0 +1,6 @@
+---@class AEditorCustomCullingBox:AVolume
+---@field CullingBoxType ECustomCullingBoxType
+---@field bIsOrient bool
+---@field bIsFlip bool
+---@field bShowPreviewCube bool
+---@field bPreviewVisibility bool

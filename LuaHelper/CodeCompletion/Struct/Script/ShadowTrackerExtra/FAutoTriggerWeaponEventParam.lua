@@ -1,0 +1,7 @@
+---@class FAutoTriggerWeaponEventParam
+---@field TargetOwnerRole int32
+---@field TargetEvent EWeaponTriggerEvent
+---@field TargetWeaponID FItemDefineID
+---@field bIgnoreItemIDInstance bool
+---@field ForceExitPawnStateList ULuaArrayHelper
+---@field DelayTimeBeforeDoTask float

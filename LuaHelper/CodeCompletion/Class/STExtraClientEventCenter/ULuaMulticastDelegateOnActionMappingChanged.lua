@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActionMappingChanged
+---@field Add:fun(Callback:fun(ActionNames:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ActionNames:ULuaArrayHelper),DelegateWrapper:UObject)

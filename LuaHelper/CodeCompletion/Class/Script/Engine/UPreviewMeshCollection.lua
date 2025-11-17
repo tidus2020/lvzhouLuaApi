@@ -1,0 +1,3 @@
+---@class UPreviewMeshCollection:UDataAsset
+---@field Skeleton USkeleton
+---@field SkeletalMeshes ULuaArrayHelper

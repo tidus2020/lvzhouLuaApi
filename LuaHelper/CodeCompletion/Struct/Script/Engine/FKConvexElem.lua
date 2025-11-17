@@ -1,0 +1,4 @@
+---@class FKConvexElem
+---@field VertexData ULuaArrayHelper
+---@field ElemBox FBox
+---@field Transform FTransform

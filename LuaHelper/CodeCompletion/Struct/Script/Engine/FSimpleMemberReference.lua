@@ -1,0 +1,4 @@
+---@class FSimpleMemberReference
+---@field MemberParent UObject
+---@field MemberName FName
+---@field MemberGuid FGuid

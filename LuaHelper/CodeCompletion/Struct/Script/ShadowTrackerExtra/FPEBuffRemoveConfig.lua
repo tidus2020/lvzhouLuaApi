@@ -1,0 +1,3 @@
+---@class FPEBuffRemoveConfig
+---@field BuffClass UClass
+---@field StackNum FIntGetter

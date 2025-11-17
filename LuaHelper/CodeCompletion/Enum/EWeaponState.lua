@@ -1,0 +1,4 @@
+---@class EWeaponState
+---@field WS_Unavailable int32
+---@field WS_UnEquiped int32
+---@field WS_Equiped int32

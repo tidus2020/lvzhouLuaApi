@@ -1,0 +1,5 @@
+---@class UMetaDataAsset:UMetaData
+---@field UnassignToPackage:fun()
+---@field AssignToPackage:fun()
+---@field PackageToAssigned UPackage
+---@field OriginalMetaData UMetaData

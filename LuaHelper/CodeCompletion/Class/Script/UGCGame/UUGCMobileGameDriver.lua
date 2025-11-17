@@ -1,0 +1,14 @@
+---@class UUGCMobileGameDriver:UUGCMobileCoreDriver
+---@field CanAcceptNewPlayer:fun():bool
+---@field ExitDS:fun()
+---@field ForceSendMapFakeStatus:fun(InMapStatus:int32)
+---@field SpawnNotCreatedPlayers:fun()
+---@field CheckFullyConnected:fun():bool
+---@field StopUGCReplay:fun()
+---@field StartGame:fun()
+---@field OnRep_GamePhase:fun()
+---@field SetGamePhase:fun(NewGamePhase:EUGCMobileGamePhase)
+---@field SyncPhaseEstimatedTime float
+---@field LoadingPhaseTimeout float
+---@field LoadingPhaseTimer float
+---@field GamePhase EUGCMobileGamePhase

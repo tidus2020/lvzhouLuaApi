@@ -1,0 +1,2 @@
+---@class UEscapeGameItemReporter:UEscapeItemReporter
+---@field ItemGenerationTlogStatisticsID int32

@@ -1,0 +1,4 @@
+---@class FSteerAlignmentParams
+---@field FacingCosineAngleInDegree float
+---@field TimeToTarget float
+---@field MaxAcceleration float

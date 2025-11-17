@@ -1,0 +1,3 @@
+---@class FShowcasePlayerStateInfo
+---@field PlayerName FString
+---@field PlayerID int32

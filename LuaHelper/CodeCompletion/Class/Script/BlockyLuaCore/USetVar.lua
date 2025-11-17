@@ -1,0 +1,3 @@
+---@class USetVar:UExecuteable
+---@field IconBrush UBrushData
+---@field SelectionBG UBrushData

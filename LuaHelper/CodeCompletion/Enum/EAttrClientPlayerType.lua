@@ -1,0 +1,5 @@
+---@class EAttrClientPlayerType
+---@field NotValid int32
+---@field Self int32
+---@field Teammate int32
+---@field Others int32

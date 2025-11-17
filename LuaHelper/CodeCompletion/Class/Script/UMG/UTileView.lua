@@ -1,0 +1,9 @@
+---@class UTileView:UTableViewBase
+---@field RequestListRefresh:fun()
+---@field SetItemHeight:fun(Height:float)
+---@field SetItemWidth:fun(Width:float)
+---@field ItemWidth float
+---@field ItemHeight float
+---@field Items ULuaArrayHelper
+---@field SelectionMode ESelectionMode
+---@field OnGenerateTileEvent ULuaDelegateOnGenerateTileEvent

@@ -1,0 +1,6 @@
+---@class FBuffAnimationItem
+---@field AnimationAssetToPlay UAnimationAsset
+---@field AnimationAssetToPlayFPP UAnimationAsset
+---@field AnimationMontageToPlay UAnimMontage
+---@field AnimationMontageToPlayFPP UAnimMontage
+---@field NeedReplayByChangFirstView bool

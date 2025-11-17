@@ -1,0 +1,5 @@
+---@class UPVESettlement:UPVEBaseTask
+---@field OnFinish:fun()
+---@field LuaExecuteWithFinish:fun(InstanceId:int64,IsFinish:bool):bool
+---@field ExecuteWithFinish:fun(InstanceId:uint64,IsFinish:bool)
+---@field OnSettlementFinish ULuaMulticastDelegateOnSettlementFinish

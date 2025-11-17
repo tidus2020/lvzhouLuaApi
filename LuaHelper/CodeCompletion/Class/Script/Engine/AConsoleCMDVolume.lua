@@ -1,0 +1,2 @@
+---@class AConsoleCMDVolume:AVolume
+---@field ConsoleVariables ULuaArrayHelper

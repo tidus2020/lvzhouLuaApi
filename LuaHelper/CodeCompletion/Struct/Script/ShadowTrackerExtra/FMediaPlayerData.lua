@@ -1,0 +1,8 @@
+---@class FMediaPlayerData
+---@field URLPath FString
+---@field PlayType EMediaplayType
+---@field PlayStatus EMediaplayStatus
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field LowDeviceMaterial UTexture
+---@field SelfObject UObject
+---@field LqComp UObject

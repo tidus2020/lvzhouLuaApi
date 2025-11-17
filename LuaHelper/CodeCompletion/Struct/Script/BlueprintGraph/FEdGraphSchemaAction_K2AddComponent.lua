@@ -1,0 +1,3 @@
+---@class FEdGraphSchemaAction_K2AddComponent
+---@field ComponentClass UClass
+---@field ComponentAsset UObject

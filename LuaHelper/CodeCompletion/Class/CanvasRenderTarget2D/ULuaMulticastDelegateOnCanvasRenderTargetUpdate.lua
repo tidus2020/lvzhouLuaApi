@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanvasRenderTargetUpdate
+---@field Add:fun(Callback:fun(Canvas:UCanvas,Width:int32,Height:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Canvas:UCanvas,Width:int32,Height:int32),DelegateWrapper:UObject)

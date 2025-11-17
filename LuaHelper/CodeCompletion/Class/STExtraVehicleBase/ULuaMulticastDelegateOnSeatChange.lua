@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSeatChange
+---@field Add:fun(Callback:fun(Character:ASTExtraPlayerCharacter,PreSeatType:ESTExtraVehicleSeatType,PreSeatIdx:int32,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraPlayerCharacter,PreSeatType:ESTExtraVehicleSeatType,PreSeatIdx:int32,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32),DelegateWrapper:UObject)

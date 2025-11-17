@@ -1,0 +1,15 @@
+---@class UChampionStateChecker:UObject
+---@field CheckTeamResult:fun(TeamID:int32,Reason:FString)
+---@field CheckAllTeamResults:fun()
+---@field ReTestFloat:fun(InCha:ASTExtraBaseCharacter,MsgTag:FString,CurCicleIndex:int32,CheckParachute:bool)
+---@field CheckChampionCharacterState:fun(PlayerKey:uint32,Reason:FString)
+---@field CheckRemainCharacterState:fun(PlayerKey:uint32,Reason:FString)
+---@field FloatGamemodeWhitelist ULuaArrayHelper
+---@field FloatAttachmentWhitelist ULuaArrayHelper
+---@field InvincibleGamemodeWhiteList ULuaArrayHelper
+---@field InvincibleAttachmentWhiteList ULuaArrayHelper
+---@field DamageScaleGamemodeWhiteList ULuaArrayHelper
+---@field DeadPawnGamemodeWhitelist ULuaArrayHelper
+---@field TheLastTeamGamemodeWhitelist ULuaArrayHelper
+---@field AllTeamResultsGamemodeWhitelist ULuaArrayHelper
+---@field PlayerResultGamemodeWhitelist ULuaArrayHelper

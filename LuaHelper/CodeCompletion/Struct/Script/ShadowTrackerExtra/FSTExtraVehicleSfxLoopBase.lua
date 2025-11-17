@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleSfxLoopBase
+---@field AkComp UAkComponent
+---@field MapRTPC ULuaMapHelper

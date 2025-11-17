@@ -1,0 +1,2 @@
+---@class UMaterialExpressionNormalize:UMaterialExpression
+---@field VectorInput FExpressionInput

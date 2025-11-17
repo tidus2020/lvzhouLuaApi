@@ -1,0 +1,22 @@
+---@class USequenceRecorderSettings:UObject
+---@field bCreateLevelSequence bool
+---@field bImmersiveMode bool
+---@field SequenceLength float
+---@field RecordingDelay float
+---@field SequenceName FString
+---@field SequenceRecordingBasePath FDirectoryPath
+---@field AnimationSubDirectory FString
+---@field AudioSubDirectory FString
+---@field RecordAudio EAudioRecordingMode
+---@field AudioGain float
+---@field AudioInputBufferSize int32
+---@field bRecordNearbySpawnedActors bool
+---@field NearbyActorRecordingProximity float
+---@field bRecordWorldSettingsActor bool
+---@field bReduceKeys bool
+---@field ActorFilter FSequenceRecorderActorFilter
+---@field LevelSequenceActorsToTrigger ULuaArrayHelper
+---@field DefaultAnimationSettings FAnimationRecordingSettings
+---@field bRecordSequencerSpawnedActors bool
+---@field ClassesAndPropertiesToRecord ULuaArrayHelper
+---@field PerActorSettings ULuaArrayHelper

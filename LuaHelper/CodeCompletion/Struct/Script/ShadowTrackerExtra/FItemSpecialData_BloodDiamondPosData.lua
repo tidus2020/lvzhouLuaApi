@@ -1,0 +1,3 @@
+---@class FItemSpecialData_BloodDiamondPosData
+---@field Position int32
+---@field ColorID int32

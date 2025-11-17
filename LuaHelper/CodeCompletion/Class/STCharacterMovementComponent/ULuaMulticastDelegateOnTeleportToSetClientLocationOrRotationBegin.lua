@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTeleportToSetClientLocationOrRotationBegin
+---@field Add:fun(Callback:fun(Location:FVector,Rotation:FRotator,bSetLoc:bool,bSetRot:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Location:FVector,Rotation:FRotator,bSetLoc:bool,bSetRot:bool),DelegateWrapper:UObject)

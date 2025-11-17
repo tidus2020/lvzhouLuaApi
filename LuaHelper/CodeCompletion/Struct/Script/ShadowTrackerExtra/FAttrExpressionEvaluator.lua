@@ -1,0 +1,10 @@
+---@class FAttrExpressionEvaluator
+---@field AttrFormula FString
+---@field bIsFormulaValid bool
+---@field ModifierOp EAttrOperator
+---@field ModifierOpStr FString
+---@field ModifyAttr FString
+---@field ModifyValueOrigin float
+---@field ModifyValue float
+---@field CachedModifyID FString
+---@field TargetActor AActor

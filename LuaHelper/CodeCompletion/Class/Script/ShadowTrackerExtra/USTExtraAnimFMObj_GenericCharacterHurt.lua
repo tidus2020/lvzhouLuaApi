@@ -1,0 +1,6 @@
+---@class USTExtraAnimFMObj_GenericCharacterHurt:USTExtraAnimFMObj_GenericCharacterBase
+---@field OnHurt:fun(DamageCauser:AActor,HurtDir:FVector,bIsHeadshot:bool)
+---@field bPlayingHurtAnim bool
+---@field CurHurtAnimTime float
+---@field CurHurtDir FVector
+---@field CurHurtIsHeadShot bool

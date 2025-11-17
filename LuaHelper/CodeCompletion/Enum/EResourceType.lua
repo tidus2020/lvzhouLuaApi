@@ -1,0 +1,6 @@
+---@class EResourceType
+---@field Mesh int32
+---@field Material int32
+---@field Anim int32
+---@field Particle int32
+---@field Audio int32

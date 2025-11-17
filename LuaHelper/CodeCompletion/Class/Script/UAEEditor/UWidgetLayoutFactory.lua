@@ -1,0 +1,3 @@
+---@class UWidgetLayoutFactory:UFactory
+---@field BlueprintType EBlueprintType
+---@field ParentClass UClass

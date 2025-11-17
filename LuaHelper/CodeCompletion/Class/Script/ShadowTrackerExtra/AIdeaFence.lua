@@ -1,0 +1,24 @@
+---@class AIdeaFence:AFastMergeableActor
+---@field GetSplineComponent:fun():USplineComponent
+---@field SplineComponent USplineComponent
+---@field BeginSelector EIdeaFenceSelector
+---@field BeginMesh1 UStaticMesh
+---@field BeginMesh2 UStaticMesh
+---@field BeginMesh3 UStaticMesh
+---@field BeginMesh4 UStaticMesh
+---@field EndSelector EIdeaFenceSelector
+---@field EndMesh1 UStaticMesh
+---@field EndMesh2 UStaticMesh
+---@field EndMesh3 UStaticMesh
+---@field EndMesh4 UStaticMesh
+---@field bUseRandomForMiddle bool
+---@field bUseMiddleSegmentsInOrder bool
+---@field UnitLengthForMiddle float
+---@field UnitSpacingForMiddle float
+---@field PivotOffsetForMiddle float
+---@field RandomStreamForMiddle FRandomStream
+---@field MiddleMesh1 UStaticMesh
+---@field MiddleMesh2 UStaticMesh
+---@field MiddleMesh3 UStaticMesh
+---@field MiddleMesh4 UStaticMesh
+---@field FenceCollisionProfile FCollisionProfileName

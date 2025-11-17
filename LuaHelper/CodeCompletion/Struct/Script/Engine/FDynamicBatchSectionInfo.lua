@@ -1,0 +1,4 @@
+---@class FDynamicBatchSectionInfo
+---@field TransientMatInfo ULuaArrayHelper
+---@field BatchMatList ULuaArrayHelper
+---@field CacheAtlasMaterials ULuaMapHelper

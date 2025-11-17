@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentSleep
+---@field Add:fun(Callback:fun(SleepingComponent:UPrimitiveComponent,BoneName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SleepingComponent:UPrimitiveComponent,BoneName:FName),DelegateWrapper:UObject)

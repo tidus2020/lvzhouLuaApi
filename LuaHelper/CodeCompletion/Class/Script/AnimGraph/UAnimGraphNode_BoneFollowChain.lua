@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BoneFollowChain:UAnimGraphNode_Base
+---@field Node FAnimNode_BoneFollowChain

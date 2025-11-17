@@ -1,0 +1,7 @@
+---@class UAimProcess:UObject
+---@field LeaveWall:fun(InShootWeapon:ASTExtraShootWeapon,InFPPComp:UBaseFPPComponent)
+---@field AgainstWall:fun(InShootWeapon:ASTExtraShootWeapon,InFPPComp:UBaseFPPComponent)
+---@field ADSOff:fun(InShootWeapon:ASTExtraShootWeapon,InFPPComp:UBaseFPPComponent):bool
+---@field ADSOn:fun(InShootWeapon:ASTExtraShootWeapon,InFPPComp:UBaseFPPComponent):bool
+---@field IsOK:fun(InShootWeapon:ASTExtraShootWeapon,InFPPComp:UBaseFPPComponent):bool
+---@field Name FString

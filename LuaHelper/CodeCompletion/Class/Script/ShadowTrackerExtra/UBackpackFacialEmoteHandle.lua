@@ -1,0 +1,3 @@
+---@class UBackpackFacialEmoteHandle:UBattleItemHandleBase
+---@field AnimAsset UAnimationAsset
+---@field MaleAnimAsset UAnimationAsset

@@ -1,0 +1,5 @@
+---@class FUGCMobileOpenBunch
+---@field BaseInfo FUGCMobileProgramBaseInfo
+---@field UGCDataAssetOverride UUGCMobilePersistentDataAsset
+---@field PreviewEpoch int32
+---@field ServerArchiveVersion int32

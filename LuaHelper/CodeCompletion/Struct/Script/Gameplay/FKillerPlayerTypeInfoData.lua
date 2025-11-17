@@ -1,0 +1,3 @@
+---@class FKillerPlayerTypeInfoData
+---@field PlayerUID int64
+---@field PlayerName FString

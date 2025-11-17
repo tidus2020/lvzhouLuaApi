@@ -1,0 +1,3 @@
+---@class FAIDeliveryAreaLimit
+---@field TopLeftVec FVector
+---@field BottomRightVec FVector

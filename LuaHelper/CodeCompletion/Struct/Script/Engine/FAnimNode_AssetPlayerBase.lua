@@ -1,0 +1,9 @@
+---@class FAnimNode_AssetPlayerBase
+---@field bIgnoreForRelevancyTest bool
+---@field GroupIndex int32
+---@field GroupName FName
+---@field GroupRole EAnimGroupRole
+---@field bNeedAnimNotifyWhenNotLeader bool
+---@field bShouldSortWithTimeAccumulator bool
+---@field BlendWeight float
+---@field InternalTimeAccumulator float

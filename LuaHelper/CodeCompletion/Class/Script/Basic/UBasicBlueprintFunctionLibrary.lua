@@ -1,0 +1,2 @@
+---@class UBasicBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field ExceptionReport fun(Type:FString,ExtraStr:FString,StackStr:FString,bForceReport:bool,bReportToBugly:bool,bUpStackInfo:bool)

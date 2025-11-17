@@ -1,0 +1,4 @@
+---@class UCameraModifier_CameraShake:UCameraModifier
+---@field ActiveShakes ULuaArrayHelper
+---@field SplitScreenShakeScale float
+---@field CacheShakeInsMap ULuaMapHelper

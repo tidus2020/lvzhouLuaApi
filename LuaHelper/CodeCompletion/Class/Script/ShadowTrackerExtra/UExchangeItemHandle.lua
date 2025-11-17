@@ -1,0 +1,7 @@
+---@class UExchangeItemHandle:UBattleItemHandleBase
+---@field UseItem:fun():bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field ExchangeItemID int32
+---@field ExchangeCount int32
+---@field pBackpackComp UBackpackComponent

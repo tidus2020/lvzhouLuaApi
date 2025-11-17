@@ -1,0 +1,4 @@
+---@class ETextShapingMethod
+---@field Auto int32
+---@field KerningOnly int32
+---@field FullShaping int32

@@ -1,0 +1,3 @@
+---@class ESsfVertexColorImportOption
+---@field Replace int32
+---@field Ignore int32

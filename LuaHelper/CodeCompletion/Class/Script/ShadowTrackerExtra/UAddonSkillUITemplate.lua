@@ -1,0 +1,8 @@
+---@class UAddonSkillUITemplate:UUTSkillIconWidgetTemplate
+---@field LuaOnSkillStop:fun()
+---@field LuaOnSkillStart:fun()
+---@field OnAddonSkillStop:fun(SkillIndex:int32,StopReason:UTSkillStopReason)
+---@field OnAddonSkillStart:fun(SkillIndex:int32)
+---@field OnAddonSkillActive:fun(SkillIndex:int32,bActive:bool)
+---@field AddonSkillUIData USPBAddonSkillUIDataAsset
+---@field HasProgressBar bool

@@ -1,0 +1,7 @@
+---@class BPBuffAction_EMP_SignalHP_C:USTExtraBuffAction
+---@field NewFunction_Undo:fun()
+---@field OnRealDoAction:fun():bool
+---@field OnUndoAction:fun()
+---@field SignalHPMaxModify FAttrModifyItem
+---@field AbstractSignalHP float
+---@field MinSignalHP float

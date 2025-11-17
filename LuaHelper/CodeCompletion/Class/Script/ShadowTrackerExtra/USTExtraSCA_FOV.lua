@@ -1,0 +1,43 @@
+---@class USTExtraSCA_FOV:USightActionLerpNode
+---@field OnSightIDChange:fun()
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field OnScopeZoomChange:fun(WeaponID:int32,ScopeID:int32,LastValue:float,NewValue:float)
+---@field BindSameEvent:fun(NodeOwner:USTextraSightScopeMgr,IsBind:bool)
+---@field UpdateZoomChangeLerpFOV:fun(NodeOwner:USTextraSightScopeMgr,DeltaTime:float)
+---@field UpdateZoomChange:fun(NodeOwner:USTextraSightScopeMgr,DeltaTime:float)
+---@field UpdateZoomChangeFOV:fun(NodeOwner:USTextraSightScopeMgr,InCurTime:float)
+---@field UpdateAngle:fun(NodeOwner:USTextraSightScopeMgr,DeltaTime:float)
+---@field UpdateAngleFOV:fun(NodeOwner:USTextraSightScopeMgr,InCurTime:float)
+---@field UpdateFOV:fun(NodeOwner:USTextraSightScopeMgr,InLerpAlpha:float):bool
+---@field LerpFOVStart float
+---@field LerpFOVScopeDestin float
+---@field LerpFOVCurrent float
+---@field LerpFOVSourceEnd float
+---@field LerpFOVDestinEnd float
+---@field LerpFOVCurrentEnd float
+---@field CurrentWeaponID int32
+---@field LerpMeshFOVStart float
+---@field LerpMeshFOVCurrent float
+---@field LerpMeshFOVCurrentEnd float
+---@field LerpMeshFOVSourceEnd float
+---@field LerpMeshFOVDestinEnd float
+---@field bReportFOV bool
+---@field CurrentIsAngleSight bool
+---@field bIsLerppingAngle bool
+---@field bLastIsLerppingAngle bool
+---@field AngleLerpCurve UCurveFloat
+---@field LerpAngleTime float
+---@field LerpSwitchAngleChangeSpeed float
+---@field LerpAngleCurrentTime float
+---@field LerpEndAlpha float
+---@field bIsLerppingZoomChange bool
+---@field bLastIsLerppingZoomChange bool
+---@field ZoomChangeLerpCurve UCurveFloat
+---@field LerpZoomChangeTime float
+---@field LerpZoomChangeSpeed float
+---@field OBOrReplayLerpZoomChangeSpeed float
+---@field ZoomChangeSouece float
+---@field ZoomChangeDestin float
+---@field LerpZoomChangeCurrentTime float
+---@field bIsFirstViewScope bool
+---@field CacheFirstViewFOV float

@@ -1,0 +1,3 @@
+---@class FSWSHideBoneConfig
+---@field bCheckLod00 bool
+---@field OverrideSlotArray ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FItemGenerated
+---@field ItemId int32
+---@field ItemBPPath FString
+---@field ItemCount int32

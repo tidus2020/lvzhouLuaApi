@@ -1,0 +1,4 @@
+---@class FWeaponStateLeakCheckConfigItem
+---@field ThresholdLeakBaseTimeLag float
+---@field StateStaticNormalDuration float
+---@field bGetStateDurationDynamic bool

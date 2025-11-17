@@ -1,0 +1,6 @@
+---@class FBulletExtraSphereCollisioConfig
+---@field CollisionCompTag FName
+---@field RadiusScaleCurve UCurveFloat
+---@field SweepAdjustBackwardsDis float
+---@field bSkipExtraSweepOnMainImpact bool
+---@field CacheUpdateComp UPrimitiveComponent

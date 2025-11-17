@@ -1,0 +1,3 @@
+---@class FBuildActorRefreshTime
+---@field RefrestTimePoint float
+---@field BuildActorDatas ULuaArrayHelper

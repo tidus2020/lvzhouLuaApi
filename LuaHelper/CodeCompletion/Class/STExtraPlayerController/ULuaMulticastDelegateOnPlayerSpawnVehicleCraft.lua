@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerSpawnVehicleCraft
+---@field Add:fun(Callback:fun(Controller:ASTExtraPlayerController,VehicleCraft:AVehicleCraftCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Controller:ASTExtraPlayerController,VehicleCraft:AVehicleCraftCharacter),DelegateWrapper:UObject)

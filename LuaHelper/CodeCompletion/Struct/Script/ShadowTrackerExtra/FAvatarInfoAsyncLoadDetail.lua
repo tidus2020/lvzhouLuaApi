@@ -1,0 +1,3 @@
+---@class FAvatarInfoAsyncLoadDetail
+---@field ReqId int32
+---@field DetailInfo FPlayerDetailInfo

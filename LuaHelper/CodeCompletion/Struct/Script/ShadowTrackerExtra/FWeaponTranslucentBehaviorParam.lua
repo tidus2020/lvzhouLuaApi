@@ -1,0 +1,2 @@
+---@class FWeaponTranslucentBehaviorParam
+---@field AvatarTranslucentConfig FWeaponTranslucentConfig

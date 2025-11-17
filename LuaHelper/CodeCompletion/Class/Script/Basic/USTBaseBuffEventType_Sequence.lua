@@ -1,0 +1,2 @@
+---@class USTBaseBuffEventType_Sequence:USTBaseBuffEventType
+---@field Sequence ULuaArrayHelper

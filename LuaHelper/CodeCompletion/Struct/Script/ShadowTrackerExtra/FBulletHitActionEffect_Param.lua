@@ -1,0 +1,3 @@
+---@class FBulletHitActionEffect_Param
+---@field HitInfo FHitResult
+---@field WeaponActor AActor

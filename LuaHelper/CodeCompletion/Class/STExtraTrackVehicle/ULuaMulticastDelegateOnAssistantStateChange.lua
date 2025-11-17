@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAssistantStateChange
+---@field Add:fun(Callback:fun(IsAssistantState:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsAssistantState:bool),DelegateWrapper:UObject)

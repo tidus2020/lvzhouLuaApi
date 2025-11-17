@@ -1,0 +1,4 @@
+---@class EEditorArchiveDataType
+---@field EditorLoadArchiveData int32
+---@field EditorUseBlueprintData int32
+---@field EditorClearArchiveData int32

@@ -1,0 +1,2 @@
+---@class FAnimNode_RefPose
+---@field RefPoseType ERefPoseType

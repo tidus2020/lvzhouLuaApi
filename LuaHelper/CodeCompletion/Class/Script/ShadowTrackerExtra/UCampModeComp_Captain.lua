@@ -1,0 +1,23 @@
+---@class UCampModeComp_Captain:UCampModeComp
+---@field OnCampCaptainModeStateChanged:fun(StateName:FName)
+---@field OnHandleGameModeStateChanged:fun(Params:FGameModeStateChangedParams)
+---@field ExposeOtherCapatains:fun(needExpose:bool)
+---@field GMExposeOtherCapatains:fun(CampID:uint8,needExpose:bool)
+---@field GetProphaseRevivalDelayTime:fun():int32
+---@field GetProphaseValidRevivalRange:fun():int32
+---@field GetConfigCaptainRevivalTimes:fun():uint8
+---@field IsSingleCaptainType:fun():bool
+---@field SetPCInfoOnLogin:fun(PC:ASTExtraPlayerController)
+---@field CreateCampActor:fun()
+---@field OnCampCaptainModeCampDead:fun(CampID:uint8)
+---@field UpdateCampDead:fun(CampID:uint8)
+---@field OnCampCaptainModeUnInit:fun()
+---@field OnCampCaptainModeInit:fun()
+---@field UnInit:fun()
+---@field Init:fun()
+---@field CampCaptainType uint8
+---@field CampCaptainNumInEditor int32
+---@field CampShowCaptain uint8
+---@field CampCaptainRevivalTimes uint8
+---@field ProphaseValidRevivalRange int32
+---@field ProphaseRevivalDelayTime int32

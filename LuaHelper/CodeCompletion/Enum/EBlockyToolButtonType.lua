@@ -1,0 +1,13 @@
+---@class EBlockyToolButtonType
+---@field BTBT_None int32
+---@field BTBT_Copy int32
+---@field BTBT_Eject int32
+---@field BTBT_Comment int32
+---@field BTBT_Paste int32
+---@field BTBT_Disable int32
+---@field BTBT_Delete int32
+---@field BTBT_Define int32
+---@field BTBT_Quote int32
+---@field BTBT_Explain int32
+---@field BTBT_Clone int32
+---@field BTBT_GlobalComment int32

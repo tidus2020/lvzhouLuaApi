@@ -1,0 +1,3 @@
+---@class FGameAttributeContainer
+---@field AttributeName FString
+---@field DefinitionText FString

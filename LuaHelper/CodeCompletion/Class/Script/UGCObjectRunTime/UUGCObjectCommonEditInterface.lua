@@ -1,0 +1,2 @@
+---@class UUGCObjectCommonEditInterface:UInterface
+---@field GetPreviewActor:fun():AActor

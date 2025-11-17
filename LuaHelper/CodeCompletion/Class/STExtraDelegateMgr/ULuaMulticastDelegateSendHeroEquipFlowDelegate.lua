@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSendHeroEquipFlowDelegate
+---@field Add:fun(Callback:fun(PlayerKey:uint32,HeroEquipFlowInfo:FHeroEquipFlowInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:uint32,HeroEquipFlowInfo:FHeroEquipFlowInfo),DelegateWrapper:UObject)

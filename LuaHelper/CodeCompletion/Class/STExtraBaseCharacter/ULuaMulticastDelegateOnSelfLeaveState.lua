@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSelfLeaveState
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraBaseCharacter,state:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraBaseCharacter,state:EPawnState),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UAnimSequencerInstance:UAnimCustomInstance
+---@field RuntimeAsset ULuaArrayHelper

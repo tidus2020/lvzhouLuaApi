@@ -1,0 +1,4 @@
+---@class EActionNodeState
+---@field NodeEnter int32
+---@field NodeTick int32
+---@field NodeLeave int32

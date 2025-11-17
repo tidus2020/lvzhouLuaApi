@@ -1,0 +1,7 @@
+---@class FOnHurtHitInfo
+---@field SourceObject UObject
+---@field Causer AActor
+---@field Victim AActor
+---@field HitAvatarPosition EAvatarDamagePosition
+---@field HitBone FName
+---@field HitPosition FVector

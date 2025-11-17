@@ -1,0 +1,9 @@
+---@class FPlayerAccountInfo
+---@field UID uint64
+---@field PlayerName FString
+---@field TeamID int32
+---@field Gender int32
+---@field PlatformGender uint8
+---@field PlayerLevel int32
+---@field SegmentLevel int32
+---@field IconURL FString

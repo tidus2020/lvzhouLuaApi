@@ -1,0 +1,11 @@
+---@class UWeatherSequence:UDataAsset
+---@field WeatherSequenceConfig ULuaArrayHelper
+---@field TimelineEventConfig ULuaArrayHelper
+---@field TimelineEffectConfig ULuaArrayHelper
+---@field BGM FWS_BGMParams
+---@field Priority int32
+---@field Type EWeatherSequenceType
+---@field bUseCirculation bool
+---@field MaterialBlendTime float
+---@field DefaultPlaybackStatus EWeatherSequencePlaybackStatus
+---@field DefaultPlaybackPosition float

@@ -1,0 +1,7 @@
+---@class FPESkillLaunchParams
+---@field bOverrideSpeedConfig bool
+---@field Speed FFloatGetter
+---@field GravityScale FFloatGetter
+---@field bOverrideDamageConfig bool
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData

@@ -1,0 +1,2 @@
+---@class FItemSpecialData_EscapeMechaData
+---@field MechaDataItemList ULuaMapHelper

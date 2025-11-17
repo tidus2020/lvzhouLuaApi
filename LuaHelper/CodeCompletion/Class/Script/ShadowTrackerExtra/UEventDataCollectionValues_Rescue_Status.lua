@@ -1,0 +1,1 @@
+---@class UEventDataCollectionValues_Rescue_Status:UEventDataCollectionValues_UsingItem_Status

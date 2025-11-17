@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarSkinWeightProfileChanged
+---@field Add:fun(Callback:fun(AvatarCmp:UCharacterAvatarComponent,SkelMesh:USkeletalMeshComponent,SWPData:FAvatarSkinWeightChangedData,bIsSet:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AvatarCmp:UCharacterAvatarComponent,SkelMesh:USkeletalMeshComponent,SWPData:FAvatarSkinWeightChangedData,bIsSet:bool),DelegateWrapper:UObject)

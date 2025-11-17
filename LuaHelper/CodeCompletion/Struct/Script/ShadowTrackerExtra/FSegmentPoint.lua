@@ -1,0 +1,3 @@
+---@class FSegmentPoint
+---@field Location FVector
+---@field Normal FVector

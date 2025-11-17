@@ -1,0 +1,5 @@
+---@class EMontageSubStepResult
+---@field Moved int32
+---@field NotMoved int32
+---@field InvalidSection int32
+---@field InvalidMontage int32

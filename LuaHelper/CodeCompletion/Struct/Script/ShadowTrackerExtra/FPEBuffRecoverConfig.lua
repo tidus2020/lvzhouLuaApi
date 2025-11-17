@@ -1,0 +1,3 @@
+---@class FPEBuffRecoverConfig
+---@field RecoverValueWrapper FGameMagnitudeWrapper
+---@field RecoverTags FGameplayTagContainer

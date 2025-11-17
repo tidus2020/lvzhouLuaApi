@@ -1,0 +1,4 @@
+---@class FIntegralCurve
+---@field Keys ULuaArrayHelper
+---@field DefaultValue int32
+---@field bUseDefaultValueBeforeFirstKey bool

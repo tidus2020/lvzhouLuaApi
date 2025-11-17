@@ -1,0 +1,88 @@
+---@class UBuildSystemComponent:UActorComponent
+---@field GetCustomizeBuildingID:fun():int32
+---@field GetCurrentBuildLocation:fun():FTransform
+---@field S2C_SkipCDTimeByBuildID:fun(InBuildID:int32,IncreaseRate:float)
+---@field SkipCDTimeByBuildID:fun(InBuildID:int32,IncreaseRate:float)
+---@field S2C_ResetBuildngCDByBuildID:fun(InBuildID:int32,InNewCDTime:float)
+---@field ResetBuildngCDByBuildID:fun(InBuildID:int32,InNewCDTime:float)
+---@field IsInPreBuildingMode:fun():bool
+---@field BuildAtWorldLoc:fun(buildIndex:int32,tranx:FTransform,EndLocation:FVector,bUseTrace:bool,BuildType:EBuildingActionType):bool
+---@field OverrideBuildingMaxBuildDistance:fun(BuildingMaxDistance:float,SetAll:bool,BuildingID:int32)
+---@field GetBuildingDataByIndex:fun(InIndex:int32,ReturnValue:FBuildingData)
+---@field GetBuildingDataByBuildID:fun(InBuildID:int32,ReturnValue:FBuildingData)
+---@field CheckBuildLocationThroughObj:fun(BuildLocation:FVector):bool
+---@field CheckBuildLocationAvailable:fun(BuildLocation:FVector):bool
+---@field OnAsyncLoadingEffectFinished:fun(EffectPtr:UParticleSystem,BuildIndex:int32,RelativeOffset:FTransform)
+---@field GetSelectBuildActor:fun():ASelectBuildActor
+---@field GetCurrentBuildID:fun():int32
+---@field GetCurrentBuildType:fun():EBuildingType
+---@field CheckCurrentBuildCanPlaced:fun():bool
+---@field StopPlaceBuilding:fun(CallServerOnLocallyControlled:bool)
+---@field PlaceBuildingAtLocation:fun(buildIndex:int32,Loc:FVector,rot:FRotator)
+---@field PlaceBuildingWithIndex:fun(buildIndex:int32)
+---@field PlaceBuilding:fun()
+---@field StartPrePlaceBuildingAtLocation:fun(InBuildID:int32,Loc:FVector,Rot:FRotator)
+---@field StartPrePlaceBuilding:fun(InBuildID:int32,viewType:EBuildingViewType)
+---@field OverriveDeploymentTransform:fun(rotIn:FRotator,locIn:FVector,rotOut:FRotator,locOut:FVector):FRotator:FVector
+---@field CheckMovementAttachment:fun(InHitResult:FHitResult)
+---@field IsCanPlaceBuildingBP:fun(InBuildID:int32):bool
+---@field IsCanPlaceBuilding:fun(InBuildID:int32,_type:EBuildingActionType):bool
+---@field EnableBuildingByID:fun(buildID:int32,bEnable:bool)
+---@field GetMaxDistance:fun():float
+---@field GetBuildingIDByIndex:fun(Index:int32):int32
+---@field GetIndexByBuildingID:fun(buildID:int32):int32
+---@field ResetBuildList:fun()
+---@field GetBuildingList:fun():ULuaArrayHelper
+---@field GetIsHasInitData:fun():bool
+---@field AddBuildingData:fun(InData:FBuildingData)
+---@field ContainsBuildingID:fun(BuildingID:int32):bool
+---@field OnTouchActorBuild:fun(ScreenPosition:FVector2D,controller:APlayerController)
+---@field OnTouchedConstructableBoxEnded:fun(FingerIndex:ETouchIndex,TouchedComponent:UPrimitiveComponent)
+---@field OnTouchedConstructableBox:fun(FingerIndex:ETouchIndex,TouchedComponent:UPrimitiveComponent)
+---@field OnConstructionComplete ULuaMulticastDelegateOnConstructionComplete
+---@field OnDoubleClickMode2Event ULuaMulticastDelegateOnDoubleClickMode2Event
+---@field OnDoubleClickMode2PercentEvent ULuaMulticastDelegateOnDoubleClickMode2PercentEvent
+---@field OnServerPlaceBuildActor ULuaMulticastDelegateOnServerPlaceBuildActor
+---@field MaxmumConstructingDistance float
+---@field BuildingSelectorClass UClass
+---@field SelectBuildMeshClass UClass
+---@field CustomizeBuildingID int32
+---@field BuildingConstructable ULuaMapHelper
+---@field DynamicBuildingData FBuildingData
+---@field UpdateBuildEnableTimer float
+---@field MinBuildDist float
+---@field GridGroundThreshold float
+---@field AIIsOpenAdsorb bool
+---@field AIIsOpenLeftAndRightTry bool
+---@field GridGroundCheckDepth float
+---@field WorldGridData FWorldGridData
+---@field bCanPlaceOnConstructableActor bool
+---@field bIsFastPlacementMode int32
+---@field Mode2PressTouchBuildIndex int32
+---@field bIsStartPreBuildMode2 bool
+---@field Mode2PreBuildPos FVector2D
+---@field CurrentDoubleClickDuration float
+---@field ValidDoubleClickDuration float
+---@field ValidDoubleClickInterval float
+---@field ValidDoubleClickDistance float
+---@field bSouldSkipOwningPlayer bool
+---@field bNativeTouchActorBuildEnabled bool
+---@field bNativeDoubleCkickBuildEnabled bool
+---@field ActorSelectorMap ULuaMapHelper
+---@field SkippingObjects ULuaArrayHelper
+---@field bDebugDraw bool
+---@field FilterTemplates ULuaArrayHelper
+---@field ActorsShouldSkipVisiblityCheck ULuaArrayHelper
+---@field BuildingGridChannel ECollisionChannel
+---@field MaxCanAdsorbAngle float
+---@field SnappingDistance float
+---@field SnappingDetectRadius float
+---@field AIMaxCanRotateAngle float
+---@field AttachmentActorTag ULuaArrayHelper
+---@field SelectBuildActor ASelectBuildActor
+---@field WeakVehicleMesh USkeletalMeshComponent
+---@field BuildTriggerFinger ETouchIndex
+---@field bCurrentBuildingAvailable bool
+---@field CachedCDOIndex int32
+---@field CachedCDOActor AActor
+---@field CurrentBuildGround AActor

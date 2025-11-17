@@ -1,0 +1,3 @@
+---@class FLayerActorStats
+---@field Type UClass
+---@field Total int32

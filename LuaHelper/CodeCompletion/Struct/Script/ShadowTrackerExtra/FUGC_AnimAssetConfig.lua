@@ -1,0 +1,5 @@
+---@class FUGC_AnimAssetConfig
+---@field CharacterType EAnimAssetConfigType
+---@field CharacterMovementAnimEditList ULuaArrayHelper
+---@field CharacterFPPAnimEditList ULuaArrayHelper
+---@field MosterAnimDatas ULuaArrayHelper

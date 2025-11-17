@@ -1,0 +1,4 @@
+---@class FUGCMMaterialConfigInfo
+---@field IsValid bool
+---@field ColorNum int32
+---@field MaterialPath FString

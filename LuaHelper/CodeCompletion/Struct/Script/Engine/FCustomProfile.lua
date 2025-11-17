@@ -1,0 +1,3 @@
+---@class FCustomProfile
+---@field Name FName
+---@field CustomResponses ULuaArrayHelper

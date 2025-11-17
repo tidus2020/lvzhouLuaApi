@@ -1,0 +1,15 @@
+---@class UDynamicSplineMovementComponent:USplineMovementComponent
+---@field RefreshRoute:fun()
+---@field SetRouteSplineActorTag:fun(TagName:FName)
+---@field SetSyncData:fun(InRouteType:ESplineRouteType,InStartPos:FVector,InEndPos:FVector,InbClock:bool)
+---@field MakeNewRoute:fun(InRotateDegree:float)
+---@field StraightLength float
+---@field StrightUpdatePer float
+---@field BottomLeftLocation FVector
+---@field TopRightLocation FVector
+---@field OnArrivingInvalidLocation ULuaMulticastDelegateOnArrivingInvalidLocation
+---@field OnTickBefore ULuaMulticastDelegateOnTickBefore
+---@field SyncData FDynamicSplineRouteSyncData
+---@field OnSplineRouteUpdate ULuaMulticastDelegateOnSplineRouteUpdate
+---@field SpeedRate float
+---@field ClientTickInterval int32

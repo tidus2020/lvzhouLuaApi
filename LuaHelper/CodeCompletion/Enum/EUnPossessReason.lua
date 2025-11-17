@@ -1,0 +1,3 @@
+---@class EUnPossessReason
+---@field Interrupt int32
+---@field Finished int32

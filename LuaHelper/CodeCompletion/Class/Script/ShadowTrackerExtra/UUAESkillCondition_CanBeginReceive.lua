@@ -1,0 +1,1 @@
+---@class UUAESkillCondition_CanBeginReceive:UUAESkillCondition

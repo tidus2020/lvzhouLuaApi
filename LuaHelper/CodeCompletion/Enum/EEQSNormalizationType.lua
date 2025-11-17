@@ -1,0 +1,3 @@
+---@class EEQSNormalizationType
+---@field Absolute int32
+---@field RelativeToScores int32

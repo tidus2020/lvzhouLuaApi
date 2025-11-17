@@ -1,0 +1,1 @@
+---@class FUGCMVectorQuantize1000SerializerConfig

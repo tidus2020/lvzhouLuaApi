@@ -1,0 +1,1 @@
+---@class CS_WeapGun_LMG_M338_Scope_C:UCameraShake

@@ -1,0 +1,4 @@
+---@class FMovieSceneEvaluationKey
+---@field SequenceID FMovieSceneSequenceID
+---@field TrackIdentifier FMovieSceneTrackIdentifier
+---@field SectionIdentifier uint32

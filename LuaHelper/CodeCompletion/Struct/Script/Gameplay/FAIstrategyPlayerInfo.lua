@@ -1,0 +1,4 @@
+---@class FAIstrategyPlayerInfo
+---@field playerInfo ULuaArrayHelper
+---@field ReportItems ULuaMapHelper
+---@field PlayerLoc ULuaArrayHelper

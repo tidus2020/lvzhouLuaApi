@@ -1,0 +1,9 @@
+---@class UApplicationLifecycleComponent:UActorComponent
+---@field OnTemperatureChangeDelegate__DelegateSignature:fun(Severity:ETemperatureSeverityType)
+---@field ApplicationLifetimeDelegate__DelegateSignature:fun()
+---@field ApplicationWillDeactivateDelegate ULuaMulticastDelegateApplicationWillDeactivateDelegate
+---@field ApplicationHasReactivatedDelegate ULuaMulticastDelegateApplicationHasReactivatedDelegate
+---@field ApplicationWillEnterBackgroundDelegate ULuaMulticastDelegateApplicationWillEnterBackgroundDelegate
+---@field ApplicationHasEnteredForegroundDelegate ULuaMulticastDelegateApplicationHasEnteredForegroundDelegate
+---@field ApplicationWillTerminateDelegate ULuaMulticastDelegateApplicationWillTerminateDelegate
+---@field OnTemperatureChangeDelegate ULuaMulticastDelegateOnTemperatureChangeDelegate

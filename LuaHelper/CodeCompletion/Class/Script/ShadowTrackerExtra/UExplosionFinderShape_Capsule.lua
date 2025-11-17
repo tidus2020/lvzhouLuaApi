@@ -1,0 +1,3 @@
+---@class UExplosionFinderShape_Capsule:UExplosionFinderShape
+---@field HalfHeight float
+---@field Radius float

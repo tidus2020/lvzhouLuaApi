@@ -1,0 +1,7 @@
+---@class FConstraintData
+---@field Constraint FConstraintDescriptor
+---@field TargetNode FName
+---@field Weight float
+---@field bMaintainOffset bool
+---@field Offset FTransform
+---@field CurrentTransform FTransform

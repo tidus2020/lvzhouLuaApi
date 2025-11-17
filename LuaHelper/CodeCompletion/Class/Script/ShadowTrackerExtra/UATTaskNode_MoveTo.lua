@@ -1,0 +1,3 @@
+---@class UATTaskNode_MoveTo:UATTaskNodeBase
+---@field TargetLocation FVector
+---@field PC ASTExtraPlayerController

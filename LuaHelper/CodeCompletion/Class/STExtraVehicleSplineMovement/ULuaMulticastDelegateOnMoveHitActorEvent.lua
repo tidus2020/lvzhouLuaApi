@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMoveHitActorEvent
+---@field Add:fun(Callback:fun(HitActor:AActor,HitSpeed:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitActor:AActor,HitSpeed:float),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class FDuoActionPerformanceLinkListNode
+---@field ID int32
+---@field WhoInviteMe ASTExtraPlayerCharacter
+---@field InviteWho ASTExtraPlayerCharacter
+---@field WhoDuoActionPerformanceActorInviteMe ADuoActionPerformance
+---@field WhoOverlapMe ASTExtraPlayerCharacter
+---@field WhoDuoActionPerformanceActorOverlapMe ADuoActionPerformance
+---@field DuoActionPerformanceActorActiveID int32

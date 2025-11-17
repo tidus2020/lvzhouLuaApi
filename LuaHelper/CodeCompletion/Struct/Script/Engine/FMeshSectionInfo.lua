@@ -1,0 +1,4 @@
+---@class FMeshSectionInfo
+---@field MaterialIndex int32
+---@field bEnableCollision bool
+---@field bCastShadow bool

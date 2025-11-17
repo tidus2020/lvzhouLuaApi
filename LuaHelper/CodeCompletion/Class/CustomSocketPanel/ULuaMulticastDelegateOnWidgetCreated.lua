@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWidgetCreated
+---@field Add:fun(Callback:fun(CreatedWidget:UUAEUserWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CreatedWidget:UUAEUserWidget),DelegateWrapper:UObject)

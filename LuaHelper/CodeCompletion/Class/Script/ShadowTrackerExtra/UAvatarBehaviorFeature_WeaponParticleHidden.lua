@@ -1,0 +1,8 @@
+---@class UAvatarBehaviorFeature_WeaponParticleHidden:UAvatarBehaviorFeature
+---@field ParticleHiddenBehaviorParam FWeaponParticleHiddenBehaviorParam
+---@field ConcernObjList ULuaArrayHelper
+---@field bBuffStateDirty bool
+---@field bConcernCameraModeChange bool
+---@field bConcernStateChange bool
+---@field bConcernBuffChange bool
+---@field TickCounter int32

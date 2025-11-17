@@ -1,0 +1,9 @@
+---@class FStructureItemInfo
+---@field AutoColumnType EAutoColumnType
+---@field Priority int32
+---@field ColumnPositions ULuaArrayHelper
+---@field ColumnPlacePositions ULuaArrayHelper
+---@field ColumnVecs ULuaArrayHelper
+---@field TriggerNum int32
+---@field ColumnAssetPath FString
+---@field IDGroup ULuaSetHelper

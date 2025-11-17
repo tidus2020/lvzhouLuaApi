@@ -1,0 +1,3 @@
+---@class FMaterialFunctionInfo
+---@field StateId FGuid
+---@field Function UMaterialFunction

@@ -1,0 +1,2 @@
+---@class UControlPointMeshComponent:UStaticMeshComponent
+---@field bSelected uint8

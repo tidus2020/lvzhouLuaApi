@@ -1,0 +1,4 @@
+---@class EVectorVMOperandLocation
+---@field Register int32
+---@field Constant int32
+---@field Num int32

@@ -1,0 +1,17 @@
+---@class FSDeviation
+---@field DeviationBase float
+---@field DeviationBaseAim float
+---@field DeviationBaseADS float
+---@field DeviationRecoilGain float
+---@field DeviationRecoilGainAim float
+---@field DeviationRecoilGainADS float
+---@field DeviationMax float
+---@field DeviationMinMove float
+---@field DeviationMaxMove float
+---@field DeviationMoveMultiplier float
+---@field DeviationMoveMinRefrence float
+---@field DeviationMoveMaxRefrence float
+---@field DeviationStanceStand float
+---@field DeviationStanceCrouch float
+---@field DeviationStanceProne float
+---@field DeviationStanceJump float

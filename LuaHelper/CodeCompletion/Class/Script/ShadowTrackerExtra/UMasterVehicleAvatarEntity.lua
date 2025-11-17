@@ -1,0 +1,27 @@
+---@class UMasterVehicleAvatarEntity:UVehicleAvatarEntity
+---@field WakeUpVehicle:fun()
+---@field OverrideVehiclePhysX:fun()
+---@field UpdatePassengerAnim:fun()
+---@field OnVehicleBroken:fun()
+---@field ApplyMaterial:fun()
+---@field RefreshRenderMesh:fun(SoftPath:FSoftObjectPath,MeshMode:EVehicleMeshMode):FSoftObjectPath
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field ResetMasterMeshHighQualityMaterial:fun()
+---@field IsSlotInHighQualitySlotName_BlackList:fun(InHandle:UBackpackVehicleBaseHandle,InSlotName:FName):bool
+---@field GetHighQualityMaterial:fun(MatIns:UMaterialInstance,InHandle:UBackpackVehicleBaseHandle):UMaterialInterface
+---@field CheckPendantPutOff:fun()
+---@field CheckVehicleSkinUI:fun():bool
+---@field CheckVehicleRootCurve:fun(InVehicleBackpackHandle:UBackpackVehicleBaseHandle)
+---@field CheckVehicleAbilities:fun()
+---@field CheckFlowLightVehicle:fun():bool
+---@field CheckCustomNameRender:fun()
+---@field CheckCustomName:fun(InVehicleBackpackHandle:UBackpackVehicleBaseHandle):bool
+---@field CheckPendantPutOn:fun(InVehicleBackpackHandle:UBackpackVehicleBaseHandle):bool
+---@field EnterRenderPipeline:fun()
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field UpdateAnimHandle FTimerHandle
+---@field AttachedVehiclePendantList ULuaArrayHelper
+---@field VehicleCustomName FString
+---@field VehicleCustomLicensePlateNum FString

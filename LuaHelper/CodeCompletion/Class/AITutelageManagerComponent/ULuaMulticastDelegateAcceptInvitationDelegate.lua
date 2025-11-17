@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAcceptInvitationDelegate
+---@field Add:fun(Callback:fun(PlayerKey:int64,Result:int32,bInitiator:bool,EndServerTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:int64,Result:int32,bInitiator:bool,EndServerTime:float),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class USlateSettings:UObject
+---@field bExplicitCanvasChildZOrder bool
+---@field bEnableFixedLayerFeature bool

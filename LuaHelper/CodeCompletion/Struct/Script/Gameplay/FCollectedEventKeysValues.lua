@@ -1,0 +1,3 @@
+---@class FCollectedEventKeysValues
+---@field Keys ULuaArrayHelper
+---@field Values ULuaArrayHelper

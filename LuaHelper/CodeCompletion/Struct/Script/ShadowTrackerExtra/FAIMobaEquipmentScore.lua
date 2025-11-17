@@ -1,0 +1,5 @@
+---@class FAIMobaEquipmentScore
+---@field AIEquipType int32
+---@field EquipPriceLowerLimit int32
+---@field EquipPriceUpperLimit int32
+---@field EquipScore int32

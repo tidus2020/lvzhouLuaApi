@@ -1,0 +1,3 @@
+---@class EPESkillTargetConditionType
+---@field EPESkillTargetConditionType_Valid int32
+---@field EPESkillTargetConditionType_Invalid int32

@@ -1,0 +1,3 @@
+---@class APlayerEquipmentProp:ASTExtraProp
+---@field EquipmentLevel EPlayerEquipmentLevel
+---@field DamageMultiplyAdditionalRate float

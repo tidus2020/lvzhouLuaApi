@@ -1,0 +1,5 @@
+---@class ACyberSpiderDomain:AActor
+---@field ObjectPosUIInfo FObjectPosUIInfo
+---@field EnemyFoundTipID int32
+---@field Radius float
+---@field DetectBuffName FName

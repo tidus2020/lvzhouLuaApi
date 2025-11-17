@@ -1,0 +1,3 @@
+---@class FUCACRule_UploadMultBtnsRecordData
+---@field UpLoadMultBtnsType ULuaArrayHelper
+---@field TempAddCounters ULuaArrayHelper

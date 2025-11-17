@@ -1,0 +1,16 @@
+---@class UBTTask_MagicMove:UBTTask_MoveTo
+---@field MoveType EAIMovePose
+---@field TimeLimit float
+---@field ForceSuccess bool
+---@field MoveWithOutPathFinding bool
+---@field GotoExceptionWhenFailed bool
+---@field bOpenEnableCustomSpeed bool
+---@field bEnableCustomSpeed bool
+---@field CustomSpeedValue float
+---@field bAvoidNonTargetPlayer bool
+---@field AvoidNonTargetPlayerDistanceLimit float
+---@field CheckAvoidPlayerMoveInterval float
+---@field ActorLocationTetherDistanceScale float
+---@field bEnableCharacterAttrModifier bool
+---@field CharacterAttrModifiers ULuaArrayHelper
+---@field bObserverMoveTarget bool

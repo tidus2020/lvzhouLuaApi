@@ -1,0 +1,4 @@
+---@class UQuitMatchCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field QuitMatch fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchID:FString,Outcome:EMPMatchOutcome,TurnTimeoutInSeconds:int32):UQuitMatchCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

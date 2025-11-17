@@ -1,0 +1,4 @@
+---@class EUserWidgetFadingStatus
+---@field UserWidgetFadingStatus_None int32
+---@field UserWidgetFadingStatus_FadingIn int32
+---@field UserWidgetFadingStatus_FadingOut int32

@@ -1,0 +1,3 @@
+---@class FExposedValueHandler
+---@field BoundFunction FName
+---@field CopyRecords ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UItemStorageInterface:UInterface
+---@field FindItem:fun(SpecificID:int32,InstanceID:int32):TScriptInterface

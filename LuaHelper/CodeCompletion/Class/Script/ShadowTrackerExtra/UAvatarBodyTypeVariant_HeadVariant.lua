@@ -1,0 +1,2 @@
+---@class UAvatarBodyTypeVariant_HeadVariant:UAvatarBodyTypeVariant
+---@field HeadVariantParam FABTV_HeadVariant_Param

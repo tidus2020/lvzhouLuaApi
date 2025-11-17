@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDriverChange
+---@field Add:fun(Callback:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter),DelegateWrapper:UObject)

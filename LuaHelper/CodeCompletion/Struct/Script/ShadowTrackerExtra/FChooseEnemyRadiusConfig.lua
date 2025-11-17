@@ -1,0 +1,6 @@
+---@class FChooseEnemyRadiusConfig
+---@field SensedRadius float
+---@field EquipWeaponSensedRadius float
+---@field DefaultWeaponTypeToRanges ULuaArrayHelper
+---@field WeatherToRange ULuaMapHelper
+---@field WeatherTypeToWeatherRange ULuaMapHelper

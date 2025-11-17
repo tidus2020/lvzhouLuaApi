@@ -1,0 +1,8 @@
+---@class UModifyVelocityFollowVehicleCalculator:UFollowVehicleCalculator
+---@field GetAngVelFollowStratagy:fun(DeltaAngle:float):FFollowVehicleDeltaAngleToAngularVelFollowStratagy
+---@field GetLinVelFollowStratagy:fun(Dist:float):FFollowVehicleDistToLinearVelFollowStratagy
+---@field GetFollowVehicleVelocity:fun(DeltaTime:float,OurLinVel:FVector,OurVehicleTrans:FTransform,OtherVehiclePostion:FVector,TargetFollowSpeed:float,FinalLinVel:FVector,OurAngVel:FVector,FinalAngVelInDegrees:FVector):bool,float,FVector,FVector
+---@field DistToLinVelFollowStratagy ULuaArrayHelper
+---@field DeltaAngleToAngVelFollowStratagy ULuaArrayHelper
+---@field AngularFollowSpeedThreshold float
+---@field FollowXYDistanceThreshold float

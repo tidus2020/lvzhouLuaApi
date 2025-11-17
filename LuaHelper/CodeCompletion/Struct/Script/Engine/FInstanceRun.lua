@@ -1,0 +1,3 @@
+---@class FInstanceRun
+---@field BeginIdx int32
+---@field Num int32

@@ -1,0 +1,3 @@
+---@class FDriverAttachmentType
+---@field StaticMesh int32
+---@field SkeletalMesh int32

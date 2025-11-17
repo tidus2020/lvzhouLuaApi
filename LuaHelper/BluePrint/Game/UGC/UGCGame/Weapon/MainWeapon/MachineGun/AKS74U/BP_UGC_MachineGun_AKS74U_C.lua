@@ -1,0 +1,6 @@
+---@class BP_UGC_MachineGun_AKS74U_C:BP_UGC_ShootWeaponBase_C
+---@field ChangeSequenceState:fun(StateType:EFreshWeaponStateType):bool
+---@field UserConstructionScript:fun()
+---@field BP_MachinGun_AKSJ4U_PreIdleState BP_MachinGun_AKSJ4U_PreIdleState_C
+---@field WeaponAnimList_MachineGun_AKS74U WeaponAnimList_MachineGun_AKS74U_C
+---@field bUseIdleAnim_0_0 bool

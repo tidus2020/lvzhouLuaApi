@@ -1,0 +1,9 @@
+---@class UInterpGroup:UObject
+---@field InterpTracks ULuaArrayHelper
+---@field GroupName FName
+---@field GroupColor FColor
+---@field bCollapsed uint8
+---@field bVisible uint8
+---@field bIsFolder uint8
+---@field bIsParented uint8
+---@field bIsSelected uint8

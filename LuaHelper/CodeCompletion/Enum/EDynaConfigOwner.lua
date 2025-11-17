@@ -1,0 +1,6 @@
+---@class EDynaConfigOwner
+---@field None int32
+---@field GameMode int32
+---@field GameState int32
+---@field GameInstance int32
+---@field PlayerController int32

@@ -1,0 +1,3 @@
+---@class EMLAISpecialZoneType
+---@field AvoidanceArea int32
+---@field NoFightingArea int32

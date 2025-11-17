@@ -1,0 +1,15 @@
+---@class AFutureCarrierActor:AActivityBaseActor
+---@field OnPlayerInteractive:fun(bIsAdd:bool,character:ASTExtraBaseCharacter)
+---@field OnShipPreLeave:fun()
+---@field UnPossessAction:fun()
+---@field EjectOutCarrier:fun(Character:ASTExtraBaseCharacter)
+---@field TriggerComponentToCheckOverlap:fun(Cpnt:UPrimitiveComponent)
+---@field DisableWhenNoHuman:fun(bIsSleep:bool)
+---@field RelevantZDiff float
+---@field bDestroyWhenCarrierOnGround bool
+---@field bNeedSleep bool
+---@field bNeedCleanState bool
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field ParaMoveDistance float

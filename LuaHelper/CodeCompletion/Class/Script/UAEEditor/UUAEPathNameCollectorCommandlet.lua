@@ -1,0 +1,2 @@
+---@class UUAEPathNameCollectorCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class EPlayCurveVehicleType
+---@field EnterVehicle int32
+---@field ExitVehicle int32
+---@field AfterEnterVehicle int32
+---@field AnyVehicleState int32

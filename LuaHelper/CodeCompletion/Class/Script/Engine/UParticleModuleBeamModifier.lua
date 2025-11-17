@@ -1,0 +1,9 @@
+---@class UParticleModuleBeamModifier:UParticleModuleBeamBase
+---@field ModifierType BeamModifierType
+---@field PositionOptions FBeamModifierOptions
+---@field Position FRawDistributionVector
+---@field TangentOptions FBeamModifierOptions
+---@field Tangent FRawDistributionVector
+---@field bAbsoluteTangent uint8
+---@field StrengthOptions FBeamModifierOptions
+---@field Strength FRawDistributionFloat

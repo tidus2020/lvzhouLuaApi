@@ -1,0 +1,2 @@
+---@class FMmc_SrvLimitor
+---@field InspectSpan float

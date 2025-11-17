@@ -1,0 +1,4 @@
+---@class FGameModeHomeConstructItemParam
+---@field ID int32
+---@field Count int16
+---@field IsNew bool

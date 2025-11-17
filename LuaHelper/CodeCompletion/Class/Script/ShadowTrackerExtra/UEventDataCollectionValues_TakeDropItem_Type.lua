@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_TakeDropItem_Type:UEventDataCollectionValues
+---@field GetDropping fun(ReturnValue:FString)
+---@field GetTaking fun(ReturnValue:FString)

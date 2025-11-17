@@ -1,0 +1,10 @@
+---@class FPlayerMoveAnalysisRepMovement
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field bSimulatedPhysicSleep int32
+---@field bRepPhysics int32
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

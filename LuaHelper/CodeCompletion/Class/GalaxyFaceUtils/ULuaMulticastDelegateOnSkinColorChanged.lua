@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkinColorChanged
+---@field Add:fun(Callback:fun(SkinColor:FLinearColor,SkinRoughness:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkinColor:FLinearColor,SkinRoughness:float),DelegateWrapper:UObject)

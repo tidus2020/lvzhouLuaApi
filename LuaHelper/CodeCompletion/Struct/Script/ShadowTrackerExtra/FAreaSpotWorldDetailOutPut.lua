@@ -1,0 +1,17 @@
+---@class FAreaSpotWorldDetailOutPut
+---@field ID int32
+---@field FullName FName
+---@field SpotLocation FVector
+---@field MySpotType FString
+---@field BisHaveParent bool
+---@field ParentGroupType FString
+---@field Tag_0 FName
+---@field Tag_1 FName
+---@field Tag_2 FName
+---@field Tag_3 FName
+---@field Tag_4 FName
+---@field Tag_5 FName
+---@field Tag_6 FName
+---@field Tag_7 FName
+---@field Tag_8 FName
+---@field Tag_9 FName

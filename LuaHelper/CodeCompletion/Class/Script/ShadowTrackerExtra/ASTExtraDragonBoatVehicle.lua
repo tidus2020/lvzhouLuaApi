@@ -1,0 +1,37 @@
+---@class ASTExtraDragonBoatVehicle:ASTExtraAmphibiousVehicle
+---@field GetMatchState:fun():DragonBoatMatchState
+---@field SetMatchState:fun(NewState:DragonBoatMatchState)
+---@field SetHaveAwardEffect:fun(awardEffect:UParticleSystemComponent,winEffect:UParticleSystemComponent)
+---@field ResetPathNodeList:fun()
+---@field AddPathNode:fun(NodeIndex:int32)
+---@field OnRep_PathNodeIndexList:fun()
+---@field SetMatchGroup:fun(NewGroup:int32)
+---@field SetWinAward:fun(NewState:bool)
+---@field OnRep_IsWinAward:fun()
+---@field SetMatchInfoLifeTime:fun(LeftTime:float)
+---@field OnRep_MatchInfoLeftTime:fun()
+---@field OnRep_MatchState:fun()
+---@field IsInDragonBoatDrumSeat:fun(Character:ASTExtraBaseCharacter):bool
+---@field GetCurBoostGasNum:fun():float
+---@field OnRep_CurBoostGasNum:fun()
+---@field IsDragonBoost:fun():bool
+---@field SetDragonBoost:fun(NewState:bool)
+---@field OnRep_DragonBoost:fun()
+---@field bIsDragonBoost bool
+---@field CurBoostGasNum float
+---@field DragonBoatBoostFactor float
+---@field MaxDragonBoatBoostTime float
+---@field DragonBoatDrumViewRot FRotator
+---@field CameraRelativeBoatRot FRotator
+---@field CameraRelativeBoatLoc FVector
+---@field MatchInfoLeftTime int32
+---@field IsWinAward bool
+---@field pathNodeIndexList ULuaArrayHelper
+---@field MatchState DragonBoatMatchState
+---@field matchGroup int32
+---@field GiveWinnerAward bool
+---@field haveAwardEffect UParticleSystemComponent
+---@field winEffect UParticleSystemComponent
+---@field Sfx_Win UAkAudioEvent
+---@field Sfx_PassMark UAkAudioEvent
+---@field Sfx_DragonBoat_Boost UAkAudioEvent

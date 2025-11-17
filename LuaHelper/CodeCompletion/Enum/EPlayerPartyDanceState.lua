@@ -1,0 +1,5 @@
+---@class EPlayerPartyDanceState
+---@field EPPDS_NONE int32
+---@field EPPDS_SINGLE int32
+---@field EPPDS_DUO int32
+---@field EPPDS_QUAD int32

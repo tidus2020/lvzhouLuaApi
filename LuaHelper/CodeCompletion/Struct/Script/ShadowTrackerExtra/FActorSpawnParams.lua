@@ -1,0 +1,5 @@
+---@class FActorSpawnParams
+---@field Name FName
+---@field Owner AActor
+---@field SpawnCollisionHandlingOverride ESpawnActorCollisionHandlingMethod
+---@field bDeferConstructComponents uint8

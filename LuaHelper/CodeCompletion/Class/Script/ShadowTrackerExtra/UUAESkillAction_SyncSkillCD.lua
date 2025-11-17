@@ -1,0 +1,3 @@
+---@class UUAESkillAction_SyncSkillCD:UUAESkillAction
+---@field TargetPicker UUAESkillPicker
+---@field SkillClassName FString

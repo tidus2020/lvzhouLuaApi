@@ -1,0 +1,3 @@
+---@class UWeaponSlot_SubWeapon:UWeaponSlotBase
+---@field IsSwitchMeleeWeaponToShootWeapon:fun(InWeaponMgr:UWeaponManagerComponent,InMainLogicSlot1Name:FName,bOutNeedPutDownOldWeapon:bool,bOutAutoUse:bool,bOutSocket:FName):bool,bool,bool,FName
+---@field ShouldEquipMainWeaponSlotFirstly bool

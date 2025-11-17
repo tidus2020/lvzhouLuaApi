@@ -1,0 +1,14 @@
+---@class FUGCMobileProgramBaseInfo
+---@field AuthorUID uint64
+---@field AuthorName FString
+---@field ProgramId uint64
+---@field ProgramName FString
+---@field ProgramDesc FString
+---@field ProgramTypes ULuaArrayHelper
+---@field ProgramTags ULuaArrayHelper
+---@field ProgramCoverURL FString
+---@field bEverReleased bool
+---@field TemplateID uint64
+---@field ProgramMiniMapURL FString
+---@field ProgramStepSize int32
+---@field ProgramArchiveID int32

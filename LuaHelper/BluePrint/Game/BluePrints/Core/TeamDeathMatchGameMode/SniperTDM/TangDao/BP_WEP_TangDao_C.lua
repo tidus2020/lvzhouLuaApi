@@ -1,0 +1,35 @@
+---@class BP_WEP_TangDao_C:ASTExtraWeapon
+---@field ResetSprintData:fun()
+---@field GetLeftIdleTime:fun():float
+---@field UpdateTriggerIdleTime:fun(bClear:bool,bUseLastTriggerIdleTime:bool)
+---@field SetLastSprintTimes:fun(NewSprintTimes:int32)
+---@field ResetFOV:fun()
+---@field UpdateFOV:fun(DeltaTime:float)
+---@field ApplyFOV:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field TriggerWeaponEvent:fun(Event:EWeaponTriggerEvent,EventData:FString)
+---@field BPAttachMeshToSocket:fun(AttachMesh:UMeshComponent)
+---@field BP_WEP_TangDao_AnimList BP_WEP_TangDao_AnimList_C
+---@field WeaponTriggerEventHandleSkill UWeaponTriggerEventHandleSkill
+---@field CrossHair UCrossHairComponent
+---@field WeaponEffect UWeaponEffectComponent
+---@field WeaponSpecificHandler UWeaponSpecificHandler
+---@field WeaponStateDefault UWeaponStateDefault
+---@field WeaponStateManager UWeaponStateManager
+---@field WeaponEntity UWeaponEntity
+---@field bPreviousFPP bool
+---@field SkillClassNameArray ULuaArrayHelper
+---@field EnergyRecoverSpeed float
+---@field CachedPlayerCameraManager ASTPlayerCameraManager
+---@field AdditiveFOV float
+---@field FOVBlendWeightCurve UCurveFloat
+---@field FOVBlendDeltaTime float
+---@field DecreasePerFrame float
+---@field SprintTimesLeft int32
+---@field SprintInterval float
+---@field MaxSprintInterval float
+---@field TriggerIdleTime float
+---@field MaxIdleTime float
+---@field IdleTimeLeft float
+---@field LastTriggerIdleTime float

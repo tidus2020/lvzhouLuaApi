@@ -1,0 +1,2 @@
+---@class UImageCaptureSettings:UFrameGrabberProtocolSettings
+---@field CompressionQuality int32

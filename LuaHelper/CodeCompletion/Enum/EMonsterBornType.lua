@@ -1,0 +1,9 @@
+---@class EMonsterBornType
+---@field EMonsterBornType_Burrow int32
+---@field EMonsterBornType_ClimbWall int32
+---@field EMonsterBornType_Fall int32
+---@field EMonsterBornType_ProneToStand int32
+---@field EMonsterBornType_Garbage int32
+---@field EMonsterBornType_BreakWall int32
+---@field EMonsterBornType_LyingOnTheGround int32
+---@field EMonsterBornType_Max int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAirlineTerminalBeginPlayDelegate
+---@field Add:fun(Callback:fun(Owner:ASTExtraPlayerState,Terminal:UActorComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Owner:ASTExtraPlayerState,Terminal:UActorComponent),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FSingleEnemyUIInfo
+---@field PlayerUIDStr FString
+---@field PlayerDistanceUI UPlayerHeadWidget
+---@field PlayerFrameUI UMaterialBillboardComponent

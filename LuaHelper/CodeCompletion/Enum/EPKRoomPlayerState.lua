@@ -1,0 +1,5 @@
+---@class EPKRoomPlayerState
+---@field Waiting int32
+---@field Pking int32
+---@field Quit int32
+---@field Finish int32

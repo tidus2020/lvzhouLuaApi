@@ -1,0 +1,1 @@
+---@class UUAETrigger_FlowGraphNode:UEdGraphNode

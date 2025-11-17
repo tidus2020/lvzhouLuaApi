@@ -1,0 +1,3 @@
+---@class UMovieSceneUserImportFBXSettings:UObject
+---@field bForceFrontXAxis bool
+---@field bCreateCameras bool

@@ -1,0 +1,14 @@
+---@class FBicycleJumpSettings
+---@field BufferInterpSpeed float
+---@field MeshUpVectorFraction float
+---@field ForceMap FVector2D
+---@field SpeedToForceMapIn FVector2D
+---@field SpeedToForceMapOut FVector2D
+---@field BoostToForceMapIn FVector2D
+---@field BoostToForceMapOut FVector2D
+---@field LeanForceMapIn FVector2D
+---@field LeanForceMapOut FVector2D
+---@field MinContactAlphaForJump float
+---@field CharacterJumpMontage UAnimMontage
+---@field JumpTimeOut float
+---@field JumpBalanceAngularVelocityMapOut FVector2D

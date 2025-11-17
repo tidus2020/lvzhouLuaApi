@@ -1,0 +1,8 @@
+---@class FCampBattleResultData
+---@field CampRank uint8
+---@field CampType uint8
+---@field SurviveCampNum uint8
+---@field AllCaptainLogout uint8
+---@field CampID uint8
+---@field UIDList ULuaArrayHelper
+---@field Reason FString

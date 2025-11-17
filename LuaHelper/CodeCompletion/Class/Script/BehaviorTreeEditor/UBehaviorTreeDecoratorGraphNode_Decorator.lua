@@ -1,0 +1,3 @@
+---@class UBehaviorTreeDecoratorGraphNode_Decorator:UBehaviorTreeDecoratorGraphNode
+---@field NodeInstance UObject
+---@field ClassData FGraphNodeClassData

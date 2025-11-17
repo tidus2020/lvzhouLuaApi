@@ -1,0 +1,9 @@
+---@class UBTTask_ChangeFightingState:UBTTaskNode
+---@field bChangeFightingStateBlackboard bool
+---@field FightingStateBlackboardKey FBlackboardKeySelector
+---@field bEnterOrLeaveFightingState bool
+---@field bGetChangeStateTimeFromOwnerBPFunction bool
+---@field GetIdleToBattleTimeBPFunctionName FName
+---@field GetBattleToIdleTimeBPFunctionName FName
+---@field ChangeStateTime float
+---@field bInvincibleInProgress bool

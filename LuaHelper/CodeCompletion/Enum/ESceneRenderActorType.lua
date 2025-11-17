@@ -1,0 +1,4 @@
+---@class ESceneRenderActorType
+---@field Commom int32
+---@field TopCharmPawn int32
+---@field LuckyAudience int32

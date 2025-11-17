@@ -1,0 +1,2 @@
+---@class FDynamicKawaiiAlphaConfigValue
+---@field KawaiiAlphaConfig ULuaMapHelper

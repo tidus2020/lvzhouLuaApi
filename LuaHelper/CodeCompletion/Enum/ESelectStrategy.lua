@@ -1,0 +1,3 @@
+---@class ESelectStrategy
+---@field ESelectStrategy_Forward int32
+---@field ESelectStrategy_Reverse int32

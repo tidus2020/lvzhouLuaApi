@@ -1,0 +1,4 @@
+---@class UBTDecorator_DynamicState:UBTDecorator
+---@field BBKeyTargetActor FBlackboardKeySelector
+---@field TargetDynamicState FGameplayTag
+---@field OP EUGCMobDynamicStateOp

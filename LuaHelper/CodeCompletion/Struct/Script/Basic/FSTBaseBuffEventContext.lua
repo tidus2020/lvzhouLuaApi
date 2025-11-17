@@ -1,0 +1,3 @@
+---@class FSTBaseBuffEventContext
+---@field BuffEventClass UClass
+---@field UAEBlackboardContainer FUAEBlackboardContainer

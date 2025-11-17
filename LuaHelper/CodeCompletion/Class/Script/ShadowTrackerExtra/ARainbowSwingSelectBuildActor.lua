@@ -1,0 +1,4 @@
+---@class ARainbowSwingSelectBuildActor:ASelectBuildActor
+---@field SetSelectActorPlacementParticaleValue:fun(Value:int32)
+---@field ParticleValueName FName
+---@field ParticleValueMap ULuaMapHelper

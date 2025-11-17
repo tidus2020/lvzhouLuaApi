@@ -1,0 +1,3 @@
+---@class FAngularLimitsPair
+---@field Dynamic_AngularLimitsMin FVector
+---@field Dynamic_AngularLimitsMax FVector

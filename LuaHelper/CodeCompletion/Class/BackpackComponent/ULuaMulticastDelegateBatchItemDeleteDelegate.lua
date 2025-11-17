@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBatchItemDeleteDelegate
+---@field Add:fun(Callback:fun(DefineIDList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineIDList:ULuaArrayHelper),DelegateWrapper:UObject)

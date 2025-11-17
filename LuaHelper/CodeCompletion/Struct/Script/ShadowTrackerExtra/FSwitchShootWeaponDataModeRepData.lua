@@ -1,0 +1,8 @@
+---@class FSwitchShootWeaponDataModeRepData
+---@field ShootModeType EMultiFunctionalShootModeType
+---@field ShootID int32
+---@field ClipID int32
+---@field ClipAmmoID int32
+---@field ClipAmmoCount int32
+---@field MaxClipAmmoCount int32
+---@field ShootType int32

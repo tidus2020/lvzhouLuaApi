@@ -1,0 +1,5 @@
+---@class FSlopeDistributionLimit
+---@field bUseSlopeLimit bool
+---@field SlopeLimitOffset float
+---@field SlopeLimitContrast float
+---@field bSlopeLimitInvert bool

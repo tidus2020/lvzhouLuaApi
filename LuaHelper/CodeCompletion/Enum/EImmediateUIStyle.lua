@@ -1,0 +1,3 @@
+---@class EImmediateUIStyle
+---@field IMUI_Style_None int32
+---@field IMUI_Style_ButtonWithText int32

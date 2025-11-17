@@ -1,0 +1,7 @@
+---@class UPESkillTask_Consume:UPESkillTaskBase
+---@field bConsumeCD bool
+---@field OverwriteCDConsume float
+---@field bTickConsumeEnergy bool
+---@field CDType EPESkillCDType
+---@field bConsumeCost bool
+---@field OverwriteCostConsume FPESkillConsume

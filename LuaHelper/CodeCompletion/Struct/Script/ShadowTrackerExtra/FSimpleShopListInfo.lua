@@ -1,0 +1,9 @@
+---@class FSimpleShopListInfo
+---@field ItemID int32
+---@field CoinTypeID int32
+---@field SalePrice uint8
+---@field StartTime FString
+---@field EndTime FString
+---@field Category uint8
+---@field Weight uint8
+---@field IsAddBackpack uint8

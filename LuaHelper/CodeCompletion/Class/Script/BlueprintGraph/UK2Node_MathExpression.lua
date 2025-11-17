@@ -1,0 +1,3 @@
+---@class UK2Node_MathExpression:UK2Node_Composite
+---@field Expression FString
+---@field bMadeAfterRotChange bool

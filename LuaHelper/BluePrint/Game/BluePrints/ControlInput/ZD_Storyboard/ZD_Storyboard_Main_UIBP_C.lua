@@ -1,0 +1,7 @@
+---@class ZD_Storyboard_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field DX_wenan UWidgetAnimation
+---@field DX_fenping UWidgetAnimation
+---@field Image_Lens01 UImage
+---@field Image_Lens02 UImage
+---@field PlayWenanTime float

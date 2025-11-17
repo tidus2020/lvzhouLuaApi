@@ -1,0 +1,3 @@
+---@class EUGCMobileNonUniformMotionExerciseType
+---@field Linear int32
+---@field Rotation int32

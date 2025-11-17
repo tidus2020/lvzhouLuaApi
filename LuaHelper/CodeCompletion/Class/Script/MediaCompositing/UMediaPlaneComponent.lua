@@ -1,0 +1,6 @@
+---@class UMediaPlaneComponent:UPrimitiveComponent
+---@field OnRenderTextureChanged:fun()
+---@field GetPlane:fun():FMediaPlaneParameters
+---@field SetMediaPlane:fun(Plane:FMediaPlaneParameters)
+---@field Plane FMediaPlaneParameters
+---@field EditorFrustum UMediaPlaneFrustumComponent

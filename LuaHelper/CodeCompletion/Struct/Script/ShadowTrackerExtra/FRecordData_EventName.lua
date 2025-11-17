@@ -1,0 +1,3 @@
+---@class FRecordData_EventName
+---@field CurrentFrameIndex int32
+---@field EventName FString

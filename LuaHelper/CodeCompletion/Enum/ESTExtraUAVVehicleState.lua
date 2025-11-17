@@ -1,0 +1,11 @@
+---@class ESTExtraUAVVehicleState
+---@field UAVS_Init int32
+---@field UAVS_Using int32
+---@field UAVS_StandBy int32
+---@field UAVS_PowerOff int32
+---@field UAVS_Recalling int32
+---@field UAVS_Disappearing int32
+---@field UAVS_Destroy int32
+---@field UAVS_SelfDestruct int32
+---@field UAVS_InWater int32
+---@field UAVS_Max int32

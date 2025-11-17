@@ -1,0 +1,2 @@
+---@class UBackpackKillInfoHandle:UBackpackWeaponAbilityHandle
+---@field IsFocusOnTargetObject:fun(InFocusTarget:UObject):bool

@@ -1,0 +1,1 @@
+---@class FCustomMove_SpeedUp

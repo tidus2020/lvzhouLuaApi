@@ -1,0 +1,6 @@
+---@class FBPLuaExportPath
+---@field ItemID FString
+---@field ItemName FString
+---@field BPPath FString
+---@field LuaPath FString
+---@field UIListName FString

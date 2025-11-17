@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_PlatformWindowsScene:UAssetRedirectorCondition_Platform

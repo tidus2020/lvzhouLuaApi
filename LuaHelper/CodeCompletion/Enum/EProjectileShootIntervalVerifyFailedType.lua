@@ -1,0 +1,5 @@
+---@class EProjectileShootIntervalVerifyFailedType
+---@field EProjectileShootIntervalVerifyFailedType_None int32
+---@field EProjectileShootIntervalVerifyFailedType_ClientShootSysTimeCheckError int32
+---@field EProjectileShootIntervalVerifyFailedType_ClientShootSimTimeCheckError int32
+---@field EProjectileShootIntervalVerifyFailedType_ClientShootSimTimeIntervalCheckError int32

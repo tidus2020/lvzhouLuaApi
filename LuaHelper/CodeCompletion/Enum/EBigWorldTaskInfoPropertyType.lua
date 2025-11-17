@@ -1,0 +1,14 @@
+---@class EBigWorldTaskInfoPropertyType
+---@field EBWTProp_TaskPropLen int32
+---@field EBWTProp_NodeLen int32
+---@field EBWTProp_NodePropLen int32
+---@field EBWTProp_TaskID int32
+---@field EBWTProp_bCreated int32
+---@field EBWTProp_bTrace int32
+---@field EBWTProp_TaskState int32
+---@field EBWTProp_TaskVesion int32
+---@field EBWTNProp_CurrentProgress int32
+---@field EBWTNProp_NodeID int32
+---@field EBWTNProp_NodeState int32
+---@field EBWTNProp_ProgressState int32
+---@field EBWTNProp_TargetProgress int32

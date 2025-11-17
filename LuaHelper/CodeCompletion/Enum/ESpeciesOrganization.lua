@@ -1,0 +1,4 @@
+---@class ESpeciesOrganization
+---@field Org_Group int32
+---@field Org_Squad int32
+---@field Org_Unit int32

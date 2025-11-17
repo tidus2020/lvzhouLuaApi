@@ -1,0 +1,3 @@
+---@class FFloatRange
+---@field LowerBound FFloatRangeBound
+---@field UpperBound FFloatRangeBound

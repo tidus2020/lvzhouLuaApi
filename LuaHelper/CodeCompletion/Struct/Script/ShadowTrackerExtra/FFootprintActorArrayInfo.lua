@@ -1,0 +1,2 @@
+---@class FFootprintActorArrayInfo
+---@field CachedTransform ULuaArrayHelper

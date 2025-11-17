@@ -1,0 +1,8 @@
+---@class AHomeBoxCullerActor:AActor
+---@field CullingStrategy ECullingStrategy
+---@field CullingTags ULuaSetHelper
+---@field bCulling bool
+---@field bReserveTag bool
+---@field bInner bool
+---@field DefaultCullerBox UHomeCullerBoxComponent
+---@field CullerBoxComponents ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRealTimeOrderChanged
+---@field Add:fun(Callback:fun(RealTimeOrder:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RealTimeOrder:int32),DelegateWrapper:UObject)

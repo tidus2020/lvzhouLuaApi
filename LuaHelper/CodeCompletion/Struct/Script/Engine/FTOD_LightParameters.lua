@@ -1,0 +1,5 @@
+---@class FTOD_LightParameters
+---@field Falloff float
+---@field Coloring float
+---@field SkyColoring float
+---@field CloudColoring float

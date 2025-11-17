@@ -1,0 +1,12 @@
+---@class FUTBuffSyncData
+---@field BuffName FName
+---@field BuffID int32
+---@field BuffInstanceID int32
+---@field BuffCauser AController
+---@field LayerCount int32
+---@field BuffApplierActor AActor
+---@field CauserActor AActor
+---@field RemainingTime float
+---@field ExpireTime float
+---@field AttachCounter uint8
+---@field BlackBoardSyncData FBlackBoardSyncDataArrayWrapper

@@ -1,0 +1,4 @@
+---@class FViewportActionKeyInput
+---@field ActionType FName
+---@field Event EInputEvent
+---@field bIsInputCaptured bool

@@ -1,0 +1,4 @@
+---@class FTransformTangYongLaunchCD
+---@field bIsInCD bool
+---@field TotalTime float
+---@field FinishedTime float

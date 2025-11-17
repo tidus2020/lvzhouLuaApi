@@ -1,0 +1,3 @@
+---@class ESkeletalMeshLODType
+---@field Reduction int32
+---@field Proxy int32

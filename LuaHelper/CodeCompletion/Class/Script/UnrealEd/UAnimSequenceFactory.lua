@@ -1,0 +1,3 @@
+---@class UAnimSequenceFactory:UFactory
+---@field TargetSkeleton USkeleton
+---@field PreviewSkeletalMesh USkeletalMesh

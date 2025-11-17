@@ -1,0 +1,4 @@
+---@class FDamageStrategy_ClientCalcPeriodicCommon_ValidateData
+---@field bEnableObstacleTracing bool
+---@field DamageValidDistanceOffset float
+---@field DamageValidTime float

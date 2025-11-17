@@ -1,0 +1,13 @@
+---@class UConstructionModuleRuleBase:UObject
+---@field PrintConstructDatas:fun(ExtendMsg:FString,InOutConstructDatas:ULuaArrayHelper)
+---@field ReportErrorMessage:fun(ErrorMsg:FString,InConstructData:FConstructData)
+---@field GetActorInstance:fun(InActor:AActor):int32
+---@field ComponentHasTags:fun(InComponent:UActorComponent,InActorTags:ULuaArrayHelper):bool
+---@field IsComplementaryObject:fun(InActor:AActor,InOutConstructData:FConstructData):bool
+---@field ObjectHasTags:fun(InActor:AActor,InActorTags:ULuaArrayHelper):bool
+---@field IsIgnoreComponentForPositioning:fun(InComponent:UActorComponent,InOutConstructData:FConstructData):bool,FConstructData
+---@field IsIgnoreComponent:fun(InComponent:UActorComponent,InOutConstructData:FConstructData):bool,FConstructData
+---@field ObjectIsOneOfTheTemplate:fun(obj:UObject,_ActorFilterTemplates:ULuaArrayHelper):bool
+---@field CheckShouldSkipByVisibility:fun(_comp:UPrimitiveComponent):bool
+---@field RuleName FName
+---@field Priority int32

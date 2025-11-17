@@ -1,0 +1,5 @@
+---@class EIDCardDestroyReasonType
+---@field EDRT_Revived int32
+---@field EDRT_Timeout int32
+---@field EDRT_PlayerExit int32
+---@field EDRT_TeamTerminated int32

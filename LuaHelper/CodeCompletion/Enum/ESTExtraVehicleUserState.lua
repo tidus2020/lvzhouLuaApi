@@ -1,0 +1,4 @@
+---@class ESTExtraVehicleUserState
+---@field EVUS_OutOfVehicle int32
+---@field EVUS_AsDriver int32
+---@field EVUS_ASPassenger int32

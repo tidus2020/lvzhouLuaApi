@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_Dancing:UEventDataCollectionKeys
+---@field GetDancerOpenId fun(ReturnValue:FString)
+---@field GetDanceId fun(ReturnValue:FString)

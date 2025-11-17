@@ -1,0 +1,9 @@
+---@class FCompletePlaybackRecord_TabRes
+---@field ModeID int32
+---@field IsRecord int32
+---@field IsRatingCondition int32
+---@field MobileRatingID int32
+---@field SimulatorRatingID int32
+---@field DeviceRatingID int32
+---@field BlackRoomRatingID int32
+---@field UseMoveInputStateUseSixteenDir int32

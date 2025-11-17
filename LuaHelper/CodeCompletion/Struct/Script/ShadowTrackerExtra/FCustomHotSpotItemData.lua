@@ -1,0 +1,2 @@
+---@class FCustomHotSpotItemData
+---@field PositionToInteractionMap ULuaMapHelper

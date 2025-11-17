@@ -1,0 +1,2 @@
+---@class UNavLinkComponent:UPrimitiveComponent
+---@field Links ULuaArrayHelper

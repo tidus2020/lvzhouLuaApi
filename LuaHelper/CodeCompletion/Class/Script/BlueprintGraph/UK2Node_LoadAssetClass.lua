@@ -1,0 +1,1 @@
+---@class UK2Node_LoadAssetClass:UK2Node_LoadAsset

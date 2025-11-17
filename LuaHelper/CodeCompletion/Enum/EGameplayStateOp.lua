@@ -1,0 +1,5 @@
+---@class EGameplayStateOp
+---@field EGameplayStateOp_None int32
+---@field EGameplayStateOp_Enter int32
+---@field EGameplayStateOp_Leave int32
+---@field EGameplayStateOp_Interrupt int32

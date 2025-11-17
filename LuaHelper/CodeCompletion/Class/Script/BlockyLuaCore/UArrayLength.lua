@@ -1,0 +1,2 @@
+---@class UArrayLength:UBlockBase
+---@field BrushBGSelected UBrushData

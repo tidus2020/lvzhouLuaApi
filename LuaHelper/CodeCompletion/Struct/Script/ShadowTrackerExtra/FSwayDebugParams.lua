@@ -1,0 +1,9 @@
+---@class FSwayDebugParams
+---@field bDisableUpdateSpringOffset bool
+---@field bDisablePoseBlend bool
+---@field bDisableWeaponCenter bool
+---@field bDisableUpdateMoveLean bool
+---@field bShowInputLog bool
+---@field bShowSpringLog bool
+---@field bShowPoseBlendLog bool
+---@field bShowMoveLeanLog bool

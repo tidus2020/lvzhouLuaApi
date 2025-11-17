@@ -1,0 +1,6 @@
+---@class FAircraftCharacterLoadReq
+---@field bValidTask bool
+---@field ReqID int32
+---@field AircraftInfo FAircraftCharacterInfo
+---@field LoadingHandleRefList ULuaArrayHelper
+---@field LoadingResList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FPawnStateAddModifySpeedInstanceStruct
+---@field NowStateTime float
+---@field NowInterruptTime float
+---@field ModifyValue float

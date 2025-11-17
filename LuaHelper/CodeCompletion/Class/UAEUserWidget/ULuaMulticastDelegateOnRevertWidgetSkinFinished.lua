@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRevertWidgetSkinFinished
+---@field Add:fun(Callback:fun(SkinPathName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkinPathName:FString),DelegateWrapper:UObject)

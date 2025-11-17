@@ -1,0 +1,5 @@
+---@class FVehicleAccelerateEffectTag
+---@field EffectValueTag int32
+---@field AccelerateType EVehicleAcclerateType
+---@field AccelerateEffecTime float
+---@field bState bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveEscapeSeasonTaskData
+---@field Add:fun(Callback:fun(TaskInfoList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskInfoList:ULuaArrayHelper),DelegateWrapper:UObject)

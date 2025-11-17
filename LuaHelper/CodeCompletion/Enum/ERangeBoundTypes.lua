@@ -1,0 +1,4 @@
+---@class ERangeBoundTypes
+---@field Exclusive int32
+---@field Inclusive int32
+---@field Open int32

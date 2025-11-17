@@ -1,0 +1,7 @@
+---@class FDynaHBoxSlotData
+---@field Padding FMargin
+---@field Size FSlateChildSize
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field Index int32
+---@field Visible bool

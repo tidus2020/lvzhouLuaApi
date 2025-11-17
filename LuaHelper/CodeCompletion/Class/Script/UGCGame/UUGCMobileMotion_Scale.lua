@@ -1,0 +1,6 @@
+---@class UUGCMobileMotion_Scale:UUGCMobileMotionBase
+---@field TickScale FVector
+---@field XThresholdTime float
+---@field YThresholdTime float
+---@field ZThresholdTime float
+---@field TickInterval float

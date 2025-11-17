@@ -1,0 +1,4 @@
+---@class FUGCTeamDeathItem
+---@field ItemID int32
+---@field Count int32
+---@field SubItemList ULuaArrayHelper

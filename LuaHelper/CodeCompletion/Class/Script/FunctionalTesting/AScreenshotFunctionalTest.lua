@@ -1,0 +1,2 @@
+---@class AScreenshotFunctionalTest:AScreenshotFunctionalTestBase
+---@field bCameraCutOnScreenshotPrep bool

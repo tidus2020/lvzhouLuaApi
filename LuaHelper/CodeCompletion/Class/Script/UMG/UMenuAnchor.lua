@@ -1,0 +1,14 @@
+---@class UMenuAnchor:UContentWidget
+---@field HasOpenSubMenus:fun():bool
+---@field GetMenuPosition:fun():FVector2D
+---@field ShouldOpenDueToClick:fun():bool
+---@field IsOpen:fun():bool
+---@field Close:fun()
+---@field Open:fun(bFocusMenu:bool)
+---@field ToggleOpen:fun(bFocusOnOpen:bool)
+---@field MenuClass UClass
+---@field OnGetMenuContentEvent ULuaDelegateOnGetMenuContentEvent
+---@field Placement EMenuPlacement
+---@field ShouldDeferPaintingAfterWindowContent bool
+---@field UseApplicationMenuStack bool
+---@field OnMenuOpenChanged ULuaMulticastDelegateOnMenuOpenChanged

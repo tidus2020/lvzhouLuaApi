@@ -1,0 +1,115 @@
+---@class UHomelandBlueprintPreviewManager:UObject
+---@field BroadCastToMgrRecover:fun()
+---@field BroadCastToMgrSpawnFinished:fun()
+---@field ResetVisibilityCache:fun()
+---@field GetVisibleLoadCapacity:fun():int32
+---@field GetVisibleLuxury:fun():int32
+---@field SetHiddenIDList:fun(Type:int32,IDList:ULuaArrayHelper)
+---@field GetRelatedParentBuildingIDRecursively:fun(InBuildingID:int32,RelatedIDs:ULuaArrayHelper):ULuaArrayHelper
+---@field GetRelatedChildBuildingIDRecursively:fun(InBuildingID:int32,RelatedIDs:ULuaArrayHelper):ULuaArrayHelper
+---@field GatherDecorationParentInfo:fun()
+---@field MakeAdsorptionInsideBorder:fun(AdsorptionPoint:FVector,StructureBorder:FBlueprintBorderInfo):FVector
+---@field CreateWallPaper:fun(StructureComp:UHLComponent,pSpawnedActor:AActor,HomeItemTable:UUAEDataTable,ActorIndex:int32)
+---@field CheckHeight:fun(BuildingID:int32,BuildingZ:int32,BuildingHeight:float)
+---@field SetHomeID:fun(InHomeID:int64)
+---@field CalculateArea:fun()
+---@field GetHomelandBlueprintData:fun():UHomelandData
+---@field GetHomelandData:fun(InHomeType:EHomeInstanceType):UHomelandData
+---@field CalculateBasePoint:fun()
+---@field UpdateBoundingBoxSize:fun(SpawnedActor:AActor):FBoxSphereBounds
+---@field UseWallPaper:fun():bool
+---@field UseDecoration:fun():bool
+---@field SetExcludeBuildingId:fun(InExcludeBuildingId:ULuaArrayHelper)
+---@field SetDoesContainWallpaperInPositioningMode:fun(InValue:bool)
+---@field SetDoesContainDecoraionsInPositioningMode:fun(InValue:bool)
+---@field ConfigScreenSizeFactor:fun(MethodID:int32,Value:float)
+---@field ConfigPositioningParentActor:fun()
+---@field PrepareToSpawnPositioningModel:fun(BlueprintCode:FString)
+---@field GetBoundingBoxHeight:fun():float
+---@field GetModelScale:fun(ModdelBBox:FBoxSphereBounds):FVector
+---@field GetPreviewCameraActor:fun():AActor
+---@field GetModelBoundingBoxOrigin:fun():FVector
+---@field SaveHomeCamera:fun()
+---@field UpdateModelRotation:fun(ControlRotation:FRotator)
+---@field ExtractBlueprintGenerationData:fun()
+---@field PreviewByCode:fun(Code:FString)
+---@field RecoverFromBlueprintPreview:fun()
+---@field OnRecoverFromBlueprintPreviewDelegate__DelegateSignature:fun()
+---@field OnSpawnedPercentDelegate__DelegateSignature:fun(SpawnedPercent:float)
+---@field OnSpawnFinishedDelegate__DelegateSignature:fun()
+---@field PrepareToSpawnModel:fun()
+---@field SpawnDecorationAndStructure:fun()
+---@field GetPreviewCamera:fun()
+---@field ConfigParentActor:fun()
+---@field SwitchToCamera:fun(Target:AActor,bSwitchForPreview:bool)
+---@field SwitchToPreviewLevel:fun(LevelName:FString)
+---@field RegisterPreviewDeletegates:fun()
+---@field OnSpawnFinished ULuaMulticastDelegateOnSpawnFinished
+---@field OnSpawnedPercent ULuaMulticastDelegateOnSpawnedPercent
+---@field OnRecoverFromBlueprintPreview ULuaMulticastDelegateOnRecoverFromBlueprintPreview
+---@field bCameraSwitched bool
+---@field ParentActor AActor
+---@field ModelSpawnRotator FRotator
+---@field ModelSpawnOffset FVector
+---@field ModelSpawnScale FVector
+---@field ModelRefScale FVector
+---@field HighModelScale float
+---@field CorrectPlayerRotation bool
+---@field HightWidthRateToShrink float
+---@field bPreviewMode bool
+---@field ModelHeight float
+---@field StructureNum int32
+---@field DecorationNum int32
+---@field WallpaperNum int32
+---@field StructureIDList ULuaArrayHelper
+---@field DecorationIDList ULuaArrayHelper
+---@field WallpaperIDList ULuaArrayHelper
+---@field ModelLengthX float
+---@field ModelLengthY float
+---@field TotalLuxury int32
+---@field TotalLoadCapacity int32
+---@field CharacterStandLocation FVector
+---@field bDebugParentActor bool
+---@field ParentActorClass UClass
+---@field PreveiwCameraTag FString
+---@field PreviewLevelName FString
+---@field OriginalLevelName FString
+---@field ActorsNumSpawnedPerFrame int32
+---@field OriginSizeCullFactor float
+---@field SpawnedPercent float
+---@field ConstructionComp UConstructionComponent
+---@field PreviewActors ULuaArrayHelper
+---@field bSpawnFinished bool
+---@field bIsPositioningMode bool
+---@field AdsorptionOffset float
+---@field StructureStep float
+---@field DecorationStep float
+---@field bOutOfHeight bool
+---@field HomeID int64
+---@field PreviewStrucureComp ULuaArrayHelper
+---@field PreviewDecorations ULuaArrayHelper
+---@field DoesContainDecorationInPositioningMode bool
+---@field DoesContainWallpaperInPositioningMode bool
+---@field CachedExcluedBuildingId ULuaArrayHelper
+---@field HomeCameraActor AActor
+---@field PreviewCameraActor AActor
+---@field ParentActorOriginalRotation FRotator
+---@field PreviewCameraPosition FVector
+---@field GridSize float
+---@field BlueprintPositioningTag FName
+---@field NextStructureIndex int32
+---@field NextDecorationIndex int32
+---@field ModelBoundingBox FBoxSphereBounds
+---@field CalculatedBasePoint FVector
+---@field BaseSize int16
+---@field StructureLowLeft FVector
+---@field StructureTopRight FVector
+---@field DecorationLowLeft FVector
+---@field DecorationTopRight FVector
+---@field DecoraionBorder FBlueprintBorderInfo
+---@field StructureBorder FBlueprintBorderInfo
+---@field DecorationParentMap ULuaMapHelper
+---@field DecorationChildMap ULuaMapHelper
+---@field CacheDirectionalLightComponents ULuaArrayHelper
+---@field ShadowOnlyMesh UShadowOnlyMeshComponent
+---@field StructureActors ULuaArrayHelper

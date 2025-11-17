@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePayCallBackDelegate_Other
+---@field Add:fun(Callback:fun(info:FAPPayResponseInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(info:FAPPayResponseInfo),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class EBoneShiftTolerencePolicy
+---@field E_MaxShiftDistance int32
+---@field E_MaxShiftScale int32

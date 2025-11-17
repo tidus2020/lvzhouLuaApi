@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_MiniMapShowInfo:UEventDataCollectionKeys
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetSourceUId fun(ReturnValue:FString)
+---@field GetSourceOpenId fun(ReturnValue:FString)
+---@field GetPosition fun(ReturnValue:FString)
+---@field GetVoiceCheck fun(ReturnValue:FString)

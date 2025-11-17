@@ -1,0 +1,29 @@
+---@class ACampActor_Captain:ACampActor
+---@field OnCaptainModeLogout:fun(PC:ASTExtraPlayerController)
+---@field OnCaptainModeLogin:fun(PC:ASTExtraPlayerController):bool
+---@field LuaCaptainLogin:fun(PC:ASTExtraPlayerController)
+---@field OnRep_CampActorInfo:fun()
+---@field OnPostUpdatePlayerDeadInfo:fun(CampId:uint8,KilledPlayerKey:int64)
+---@field ExposeOtherCapatains:fun(needExpose:bool)
+---@field GetRevivalTimesWithPlayerKey:fun(PlayerKey:int64):uint8
+---@field OnRep_AllCampCaptainPlayerUIDList:fun()
+---@field OnRep_SameCampCaptainPlayerDataList:fun()
+---@field OnRep_ExposeOtherCaptains:fun()
+---@field OnRep_OtherCampCaptainLocList:fun()
+---@field OnSameCampMemDead:fun(Character:ASTExtraBaseCharacter)
+---@field OnSameCampMemLanded:fun(PC:ASTExtraPlayerController)
+---@field CheckSelfCaptainsAllDead:fun():bool
+---@field KillCampMem:fun(PC:ASTExtraPlayerController)
+---@field KillAllSameCampMems:fun()
+---@field AllCaptainLogout bool
+---@field KillMemLock bool
+---@field OtherCampCaptainLocList ULuaArrayHelper
+---@field SameCampCaptainPlayerDataList ULuaArrayHelper
+---@field SameCampCaptainIndexPCMap ULuaMapHelper
+---@field AllCampCaptainPlayerUIDList ULuaArrayHelper
+---@field SameCampCaptainPlayerKeySet ULuaSetHelper
+---@field OtherCampCaptainPCIndexList ULuaArrayHelper
+---@field UpdateMinimapOtherCaptainNumPerFrame int32
+---@field UpdateCaptainBreathDelta int32
+---@field bIsExposeOtherCaptains bool
+---@field UpdateMinimapOtherCaptainIdx int32

@@ -1,0 +1,12 @@
+---@class USingleFaceWallCheckConfig:UObject
+---@field ReportFilePath FString
+---@field SingleWallCheckHorizonalLineTraceCnt int32
+---@field SingleWallCheckDist float
+---@field LinePitch float
+---@field ConfirmSingleFaceWallLineCnt int32
+---@field GameMode int32
+---@field MapID int32
+---@field bIgnoreUGC bool
+---@field bAutoCreateActor bool
+---@field ReportStr FString
+---@field MarkedInfos ULuaArrayHelper

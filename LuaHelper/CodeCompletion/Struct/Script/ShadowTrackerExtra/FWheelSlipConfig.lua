@@ -1,0 +1,4 @@
+---@class FWheelSlipConfig
+---@field ShouldSlip bool
+---@field LongStiffScaleInSlipState float
+---@field LatStiffScaleInSlipState float

@@ -1,0 +1,12 @@
+---@class UGISActorManager:UObject
+---@field GetActorByTypeIDAndControllerChecked fun(WorldContextObject:UObject,InTypeID:int32,InController:APlayerController):AActor
+---@field GetActorByTypeID fun(WorldContextObject:UObject,InTypeID:int32):AActor
+---@field GetCanTriggerGISByClass fun(WorldContextObject:UObject,InClass:UClass,ConfigIdx:int32,pController:APlayerController):bool
+---@field LoginNewGISActorComponent fun(InInstanceID:int32,InComponent:UGISActorComponentBase)
+---@field GetActorByClassAndWorld fun(WorldContextObject:UObject,InClass:UClass):ULuaArrayHelper
+---@field GetActorByInstanceAndWorld fun(WorldContextObject:UObject,InInstanceID:int32):AActor
+---@field SetGISFailLogEnabled fun(bEnableFailLog:bool)
+---@field GetActorByInstance fun(WorldContextObject:UObject,InInstanceID:int32):AActor
+---@field GenerateInstanceID fun(WorldContextObject:UObject):int32
+---@field GetInstance fun(WorldContextObject:UObject):UGISActorManager
+---@field OnComponentLoggedIn ULuaMulticastDelegateOnComponentLoggedIn

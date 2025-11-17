@@ -1,0 +1,5 @@
+---@class EBuildingActorConstructingMode
+---@field EBCM_SNAP_TO_GROUND int32
+---@field EBCM_SNAP_TO_VEHICLE int32
+---@field EBCM_SNAP_TO_ACTOR int32
+---@field EBCM_SNAP_EVERYWHERE int32

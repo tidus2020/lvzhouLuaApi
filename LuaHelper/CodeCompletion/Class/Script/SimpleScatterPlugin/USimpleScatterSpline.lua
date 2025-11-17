@@ -1,0 +1,11 @@
+---@class USimpleScatterSpline:USplineComponent
+---@field bExcludeSpline bool
+---@field bClosedSpline bool
+---@field DensityDistanceEffect float
+---@field DensityDistanceMin float
+---@field DensityDistanceMax float
+---@field DensityDistanceCurve float
+---@field ScaleDistanceEffect float
+---@field ScaleDistanceMin float
+---@field ScaleDistanceMax float
+---@field ScaleDistanceCurve float

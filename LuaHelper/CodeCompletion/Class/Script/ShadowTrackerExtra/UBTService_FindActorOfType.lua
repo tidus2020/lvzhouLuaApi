@@ -1,0 +1,7 @@
+---@class UBTService_FindActorOfType:UBTService
+---@field InFindRadius float
+---@field InFindStrategy EAIFindActorOfTypeStrategy
+---@field InFindActorType EAIFindableActorType
+---@field InFindActorTag FName
+---@field InFindActorState ULuaArrayHelper
+---@field OutFoundActor FBlackboardKeySelector

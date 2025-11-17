@@ -1,0 +1,3 @@
+---@class FWeaponFlowSchemaAction_AddEvent
+---@field OwnerState UObject
+---@field AddWeaponActionType EAddWeaponActionType

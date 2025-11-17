@@ -1,0 +1,2 @@
+---@class UThirdPersonPerspective:UPerspectiveInterface
+---@field GetPerspectiveModify:fun():FCameraOffsetData

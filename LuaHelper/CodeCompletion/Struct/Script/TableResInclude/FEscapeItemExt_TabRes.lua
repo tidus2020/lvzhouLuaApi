@@ -1,0 +1,25 @@
+---@class FEscapeItemExt_TabRes
+---@field ItemID int32
+---@field DepotPage int32
+---@field BattleSlot int32
+---@field InBackpack bool
+---@field RecycleCurrencyID int32
+---@field RecyclePrice int32
+---@field Durability int32
+---@field RepairCurrencyID int32
+---@field RepairPrice int32
+---@field Capacity int32
+---@field OccupyCapacity_f float
+---@field Expensive bool
+---@field ReportTLog bool
+---@field ShopPage int32
+---@field CanLobby bool
+---@field CampTag int32
+---@field Modifiers int32
+---@field SpecialItem int32
+---@field MechaUsable bool
+---@field CanReportGeneration bool
+---@field ReplayReportItemUse bool
+---@field IconImagePath FString
+---@field LevelImagePath FString
+---@field MarketIconPath FString

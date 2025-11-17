@@ -1,0 +1,4 @@
+---@class UConnectionCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field ConnectToService fun(WorldContextObject:UObject,PlayerController:APlayerController):UConnectionCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

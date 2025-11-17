@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTakePhotoCompletedDelegate
+---@field Add:fun(Callback:fun(PhotoLocalPathList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PhotoLocalPathList:ULuaArrayHelper),DelegateWrapper:UObject)

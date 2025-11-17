@@ -1,0 +1,3 @@
+---@class FClientDamageStruct
+---@field Damage float
+---@field BisCrit bool

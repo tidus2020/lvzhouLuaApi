@@ -1,0 +1,5 @@
+---@class FLevelLoadAndUnloadLevelConfig
+---@field DisableLoadLevelVisable bool
+---@field LoadLevelList ULuaArrayHelper
+---@field DisableUnLoadLevelVisable bool
+---@field UnLoadLevelList ULuaArrayHelper

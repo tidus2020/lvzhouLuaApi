@@ -1,0 +1,8 @@
+---@class FLobbyItem
+---@field inst_id int64
+---@field res_id int32
+---@field ori_res_id int32
+---@field SoftSubType int32
+---@field streamer_id int32
+---@field name FString
+---@field parts ULuaArrayHelper

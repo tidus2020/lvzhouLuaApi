@@ -1,0 +1,24 @@
+---@class UCampBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field DS_GetOneCaptainRevivalTimes fun(CampID:uint8,PlayerKey:int64):uint8
+---@field DS_GetCampActorCaptain fun(CampID:uint8):ACampActor_Captain
+---@field DS_GetOtherCampPlayerStateList fun(CampID:uint8,CampPlayerStateList:ULuaArrayHelper):ULuaArrayHelper
+---@field DS_GetCampPlayerStateList fun(CampID:uint8,CampPlayerStateList:ULuaArrayHelper):ULuaArrayHelper
+---@field DS_GetCampActor fun(CampID:uint8):ACampActor
+---@field DS_UpdatePlayerKilled fun(KillerPlayerKey:int64,KilledPlayerKey:int64)
+---@field IsInSameCampByPlayerKey fun(WorldContextObject:UObject,MyPlayerKey:int64,PlayerKey:int64):bool
+---@field DS_IsInSameCampByPlayerKey fun(WorldContextObject:UObject,MyPlayerKey:int64,PlayerKey:int64):bool
+---@field DS_IsInSameCampByPC fun(MyPC:ASTExtraPlayerController,PC:ASTExtraPlayerController):bool
+---@field DS_GetCampIDByController fun(Controller:AController):uint8
+---@field DS_GetCampIDByPC fun(PC:ASTExtraPlayerController):uint8
+---@field DS_GetCampIDByPlayerKey fun(WorldContextObject:UObject,PlayerKey:int64):uint8
+---@field DS_GetCampType fun():uint8
+---@field Client_SortCampPlayerDataListWithCampID fun(WorldContextObject:UObject,CampID:uint8)
+---@field Client_SortCampPlayerDataList fun(WorldContextObject:UObject)
+---@field Client_CampSurvivePlayerNum fun(WorldContextObject:UObject,CampID:uint8):int32
+---@field Client_IsInSameCampByUID fun(WorldContextObject:UObject,MyUID:FName,UID:FName):bool
+---@field Client_IsInSameCampByPlayerKey fun(WorldContextObject:UObject,MyPlayerKey:int64,PlayerKey:int64):bool
+---@field Client_GetCampID fun(WorldContextObject:UObject):uint8
+---@field Client_GetCampType fun(WorldContextObject:UObject):uint8
+---@field Client_GetSameCampCaptainPlayerKeys fun(WorldContextObject:UObject):ULuaSetHelper
+---@field Client_FindCampActorCaptain fun(WorldContextObject:UObject):ACampActor_Captain
+---@field FindCampActor fun(WorldContextObject:UObject):ACampActor

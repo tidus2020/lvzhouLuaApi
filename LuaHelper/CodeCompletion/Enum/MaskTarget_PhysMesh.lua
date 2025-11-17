@@ -1,0 +1,5 @@
+---@class MaskTarget_PhysMesh
+---@field None int32
+---@field MaxDistance int32
+---@field BackstopDistance int32
+---@field BackstopRadius int32

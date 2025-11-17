@@ -1,0 +1,3 @@
+---@class UWeaponsCompanionVoiceRuleBase:UObject
+---@field OnTringgerEvent:fun(eventType:EWeaponsCompanionVoiceEvent,eventParam:UObject)
+---@field GetRuleAvtive:fun():bool

@@ -1,0 +1,11 @@
+---@class UUAEAnimToTexturePlayerComponent:UAnimToTexturePlayerComponent
+---@field GetAnimIndex:fun(ID:int32,AnimState:uint8):int32
+---@field ChangeInstanceAnimStateWithFixedRand:fun(ISMAnimationIndex:int32,AnimState:uint8,ID:int32)
+---@field GetAnimSeqTime:fun(ISMAnimationIndex:int32):float
+---@field MEAnimStateToAnimDataIndex ULuaMapHelper
+---@field MEAnimBlendState ULuaMapHelper
+---@field MEAnimStateOffsetRangeLevel ULuaMapHelper
+---@field MEAnimStateStartSound ULuaMapHelper
+---@field MEAnimStateStopSound ULuaMapHelper
+---@field GeneralStopSound UAkAudioEvent
+---@field bDebugPrintInfo bool

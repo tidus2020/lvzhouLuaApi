@@ -1,0 +1,4 @@
+---@class EMarkParentWidget
+---@field EMPW_None int32
+---@field EMPW_MiniMap int32
+---@field EMPW_EntireMap int32

@@ -1,0 +1,7 @@
+---@class EPlaceBlueprintErrorCode
+---@field Succsse int32
+---@field ValidateFail int32
+---@field BlueprintCodeError int32
+---@field DataError int32
+---@field ManagerError int32
+---@field HomeNotEmpty int32

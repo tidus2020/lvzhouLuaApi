@@ -1,0 +1,3 @@
+---@class FSeatOccupyingSkillCompleteContext
+---@field SkillActivationOrder ULuaArrayHelper
+---@field SeatSkillContext ULuaArrayHelper

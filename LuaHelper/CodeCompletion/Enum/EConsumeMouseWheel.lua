@@ -1,0 +1,4 @@
+---@class EConsumeMouseWheel
+---@field WhenScrollingPossible int32
+---@field Always int32
+---@field Never int32

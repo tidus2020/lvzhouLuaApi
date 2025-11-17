@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHardPointRemainActivateTimeChangeDelegate
+---@field Add:fun(Callback:fun(HardPointActor:AHardPointActor,RemainActivateTime:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HardPointActor:AHardPointActor,RemainActivateTime:int32),DelegateWrapper:UObject)

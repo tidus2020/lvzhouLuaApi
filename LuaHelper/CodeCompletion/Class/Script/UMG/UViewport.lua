@@ -1,0 +1,8 @@
+---@class UViewport:UContentWidget
+---@field Spawn:fun(ActorClass:UClass):AActor
+---@field SetViewRotation:fun(Rotation:FRotator)
+---@field GetViewRotation:fun():FRotator
+---@field SetViewLocation:fun(Location:FVector)
+---@field GetViewLocation:fun():FVector
+---@field GetViewportWorld:fun():UWorld
+---@field BackgroundColor FLinearColor

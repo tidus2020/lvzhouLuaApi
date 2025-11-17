@@ -1,0 +1,7 @@
+---@class UTurretCrossHairComponent:UCrossHairComponent
+---@field DrawWeaponCrosshairInner:fun(WeaponHudWidget:UHUDWidgetBase,DeltaTime:float)
+---@field WorldSpaceToScreenSpace:fun(WorldSpacePoint:FVector):FVector
+---@field CalcScreenLoc:fun(bIgnorADS:bool,bIgnorShootMode:bool,bFromCenter:bool):FVector2D
+---@field ShootTargetLoc FVector
+---@field ScreenLocation FVector2D
+---@field bIsGunADS bool

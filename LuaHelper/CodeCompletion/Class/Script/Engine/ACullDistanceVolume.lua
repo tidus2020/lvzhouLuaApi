@@ -1,0 +1,8 @@
+---@class ACullDistanceVolume:AVolume
+---@field CullDistances ULuaArrayHelper
+---@field bEnabled uint8
+---@field bEnabledDeviceScale uint8
+---@field VeryLowScale float
+---@field LowScale float
+---@field MidScale float
+---@field HighScale float

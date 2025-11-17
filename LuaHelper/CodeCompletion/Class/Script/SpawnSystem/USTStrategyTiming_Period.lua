@@ -1,0 +1,8 @@
+---@class USTStrategyTiming_Period:USTStrategyTiming
+---@field DeactivateStrategy:fun()
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field bFirstDelay uint8
+---@field FirstDelayDuration float
+---@field bLoop uint8
+---@field PeriodDuration float

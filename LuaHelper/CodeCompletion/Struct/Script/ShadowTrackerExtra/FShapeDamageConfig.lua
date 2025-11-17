@@ -1,0 +1,6 @@
+---@class FShapeDamageConfig
+---@field Direction EVehiclePartDirection
+---@field DirectionNormal FVector
+---@field MinDotValue float
+---@field DamageScale float
+---@field HitPartIndex int32

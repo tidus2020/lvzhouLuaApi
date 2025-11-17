@@ -1,0 +1,27 @@
+---@class UNewFPPAnimFMObj_Move:USTExtraAnimFMObj_Move
+---@field HandleOwnerAnimEvent:fun(EventMsg:FName)
+---@field CharCurrentPoseType ECharacterPoseType
+---@field BasePoseAnim UAnimSequence
+---@field BasePoseAnim_TPP UAnimSequence
+---@field CurrentState UNewFPPAnimFMObj_MoveByPose
+---@field StandState UNewFPPAnimFMObj_MoveByPose
+---@field CrouchState UNewFPPAnimFMObj_MoveByPose
+---@field ProneState UNewFPPAnimFMObj_MoveByPose
+---@field PoseChangeState UNewFPPAnimFMObj_PoseChange
+---@field bIgnoreHandAnimAddtive bool
+---@field IgnoreHandAnimAddtiveTime float
+---@field IgnoreHandAnimAddtiveDefaultTime float
+---@field InterruptMovePoseAlpha float
+---@field InterruptMoveLoopPoseAlpha float
+---@field InterruptPoseChangeAlpha float
+---@field MoveHandIKNoAdditiveAlpha float
+---@field MoveSequenceBlendOutWeight float
+---@field MoveLoopPoseAdditiveWeight float
+---@field MoveLoopPoseAdditiveWeightInterpSpeed float
+---@field MaxMoveLoopPoseAdditiveWeight float
+---@field MaxMoveLoopPoseAdditiveWeight_IdleToBackpack FRuntimeFloatCurve
+---@field MaxMoveLoopPoseAdditiveWeight_BackpackToIdle FRuntimeFloatCurve
+---@field EnableLimitMaxMoveLoopPoseAdditiveWeight_TransAnim bool
+---@field MaxMoveLoopPoseAdditiveWeight_TransAnim float
+---@field LimitMaxMoveLoopPoseAdditiveWeight_TransAnim float
+---@field bUseTPPBasePose bool

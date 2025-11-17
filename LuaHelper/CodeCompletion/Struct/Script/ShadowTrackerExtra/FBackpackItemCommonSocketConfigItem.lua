@@ -1,0 +1,5 @@
+---@class FBackpackItemCommonSocketConfigItem
+---@field SupportAttachmentTypeList ULuaArrayHelper
+---@field SupportAnyAttachmentType bool
+---@field SupportAttachmentIDList ULuaArrayHelper
+---@field SupportAnyAttachmentIDType bool

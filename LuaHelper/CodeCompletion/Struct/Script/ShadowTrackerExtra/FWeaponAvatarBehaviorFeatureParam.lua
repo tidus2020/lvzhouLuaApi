@@ -1,0 +1,6 @@
+---@class FWeaponAvatarBehaviorFeatureParam
+---@field BehaviorFeatureClass UClass
+---@field MatWeaponStateBehaviorParam FMatWeaponStateBehaviorParam
+---@field WeaponParticleHiddenBehaviorParam FWeaponParticleHiddenBehaviorParam
+---@field ParticleReplaceDeviceRoleBehaviorParam FParticleReplaceDeviceRoleBehaviorParam
+---@field WeaponTranslucentBehaviorParam FWeaponTranslucentBehaviorParam

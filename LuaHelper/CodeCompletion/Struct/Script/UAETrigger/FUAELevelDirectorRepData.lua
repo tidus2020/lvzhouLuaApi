@@ -1,0 +1,2 @@
+---@class FUAELevelDirectorRepData
+---@field FlowNodeRepData FUFlowNodeRepData

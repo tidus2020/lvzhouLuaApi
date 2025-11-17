@@ -1,0 +1,7 @@
+---@class UKawaiiPhysicsBoneConstraintsDataAsset:UDataAsset
+---@field ApplyRegex:fun()
+---@field BoneConstraintsData ULuaArrayHelper
+---@field RegexPatternList ULuaArrayHelper
+---@field PrewviewSkeleton USkeleton
+---@field PreviewBoneList ULuaArrayHelper
+---@field PreviewBoneListString FString

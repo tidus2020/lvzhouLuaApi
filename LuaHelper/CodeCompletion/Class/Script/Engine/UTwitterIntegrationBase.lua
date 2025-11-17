@@ -1,0 +1,8 @@
+---@class UTwitterIntegrationBase:UPlatformInterfaceBase
+---@field TwitterRequest:fun(URL:FString,ParamKeysAndValues:ULuaArrayHelper,RequestMethod:ETwitterRequestMethod,AccountIndex:int32):bool
+---@field GetAccountName:fun(AccountIndex:int32):FString
+---@field GetNumAccounts:fun():int32
+---@field AuthorizeAccounts:fun():bool
+---@field ShowTweetUI:fun(InitialMessage:FString,URL:FString,Picture:FString):bool
+---@field CanShowTweetUI:fun():bool
+---@field Init:fun()

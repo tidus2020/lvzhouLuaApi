@@ -1,0 +1,2 @@
+---@class UBTService_Shooting:UBTService
+---@field DeviationScale float

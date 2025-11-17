@@ -1,0 +1,2 @@
+---@class UAISense_Team:UAISense
+---@field RegisteredEvents ULuaArrayHelper

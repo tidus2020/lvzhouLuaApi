@@ -1,0 +1,12 @@
+---@class AHomePetAIController:AAnimalAIController
+---@field GetHomePetLowHealthyStayRotation:fun():FRotator
+---@field GetHomePetLowHealthyStayLocation:fun():FVector
+---@field GetHomePetIsHealthy:fun():bool
+---@field GetHomelandOffset:fun():FVector
+---@field GetHomeID:fun():int64
+---@field GetHomePetState:fun():int32
+---@field GetHomePetFurnitureValue:fun(BuildingID:int64,InstanceID:int32):float
+---@field bRecordTargetPathWhenInFollow bool
+---@field CheckFollowTargetInConstructionAreaInterval float
+---@field PathRecordProjectToFloorOffset float
+---@field bTestPathRecordPointUseObjectType bool

@@ -1,0 +1,5 @@
+---@class UMovieSceneSequence:UMovieSceneSignedObject
+---@field EvaluationTemplate FCachedMovieSceneEvaluationTemplate
+---@field TemplateParameters FMovieSceneTrackCompilationParams
+---@field InstancedSubSequenceEvaluationTemplates ULuaMapHelper
+---@field bParentContextsAreSignificant bool

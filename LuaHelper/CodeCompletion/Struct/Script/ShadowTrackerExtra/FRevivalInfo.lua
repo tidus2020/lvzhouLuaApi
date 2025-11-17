@@ -1,0 +1,4 @@
+---@class FRevivalInfo
+---@field RevivalPlayerkey uint32
+---@field RevivalName FString
+---@field DeadTime FDateTime

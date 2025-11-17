@@ -1,0 +1,51 @@
+---@class ASledStationMarkManager:AActor
+---@field SetStation_BP:fun()
+---@field ClearPathInfo:fun()
+---@field GetPlayerKEY:fun(tempInfo:FEndStationInfo):FString
+---@field SetPlayerKEYFromController:fun()
+---@field RefreshSledID:fun()
+---@field RefreshViewTargetPlayerKey:fun()
+---@field ViewTargetChanged_BP:fun()
+---@field UpdatePathMarkState_BP:fun()
+---@field AppendData_BP:fun(data:FStationData)
+---@field OnRep_StationArray_BP:fun()
+---@field OnRep_TheEndArray_BP:fun()
+---@field GetMiniMapPtr:fun():UMapWidgetBase
+---@field GetEntireMapPtr:fun():UMapWidgetBase
+---@field MPTRCheck:fun(index:int32)
+---@field EPTRCheck:fun(index:int32)
+---@field SetStation:fun(endstationinstance:int32)
+---@field CreateConnectedGraph:fun()
+---@field UpdatePathMarkState:fun()
+---@field CalculateTheShorestPath:fun(instanceID:int32)
+---@field OnViewTargetChanged:fun()
+---@field ObserveShowPath:fun()
+---@field SledMarkReplay:fun()
+---@field SledToSetEndStation:fun(instanceID:FEndStationInfo)
+---@field DisableClickEvent:fun()
+---@field AppendData:fun(data:FStationData)
+---@field ReceiveStationInfo:fun(arr:ULuaArrayHelper)
+---@field SetSledInstanceID:fun(sledPtr:ASTExtraXmasSledVehicle)
+---@field OnRep_StationArray:fun()
+---@field OnRep_TheEndArray:fun()
+---@field GetPath:fun(output:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field DisableStationMark:fun()
+---@field EnableStationMark:fun(CurStationInstanceID:int32)
+---@field InitAllMarkData:fun()
+---@field BindMapUIMarkManager:fun()
+---@field BindPlayerControllerCustomRPC:fun()
+---@field SledStationsInfo ULuaMapHelper
+---@field TheEnd FEndStationInfo
+---@field TheEndArray ULuaArrayHelper
+---@field StationArray ULuaArrayHelper
+---@field MaxConnectCount int32
+---@field MarkID int32
+---@field MaxDistance float
+---@field MapUIMarkManagerPtr UMapUIMarkManager
+---@field CurSledPtr ASTExtraXmasSledVehicle
+---@field StationStartPosition ULuaArrayHelper
+---@field StationEndPosition ULuaArrayHelper
+---@field StationsDistance ULuaArrayHelper
+---@field OutputPathIndex ULuaArrayHelper
+---@field HasReport bool
+---@field isDriver bool

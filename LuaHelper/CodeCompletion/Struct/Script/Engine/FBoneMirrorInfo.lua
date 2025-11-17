@@ -1,0 +1,3 @@
+---@class FBoneMirrorInfo
+---@field SourceIndex int32
+---@field BoneFlipAxis EAxis

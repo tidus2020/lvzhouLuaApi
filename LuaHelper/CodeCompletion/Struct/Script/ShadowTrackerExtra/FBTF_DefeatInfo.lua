@@ -1,0 +1,13 @@
+---@class FBTF_DefeatInfo
+---@field bClear bool
+---@field Uid FString
+---@field TotalDamage float
+---@field DamageItemId int32
+---@field DamageType int32
+---@field Name FString
+---@field sex int32
+---@field cur_Avatar_Box_id int32
+---@field PlayerLevel int32
+---@field bAIPlayer bool
+---@field IconURL FString
+---@field Assists ULuaArrayHelper

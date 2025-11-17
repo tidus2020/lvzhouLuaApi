@@ -1,0 +1,4 @@
+---@class UMaterialExpressionQualitySwitch:UMaterialExpression
+---@field Default FExpressionInput
+---@field Inputs FExpressionInput
+---@field SerializationVersion int32

@@ -1,0 +1,18 @@
+---@class UUAEStateMachineComponent:UActorComponent
+---@field SetTag:fun(InTag:FString)
+---@field CanDoEvent:fun(EventName:FString):bool
+---@field IsInState:fun(StateName:FString):bool
+---@field GetCurrentState:fun():UUAEState
+---@field ForceDoEvent:fun(EventName:FString)
+---@field DoEvent:fun(EventName:FString)
+---@field Finish:fun()
+---@field Start:fun()
+---@field OnTransientEvent__DelegateSignature:fun(TransientEvent:FString,CurrentState:FString,TransientToState:FString)
+---@field OnBeforeTransientEvent ULuaMulticastDelegateOnBeforeTransientEvent
+---@field OnAfterTransientEvent ULuaMulticastDelegateOnAfterTransientEvent
+---@field Tag FString
+---@field States ULuaArrayHelper
+---@field Transitions ULuaMapHelper
+---@field StartState FUAETransitionState
+---@field EndState FUAETransitionState
+---@field CurrentState UUAEState

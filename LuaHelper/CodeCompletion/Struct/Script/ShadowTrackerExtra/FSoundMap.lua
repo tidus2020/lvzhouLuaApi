@@ -1,0 +1,3 @@
+---@class FSoundMap
+---@field name FString
+---@field sound UAkAudioEvent

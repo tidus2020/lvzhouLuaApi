@@ -1,0 +1,16 @@
+---@class UAsianGameTrackComponent:UActorComponent
+---@field BroadcastActorExitedAsianGameTrack:fun(Actor:AActor)
+---@field BroadcastActorEnteredAsianGameTrack:fun(Actor:AActor)
+---@field InvalidateActorInTrack:fun(Actor:AActor,Entereds:ULuaSetHelper,Exiteds:ULuaSetHelper):ULuaSetHelper:ULuaSetHelper
+---@field IsActorInTrack:fun(Actor:AActor):bool
+---@field OnActorExitedAsianGameTrackDynamicDelegate__DelegateSignature:fun(Sender:UAsianGameTrackComponent,Actor:AActor)
+---@field OnActorEnteredAsianGameTrackDynamicDelegate__DelegateSignature:fun(Sender:UAsianGameTrackComponent,Actor:AActor)
+---@field bDrawDebug uint8
+---@field DrawDebugNotInTrackColor FColor
+---@field DrawDebugInTrackColor FColor
+---@field DrawDebugLifeTime float
+---@field DrawDebugThickness float
+---@field DebugDrawArrowSize float
+---@field SetOfActorsInTrack ULuaSetHelper
+---@field OnActorEnteredAsianGameTrackDynamicDelegate ULuaMulticastDelegateOnActorEnteredAsianGameTrackDynamicDelegate
+---@field OnActorExitedAsianGameTrackDynamicDelegate ULuaMulticastDelegateOnActorExitedAsianGameTrackDynamicDelegate

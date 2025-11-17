@@ -1,0 +1,5 @@
+---@class USsfSceneImportOptions:UObject
+---@field bImportAsDynamic uint8
+---@field HierarchyType ESsfSceneOptionsHierarchyType
+---@field bImportStaticMeshLODs uint8
+---@field bReimportHierarchy bool

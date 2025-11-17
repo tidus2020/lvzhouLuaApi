@@ -1,0 +1,8 @@
+---@class EBlueprintStatus
+---@field BS_Unknown int32
+---@field BS_Dirty int32
+---@field BS_Error int32
+---@field BS_UpToDate int32
+---@field BS_BeingCreated int32
+---@field BS_UpToDateWithWarnings int32
+---@field BS_MAX int32

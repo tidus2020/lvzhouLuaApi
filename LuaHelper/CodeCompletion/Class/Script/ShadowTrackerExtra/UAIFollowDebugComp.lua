@@ -1,0 +1,7 @@
+---@class UAIFollowDebugComp:UActorComponent
+---@field DebugInfo FAIFollowDebugInfo
+---@field AnalysisResult FAnalysisResultDebug
+---@field DebugInfoOther FAIFollowDebugInfo
+---@field AnalysisResultOther FAnalysisResultDebug
+---@field bEnableDebug bool
+---@field bEnableDebugOther bool

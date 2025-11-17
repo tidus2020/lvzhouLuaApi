@@ -1,0 +1,5 @@
+---@class FBlueprintWidgetAnimationDelegateBinding
+---@field Action EWidgetAnimationEvent
+---@field AnimationToBind FName
+---@field FunctionNameToBind FName
+---@field UserTag FName

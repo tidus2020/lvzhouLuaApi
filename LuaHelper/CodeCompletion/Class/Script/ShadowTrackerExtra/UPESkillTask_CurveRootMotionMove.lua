@@ -1,0 +1,8 @@
+---@class UPESkillTask_CurveRootMotionMove:UPESkillTaskBase
+---@field CurveAssetName FString
+---@field bCalcVelocity bool
+---@field bEnableSlideAlongSurface bool
+---@field bNeedConstraintOnNavMesh bool
+---@field bSyncStartTransform bool
+---@field EnableWarping bool
+---@field MotionWarpingKeyNames ULuaMapHelper

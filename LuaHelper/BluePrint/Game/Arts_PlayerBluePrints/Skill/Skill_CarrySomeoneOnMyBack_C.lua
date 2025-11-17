@@ -1,0 +1,36 @@
+---@class Skill_CarrySomeoneOnMyBack_C:AUAESkill
+---@field IsCarringOther:fun():bool
+---@field UserConstructionScript:fun()
+---@field UAESkillAction_ActionWithConditions4 UUAESkillAction_ActionWithConditions
+---@field UAESkillAction_ActionWithConditions2 UUAESkillAction_ActionWithConditions
+---@field STExtraBuffAction_DisablePawnState USTExtraBuffAction_DisablePawnState
+---@field UTSkillEventEffectMapForEditor4 UUTSkillEventEffectMapForEditor
+---@field UAESkillPhase5 UUAESkillPhase
+---@field UAEGSLisenterEffectMapForEditor1 UUAEGSLisenterEffectMapForEditor
+---@field UAEGSLisenterEffectMapForEditor2 UUAEGSLisenterEffectMapForEditor
+---@field UAESkillAction_ActionWithConditions3 UUAESkillAction_ActionWithConditions
+---@field UAEGSLisenterEffectMapForEditor UUAEGSLisenterEffectMapForEditor
+---@field UTSkillSpecificAction2 UUTSkillSpecificAction
+---@field UAESkillAction_DisablePawnState1 USTExtraBuffAction_DisablePawnState
+---@field UAESkillAction_DisablePawnState USTExtraBuffAction_DisablePawnState
+---@field STExtraBuffAction_HideMainUI USTExtraBuffAction_HideMainUI
+---@field UTSkillSpecificAction1 UUTSkillSpecificAction
+---@field UAESkillAction_ActionWithConditions1 UUAESkillAction_ActionWithConditions
+---@field UAESkillAction_UseControlRot1 UUAESkillAction_UseControlRot
+---@field UTSkillEventEffectMapForEditor3 UUTSkillEventEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor2 UUTSkillEventEffectMapForEditor
+---@field UAESkillAction_ActionWithConditions UUAESkillAction_ActionWithConditions
+---@field UAESkillAction_StopSkill UUAESkillAction_StopSkill
+---@field UAESkillPhase4 UUAESkillPhase
+---@field UTSkillSpecificAction UUTSkillSpecificAction
+---@field UTSkillEventEffectMapForEditor1 UUTSkillEventEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor UUTSkillEventEffectMapForEditor
+---@field UAESkillAction_SetMoveable2 UUAESkillAction_SetMoveable
+---@field UAESkillAction_SetMoveable UUAESkillAction_SetMoveable
+---@field UAESkillAction_ChangePoseState UUAESkillAction_ChangePoseState
+---@field UAESkillAction_SetMoveable1 UUAESkillAction_SetMoveable
+---@field UAESkillPhase3 UUAESkillPhase
+---@field UAESkillPhase2 UUAESkillPhase
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

@@ -1,0 +1,3 @@
+---@class FGroupLocationPercent
+---@field Location FVector
+---@field Percent int32

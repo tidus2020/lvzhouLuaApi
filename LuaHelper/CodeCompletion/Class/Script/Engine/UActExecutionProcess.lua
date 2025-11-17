@@ -1,0 +1,5 @@
+---@class UActExecutionProcess:UDeveloperSettings
+---@field HandleWeakNetworkRPC fun(LabelName:FName)
+---@field HandleWeakNetworkLabelServer fun(LabelName:FName,Actor:AActor,bMustVaild:bool)
+---@field HandleWeakNetworkLabel fun(LabelName:FName)
+---@field ActExecutionProcessList ULuaArrayHelper

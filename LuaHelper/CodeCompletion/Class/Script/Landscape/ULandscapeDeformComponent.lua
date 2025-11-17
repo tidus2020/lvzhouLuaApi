@@ -1,0 +1,12 @@
+---@class ULandscapeDeformComponent:UPrimitiveComponent
+---@field BakeGridDataInfo FString
+---@field TileSizeVerts int32
+---@field MaxComponentId FIntPoint
+---@field LandscapeOffset FVector2D
+---@field ComponentSizeSubsections int32
+---@field LandscapeXScale float
+---@field LandscapeZScale float
+---@field ComponentSizeQuads int32
+---@field LevelSizeQuads int32
+---@field ExplosionEffectTemplate UClass
+---@field EffectRadius float

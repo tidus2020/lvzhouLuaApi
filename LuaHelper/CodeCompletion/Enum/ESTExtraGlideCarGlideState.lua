@@ -1,0 +1,4 @@
+---@class ESTExtraGlideCarGlideState
+---@field Land int32
+---@field Acceleration int32
+---@field Glide int32

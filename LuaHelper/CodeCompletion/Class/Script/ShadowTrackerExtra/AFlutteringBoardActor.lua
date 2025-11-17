@@ -1,0 +1,2 @@
+---@class AFlutteringBoardActor:APlatformBoardBaseActor
+---@field SportComponent UCurveSportComponent

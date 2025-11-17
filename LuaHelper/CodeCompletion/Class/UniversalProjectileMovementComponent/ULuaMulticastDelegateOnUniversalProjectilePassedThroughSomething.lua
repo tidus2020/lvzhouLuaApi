@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUniversalProjectilePassedThroughSomething
+---@field Add:fun(Callback:fun(Hit:FHitResult,MoveDelta:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Hit:FHitResult,MoveDelta:FVector),DelegateWrapper:UObject)

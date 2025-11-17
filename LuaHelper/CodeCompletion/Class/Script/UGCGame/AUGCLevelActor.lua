@@ -1,0 +1,3 @@
+---@class AUGCLevelActor:APVECommonGameModeActor
+---@field OnRep_CurrentStage:fun()
+---@field SetCurrentStage:fun(Stage:int32)

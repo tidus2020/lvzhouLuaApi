@@ -1,0 +1,9 @@
+---@class UTaskConfigComponent:UActorComponent
+---@field HasTypeofTaskMgr:fun(TaskMgrTypeClass:UClass):bool
+---@field CreateAllTaskManager:fun()
+---@field GetTaskMgrByClass:fun(TaskMgrTypeClass:UClass):AUniversalTaskMgr
+---@field TaskMgrClassList ULuaArrayHelper
+---@field DefaultTaskMgrPath FString
+---@field TaskMgrList ULuaArrayHelper
+---@field EditorTaskManagerClass FString
+---@field IsCreatingPlayerBornTask bool

@@ -1,0 +1,16 @@
+---@class AAsianGameTarget:AAsianGameBaseTarget
+---@field ClientUpdateWhirlData:fun(DeltaTime:float)
+---@field WhirlBackToBeginPoint:fun()
+---@field ServerUpdateWhirlData:fun(DeltaTime:float)
+---@field JumpToBeginPoint:fun()
+---@field BP_UpdateClientWhirlData:fun()
+---@field ClientUpdateLocation:fun(DeltaTime:float)
+---@field ClientUpdateMoveLocation:fun(DeltaTime:float)
+---@field UpdateFakeMoveData:fun(DeltaTime:float)
+---@field LoopType ETargetLoopType
+---@field CurTargetMoveData FTargetMoveData
+---@field CurWhirlData FWhirlData
+---@field SmoothAlphaScale float
+---@field LocationLerpTolerance float
+---@field BisUseRelative bool
+---@field RelativeVector FVector

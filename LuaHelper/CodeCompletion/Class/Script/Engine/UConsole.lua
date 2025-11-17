@@ -1,0 +1,5 @@
+---@class UConsole:UObject
+---@field ConsoleTargetPlayer ULocalPlayer
+---@field DefaultTexture_Black UTexture2D
+---@field DefaultTexture_White UTexture2D
+---@field HistoryBuffer ULuaArrayHelper

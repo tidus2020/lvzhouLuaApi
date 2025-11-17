@@ -1,0 +1,2 @@
+---@class FAnimalModelPostPhysxTick
+---@field Target AAnimActorModel

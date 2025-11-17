@@ -1,0 +1,3 @@
+---@class EAutoAimingTaskConfigType
+---@field E_EAutoAimingTaskConfigType_OverrideConfig int32
+---@field E_EAutoAimingTaskConfigType_UseWeaponConfig int32

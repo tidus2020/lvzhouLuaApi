@@ -1,0 +1,4 @@
+---@class USocketAnimCurveSubsystem:UWorldSubsystem
+---@field GetInstance fun(WorldContextObject:UObject):USocketAnimCurveSubsystem
+---@field SocketAnimCurveDataAssetPath FString
+---@field GlobalMontageSocketAnimCurvesDataAsset UGlobalMontageSocketAnimCurvesDataAsset

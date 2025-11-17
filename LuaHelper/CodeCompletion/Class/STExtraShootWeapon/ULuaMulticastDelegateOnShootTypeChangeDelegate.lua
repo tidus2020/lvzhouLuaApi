@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShootTypeChangeDelegate
+---@field Add:fun(Callback:fun(OldShootType:ESTEWeaponShootType,NewShootType:ESTEWeaponShootType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldShootType:ESTEWeaponShootType,NewShootType:ESTEWeaponShootType),DelegateWrapper:UObject)

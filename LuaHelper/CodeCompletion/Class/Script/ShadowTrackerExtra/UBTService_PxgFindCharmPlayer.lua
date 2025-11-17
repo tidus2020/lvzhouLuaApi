@@ -1,0 +1,3 @@
+---@class UBTService_PxgFindCharmPlayer:UBTService
+---@field OutputCharmPlayer FBlackboardKeySelector
+---@field bIncludeAI bool

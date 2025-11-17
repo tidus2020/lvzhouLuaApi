@@ -1,0 +1,2 @@
+---@class FTableCheckerContainer
+---@field TableChecker UGameTableCheck_TableChecker

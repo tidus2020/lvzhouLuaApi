@@ -1,0 +1,3 @@
+---@class FHomeItemID
+---@field SpecificID int32
+---@field InstanceID int64

@@ -1,0 +1,5 @@
+---@class EInterpTrackMoveRotMode
+---@field IMR_Keyframed int32
+---@field IMR_LookAtGroup int32
+---@field IMR_Ignore int32
+---@field IMR_MAX int32

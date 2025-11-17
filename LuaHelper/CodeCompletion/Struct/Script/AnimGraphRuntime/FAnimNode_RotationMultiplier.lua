@@ -1,0 +1,6 @@
+---@class FAnimNode_RotationMultiplier
+---@field TargetBone FBoneReference
+---@field SourceBone FBoneReference
+---@field Multiplier float
+---@field RotationAxisToRefer EBoneAxis
+---@field bIsAdditive bool

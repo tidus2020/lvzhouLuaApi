@@ -1,0 +1,7 @@
+---@class UGameplayTask_SetupCachedViewPOV:UUAEGameplayTask
+---@field OnBecomeViewTarget:fun(PC:APlayerController)
+---@field OnPreAttach:fun(AttachParent:AActor,AttachParent_Direct:AActor,AttachComponent:USceneComponent,AttachSocket:FName)
+---@field RegistCachedViewPOV fun(TaskOwner:UObject,ViewTarget:AActor):UGameplayTask_SetupCachedViewPOV
+---@field CameraManager APlayerCameraManager
+---@field CachedViewTarget AActor
+---@field CachedCharacter ASTExtraBaseCharacter

@@ -1,0 +1,5 @@
+---@class USoundClass:UObject
+---@field Properties FSoundClassProperties
+---@field ChildClasses ULuaArrayHelper
+---@field PassiveSoundMixModifiers ULuaArrayHelper
+---@field ParentClass USoundClass

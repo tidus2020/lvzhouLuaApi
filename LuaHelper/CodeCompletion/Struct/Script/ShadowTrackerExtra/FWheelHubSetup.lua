@@ -1,0 +1,3 @@
+---@class FWheelHubSetup
+---@field WheelClass UClass
+---@field TireBoneName FName

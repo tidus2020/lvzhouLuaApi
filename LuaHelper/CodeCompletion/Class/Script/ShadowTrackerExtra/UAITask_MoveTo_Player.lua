@@ -1,0 +1,5 @@
+---@class UAITask_MoveTo_Player:UAITask_Player
+---@field AIMoveTo fun(Controller:AController,GoalLocation:FVector,GoalActor:AActor,AcceptanceRadius:float,StopOnOverlap:EAIOptionFlag,AcceptPartialPath:EAIOptionFlag,bUsePathfinding:bool,bLockAILogic:bool,bUseContinuosGoalTracking:bool):UAITask_MoveTo_Player
+---@field OnRequestFailed ULuaMulticastDelegateOnRequestFailed
+---@field OnMoveFinished ULuaMulticastDelegateOnMoveFinished
+---@field MoveRequest FAIMoveRequest

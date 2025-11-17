@@ -1,0 +1,52 @@
+---@class USTQuadrupedCharacterScenePerceptionSkill:UPersistEffectBase
+---@field OnRep_PerceptionMode:fun()
+---@field GetPerceptionMode:fun():ESTQuadrupedCharacterScenePerceptionMode
+---@field SetPerceptionMode:fun(Mode:ESTQuadrupedCharacterScenePerceptionMode)
+---@field GetTombBoxActorBoundsPoints:fun(TombBox:APlayerTombBox):ULuaArrayHelper
+---@field GetAirdropBoxActorBoundsPoints:fun(AirDropBox:AAirDropBoxActor):ULuaArrayHelper
+---@field GetPickupWrapperActorBoundsPoints:fun(PickupWrapper:APickUpWrapperActor):ULuaArrayHelper
+---@field CanEnemyBeTraced:fun(Enemy:AActor):bool
+---@field CanEscapeSupplyBoxBeTraced:fun(EscapeSupplyBox:AActor):bool
+---@field CanTombBoxBeTraced:fun(TombBox:APlayerTombBox):bool
+---@field CanAirdropBoxBeTraced:fun(AirDropBox:AAirDropBoxActor):bool
+---@field CanPickupWrapperBeTraced:fun(PickupWrapper:APickUpWrapperActor):bool
+---@field CanQuickSignBeTraced:fun(QuickSignInfo:FSTQuadrupedCharacterQuickSignInfo):bool
+---@field OnHighlightItem:fun(ItemInfo:FSTQuadrupedCharacterScenePerceptionItemInfo)
+---@field OnHighlightPos:fun(Pos:FVector)
+---@field GetViewEnemy:fun(Character:ASTExtraBaseCharacter,OutResult:FSTQuadrupedCharacterScenePerceptionItemInfo):bool,FSTQuadrupedCharacterScenePerceptionItemInfo
+---@field GetViewSearchEnemyPos:fun(Character:ASTExtraBaseCharacter,OutViewPoint:FVector):bool,FVector
+---@field GetViewAlertPos:fun(Character:ASTExtraBaseCharacter,OutViewPoint:FVector):bool,FVector
+---@field ResetViewInfo:fun()
+---@field TraceAlertDist int32
+---@field TraceAlertObjectTypes ULuaArrayHelper
+---@field TraceSearchEnemyDist int32
+---@field TraceSearchEnemyObjectTypes ULuaArrayHelper
+---@field TraceQuickSignRadius int32
+---@field TraceQuickSignDist int32
+---@field VisibleCheckQuickSignChannels ULuaArrayHelper
+---@field TraceAirdropBoxRadius int32
+---@field TraceAirdropBoxDist int32
+---@field VisibleCheckAirdropBoxChannels ULuaArrayHelper
+---@field PlayerTombBoxClassPath FString
+---@field TraceTombBoxRadius int32
+---@field TraceTombBoxDist int32
+---@field VisibleCheckTombBoxChannels ULuaArrayHelper
+---@field TracePickupWrapperRadius int32
+---@field TracePickupWrapperDist int32
+---@field VisibleCheckPickupWrapperChannels ULuaArrayHelper
+---@field EscapeSupplyBoxClassPath FString
+---@field TraceEscapeSupplyBoxRadius int32
+---@field TraceEscapeSupplyBoxDist int32
+---@field TraceEscapeSupplyBoxObjectTypes ULuaArrayHelper
+---@field VisibleCheckEscapeSupplyBoxChannels ULuaArrayHelper
+---@field AttackEnemyClassPathWhiteList ULuaArrayHelper
+---@field TraceAttackEnemyRadius int32
+---@field TraceAttackEnemyDist int32
+---@field TraceAttackEnemyObjectTypes ULuaArrayHelper
+---@field VisibleCheckAttackEnemyChannels ULuaArrayHelper
+---@field AttackEnemyForbidPawnStates ULuaArrayHelper
+---@field AttackEnemyForbidDynamicPawnStates ULuaArrayHelper
+---@field PerceptionMode ESTQuadrupedCharacterScenePerceptionMode
+---@field CacheViewPoint FVector
+---@field bCacheViewPointValid bool
+---@field CacheViewItem FSTQuadrupedCharacterScenePerceptionItemInfo

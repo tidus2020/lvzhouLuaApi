@@ -1,0 +1,6 @@
+---@class UTriggerEvent_Task:UTriggerEvent
+---@field UnRegisterCommonEvent:fun()
+---@field RegisterCommonEvent:fun()
+---@field BroadCast:fun(param:int32)
+---@field EventType ETaskEventType
+---@field CommonEventListener ULevelEventListener

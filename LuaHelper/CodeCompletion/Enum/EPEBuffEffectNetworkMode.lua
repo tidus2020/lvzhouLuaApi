@@ -1,0 +1,4 @@
+---@class EPEBuffEffectNetworkMode
+---@field PEBuffEffectNetworkMode_AuthorityOnly int32
+---@field PEBuffEffectNetworkMode_ClientOnly int32
+---@field PEBuffEffectNetworkMode_Both int32

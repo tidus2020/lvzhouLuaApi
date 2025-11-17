@@ -1,0 +1,2 @@
+---@class UMaterialExpressionArccosineFast:UMaterialExpression
+---@field Input FExpressionInput

@@ -1,0 +1,17 @@
+---@class FAnimPhysConstraintSetup
+---@field LinearXLimitType AnimPhysLinearConstraintType
+---@field LinearYLimitType AnimPhysLinearConstraintType
+---@field LinearZLimitType AnimPhysLinearConstraintType
+---@field LinearAxesMin FVector
+---@field LinearAxesMax FVector
+---@field AngularConstraintType AnimPhysAngularConstraintType
+---@field TwistAxis AnimPhysTwistAxis
+---@field ConeAngle float
+---@field AngularXAngle_DEPRECATED float
+---@field AngularYAngle_DEPRECATED float
+---@field AngularZAngle_DEPRECATED float
+---@field AngularLimitsMin FVector
+---@field AngularLimitsMax FVector
+---@field AngularTargetAxis AnimPhysTwistAxis
+---@field AngularTarget FVector
+---@field bLinearFullyLocked bool

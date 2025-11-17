@@ -1,0 +1,5 @@
+---@class FUGCObjectData
+---@field ItemID int32
+---@field ItemName FString
+---@field ItemDesc FString
+---@field ItemSmallIcon_n FSoftObjectPath

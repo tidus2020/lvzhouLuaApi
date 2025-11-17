@@ -1,0 +1,4 @@
+---@class UActorHiddenInterface:UInterface
+---@field GetActorHiddenInGameMask:fun():int32
+---@field ResetActorHiddenInGameMask:fun()
+---@field SetActorHiddenInGameMask:fun(bNewHidden:bool,HiddenMask:EActorHiddenMask)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUnPossessIncludingAI
+---@field Add:fun(Callback:fun(PC:AController,Reason:EUnPossessReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:AController,Reason:EUnPossessReason),DelegateWrapper:UObject)

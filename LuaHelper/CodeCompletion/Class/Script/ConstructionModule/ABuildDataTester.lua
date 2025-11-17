@@ -1,0 +1,4 @@
+---@class ABuildDataTester:AActor
+---@field StartRepeatLoop:fun(DeltaTime:float)
+---@field DestroyBuildData:fun()
+---@field GenerateBuildData:fun()

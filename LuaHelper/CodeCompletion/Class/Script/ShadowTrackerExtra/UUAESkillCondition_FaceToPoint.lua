@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_FaceToPoint:UUAESkillCondition
+---@field DestLocationPicker UUTSkillLocationPicker
+---@field AllowedAngle float
+---@field bCheckZ bool

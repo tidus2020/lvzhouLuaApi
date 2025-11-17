@@ -1,0 +1,5 @@
+---@class FModifiersGenerateSource_LostTomb_TabRes
+---@field ID int32
+---@field ModifierLibraries_a ULuaArrayHelper
+---@field SocketLibraries_a ULuaArrayHelper
+---@field SkillLibraries_a ULuaArrayHelper

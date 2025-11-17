@@ -1,0 +1,1 @@
+---@class UScale9Grid:UImage

@@ -1,0 +1,2 @@
+---@class UNGCondition_IsCurrentHoldingSpecificWeapon:USTNewbieGuideConditionBase
+---@field TargetItemID int32

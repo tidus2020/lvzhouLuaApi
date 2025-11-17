@@ -1,0 +1,4 @@
+---@class FAKAudioPoolInfo
+---@field PoolSize int32
+---@field UsedPoolSize int32
+---@field PoolIndex int32

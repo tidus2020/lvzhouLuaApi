@@ -1,0 +1,3 @@
+---@class FEventCD
+---@field UIMsg FString
+---@field StateList ULuaArrayHelper

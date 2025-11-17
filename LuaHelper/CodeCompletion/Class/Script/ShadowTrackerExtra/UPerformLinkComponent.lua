@@ -1,0 +1,6 @@
+---@class UPerformLinkComponent:UActorComponent
+---@field BB_KEY_PerformLinkType FName
+---@field BB_KEY_PerformLinkPos1 FName
+---@field BB_KEY_PerformLinkPos2 FName
+---@field BB_KEY_PerformLinkPos3 FName
+---@field BB_KEY_PerformLinkPos4 FName

@@ -1,0 +1,4 @@
+---@class FCustomDropRule
+---@field bTraceIgnorePawn bool
+---@field bTraceIgnoreWarteringArea bool
+---@field bAttachToTargetActor bool

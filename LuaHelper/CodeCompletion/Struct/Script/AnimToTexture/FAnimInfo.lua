@@ -1,0 +1,5 @@
+---@class FAnimInfo
+---@field NumFrames int32
+---@field AnimStart int32
+---@field AnimEnd int32
+---@field bLooping bool

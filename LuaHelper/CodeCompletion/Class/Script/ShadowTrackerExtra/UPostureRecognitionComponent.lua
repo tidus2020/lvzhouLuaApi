@@ -1,0 +1,14 @@
+---@class UPostureRecognitionComponent:USceneComponent
+---@field ChangeMovingStateDelegate__DelegateSignature:fun(Type:ObjectMovingType)
+---@field UniformMoveDelegate__DelegateSignature:fun(Speed:FVector)
+---@field DccelerateMoveDelegate__DelegateSignature:fun(Speed:FVector,Deceleration:FVector)
+---@field AccelerateMoveDelegate__DelegateSignature:fun(Speed:FVector,Acceleration:FVector)
+---@field OnAccelerateMoveUpdate ULuaMulticastDelegateOnAccelerateMoveUpdate
+---@field OnDecelerateMoveUpdate ULuaMulticastDelegateOnDecelerateMoveUpdate
+---@field OnUniformMoveUpdate ULuaMulticastDelegateOnUniformMoveUpdate
+---@field OnChangeMovingState ULuaMulticastDelegateOnChangeMovingState
+---@field MinAccelerationThreshold float
+---@field MinDccelerationThreshold float
+---@field CurMoveSpeed FVector
+---@field CurMoveAcc FVector
+---@field CurMovingType ObjectMovingType

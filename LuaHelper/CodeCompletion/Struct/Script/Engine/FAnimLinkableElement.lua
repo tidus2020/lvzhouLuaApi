@@ -1,0 +1,10 @@
+---@class FAnimLinkableElement
+---@field LinkedMontage UAnimMontage
+---@field SlotIndex int32
+---@field SegmentIndex int32
+---@field LinkMethod EAnimLinkMethod
+---@field CachedLinkMethod EAnimLinkMethod
+---@field SegmentBeginTime float
+---@field SegmentLength float
+---@field LinkValue float
+---@field LinkedSequence UAnimSequenceBase

@@ -1,0 +1,1 @@
+---@class UWeaponAttachmentFPPModifyCommandlet:UCommandlet

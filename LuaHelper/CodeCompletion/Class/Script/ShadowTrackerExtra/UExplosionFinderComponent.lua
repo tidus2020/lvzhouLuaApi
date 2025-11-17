@@ -1,0 +1,2 @@
+---@class UExplosionFinderComponent:UActorComponent
+---@field ExplosionFinder UExplosionFinder

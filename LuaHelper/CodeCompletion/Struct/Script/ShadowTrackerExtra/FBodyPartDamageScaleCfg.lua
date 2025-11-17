@@ -1,0 +1,2 @@
+---@class FBodyPartDamageScaleCfg
+---@field Scales ULuaMapHelper

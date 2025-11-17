@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BoneBlendFilter:UAnimGraphNode_BlendListBase
+---@field Node FAnimNode_BoneBlendFilter

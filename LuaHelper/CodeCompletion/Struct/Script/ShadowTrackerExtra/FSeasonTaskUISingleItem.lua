@@ -1,0 +1,8 @@
+---@class FSeasonTaskUISingleItem
+---@field TaskID int32
+---@field WeekIndex int32
+---@field DescriptionStr FString
+---@field CurProcess int32
+---@field TotalProcess int32
+---@field bIsMarkTrace bool
+---@field bHasGetTaskStr bool

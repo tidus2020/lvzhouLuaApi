@@ -1,0 +1,6 @@
+---@class UUAESkillAction_SetPlayerState:UUAESkillAction
+---@field PawnState EPawnState
+---@field SetEnter bool
+---@field DestroyAfterPhase bool
+---@field DestroyAfterSkill bool
+---@field bSetSkillPawnState bool

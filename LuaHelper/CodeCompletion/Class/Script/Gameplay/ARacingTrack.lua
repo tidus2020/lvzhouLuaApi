@@ -1,0 +1,12 @@
+---@class ARacingTrack:AActor
+---@field StartRace:fun()
+---@field PreStartRace:fun()
+---@field TrackTag FName
+---@field RaceRounds int32
+---@field RaceTotalTime float
+---@field StartCheckPoint ARacingCheckPoint
+---@field EndCheckPoint ARacingCheckPoint
+---@field VehicleClass UClass
+---@field PlayerRacingRecords ULuaArrayHelper
+---@field AllRacingPlayers ULuaMapHelper
+---@field RacingTrackVis URacingTrackVis

@@ -1,0 +1,6 @@
+---@class ULobbyFailEffectPackageShowEntity:ULobbyModelShowEntity
+---@field ReplayParticle:fun()
+---@field ClearEntity:fun()
+---@field SetDeadBoxParticleWithTimer:fun(particleStr:FString,CurTimer:FTimerHandle,SocketName:FName,InTrans:FTransform):FTimerHandle
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field DurableEffectHandle FTimerHandle

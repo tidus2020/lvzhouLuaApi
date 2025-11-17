@@ -1,0 +1,2 @@
+---@class UMobaAIProbeComponent:UAIProbeComponent
+---@field GetAreaThreatScore:fun():FString

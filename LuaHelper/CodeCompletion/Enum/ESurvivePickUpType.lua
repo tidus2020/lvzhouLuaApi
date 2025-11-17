@@ -1,0 +1,15 @@
+---@class ESurvivePickUpType
+---@field SPUT_RifileGun int32
+---@field SPUT_SubmachineGun int32
+---@field SPUT_SniperGun int32
+---@field SPUT_Shotgun int32
+---@field SPUT_Pistol int32
+---@field SPUT_Helmet int32
+---@field SPUT_Chest int32
+---@field SPUT_Scop int32
+---@field SPUT_Bandage int32
+---@field SPUT_MedicalBag int32
+---@field SPUT_MedicalBox int32
+---@field SPUT_EnegyDrink int32
+---@field SPUT_PainKillerPills int32
+---@field SPUT_Adrenaline int32

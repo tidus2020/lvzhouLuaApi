@@ -1,0 +1,21 @@
+---@class UGC_PCVerEditor_Key_Enter_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field GetInputEventFromPointerEvent:fun(NewParam1:FPointerEvent):FInputEvent
+---@field GetInputEventFromKeyEvent:fun(NewParam:FKeyEvent):FInputEvent
+---@field OnPreviewKeyDown:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field OnPreviewMouseButtonDown:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnMouseButtonUp:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnKeyUp:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field Button_0 UButton
+---@field Button_Edit UNewButton
+---@field MouseLeftButton UImage
+---@field MouseMidButton UImage
+---@field MouseRightButton UImage
+---@field MouseWheel UImage
+---@field MouseWheelDown UImage
+---@field MouseWheelUp UImage
+---@field TextBlock_Key UTextBlock
+---@field TextBlock_MouseName UTextBlock
+---@field UGCKeyDisplay UGC_PCVerEditor_Key_Display_UIBP_C
+---@field WidgetSwitcher_Display UWidgetSwitcher
+---@field WidgetSwitcher_Key UWidgetSwitcher

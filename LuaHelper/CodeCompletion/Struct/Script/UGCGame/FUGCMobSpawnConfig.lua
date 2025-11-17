@@ -1,0 +1,4 @@
+---@class FUGCMobSpawnConfig
+---@field SpawnParam FUGCMobSpawnParam
+---@field Weight int32
+---@field AttrConfigList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EUGCMobileGamePhase
+---@field None int32
+---@field Loading int32
+---@field Gaming int32

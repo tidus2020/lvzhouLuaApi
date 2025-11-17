@@ -1,0 +1,2 @@
+---@class UMovieSceneEventBlueprintExtension:UBlueprintExtension
+---@field EventSections ULuaArrayHelper

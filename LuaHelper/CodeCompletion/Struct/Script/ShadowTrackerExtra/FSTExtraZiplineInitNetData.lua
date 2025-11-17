@@ -1,0 +1,7 @@
+---@class FSTExtraZiplineInitNetData
+---@field StartPointLocation FVector
+---@field EndPointLocation FVector
+---@field StartPointRotation FRotator
+---@field EndPointRotation FRotator
+---@field CableEndLocationA FVector
+---@field CableEndLocationB FVector

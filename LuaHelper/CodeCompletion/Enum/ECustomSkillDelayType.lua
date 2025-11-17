@@ -1,0 +1,4 @@
+---@class ECustomSkillDelayType
+---@field EDelayNone int32
+---@field EDelayPunish int32
+---@field EDelayAlways int32

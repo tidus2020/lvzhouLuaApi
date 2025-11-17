@@ -1,0 +1,3 @@
+---@class UMaterialMergeOptions:UObject
+---@field Method EMaterialBakeMethod
+---@field BlendMode EBlendMode

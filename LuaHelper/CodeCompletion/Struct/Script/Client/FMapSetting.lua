@@ -1,0 +1,3 @@
+---@class FMapSetting
+---@field MapName FString
+---@field ConsoleSetting ULuaArrayHelper

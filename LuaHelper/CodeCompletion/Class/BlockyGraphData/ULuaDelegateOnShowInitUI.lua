@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnShowInitUI
+---@field Add:fun(Callback:fun(bIsShow:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsShow:bool),DelegateWrapper:UObject)

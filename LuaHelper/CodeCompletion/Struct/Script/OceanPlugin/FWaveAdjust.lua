@@ -1,0 +1,3 @@
+---@class FWaveAdjust
+---@field TimeScaleOffset float
+---@field Offset float

@@ -1,0 +1,4 @@
+---@class EPDPoseDriverType
+---@field SwingAndTwist int32
+---@field SwingOnly int32
+---@field Translation int32

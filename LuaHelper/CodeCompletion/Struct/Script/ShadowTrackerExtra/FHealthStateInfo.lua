@@ -1,0 +1,3 @@
+---@class FHealthStateInfo
+---@field HealthState EMobStateType
+---@field HealthThreshold int32

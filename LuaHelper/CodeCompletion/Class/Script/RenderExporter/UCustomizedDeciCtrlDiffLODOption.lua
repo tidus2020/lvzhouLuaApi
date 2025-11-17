@@ -1,0 +1,3 @@
+---@class UCustomizedDeciCtrlDiffLODOption:UCustomizedDeciCtrlDiffBaseOption
+---@field bImportNewMesh bool
+---@field bForceInsertLOD bool

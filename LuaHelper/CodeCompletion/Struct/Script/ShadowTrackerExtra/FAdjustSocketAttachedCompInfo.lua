@@ -1,0 +1,10 @@
+---@class FAdjustSocketAttachedCompInfo
+---@field AdjustFromSlot EAvatarSlotType
+---@field bFromSlotMustUseAdjustSocketAttachedCompFeature bool
+---@field AdjustToSlot EAvatarSlotType
+---@field bToSlotMustUseAdjustSocketAttachedCompFeature bool
+---@field AdjustSocketName FName
+---@field CustomParamMatchName FName
+---@field bUseParamIfNotConfig bool
+---@field bUseParamTransform bool
+---@field ParamAdjustSocketTransform FTransform

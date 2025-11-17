@@ -1,0 +1,6 @@
+---@class ETrackToggleAction
+---@field ETTA_Off int32
+---@field ETTA_On int32
+---@field ETTA_Toggle int32
+---@field ETTA_Trigger int32
+---@field ETTA_MAX int32

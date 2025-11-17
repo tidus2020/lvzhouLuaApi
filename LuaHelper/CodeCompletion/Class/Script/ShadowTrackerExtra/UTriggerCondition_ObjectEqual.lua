@@ -1,0 +1,3 @@
+---@class UTriggerCondition_ObjectEqual:UTriggerCondition
+---@field CompareKeyName FString
+---@field ExtraMsg FString

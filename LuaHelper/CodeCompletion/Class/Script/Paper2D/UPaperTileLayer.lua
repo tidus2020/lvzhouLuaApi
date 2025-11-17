@@ -1,0 +1,17 @@
+---@class UPaperTileLayer:UObject
+---@field LayerName FText
+---@field LayerWidth int32
+---@field LayerHeight int32
+---@field bHiddenInEditor uint8
+---@field bHiddenInGame uint8
+---@field bLayerCollides uint8
+---@field bOverrideCollisionThickness uint8
+---@field bOverrideCollisionOffset uint8
+---@field CollisionThicknessOverride float
+---@field CollisionOffsetOverride float
+---@field LayerColor FLinearColor
+---@field AllocatedWidth int32
+---@field AllocatedHeight int32
+---@field AllocatedCells ULuaArrayHelper
+---@field TileSet_DEPRECATED UPaperTileSet
+---@field AllocatedGrid_DEPRECATED ULuaArrayHelper

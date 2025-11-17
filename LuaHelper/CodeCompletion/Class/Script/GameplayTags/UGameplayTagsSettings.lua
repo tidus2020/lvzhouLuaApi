@@ -1,0 +1,12 @@
+---@class UGameplayTagsSettings:UGameplayTagsList
+---@field ImportTagsFromConfig bool
+---@field WarnOnInvalidTags bool
+---@field InvalidTagCharacters FString
+---@field CategoryRemapping ULuaArrayHelper
+---@field FastReplication bool
+---@field GameplayTagTableList ULuaArrayHelper
+---@field GameplayTagRedirects ULuaArrayHelper
+---@field CommonlyReplicatedTags ULuaArrayHelper
+---@field NumBitsForContainerSize int32
+---@field NetIndexFirstBitSegment int32
+---@field GameplayTagDontNeedFastReplicationList ULuaArrayHelper

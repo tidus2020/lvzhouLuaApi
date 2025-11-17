@@ -1,0 +1,4 @@
+---@class FVehiclePlateConfig
+---@field CustomMat UMaterialInterface
+---@field NameColor FSlateColor
+---@field NameFontInfo FSlateFontInfo

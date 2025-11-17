@@ -1,0 +1,8 @@
+---@class UMovieSceneCameraAnimSection:UMovieSceneSection
+---@field AnimData FMovieSceneCameraAnimSectionData
+---@field CameraAnim_DEPRECATED UCameraAnim
+---@field PlayRate_DEPRECATED float
+---@field PlayScale_DEPRECATED float
+---@field BlendInTime_DEPRECATED float
+---@field BlendOutTime_DEPRECATED float
+---@field bLooping_DEPRECATED bool

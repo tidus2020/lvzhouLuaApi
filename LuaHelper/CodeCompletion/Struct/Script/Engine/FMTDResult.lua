@@ -1,0 +1,3 @@
+---@class FMTDResult
+---@field Direction FVector
+---@field Distance float

@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShield_Taser_C:UUAECharacterAnimListComponent

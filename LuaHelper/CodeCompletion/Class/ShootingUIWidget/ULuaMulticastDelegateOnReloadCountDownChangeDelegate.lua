@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReloadCountDownChangeDelegate
+---@field Add:fun(Callback:fun(CountDownValue:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CountDownValue:FText),DelegateWrapper:UObject)

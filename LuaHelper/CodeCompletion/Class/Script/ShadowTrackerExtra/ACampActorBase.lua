@@ -1,0 +1,8 @@
+---@class ACampActorBase:AActor
+---@field OnGameModeStateChanged:fun(State:FName)
+---@field SetCampActorInfo:fun(CampType:uint8,CompID:uint8)
+---@field OnRep_CampActorInfo:fun()
+---@field CampActorInfo FCampActorInfo
+---@field CampGameModeState FName
+---@field CampDead bool
+---@field CampReportedBattleResult bool

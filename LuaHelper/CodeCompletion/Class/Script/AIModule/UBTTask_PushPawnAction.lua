@@ -1,0 +1,2 @@
+---@class UBTTask_PushPawnAction:UBTTask_PawnActionBase
+---@field Action UPawnAction

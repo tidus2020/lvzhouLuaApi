@@ -1,0 +1,6 @@
+---@class UUAEAttachActorUI:UActorPositionWidget
+---@field bTickUpdateAll bool
+---@field bHideOutScreen bool
+---@field IsOutScreen bool
+---@field IsBackScreen bool
+---@field WorldContext UObject

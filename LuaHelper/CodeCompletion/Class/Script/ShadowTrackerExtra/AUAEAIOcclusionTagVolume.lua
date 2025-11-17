@@ -1,0 +1,2 @@
+---@class AUAEAIOcclusionTagVolume:AVolume
+---@field OcclusionTag FString

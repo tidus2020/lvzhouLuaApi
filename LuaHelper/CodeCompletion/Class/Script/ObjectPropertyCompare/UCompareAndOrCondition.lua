@@ -1,0 +1,6 @@
+---@class UCompareAndOrCondition:UCompareBaseCondition
+---@field bUseNot bool
+---@field LogicAndOr ECompareLogicAndOr
+---@field ConditionInstanceList ULuaArrayHelper
+---@field ParamList ULuaArrayHelper
+---@field ParamIndexList ULuaArrayHelper

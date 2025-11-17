@@ -1,0 +1,2 @@
+---@class UEditorUtilityBlueprintFactory:UFactory
+---@field ParentClass UClass

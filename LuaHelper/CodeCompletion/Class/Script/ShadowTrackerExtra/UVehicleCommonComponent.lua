@@ -1,0 +1,128 @@
+---@class UVehicleCommonComponent:UVehicleComponent
+---@field CantTakeDamage:fun():bool
+---@field OnRep_VehiclePartDestroyStates:fun()
+---@field OnRep_VehiclePartCurrentHP:fun()
+---@field GetVehicleHitPartIdxByHitResult:fun(ImpactResult:FHitResult):int32
+---@field VehicleTakeDamageFromPart:fun(Damage:float,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field VehiclePartTakeRadialDamage:fun(Damage:float,Origin:FVector,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field VehiclePartTakeDamage:fun(Damage:float,HitPartIndex:int32,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field OnRep_IsRepairing:fun()
+---@field SetIsRepairing:fun(InIsRepairing:bool)
+---@field GetIsRepairing:fun():bool
+---@field DestroyAllWindows:fun()
+---@field WindowTakeRadialDamage:fun(Damage:float,Origin:FVector,Radius:float)
+---@field WindowTakeDamage:fun(Damage:float,WindowIdx:int32,IsRadial:bool)
+---@field OnRep_WindowsCurrentHP:fun()
+---@field RefreshWheelState:fun()
+---@field GetWheelsHPNum:fun():int32
+---@field GetFuelConsumeFactor:fun():float
+---@field SetFuelConsumeFactor:fun(InFuelConsumeFactor:float)
+---@field GetFuelMax:fun():float
+---@field GetFuel:fun():float
+---@field GetWheelHPMax:fun(WheelIdx:int32):float
+---@field GetWheelHP:fun(WheelIdx:int32):float
+---@field GetVehicleHPMax:fun():float
+---@field GetVehicleHP:fun():float
+---@field IsDontConsumeFuel:fun():bool
+---@field IsDontDamage:fun():bool
+---@field NoFuel:fun():bool
+---@field IsDestroyed:fun():bool
+---@field SetFuelByPercent:fun(percent:float)
+---@field BP_ConsumeFuel:fun(value:float)
+---@field SetWheelHP:fun(WheelIndex:int32,WheelHP:float)
+---@field Maintenance:fun(addpercenthp:float,fixtire:bool,causer:AController)
+---@field RPC_Multicast_VehicleWheelTakeDamage:fun(Damage:float,LeftHP:int32,LeftWheelHP:int32,DamageType:int32,DamageCauser:AActor,EventInstigator:AController)
+---@field RPC_Multicast_VehicleTakeDamage:fun(Damage:float,LeftHP:int32,DamageType:int32,DamageAdditionalParam:int32,DamageCauser:AActor,EventInstigator:AController)
+---@field VehicleTakeDamage:fun(Damage:float,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field TakeDamageByHitPart:fun(Damage:float,HitPart:uint8,IgnoreWheels:bool,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field TakeDamageByBoneName:fun(Damage:float,BoneName:FName,IgnoreWheels:bool,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field OnRep_ShouldShowExitVehicle:fun()
+---@field SetShouldShowExitVehicle:fun(should:bool)
+---@field GetShowExitVehicle:fun():bool
+---@field OnRep_ShouldShowChangeSeatVehicle:fun()
+---@field SetShouldShowChangeSeatVehicle:fun(should:bool)
+---@field OnRep_RefuelingChanged:fun()
+---@field OnRep_Fuel:fun()
+---@field SetRefuelState:fun(bNewRefueling:bool)
+---@field SetFuel:fun(NewFuel:float)
+---@field SetFuelMax:fun(fulemax:float)
+---@field GetWheelsCurrentHP:fun(ReturnValue:ULuaArrayHelper)
+---@field OnRep_InCharging:fun()
+---@field IsInCharging:fun():bool
+---@field SetInCharging:fun(bIn:bool)
+---@field OnRep_WheelsCurrentHP:fun()
+---@field GetLastDamageVehiclePlayerKey:fun():FString
+---@field OnRep_HP:fun()
+---@field SetHP:fun(curhp:float)
+---@field GetHPMax:fun():float
+---@field SetHPMax:fun(maxhp:float)
+---@field VehicleHPChangedDelegate ULuaMulticastDelegateVehicleHPChangedDelegate
+---@field UGC_OnVehicleHPChangedDelegate ULuaMulticastDelegateUGC_OnVehicleHPChangedDelegate @ 载具血量变化;生效范围C;@param HP 当前血量;@param HPMax 最大血量
+---@field VehicleFuelChangedDelegate ULuaMulticastDelegateVehicleFuelChangedDelegate
+---@field UGC_OnVehicleFuelChangedDelegate ULuaMulticastDelegateUGC_OnVehicleFuelChangedDelegate @ 载具油量变化;生效范围C;@param Fuel 当前血量;@param FuelMax 最大血量
+---@field VehicleWheelsHPChangedDelegate ULuaMulticastDelegateVehicleWheelsHPChangedDelegate
+---@field UGC_OnVehicleWheelsHPChangedDelegate ULuaMulticastDelegateUGC_OnVehicleWheelsHPChangedDelegate @ 生效范围C;载具轮子血量发生变化
+---@field VehicleHPFuelChangedDelegate ULuaMulticastDelegateVehicleHPFuelChangedDelegate
+---@field VehicleTakeDamageDelegate ULuaMulticastDelegateVehicleTakeDamageDelegate
+---@field VehicleChargingStateChangedDelegate ULuaMulticastDelegateVehicleChargingStateChangedDelegate
+---@field UGC_OnVehicleFuelUsedUpDelegate ULuaMulticastDelegateUGC_OnVehicleFuelUsedUpDelegate @ 生效范围CS;油量消耗完
+---@field UnmannedVehicleHPChangedDelegate ULuaMulticastDelegateUnmannedVehicleHPChangedDelegate
+---@field UnmannedVehicleFuelChangedDelegate ULuaMulticastDelegateUnmannedVehicleFuelChangedDelegate
+---@field DontDamage bool
+---@field ShouldShowVehicleHp bool
+---@field bIgnoreSelfVehicleWeaponDamage bool
+---@field bOBNeedRefreshEnterLeaveFlyVehicle bool
+---@field HPMax float
+---@field HP float
+---@field WheelsCurrentHP ULuaArrayHelper
+---@field bInCharging bool
+---@field DontConsumeFuel bool
+---@field ShouldShowVehicleFuel bool
+---@field bCanUseAddFuelItem bool
+---@field bCanUseMaintenanceItem bool
+---@field bRedHPWhenLowHP bool
+---@field bDontConsumeBreathInVehicle bool
+---@field FuelMax float
+---@field Fuel float
+---@field bRefueling bool
+---@field bReplicatedFuelLowFrequency bool
+---@field ReplicatedFuelDiffPerecent int32
+---@field FuelDiffBasePerecent int32
+---@field LastReplicatedFuelPercent int32
+---@field FuelConsumeFactor float
+---@field ShouldShowVehicleHandbrake bool
+---@field ShouldHideClassicControlPanel bool
+---@field ShouldShowExitVehicle bool
+---@field ShouldShowChangeSeatVehicle bool
+---@field bExitVehicleIgnoreVelocityCheck bool
+---@field ForceUseTPP bool
+---@field bForbidLeanOutWhenTurnOver bool
+---@field ForbidLeanOutAngleThreshold float
+---@field bForceSwitchTPPIgnoreLock bool
+---@field MaterialDamageConfig ULuaArrayHelper
+---@field LastHitCauser AActor
+---@field bEnableDamageCameraShake bool
+---@field DamageCameraShakeBlackList ULuaArrayHelper
+---@field DamageCameraShake_DamageType ULuaMapHelper
+---@field DamageCameraShake_InnerRadius float
+---@field DamageCameraShake_OuterRadius float
+---@field DamageCameraShake_FallOff float
+---@field WheelsHP ULuaArrayHelper
+---@field ShouldBeUnWalkableWhenDriving bool
+---@field CheckWalkableInterval float
+---@field UnWalkableVelocity float
+---@field WindowsCurrentHP ULuaArrayHelper
+---@field bIsRepairing bool
+---@field RepairingPlayerNum int32
+---@field VehicleRepairedDelegate ULuaMulticastDelegateVehicleRepairedDelegate
+---@field EnableVehiclePartDamage bool
+---@field VehiclePartRadialDamageDisSqr float
+---@field VehiclePartPointDamageDisSqr float
+---@field VehicleParts ULuaArrayHelper
+---@field ReportDetroyVehiclePartTaskID int32
+---@field ReportFixVehiclePartTaskID int32
+---@field bShowDamageNumber bool
+---@field VehiclePartCurrentHP ULuaArrayHelper
+---@field VehiclePartDestroyStates ULuaArrayHelper
+---@field IsVehiclePartDamage bool
+---@field AttrModifyComponent UAttrModifyComponent

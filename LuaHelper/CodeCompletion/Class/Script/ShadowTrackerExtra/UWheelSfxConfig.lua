@@ -1,0 +1,2 @@
+---@class UWheelSfxConfig:UDataAsset
+---@field WheelSfxOnSurface ULuaArrayHelper

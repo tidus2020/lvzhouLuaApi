@@ -1,0 +1,13 @@
+---@class UGC_PCVerEditor_Key_Item_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field BindTextBlockToProperty_SpeedFloat:fun(TextBlock:UTextBlock,Scaling:float)
+---@field Image_border_yellow UImage
+---@field Image_Picture UImage
+---@field Image_Wire UImage
+---@field JumpBtn UNewButton
+---@field JumpTips UCanvasPanel
+---@field PCVerEditor_Key_01 UGC_PCVerEditor_Key_Enter_UIBP_C
+---@field PCVerEditor_Key_02 UGC_PCVerEditor_Key_Enter_UIBP_C
+---@field TextBlock_Attention UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field UGCMobilePropertyBindableWidget_0 UUGCMobilePropertyBindableWidget

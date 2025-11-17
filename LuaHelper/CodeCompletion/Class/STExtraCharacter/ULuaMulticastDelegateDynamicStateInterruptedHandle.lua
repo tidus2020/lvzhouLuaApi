@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDynamicStateInterruptedHandle
+---@field Add:fun(Callback:fun(state:FGameplayTag),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(state:FGameplayTag),DelegateWrapper:UObject)

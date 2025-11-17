@@ -1,0 +1,10 @@
+---@class FCharAnimModifyData
+---@field AppliedGameMode int32
+---@field AnimLayer EAnimLayerType
+---@field ModifyAnimListType ECharaAnimListType
+---@field AnimType ECharacterAnimType
+---@field PoseType ECharacterPoseType
+---@field JumpType ECharacterJumpType
+---@field JumpPhase ECharacterJumpPhase
+---@field PoseAnimSoftPtr UAnimationAsset
+---@field AnimAssetHardPtr UAnimationAsset

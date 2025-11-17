@@ -1,0 +1,8 @@
+---@class ULightspeedPolyLODRecipe:UObject
+---@field StaticMeshes ULuaArrayHelper
+---@field SkeletalMeshes ULuaArrayHelper
+---@field bUseSourceMeshData bool
+---@field bBatchProcessing bool
+---@field bIgnoreLOD0 bool
+---@field EditorOnlySettings FLODRecipeSettings
+---@field Key FGuid

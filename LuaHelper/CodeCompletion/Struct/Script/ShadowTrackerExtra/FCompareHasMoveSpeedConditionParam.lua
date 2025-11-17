@@ -1,0 +1,3 @@
+---@class FCompareHasMoveSpeedConditionParam
+---@field bCheckVehicle bool
+---@field MoveSpeedSq float

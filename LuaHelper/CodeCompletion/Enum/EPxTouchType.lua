@@ -1,0 +1,5 @@
+---@class EPxTouchType
+---@field TouchStart int32
+---@field TouchMoved int32
+---@field TouchEnd int32
+---@field TouchCanceled int32

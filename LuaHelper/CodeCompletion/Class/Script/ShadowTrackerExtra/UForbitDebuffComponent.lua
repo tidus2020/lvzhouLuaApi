@@ -1,0 +1,21 @@
+---@class UForbitDebuffComponent:UActorComponent
+---@field SetCanEditLimitTipID:fun(TipsID:int32)
+---@field CheckForbitComponentCanEditItemLimitCount:fun(InTargetItem:FItemDefineID,InTargetBackpack:UBackpackComponent):bool
+---@field CheckForbitComponentPickupItemLimitedCount:fun(InTargetItem:FItemDefineID,InTargetBackpack:UBackpackComponent,InTargetPickupCount:int32,OutLimitedItemCount:int32,CurFPickupItemListLimitList:ULuaArrayHelper):bool,int32
+---@field GetForbitComponentPickupItemListLimitedCount:fun(InTargetItem:FItemDefineID,InTargetBackpack:UBackpackComponent,InTargetPickupCount:int32,OutLimitedItemCount:int32,CurFPickupItemListLimitList:ULuaArrayHelper):bool,int32
+---@field RemoveForbitCanEditListItem:fun(itemID:int32)
+---@field AddForbitCanEditListItem:fun(itemID:int32)
+---@field OnRep_ForbitCanEditItemIDList:fun()
+---@field SetForbitPickUpLimitItem:fun(ForbitState:bool)
+---@field SetForbitVocieVisual:fun(ForbitState:bool)
+---@field ForbitVocieVisual bool
+---@field ForbitPickUpLimitItem bool
+---@field IsUseWhiteList bool
+---@field FPickupItemListLimitList ULuaArrayHelper
+---@field ForbitCanEditItemIDList ULuaArrayHelper
+---@field CanEditLimitTipID int32
+---@field WhiteListLimitTipID int32
+---@field ForbitCanEditWhiteIDList ULuaArrayHelper
+---@field ForbitCanEditWhiteTag FName
+---@field CanEditLimitTipIDConfigMap ULuaMapHelper
+---@field OwnerPlayerController ASTExtraPlayerController

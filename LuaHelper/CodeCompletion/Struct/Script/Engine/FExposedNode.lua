@@ -1,0 +1,2 @@
+---@class FExposedNode
+---@field ExposedType EExposedType

@@ -1,0 +1,4 @@
+---@class FMeleeCombatPhaseInfo_ForFRR
+---@field PhaseIndex int8
+---@field bIsJumpingPhase uint8
+---@field bFlag uint8

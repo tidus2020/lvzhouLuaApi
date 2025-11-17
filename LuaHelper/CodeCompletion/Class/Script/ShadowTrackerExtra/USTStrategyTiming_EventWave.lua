@@ -1,0 +1,11 @@
+---@class USTStrategyTiming_EventWave:USTStrategyTiming
+---@field ChangePeriodDuration:fun(NewPeriodDuration:float)
+---@field OnSpawnEventBroadcast:fun(SpawnerID:int32)
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field EventID int32
+---@field EventName FString
+---@field bFirstDelay uint8
+---@field FirstDelayDuration float
+---@field bLoop uint8
+---@field PeriodDuration float

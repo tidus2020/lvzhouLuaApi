@@ -1,0 +1,6 @@
+---@class UFontFace:UObject
+---@field SourceFilename FString
+---@field Hinting EFontHinting
+---@field LoadingPolicy EFontLoadingPolicy
+---@field LayoutMethod EFontLayoutMethod
+---@field FontFaceData_DEPRECATED ULuaArrayHelper

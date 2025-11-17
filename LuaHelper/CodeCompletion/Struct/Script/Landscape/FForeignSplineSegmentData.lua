@@ -1,0 +1,4 @@
+---@class FForeignSplineSegmentData
+---@field ModificationKey FGuid
+---@field MeshComponents ULuaArrayHelper
+---@field Identifier ULandscapeSplineSegment

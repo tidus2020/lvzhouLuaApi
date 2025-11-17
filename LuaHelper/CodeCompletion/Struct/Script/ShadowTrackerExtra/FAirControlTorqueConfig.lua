@@ -1,0 +1,19 @@
+---@class FAirControlTorqueConfig
+---@field RollForceScale float
+---@field PitchForceScale float
+---@field SpeedToRollForceMap FMappedData
+---@field SpeedToPitchForceMap FMappedData
+---@field SpeedToRollDampingMap FMappedData
+---@field SpeedToPitchDampingMap FMappedData
+---@field SpeedToYawDampingMap FMappedData
+---@field RollTargetForceMap FMappedData
+---@field PitchTargetForceMap FMappedData
+---@field RollToPitchForceMap FMappedData
+---@field bEnableAutoReturn_Roll bool
+---@field AutoReturnTorqueMassScale_Roll float
+---@field AutoReturnTorqueMassScale_RollPow float
+---@field AutoReturnTargetTorqueMap_Roll FMappedData
+---@field bEnableAutoReturn_Pitch bool
+---@field AutoReturnTorqueMassScale_Pitch float
+---@field AutoReturnTorqueMassScale_PitchPow float
+---@field AutoReturnTargetTorqueMap_Pitch FMappedData

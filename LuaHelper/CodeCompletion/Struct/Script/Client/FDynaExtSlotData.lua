@@ -1,0 +1,7 @@
+---@class FDynaExtSlotData
+---@field LayoutData FDynaAnchorData
+---@field SizeToContent bool
+---@field Visible bool
+---@field ZOrder int32
+---@field EnableAutoLoad bool
+---@field AutoLoadInfo FDynaAutoLoadInfo

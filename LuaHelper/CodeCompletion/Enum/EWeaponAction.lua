@@ -1,0 +1,13 @@
+---@class EWeaponAction
+---@field WA_None int32
+---@field WA_EquipWeapon int32
+---@field WA_UnEquipWeapon int32
+---@field WA_Shoot int32
+---@field WA_IdleToNoneIdle int32
+---@field WA_NoneShoot int32
+---@field WA_Reload int32
+---@field WA_ReloadEnd int32
+---@field WA_AutoShoot int32
+---@field WA_DropWeapon int32
+---@field WA_StopShoot int32
+---@field WA_StopShootCommon int32

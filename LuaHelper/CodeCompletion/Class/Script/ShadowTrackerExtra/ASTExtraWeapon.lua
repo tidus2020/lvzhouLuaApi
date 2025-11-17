@@ -1,0 +1,431 @@
+---@class ASTExtraWeapon:AActor
+---@field GetDefaultAvatarListFromWeapon:fun(DefaultAvatarList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetMeshConfigResultFromWeapon:fun(ItemID:int32):FCustomWeaponMeshResult
+---@field IsUseCustomWeaponMesh:fun():bool
+---@field ForceOverrideCharacterAnim:fun(InAnimAsset:UAnimationAsset,AnimType:ECharacterAnimType,PoseType:ECharacterPoseType):UAnimationAsset
+---@field RefreshWeaponMeshPCShadowConfig:fun()
+---@field ShouldPlayTurningAnim:fun():bool
+---@field GetGameplayTags:fun():FGameplayTagContainer
+---@field CanUsingOnOwnerPawnDying:fun():bool
+---@field ExclusiveHold:fun():bool
+---@field GetOwnerRoleSafety:fun():ENetRole
+---@field GetBlockMomentumScale:fun():float
+---@field BlockDamageAmount:fun(Damage:float,DamageType:int32,DamageApplierLoc:FVector,ValidDis:float):float
+---@field CanBlockDamage:fun():bool
+---@field OverrideActionSound:fun(Action:EWeaponAction):UAkAudioEvent
+---@field GetCustomCharacterSwitchAnimTypeFromEntity:fun():ECharacterAnimType
+---@field LogAllGameplayState:fun()
+---@field OldWeaponStateEnterCheck:fun(GameplayState:FGameplayTag):bool
+---@field GetIsNoRepLocalState:fun(GameplayState:FGameplayTag):bool
+---@field ForceRefreshEffect:fun()
+---@field LocalReSimulateRepGameplayState:fun()
+---@field LocalClearAllGameplayState:fun()
+---@field ClearGameplayStateDisabled:fun()
+---@field SetGameplayStateDisabled:fun(GameplayState:FGameplayTag,bNewDisabled:bool)
+---@field HasGameplayState:fun(GameplayState:FGameplayTag):bool
+---@field AllowGameplayState:fun(GameplayState:FGameplayTag):bool
+---@field IsGameplayStateDisabled:fun(GameplayState:FGameplayTag):bool
+---@field InterruptAllGameplayState:fun()
+---@field InterruptGameplayState:fun(GameplayState:FGameplayTag):bool
+---@field LeaveGameplayState:fun(GameplayState:FGameplayTag):bool
+---@field EnterGameplayState:fun(GameplayState:FGameplayTag):bool
+---@field SetCustomWeaponUseBtnImagePath:fun(Path:FString)
+---@field OnRep_SourceDropedByPlayer:fun()
+---@field RevertWeaponMeshAbsoluteOp:fun()
+---@field OnRep_WeaponSkinKillCount:fun()
+---@field IsOnwerPlayerDynamicMoveBaseMoving:fun():bool
+---@field IsOnwerPlayerHasDynamicMoveBase:fun():bool
+---@field GetMaxWeaponParamCacheNum:fun():int32
+---@field GetWeaponParamCacheBB:fun(InFrameCounter:int32,InShootID:int32,PelletID:int32,AutoCreateBB:bool):UUAEBlackboard
+---@field IsHoldByChracter:fun():bool
+---@field SetIsHoldByChracter:fun(ishold:bool)
+---@field SetAnimIdle:fun(idle:UAnimSequence)
+---@field CheckStateSyncAvailable:fun():bool
+---@field SetAvatarAndOuterVisiblity:fun(IsVisible:bool,MaskValue:uint8)
+---@field WeaponUpdateGARepData:fun()
+---@field OnRep_WeaponGARepData:fun()
+---@field OnUpdateWeaponGAs:fun(TargetSlot:ESurviveWeaponPropSlot)
+---@field IsInspectingWeapon:fun():bool
+---@field GetWeaponInspectComponent:fun():UWeaponInspectComponent
+---@field NotifyWeaponCustomFloatDataChange:fun(DataName:FString,DataValue:float)
+---@field IsEnableVaultHolding:fun(VaultKey:FString):bool
+---@field RPC_ClientChangeAdditionalSwitch:fun(AdditionalSwitch:bool)
+---@field GetWeaponAbilityHandleByParentClass:fun(ParentClass:UClass):ULuaArrayHelper
+---@field GetTopPriorityWeaponAbilityHandleByClass:fun(InClass:UClass):UBackpackWeaponAbilityHandle
+---@field GetWeaponAbilityHandleByID:fun(AbilityID:int32):UBackpackWeaponAbilityHandle
+---@field GetWeaponAbilityHandle:fun(InWeaponAbilityRepType:EWeaponAbilityRepType):UBackpackWeaponAbilityHandle
+---@field GetAvatarComp:fun():UWeaponAvatarComponent
+---@field DisuseAllWeaponAttachmentsOnServer:fun(Reason:EBattleItemDisuseReason)
+---@field CheckEnableOnSwitch:fun(bCallFromDSOnly:bool):bool
+---@field ToggleHiddenDebugStackLock:fun(bLock:bool)
+---@field CheckNeedDestroyWeaponWhenDisuseOnServer:fun():bool
+---@field IsWeaponOwnerAI:fun():bool
+---@field IsWeaponOwnerMLAI:fun():bool
+---@field GetWeaponCustomFloatData:fun(Info:FString):float
+---@field ShouldSyncOnwerAccPrepareState:fun():bool
+---@field ServerDoRepOnce_CreateWeaponData:fun()
+---@field LockChangeWeaponStateNotify:fun(bLock:bool,bFlushNotify:bool)
+---@field OnChangeWeaponStateNotify:fun()
+---@field GetSwitchFromBackpackToIdleTimeAsAdditionalTarget:fun(WithAnimAdjust:bool):float
+---@field GetSwitchFromIdleToBackpackTime:fun(WithAnimAdjust:bool):float
+---@field GetSwitchFromBackpackToIdleTime:fun(WithAnimAdjust:bool):float
+---@field GetSwitchAnimPlayRate:fun(bWantEquip:bool,AnimLength:float):float
+---@field CheckCanCooperateAsAdditionalWeaponWithTargetWeapon:fun(TargetWeapon:ASTExtraWeapon):bool
+---@field BlueprintClearWeaponAttrModifier:fun():bool
+---@field SetCharacterAttrModifier:fun(ModifierName:FString,IsEnable:bool)
+---@field SetCharacterAttrModifiers:fun(ModifierNames:ULuaArrayHelper,bNewEnable:bool)
+---@field BlueprintSetWeaponAttrModifierEnable:fun(AttrModifierID:FString,bNewEnable:bool):bool
+---@field ClearWeaponAttrModifier:fun()
+---@field SetWeaponAttrModifierEnable:fun(AttrModifierID:FString,Enable:bool)
+---@field GetWeaponAttrModifyConfigList:fun():ULuaArrayHelper
+---@field GetWeaponSkillIndex:fun():int32
+---@field GetClientWeaponHandle:fun():UBattleItemHandleBase
+---@field GetWeaponHandleCDO:fun():UBattleItemHandleBase
+---@field WeaponTickOptimizationOnEquipOrUnEquip:fun(bEquip:bool)
+---@field CheckWeaponMainMeshLoadFinished:fun():bool
+---@field GetWeaponDetailInfo:fun(bWithExtra:bool,bWithExtraPart:bool):FString
+---@field SetWeaponCastShadow:fun(bCastShadow:bool,bCastHiddenShadow:bool)
+---@field GetIsEnableInspect:fun():bool
+---@field OnPostReconnect:fun(ReconnectData:FWeaponReconnectReplicateData)
+---@field GetStaticMeshPath:fun():FString
+---@field WhetherCheckLockTakeOutWeapon:fun():bool
+---@field GetSKMeshPath:fun():FString
+---@field GetAvailableWeaponAttachment:fun():ULuaArrayHelper
+---@field GetColorByTeamID:fun(TeamID:int32):FLinearColor
+---@field GetNetSyncTypeSpecificID:fun(SocketType:EWeaponAttachmentSocketType):int32
+---@field HandlePutOnOffAttachmentHandle:fun(AttachmentHandle:UBattleItemHandleBase,bPutOn:bool)
+---@field RefreshWeaponMainMeshUpdate:fun(Time:float)
+---@field SetWeaponMeshUpdateEnabled:fun(InEnabled:bool)
+---@field OnRep_AvatarMeshChanged:fun()
+---@field GetOwnerPlayerName:fun():FString
+---@field GetWeaponSkeletalMeshComponentWithNewFPP:fun(bConsiderState:bool):USkeletalMeshComponent
+---@field GetWeaponSkeletalMeshComponent:fun():USkeletalMeshComponent
+---@field GetWeaponStaticMeshComponent:fun():UStaticMeshComponent
+---@field GetOwnerName:fun():FString
+---@field SetWeaponEntityComponent:fun(NewComp:UWeaponEntity)
+---@field GetWeaponEntityComponent:fun():UWeaponEntity
+---@field GetWeaponItemID:fun():int32
+---@field GetWeaponName:fun():FString
+---@field GetWeaponAttachmentIDBySocketType:fun(SocketType:EWeaponAttachmentSocketType):FItemDefineID
+---@field GetItemDefineID:fun():FItemDefineID
+---@field RPC_OwnerClientSyncFreshWeaponStateForRep:fun(State:EFreshWeaponStateType)
+---@field ReceiveClientStartFireShootType:fun(shootType:uint8)
+---@field RPC_ClientStartFire:fun(param:FChangeWeaponStateRPCParam,InShootType:uint8)
+---@field RPC_ClientChangeFreshWeaponState:fun(State:EFreshWeaponStateType,param:FChangeWeaponStateRPCParam)
+---@field RPC_ClientSyncPostFireHandledTime:fun(InPostFireHandledTime:float)
+---@field PlayLocalShellDropFX:fun()
+---@field GetWeaponMeshRootComponentOtherHand:fun():UMeshComponent
+---@field GetWeaponMeshComponentOtherHand:fun():UMeshComponent
+---@field GetWeaponMeshComponent:fun():UMeshComponent
+---@field GetWeaponDynamicAnimListManager:fun():UWeaponDynamicAnimListManager
+---@field GetWeaponAnimLayer:fun():EAnimLayerType
+---@field OnReceiveChangeWeaponStateParam:fun(InParam:FChangeWeaponStateRPCParam,State:EFreshWeaponStateType)
+---@field PostSendChangeWeaponStateRPCOnServer:fun()
+---@field GenerateChangeWeaponStateParam:fun(InParam:FChangeWeaponStateRPCParam,State:EFreshWeaponStateType):FChangeWeaponStateRPCParam
+---@field ChangeSequenceStateInner:fun(LastStateType:EFreshWeaponStateType)
+---@field ChangeSequenceState:fun(StateType:EFreshWeaponStateType):bool
+---@field GetOwnerProxy:fun():UWeaponOwnerProxy
+---@field GetOwnerPlayerController:fun():APlayerController
+---@field GetOwnerController:fun():AController
+---@field GetOwnerPawn:fun():APawn
+---@field GetOwnerActor:fun():AActor
+---@field HasComponentSlot:fun(Slot:EWeaponComponentType):bool
+---@field JudgeHasEquipedComponentSlot:fun(Slot:EWeaponComponentType):bool
+---@field GetComponentSlotTarget:fun(Slot:EWeaponComponentType):FWeaponComponentItemData
+---@field NotifyServerChangeState:fun(State:EFreshWeaponStateType)
+---@field OnReleaseTrigger:fun()
+---@field OnPushTrigger:fun()
+---@field GetWeaponCollapseSocket:fun():FName
+---@field GetWeaponMeshOffset:fun():FTransform
+---@field GetEnableDoubleMesh:fun():bool
+---@field GetWeaponBackpackAttachSocketOtherHand:fun():FName
+---@field GetWeaponAttachSocketOtherHand:fun():FName
+---@field GetWeaponAttachSocket:fun():FName
+---@field OnDrop:fun()
+---@field BPAttachMeshToSocket:fun(AttachMesh:UMeshComponent)
+---@field DSNotifyClientCorrectStateLeak:fun(RightState:EFreshWeaponStateType)
+---@field GetWeaponStateDuration:fun(TargetState:EFreshWeaponStateType):float
+---@field GetWeaponStateLeakCheckTimeLag:fun(ConfigItem:FWeaponStateLeakCheckConfigItem):float
+---@field WeaponStateLeakCheck:fun(DeltaTime:float)
+---@field ShowWeaponDefaultCrosshair:fun(bShow:bool)
+---@field GetWeaponPropReplaceValueVector:fun(PropName:FString,DefVal:FVector):FVector
+---@field GetWeaponPropReplaceValueBool:fun(PropName:FString,bDefVal:bool):bool
+---@field GetWeaponPropReplaceValueInt:fun(PropName:FString,DefVal:int32):int32
+---@field GetWeaponPropReplaceValueFloat:fun(PropName:FString,DefVal:float):float
+---@field SetCurrentWeaponPropReplaceKey:fun(ReplayKey:FString)
+---@field IsOwnerPlayerSimulatedClient:fun():bool
+---@field IsOwnerPlayerAutonomousControlledOrViewTarget:fun():bool
+---@field IsOwnerPlayerAutonomousControlledOrOB:fun():bool
+---@field IsOwnerPlayerAutonomousControlledInner:fun():bool
+---@field IsOwnerPlayerAutonomousControlled:fun():bool
+---@field UpdateOwnerPlayerAutonomousControlled:fun()
+---@field HandleWeaponAttachToBackpack:fun()
+---@field ToggoleOwnerClientCreateWeaponDataRepLock:fun(bEnable:bool)
+---@field GetWeaponEffectComponent:fun():UWeaponEffectComponent
+---@field NeedPut2BackWhenDisUse:fun():bool
+---@field RPC_Client_SetActorHiddenInGame:fun(_bHidden:bool)
+---@field NotifyWeaponEvent:fun(EventName:FName)
+---@field GetWeaponOperationMode:fun():EWeaponOperationMode
+---@field TriggerWeaponEvent:fun(Event:EWeaponTriggerEvent,EventData:FString)
+---@field CanSwitchToThisWeapon:fun(flag:ESwitchWeaponFlag):bool
+---@field ReAttachWeaponMeshWhenEquiped:fun()
+---@field CheckReparentWeaponCustomMesh:fun()
+---@field IsLocalOrSpectorPlayer:fun():bool
+---@field GetWeaponOwnerObserverType:fun():EObserverType
+---@field GetWeaponState:fun():EWeaponState
+---@field GetWeaponSlot:fun():ESurviveWeaponPropSlot
+---@field GetBackpackItemHandle:fun():UItemHandleBase
+---@field LobbyUpdateMeshOnVisibilityChanged:fun():bool
+---@field SetDefineID:fun(ID:FItemDefineID)
+---@field ReceiveActorHiddenInGame:fun(bNewHidden:bool):bool
+---@field RemoveDynamicFunctionModule:fun(ModuleClass:UClass)
+---@field AddDynamicFunctionModule:fun(ModuleClass:UClass)
+---@field InitProxyBP:fun(OwnerTarget:AActor)
+---@field InitProxyByCharacter:fun(Character:ASTExtraCharacter)
+---@field GetWeaponTypeNew:fun():EWeaponTypeNew
+---@field GetWeaponWeightType:fun():EWeaponWeightType
+---@field GetWeaponSingleHandHoldType:fun():EWeaponSingleHandHoldType
+---@field GetWeaponHoldType:fun():EWeaponHoldType
+---@field GetShadowWeapon:fun():ASTExtraShadowWeapon
+---@field OnRep_InitAttachmentEquipInfoRepList:fun()
+---@field OnRep_AttachmentReplication:fun()
+---@field DoReponceWeaponAvatar:fun()
+---@field OnShadowWeaponPartsEquipEvent__DelegateSignature:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnAvatarMeshChangedFinished__DelegateSignature:fun()
+---@field OnWeaponNewFPPMeshTickEnableChange__DelegateSignature:fun(bEnable:bool)
+---@field PostWeaponItemDefineIDChangedDelegate__DelegateSignature:fun(ItemDefineID:FItemDefineID)
+---@field WeaponEventDelegate__DelegateSignature:fun(EventName:FName,Weapon:ASTExtraWeapon)
+---@field OnPostGetOwnerActor__DelegateSignature:fun()
+---@field OnWeaponTakeDamage__DelegateSignature:fun(Victim:ASTExtraCharacter,DamageEvent:FDamageEvent,Damage:float,bFatal:bool,bFallOnGround:bool)
+---@field OnCustomWeaponUseBtnImagePathChange__DelegateSignature:fun(Weapon:ASTExtraWeapon,ImagePath:FString)
+---@field OnPostRepGameplayState__DelegateSignature:fun()
+---@field OnWeaponGameplayStateStageChange__DelegateSignature:fun(State:FGameplayTag,Stage:EWeaponGameplayStateStage)
+---@field OnWeaponGameplayStateChange__DelegateSignature:fun(State:FGameplayTag)
+---@field OnWeaponCustomFloatDataChange__DelegateSignature:fun(DataName:FString,DataValue:float)
+---@field OnPressingWeaponFuncBtnDelegate__DelegateSignature:fun(DeltaTime:float)
+---@field OnWeaponEquipOrUnequip__DelegateSignature:fun(bEquip:bool)
+---@field OnWeaponAttachToBackpackDelegate__DelegateSignature:fun()
+---@field OnWeaponBaseUnEquipDelegate__DelegateSignature:fun()
+---@field OnWeaponBaseEquipDelegate__DelegateSignature:fun()
+---@field OnWeaponTriggerEventDelegate__DelegateSignature:fun(Event:EWeaponTriggerEvent,EventData:FString)
+---@field UGCOnEquipOrUnEuipAttachmentDelegate__DelegateSignature:fun(AttachHandleID:int32,IsEquip:bool)
+---@field OnEquipOrUnEuipAttachmentDelegate__DelegateSignature:fun(IsEquip:bool,AttachHandle:UBackpackWeaponAttachHandle)
+---@field OnRecoverOnClientDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon)
+---@field OnReconnectToClientOnServerDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon)
+---@field OnDisconnectToClientOnServerDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon)
+---@field OnGetOwnerActorDelegate__DelegateSignature:fun(OwnerActor:AActor)
+---@field OnWeaponDrawHUD__DelegateSignature:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas)
+---@field OnShootWeaponChangeStateDelegate__DelegateSignature:fun(LastState:EFreshWeaponStateType,NewState:EFreshWeaponStateType)
+---@field WeaponNotifyChangeStateDelegate__DelegateSignature:fun(State:EFreshWeaponStateType)
+---@field WeaponEffectActionDelegate__DelegateSignature:fun(Action:EWeaponAction)
+---@field bIsAdditionalWeapon bool
+---@field AdditionalCooperateWeaponTypeList ULuaArrayHelper
+---@field bEnableCooperateWithAdditionalWeapon bool
+---@field bForceUseOnSpawnedWithAdditionalWeapon bool
+---@field bUseCurAdditionalWeaponEnableReloadADS bool
+---@field PriorAttrModifyNameList ULuaArrayHelper
+---@field bEnableUnEquipOnDying bool
+---@field bIsPendingDisusing bool
+---@field bIsPendingDestroying bool
+---@field DefBackpackSlot ESurviveWeaponPropSlot
+---@field WeaponPropReplaceConfig FWeaponPropReplaceConfig
+---@field bHideOnUnEquip bool
+---@field bSkipBackpackItemRemoveCheck bool
+---@field StateLeakCheckConfigMap ULuaMapHelper
+---@field StateLeakCheckInterval float
+---@field StateLeakCheckReportColdTime float
+---@field bEnableInspect bool
+---@field bEnableShowDefaultCorsshair bool
+---@field bDisableReplaceByOtherWeapon bool
+---@field DisableReplaceByOtherWeaponTipsID int32
+---@field WeaponAttachMeshOffset FTransform
+---@field WeaponAttachMeshOffset_NewFPP FTransform
+---@field WeaponAttachOtherHandMeshOffset FTransform
+---@field WeaponBackpackAttachOtherHandMeshOffset FTransform
+---@field FPPWeaponOffset FTransform
+---@field isFPPReloadUseAddSlot bool
+---@field FPPWeaponOffsetReload FTransform
+---@field isFPPReloadUseSpecialOffset bool
+---@field FPPWeaponOffsetNonShooting FTransform
+---@field FPPWeaponOffsetSprint FTransform
+---@field TDModeFPPWeaponOffset FTransform
+---@field TDModeFPPWeaponOffsetNonShooting FTransform
+---@field TDModeFPPWeaponOffsetSprint FTransform
+---@field bEnableForceOverrideCharacterAnim bool
+---@field CrossHairType int32
+---@field CurWeaponPropReplaceKey FString
+---@field UnMatchStateSyncCheckInterval float
+---@field bEnableOwnerPawnCompVisionOptimization bool
+---@field bEnableUnEquip bool
+---@field WeaponAvatarComponent UWeaponAvatarComponent
+---@field bIsEnableCheckStateSync bool
+---@field CurStateLeakCheckState EFreshWeaponStateType
+---@field CurStateLeakCheckStateStartTime float
+---@field CurStateLeakCheckTime float
+---@field CurStateLeakCheckColdTime float
+---@field CustomWeaponUseBtnImagePath FString
+---@field BP_WeaponAvatarComponent UWeaponAvatarComponent
+---@field ShadowWeapon ASTExtraShadowWeapon
+---@field bMainMeshHasLoaded bool
+---@field CurAttachComponent USceneComponent
+---@field WeaponStaticMeshCompTag FName
+---@field OwnerProxy UWeaponOwnerProxy
+---@field WeaponEffectActionDelegate ULuaMulticastDelegateWeaponEffectActionDelegate
+---@field FireOneShotEffectDelegate ULuaMulticastDelegateFireOneShotEffectDelegate
+---@field OnShootWeaponChangeState ULuaMulticastDelegateOnShootWeaponChangeState
+---@field OnWeaponChangeStateCommon ULuaMulticastDelegateOnWeaponChangeStateCommon
+---@field PostWeaponItemDefineIDChangedDelegate ULuaMulticastDelegatePostWeaponItemDefineIDChangedDelegate
+---@field OnWeaponEventDelegate ULuaMulticastDelegateOnWeaponEventDelegate
+---@field OnWeaponDrawHUDDelegate ULuaMulticastDelegateOnWeaponDrawHUDDelegate @生效范围C; 武器绘制HUD事件，传入武器的HUDWidiget， Canvas
+---@field OnGetOwnerActorDelegate ULuaMulticastDelegateOnGetOwnerActorDelegate
+---@field OnDisconnectToClientOnServerDelegate ULuaMulticastDelegateOnDisconnectToClientOnServerDelegate
+---@field OnReconnectToClientOnServerDelegate ULuaMulticastDelegateOnReconnectToClientOnServerDelegate
+---@field OnRecoverOnClientDelegate ULuaMulticastDelegateOnRecoverOnClientDelegate
+---@field OnEquipOrUnEuipAttachmentDelegate ULuaMulticastDelegateOnEquipOrUnEuipAttachmentDelegate
+---@field OnPressingWeaponFuncBtnDelegate ULuaMulticastDelegateOnPressingWeaponFuncBtnDelegate @生效范围C; 持续按键事件，有DeltaTime传入
+---@field OnWeaponEquipOrUnequipDelegate ULuaMulticastDelegateOnWeaponEquipOrUnequipDelegate
+---@field UGC_AttachmentChangeDelegate ULuaMulticastDelegateUGC_AttachmentChangeDelegate @; 武器配件装卸委托;; 生效范围SC;; @return void;; @param IsEquip 是否是装备配件;; @param AttachHandleID 配件ID
+---@field OnWeaponTriggerEventDelegate ULuaMulticastDelegateOnWeaponTriggerEventDelegate @生效范围C; 武器按键事件
+---@field OnWeaponBaseEquipDelegate ULuaMulticastDelegateOnWeaponBaseEquipDelegate
+---@field OnWeaponBaseUnEquipDelegate ULuaMulticastDelegateOnWeaponBaseUnEquipDelegate
+---@field OnAvatarMeshChangedFinishedDelegate ULuaMulticastDelegateOnAvatarMeshChangedFinishedDelegate
+---@field OnWeaponAttachToBackpackDelegate ULuaMulticastDelegateOnWeaponAttachToBackpackDelegate @生效范围SC; 武器挂背事件
+---@field OnWeaponCustomFloatDataChange ULuaMulticastDelegateOnWeaponCustomFloatDataChange
+---@field OnCustomWeaponUseBtnImagePathChangeDelegate ULuaMulticastDelegateOnCustomWeaponUseBtnImagePathChangeDelegate
+---@field OnWeaponTakeDamage ULuaMulticastDelegateOnWeaponTakeDamage
+---@field WeaponEntityComp UWeaponEntity
+---@field CachedCrossHairComponent UCrossHairComponent
+---@field WeaponEffectComponent UWeaponEffectComponent
+---@field CurFreshWeaponState EFreshWeaponStateType
+---@field CurPendingChangeFreshWeaponState EFreshWeaponStateType
+---@field SyncFreshWeaponStateForRep EFreshWeaponStateType
+---@field bNeedReconnct bool
+---@field bClientHasFinishedCteate bool
+---@field ReconnectOpIndex int32
+---@field WeaponReconnectReplicateData FWeaponReconnectReplicateData
+---@field ClientScreenSize FVector2D
+---@field UpdateOptimizationList ULuaArrayHelper
+---@field bEnableCompUpdateOptimization bool
+---@field SpesificLogicGrenadeSlot FName
+---@field AutoClientStateSyncDisableList ULuaArrayHelper
+---@field OwnerClientCreateWeaponData FSpawnAndBackpackWeaponReplicatedData
+---@field WeaponBeginPlayTimeStamp int32
+---@field bPlayBackpackToIdleAnimWhenGet bool
+---@field DefaultWeaponAnimLayer EAnimLayerType
+---@field bEnableMeshUpdateAfterAttachToBack bool
+---@field CustomEquipAttachActor AActor
+---@field RepWeaponID int32
+---@field ItemDefineID FItemDefineID
+---@field LogicSocket FName
+---@field AttachSocket FName
+---@field SurviveWeaponPropSlot ESurviveWeaponPropSlot
+---@field MainMeshComponent UMeshComponent
+---@field MainMeshOtherHandComponent UMeshComponent
+---@field MainMeshOtherHandFPPComponent UMeshComponent
+---@field SkillHandleComp UWeaponTriggerEventHandleSkill
+---@field InitAttachmentEquipInfoRepList ULuaArrayHelper
+---@field AllWeaponFunctionModuleTemplateList ULuaArrayHelper
+---@field FunctionModuleTemplateList ULuaArrayHelper
+---@field FunctionModuleList ULuaArrayHelper
+---@field FunctionModuleListForRep ULuaArrayHelper
+---@field LocalCacheFunctionModuleListForRep ULuaArrayHelper
+---@field DynamicFunctionModuleListClass ULuaArrayHelper
+---@field bHasInitFunctionModule bool
+---@field bHasHistoryBackpacked bool
+---@field PostFireHandledTime float
+---@field WeaponOperationMode EWeaponOperationMode
+---@field bIsOwnerPlayerAutonomousControlled bool
+---@field WeaponStaticMeshComp UStaticMeshComponent
+---@field CurWeaponState EWeaponState
+---@field SimulatedOwnerActor AActor
+---@field SimulatedOwnerPawn APawn
+---@field bWaitForReconnect bool
+---@field SceneCompsUpdateOpCatche ULuaMapHelper
+---@field UnMatchSyncStateCatche EFreshWeaponStateType
+---@field UnMatchSyncStateInterval float
+---@field bNeedHandleCreateOnOwnerClient bool
+---@field bOwnerClientCreateWeaponDataRepLock bool
+---@field _WeaponStateManager UWeaponStateManager
+---@field CachedUAECharAnimListCompBase UUAECharAnimListCompBase
+---@field CachedCharAdditionalWeaponAnimListComp UUAECharAdditionalWeaponAnimListComponent
+---@field WeaponDynamicAnimListManager UWeaponDynamicAnimListManager
+---@field AIMinAttackDist float
+---@field AIMaxAttackDist float
+---@field AIAttackDist float
+---@field bEnableTickUnequipped bool
+---@field PCPropReplaceDataTablePath FString
+---@field AvatarMeshChangedWaitingGSInterval float
+---@field bAvatarMeshChangedWaitingGS bool
+---@field AvatarMeshChangedWaitingGSHandle FTimerHandle
+---@field WeaponAvatarSyncData ULuaArrayHelper
+---@field SyncDataRepCounter int32
+---@field bSimulatedClientInitStateFlag bool
+---@field bNeedDisableWeaponAnim bool
+---@field RefreshWeaponAnimHandle FTimerHandle
+---@field TickComponentList ULuaArrayHelper
+---@field HandleExtraRelavanceCompList ULuaArrayHelper
+---@field EnableWeaponReloadAvatar bool
+---@field bNeedHiddenWhenCameraModeChanged bool
+---@field CrossHairComps ULuaArrayHelper
+---@field WeaponUIType EExtraWeaponUIType
+---@field bForceHideBackpackWeaponBaseOnGameMode bool
+---@field bForceHideOnUnEquip bool
+---@field bForceHideOnNewFPP bool
+---@field CurWeaponUpdateFrequency float
+---@field CurWeaponConsiderFrequency float
+---@field BackWeaponUpdateFrequency float
+---@field BackWeaponConsiderFrequency float
+---@field bShouldSwitchBack bool
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field AttrModifierCompoment UAttrModifyComponent
+---@field WeaponAttrModifyConfigList ULuaArrayHelper
+---@field bChangeWeaponStateNotifyLock bool
+---@field LastWeaponStateCache EFreshWeaponStateType
+---@field LastBeHitFeedbackTime float
+---@field bForceUnequipBeforeDie bool
+---@field CheckVisibleFailedCnt int32
+---@field bAdditionalSwitch bool
+---@field CachedWeaponInspectCompoment UWeaponInspectComponent
+---@field bForceHideWeaponWhenInspect bool
+---@field WeaponGARepData FGenericAbilityRepData
+---@field MountedGenericAbilities ULuaMapHelper
+---@field WeaponParamCacheBBList ULuaArrayHelper
+---@field WeaponParamCacheBBLoopIndex int32
+---@field WeaponSkinKillCount int32
+---@field ClientOld_WeaponSkinKillCount int32
+---@field BackAttachSocketOverride FName
+---@field BackAttachSocketOverride_Bag FName
+---@field CurLobbyCharacter ASTExtraLobbyCharacter
+---@field bFirstEquipAnim bool
+---@field bSourceDropedByPlayer bool
+---@field UAEBlackboardParamList ULuaArrayHelper
+---@field BulletHitEffectList ULuaArrayHelper
+---@field GameplayStateConfigMap ULuaMapHelper
+---@field OldWeaponStateToGameplayStateMap ULuaMapHelper
+---@field bEnableLocalReSimulateRepGameplayState bool
+---@field RepGameplayTag FGameplayTagContainer
+---@field RepDisableGameplayTag FGameplayTagContainer
+---@field CurrentGameplayState FGameplayTagContainer
+---@field DisableGameplayState FGameplayTagContainer
+---@field CurrentLocalGameplayState FGameplayTagContainer
+---@field GameplayStateEnterHandle ULuaMulticastDelegateGameplayStateEnterHandle
+---@field GameplayStateLeaveHandle ULuaMulticastDelegateGameplayStateLeaveHandle
+---@field GameplayStateInterruptHandle ULuaMulticastDelegateGameplayStateInterruptHandle
+---@field GameplayStateStageChangeHandle ULuaMulticastDelegateGameplayStateStageChangeHandle
+---@field OnPostRepGameplayStateHandle ULuaMulticastDelegateOnPostRepGameplayStateHandle
+---@field UAEBlackboard UUAEBlackboard
+---@field bApplyOverrideActionSound bool
+---@field GameAttributeInitialConfig ULuaArrayHelper
+---@field bBlockChannelVisibility bool
+---@field bForbidReconnectRecover bool
+---@field CachePCSoundDataTable UDataTable
+---@field bUseGetOwnerRoleSafety bool
+---@field IsDyingUseWeaponAnimListLoaded bool
+---@field OnPostGetOwnerActorDelegate ULuaMulticastDelegateOnPostGetOwnerActorDelegate
+---@field GameplayTags FGameplayTagContainer
+---@field WeaponSkillConfigs ULuaArrayHelper
+---@field CharacterAttrModifyConfigs ULuaArrayHelper
+---@field OnWeaponNewFPPMeshTickEnableChange ULuaMulticastDelegateOnWeaponNewFPPMeshTickEnableChange
+---@field OnShadowWeaponPartsEquipEventDelegate ULuaMulticastDelegateOnShadowWeaponPartsEquipEventDelegate
+---@field bNewFPPSocketIgnore bool
+---@field bNewFPPSocketIgnoreSize bool

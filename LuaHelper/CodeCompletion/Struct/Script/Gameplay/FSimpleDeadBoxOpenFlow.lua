@@ -1,0 +1,4 @@
+---@class FSimpleDeadBoxOpenFlow
+---@field box_name FString
+---@field open_uid FString
+---@field count int32

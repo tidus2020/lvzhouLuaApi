@@ -1,0 +1,8 @@
+---@class EFbxExportCompatibility
+---@field FBX_2010 int32
+---@field FBX_2011 int32
+---@field FBX_2012 int32
+---@field FBX_2013 int32
+---@field FBX_2014 int32
+---@field FBX_2016 int32
+---@field FBX_2018 int32

@@ -1,0 +1,9 @@
+---@class FUAEPickupItemSpotProperty
+---@field SpotType EUAESpotType
+---@field SpotPercentMin int32
+---@field SpotPercentMax int32
+---@field SpotPercentDot int32
+---@field PerSpotMin int32
+---@field PerSpotMax int32
+---@field WeightsPerValue ULuaArrayHelper
+---@field WeightsPerCategory ULuaArrayHelper

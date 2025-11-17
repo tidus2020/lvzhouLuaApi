@@ -1,0 +1,4 @@
+---@class FGroupConfig
+---@field Desc FString
+---@field Squads ULuaArrayHelper
+---@field Weight int32

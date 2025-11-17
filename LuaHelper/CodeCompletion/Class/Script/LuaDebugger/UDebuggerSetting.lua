@@ -1,0 +1,18 @@
+---@class UDebuggerSetting:UObject
+---@field GetWatchNameList:fun():ULuaArrayHelper
+---@field UpdateStackVarNodeChildren:fun(NodeArr:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateStackVars:fun(NodeArr:ULuaArrayHelper):ULuaArrayHelper
+---@field SetStackData:fun(Content:ULuaArrayHelper,Lines:ULuaArrayHelper,FilePaths:ULuaArrayHelper,StackIndex:ULuaArrayHelper)
+---@field EnterDebug:fun(LuaFilePath:FString,Line:int32)
+---@field InitDebuggerSetting:fun(LuaStateWrapper:ULuaStateWrapper)
+---@field PullDataToLua:fun()
+---@field GetLuaSourceDir:fun():FString
+---@field Get fun():UDebuggerSetting
+---@field LastTimeFileOffset ULuaMapHelper
+---@field RecentFilePath FString
+---@field RecentBreakPoint ULuaArrayHelper
+---@field LuaErrorNotify bool
+---@field LuaStateWrapper ULuaStateWrapper
+---@field ChildrenNodeArr ULuaArrayHelper
+---@field VarNodeArr ULuaArrayHelper
+---@field BpHashMap ULuaMapHelper

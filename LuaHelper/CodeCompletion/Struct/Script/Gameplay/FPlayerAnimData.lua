@@ -1,0 +1,4 @@
+---@class FPlayerAnimData
+---@field Animation UAnimationAsset
+---@field Rate float
+---@field bCouldPlayReverse bool

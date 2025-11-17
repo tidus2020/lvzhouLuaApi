@@ -1,0 +1,2 @@
+---@class FFlyNoteActorList
+---@field NoteList ULuaArrayHelper

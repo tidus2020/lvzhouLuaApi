@@ -1,0 +1,3 @@
+---@class ANavModifierVolume:AVolume
+---@field SetAreaClass:fun(NewAreaClass:UClass)
+---@field AreaClass UClass

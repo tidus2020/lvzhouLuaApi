@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_IfElse:USTExtraBuffAction
+---@field IfCondition UUTSkillCondition
+---@field IfAction UUTSkillAction
+---@field ElseAction UUTSkillAction

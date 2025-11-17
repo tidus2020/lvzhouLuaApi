@@ -1,0 +1,2 @@
+---@class UMaterialExpressionStaticBool:UMaterialExpression
+---@field Value uint8

@@ -1,0 +1,1 @@
+---@class UPathFollowingComponent_Player:UNewPathFollowingComponent

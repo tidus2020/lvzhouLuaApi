@@ -1,0 +1,2 @@
+---@class UMeshInstancingSettingsObject:UObject
+---@field Settings FMeshInstancingSettings

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BlendListByBool:UAnimGraphNode_BlendListBase
+---@field Node FAnimNode_BlendListByBool

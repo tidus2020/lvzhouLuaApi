@@ -1,0 +1,15 @@
+---@class AFastDestructibleActor:AActor
+---@field GetForceFromDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field OnTakeDamage:fun(IsDestroyed:bool,param:FFastDestructibleParameters,Amount:float,DamageType:UDamageType,EventInstigator:AController,DamageCauser:AActor)
+---@field DestructibleTemplateClass UClass
+---@field DestructibleComponent UFastDestructibleComponent
+---@field bCanTakePointDamage bool
+---@field bCanTakeRadialDamage bool
+---@field ImpulseLinearScale float
+---@field DestructableActorHardness int32
+---@field bEnableVehicleHitEffect bool
+---@field Sfx_HitEffect UAkAudioEvent
+---@field PS_OnHitObstacles UParticleSystem
+---@field RegionSize ERegionSizeIndex
+---@field DestructibleTemplate UBlueprint
+---@field bTrigerDestructible bool

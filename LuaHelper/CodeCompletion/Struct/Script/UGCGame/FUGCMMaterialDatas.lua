@@ -1,0 +1,6 @@
+---@class FUGCMMaterialDatas
+---@field IsLoaded bool
+---@field MI UMaterialInstance
+---@field DefaultParam FUGCMaterialGeometryDefaultParam
+---@field DynamicMIList ULuaArrayHelper
+---@field ActorMIList ULuaArrayHelper

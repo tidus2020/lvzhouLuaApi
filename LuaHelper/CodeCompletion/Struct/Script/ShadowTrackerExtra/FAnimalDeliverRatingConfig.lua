@@ -1,0 +1,10 @@
+---@class FAnimalDeliverRatingConfig
+---@field RightRatingSection float
+---@field DeliverGroupNumPerWave uint32
+---@field DeliverBeginTime float
+---@field DeliveryWaveInterval float
+---@field DeliverEndTime float
+---@field FullFeedLimit uint32
+---@field DeliverFreqInterval float
+---@field DeliverNumEachFreq int32
+---@field DeliverCountByPlayerNum ULuaMapHelper

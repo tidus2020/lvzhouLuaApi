@@ -1,0 +1,2 @@
+---@class AGenericSystemBase:AActor
+---@field DeferredComponents ULuaArrayHelper

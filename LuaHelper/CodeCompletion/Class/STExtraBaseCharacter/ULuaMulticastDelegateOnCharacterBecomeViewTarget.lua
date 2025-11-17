@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterBecomeViewTarget
+---@field Add:fun(Callback:fun(PC:APlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:APlayerController),DelegateWrapper:UObject)

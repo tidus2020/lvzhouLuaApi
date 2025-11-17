@@ -1,0 +1,5 @@
+---@class EFBXImportContentType
+---@field FBXICT_All int32
+---@field FBXICT_Geometry int32
+---@field FBXICT_SkinningWeights int32
+---@field FBXICT_MAX int32

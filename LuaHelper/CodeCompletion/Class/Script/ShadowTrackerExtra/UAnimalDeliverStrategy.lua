@@ -1,0 +1,4 @@
+---@class UAnimalDeliverStrategy:UObject
+---@field Priority uint8
+---@field SortStrategy ESortStrategy
+---@field SelectStrategy ESelectStrategy

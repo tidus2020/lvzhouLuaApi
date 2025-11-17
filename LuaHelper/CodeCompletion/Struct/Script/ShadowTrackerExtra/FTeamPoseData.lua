@@ -1,0 +1,3 @@
+---@class FTeamPoseData
+---@field TeammateNum int32
+---@field DisplayPoseComps ULuaArrayHelper

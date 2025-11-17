@@ -1,0 +1,69 @@
+---@class ULagCompensationComponentBase:UEntityAntiCheatComponent
+---@field GetPrePingValueForCheck:fun():float
+---@field GetCurPingValueForCheck:fun():float
+---@field HandleShootNetRecordData:fun()
+---@field DoAddItemToShootNetRecordData:fun(InRecordWorldTime:float,InRecordPingValue:float,InPrePingValue:float)
+---@field EnsureShootNetRecordDataCache:fun()
+---@field PrepareAddItemToShootNetRecordData:fun()
+---@field SimulatedCharacterServerTime:fun():float
+---@field bDebugShoot bool
+---@field bVerifyShootPointPassWall bool
+---@field bVerityBlock bool
+---@field bEnableReverseVerityBlock bool
+---@field bVerifyInParachuteShootPoint bool
+---@field bVerifyShootPoint bool
+---@field TolerateShootPointDistanceSqured float
+---@field TolerateShootPointScaleOnFast float
+---@field bVerifyHitType bool
+---@field PoseCheckBoxesCfg ULuaArrayHelper
+---@field bDrawHitBox bool
+---@field TolerateShootPointDistanceVehicleSqured float
+---@field TolerateSimulatedDelayTime float
+---@field bVerifyBulletFlyTime bool
+---@field bVerifyShooterMuzzle bool
+---@field bVerifyMuzzle bool
+---@field bVerifyShootRange bool
+---@field bVerifyBulletImpactOffset bool
+---@field bVerifyCharacterImpactOffset bool
+---@field bVerifyHistoryLoc bool
+---@field bVerifyShooterWeaponRange bool
+---@field bVerifyGunPos bool
+---@field BulletFlyTimeVerifyMinTime float
+---@field TolerateBulletFlyTimePercentage float
+---@field TolerateMuzzleDistanceSqured float
+---@field TolerateMuzzleDistanceVehicleSqured float
+---@field TolerateShootHitAngle float
+---@field TolerateBulletImpactOffsetDistSqured float
+---@field TolerateBulletDirOffsetSquared float
+---@field TolerateCharacterImpactOffsetDistSqured uint32
+---@field TolerateShootRange float
+---@field TraceObjectTypes ULuaArrayHelper
+---@field ShooterWeaponRange float
+---@field ShooterWeaponHeight float
+---@field bAllowShortReverseDir bool
+---@field ShortDirReverseDistance float
+---@field TolerateShootMuzzleHeight float
+---@field bUseSimpleVerifyHitParachute bool
+---@field bTimeCompensationDisable bool
+---@field TolerateLocusSingle float
+---@field TolerateLocusDist float
+---@field TolerateLocusSegment float
+---@field TolerateLocusZOffsetUp float
+---@field TolerateLocusZOffsetDown float
+---@field LocusZHistoryUpInVehicle float
+---@field MaxGunPosZHeight float
+---@field MaxGunPosLength float
+---@field LocusSearchBackTime float
+---@field HistBack_SingleRadius float
+---@field HistBack_IgnoreNearDist float
+---@field HistBack_TolerateBoxExpand float
+---@field GiftHeadBoundingBoxUpperOffset FVector
+---@field GiftHeadBoundingBoxLowerOffset FVector
+---@field bVerifyBonePointInfo bool
+---@field BonePointTorelate float
+---@field TolerateCharacterImpactOffsetDistSquredOnVehicle uint32
+---@field CriticalVerifyConfig FCriticalVerifyConfig
+---@field DelayCriticalVerifyCacheData ULuaArrayHelper
+---@field BulletTrackVerifyFailedFrameDataSetMaxNum int32
+---@field CharacterOwner ACharacter
+---@field ShootNetRecordData ULuaArrayHelper

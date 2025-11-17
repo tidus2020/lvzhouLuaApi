@@ -1,0 +1,3 @@
+---@class FBindFunctionSelector
+---@field Object UObject
+---@field FunctionName FName

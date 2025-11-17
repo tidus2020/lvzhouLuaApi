@@ -1,0 +1,8 @@
+---@class UDeferredExitGameComponent:UGameModeBaseComponent
+---@field RetrieveGameTerminatorTeam:fun():int32
+---@field ResetPlaneRouteData:fun()
+---@field TryFillDeferredInfo:fun(TGameState:ASTExtraGameStateBase,InPlayerstate:AUAEPlayerState,InPlayerCharacter:ASTExtraBaseCharacter)
+---@field RespawnTeammateWhenDeferredExitingGame:fun()
+---@field SetDeferredExitingGameInfo:fun(InDeferredExitGameInfo:FDeferredExitGameInfo)
+---@field OverridePlaneRouteData FGameModeParam
+---@field DeferredExitGameInfo FDeferredExitGameInfo

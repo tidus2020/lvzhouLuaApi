@@ -1,0 +1,5 @@
+---@class FSubAnimInfoData
+---@field SubInstanceClass UClass
+---@field SlotName FName
+---@field OwningActor UObject
+---@field SubAnimTypes int32

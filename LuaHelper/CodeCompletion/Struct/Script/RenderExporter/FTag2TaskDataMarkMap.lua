@@ -1,0 +1,2 @@
+---@class FTag2TaskDataMarkMap
+---@field Map ULuaMapHelper

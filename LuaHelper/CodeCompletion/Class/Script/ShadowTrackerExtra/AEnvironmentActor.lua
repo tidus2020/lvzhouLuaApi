@@ -1,0 +1,3 @@
+---@class AEnvironmentActor:AActor
+---@field VisibleMinDistance float
+---@field VisibleMaxDistance float

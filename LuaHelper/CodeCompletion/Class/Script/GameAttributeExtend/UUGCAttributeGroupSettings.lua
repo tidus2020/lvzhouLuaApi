@@ -1,0 +1,5 @@
+---@class UUGCAttributeGroupSettings:UObject
+---@field GlobalDamageClassPath FString
+---@field GlobalRecoveryClassPath FString
+---@field AttributeGroupConfigs ULuaArrayHelper
+---@field PrintAttributesBlacklist ULuaArrayHelper

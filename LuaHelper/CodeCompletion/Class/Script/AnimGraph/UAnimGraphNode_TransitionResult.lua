@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_TransitionResult:UAnimGraphNode_Base
+---@field Node FAnimNode_TransitionResult

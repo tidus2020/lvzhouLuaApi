@@ -1,0 +1,4 @@
+---@class AAkSpatialAudioVolume:AVolume
+---@field SurfaceReflectorSet UAkSurfaceReflectorSetComponent
+---@field LateReverb UAkLateReverbComponent
+---@field Room UAkRoomComponent

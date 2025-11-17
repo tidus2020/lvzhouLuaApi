@@ -1,0 +1,1 @@
+---@class BP_Other_MG36_BattleItemHandle_XYWZ_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterSignalHPChange
+---@field Add:fun(Callback:fun(CurrentSignalHP:float,PrevSignal:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrentSignalHP:float,PrevSignal:float),DelegateWrapper:UObject)

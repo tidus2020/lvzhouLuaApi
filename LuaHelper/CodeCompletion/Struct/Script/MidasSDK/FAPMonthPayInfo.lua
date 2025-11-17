@@ -1,0 +1,22 @@
+---@class FAPMonthPayInfo
+---@field offerID FString
+---@field pf FString
+---@field bSubscribe bool
+---@field autoPay bool
+---@field zoneID FString
+---@field saveValue int32
+---@field productID FString
+---@field serviceCode FString
+---@field serviceName FString
+---@field remark FString
+---@field extras FString
+---@field reserv FString
+---@field drmInfo FString
+---@field payChannel FString
+---@field serviceType int32
+---@field openID FString
+---@field sessionID FString
+---@field sessionType FString
+---@field openKey FString
+---@field pfKey FString
+---@field appExtends FString

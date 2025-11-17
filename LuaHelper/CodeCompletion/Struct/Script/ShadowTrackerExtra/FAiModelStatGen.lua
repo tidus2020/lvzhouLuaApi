@@ -1,0 +1,3 @@
+---@class FAiModelStatGen
+---@field ModelStators ULuaArrayHelper
+---@field ModelStatorsUpdateInterval float

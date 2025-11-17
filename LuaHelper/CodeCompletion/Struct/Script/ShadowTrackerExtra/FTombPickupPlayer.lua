@@ -1,0 +1,3 @@
+---@class FTombPickupPlayer
+---@field Box APlayerTombBox
+---@field TombBoxSortList ULuaArrayHelper

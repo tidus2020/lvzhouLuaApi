@@ -1,0 +1,5 @@
+---@class FActonCount
+---@field ActionUID int64
+---@field Count int32
+---@field CD float
+---@field LastSpawnItemTime float

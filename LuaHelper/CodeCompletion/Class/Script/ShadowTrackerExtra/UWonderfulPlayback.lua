@@ -1,0 +1,9 @@
+---@class UWonderfulPlayback:UGameReplay
+---@field SetPlayListPerReplay:fun(MVPPlayerUID:FString)
+---@field bWonderfulPlaybackEnable bool
+---@field curPlayerTemaID int32
+---@field IsOpenWonderfulReplay bool
+---@field headinfolist ULuaMapHelper
+---@field OnWonderfulReplayUIRelease ULuaMulticastDelegateOnWonderfulReplayUIRelease
+---@field OnWonderfulReplayFastforwardFinished ULuaMulticastDelegateOnWonderfulReplayFastforwardFinished
+---@field WonderfulReplayGameStateReadyHandler ULuaMulticastDelegateWonderfulReplayGameStateReadyHandler

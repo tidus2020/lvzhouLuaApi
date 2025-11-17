@@ -1,0 +1,5 @@
+---@class UBTService_SimpleChooseEnemy:UBTService
+---@field ViewConfig ULuaArrayHelper
+---@field TimeLockedInView float
+---@field OutTargetEnemyActor FBlackboardKeySelector
+---@field OutTargetIsVisible FBlackboardKeySelector

@@ -1,0 +1,4 @@
+---@class UShowLoginUICallbackProxy:UBlueprintAsyncActionBase
+---@field ShowExternalLoginUI fun(WorldContextObject:UObject,InPlayerController:APlayerController):UShowLoginUICallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

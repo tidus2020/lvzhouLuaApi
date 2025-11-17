@@ -1,0 +1,3 @@
+---@class EPositionType
+---@field FREE int32
+---@field RELATIVE int32

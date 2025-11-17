@@ -1,0 +1,3 @@
+---@class EDuelingArenaType
+---@field Personal int32
+---@field Team int32

@@ -1,0 +1,12 @@
+---@class UBTService_CheckMaxDistanceFromSpawnPoint:UBTService
+---@field MaxDistAllowedFromSpawnPoint float
+---@field bMaxDistFromBlackboard bool
+---@field BBKeyMaxDistance FBlackboardKeySelector
+---@field BBKeyIsOutOfMaxDistance FBlackboardKeySelector
+---@field BBKeySpawnPoint FBlackboardKeySelector
+---@field bClearEnemyTargetWhenOutOfMaxDist bool
+---@field bUseAIMaxMoveDistanceVolume bool
+---@field HeightTestOffset float
+---@field bCheckInLivingRange bool
+---@field bCustomBackRefPoint bool
+---@field BBKeyBackRefPoint FBlackboardKeySelector

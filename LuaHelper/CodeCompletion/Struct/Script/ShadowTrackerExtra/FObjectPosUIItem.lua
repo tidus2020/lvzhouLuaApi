@@ -1,0 +1,3 @@
+---@class FObjectPosUIItem
+---@field ObjectWidget UObjectPositionWidget
+---@field Data FObjectPosUIData

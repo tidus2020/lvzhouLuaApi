@@ -1,0 +1,2 @@
+---@class FWarDogVehicleAnimConfig
+---@field SeatAnimArr ULuaArrayHelper

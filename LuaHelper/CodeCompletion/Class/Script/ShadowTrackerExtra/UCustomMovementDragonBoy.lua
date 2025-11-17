@@ -1,0 +1,9 @@
+---@class UCustomMovementDragonBoy:UCustomMovementFlying
+---@field ShouldCheckAdjustment:fun():bool
+---@field IsJumpCDAndCountOK:fun():bool
+---@field FreshSkillJumpData:fun()
+---@field JumpMaxCount int32
+---@field JumpedCount int32
+---@field EnergyCount int32
+---@field bClearVelocityZOnJump bool
+---@field OnJumped ULuaMulticastDelegateOnJumped

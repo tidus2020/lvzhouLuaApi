@@ -1,0 +1,3 @@
+---@class FEventTrackKey
+---@field Time float
+---@field EventName FName

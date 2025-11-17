@@ -1,0 +1,5 @@
+---@class EMaterialLODType
+---@field Off int32
+---@field BakeTexture int32
+---@field BakeVertexColor int32
+---@field Replace int32

@@ -1,0 +1,6 @@
+---@class FActivityStateRep
+---@field StateIndex int32
+---@field EnterTime float
+---@field ServeEnterSequenceTime float
+---@field bPause bool
+---@field PredictID int32

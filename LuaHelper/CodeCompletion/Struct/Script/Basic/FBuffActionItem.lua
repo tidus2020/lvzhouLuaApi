@@ -1,0 +1,2 @@
+---@class FBuffActionItem
+---@field BuffAction UUTSkillAction

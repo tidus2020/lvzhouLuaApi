@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentCollisionSettingsChangedEvent
+---@field Add:fun(Callback:fun(ChangedComponent:UPrimitiveComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChangedComponent:UPrimitiveComponent),DelegateWrapper:UObject)

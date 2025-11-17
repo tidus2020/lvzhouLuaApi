@@ -1,0 +1,2 @@
+---@class FOBTransformPlayerData
+---@field FocusPlayerState ASTExtraPlayerState

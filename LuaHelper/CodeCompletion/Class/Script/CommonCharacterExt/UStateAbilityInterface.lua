@@ -1,0 +1,8 @@
+---@class UStateAbilityInterface:UInterface
+---@field GetAllTagState:fun():FGameplayTagContainer @获取所有状态; 生效范围SC; @return 所有状态
+---@field AllowTagState:fun(InState:FGameplayTag):bool @是否允许进入状态; 生效范围SC; @param InState 要判断的状态; @return 是否允许进入状态
+---@field ExitTagState:fun(InState:FGameplayTag):bool @退出状态; 生效范围SC; @param InState 要退出的状态; @return 是否成功退出状态
+---@field EnterTagState:fun(InState:FGameplayTag):bool @进入状态; 生效范围SC; @param InState 要进入的状态; @return 是否成功进入状态
+---@field HasAnyTagState:fun(InStates:FGameplayTagContainer):bool @是否拥有状态集合中的任意状态; 生效范围SC; @param InStates 要判断的状态集合; @return 是否拥有状态集合中的任意状态
+---@field HasAllTagState:fun(InStates:FGameplayTagContainer):bool @是否拥有状态集合中的所有状态; 生效范围SC; @param InStates 要判断的状态集合; @return 是否拥有状态集合中的所有状态
+---@field HasTagState:fun(InState:FGameplayTag):bool @是否拥有状态; 生效范围SC; @param InState 要判断的状态; @return 是否拥有状态

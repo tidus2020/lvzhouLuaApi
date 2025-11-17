@@ -1,0 +1,3 @@
+---@class EEvaluatorDataSource
+---@field EDS_SourcePose int32
+---@field EDS_DestinationPose int32

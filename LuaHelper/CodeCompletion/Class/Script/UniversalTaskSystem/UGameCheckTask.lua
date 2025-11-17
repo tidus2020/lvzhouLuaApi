@@ -1,0 +1,2 @@
+---@class UGameCheckTask:UUniversalTask
+---@field OnTriggerCheckEvent:fun(Name:FName)

@@ -1,0 +1,4 @@
+---@class UMaterialExpressionLandscapeLayerSample:UMaterialExpression
+---@field ParameterName FName
+---@field PreviewWeight float
+---@field ExpressionGUID FGuid

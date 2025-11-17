@@ -1,0 +1,8 @@
+---@class EScreenOrientation
+---@field Unknown int32
+---@field Portrait int32
+---@field PortraitUpsideDown int32
+---@field LandscapeLeft int32
+---@field LandscapeRight int32
+---@field FaceUp int32
+---@field FaceDown int32

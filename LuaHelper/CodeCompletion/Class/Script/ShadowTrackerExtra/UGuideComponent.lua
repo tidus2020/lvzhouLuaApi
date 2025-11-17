@@ -1,0 +1,5 @@
+---@class UGuideComponent:UActorComponent
+---@field SetMaskWidgetOnTop:fun(bTop:bool)
+---@field CreateGuideUI:fun()
+---@field widgetList ULuaArrayHelper
+---@field MaskWidget UWidget

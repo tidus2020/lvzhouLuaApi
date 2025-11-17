@@ -1,0 +1,6 @@
+---@class EUGCPlayerSpawnPointSelectionMethod
+---@field DefaultSelectionMethod int32
+---@field DesignatedSpawnLocation int32
+---@field RandomSpawnPoint int32
+---@field CampSpawnMethod int32
+---@field DesignatedPlayerStartID int32

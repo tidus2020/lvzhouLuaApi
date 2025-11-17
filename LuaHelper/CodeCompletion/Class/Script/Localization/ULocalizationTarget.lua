@@ -1,0 +1,2 @@
+---@class ULocalizationTarget:UObject
+---@field Settings FLocalizationTargetSettings

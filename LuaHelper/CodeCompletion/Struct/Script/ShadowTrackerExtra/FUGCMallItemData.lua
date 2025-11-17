@@ -1,0 +1,2 @@
+---@class FUGCMallItemData
+---@field TypeSpecificID int32

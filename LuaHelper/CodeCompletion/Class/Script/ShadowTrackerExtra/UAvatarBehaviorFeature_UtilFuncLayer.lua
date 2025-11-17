@@ -1,0 +1,13 @@
+---@class UAvatarBehaviorFeature_UtilFuncLayer:UAvatarBehaviorFeature
+---@field MarkIsInBuffByMeltToShareFeature:fun(InBuffName:FName,InIsInBuff:bool)
+---@field IsInBuffByMeltToShareFeature:fun(InBuffName:FName):bool
+---@field HasBuffByMeltToShareFeature:fun(InBuffName:FName):bool
+---@field SetMatVectorParamByVector:fun(InMat:UMaterialInterface,InMatParamName:FName,InVectorParam:FVector,InIsKeepOriginalAlpha:bool):bool
+---@field GetVectorParamValue:fun(InMat:UMaterialInterface,InParamName:FName):FLinearColor
+---@field HasVectorParam:fun(InMat:UMaterialInterface,InParamName:FName):bool
+---@field ClearOverrideMatMap:fun()
+---@field IsTransformInBuffByFastShape:fun(InContextObj:UObject,InIsMeltToShareBuffCheckResult:bool,InTargetTM:FTransform,InBuffName:FName,InFastShapeParam:FAvatarFastShapeParam):bool
+---@field ConcernObjList ULuaArrayHelper
+---@field OverrideMatMap ULuaMapHelper
+---@field bOverride_SetMatVectorParamByVector bool
+---@field bOverride_IsTransformInBuffByFastShape bool

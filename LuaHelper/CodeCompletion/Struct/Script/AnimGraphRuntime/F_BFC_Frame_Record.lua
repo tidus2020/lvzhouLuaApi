@@ -1,0 +1,1 @@
+---@class F_BFC_Frame_Record

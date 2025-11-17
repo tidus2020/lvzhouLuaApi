@@ -1,0 +1,12 @@
+---@class UUGCMobilePropertyBindableWidget:UWidget
+---@field BindProgressBarToProperty:fun(ProgressBar:UProgressBar,MinValue:float,MaxValue:float,Precision:int32)
+---@field BindSliderToProperty:fun(Slider:USlider,MinValue:float,MaxValue:float,Precision:int32,bBindingValueChanged:bool)
+---@field BindImageToProperty:fun(Image:UImage,bSRGBOrHSV:bool)
+---@field BindColorPickerAndColorSliderToProperty:fun(ColorPicker:UColorPicker,ColorSliderSaturation:UColorSlider,ColorSliderValue:UColorSlider,bSRGBOrHSV:bool,bBindingValueChanged:bool)
+---@field BindCheckBoxToProperty:fun(CheckBox:UCheckBox,bBindingCheckBoxStateChanged:bool)
+---@field BindWidgetSwitcherToProperty:fun(WidgetSwitcher:UWidgetSwitcher,ValueToActiveIndexMap:ULuaMapHelper,bBitwiseValue:bool)
+---@field BindMultiLineEditableTextToProperty:fun(MultiLineEditableText:UMultiLineEditableText,PropertyToTextFormatter:FUGCMobilePropertyToTextFormatter,bBindingTextChanged:bool)
+---@field BindEditableTextBoxToProperty:fun(EditableTextBox:UEditableTextBox,PropertyToTextFormatter:FUGCMobilePropertyToTextFormatter,bBindingTextChanged:bool)
+---@field BindEditableTextToProperty:fun(EditableText:UEditableText,PropertyToTextFormatter:FUGCMobilePropertyToTextFormatter,bBindingTextChanged:bool)
+---@field BindTextBlockToProperty:fun(TextBlock:UTextBlock,PropertyToTextFormatter:FUGCMobilePropertyToTextFormatter)
+---@field SetPropertyHandle:fun(InPropertyHandle:FUGCMobileBPPropertyHandle)

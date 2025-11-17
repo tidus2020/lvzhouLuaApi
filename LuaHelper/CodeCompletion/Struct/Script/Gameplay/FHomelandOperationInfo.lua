@@ -1,0 +1,4 @@
+---@class FHomelandOperationInfo
+---@field DataInfos ULuaMapHelper
+---@field ItemList ULuaMapHelper
+---@field ValidateItemList ULuaMapHelper

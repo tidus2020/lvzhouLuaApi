@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnProjectileBounce
+---@field Add:fun(Callback:fun(ImpactResult:FHitResult,ImpactVelocity:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ImpactResult:FHitResult,ImpactVelocity:FVector),DelegateWrapper:UObject)

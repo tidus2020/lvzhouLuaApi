@@ -1,0 +1,12 @@
+---@class EDeathMatchGlobalAudioType
+---@field FirstKill int32
+---@field SuperGod int32
+---@field SuperGodEnd int32
+---@field Rampage int32
+---@field GameComingHalfScore int32
+---@field GameComingEnd_KillNum int32
+---@field GameComingHalfTime int32
+---@field GameComingEnd_RemainTime int32
+---@field HardPointHalfTime int32
+---@field HardPointComingEnd_Score int32
+---@field HardPointComingEnd_RemainTime int32

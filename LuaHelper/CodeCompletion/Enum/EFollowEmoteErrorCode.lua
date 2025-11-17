@@ -1,0 +1,4 @@
+---@class EFollowEmoteErrorCode
+---@field Success int32
+---@field Failed_AvatarEffect int32
+---@field Failed_SpecialEffect int32

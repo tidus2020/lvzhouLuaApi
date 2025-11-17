@@ -1,0 +1,5 @@
+---@class AAIDeadTrackDataMgr:AActor
+---@field GetOverlapTPComp:fun(OverlapActor:AActor):UAITargetPointComponent
+---@field UnRegisterTargetPointComp:fun(Comp:UAITargetPointComponent)
+---@field RegisterTargetPointComp:fun(Comp:UAITargetPointComponent)
+---@field GetInstance fun(World:UWorld):AAIDeadTrackDataMgr

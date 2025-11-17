@@ -1,0 +1,5 @@
+---@class UPESkillEvent_AccumulatedDamageBase:UPESkillEventBase
+---@field ClearAccumulatedDamage:fun()
+---@field ClearTime float
+---@field TriggerThreshold FFloatGetter
+---@field AccumulatedDamageValue FFloatSetter

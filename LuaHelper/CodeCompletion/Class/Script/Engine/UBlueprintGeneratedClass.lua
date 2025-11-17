@@ -1,0 +1,14 @@
+---@class UBlueprintGeneratedClass:UClass
+---@field NumReplicatedProperties int32
+---@field bHasNativizedParent uint8
+---@field DynamicBindingObjects ULuaArrayHelper
+---@field ComponentTemplates ULuaArrayHelper
+---@field Timelines ULuaArrayHelper
+---@field SimpleConstructionScript USimpleConstructionScript
+---@field InheritableComponentHandler UInheritableComponentHandler
+---@field UberGraphFramePointerProperty UStructProperty
+---@field UberGraphFunction UFunction
+---@field FastCallPairs_DEPRECATED ULuaArrayHelper
+---@field OverridenArchetypeForCDO UObject
+---@field PropertyGuids ULuaMapHelper
+---@field CookedComponentInstancingData ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class FExcellentOperationRecordData
+---@field OperationResultType EExcellentOperationResultType
+---@field AdditionalNum int32

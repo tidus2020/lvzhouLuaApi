@@ -1,0 +1,6 @@
+---@class FGPUBenchmark_TabRes
+---@field RowName FString
+---@field Vendor FString
+---@field GPUName FString
+---@field Score int32
+---@field RayTracingScore int32

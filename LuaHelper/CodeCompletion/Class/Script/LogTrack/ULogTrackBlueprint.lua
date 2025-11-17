@@ -1,0 +1,10 @@
+---@class ULogTrackBlueprint:UBlueprintFunctionLibrary
+---@field EndTrack fun()
+---@field EnterFrame fun(FrameIndex:int32,RndSeed:int32)
+---@field BeginTrack fun()
+---@field GetStatsString fun():FString
+---@field SetOutputDir fun(Value:FString)
+---@field GetOutputDir fun():FString
+---@field GetFrameBufferSize fun():int32
+---@field SetEnable fun(bValue:bool)
+---@field GetEnable fun():bool

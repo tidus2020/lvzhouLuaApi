@@ -1,0 +1,10 @@
+---@class UGC_PCVerEditor_Key_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_Mask UButton
+---@field CustomScrollBox_List UCustomScrollBox
+---@field NewButton_Close UNewButton
+---@field NewButton_Reset UNewButton
+---@field PCVerEditor_Key_01 UGC_PCVerEditor_Key_Group_UIBP_C
+---@field PCVerEditor_Key_02 UGC_PCVerEditor_Key_Group_UIBP_C
+---@field PCVerEditor_Key_03 UGC_PCVerEditor_Key_Group_UIBP_C
+---@field PCVerEditor_SetSwitchBut UGC_PCVerEditor_SetSwitchBut_UIBP_C

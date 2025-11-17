@@ -1,0 +1,3 @@
+---@class URelativeMoveActorInterface:UInterface
+---@field RelativeForceUpdateBaseTickDependency:fun()
+---@field RelativeUpdateBasedMovement:fun(DeltaTime:float):bool

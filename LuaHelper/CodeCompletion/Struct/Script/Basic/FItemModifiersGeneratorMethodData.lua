@@ -1,0 +1,3 @@
+---@class FItemModifiersGeneratorMethodData
+---@field GameModeID int32
+---@field GeneratorMethodPath FString

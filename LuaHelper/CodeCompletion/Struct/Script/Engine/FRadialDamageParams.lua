@@ -1,0 +1,6 @@
+---@class FRadialDamageParams
+---@field BaseDamage float
+---@field MinimumDamage float
+---@field InnerRadius float
+---@field OuterRadius float
+---@field DamageFalloff float

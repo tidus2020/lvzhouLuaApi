@@ -1,0 +1,2 @@
+---@class APaperSpriteActor:AActor
+---@field RenderComponent UPaperSpriteComponent

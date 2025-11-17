@@ -1,0 +1,5 @@
+---@class FBoneRetargetMeshShiftCompensation
+---@field CompensationType EMeshShiftCompensationType
+---@field CompensationStateList ULuaArrayHelper
+---@field bAutoUseMeshShiftFeatureIn bool
+---@field bAutoUseMeshShiftFeatureInLobby bool

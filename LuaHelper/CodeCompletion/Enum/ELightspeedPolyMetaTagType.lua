@@ -1,0 +1,7 @@
+---@class ELightspeedPolyMetaTagType
+---@field None int32
+---@field Process int32
+---@field Occluder int32
+---@field ClippingGeometry int32
+---@field GeometryCameraPath int32
+---@field ExcludeFromImposterGeneration int32

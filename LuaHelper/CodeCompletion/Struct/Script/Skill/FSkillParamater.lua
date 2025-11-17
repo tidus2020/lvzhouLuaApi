@@ -1,0 +1,6 @@
+---@class FSkillParamater
+---@field bUseTag bool
+---@field SkillTag FName
+---@field SkillType FSkillType
+---@field CDRecoveryScale float
+---@field SkillRuntimeScale float

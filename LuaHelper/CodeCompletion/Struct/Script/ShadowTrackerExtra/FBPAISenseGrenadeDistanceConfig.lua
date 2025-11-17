@@ -1,0 +1,3 @@
+---@class FBPAISenseGrenadeDistanceConfig
+---@field GrenadeType EAISenseGrenadeType
+---@field GrenadeSenseDistance float

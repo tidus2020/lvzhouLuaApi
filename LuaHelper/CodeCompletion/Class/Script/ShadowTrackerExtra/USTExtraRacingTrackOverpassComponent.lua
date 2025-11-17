@@ -1,0 +1,12 @@
+---@class USTExtraRacingTrackOverpassComponent:UActorComponent
+---@field OverpassHetLimitList ULuaArrayHelper
+---@field bNeedRefresh bool
+---@field DefaultSplitDist float
+---@field DefaultSplitNum int32
+---@field DefaultHeightDelta float
+---@field DefaultDistRange float
+---@field DefaultPower float
+---@field DebugDrawDuration float
+---@field DebugDrawSegment int32
+---@field DebugExtraDist float
+---@field DrawDebugColor FLinearColor

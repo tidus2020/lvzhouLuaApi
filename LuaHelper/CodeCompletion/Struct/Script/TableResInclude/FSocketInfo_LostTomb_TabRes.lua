@@ -1,0 +1,5 @@
+---@class FSocketInfo_LostTomb_TabRes
+---@field ID int32
+---@field SocketType int32
+---@field SupportAttachmentTypeList_a ULuaArrayHelper
+---@field SupportAttachmentIDList_a ULuaArrayHelper

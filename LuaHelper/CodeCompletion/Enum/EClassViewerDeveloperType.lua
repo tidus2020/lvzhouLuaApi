@@ -1,0 +1,5 @@
+---@class EClassViewerDeveloperType
+---@field CVDT_None int32
+---@field CVDT_CurrentUser int32
+---@field CVDT_All int32
+---@field CVDT_Max int32

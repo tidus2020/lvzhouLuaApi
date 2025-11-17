@@ -1,0 +1,2 @@
+---@class UTriggerEvent_DoEmote:UTriggerEvent_Task
+---@field OnPlayerDoEmote:fun(PlayerKey:uint32,EmoteId:int32,AreaId:int32)

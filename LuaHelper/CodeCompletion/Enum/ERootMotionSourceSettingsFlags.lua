@@ -1,0 +1,3 @@
+---@class ERootMotionSourceSettingsFlags
+---@field UseSensitiveLiftoffCheck int32
+---@field DisablePartialEndTick int32

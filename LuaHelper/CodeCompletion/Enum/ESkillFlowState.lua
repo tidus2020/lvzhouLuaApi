@@ -1,0 +1,6 @@
+---@class ESkillFlowState
+---@field IDLE int32
+---@field RUNNING int32
+---@field PAUSE int32
+---@field ABORT int32
+---@field FINISH int32

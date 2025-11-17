@@ -1,0 +1,3 @@
+---@class FSTExtraBuffAction_UpdateScreenAppearanceParametersParams
+---@field ParameterName FName
+---@field ControlCurve UCurveBase

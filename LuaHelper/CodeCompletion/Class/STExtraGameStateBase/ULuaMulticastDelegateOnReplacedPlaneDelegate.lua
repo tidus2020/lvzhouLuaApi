@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReplacedPlaneDelegate
+---@field Add:fun(Callback:fun(Path:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Path:FString),DelegateWrapper:UObject)

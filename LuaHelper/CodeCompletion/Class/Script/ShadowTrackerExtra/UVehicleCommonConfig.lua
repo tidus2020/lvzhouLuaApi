@@ -1,0 +1,8 @@
+---@class UVehicleCommonConfig:UDataAsset
+---@field FillVehicleType:fun()
+---@field Get_Sfx_EngineLoop_NearWaterSurface:fun(Vehicle:ASTExtraVehicleBase):FSoftObjectPath
+---@field Sfx_EngineLoop_NearWaterSurface ULuaMapHelper
+---@field VehicleTypeConfigMap ULuaMapHelper
+---@field PCTipsUITypeMap ULuaMapHelper
+---@field NeedCheckEnterOrExitVehicleRequestIntervalTimeList ULuaArrayHelper
+---@field ForceEnableMovablePlatformAdapterGameModeIDs ULuaArrayHelper

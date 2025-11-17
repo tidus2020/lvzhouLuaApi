@@ -1,0 +1,34 @@
+---@class USimulateSyncSmoothComponent:UActorComponent
+---@field SetDragLocationFindFloor:fun(bFindFloor:bool)
+---@field SetDragLocationJudgeUseCorrectZ:fun(bUseCorrectZ:bool)
+---@field SetFindFloorTraceUseLastZ:fun(bUseLaseZ:bool)
+---@field ClearRepSnapShot:fun()
+---@field SetEnabled:fun(InEnabled:bool)
+---@field OnRep_Movement:fun()
+---@field OnRep_Snapshot:fun()
+---@field SetAngularVelocity:fun(PitchSpeed:float,YawSpeed:float,RollSpeed:float)
+---@field GetVelocity:fun():FVector
+---@field ForceUpdate:fun(ClearVelocity:bool)
+---@field SetVelocity:fun(Velocity:FVector)
+---@field RepSnapshot FRepSnapshot
+---@field Snapshot_Timestamp float
+---@field Snapshot_Location FRepSnapshot_Location
+---@field RepMovement FRepMovement
+---@field Snapshot FRepSnapshot
+---@field TolerateLocationDiffSqAtServer float
+---@field TolerateRotationInDegreeAtServer float
+---@field TolerateLinearVelocityDiffSqAtServer float
+---@field TolerateAngularVelocityDiffSqAtServer float
+---@field TolerateRotationYawAtReplication float
+---@field bShouldForceRepWhenIdle bool
+---@field SimulateSyncSmooth FSimulateSyncSmooth
+---@field bOpenDebugDraw bool
+---@field bAutonomousProxyEnable bool
+---@field bEnableTurnAnimation bool
+---@field FlipTurnRightFlag bool
+---@field TurnThreshold float
+---@field TurnTimeCurve UCurveFloat
+---@field TurnSpeed float
+---@field bClientComputeMoveSpeed bool
+---@field LastUpdateLocation FVector
+---@field LastUpdateRotation FQuat

@@ -1,0 +1,2 @@
+---@class FMoveAdditiveLayeringData
+---@field PerBoneBlendWeights ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnProjectileTransformUpdated
+---@field Add:fun(Callback:fun(From:FVector,To:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(From:FVector,To:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,10 @@
+---@class FRequestResponseCanShowKillThanksUIContext
+---@field bCanShow bool
+---@field CanShowKillThanksUIOperation ECanShowKillThanksUIOperation
+---@field TombBox AActor
+---@field UID FString
+---@field IconURL FString
+---@field Gender int32
+---@field PlatformGender int32
+---@field SegmentLevel int32
+---@field PlayerLevel int32

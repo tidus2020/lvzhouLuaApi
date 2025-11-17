@@ -1,0 +1,2 @@
+---@class UAiGmParamUtils:UObject
+---@field GetEnumList fun(Enum:UEnum,Displays:ULuaArrayHelper,Values:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper

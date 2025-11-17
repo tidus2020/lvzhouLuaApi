@@ -1,0 +1,12 @@
+---@class UUAESkillAction_CallAVehicle:UUAESkillAction_Activities
+---@field SpawnVehicleConfig FSpawnVehicleConfig
+---@field bNeedConsumeItem bool
+---@field bCreateUnmannedVehicle bool
+---@field ConsumeItemID int32
+---@field ConsumeItemType int32
+---@field ConsumeItemCount int32
+---@field ConsumeFuncName FName
+---@field DoAirLineCheck bool
+---@field CheckSphereRadius float
+---@field CheckAirLineDistance float
+---@field CheckFailTipID int32

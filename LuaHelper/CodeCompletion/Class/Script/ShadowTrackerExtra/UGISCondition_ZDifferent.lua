@@ -1,0 +1,3 @@
+---@class UGISCondition_ZDifferent:UGISObjectCondition
+---@field ZMaxDiff float
+---@field PlayerZOffset float

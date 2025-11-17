@@ -1,0 +1,2 @@
+---@class FHLAdsorptionSocketBucket
+---@field Sockets ULuaArrayHelper

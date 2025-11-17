@@ -1,0 +1,12 @@
+---@class FSpotTypeProperty
+---@field SpotType ESpotType
+---@field SpotPercentMin int32
+---@field SpotPercentMax int32
+---@field SpotPercentDot int32
+---@field ItemPerSpotMin int32
+---@field ItemPerSpotMax int32
+---@field ItemPerSpotTotal int32
+---@field WeightsPerValue ULuaArrayHelper
+---@field WeightsPerCategory ULuaArrayHelper
+---@field DelayToBeginSpawn float
+---@field CDBetweenSpawn float

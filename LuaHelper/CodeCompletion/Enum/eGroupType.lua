@@ -1,0 +1,3 @@
+---@class eGroupType
+---@field Moving int32
+---@field Attack int32

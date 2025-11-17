@@ -1,0 +1,3 @@
+---@class AShadowPuppetCharacter:ACharacter
+---@field SetClientRole:fun(InNetRole:ENetRole)
+---@field InitShadowPuppet:fun()

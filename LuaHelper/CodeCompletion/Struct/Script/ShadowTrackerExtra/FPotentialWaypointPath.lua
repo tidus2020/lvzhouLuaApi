@@ -1,0 +1,8 @@
+---@class FPotentialWaypointPath
+---@field ContextNode UBTTask_VehicleSearchForNextPathPoint
+---@field Path ASTExtraAIWaypointSegment
+---@field PathInputKey int32
+---@field bPathingInReverse bool
+---@field bIsCurrentPath bool
+---@field bIsTurningAround bool
+---@field DistanceToPlayZone int32

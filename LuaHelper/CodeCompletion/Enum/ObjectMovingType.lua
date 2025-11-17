@@ -1,0 +1,4 @@
+---@class ObjectMovingType
+---@field OMT_Uniform int32
+---@field OMT_Acceleration int32
+---@field OMT_Deceleration int32

@@ -1,0 +1,5 @@
+---@class FSubTrackGroup
+---@field GroupName FString
+---@field TrackIndices ULuaArrayHelper
+---@field bIsCollapsed uint8
+---@field bIsSelected uint8

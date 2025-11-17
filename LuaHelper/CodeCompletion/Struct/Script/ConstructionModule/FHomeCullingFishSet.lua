@@ -1,0 +1,3 @@
+---@class FHomeCullingFishSet
+---@field bVisible bool
+---@field Fishes ULuaSetHelper

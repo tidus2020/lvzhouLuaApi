@@ -1,0 +1,4 @@
+---@class UMaterialExpressionARKitPassthroughCamera:UMaterialExpression
+---@field Coordinates FExpressionInput
+---@field ConstCoordinate uint32
+---@field TextureType EARKitTextureType

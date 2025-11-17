@@ -1,0 +1,5 @@
+---@class FPlayerInfo
+---@field level int32
+---@field name FString
+---@field LocalPosition int32
+---@field mySon FSonInfo

@@ -1,0 +1,2 @@
+---@class UCustomHotSpotSaveGame:USaveGame
+---@field SaveGameData FCustomHotSpotSaveGameData

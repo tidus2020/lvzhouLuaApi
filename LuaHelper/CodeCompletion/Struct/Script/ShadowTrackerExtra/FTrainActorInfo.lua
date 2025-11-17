@@ -1,0 +1,4 @@
+---@class FTrainActorInfo
+---@field TrainActor AActor
+---@field ToWorldTrans FTransform
+---@field TrainLength float

@@ -1,0 +1,4 @@
+---@class FCommonFlagData
+---@field FlagName FName
+---@field FlagValue FName
+---@field SceneFlagID int32

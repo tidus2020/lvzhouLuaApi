@@ -1,0 +1,5 @@
+---@class UActorFeedbackInterface:UInterface
+---@field TriggerBeHitFeedback:fun(InHitTriggerActor:AActor)
+---@field IsNeedBeHitFeedback:fun(InHitTriggerActor:AActor):bool
+---@field TriggerHitFeedback:fun(InHitActor:AActor)
+---@field IsNeedHitFeedback:fun(InHitActor:AActor):bool

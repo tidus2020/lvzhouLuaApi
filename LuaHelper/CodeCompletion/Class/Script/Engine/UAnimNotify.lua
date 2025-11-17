@@ -1,0 +1,7 @@
+---@class UAnimNotify:UObject
+---@field Received_Notify:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,InvokeAnimInstance:UAnimInstance):bool
+---@field GetNotifyName:fun():FString
+---@field NotifyColor FColor
+---@field bCheckAnimIsolation bool
+---@field bCheckAnimIsolation_OnlyNewFPP bool
+---@field bCheckAnimIsolation_OnlyNewFPP_IgnoreOldAnimMode bool

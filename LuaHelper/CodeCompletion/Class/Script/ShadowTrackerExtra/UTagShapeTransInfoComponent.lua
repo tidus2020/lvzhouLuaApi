@@ -1,0 +1,4 @@
+---@class UTagShapeTransInfoComponent:UCapsuleComponent
+---@field CameraSpringLength float
+---@field CameraProbeSize float
+---@field NewMoveSpeed float

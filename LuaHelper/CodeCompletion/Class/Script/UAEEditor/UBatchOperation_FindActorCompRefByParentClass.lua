@@ -1,0 +1,3 @@
+---@class UBatchOperation_FindActorCompRefByParentClass:UBatchOperationSearcher
+---@field TagClass UClass
+---@field CheckSCNode bool

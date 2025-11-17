@@ -1,0 +1,3 @@
+---@class UUniversalTaskFuncBPBase:UUniversalTaskNode
+---@field FuncNameKey FTaskFuncNameSelector
+---@field HolderNode UUniversalTaskNode

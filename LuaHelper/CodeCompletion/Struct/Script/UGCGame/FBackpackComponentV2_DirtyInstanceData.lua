@@ -1,0 +1,4 @@
+---@class FBackpackComponentV2_DirtyInstanceData
+---@field DataVersion int32
+---@field ItemDefineID FItemDefineID
+---@field ItemInstanceData FUGCBattleItemInstanceData

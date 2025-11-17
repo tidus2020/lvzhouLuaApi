@@ -1,0 +1,7 @@
+---@class UGameplayTask:UObject
+---@field EndTask:fun()
+---@field ReadyForActivation:fun()
+---@field GenericGameplayTaskDelegate__DelegateSignature:fun()
+---@field InstanceName FName
+---@field ResourceOverlapPolicy ETaskResourceOverlapPolicy
+---@field ChildTask UGameplayTask

@@ -1,0 +1,2 @@
+---@class ASTInstantAkActor:AActor
+---@field akComponent UAkComponent

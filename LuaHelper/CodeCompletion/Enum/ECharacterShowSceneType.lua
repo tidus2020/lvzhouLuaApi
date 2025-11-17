@@ -1,0 +1,12 @@
+---@class ECharacterShowSceneType
+---@field ECharacterShowSceneType_Lobby int32
+---@field ECharacterShowSceneType_GameEndAvatarScene int32
+---@field ECharacterShowSceneType_LobbyWithCar int32
+---@field ECharacterShowSceneType_LobbySystem int32
+---@field ECharacterShowSceneType_LobbyDefaultPose int32
+---@field ECharacterShowSceneType_LobbyPeakPose int32
+---@field ECharacterShowSceneType_RoleAndRank int32
+---@field ECharacterShowSceneType_EliteRoom int32
+---@field ECharacterShowSceneType_Backup1 int32
+---@field ECharacterShowSceneType_Backup2 int32
+---@field ECharacterShowSceneType_Max int32

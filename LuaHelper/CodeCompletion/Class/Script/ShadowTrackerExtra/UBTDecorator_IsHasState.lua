@@ -1,0 +1,10 @@
+---@class UBTDecorator_IsHasState:UBTDecorator
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field bCheckPawnState bool
+---@field PawnState EPawnState
+---@field bCheckMonsterState bool
+---@field MonsterState EMonsterState
+---@field bCheckAnimalState bool
+---@field AnimalState EAnimalState
+---@field bCheckDynamicState bool
+---@field DynamicState FGameplayTag

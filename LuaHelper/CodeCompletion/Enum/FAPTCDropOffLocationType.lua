@@ -1,0 +1,3 @@
+---@class FAPTCDropOffLocationType
+---@field World int32
+---@field Relative int32

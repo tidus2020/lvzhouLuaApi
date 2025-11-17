@@ -1,0 +1,4 @@
+---@class ELandscapeImportResult
+---@field Success int32
+---@field Warning int32
+---@field Error int32

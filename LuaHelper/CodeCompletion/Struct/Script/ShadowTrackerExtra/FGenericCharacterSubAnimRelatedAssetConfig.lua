@@ -1,0 +1,6 @@
+---@class FGenericCharacterSubAnimRelatedAssetConfig
+---@field AnimTag FGameplayTag
+---@field AssetClass UClass
+---@field IsMontageAsset bool
+---@field GroupAndSlotName FString
+---@field AnimDisplayInfo FString

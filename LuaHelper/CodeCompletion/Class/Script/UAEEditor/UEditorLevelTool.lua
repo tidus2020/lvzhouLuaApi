@@ -1,0 +1,4 @@
+---@class UEditorLevelTool:UDataAsset
+---@field AdjustActorNearFloor:fun()
+---@field NeedAdjustActor UClass
+---@field OffsetFromGround float

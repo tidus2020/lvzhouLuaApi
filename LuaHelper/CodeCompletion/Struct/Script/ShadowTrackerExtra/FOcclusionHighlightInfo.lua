@@ -1,0 +1,4 @@
+---@class FOcclusionHighlightInfo
+---@field OcclusionHighlightId int32
+---@field Type EPEBuffOcclusionHighlightType
+---@field OcclusionHighLightColor FLinearColor

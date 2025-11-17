@@ -1,0 +1,2 @@
+---@class FDefaultLevelRep
+---@field LevelIDList ULuaArrayHelper

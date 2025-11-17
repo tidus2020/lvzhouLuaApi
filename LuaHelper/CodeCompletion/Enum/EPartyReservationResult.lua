@@ -1,0 +1,16 @@
+---@class EPartyReservationResult
+---@field NoResult int32
+---@field RequestPending int32
+---@field GeneralError int32
+---@field PartyLimitReached int32
+---@field IncorrectPlayerCount int32
+---@field RequestTimedOut int32
+---@field ReservationDuplicate int32
+---@field ReservationNotFound int32
+---@field ReservationAccepted int32
+---@field ReservationDenied int32
+---@field ReservationDenied_Banned int32
+---@field ReservationRequestCanceled int32
+---@field ReservationInvalid int32
+---@field BadSessionId int32
+---@field ReservationDenied_ContainsExistingPlayers int32

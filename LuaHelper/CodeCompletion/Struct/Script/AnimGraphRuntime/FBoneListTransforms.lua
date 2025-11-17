@@ -1,0 +1,3 @@
+---@class FBoneListTransforms
+---@field BoneNames ULuaArrayHelper
+---@field Transforms ULuaArrayHelper

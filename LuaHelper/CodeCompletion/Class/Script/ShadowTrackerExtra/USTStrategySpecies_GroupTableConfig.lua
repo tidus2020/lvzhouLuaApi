@@ -1,0 +1,4 @@
+---@class USTStrategySpecies_GroupTableConfig:USTStrategySpecies
+---@field ConfigWeightMap ULuaMapHelper
+---@field UnitCfg FUnitConfig
+---@field bUseDefaultConfig bool

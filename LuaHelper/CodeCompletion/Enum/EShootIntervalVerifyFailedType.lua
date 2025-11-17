@@ -1,0 +1,8 @@
+---@class EShootIntervalVerifyFailedType
+---@field EShootIntervalVerifyFailedType_None int32
+---@field EShootIntervalVerifyFailedType_StartFireShootIDNotInValidRange int32
+---@field EShootIntervalVerifyFailedType_StartFireShootIDNotIncrease int32
+---@field EShootIntervalVerifyFailedType_StartFireClientShootTimeCheckError int32
+---@field EShootIntervalVerifyFailedType_HitInfoStartFirePackageNotFound int32
+---@field EShootIntervalVerifyFailedType_HitInfoClientShootTimeCheckError int32
+---@field EShootIntervalVerifyFailedType_HitInfoTimeAccelerateCheckError int32

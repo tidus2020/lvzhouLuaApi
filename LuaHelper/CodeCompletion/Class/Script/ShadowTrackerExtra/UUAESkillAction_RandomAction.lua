@@ -1,0 +1,2 @@
+---@class UUAESkillAction_RandomAction:UUAESkillAction
+---@field SkillCandidates ULuaArrayHelper

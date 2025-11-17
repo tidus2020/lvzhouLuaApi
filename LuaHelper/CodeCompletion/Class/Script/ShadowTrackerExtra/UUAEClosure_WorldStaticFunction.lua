@@ -1,0 +1,20 @@
+---@class UUAEClosure_WorldStaticFunction:UBlueprintFunctionLibrary
+---@field IsSameAsset fun(A:FString,B:FString):bool
+---@field RecordAllObjectName fun(bIncludeNOGC:bool):FString
+---@field LuaDoRepOnce fun(TargetObject:UObject,PropertyName:FString)
+---@field DoRepOnceArray fun(TargetObject:UObject,param:ULuaArrayHelper,LifeCondition:ELifetimeCondition)
+---@field DoRepOnce fun(TargetObject:UObject,param:int32,LifeCondition:ELifetimeCondition)
+---@field FormatActivityCountdownText fun(BattleText:FString,RemainTime:int32):FText
+---@field GetRegionObjectLists fun(OutObjects:ULuaArrayHelper,WorldContextObject:UObject,ObjectLocation:FVector,RegionSize:int32,bGetStatic:bool):ULuaArrayHelper
+---@field DateTimeFromUnixTimestamp fun(UnixTime:int64):FDateTime
+---@field CheckTimeValid fun(InBPDataTime:FBPDataTime,InDataTime:FDateTime):bool
+---@field CheckSpaceCollision fun(Comp:UPrimitiveComponent,InIgnoreActors:ULuaArrayHelper,ObjectTypesCanBlockDamage:ULuaArrayHelper,Start:FVector,End:FVector,Rot:FQuat,BoxHalfExtent:FVector):bool
+---@field ClearDroppedActorsWithinBoxOnServer fun(WorldContextObject:UObject,Transform:FTransform,Extent:FVector,IgnoreCategories:ULuaArrayHelper):ULuaArrayHelper
+---@field SpawnActorWithParams fun(WorldContextObject:UObject,ActorClass:UClass,ActorTransform:FTransform,ActorSpawnParams:FActorSpawnParams):AActor
+---@field FindOrAddNetAlienationData fun(Outer:AActor,DataClass:UClass):UNetAlienationData
+---@field ActorUpdateOverlaps fun(Actor:AActor)
+---@field GetActorComponentsByClass fun(Actor:AActor,CompoentClass:UClass):ULuaArrayHelper
+---@field GetActorComponentByName fun(Actor:AActor,Name:FName):UActorComponent
+---@field GetEventTimeStampDateTime fun(TimeStamp:FString):FDateTime
+---@field GetEventTimeStampDiffTime fun(TimeStamp:FString):float
+---@field GetGameMode fun(WorldContextObject:UObject):AGameMode

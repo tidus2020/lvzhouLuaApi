@@ -1,0 +1,15 @@
+---@class FUnitConfig
+---@field Desc FString
+---@field ConfigID int32
+---@field UnitInitConfig ULuaArrayHelper
+---@field AttrID int32
+---@field DropID int32
+---@field AIRelaxMode int32
+---@field AIWarningMode int32
+---@field BPPath FString
+---@field bTraceGround bool
+---@field IsHalfCapsulePull bool
+---@field SpawnActorCollisionHandlingMethod ESpawnActorCollisionHandlingMethod
+---@field PreferSpotID FString
+---@field ExtraParamMap ULuaMapHelper
+---@field UnitIndex int32

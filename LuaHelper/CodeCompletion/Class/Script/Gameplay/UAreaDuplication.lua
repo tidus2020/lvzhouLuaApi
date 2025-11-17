@@ -1,0 +1,7 @@
+---@class UAreaDuplication:UBlueprintFunctionLibrary
+---@field Clear fun()
+---@field TerminateArea fun(ID:FAreaDuplicationID)
+---@field GetDuplicatedArea fun(ID:FAreaDuplicationID):AActor
+---@field DuplicateArea fun(AreaName:FName):FAreaDuplicationID
+---@field UnregisterArea fun(Component:UAreaDuplicationComponent)
+---@field RegisterArea fun(Component:UAreaDuplicationComponent):bool

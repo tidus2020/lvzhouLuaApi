@@ -1,0 +1,5 @@
+---@class EBlockyFunctionArgumentAttribute
+---@field EBFAA_Default int32
+---@field EBFAA_In int32
+---@field EBFAA_Out int32
+---@field EBFAA_Ref int32

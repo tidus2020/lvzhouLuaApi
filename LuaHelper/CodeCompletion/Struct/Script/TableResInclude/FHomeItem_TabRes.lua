@@ -1,0 +1,23 @@
+---@class FHomeItem_TabRes
+---@field ItemID int32
+---@field ItemName FString
+---@field ItemType int32
+---@field ItemSubType int32
+---@field LoadCapacity int32
+---@field ItemQuality int32
+---@field MaxCount int32
+---@field WeightforOrder int32
+---@field AssetType int32
+---@field ProsperityPoint int32
+---@field AssetPath FString
+---@field ItemBigIcon FString
+---@field ItemSmallIcon FString
+---@field Preview FString
+---@field ItemDesc FString
+---@field IsShowInList int32
+---@field ShowBeginTime FString
+---@field ShowEndTime FString
+---@field ItemSource int32
+---@field DefaultPos FString
+---@field IsShowInWarehouse bool
+---@field NeedShare int32

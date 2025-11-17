@@ -1,0 +1,2 @@
+---@class FAIPatrolPointDataList
+---@field PatrolPointDataList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UWorldParallelismBlueprintUtils:UObject
+---@field WorldParallelismIDWrapperToString fun(Wrapper:FWorldParallelismIDWrapper):FString

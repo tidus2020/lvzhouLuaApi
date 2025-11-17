@@ -1,0 +1,5 @@
+---@class AGameState_TeamMatch:ASTExtraGameStateBase
+---@field LuaTick:fun()
+---@field RegisterPostProcessMgr:fun(ExtraChar:ASTExtraCharacter)
+---@field bEnableEnemyAvatarOutline bool
+---@field LuaTickFreq float

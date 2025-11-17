@@ -1,0 +1,7 @@
+---@class FAIStrategyMidDropResultData
+---@field DropSuccess bool
+---@field TargetUID uint64
+---@field AIUID uint64
+---@field GameTime int32
+---@field FlowID int32
+---@field Phase int32

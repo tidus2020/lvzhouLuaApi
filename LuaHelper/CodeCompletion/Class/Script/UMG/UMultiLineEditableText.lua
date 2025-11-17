@@ -1,0 +1,26 @@
+---@class UMultiLineEditableText:UTextLayoutWidget
+---@field SetColorAndOpacity:fun(Color:FSlateColor)
+---@field SetFont:fun(InFontInfo:FSlateFontInfo)
+---@field SetWrapTextAt:fun(InWrapTextAt:float)
+---@field SetModiferKeyForNewLine:fun(bReadOnly:bool)
+---@field SetIsReadOnly:fun(bReadOnly:bool)
+---@field SetText:fun(InText:FText)
+---@field GetText:fun():FText
+---@field OnMultiLineEditableTextFocusReceivedEvent__DelegateSignature:fun()
+---@field OnMultiLineEditableTextEndEditTransactionEvent__DelegateSignature:fun(Text:FText)
+---@field OnMultiLineEditableTextBeginEditTransationEvent__DelegateSignature:fun()
+---@field OnMultiLineEditableTextCommittedEvent__DelegateSignature:fun(Text:FText,CommitMethod:ETextCommit)
+---@field OnMultiLineEditableTextChangedEvent__DelegateSignature:fun(Text:FText)
+---@field Text FText
+---@field HintText FText
+---@field HintTextDelegate ULuaDelegateHintTextDelegate
+---@field WidgetStyle FTextBlockStyle
+---@field bIsReadOnly bool
+---@field Font_DEPRECATED FSlateFontInfo
+---@field AllowContextMenu bool
+---@field UseModiferKeyForNewLine bool
+---@field OnTextChanged ULuaMulticastDelegateOnTextChanged
+---@field OnTextCommitted ULuaMulticastDelegateOnTextCommitted
+---@field OnTextBeginEditTransation ULuaMulticastDelegateOnTextBeginEditTransation
+---@field OnTextEndEditTransaction ULuaMulticastDelegateOnTextEndEditTransaction
+---@field OnTextFocusReceived ULuaMulticastDelegateOnTextFocusReceived

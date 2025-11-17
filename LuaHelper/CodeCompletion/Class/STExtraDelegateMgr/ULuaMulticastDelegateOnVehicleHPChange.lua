@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleHPChange
+---@field Add:fun(Callback:fun(currentHP:float,ratioHP:float,OwnerController:AController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(currentHP:float,ratioHP:float,OwnerController:AController),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class UPESkillMagicFieldAction_ActivateSkill:UPESkillMagicFieldActionBase
+---@field SkillClasses ULuaArrayHelper
+---@field AddedSkillInstances ULuaArrayHelper
+---@field bInitialized bool

@@ -1,0 +1,18 @@
+---@class UActionEffect_ChangeCameraSpringArmLength:UActionEffect
+---@field PerspectiveMode EPerspectiveMode
+---@field NewSpringArmLength float
+---@field bModifyEnableCameraLag bool
+---@field bEnableCameraLag bool
+---@field bOverrideSocket bool
+---@field bOverrideTarget bool
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field bOverrideOperateType bool
+---@field OperateType ECameraDataOperateType
+---@field CameraDataName FName
+---@field CameraData FCameraOffsetData
+---@field bHasApplyed bool
+---@field DelayEffectOp ELogicEffectOp
+---@field CacheOldSpringArmLength float
+---@field CacheOldSocketOffset FVector
+---@field CacheOldTargetOffset FVector

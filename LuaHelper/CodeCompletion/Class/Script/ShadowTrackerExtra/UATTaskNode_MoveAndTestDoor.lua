@@ -1,0 +1,6 @@
+---@class UATTaskNode_MoveAndTestDoor:UATTaskNodeBase
+---@field DelayTimeAfterMove float
+---@field TargetDoor APUBGDoor
+---@field OffsetFromDoor float
+---@field PC ASTExtraPlayerController
+---@field ToggleDoorClass UClass

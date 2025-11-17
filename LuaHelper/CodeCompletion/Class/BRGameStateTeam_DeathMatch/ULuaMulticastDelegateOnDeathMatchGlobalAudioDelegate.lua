@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeathMatchGlobalAudioDelegate
+---@field Add:fun(Callback:fun(KillerData:FDeathMatchPlayerStateData,VictimerData:FDeathMatchPlayerStateData,GlobalNotifyReason:EDeathMatchGlobalAudioType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerData:FDeathMatchPlayerStateData,VictimerData:FDeathMatchPlayerStateData,GlobalNotifyReason:EDeathMatchGlobalAudioType),DelegateWrapper:UObject)

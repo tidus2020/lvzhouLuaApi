@@ -1,0 +1,2 @@
+---@class UWidgetSkinBlueprintScanner:UObject
+---@field CompileProperty:fun(BasicWidget:UWidget,SkinWidget:UWidget,PropertyName:FName):FString

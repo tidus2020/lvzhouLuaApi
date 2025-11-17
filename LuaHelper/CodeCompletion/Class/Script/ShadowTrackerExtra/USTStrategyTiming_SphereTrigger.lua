@@ -1,0 +1,9 @@
+---@class USTStrategyTiming_SphereTrigger:USTStrategyTiming
+---@field OnPlayerDeath:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnComponentEndOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnComponentBeginOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field TickStrategy:fun(DeltaTime:float)
+---@field DeactivateStrategy:fun()
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field FirstDelayDuration float
+---@field bUseDoubleSphereCollision uint8

@@ -1,0 +1,8 @@
+---@class FParachuteCorrectionData
+---@field CorrectionDist float
+---@field ClientLoc FVector
+---@field ClientVel FVector
+---@field ClientTimestamp float
+---@field ServerLoc FVector
+---@field ServerVel FVector
+---@field ServerTimestamp float

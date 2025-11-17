@@ -1,0 +1,3 @@
+---@class EPossessMode
+---@field EPM_ACTOR int32
+---@field EPM_COMP int32

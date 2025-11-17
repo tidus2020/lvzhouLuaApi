@@ -1,0 +1,4 @@
+---@class UGCMobileDetailViewWidget_C:UUGCMobileDetailViewWidget
+---@field GetLuaModule:fun():FString
+---@field CustomSocketPanel_AdvancedSet UVerticalBox
+---@field CategoryWidgetClass UClass

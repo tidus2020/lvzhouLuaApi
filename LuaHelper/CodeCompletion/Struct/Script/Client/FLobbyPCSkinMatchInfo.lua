@@ -1,0 +1,3 @@
+---@class FLobbyPCSkinMatchInfo
+---@field SkinIndex int32
+---@field ParentName FString

@@ -1,0 +1,3 @@
+---@class FItemSpecialData_BloodDiamondData
+---@field Inlay_times int32
+---@field PosDataArray ULuaArrayHelper

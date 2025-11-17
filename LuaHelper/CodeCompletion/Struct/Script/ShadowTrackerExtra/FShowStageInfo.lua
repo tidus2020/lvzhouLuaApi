@@ -1,0 +1,3 @@
+---@class FShowStageInfo
+---@field StageName FName
+---@field StageDelayTime int32

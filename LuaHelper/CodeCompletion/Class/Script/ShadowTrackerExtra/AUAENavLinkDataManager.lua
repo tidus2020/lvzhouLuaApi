@@ -1,0 +1,3 @@
+---@class AUAENavLinkDataManager:AActor
+---@field NavLinkDataPath FString
+---@field NavLinkDataPathClient FString

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSequenceStopOrFinished
+---@field Add:fun(Callback:fun(IsStop:bool,StateName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsStop:bool,StateName:FName),DelegateWrapper:UObject)

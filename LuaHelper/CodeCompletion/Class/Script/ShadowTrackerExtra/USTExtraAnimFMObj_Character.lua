@@ -1,0 +1,37 @@
+---@class USTExtraAnimFMObj_Character:UAnimFunctionModule_ObjInstance
+---@field OnPawnStateLeave:fun(state:EPawnState)
+---@field OnPawnStateEnter:fun(state:EPawnState)
+---@field OnPoseStateChange:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field PLAYER_TURN_RESET_TIME float
+---@field ViewRotationInterSpeed float
+---@field ViewRotationInterSpeed_Simulate float
+---@field b_IsFPPMode bool
+---@field r_ViewRotation FRotator
+---@field r_OwnerRotation FRotator
+---@field r_ControlRotation FRotator
+---@field e_LastPoseType ECharacterPoseType
+---@field e_PoseType ECharacterPoseType
+---@field f_PoseChangeCD float
+---@field b_IsCrouching bool
+---@field b_IsOnVehicle bool
+---@field f_VehicleSeatAnimBlendInTime float
+---@field f_VehicleSeatAnimBlendOutTime float
+---@field f_CharacterYawRotateRate float
+---@field last_SprintControlRotate float
+---@field last_CurLocalVelocity FVector
+---@field FastRotationState int32
+---@field f_CharacterYawRotateRate_Reverse float
+---@field as_TurnAnim UAnimSequence
+---@field b_IsTurning bool
+---@field b_IsTurning_PlayAnim bool
+---@field b_IsLeftHandBlendAimOffset bool
+---@field IsRescueing bool
+---@field b_IsOnControlled bool
+---@field b_IsDoingReaload bool
+---@field b_IsHealing bool
+---@field b_WaistFollowingController bool
+---@field r_DeltaRotationYawBetweenControlAndOwner FRotator
+---@field r_OwnerAimRotation_SUB_C_OwnerRotation_Yaw FRotator
+---@field b_Move_OR_C_IsOnVehicle bool
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field PickUpMontageCache UAnimMontage

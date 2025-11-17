@@ -1,0 +1,6 @@
+---@class EUIScalingRule
+---@field ShortestSide int32
+---@field LongestSide int32
+---@field Horizontal int32
+---@field Vertical int32
+---@field Custom int32

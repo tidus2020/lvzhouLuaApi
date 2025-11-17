@@ -1,0 +1,3 @@
+---@class UGISActorRPCManager:UObject
+---@field GetInstance fun(WorldContextObject:UObject):UGISActorRPCManager
+---@field OnServerReceiveCustomRPC ULuaMulticastDelegateOnServerReceiveCustomRPC

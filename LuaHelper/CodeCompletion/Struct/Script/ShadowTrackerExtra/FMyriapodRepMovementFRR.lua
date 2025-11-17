@@ -1,0 +1,21 @@
+---@class FMyriapodRepMovementFRR
+---@field MVType EFRR_TYPE
+---@field LinearVelocity FVector
+---@field Location FVector
+---@field ReplicatedMovementMode uint8
+---@field Rotation FRotator
+---@field ReplicatedPawnStateForDiff uint64
+---@field RelicatedPoseStateForDiff uint8
+---@field RelicatedPawnDisableStateForDiff uint64
+---@field SerializeMask uint16
+---@field BasedMove FMyriapodFRRBesedMove
+---@field bHasSerializedWrite bool
+---@field bMoveTypeChangded bool
+---@field fAnimSpeed float
+---@field fAnimAngularSpeed float
+---@field ClientLastReplicatedPawnState uint64
+---@field LastPoseState ESTEPoseState
+---@field ClientLastReplicatedPawnDisableState uint64
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

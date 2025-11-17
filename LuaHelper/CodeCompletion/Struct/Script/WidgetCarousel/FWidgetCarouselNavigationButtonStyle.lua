@@ -1,0 +1,4 @@
+---@class FWidgetCarouselNavigationButtonStyle
+---@field InnerButtonStyle FButtonStyle
+---@field NavigationButtonLeftImage FSlateBrush
+---@field NavigationButtonRightImage FSlateBrush

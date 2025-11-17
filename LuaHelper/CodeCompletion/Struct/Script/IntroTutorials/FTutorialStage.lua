@@ -1,0 +1,8 @@
+---@class FTutorialStage
+---@field Name FName
+---@field Content FTutorialContent
+---@field WidgetContent ULuaArrayHelper
+---@field NextButtonText FText
+---@field BackButtonText FText
+---@field PlatformsToTest ULuaArrayHelper
+---@field bInvertPlatformTest bool

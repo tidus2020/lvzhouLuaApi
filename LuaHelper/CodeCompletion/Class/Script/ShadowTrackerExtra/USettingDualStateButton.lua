@@ -1,0 +1,14 @@
+---@class USettingDualStateButton:UUAEUserWidget
+---@field modesUnsupport ULuaArrayHelper
+---@field textStatusON FText
+---@field textStatusOFF FText
+---@field statusON UWidget
+---@field statusONDelegate ULuaDelegatestatusONDelegate
+---@field statusOFF UWidget
+---@field statusOFFDelegate ULuaDelegatestatusOFFDelegate
+---@field relatedSettingKey FString
+---@field relatedMsgId FString
+---@field currentSwitch bool
+---@field currentSwitchDelegate ULuaDelegatecurrentSwitchDelegate
+---@field parentNode UWidget
+---@field parentNodeDelegate ULuaDelegateparentNodeDelegate

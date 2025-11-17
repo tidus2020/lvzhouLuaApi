@@ -1,0 +1,8 @@
+---@class USTExtraLionDanceVehMovementCom:USTExtraMyriapodVehMovementCom
+---@field GetMaxBrakingDeceleration:fun():float
+---@field GetMaxAcceleration:fun():float
+---@field CalcVelocity:fun(DeltaTime:float,Friction:float,bFluid:bool,BrakingDeceleration:float)
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field fJumpHeightRate float
+---@field fMaxSpeedRate float
+---@field fAccRate float

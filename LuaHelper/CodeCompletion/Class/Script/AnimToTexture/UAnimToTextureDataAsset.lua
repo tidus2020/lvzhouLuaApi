@@ -1,0 +1,43 @@
+---@class UAnimToTextureDataAsset:UPrimaryDataAsset
+---@field GetActualUVChannel:fun():int32
+---@field SetActualUVChannel:fun(UVChannelIndex:int32)
+---@field BP_GetBoneWeightTexture:fun():UTexture2D
+---@field BP_GetBoneRotationTexture:fun():UTexture2D
+---@field BP_GetBonePositionTexture:fun():UTexture2D
+---@field BP_GetSkeletalMesh:fun():USkeletalMesh
+---@field BP_GetStaticMesh:fun():UStaticMesh
+---@field Reset:fun()
+---@field GetIndexFromAnimSequence:fun(Sequence:UAnimSequence):int32
+---@field SkeletalMesh USkeletalMesh
+---@field SkeletalLODIndex int32
+---@field StaticMesh UStaticMesh
+---@field StaticLODIndex int32
+---@field bUseLastUVChannel bool
+---@field bCreateNewUVChannel bool
+---@field UVChannel int32
+---@field ActualUVChannel int32
+---@field MaxHeight int32
+---@field MaxWidth int32
+---@field bEnforcePowerOfTwo bool
+---@field Mode EAnimToTextureMode
+---@field VertexPositionTexture UTexture2D
+---@field VertexNormalTexture UTexture2D
+---@field BonePrecision EAnimToTextureBonePrecision
+---@field BonePositionTexture UTexture2D
+---@field BoneRotationTexture UTexture2D
+---@field BoneWeightTexture UTexture2D
+---@field AttachToSocket FName
+---@field SampleRate float
+---@field AnimSequences ULuaArrayHelper
+---@field bAutoPlay bool
+---@field AnimationIndex int32
+---@field NumBoneInfluences EAnimToTextureNumBoneInfluences
+---@field NumFrames int32
+---@field VertexRowsPerFrame int32
+---@field VertexMinBBox FVector
+---@field VertexSizeBBox FVector
+---@field BoneWeightRowsPerFrame int32
+---@field BoneRowsPerFrame int32
+---@field BoneMinBBox FVector
+---@field BoneSizeBBox FVector
+---@field Animations ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UCallForHelpPartInterface:UInterface
+---@field CallNearbyAllies:fun(InDamage:float,InDamageEvent:FDamageEvent,EventInstigator:AController,InDamageCauser:AActor)

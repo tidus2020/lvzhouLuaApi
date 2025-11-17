@@ -1,0 +1,2 @@
+---@class UMediaplayerInterface:UInterface
+---@field GetRealVideoPath:fun(MoviePath:FString,GameInstance:UGameInstance):FString

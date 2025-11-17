@@ -1,0 +1,3 @@
+---@class FMovieScene3DRotationKeyStruct
+---@field Rotation FRotator
+---@field Time float

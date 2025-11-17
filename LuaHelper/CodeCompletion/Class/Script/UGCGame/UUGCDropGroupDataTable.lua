@@ -1,0 +1,1 @@
+---@class UUGCDropGroupDataTable:UUAEDataTable

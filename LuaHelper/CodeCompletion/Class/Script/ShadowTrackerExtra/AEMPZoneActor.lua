@@ -1,0 +1,14 @@
+---@class AEMPZoneActor:AActivityBaseActor
+---@field OnClientZoneStateChange:fun(InZoneState:EEMPZoneState)
+---@field OnRep_ZoneState:fun()
+---@field OnServerZoneStateChange:fun(NewZoneState:EEMPZoneState)
+---@field ChangeEMPZoneState:fun(NewZoneState:EEMPZoneState)
+---@field CheckIsInAllEMPZone fun(InWorldObject:UObject,InLoc:FVector):bool
+---@field CheckIsInZone:fun(InLoc:FVector):bool
+---@field SetEMPZoneRadius:fun(R:float)
+---@field GetEMPZoneRadius:fun():float
+---@field ZoneDuraTime float
+---@field ZoneState EEMPZoneState
+---@field IsInEnd bool
+---@field CustomRadius float
+---@field EMPIndex int32

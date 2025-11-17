@@ -1,0 +1,4 @@
+---@class FAkAudioCfg
+---@field UseRandomChannel bool
+---@field AutoRepeatPlay bool
+---@field AkAudioEventInfoList ULuaArrayHelper

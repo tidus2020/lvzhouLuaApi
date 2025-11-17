@@ -1,0 +1,5 @@
+---@class FCompareFunctionConditionParam
+---@field FunctionName FName
+---@field CacheFunction UFunction
+---@field FunctionReturnData ULuaArrayHelper
+---@field ChildConditionParam FComparePropertyConditionParam

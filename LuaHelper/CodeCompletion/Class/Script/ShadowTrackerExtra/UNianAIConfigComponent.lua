@@ -1,0 +1,10 @@
+---@class UNianAIConfigComponent:UActorComponent
+---@field NianLevelAttrConfig FString
+---@field AttrNames ULuaArrayHelper
+---@field NianTagConfig FString
+---@field NianAttrConfig FString
+---@field ChallengeID int32
+---@field CheckPlayerReachabilityCD float
+---@field StartingPointExtent FVector
+---@field EndPointExtent FVector
+---@field FilterClass UClass

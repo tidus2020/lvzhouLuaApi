@@ -1,0 +1,10 @@
+---@class UTestBTTask_LatentWithFlags:UBTTaskNode
+---@field LogIndexExecuteStart int32
+---@field LogIndexExecuteFinish int32
+---@field LogIndexAbortStart int32
+---@field LogIndexAbortFinish int32
+---@field ExecuteTicks int32
+---@field AbortTicks int32
+---@field KeyNameExecute FName
+---@field KeyNameAbort FName
+---@field LogResult EBTNodeResult

@@ -1,0 +1,4 @@
+---@class EGameplayDebuggerOverrideMode
+---@field Enable int32
+---@field Disable int32
+---@field UseDefault int32

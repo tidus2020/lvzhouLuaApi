@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponEquipmentUpdateDelegate
+---@field Add:fun(Callback:fun(SelfRef:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:AActor),DelegateWrapper:UObject)

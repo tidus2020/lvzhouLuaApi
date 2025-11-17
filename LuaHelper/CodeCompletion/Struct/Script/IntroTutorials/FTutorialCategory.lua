@@ -1,0 +1,7 @@
+---@class FTutorialCategory
+---@field Identifier FString
+---@field Title FText
+---@field SortOrder int32
+---@field Description FText
+---@field Icon FString
+---@field Texture FSoftObjectPath

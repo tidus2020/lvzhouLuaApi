@@ -1,0 +1,4 @@
+---@class UDamageNumberPolicy_UGC:UDamageNumberPolicy
+---@field UGCStyle UClass
+---@field TagToStyle ULuaMapHelper
+---@field DefaultStyle UDamageNumberStyle_UGC

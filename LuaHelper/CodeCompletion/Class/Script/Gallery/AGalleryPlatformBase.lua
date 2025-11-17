@@ -1,0 +1,21 @@
+---@class AGalleryPlatformBase:AActivityBaseActor
+---@field CheckCurrentState:fun():bool
+---@field LightThePlatform:fun(bLight:bool)
+---@field NeedToCheckDistance:fun():bool
+---@field EnableOutline:fun(bEnable:bool,ChosedSubPlatformID:int32)
+---@field FindTargetSubPlatformID:fun(PC:ASTExtraPlayerController):int32
+---@field GetGalleryID:fun():int64
+---@field IsServer:fun():bool
+---@field GetRealPlayerController:fun():ASTExtraPlayerController
+---@field InitBP:fun()
+---@field Init:fun(InGalleryID:int64,InPlatformID:int64)
+---@field DefaultComp USceneComponent
+---@field CheckOverlapBoxCollision UBoxComponent
+---@field bNormalPlatform bool
+---@field bIgnoreDisDiffCheck bool
+---@field ConstructionActorPath FString
+---@field PlatformID int64
+---@field bCanMove bool
+---@field MaxDistance float
+---@field bNeedtoCheck bool
+---@field GalleryID int64

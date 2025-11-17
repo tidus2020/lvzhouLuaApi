@@ -1,0 +1,5 @@
+---@class ELimitType
+---@field NotLimited int32 @ 商品限购状态
+---@field DailyLimit int32 @ 商品限购状态
+---@field WeeklyLimit int32 @ 商品限购状态
+---@field PermanentLimit int32 @ 商品限购状态

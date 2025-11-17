@@ -1,0 +1,2 @@
+---@class UOnlineEngineInterfaceImpl:UOnlineEngineInterface
+---@field VoiceSubsystemNameOverride FName

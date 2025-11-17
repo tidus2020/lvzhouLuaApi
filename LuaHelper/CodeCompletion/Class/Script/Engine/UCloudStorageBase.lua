@@ -1,0 +1,3 @@
+---@class UCloudStorageBase:UPlatformInterfaceBase
+---@field LocalCloudFiles ULuaArrayHelper
+---@field bSuppressDelegateCalls uint8

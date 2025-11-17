@@ -1,0 +1,5 @@
+---@class FPropertyDecorator
+---@field PropertyValue FString
+---@field bReplicated bool
+---@field PropertyChain ULuaArrayHelper
+---@field PropertyFullPath FString

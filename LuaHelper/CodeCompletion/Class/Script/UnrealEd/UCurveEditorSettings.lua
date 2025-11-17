@@ -1,0 +1,5 @@
+---@class UCurveEditorSettings:UObject
+---@field bAutoFrameCurveEditor bool
+---@field bShowCurveEditorCurveToolTips bool
+---@field CurveVisibility ECurveEditorCurveVisibility
+---@field TangentVisibility ECurveEditorTangentVisibility

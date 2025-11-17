@@ -1,0 +1,2 @@
+---@class FCustomTickItem
+---@field Comp UActorComponent

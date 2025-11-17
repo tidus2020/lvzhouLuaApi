@@ -1,0 +1,4 @@
+---@class UBackpackSkillHandleBase:ULuaBattleItemHandleBase
+---@field GetWrapperClass:fun():UClass
+---@field SkillsConfig ULuaArrayHelper
+---@field SpecificSkillsConfig ULuaMapHelper

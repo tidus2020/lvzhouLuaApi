@@ -1,0 +1,2 @@
+---@class FUAEStatesGather
+---@field States ULuaArrayHelper

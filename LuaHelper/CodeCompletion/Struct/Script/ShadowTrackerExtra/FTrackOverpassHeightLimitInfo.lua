@@ -1,0 +1,5 @@
+---@class FTrackOverpassHeightLimitInfo
+---@field CrossDistance float
+---@field LimitDistRange float
+---@field LimitHeight float
+---@field PowerNum float

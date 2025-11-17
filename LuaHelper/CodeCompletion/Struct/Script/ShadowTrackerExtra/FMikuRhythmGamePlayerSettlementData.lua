@@ -1,0 +1,10 @@
+---@class FMikuRhythmGamePlayerSettlementData
+---@field PlayerName FString
+---@field PersonalScore int32
+---@field MaxComboCount int32
+---@field PerfectCount int32
+---@field GreatCount int32
+---@field GoodCount int32
+---@field BadCount int32
+---@field MissCount int32
+---@field bHasReceived bool

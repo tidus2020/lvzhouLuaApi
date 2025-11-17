@@ -1,0 +1,6 @@
+---@class UUGCCommodityCommands:UObject
+---@field FindCommand:fun(UGCCommodityCommandType:EUGCCommodityCommandType,Command:FString,OutUGCCommodityCommand:FUGCCommodityCommand):bool,FUGCCommodityCommand
+---@field RegisterCommand:fun(UGCCommodityCommand:FUGCCommodityCommand)
+---@field GetInstance fun(WorldContextObject:UObject):UUGCCommodityCommands
+---@field ReplicatedBuyCommands ULuaArrayHelper
+---@field ReplicatedUseCommands ULuaArrayHelper

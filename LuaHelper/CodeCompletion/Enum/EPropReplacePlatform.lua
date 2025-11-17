@@ -1,0 +1,5 @@
+---@class EPropReplacePlatform
+---@field EPropReplacePlatform_NONE int32
+---@field EPropReplacePlatform_Mobile int32
+---@field EPropReplacePlatform_WinRelease int32
+---@field EPropReplacePlatform_OpenHarmony int32

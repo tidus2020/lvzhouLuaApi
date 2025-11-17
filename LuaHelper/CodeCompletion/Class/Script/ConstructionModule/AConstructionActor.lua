@@ -1,0 +1,5 @@
+---@class AConstructionActor:AActor
+---@field ConditionallySetTextureForceResidentFlag:fun()
+---@field SetTextureForceResidentFlag:fun(bForceMiplevelsToBeResident:bool)
+---@field OnConstructionModify:fun()
+---@field IsInClient:fun():bool

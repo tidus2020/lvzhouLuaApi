@@ -1,0 +1,3 @@
+---@class EPEPassiveSkillTagsMatchType
+---@field EPEPassiveSkillTagsMatchType_And int32
+---@field EPEPassiveSkillTagsMatchType_Or int32

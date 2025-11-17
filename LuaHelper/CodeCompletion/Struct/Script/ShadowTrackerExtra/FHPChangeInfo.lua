@@ -1,0 +1,3 @@
+---@class FHPChangeInfo
+---@field OldHP float
+---@field NewHP float

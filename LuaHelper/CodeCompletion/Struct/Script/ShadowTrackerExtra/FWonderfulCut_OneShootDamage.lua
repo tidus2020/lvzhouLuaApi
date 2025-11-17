@@ -1,0 +1,7 @@
+---@class FWonderfulCut_OneShootDamage
+---@field bVictimAI bool
+---@field CaptureType EWonderfulCutCaptureType
+---@field ShootDamageType EWonderfulCutShootDamageType
+---@field DamageTimeSecs float
+---@field ShootDistance float
+---@field CauserName FString

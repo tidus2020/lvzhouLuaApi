@@ -1,0 +1,2 @@
+---@class UParticleModuleLocationEmitterDirect:UParticleModuleLocationBase
+---@field EmitterName FName

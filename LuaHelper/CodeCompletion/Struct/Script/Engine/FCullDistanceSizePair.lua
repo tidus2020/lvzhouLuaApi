@@ -1,0 +1,3 @@
+---@class FCullDistanceSizePair
+---@field Size float
+---@field CullDistance float

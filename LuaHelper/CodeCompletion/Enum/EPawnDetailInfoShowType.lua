@@ -1,0 +1,4 @@
+---@class EPawnDetailInfoShowType
+---@field PawnDetailInfoShowType_SelfAndOther int32
+---@field PawnDetailInfoShowType_Self int32
+---@field PawnDetailInfoShowType_Other int32

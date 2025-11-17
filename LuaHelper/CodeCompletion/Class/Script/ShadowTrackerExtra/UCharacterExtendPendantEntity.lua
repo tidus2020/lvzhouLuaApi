@@ -1,0 +1,8 @@
+---@class UCharacterExtendPendantEntity:UCharacterPendantEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field GetAttachPartSlotType:fun():EAvatarSlotType
+---@field GetPendantSlotType:fun():EAvatarSlotType
+---@field SetSocketName:fun()
+---@field ClearEntity:fun(ForceClear:bool)
+---@field EnterRenderPipeline:fun()

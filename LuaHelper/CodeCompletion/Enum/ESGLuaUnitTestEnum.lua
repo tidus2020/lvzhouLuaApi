@@ -1,0 +1,19 @@
+---@class ESGLuaUnitTestEnum
+---@field None int32
+---@field CppRet int32
+---@field CppOut int32
+---@field BPRet int32
+---@field BPOut int32
+---@field LuaClassRet int32
+---@field LuaClassOut int32
+---@field LuaInstRet int32
+---@field LuaInstOut int32
+---@field LuaClassChildRet int32
+---@field LuaClassChildOut int32
+---@field LuaInstChildRet int32
+---@field LuaInstChildOut int32
+---@field LuaClassNoneRet int32
+---@field LuaClassNoneOut int32
+---@field LuaInstNoneRet int32
+---@field LuaInstNoneOut int32
+---@field Max int32

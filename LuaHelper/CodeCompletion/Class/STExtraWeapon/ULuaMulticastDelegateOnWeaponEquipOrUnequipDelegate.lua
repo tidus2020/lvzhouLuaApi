@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponEquipOrUnequipDelegate
+---@field Add:fun(Callback:fun(bEquip:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bEquip:bool),DelegateWrapper:UObject)

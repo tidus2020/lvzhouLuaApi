@@ -1,0 +1,4 @@
+---@class UInterpTrackFade:UInterpTrackFloatBase
+---@field bPersistFade uint8
+---@field bFadeAudio uint8
+---@field FadeColor FLinearColor

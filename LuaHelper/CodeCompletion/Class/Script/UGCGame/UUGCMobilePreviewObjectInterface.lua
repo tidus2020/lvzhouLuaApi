@@ -1,0 +1,2 @@
+---@class UUGCMobilePreviewObjectInterface:UInterface
+---@field OnPreviewObjectSpawned:fun()

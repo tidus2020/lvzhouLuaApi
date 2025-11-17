@@ -1,0 +1,3 @@
+---@class FWeatherUIStatus
+---@field WeatherStatus EWeatherStatusType
+---@field PVENightBrush FSlateBrush

@@ -1,0 +1,3 @@
+---@class FVehicleMovementStateInfo
+---@field bIsActive bool
+---@field MovementState UVehicleMultiMoveStateBase

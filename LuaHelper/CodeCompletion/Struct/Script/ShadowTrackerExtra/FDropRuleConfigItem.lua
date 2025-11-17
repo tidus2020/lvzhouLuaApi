@@ -1,0 +1,7 @@
+---@class FDropRuleConfigItem
+---@field ItemPackageMode EDropRuleItemPackageMode
+---@field DropItems ULuaArrayHelper
+---@field PackageID int32
+---@field PlanID int32
+---@field Weight int32
+---@field RandomMode int32

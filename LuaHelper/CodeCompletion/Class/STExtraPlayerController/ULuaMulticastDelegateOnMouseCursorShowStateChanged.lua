@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMouseCursorShowStateChanged
+---@field Add:fun(Callback:fun(IsShow:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsShow:bool),DelegateWrapper:UObject)

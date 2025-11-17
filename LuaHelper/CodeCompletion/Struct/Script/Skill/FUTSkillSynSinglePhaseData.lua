@@ -1,0 +1,3 @@
+---@class FUTSkillSynSinglePhaseData
+---@field CurSkillUID int32
+---@field CurSkillPhase int32

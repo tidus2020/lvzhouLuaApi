@@ -1,0 +1,6 @@
+---@class ESkillDebugEventType
+---@field ES_SkillStart int32
+---@field ES_SkillPhaseStart int32
+---@field ES_SkillInterrupt int32
+---@field ES_OutputStats int32
+---@field ES_SkillEnd int32

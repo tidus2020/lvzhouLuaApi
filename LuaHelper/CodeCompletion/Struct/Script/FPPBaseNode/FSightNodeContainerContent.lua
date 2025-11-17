@@ -1,0 +1,5 @@
+---@class FSightNodeContainerContent
+---@field bNeedDefault bool
+---@field SightContainerID int32
+---@field Describe FString
+---@field NodeContainer UClass

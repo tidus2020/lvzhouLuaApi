@@ -1,0 +1,6 @@
+---@class UPVEBaseCondition:UObject
+---@field GetOuterObject:fun():UObject
+---@field OnFinish:fun(PC:ASTExtraPlayerController)
+---@field LuaInit:fun():bool
+---@field OnInit:fun()
+---@field Score int32

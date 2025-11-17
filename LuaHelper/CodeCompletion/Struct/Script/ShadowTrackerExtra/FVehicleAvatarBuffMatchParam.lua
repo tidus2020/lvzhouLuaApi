@@ -1,0 +1,8 @@
+---@class FVehicleAvatarBuffMatchParam
+---@field BuffName FName
+---@field BuffTargetClass UClass
+---@field bUseGameConcernObjFeature bool
+---@field BuffShapeType ECollisionShape
+---@field AxisRelevantRange float
+---@field Radius float
+---@field BoxExtent FVector

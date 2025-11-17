@@ -1,0 +1,4 @@
+---@class EBatchModifySpace
+---@field ComponentSpace int32
+---@field BoneSpace int32
+---@field ParentBoneSpace int32

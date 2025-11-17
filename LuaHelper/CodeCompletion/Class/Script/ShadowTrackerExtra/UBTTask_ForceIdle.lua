@@ -1,0 +1,9 @@
+---@class UBTTask_ForceIdle:UBTTaskNode
+---@field bUseCustomIdelParam bool
+---@field IdleTime float
+---@field RandomDeviation float
+---@field bRandIdle bool
+---@field IdleBlendSpaceValue int32
+---@field ValidIdleBSValues ULuaArrayHelper
+---@field KeyIdleTime FBlackboardKeySelector
+---@field KeyIdleBlendSpaceValue FBlackboardKeySelector

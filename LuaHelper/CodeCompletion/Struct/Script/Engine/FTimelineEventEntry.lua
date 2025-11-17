@@ -1,0 +1,3 @@
+---@class FTimelineEventEntry
+---@field Time float
+---@field EventFunc ULuaDelegateEventFunc

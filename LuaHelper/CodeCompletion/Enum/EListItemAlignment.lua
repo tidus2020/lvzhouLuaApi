@@ -1,0 +1,8 @@
+---@class EListItemAlignment
+---@field EvenlyDistributed int32
+---@field EvenlySize int32
+---@field EvenlyWide int32
+---@field LeftAligned int32
+---@field RightAligned int32
+---@field CenterAligned int32
+---@field Fill int32

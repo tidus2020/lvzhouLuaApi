@@ -1,0 +1,6 @@
+---@class EOverlapObjectType
+---@field Default int32
+---@field Static int32
+---@field Dynamic int32
+---@field Player int32
+---@field Vehicle int32

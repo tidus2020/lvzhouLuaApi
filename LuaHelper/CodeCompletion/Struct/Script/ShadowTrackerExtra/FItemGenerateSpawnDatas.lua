@@ -1,0 +1,3 @@
+---@class FItemGenerateSpawnDatas
+---@field ValueCatetory FString
+---@field AllGenerateSpawnDatas ULuaArrayHelper

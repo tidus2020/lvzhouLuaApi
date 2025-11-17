@@ -1,0 +1,11 @@
+---@class FCurveRootMotionMoveRequest
+---@field CurveAssetName FString
+---@field EnableWarping bool
+---@field MotionWarpingTargetInfos ULuaArrayHelper
+---@field bCalcVelocity bool
+---@field MaxSpeedLimit float
+---@field bEnableSlideAlongSurface bool
+---@field bNeedConstraintOnNavMesh bool
+---@field bSyncStartTransform bool
+---@field StartTransform FTransform
+---@field MovementBase UPrimitiveComponent

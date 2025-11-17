@@ -1,0 +1,1 @@
+---@class UUniversalTaskGraphNode_Event:UUniversalTaskGraphNode

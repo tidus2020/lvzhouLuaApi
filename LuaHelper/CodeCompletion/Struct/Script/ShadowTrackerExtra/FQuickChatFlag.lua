@@ -1,0 +1,7 @@
+---@class FQuickChatFlag
+---@field type ChatFlagType
+---@field chatID int32
+---@field AlternateChatID int32
+---@field FlagIndex int32
+---@field traceDist int32
+---@field minDist float

@@ -1,0 +1,2 @@
+---@class FPackgeOrderStatusController
+---@field ReportInterval float

@@ -1,0 +1,2 @@
+---@class FAvatarWeakObjPtr
+---@field WeakObjPtr UObject

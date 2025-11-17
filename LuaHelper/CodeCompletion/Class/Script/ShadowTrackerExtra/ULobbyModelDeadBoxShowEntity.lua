@@ -1,0 +1,12 @@
+---@class ULobbyModelDeadBoxShowEntity:ULobbyModelShowEntity
+---@field SetDeadBoxParticleWithTimer:fun(particleStr:FString,CurTimer:FTimerHandle,SocketName:FName,InTrans:FTransform):FTimerHandle
+---@field SetDeadBoxParticle:fun(particleStr:FString)
+---@field SetDeadBoxMesh:fun(MeshPath:FString,AnimBP:FString,Anim:FString)
+---@field ClearEntity:fun()
+---@field ReplayParticle:fun()
+---@field SetMeshAndMaterial:fun(battleItemHandleBase:UBattleItemHandleBase,meshComp:UMeshComponent,matList:ULuaArrayHelper)
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field CurParticle UParticleSystem
+---@field CurDuration float
+---@field MemberTimerHandle FTimerHandle
+---@field DurableEffectHandle FTimerHandle

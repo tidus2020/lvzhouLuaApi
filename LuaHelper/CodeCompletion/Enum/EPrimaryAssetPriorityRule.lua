@@ -1,0 +1,5 @@
+---@class EPrimaryAssetPriorityRule
+---@field Default int32
+---@field ApplyRecursivelyPriority int32
+---@field ApplyNoneRecursivelyPriority int32
+---@field ApplyNoPriority int32

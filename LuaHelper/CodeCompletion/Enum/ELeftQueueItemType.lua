@@ -1,0 +1,6 @@
+---@class ELeftQueueItemType
+---@field EEmpty int32
+---@field EControlItem int32
+---@field EKillInfo int32
+---@field EMaxKiller int32
+---@field EPrompt int32

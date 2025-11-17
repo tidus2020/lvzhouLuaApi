@@ -1,0 +1,2 @@
+---@class UButtonStyleAsset:UObject
+---@field ButtonStyle FButtonStyle

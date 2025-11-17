@@ -1,0 +1,11 @@
+---@class UFlyPathFollowingComponent:UNewPathFollowingComponent
+---@field DefaultFlyHeight float
+---@field MinFlyHeight float
+---@field NavAgentRadius float
+---@field SweepTraceChannel ECollisionChannel
+---@field SweepTraceQueryMobilityType EOverrideQueryMobilityType
+---@field SweepTraceIgnoreCollisionChannels ULuaArrayHelper
+---@field DynamicTraceObjectTypes ULuaArrayHelper
+---@field bDrawCurMoveTargetLine bool
+---@field bDrawSweepLine bool
+---@field bDrawPathRecord bool

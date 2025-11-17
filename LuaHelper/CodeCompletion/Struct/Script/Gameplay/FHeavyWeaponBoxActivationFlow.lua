@@ -1,0 +1,3 @@
+---@class FHeavyWeaponBoxActivationFlow
+---@field BoxName FString
+---@field ActiveTime int64

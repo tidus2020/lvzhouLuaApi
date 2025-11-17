@@ -1,0 +1,2 @@
+---@class ULandscapeGeometry_ExtendData:UDataAsset
+---@field ComponentVertexIndexOffset ULuaMapHelper

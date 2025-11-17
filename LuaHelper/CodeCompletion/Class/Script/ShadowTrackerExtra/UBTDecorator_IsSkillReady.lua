@@ -1,0 +1,2 @@
+---@class UBTDecorator_IsSkillReady:UBTDecorator
+---@field SkillID int32

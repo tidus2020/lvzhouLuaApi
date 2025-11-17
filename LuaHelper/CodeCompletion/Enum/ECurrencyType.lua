@@ -1,0 +1,4 @@
+---@class ECurrencyType
+---@field OasisCoin int32 @ 购买商品所需货币类型
+---@field ActivityCoin int32 @ 购买商品所需货币类型
+---@field OtherCoin int32 @ 购买商品所需货币类型

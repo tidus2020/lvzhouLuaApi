@@ -1,0 +1,7 @@
+---@class FMiniMapStandardPointInfo
+---@field LevelBoundExtent float
+---@field EachTileExtent float
+---@field LevelName FString
+---@field FakeEdgeExtent float
+---@field LevelLandScapeCenter FVector
+---@field RotateAngle float

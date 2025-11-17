@@ -1,0 +1,2 @@
+---@class FRSHConfig
+---@field UsedUnifiedMaterial UMaterialInterface

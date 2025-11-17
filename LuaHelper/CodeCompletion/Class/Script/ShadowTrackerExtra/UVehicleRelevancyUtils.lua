@@ -1,0 +1,6 @@
+---@class UVehicleRelevancyUtils:UObject
+---@field UpdateRelevancy fun(PC:ASTExtraPlayerController)
+---@field IsPlayerOnVehicle fun(PC:ASTExtraPlayerController,TheVehicle:ASTExtraVehicleBase):bool
+---@field GetTeammatesSeatedVehicle fun(PlayerKey:int32,Context:UWorld):ULuaArrayHelper
+---@field GetPlayerControllerByPlayerKey fun(PlayerKey:int32,Context:UWorld):ASTExtraPlayerController
+---@field GetInstance fun():UVehicleRelevancyUtils

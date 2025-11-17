@@ -1,0 +1,7 @@
+---@class USymmetricalOneInstancedStaticMeshGenerationComponent:USymmetricalOneSplineMeshGenerationComponent
+---@field NumberOfMeshs int32
+---@field bOrientToSpline uint8
+---@field CenterInstancedStaticMeshComponent UInstancedStaticMeshComponent
+---@field LeftInstancedStaticMeshComponent UInstancedStaticMeshComponent
+---@field RightInstancedStaticMeshComponent UInstancedStaticMeshComponent
+---@field FirstSplineComponent USplineComponent

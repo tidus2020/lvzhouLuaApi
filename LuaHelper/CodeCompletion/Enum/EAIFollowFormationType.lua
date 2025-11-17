@@ -1,0 +1,6 @@
+---@class EAIFollowFormationType
+---@field Idle int32
+---@field SlowWalk int32
+---@field Walk int32
+---@field Run int32
+---@field Sprint int32

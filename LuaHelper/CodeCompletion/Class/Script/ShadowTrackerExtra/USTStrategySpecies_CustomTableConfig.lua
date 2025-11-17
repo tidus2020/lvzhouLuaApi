@@ -1,0 +1,4 @@
+---@class USTStrategySpecies_CustomTableConfig:USTStrategySpecies
+---@field TableName FString
+---@field TableKey FString
+---@field TableValues ULuaMapHelper

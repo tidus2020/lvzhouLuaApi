@@ -1,0 +1,4 @@
+---@class FSpawnZombieTotalCfg
+---@field Name FString
+---@field Location FString
+---@field Total int32

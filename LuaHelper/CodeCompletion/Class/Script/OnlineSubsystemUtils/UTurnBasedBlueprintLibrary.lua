@@ -1,0 +1,5 @@
+---@class UTurnBasedBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetPlayerDisplayName fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchID:FString,PlayerIndex:int32,PlayerDisplayName:FString):FString
+---@field RegisterTurnBasedMatchInterfaceObject fun(WorldContextObject:UObject,PlayerController:APlayerController,Object:UObject)
+---@field GetMyPlayerIndex fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchID:FString,PlayerIndex:int32):int32
+---@field GetIsMyTurn fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchID:FString,bIsMyTurn:bool):bool

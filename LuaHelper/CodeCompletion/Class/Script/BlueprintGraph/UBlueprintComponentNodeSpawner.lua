@@ -1,0 +1,4 @@
+---@class UBlueprintComponentNodeSpawner:UBlueprintNodeSpawner
+---@field ComponentClass UClass
+---@field ComponentName FString
+---@field ComponentAssetName FString

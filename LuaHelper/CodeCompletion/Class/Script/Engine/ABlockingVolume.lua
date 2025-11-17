@@ -1,0 +1,1 @@
+---@class ABlockingVolume:AVolume

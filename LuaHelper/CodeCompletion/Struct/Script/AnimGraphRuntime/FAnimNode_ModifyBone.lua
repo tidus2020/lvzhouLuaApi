@@ -1,0 +1,12 @@
+---@class FAnimNode_ModifyBone
+---@field BoneToModify FBoneReference
+---@field Translation FVector
+---@field Rotation FRotator
+---@field Scale FVector
+---@field TranslationMode EBoneModificationMode
+---@field RotationMode EBoneModificationMode
+---@field ScaleMode EBoneModificationMode
+---@field TranslationSpace EBoneControlSpace
+---@field RotationSpace EBoneControlSpace
+---@field ScaleSpace EBoneControlSpace
+---@field TranslationCoefficient FVector

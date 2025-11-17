@@ -1,0 +1,5 @@
+---@class UWorldMiniMapThumbnailRenderer:UDefaultSizedThumbnailRenderer
+---@field GlobalOrbitPitchOffset float
+---@field GlobalOrbitYawOffset float
+---@field bUseUnlitScene bool
+---@field bAllowWorldMiniMapThumbnails bool

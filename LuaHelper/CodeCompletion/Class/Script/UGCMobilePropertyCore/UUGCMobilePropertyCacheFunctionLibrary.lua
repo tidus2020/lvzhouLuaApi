@@ -1,0 +1,5 @@
+---@class UUGCMobilePropertyCacheFunctionLibrary:UBlueprintFunctionLibrary
+---@field FindAndCacheScriptStructProperties fun(PropertyCache:FUGCMobileBPPropertyCache,ScriptStruct:UScriptStruct,bIncludeSuperStruct:bool):ULuaArrayHelper
+---@field FindAndCacheClassProperties fun(PropertyCache:FUGCMobileBPPropertyCache,Class:UClass,bIncludeSuperStruct:bool):ULuaArrayHelper
+---@field ClearCache fun(PropertyCache:FUGCMobileBPPropertyCache)
+---@field CreateMetaDataBasedPropertyCache fun(MetaDataKeyWord:FName):FUGCMobileBPPropertyCache

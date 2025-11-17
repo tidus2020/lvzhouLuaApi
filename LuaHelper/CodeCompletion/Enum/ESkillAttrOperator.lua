@@ -1,0 +1,5 @@
+---@class ESkillAttrOperator
+---@field None int32
+---@field Plus int32
+---@field Multiply int32
+---@field Set int32

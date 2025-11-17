@@ -1,0 +1,1 @@
+---@class UNewFPPAnimFMObj_Weapon_GunOperation:USTExtraAnimFMObj_Weapon_GunOperation

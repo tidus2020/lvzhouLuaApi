@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSightScopeChange
+---@field Add:fun(Callback:fun(IsIn:bool,IsEnd:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsIn:bool,IsEnd:bool),DelegateWrapper:UObject)

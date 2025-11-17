@@ -1,0 +1,13 @@
+---@class UVolcanicDisasterComponent:UGameModeBaseComponent
+---@field GetPlaneClassPath:fun():FString
+---@field GetDelayPlaneCrashTime:fun():float
+---@field GetDisasterLocRatio:fun():float
+---@field CalcDisasterLocation:fun()
+---@field IsPurelyShow:fun():bool
+---@field SetCustomRoute:fun()
+---@field bIsPurelyShow bool
+---@field CustomFlightStartLoc FVector
+---@field CustomFlightEndLoc FVector
+---@field DisasterProbabilities ULuaArrayHelper
+---@field DelayPlaneCrashTime float
+---@field VolcanicDstPlaneClassPath FString

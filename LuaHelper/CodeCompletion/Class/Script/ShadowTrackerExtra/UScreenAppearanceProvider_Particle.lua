@@ -1,0 +1,10 @@
+---@class UScreenAppearanceProvider_Particle:UScreenAppearanceProvider
+---@field SetParticleTemplate:fun(Template:UParticleSystem)
+---@field ParticleComponent UParticleSystemComponent
+---@field ParticleTemplate UParticleSystem
+---@field DeviceQualityLODs ULuaMapHelper
+---@field bAbsoluteRotation uint8
+---@field bAbsoluteLocation uint8
+---@field bKeepSpawnLocation uint8
+---@field AbsRotation FRotator
+---@field AbsLocation FVector

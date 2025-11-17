@@ -1,0 +1,10 @@
+---@class FTableColumnHeaderStyle
+---@field SortPrimaryAscendingImage FSlateBrush
+---@field SortPrimaryDescendingImage FSlateBrush
+---@field SortSecondaryAscendingImage FSlateBrush
+---@field SortSecondaryDescendingImage FSlateBrush
+---@field NormalBrush FSlateBrush
+---@field HoveredBrush FSlateBrush
+---@field MenuDropdownImage FSlateBrush
+---@field MenuDropdownNormalBorderBrush FSlateBrush
+---@field MenuDropdownHoveredBorderBrush FSlateBrush

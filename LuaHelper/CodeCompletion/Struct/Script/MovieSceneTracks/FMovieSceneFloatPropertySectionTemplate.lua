@@ -1,0 +1,3 @@
+---@class FMovieSceneFloatPropertySectionTemplate
+---@field FloatCurve FRichCurve
+---@field BlendType EMovieSceneBlendType

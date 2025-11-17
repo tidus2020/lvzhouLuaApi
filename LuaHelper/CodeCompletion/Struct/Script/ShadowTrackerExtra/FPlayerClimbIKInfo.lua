@@ -1,0 +1,5 @@
+---@class FPlayerClimbIKInfo
+---@field HandIKEffectorLocation FVector
+---@field HandIKJointTargetLocation FVector
+---@field HandIKJointOffset FVector
+---@field HandIKEnableTime FVector2D

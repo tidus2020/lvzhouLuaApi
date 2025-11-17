@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_Falling_Status:UEventDataCollectionValues
+---@field GetNonDriving fun(ReturnValue:FString)
+---@field GetDriving fun(ReturnValue:FString)

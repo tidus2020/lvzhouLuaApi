@@ -1,0 +1,62 @@
+---@class UUGCMobile_RTEGridObject:UUGCMobile_RTEObject
+---@field SetGridAlpha:fun(alpha:float)
+---@field GetGridLocation:fun():FVector
+---@field GetLockGrid:fun():bool
+---@field SetLockGrid:fun(InLock:bool)
+---@field GetOpenStaticGrid:fun():bool
+---@field DestroyStaticGridPlaneActor:fun()
+---@field SpawnStaticGridPlaneActor:fun()
+---@field OnEndCoverCapture:fun()
+---@field OnBeginCoverCapture:fun()
+---@field GetGridIntervalList:fun():ULuaArrayHelper
+---@field GetCurRotateState:fun():EGridRotateState
+---@field GetDirectRotateState:fun(InDirect:FVector):EGridRotateState
+---@field SetGridSnapEnable:fun(Enable:bool)
+---@field IsGridSnapEnabled:fun():bool
+---@field SnapToGrid:fun(MoveDir:FVector,DesiredLocation:FVector,ActorAABB:FBox):bool,FVector
+---@field TransformToGridLineLocation:fun(InDirect:FVector,InLocation:FVector,OutDiatance:float,InRotateState:EGridRotateState,InVectorMove:bool,InSidePercent:bool,InAutoFloor:bool):bool,FVector,float
+---@field TransformToGridLocation:fun(InOldLocation:FVector,InLocation:FVector,InCenter:bool):FVector
+---@field UpdateGridPlaneColor:fun()
+---@field SetGridPlaneRotator:fun(InRotator:FRotator)
+---@field HandleGridPlaneAutoRotate:fun(InDeltaTime:float)
+---@field SetGridInterval:fun(InGridInterval:int32,bForceSet:bool)
+---@field HandleAutoAdjustGridInterval:fun(InDeltaTime:float)
+---@field OnActorSelected:fun(InActor:AActor,bIsSelected:bool)
+---@field OnGridPlaneActorTemplateLoadFinish:fun()
+---@field CreateGridPlaneActor:fun()
+---@field GetDynamicViaible:fun():bool
+---@field SetDynamicGridVisible:fun(bVisible:bool)
+---@field SetGirdEnable:fun(bEnable:bool)
+---@field GridPlaneSize int32
+---@field HorizontalColor_Main FLinearColor
+---@field VerticalColor_Main FLinearColor
+---@field HorizontalColor_Secondary FLinearColor
+---@field VerticalColor_Secondary FLinearColor
+---@field MainColor_AlphaFactor float
+---@field AutoRotateAngleThreshold float
+---@field GridIntervalList ULuaArrayHelper
+---@field IntervalParameterValueSetting ULuaArrayHelper
+---@field AutoAdjustGridIntervalSetting ULuaArrayHelper
+---@field bDrawAutoAdjustGridIntervalLine bool
+---@field AutoAdjustGridIntervalTimeThreshold float
+---@field ValidStaticMeshDistance float
+---@field VaildGuidMovePercent float
+---@field VaildGuidMoveSidePercent float
+---@field ConfigCenter UUGCMobileConfigCenter
+---@field GridPlaneActor AStaticMeshActor
+---@field PlaneMeshComp UStaticMeshComponent
+---@field PlaneMID UMaterialInstanceDynamic
+---@field StaticGridPlaneActor AStaticMeshActor
+---@field StaticPlaneMeshComp UStaticMeshComponent
+---@field StaticPlaneMID UMaterialInstanceDynamic
+---@field GameModeActorLocation FVector
+---@field bCurHideGrid bool
+---@field bCurAutoAdjustGridInterval bool
+---@field bOpenStaticGrid bool
+---@field bGridHeightLock bool
+---@field GridHeight int32
+---@field CurSettingGridInterval int32
+---@field CurTrulyGridInterval int32
+---@field bLockGrid bool
+---@field LockGridLocation FVector
+---@field LockGridRotation FRotator

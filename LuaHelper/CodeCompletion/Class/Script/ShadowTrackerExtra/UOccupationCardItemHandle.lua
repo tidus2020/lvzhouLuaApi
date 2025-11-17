@@ -1,0 +1,13 @@
+---@class UOccupationCardItemHandle:UOccupationHandleBase
+---@field TickAvatarPerformCPP:fun(Delta:float,avatarEnity:UOccupationCardAvatarEntity)
+---@field TickAvatarPerformBP:fun(Delta:float,avatarEnity:UOccupationCardAvatarEntity)
+---@field CanModifyTargetLevel:fun(TargetLevel:int32,addLoad:int32):bool
+---@field CanModifyLevel:fun(CurrLevel:int32,TargetLevel:int32,AddLoad:int32):bool
+---@field LocalPickup:fun(ItemContainer:TScriptInterface,InCharacterItemHandle:UBattleItemHandleBase,InTargetLogicSocket:FName):bool
+---@field LocalHandleUse:fun(InOwningBackpackComponnent:UBackpackComponent,InCharacterItemHandle:UBattleItemHandleBase,InTargetLogicSocket:FName):bool
+---@field OccupationCard AActor
+---@field CardActorClass UClass
+---@field OccupationAvatars ULuaMapHelper
+---@field OccupationArmBands ULuaMapHelper
+---@field DisuseFailTips ULuaArrayHelper
+---@field bNeedTickAvatar bool

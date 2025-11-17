@@ -1,0 +1,4 @@
+---@class UBehaviorTreeManager:UObject
+---@field MaxDebuggerSteps int32
+---@field LoadedTemplates ULuaArrayHelper
+---@field ActiveComponents ULuaArrayHelper

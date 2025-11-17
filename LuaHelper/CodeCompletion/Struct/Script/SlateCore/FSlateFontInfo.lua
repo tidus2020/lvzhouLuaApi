@@ -1,0 +1,8 @@
+---@class FSlateFontInfo
+---@field FontObject UObject
+---@field FontMaterial UObject
+---@field OutlineSettings FFontOutlineSettings
+---@field TypefaceFontName FName
+---@field Size int32
+---@field FontName_DEPRECATED FName
+---@field Hinting_DEPRECATED EFontHinting

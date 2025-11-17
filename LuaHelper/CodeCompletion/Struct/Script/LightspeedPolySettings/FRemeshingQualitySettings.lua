@@ -1,0 +1,4 @@
+---@class FRemeshingQualitySettings
+---@field OnScreenSize int32
+---@field UseTargetTriangleRatio bool
+---@field TargetTriangleRatio float

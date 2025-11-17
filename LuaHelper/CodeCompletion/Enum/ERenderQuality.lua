@@ -1,0 +1,9 @@
+---@class ERenderQuality
+---@field Default int32 @ 画面质量
+---@field SMOOTH int32 @ 画面质量
+---@field BALANCE int32 @ 画面质量
+---@field HIGHDEFINITION int32 @ 画面质量
+---@field HIGHDEFINITIONPLUS int32 @ 画面质量
+---@field ULTRAHIGHDEFINITION int32 @ 画面质量
+---@field VERYSMOOTH int32 @ 画面质量
+---@field ULTIMATEHIGH int32 @ 画面质量

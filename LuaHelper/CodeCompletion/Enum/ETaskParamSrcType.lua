@@ -1,0 +1,5 @@
+---@class ETaskParamSrcType
+---@field ETPS_ParamUser int32
+---@field ETPS_ParamEvent int32
+---@field ETPS_ParamTable int32
+---@field ETPS_ActionFunction int32

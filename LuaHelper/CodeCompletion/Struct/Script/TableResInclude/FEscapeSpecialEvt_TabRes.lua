@@ -1,0 +1,6 @@
+---@class FEscapeSpecialEvt_TabRes
+---@field EvtID int32
+---@field EvtName FString
+---@field Weight int32
+---@field bEnable int32
+---@field TriggerRounds_a ULuaArrayHelper

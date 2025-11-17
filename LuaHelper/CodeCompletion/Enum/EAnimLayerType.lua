@@ -1,0 +1,14 @@
+---@class EAnimLayerType
+---@field EAnimLayer_Char int32
+---@field EAnimLayer_Avatar int32
+---@field EAnimLayer_Weapon int32
+---@field EAnimLayer_WeaponAdditive int32
+---@field EAnimLayer_WeaponAdditive2 int32
+---@field EAnimLayer_WeaponFunc int32
+---@field EAnimLayer_BeCarried int32
+---@field EAnimLayer_Buff int32
+---@field EAnimLayer_Skill int32
+---@field EAnimLayer_Zombie int32
+---@field EAnimLayer_AvatarAbility int32
+---@field EAnimLayer_Version_Item int32
+---@field EAnimLayer_Max int32

@@ -1,0 +1,28 @@
+---@class BP_Blower_C:AActivityBaseActor
+---@field GetLuaModule:fun():FString
+---@field OnBuffEnd:fun(Buff:UPersistEffectBuff)
+---@field OnCharacterOutTop:fun(OutCharacter:ASTExtraBaseCharacter)
+---@field RefreshLength:fun()
+---@field SetLength:fun(InLength:float)
+---@field SetAddVelocity:fun(InAddVelocity:float)
+---@field GetCustomZVelocity:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,MoveTime:float,DeltaTime:float):float
+---@field GetCustomXYVelocity:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,MoveTime:float,DeltaTime:float):FVector
+---@field OnCharacterOut:fun(OutCharacter:ASTExtraBaseCharacter)
+---@field OnCharacterIn:fun(InCharacter:ASTExtraBaseCharacter)
+---@field SetBlowEnable:fun(bEnable:bool)
+---@field UserConstructionScript:fun()
+---@field OverlapCheckAreaOut UOverlapCheckAreaComponent
+---@field BoxOut UBoxComponent
+---@field BoxTop UBoxComponent
+---@field OverlapCheckAreaOutTop UOverlapCheckAreaComponent
+---@field BoxIn UBoxComponent
+---@field P_Wind UParticleSystemComponent
+---@field OverlapCheckAreaIn UOverlapCheckAreaComponent
+---@field Arrow UArrowComponent
+---@field Plane UStaticMeshComponent
+---@field DefaultSceneRoot USceneComponent
+---@field AddSpeed float
+---@field CharacterVelocityMap ULuaMapHelper
+---@field CachedSpeed FVector
+---@field CharacterPEMap ULuaMapHelper
+---@field ExtentLength float

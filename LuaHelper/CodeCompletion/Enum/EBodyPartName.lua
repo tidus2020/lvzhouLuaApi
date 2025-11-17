@@ -1,0 +1,12 @@
+---@class EBodyPartName
+---@field BPart_None int32
+---@field BPart_HeadPart int32
+---@field BPart_LeftLowerArm int32
+---@field BPart_LeftUpperArm int32
+---@field BPart_LeftThigh int32
+---@field BPart_LeftShank int32
+---@field BPart_RightLowerArm int32
+---@field BPart_RightUpperArm int32
+---@field BPart_RightThigh int32
+---@field BPart_RightShank int32
+---@field Max int32

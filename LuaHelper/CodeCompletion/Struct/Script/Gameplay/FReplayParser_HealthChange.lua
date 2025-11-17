@@ -1,0 +1,9 @@
+---@class FReplayParser_HealthChange
+---@field EventTime float
+---@field UID FString
+---@field HealthDelta float
+---@field HeathAfterChange float
+---@field DamageType int32
+---@field RecoveryType int32
+---@field ResID int32
+---@field CauserUID uint64

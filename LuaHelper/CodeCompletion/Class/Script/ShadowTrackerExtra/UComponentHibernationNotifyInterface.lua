@@ -1,0 +1,2 @@
+---@class UComponentHibernationNotifyInterface:UInterface
+---@field NotifyHibernationStateChange:fun(bEnter:bool)

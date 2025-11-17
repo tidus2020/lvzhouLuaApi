@@ -1,0 +1,11 @@
+---@class UFreeCombinationVoiceRule:UObject
+---@field GetDebugInfo:fun():ULuaArrayHelper
+---@field PlayVoice:fun(VoiceID:int32)
+---@field OnRemove:fun()
+---@field OnInit:fun()
+---@field Remove:fun()
+---@field Init:fun()
+---@field RuleGroup UFreeCombinationVoiceRuleGroup
+---@field Component UFreeCombinationVoiceComponent
+---@field RuleID int32
+---@field RuleParams ULuaArrayHelper

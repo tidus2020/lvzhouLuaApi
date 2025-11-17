@@ -1,0 +1,4 @@
+---@class FAutoReimportDirectoryConfig
+---@field SourceDirectory FString
+---@field MountPoint FString
+---@field Wildcards ULuaArrayHelper

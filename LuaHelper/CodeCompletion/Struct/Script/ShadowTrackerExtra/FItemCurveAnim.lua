@@ -1,0 +1,14 @@
+---@class FItemCurveAnim
+---@field CurState EItemCurveAnimState
+---@field ShowGroundEffect bool
+---@field DropDuration float
+---@field CurrentTime float
+---@field DropStartSpeed float
+---@field DelayDestroyParticleTime float
+---@field DelayStartTime float
+---@field DelayDestroyGroundParticleTime float
+---@field StartPos FVector
+---@field EndPos FVector
+---@field TargetActor AActor
+---@field TailParticleComponent UParticleSystemComponent
+---@field GroundParticleComponent UParticleSystemComponent

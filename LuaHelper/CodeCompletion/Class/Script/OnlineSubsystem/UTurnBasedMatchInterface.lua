@@ -1,0 +1,3 @@
+---@class UTurnBasedMatchInterface:UInterface
+---@field OnMatchEnded:fun(Match:FString)
+---@field OnMatchReceivedTurn:fun(Match:FString,bDidBecomeActive:bool)

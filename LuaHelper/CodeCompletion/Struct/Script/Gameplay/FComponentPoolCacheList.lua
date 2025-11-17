@@ -1,0 +1,2 @@
+---@class FComponentPoolCacheList
+---@field PoolList ULuaArrayHelper

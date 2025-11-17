@@ -1,0 +1,4 @@
+---@class EMaterialExpressionScreenPositionMapping
+---@field MESP_SceneTextureUV int32
+---@field MESP_ViewportUV int32
+---@field MESP_Max int32

@@ -1,0 +1,2 @@
+---@class FAnimationFloatCurveData
+---@field FloatCurve UCurveFloat

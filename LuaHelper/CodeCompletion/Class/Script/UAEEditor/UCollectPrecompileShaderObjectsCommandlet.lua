@@ -1,0 +1,4 @@
+---@class UCollectPrecompileShaderObjectsCommandlet:UCommandlet
+---@field CollectLevels ULuaArrayHelper
+---@field CollectLevelBlackList ULuaArrayHelper
+---@field MinMemoryScale float

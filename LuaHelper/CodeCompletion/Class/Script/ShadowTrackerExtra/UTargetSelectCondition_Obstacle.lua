@@ -1,0 +1,4 @@
+---@class UTargetSelectCondition_Obstacle:UTargetSelectConditionBase
+---@field TraceBoxHalfExtent FVector
+---@field bCheckSmoke bool
+---@field SmokeChannel ECollisionChannel

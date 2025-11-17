@@ -1,0 +1,21 @@
+---@class AUAEProjectile:AUAEBuffApplierActor
+---@field TimeoutExplodeMulticast_BPEvent:fun()
+---@field TimeoutExplodeMulticast_CPP:fun()
+---@field StartFlyMulticast_BPEvent:fun(vel:FVector,isHighMode:bool)
+---@field StartFlyMulticast_CPP:fun(vel:FVector,isHighMode:bool)
+---@field ExplodeNotifyFromBP:fun(pos:FVector)
+---@field GlassDetect:fun(Start:FVector,End:FVector)
+---@field ExplodeImmediately:fun()
+---@field WorkAsBuffApplierEvent:fun(BuffName:FString,BuffTarget:APawn)
+---@field GetRemainingEffectTime:fun():float
+---@field IsServerAlreadyExplodedCppNotify:fun()
+---@field SetActorInitialRelativeOffset:fun(offset:FVector,StandOffset:FVector,CrouchOffset:FVector,ProneOffset:FVector,VehicleOffset:FVector,PrevoisOwnerPose:ECharacterPoseType)
+---@field OnRep_IsServerAlreadyExplodedCpp:fun()
+---@field IsOwnerAutomous:fun():bool
+---@field ProjIsServerExplodeInfo FProjIsExplodeCPPInfo
+---@field ProjInitialRelativeOffset FVector
+---@field ProjStandOffset FVector
+---@field ProjCrouchOffset FVector
+---@field ProjProneOffset FVector
+---@field ProjVehicleOffset FVector
+---@field ProjPrevoisOwnerPose ECharacterPoseType

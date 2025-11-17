@@ -1,0 +1,20 @@
+---@class EBackPackLevel
+---@field None int32
+---@field One int32
+---@field Two int32
+---@field Three int32
+---@field Four_One int32
+---@field Four_Two int32
+---@field Four_Three int32
+---@field Five_One int32
+---@field Five_Two int32
+---@field Five_Three int32
+---@field Six_One int32
+---@field Six_Two int32
+---@field Six_Three int32
+---@field Seven_One int32
+---@field Seven_Two int32
+---@field Seven_Three int32
+---@field Seven_Four int32
+---@field Seven_Five int32
+---@field Seven_Six int32

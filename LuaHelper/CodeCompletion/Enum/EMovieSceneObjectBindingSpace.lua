@@ -1,0 +1,3 @@
+---@class EMovieSceneObjectBindingSpace
+---@field Local int32
+---@field Root int32

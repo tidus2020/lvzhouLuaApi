@@ -1,0 +1,3 @@
+---@class USTStrategySpecies_Lua:USTStrategySpecies
+---@field LuaSupply:fun(ReferencedCount:int32)
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper

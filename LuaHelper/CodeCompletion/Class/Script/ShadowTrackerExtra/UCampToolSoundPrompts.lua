@@ -1,0 +1,3 @@
+---@class UCampToolSoundPrompts:UUAEUserWidget
+---@field CanvasPanel_AirLineGroup UCanvasPanel
+---@field VoiceCheckObjectCPP UVoiceCheckObject

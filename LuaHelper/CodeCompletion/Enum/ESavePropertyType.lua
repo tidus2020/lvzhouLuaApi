@@ -1,0 +1,8 @@
+---@class ESavePropertyType
+---@field ESavePropertyType_None int32
+---@field ESavePropertyType_Byte int32
+---@field ESavePropertyType_Bool int32
+---@field ESavePropertyType_Int int32
+---@field ESavePropertyType_Float int32
+---@field ESavePropertyType_String int32
+---@field ESavePropertyType_Object int32

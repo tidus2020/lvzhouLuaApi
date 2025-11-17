@@ -1,0 +1,5 @@
+---@class FGuid
+---@field A int32
+---@field B int32
+---@field C int32
+---@field D int32

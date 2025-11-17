@@ -1,0 +1,21 @@
+---@class ULightComponentBase:USceneComponent
+---@field SetCastVolumetricShadow:fun(bNewValue:bool)
+---@field GetLightColor:fun():FLinearColor
+---@field SetCastShadows:fun(bNewValue:bool)
+---@field LightGuid FGuid
+---@field Brightness_DEPRECATED float
+---@field Intensity float
+---@field LightColor FColor
+---@field bAffectsWorld uint8
+---@field CastShadows uint8
+---@field CastStaticShadows uint8
+---@field CastDynamicShadows uint8
+---@field bAffectTranslucentLighting uint8
+---@field bCastVolumetricShadow uint8
+---@field RequiredDeviceLevel int32
+---@field IndirectLightingIntensity float
+---@field VolumetricScatteringIntensity float
+---@field StaticEditorTexture UTexture2D
+---@field StaticEditorTextureScale float
+---@field DynamicEditorTexture UTexture2D
+---@field DynamicEditorTextureScale float

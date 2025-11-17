@@ -1,0 +1,42 @@
+---@class UAirAttackComponent:UTimerRegistComponent
+---@field MakeBlackAirAttackAtSpecifiedPosition:fun(AirAttackCenterPos:FVector,Caller:AActor):bool
+---@field ClearSpecifiedAirAttackAreaList:fun()
+---@field AddSpecifiedAirAttackAreaList:fun(pos:FVector)
+---@field CallAirAttackByLocation:fun(Location:FVector2D)
+---@field AirAttackSpecified:fun()
+---@field ShowAirAttackWarningTipsSpecified:fun(X:float,Y:float,AttackRadius:float)
+---@field AirAttack:fun(index:int32)
+---@field ShowAirAttackWarningTips:fun(index:int32)
+---@field MapOriginal FVector
+---@field MapRadius float
+---@field FlightHeight float
+---@field SeaLevelHeight float
+---@field WhiteList ULuaArrayHelper
+---@field AirAttackMode EAirAttackMode
+---@field BlackAirAttackRange float
+---@field BlackAirAttackMinArr ULuaArrayHelper
+---@field BlackAirAttackMaxArr ULuaArrayHelper
+---@field DefaultBlackAirAttackMin int32
+---@field DefaultBlackAirAttackMax int32
+---@field BlackAirAttackHeight float
+---@field ArtilleryShellHeight float
+---@field BlackAirAttackIntervalMin float
+---@field BlackAirAttackIntervalMax float
+---@field bUseAirAttackLocator bool
+---@field DelayTime float
+---@field WaveCount int32
+---@field DefaultAirAttackGenerateType EAirAttackGenerateType
+---@field AirAttackGenerateTypeList ULuaArrayHelper
+---@field bAirAttackUseModifier bool
+---@field AttackAreaSizeModifierCurve UCurveFloat
+---@field BombCountModifierCurve UCurveFloat
+---@field WaveInternal int32
+---@field AirAttackConfig FAirAttackCfg
+---@field SpecifiedAirAttackAreaList ULuaArrayHelper
+---@field PositionIgnoreActorTags ULuaArrayHelper
+---@field AirAttackOrder FAirAttackOrder
+---@field AirAttackOrderCR FAirAttackOrderCR
+---@field AvailabeHouseArr ULuaArrayHelper
+---@field CallBlackAirAttackTimerRegister ULuaArrayHelper
+---@field CallBlackAirAttackInstanceID int32
+---@field DataSource UGMDataSource_AirAttack

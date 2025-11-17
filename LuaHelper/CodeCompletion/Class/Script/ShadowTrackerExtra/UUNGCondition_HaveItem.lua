@@ -1,0 +1,4 @@
+---@class UUNGCondition_HaveItem:USTNewbieGuideConditionBase
+---@field PickupItemID int32
+---@field PickupItemIDList ULuaArrayHelper
+---@field HasTag ULuaArrayHelper

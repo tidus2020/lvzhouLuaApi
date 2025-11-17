@@ -1,0 +1,7 @@
+---@class UKawaiiPhysicsLimitsDataAsset:UDataAsset
+---@field SphericalLimitsData ULuaArrayHelper
+---@field CapsuleLimitsData ULuaArrayHelper
+---@field PlanarLimitsData ULuaArrayHelper
+---@field SphericalLimits ULuaArrayHelper
+---@field CapsuleLimits ULuaArrayHelper
+---@field PlanarLimits ULuaArrayHelper

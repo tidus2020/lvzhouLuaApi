@@ -1,0 +1,5 @@
+---@class EGBufferFormat
+---@field Force8BitsPerChannel int32
+---@field Default int32
+---@field HighPrecisionNormals int32
+---@field Force16BitsPerChannel int32

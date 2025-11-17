@@ -1,0 +1,22 @@
+---@class ESaStateErrorType
+---@field ESSET_None int32
+---@field ESSET_PoseSwitch int32
+---@field ESSET_Vault int32
+---@field ESSET_SwitchWeapon int32
+---@field ESSET_OpenDoor int32
+---@field ESSET_Rescue int32
+---@field ESSET_Picth int32
+---@field ESSET_Pick int32
+---@field ESSET_Throw int32
+---@field ESSET_UseItem int32
+---@field ESSET_GrenadeSwitch int32
+---@field ESSET_GrenadeThrow int32
+---@field ESSET_MeleeAttack int32
+---@field ESSET_EnterVehicle int32
+---@field ESSET_ExitVehicle int32
+---@field ESSET_BadPickUp int32
+---@field ESSET_DriveTurnOver int32
+---@field ESSET_DriveUnderWater int32
+---@field ESSET_DriveFreqHit int32
+---@field ESSET_DriveStuck int32
+---@field ESSET_Max int32

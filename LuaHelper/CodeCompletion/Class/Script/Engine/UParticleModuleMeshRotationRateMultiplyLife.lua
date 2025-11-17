@@ -1,0 +1,2 @@
+---@class UParticleModuleMeshRotationRateMultiplyLife:UParticleModuleRotationRateBase
+---@field LifeMultiplier FRawDistributionVector

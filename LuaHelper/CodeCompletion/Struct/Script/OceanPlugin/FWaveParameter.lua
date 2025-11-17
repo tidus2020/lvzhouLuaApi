@@ -1,0 +1,6 @@
+---@class FWaveParameter
+---@field Rotation float
+---@field Length float
+---@field Amplitude float
+---@field Steepness float
+---@field TimeScale float

@@ -1,0 +1,1 @@
+---@class AUGCMobileUIManagerActor:AUGCMobileBaseActor

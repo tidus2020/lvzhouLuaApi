@@ -1,0 +1,15 @@
+---@class FHLDecorationData
+---@field res_id int32
+---@field trans_x int32
+---@field trans_y int32
+---@field trans_z int32
+---@field rot_x int16
+---@field rot_y int16
+---@field rot_z int16
+---@field Owner int64
+---@field instance_id int32
+---@field parent_id int32
+---@field bMirror bool
+---@field BackPackInstanceID uint64
+---@field InteractiveSwitch uint8
+---@field children_ids ULuaArrayHelper

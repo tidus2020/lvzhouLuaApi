@@ -1,0 +1,3 @@
+---@class FAvatarNamedMatSlotCutCondition
+---@field MatSlotName FName
+---@field CutCondition FAvatarMatCutCondition

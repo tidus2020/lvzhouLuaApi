@@ -1,0 +1,6 @@
+---@class ANewYearSculpture:AActor
+---@field UpdateBalloonBrokenCount:fun(Index:int32)
+---@field Mesh UStaticMeshComponent
+---@field BalloonsState ULuaArrayHelper
+---@field BalloonCount int32
+---@field bAllBalloonsBroken bool

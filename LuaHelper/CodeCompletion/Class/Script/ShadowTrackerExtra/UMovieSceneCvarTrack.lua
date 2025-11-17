@@ -1,0 +1,2 @@
+---@class UMovieSceneCvarTrack:UMovieSceneNameableTrack
+---@field Sections ULuaArrayHelper

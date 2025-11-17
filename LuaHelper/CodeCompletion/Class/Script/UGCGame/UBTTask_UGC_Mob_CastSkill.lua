@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_Mob_CastSkill:UBTTaskNode
+---@field SlotGameplayTag FGameplayTag
+---@field SkillTarget FBlackboardKeySelector

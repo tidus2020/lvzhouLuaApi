@@ -1,0 +1,2 @@
+---@class FReplicateBlackboardCollection
+---@field RepMap ULuaMapHelper

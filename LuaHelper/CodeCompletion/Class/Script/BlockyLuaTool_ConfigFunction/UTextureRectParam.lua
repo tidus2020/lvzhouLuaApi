@@ -1,0 +1,10 @@
+---@class UTextureRectParam:UDataAsset
+---@field LoadAndSaveToJson:fun()
+---@field SaveToJson:fun()
+---@field LoadParams:fun()
+---@field SavePath FString
+---@field SpriteDirectorys ULuaArrayHelper
+---@field Sprites ULuaArrayHelper
+---@field TextureDirectores ULuaArrayHelper
+---@field Textures ULuaArrayHelper
+---@field PathAsRectName bool

@@ -1,0 +1,5 @@
+---@class FVehCharAnimTypeMatchInfo
+---@field VehAnimType ECharacterVehicleAnimType
+---@field isDriver int32
+---@field hasWeapon int32
+---@field AnimClass ULuaArrayHelper

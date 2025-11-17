@@ -1,0 +1,4 @@
+---@class EPhysicsType
+---@field PhysType_Default int32
+---@field PhysType_Kinematic int32
+---@field PhysType_Simulated int32

@@ -1,0 +1,7 @@
+---@class FDropItemEntityGeneratorSelector
+---@field ItemEntityGenerator_Wrapper FItemEntityGenerator_Wrapper
+---@field ItemEntityGenerator_TombBox FItemEntityGenerator_TombBox
+---@field ItemEntityGenerator_TresureBox FItemEntityGenerator_TresureBox
+---@field ItemEntityGenerator_BackPack FItemEntityGenerator_BackPack
+---@field ItemEntityGenerator_CustomFunction FItemEntityGenerator_CustomFunction
+---@field EntityGenerator_Invalid FItemEntityGeneratorBase

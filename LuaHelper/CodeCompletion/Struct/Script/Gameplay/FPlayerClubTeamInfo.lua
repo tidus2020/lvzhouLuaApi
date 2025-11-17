@@ -1,0 +1,4 @@
+---@class FPlayerClubTeamInfo
+---@field TeamID int32
+---@field ClubTeamName FString
+---@field ClubTeamLogo FString

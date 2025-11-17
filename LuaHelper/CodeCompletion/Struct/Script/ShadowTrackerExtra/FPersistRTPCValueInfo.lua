@@ -1,0 +1,2 @@
+---@class FPersistRTPCValueInfo
+---@field RTPCKeyValue ULuaArrayHelper

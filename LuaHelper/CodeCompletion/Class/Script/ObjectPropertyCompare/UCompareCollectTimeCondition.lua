@@ -1,0 +1,6 @@
+---@class UCompareCollectTimeCondition:UCompareBaseCondition
+---@field bTriggerReturnWaitState bool
+---@field TriggerTime float
+---@field SwitchType EPlayDataReporterSwitchType
+---@field ActionInstance FCompareActionInstance
+---@field ParamList ULuaArrayHelper

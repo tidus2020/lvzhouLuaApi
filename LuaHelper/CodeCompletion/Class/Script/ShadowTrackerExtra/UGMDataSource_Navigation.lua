@@ -1,0 +1,5 @@
+---@class UGMDataSource_Navigation:UGMDataSource
+---@field bIsOpenShovelingAbility bool
+---@field bIsOpenNavlinkAbility bool
+---@field NavDataPath FString
+---@field NavLinkDataPath FString

@@ -1,0 +1,10 @@
+---@class FStaticMeshOptimizationSettings
+---@field ReductionMethod EOptimizationType
+---@field NumOfTrianglesPercentage float
+---@field MaxDeviationPercentage float
+---@field WeldingThreshold float
+---@field bRecalcNormals bool
+---@field NormalsThreshold float
+---@field SilhouetteImportance uint8
+---@field TextureImportance uint8
+---@field ShadingImportance uint8

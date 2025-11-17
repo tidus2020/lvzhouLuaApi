@@ -1,0 +1,3 @@
+---@class EBTParallelMode
+---@field AbortBackground int32
+---@field WaitForBackground int32

@@ -1,0 +1,2 @@
+---@class FFolkCustomsFrameRecord
+---@field RoutePointList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FUISlotSelector
+---@field UISlotName FGameplayTag
+---@field ZOrder int32
+---@field AnchorData FAnchorData

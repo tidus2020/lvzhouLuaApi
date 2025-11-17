@@ -1,0 +1,2 @@
+---@class UBlockField_GlobalVariable:UBlockField_DropDown
+---@field VarInfo ULuaMapHelper

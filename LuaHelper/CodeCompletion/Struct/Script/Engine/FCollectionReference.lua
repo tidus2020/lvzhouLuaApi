@@ -1,0 +1,2 @@
+---@class FCollectionReference
+---@field CollectionName FName

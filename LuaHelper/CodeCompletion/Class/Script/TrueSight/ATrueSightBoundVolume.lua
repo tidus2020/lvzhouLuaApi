@@ -1,0 +1,7 @@
+---@class ATrueSightBoundVolume:AVolume
+---@field GridCntX int32
+---@field GridCntY int32
+---@field GridSize float
+---@field Distance float
+---@field SplitPrecision float
+---@field MinSplitAngleCnt uint32

@@ -1,0 +1,10 @@
+---@class UBTTask_UGC_PlayerMove:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field MovePose EAIMovePose
+---@field bRestorePoseAfterFinished uint8
+---@field AcceptableRadius float
+---@field FilterClass UClass
+---@field bUsePathFinding uint8
+---@field bAllowPartialPath uint8
+---@field bTrackMovingGoal uint8
+---@field MaxBlockTime float

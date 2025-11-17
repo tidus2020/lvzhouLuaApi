@@ -1,0 +1,2 @@
+---@class UAvatarBehaviorFeature_MatDeviceRole:UAvatarBehaviorFeature
+---@field MatDeviceRoleBehavior FMatDeviceRoleBehaviorParam

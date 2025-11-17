@@ -1,0 +1,1 @@
+---@class UCheckAssetReferenceCommandlet:UCommandlet

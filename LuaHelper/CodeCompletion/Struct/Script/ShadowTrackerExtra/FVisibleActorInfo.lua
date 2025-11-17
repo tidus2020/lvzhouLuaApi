@@ -1,0 +1,3 @@
+---@class FVisibleActorInfo
+---@field VisibleActorMetaInfo FVisualFieldMetaInfo
+---@field VisibleActor AActor

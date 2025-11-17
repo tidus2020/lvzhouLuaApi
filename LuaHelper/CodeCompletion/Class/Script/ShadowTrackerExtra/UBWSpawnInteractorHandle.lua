@@ -1,0 +1,5 @@
+---@class UBWSpawnInteractorHandle:UBWInteractorHandle
+---@field SpawnInteractorActor:fun():AActor
+---@field Disable:fun():bool
+---@field Enable:fun():bool
+---@field InteractorActor AActor

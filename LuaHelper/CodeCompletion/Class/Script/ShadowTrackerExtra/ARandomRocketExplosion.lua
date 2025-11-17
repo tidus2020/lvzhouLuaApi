@@ -1,0 +1,17 @@
+---@class ARandomRocketExplosion:AActor
+---@field EnqueueAlertData:fun(loc:FVector)
+---@field GenerateExplosionLocation:fun():FVector
+---@field DoExplosion:fun(ExplosionLoc:FVector)
+---@field NetMulticast_PlayExplosionEffect:fun(pos:FVector,_TraceToGround:bool)
+---@field OnLocationGenerated:fun(Location:FVector)
+---@field TraceDepth float
+---@field EdgeWidthPercentage float
+---@field TraceToGround bool
+---@field DelayExplosion float
+---@field AlertFlashDuration float
+---@field AlertRange float
+---@field IconID int32
+---@field DispatchType EMarkDispatchRange
+---@field DefaultRandomRange float
+---@field ExplosionConfig FRandomRocketDamageData
+---@field DelayTimeHandle FTimerHandle

@@ -1,0 +1,5 @@
+---@class FDeathMatchDamageRecordData
+---@field VictimName FString
+---@field Damage float
+---@field DamageResult EDeathMatchDamageResult
+---@field LastTime float

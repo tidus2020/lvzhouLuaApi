@@ -1,0 +1,3 @@
+---@class FTargetTracker_BDM
+---@field TargetSceneName FString
+---@field TargetSocketName FString

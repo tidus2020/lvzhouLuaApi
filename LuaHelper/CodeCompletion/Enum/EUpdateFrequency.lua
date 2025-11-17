@@ -1,0 +1,4 @@
+---@class EUpdateFrequency
+---@field Average int32
+---@field Frequent int32
+---@field Infrequent int32

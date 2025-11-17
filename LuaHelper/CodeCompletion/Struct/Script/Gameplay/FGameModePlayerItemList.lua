@@ -1,0 +1,2 @@
+---@class FGameModePlayerItemList
+---@field PlayerItemList ULuaArrayHelper

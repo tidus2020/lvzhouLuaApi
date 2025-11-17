@@ -1,0 +1,3 @@
+---@class FHomeSetting
+---@field Key FString
+---@field Value float

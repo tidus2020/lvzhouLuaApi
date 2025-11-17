@@ -1,0 +1,37 @@
+---@class AParachutingVehicle:AActivityBaseActor
+---@field GetCurrentFallingSpeed:fun():float
+---@field SetVehicleInteractEnableAndInvincible:fun(bCanEnter:bool,bCanExit:bool,Invincible:bool)
+---@field CheckingHeight:fun(CheckingHeight:float):bool
+---@field GetCurHeight:fun():float
+---@field GetNextState:fun():EVehicleParachutingState
+---@field SetCachedVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field SetParachutingState:fun(NewState:EVehicleParachutingState)
+---@field GetVehicle:fun():ASTExtraVehicleBase
+---@field CurStateTime float
+---@field ParachuteCountdownMap ULuaMapHelper
+---@field ShowingUIPanelController ASTExtraPlayerController
+---@field ParachutingStateData ULuaMapHelper
+---@field ParachutingState EVehicleParachutingState
+---@field LastParachutingState EVehicleParachutingState
+---@field CurStateServerTime float
+---@field LowestOpenParachuteHeight float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field ParachuteCountdown float
+---@field LowHeightThreshold float
+---@field LowTickTime float
+---@field HighHeightThreshold float
+---@field HighTickTime float
+---@field VehicleTemplate UClass
+---@field RelativeTransformToAttach FTransform
+---@field VehicleInitialHP float
+---@field bCanInteractInitially bool
+---@field bInvincibleInitially bool
+---@field DisablePawnStatesInVehicle ULuaArrayHelper
+---@field UserWidgetStyle UUserWidgetStyle
+---@field CachedVehicle ASTExtraVehicleBase
+---@field LastCachedVehicle ASTExtraVehicleBase
+---@field BoxCollision UBoxComponent
+---@field ProjectileMovement UProjectileMovementComponent
+---@field VehicleContainer USkeletalMeshComponent

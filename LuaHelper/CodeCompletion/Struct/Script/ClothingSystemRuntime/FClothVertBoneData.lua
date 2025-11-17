@@ -1,0 +1,4 @@
+---@class FClothVertBoneData
+---@field NumInfluences int32
+---@field BoneIndices uint16
+---@field BoneWeights float

@@ -1,0 +1,12 @@
+---@class FUAEGenerateSpawnData
+---@field KeyID int32
+---@field Value FString
+---@field Category FString
+---@field Weight int32
+---@field Path FString
+---@field StackCount int32
+---@field TogetherPath FString
+---@field TogetherStackCount int32
+---@field TogetherCountMin int32
+---@field TogetherCountMax int32
+---@field MetaData FString

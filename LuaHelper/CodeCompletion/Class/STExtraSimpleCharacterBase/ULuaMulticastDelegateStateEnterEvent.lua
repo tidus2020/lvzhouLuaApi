@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateStateEnterEvent
+---@field Add:fun(Callback:fun(state:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(state:int32),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionParticleSubUV:UMaterialExpressionTextureSample
+---@field bBlend uint8

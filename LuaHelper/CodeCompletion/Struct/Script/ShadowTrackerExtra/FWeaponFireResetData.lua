@@ -1,0 +1,3 @@
+---@class FWeaponFireResetData
+---@field ResetType EFireResetType
+---@field ResetTime float

@@ -1,0 +1,7 @@
+---@class FPlayerLevel
+---@field CurrentExp float
+---@field LevelUpExp float
+---@field LastLevelUpExp float
+---@field CurrentLevel int32
+---@field NextLevel int32
+---@field TotalDamage float

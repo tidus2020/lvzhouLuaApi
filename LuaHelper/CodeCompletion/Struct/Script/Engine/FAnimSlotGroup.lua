@@ -1,0 +1,3 @@
+---@class FAnimSlotGroup
+---@field GroupName FName
+---@field SlotNames ULuaArrayHelper

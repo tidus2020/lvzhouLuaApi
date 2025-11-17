@@ -1,0 +1,5 @@
+---@class FWayPointEvent
+---@field EventID FName
+---@field EventInfo UAIWayPointEventBase
+---@field EventType EAIWayPointEventType
+---@field Weight int32

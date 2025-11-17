@@ -1,0 +1,23 @@
+---@class UInputKeySelector:UWidget
+---@field SetTextBlockVisibility:fun(InVisibility:ESlateVisibility)
+---@field GetIsSelectingKey:fun():bool
+---@field SetAllowGamepadKeys:fun(bInAllowGamepadKeys:bool)
+---@field SetAllowModifierKeys:fun(bInAllowModifierKeys:bool)
+---@field SetNoKeySpecifiedText:fun(InNoKeySpecifiedText:FText)
+---@field SetKeySelectionText:fun(InKeySelectionText:FText)
+---@field SetSelectedKey:fun(InSelectedKey:FInputChord)
+---@field OnIsSelectingKeyChanged__DelegateSignature:fun()
+---@field OnKeySelected__DelegateSignature:fun(SelectedKey:FInputChord)
+---@field WidgetStyle FButtonStyle
+---@field TextStyle FTextBlockStyle
+---@field SelectedKey FInputChord
+---@field Font_DEPRECATED FSlateFontInfo
+---@field Margin FMargin
+---@field ColorAndOpacity_DEPRECATED FLinearColor
+---@field KeySelectionText FText
+---@field NoKeySpecifiedText FText
+---@field bAllowModifierKeys bool
+---@field bAllowGamepadKeys bool
+---@field EscapeKeys ULuaArrayHelper
+---@field OnKeySelected ULuaMulticastDelegateOnKeySelected
+---@field OnIsSelectingKeyChanged ULuaMulticastDelegateOnIsSelectingKeyChanged

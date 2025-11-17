@@ -1,0 +1,8 @@
+---@class UUAESkillCondition_PlayerDynamicCondition:UUAESkillCondition
+---@field ConditionName FName
+---@field DefaultValue bool
+---@field Param1 FString
+---@field Param2 FString
+---@field Param3 FString
+---@field Param4 FString
+---@field RelativeObject UObject

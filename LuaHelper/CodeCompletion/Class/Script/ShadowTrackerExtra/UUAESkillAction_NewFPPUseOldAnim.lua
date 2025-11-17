@@ -1,0 +1,6 @@
+---@class UUAESkillAction_NewFPPUseOldAnim:USTExtraBuffAction
+---@field bSwitchToOldFPPAnim bool
+---@field bSwitchToOldFPPMode bool
+---@field SwitchToOldFPPMode_DisableFlag FName
+---@field bRevertSwitchOldAnimInPhaseEnd bool
+---@field bRevertSwitchOldAnimInSkillEnd bool

@@ -1,0 +1,4 @@
+---@class ETaskConbinationOperation
+---@field AND int32
+---@field OR int32
+---@field COMPOSITE int32

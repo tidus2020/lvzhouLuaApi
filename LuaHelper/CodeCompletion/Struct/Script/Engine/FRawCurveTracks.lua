@@ -1,0 +1,4 @@
+---@class FRawCurveTracks
+---@field FloatCurves ULuaArrayHelper
+---@field VectorCurves ULuaArrayHelper
+---@field TransformCurves ULuaArrayHelper

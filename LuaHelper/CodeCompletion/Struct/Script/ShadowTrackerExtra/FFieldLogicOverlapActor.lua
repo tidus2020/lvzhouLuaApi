@@ -1,0 +1,3 @@
+---@class FFieldLogicOverlapActor
+---@field Actor AActor
+---@field Component UPrimitiveComponent

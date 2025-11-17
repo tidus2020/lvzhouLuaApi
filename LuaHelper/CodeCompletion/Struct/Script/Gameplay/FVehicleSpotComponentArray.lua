@@ -1,0 +1,3 @@
+---@class FVehicleSpotComponentArray
+---@field SpotType ESpotType
+---@field AllSpots ULuaArrayHelper

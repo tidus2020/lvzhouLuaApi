@@ -1,0 +1,7 @@
+---@class FAIShootMissInfo
+---@field MissMaxRangeTime float
+---@field MissMinRangeTime float
+---@field MissCDTime float
+---@field MissResetTime float
+---@field MissResetConfig float
+---@field bCanMissShoot bool

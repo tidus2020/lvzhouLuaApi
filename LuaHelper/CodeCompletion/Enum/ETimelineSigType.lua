@@ -1,0 +1,7 @@
+---@class ETimelineSigType
+---@field ETS_EventSignature int32
+---@field ETS_FloatSignature int32
+---@field ETS_VectorSignature int32
+---@field ETS_LinearColorSignature int32
+---@field ETS_InvalidSignature int32
+---@field ETS_MAX int32

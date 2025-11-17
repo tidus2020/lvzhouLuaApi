@@ -1,0 +1,6 @@
+---@class UBulletHitActionEffect_AddBuff:UBulletHitActionEffectBase
+---@field BuffName FName
+---@field ApplyTeamType EBulletHitActionAddBuffTeamType
+---@field bNotAddWhenHasBuff bool
+---@field bAccordingToPoseState bool
+---@field PoseStateToBuff ULuaMapHelper

@@ -1,0 +1,13 @@
+---@class ASceneDisplayDirectorRep:AActor
+---@field OnRep_DisplayPawnInfo:fun()
+---@field BP_WeaponOnRepFinish:fun(WeaponIndex:int32)
+---@field BP_CharacterOnRepFinish:fun(PawnIndex:int32)
+---@field BP_DisplayWeaponLoadFinish:fun(WeaponIndex:int32)
+---@field BP_DisplayCharacterLoadFinish:fun(PawnIndex:int32)
+---@field OnWeaponAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnCharacterAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field PlayerCharacterMontage:fun(CharAvatar:UCharacterAvatarComponent,Montage:UAnimMontage)
+---@field CharacterAvatarTemplate UClass
+---@field WeaponAvatarTemplate UClass
+---@field CharacterAvatarCopySlots ULuaSetHelper
+---@field DisplayPawnInfo ULuaArrayHelper

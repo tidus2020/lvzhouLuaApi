@@ -1,0 +1,2 @@
+---@class UReplaceBuildCheckRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

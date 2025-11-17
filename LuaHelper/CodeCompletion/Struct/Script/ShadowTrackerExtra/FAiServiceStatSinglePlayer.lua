@@ -1,0 +1,12 @@
+---@class FAiServiceStatSinglePlayer
+---@field AiType int32
+---@field PlayerKey uint32
+---@field AgentID int32
+---@field PlayerName FString
+---@field TeamID int32
+---@field PredictCount int32
+---@field primary_bullet_loaded int32
+---@field StandType int32
+---@field bSprint bool
+---@field bStucked bool
+---@field CurHp float

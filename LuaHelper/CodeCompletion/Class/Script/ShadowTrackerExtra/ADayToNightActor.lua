@@ -1,0 +1,8 @@
+---@class ADayToNightActor:AActor
+---@field SetNightVisionOpen:fun(bOpen:bool)
+---@field BP_ClientOnFireEvent:fun(eventID:int32,EventParam:int32)
+---@field FireEvent:fun(eventID:int32,EventParam:int32)
+---@field TrytoFireEvent:fun(eventID:int32)
+---@field ClientSyncTime float
+---@field EventConfigs ULuaArrayHelper
+---@field LevelSequenceActor ALevelSequenceActor

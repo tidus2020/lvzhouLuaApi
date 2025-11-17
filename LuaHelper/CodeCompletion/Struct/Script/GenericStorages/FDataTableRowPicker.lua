@@ -1,0 +1,3 @@
+---@class FDataTableRowPicker
+---@field DataTable UDataTable
+---@field RowName FName

@@ -1,0 +1,19 @@
+---@class EDPSourceType
+---@field DP_PreviousRegexMatch int32
+---@field DP_ProfileName int32
+---@field DP_DeviceType int32
+---@field DP_GpuFamily int32
+---@field DP_GlVersion int32
+---@field DP_OsVersion int32
+---@field DP_DeviceMake int32
+---@field DP_DeviceModel int32
+---@field DP_VulkanVersion int32
+---@field DP_MemorySizeInGB int32
+---@field DP_QualityLevel int32
+---@field DP_MaxQualityLevel int32
+---@field DP_TCQualityGrade int32
+---@field DP_ScreenPhysicSize int32
+---@field DP_MainBroadInfo int32
+---@field DP_GamePlayFlag int32
+---@field DP_HDRSupport int32
+---@field DP_SRC_MAX int32

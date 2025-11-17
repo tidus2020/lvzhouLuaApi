@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_OnOffline_Type:UEventDataCollectionValues
+---@field GetOffline fun(ReturnValue:FString)
+---@field GetOnline fun(ReturnValue:FString)

@@ -1,0 +1,2 @@
+---@class FMainUILayoutData
+---@field WidgetVisibility ESlateVisibility

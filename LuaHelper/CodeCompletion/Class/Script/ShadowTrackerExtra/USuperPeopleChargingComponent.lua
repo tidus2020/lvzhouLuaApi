@@ -1,0 +1,13 @@
+---@class USuperPeopleChargingComponent:UActorComponent
+---@field OnRep_ChargeCD:fun()
+---@field GetSkillMaxEnergyNative:fun(SkillUID:int32):float
+---@field GetSkillCurrentEnergyNative:fun(SkillUID:int32):float
+---@field GetCurrentChargeCDSkillUIDNative:fun():int32
+---@field OnCDReadyCallLuaDelegate:fun()
+---@field OnSingleEnergyReadyCallLuaDelegate:fun()
+---@field OnSingleCDReadyCallLuaDelegate:fun()
+---@field RealTickFunc:fun(DeltaTime:float)
+---@field ChargeCD FSPChargingCoolDownConfig
+---@field ChargeEnergyReady bool
+---@field CDReady bool
+---@field bSkillUsed bool

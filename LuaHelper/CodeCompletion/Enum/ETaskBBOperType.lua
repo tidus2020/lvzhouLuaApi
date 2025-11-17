@@ -1,0 +1,10 @@
+---@class ETaskBBOperType
+---@field ETB_None int32
+---@field ETB_SetValue int32
+---@field ETB_AddValue int32
+---@field ETB_SubValue int32
+---@field ETB_AddOne int32
+---@field ETB_SubOne int32
+---@field ETB_DivValue int32
+---@field EBT_MaxValue int32
+---@field ETB_Clear int32

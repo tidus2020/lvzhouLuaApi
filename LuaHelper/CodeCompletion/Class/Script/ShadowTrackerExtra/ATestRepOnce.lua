@@ -1,0 +1,16 @@
+---@class ATestRepOnce:AActor
+---@field RequestChangeState:fun(bStop:bool)
+---@field OnRep_RepOnceData:fun()
+---@field OnRep_NormalRepData:fun()
+---@field IsRepDataSame:fun():bool
+---@field CheckRepData:fun()
+---@field TestRepOnce:fun()
+---@field TestRepInterval float
+---@field TestRepArrrayCount int32
+---@field bNeedCheck bool
+---@field bStopChangeVal bool
+---@field bSubToEmpty bool
+---@field bEnable bool
+---@field NormalRepData ULuaArrayHelper
+---@field RepOnceData ULuaArrayHelper
+---@field TestDataPool ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UHitSoundInterface:UInterface
+---@field BPGetHitSound:fun(ImpactComponent:UPrimitiveComponent,HitBodyType:int32,bIsAutonomousClient:bool):UAkAudioEvent

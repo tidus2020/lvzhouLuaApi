@@ -1,0 +1,2 @@
+---@class UBTDecorator_NearTargetLoc:UBTDecorator
+---@field Range float

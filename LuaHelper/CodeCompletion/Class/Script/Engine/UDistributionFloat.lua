@@ -1,0 +1,3 @@
+---@class UDistributionFloat:UDistribution
+---@field bCanBeBaked uint8
+---@field bBakedDataSuccesfully uint8

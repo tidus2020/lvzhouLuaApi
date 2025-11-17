@@ -1,0 +1,3 @@
+---@class EPostCopyOperation
+---@field None int32
+---@field LogicalNegateBool int32

@@ -1,0 +1,2 @@
+---@class FLimitActiveList
+---@field ActiveTasks ULuaArrayHelper

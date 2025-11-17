@@ -1,0 +1,7 @@
+---@class FUGCMobileSplineConfigInfo
+---@field BindSplinePointComps ULuaArrayHelper
+---@field StyleKey int32
+---@field SplineComp USplineComponent
+---@field SplineMeshComps ULuaArrayHelper
+---@field ParticleSystemComps ULuaArrayHelper
+---@field ParticlePointComps ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FUAEPickupGroupPropertyArray
+---@field PickupSpotProperties ULuaArrayHelper

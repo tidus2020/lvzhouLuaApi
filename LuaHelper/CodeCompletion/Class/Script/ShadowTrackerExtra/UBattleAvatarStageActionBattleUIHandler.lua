@@ -1,0 +1,1 @@
+---@class UBattleAvatarStageActionBattleUIHandler:UBattleAvatarStageActionHandler

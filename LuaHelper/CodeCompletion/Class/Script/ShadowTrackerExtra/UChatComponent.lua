@@ -1,0 +1,121 @@
+---@class UChatComponent:UActorComponent
+---@field ClientReceiveBigplaneBulletScreenData:fun(CurUid:FString,TextID:uint8,SendDataTime:float)
+---@field ServerProcessBigplaneBulletScreenData:fun(CurUid:FString,TextID:uint8)
+---@field SetCurPlayerChatBubbleIsVisible:fun(IsCanSend:bool)
+---@field SendCurMsgToChatBubbleCompByTextID:fun(msgID:int32)
+---@field SendCurMsgToChatBubbleComp:fun(msgItem:FInGameChatMsg)
+---@field CanPlaySound:fun(PlayerKey:FString):bool
+---@field ServerSendCampFirendObserversReq:fun(CurUid:FString)
+---@field GetCampFriendObserversReq:fun(CurUid:FString)
+---@field OnPlayerEnterFlying:fun()
+---@field RemoveAllQuickGroundFlag:fun()
+---@field AddQuickGroundFlag:fun(InInstanceID:int32,InFlag:FQuickGroundFlag)
+---@field RemoveQuickGroundFlag:fun(InInstanceID:int32)
+---@field RemoveInvalidQuickGroundFlag:fun()
+---@field FindQuickGroundFlag:fun(InInstanceID:int32,outFlag:FQuickGroundFlag):bool,FQuickGroundFlag
+---@field PostName:fun(pEvent:UAkAudioEvent)
+---@field SwitchAndLoadBankAndPlay:fun(SwitchGroup:FName,SwitchState:FName,BankName:FString,EventName:FString)
+---@field GetCurrentTimeSeconds:fun():float
+---@field UpdateQuickItemText:fun(msgID:int32,resID:int32,alternateMsgID:int32)
+---@field GetHistoryRedPointCount:fun():int32
+---@field ShowQuickPanel:fun(bShow:bool)
+---@field CloseChatHistoryList:fun()
+---@field NotifyFriendReplyInvite:fun(str_gid:FString,sender_name:FString,bReply:bool,replyMsg:FString,msgType:int32)
+---@field AddFriendInBattleReply:fun(gid:FString,name:FString,bReply:bool,replyMsg:FString)
+---@field InviteNextBattleReply:fun(gid:FString,name:FString,bReply:bool,replyMsg:FString)
+---@field OnAddFriendInBattle:fun(gid:FString,name:FString,msgText:FString,refuse_texts:ULuaArrayHelper)
+---@field OnInviteNextBattle:fun(gid:FString,name:FString,msgText:FString,refuse_texts:ULuaArrayHelper)
+---@field AddFriendChat:fun(Gid:FString,Name:FString,Content:FString,isSelf:bool,ExtraParams:FIngameFriendChatMsgExtraParams)
+---@field NotifyFriendInvite:fun(str_gid:FString,sender_name:FString,msg:FString,refuse_texts:ULuaArrayHelper,msgType:int32)
+---@field NotifyFriendChat:fun(str_gid:FString,sender_name:FString,chat_content:FString,self_msg:bool)
+---@field OnFilterFinish:fun(filterText:FString,callback_data:FString)
+---@field BPHandleSendMsgInfo:fun(msg:FString,msgID:int32,chatType:QuickChatType)
+---@field UpdateFlagIcon:fun()
+---@field ShowFlag:fun(msgItem:FInGameChatMsg,flatType:ChatFlagType)
+---@field ShowTeamMsg:fun(msgItem:FInGameChatMsg,isMe:bool)
+---@field SendDirtyFilter:fun(name:FString,content:FString,isMe:bool,isSys:bool,msgID:int32)
+---@field AddOneMsgToUI1:fun(item:FInGameChatMsg,name:FString,content:FString,msgID:int32,audioID:int32,isMe:bool,playSound:bool,PlayerKey:FString)
+---@field ClientReceiveMsg:fun(msgItem:FInGameChatMsg,isMe:bool)
+---@field FilterChatReq:fun(_uid:FString,_content:FString,_openid:FString,_name:FString,_platid:int32)
+---@field DispatchServerMsg:fun(msgItem:FInGameChatMsg,isMe:bool)
+---@field EndDiceRound:fun()
+---@field SetAvatarQuickList:fun(Res:int32)
+---@field GetChatList:fun(bExclusiveSelf:bool):ULuaArrayHelper
+---@field GetCampTeammateChatComponet:fun(bExclusiveSelf:bool):ULuaArrayHelper
+---@field GetTeammateChatComponent:fun(bExclusiveSelf:bool):ULuaArrayHelper
+---@field ServerSendDice:fun(StartDice:bool)
+---@field ServerSendMsg:fun(msgItem:FInGameChatMsg)
+---@field ServerCanSendMsg:fun(msgItem:FInGameChatMsg):bool
+---@field SetCurrGameIsPlay:fun(GameId:FString)
+---@field GetCurrGameIsPlay:fun(GameId:FString):bool
+---@field ReportBattleChat:fun(msg:FString)
+---@field IncreasePlayTimes:fun()
+---@field GetTodayPlayTimes:fun():int32
+---@field ChangeServerState:fun(State:EStateType)
+---@field SetPlayerKeyToChatMsg fun(CustomMsg:FInGameChatMsg,PlayerKey:FString)
+---@field GetPlayerKeyFromChatMsg fun(CustomMsg:FInGameChatMsg):FString
+---@field SendCustomMsg:fun(CustomMsg:FInGameChatMsg)
+---@field FilterQuickChatListBySetting:fun()
+---@field CheckAudioID:fun(MsgID:int32,audioID:int32):bool
+---@field GetAudioIDByMsgID:fun(chatType:QuickChatType,msgID:int32):int32
+---@field OnRep_chatQuickList:fun()
+---@field OnRep_chatAvatarQuickList:fun()
+---@field ServerSwitchVoiceChanger:fun(bOpen:bool)
+---@field ServerSetEditorQuickTextList:fun(SettingQuickTextList:ULuaArrayHelper)
+---@field CanDiceNow:fun():bool
+---@field OnRep_LastSelfTime:fun()
+---@field DiceRoundStartBySelf:fun():bool
+---@field IsStartRoundDice:fun():bool
+---@field OnRep_LastDiceInfo:fun()
+---@field Client_SetAdditionalAudioIDList:fun(InAdditionalAudioIDList:ULuaArrayHelper)
+---@field SetAdditionalAudioIDList:fun(InModeAudioIDList:ULuaArrayHelper)
+---@field SetPlayerKey:fun(pkey:uint32)
+---@field end_time int32
+---@field reason FString
+---@field end_timeNoPerception int32
+---@field VoicePackets FString
+---@field chatQuickList ULuaArrayHelper
+---@field HighPriorityAudioIDList ULuaArrayHelper
+---@field AdditionalAudioIDList ULuaArrayHelper
+---@field chatAvatarQuickList ULuaArrayHelper
+---@field TeammateColor FString
+---@field MyColor FString
+---@field FriendChatInfo ULuaMapHelper
+---@field ChatFlagList ULuaArrayHelper
+---@field SendMsgCD float
+---@field lastShowChatTime float
+---@field ShowChatDuration float
+---@field IgnorePlayerNamemsgID ULuaMapHelper
+---@field LastDiceInfo FRoundDiceInfo
+---@field LastSelfDiceTime float
+---@field DiceRoundCD float
+---@field SystemName FText
+---@field groundFlags ULuaArrayHelper
+---@field EndChar FString
+---@field ColonChar FString
+---@field TextID2AudioID ULuaMapHelper
+---@field AvatarTextID2AudioID ULuaMapHelper
+---@field UID uint64
+---@field OpenID FString
+---@field PlayerName FString
+---@field PlatID int8
+---@field PickupMgrComp UPickupManagerComponent
+---@field itemIDOnGround int32
+---@field itemOnGround APickUpWrapperActor
+---@field hitItemPosition FVector
+---@field hitGroundValid bool
+---@field hitGroundPosition FVector
+---@field DiceMsgID int32
+---@field DiceMsg FString
+---@field modifiedMsgContent FString
+---@field isNeedModify bool
+---@field EndDiceMsg FString
+---@field CongregationPlayerName FString
+---@field OnClientReceiveMsg ULuaMulticastDelegateOnClientReceiveMsg
+---@field OnServerSendMsg ULuaMulticastDelegateOnServerSendMsg
+---@field QuickGroundFlagList ULuaArrayHelper
+---@field IsCanSendMsgToBubble bool
+---@field SendBulletTimeMap ULuaMapHelper
+---@field BulletSendCDTime uint8
+---@field OnClientReceiveBigplaneBulletScreenData ULuaMulticastDelegateOnClientReceiveBigplaneBulletScreenData
+---@field NeedDisableGameModes ULuaSetHelper

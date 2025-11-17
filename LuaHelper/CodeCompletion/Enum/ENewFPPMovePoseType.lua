@@ -1,0 +1,5 @@
+---@class ENewFPPMovePoseType
+---@field Pose_Idle int32
+---@field Pose_Walk int32
+---@field Pose_Run int32
+---@field Pose_Sprint int32

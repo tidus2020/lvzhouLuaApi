@@ -1,0 +1,2 @@
+---@class UPxRHIImage:UObject
+---@field GetHandleObject:fun():UObject

@@ -1,0 +1,2 @@
+---@class ACableActor:AActor
+---@field CableComponent UCableComponent

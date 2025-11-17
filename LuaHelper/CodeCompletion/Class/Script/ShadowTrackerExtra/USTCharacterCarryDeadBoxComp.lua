@@ -1,0 +1,44 @@
+---@class USTCharacterCarryDeadBoxComp:UActorComponent
+---@field WaitingConfirmState_ActOnUnsatisfied:fun()
+---@field OnRep_CarriedBox:fun()
+---@field SetPutDownLocOnServer:fun(bInterrupted:bool):bool
+---@field GetPutDownLocOnServer:fun(bInterrupted:bool):FVector
+---@field SetCarriedDeadBox:fun(PlayerTombBox:APlayerTombBox)
+---@field SetCarryDeadBoxRepData:fun(_CarringState:ECarringState,_PutDownLocOffset:FVector)
+---@field GetCarryDeadBoxRepData:fun():FCarryDeadBoxRepData
+---@field GetPawnOwner:fun():ASTExtraBaseCharacter
+---@field ClientPlayerRefusedPuttingDown:fun()
+---@field ServerPlayerPutDown:fun()
+---@field ClientPlayerRefused:fun(bResetRescue:bool,bResetCarryPawn:bool,bResetCarryDeadBox:bool)
+---@field ServerPlayerConfirm:fun(TargetDeadBox:APlayerTombBox)
+---@field ManuallyNotifyHUD:fun()
+---@field SelectedPickedTargetChangeNotifyHUD:fun(SelectedCarriedDeadBox:APlayerTombBox,NeedShowSwitcherIndex:int32)
+---@field UnilateralInterruption:fun()
+---@field PutDownSuccessfully:fun()
+---@field PlayerConfirmToPutDownClientSide:fun():bool
+---@field PlayerConfirmToCarryClientSide:fun():bool
+---@field InitializeOwner:fun(_OwnerPawn:APawn)
+---@field CarryDeadBoxStateChangedDelegate__DelegateSignature:fun(Character:ASTExtraBaseCharacter,LastState:ECarringState,NewState:ECarringState)
+---@field FanData FCarryDeadBox_FanPickerData
+---@field RegistPossessValue FRegistPossessValue
+---@field CarryDeadBoxTag FGameplayTag
+---@field PutUpSwitcherIndex int32
+---@field PutDownSwitcherIndex int32
+---@field PutDownStateName FName
+---@field PutDownBoxHalfExtent FVector
+---@field PutDownDistance FVector2D
+---@field PutDownIgnoreClasses ULuaArrayHelper
+---@field PutDownVerticalCheckingExtraDist float
+---@field TipID_NoEnoughPlace int32
+---@field TipID_InvalidState int32
+---@field TipID_HasCD int32
+---@field TipID_CantBePickedUp int32
+---@field LogPeroidCount int32
+---@field PutDownPCVerName FName
+---@field CarriedDeadBox APlayerTombBox
+---@field OnCarryDeadBoxStateChanged ULuaMulticastDelegateOnCarryDeadBoxStateChanged
+---@field PrevCarryDeadBoxRepData FCarryDeadBoxRepData
+---@field SwitcherIndex int32
+---@field PrevSwitcherIndex int32
+---@field PrevCarriedDeadBox APlayerTombBox
+---@field PawnOwner_Private ASTExtraBaseCharacter

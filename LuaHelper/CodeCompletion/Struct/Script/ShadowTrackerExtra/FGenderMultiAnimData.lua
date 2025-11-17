@@ -1,0 +1,5 @@
+---@class FGenderMultiAnimData
+---@field TypeTag FName
+---@field Character UClass
+---@field Anim UAnimationAsset
+---@field bCanControlOnAnimEnd bool

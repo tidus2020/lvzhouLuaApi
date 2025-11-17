@@ -1,0 +1,4 @@
+---@class USTBuffAction_Freezing:USTExtraBuffAction
+---@field MaxFreezeValue int32
+---@field FireNewBuffName FName
+---@field bClearFreezeValueAfterFireNewBuff bool

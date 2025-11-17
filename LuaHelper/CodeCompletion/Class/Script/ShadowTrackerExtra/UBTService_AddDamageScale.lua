@@ -1,0 +1,6 @@
+---@class UBTService_AddDamageScale:UBTService
+---@field InSearchRadius float
+---@field InDamageScaleKey FString
+---@field bInstanceStack bool
+---@field InDamageTypes ULuaArrayHelper
+---@field InAddDamageScale float

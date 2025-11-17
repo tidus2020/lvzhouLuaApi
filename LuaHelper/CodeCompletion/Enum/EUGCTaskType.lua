@@ -1,0 +1,9 @@
+---@class EUGCTaskType
+---@field UGCTaskBase int32 @ 任务类型枚举
+---@field UGCCumulativeOnlineTimeTask int32 @ 任务类型枚举
+---@field UGCCumulativeGetItemTask int32 @ 任务类型枚举
+---@field UGCCumulativeKillNumTask int32 @ 任务类型枚举
+---@field UGCCumulativeWeaponDemageTask int32 @ 任务类型枚举
+---@field UGCTaskLineProgressTask int32 @ 任务类型枚举
+---@field UGCCumulativeCostItemTask int32 @ 任务类型枚举
+---@field UGCAchieveRankingTask int32 @ 任务类型枚举

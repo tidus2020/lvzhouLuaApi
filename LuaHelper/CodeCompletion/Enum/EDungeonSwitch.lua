@@ -1,0 +1,4 @@
+---@class EDungeonSwitch
+---@field RandomSwitch int32
+---@field FixedSwitch int32
+---@field CustomSwitch int32

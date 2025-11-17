@@ -1,0 +1,3 @@
+---@class FTimeRange
+---@field BeginTime int32
+---@field EndTime int32

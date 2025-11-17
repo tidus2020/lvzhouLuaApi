@@ -1,0 +1,37 @@
+---@class AProjectileBulletBase:ASTExtraShootWeaponBulletBase
+---@field HandleDestroyOnImpact:fun()
+---@field CanDestroy:fun():bool
+---@field ForceInvalidate:fun()
+---@field DelayDestroyOnServer:fun(DelayTime:float)
+---@field HandleBeginOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field HandleOnImpactOnServer:fun(_ImpactResult:FHitResult,bVerifyRet:bool)
+---@field DisableSimulateBulletCollision bool
+---@field EnableServerBulletCollision bool
+---@field EnableServerBulletExtraImpactEnd bool
+---@field DisableServerBulletCollision bool
+---@field bEnableSimulateBulletResponseToPawnChannel bool
+---@field MaxActiveTime float
+---@field AutoDestroyTime float
+---@field bEnableClientImpactServerRPC bool
+---@field bResetServerLaunchParamsOnImpact bool
+---@field bServerDestroyOnImpact bool
+---@field ServerDestroyOnImpactLifeTime float
+---@field ServerShootPos FVector
+---@field ServerShootTime float
+---@field ServerLaunchParams FProjectileBulletLaunchParams
+---@field ClientImpactPoint FVector
+---@field ClientImpactNormal FVector
+---@field bNeedVerifyClientImpactPoint bool
+---@field CurMaxActiveTime float
+---@field LocalShootId int32
+---@field CurAutoDestroyCountTime float
+---@field bReachMaxActive bool
+---@field bIsValidImpact bool
+---@field CachedInstigator AController
+---@field EnableBPOnImpact bool
+---@field bNeedResumeMoveInWater bool
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field ImmediatelyHiddenOnDestory bool
+---@field NotHiddenTimeOnDestory float
+---@field BulletNeedHiddenLatter bool
+---@field bDeactivateParticleOnImpact bool

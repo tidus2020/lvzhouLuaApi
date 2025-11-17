@@ -1,0 +1,4 @@
+---@class ELaserTraceUIStage
+---@field LaserTraceUIStage_1 int32
+---@field LaserTraceUIStage_2 int32
+---@field LaserTraceUIStage_3 int32

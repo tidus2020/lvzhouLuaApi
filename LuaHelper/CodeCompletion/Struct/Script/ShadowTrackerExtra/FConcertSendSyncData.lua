@@ -1,0 +1,6 @@
+---@class FConcertSendSyncData
+---@field SyncIndex int32
+---@field SequenceIndex int32
+---@field PlayCount int32
+---@field SequenceTime float
+---@field SequenceData ULuaArrayHelper

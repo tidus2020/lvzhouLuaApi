@@ -1,0 +1,13 @@
+---@class ETaskConditionType
+---@field ETCT_Operator_And int32
+---@field ETCT_Operator_Or int32
+---@field ETCT_GameMode int32
+---@field ETCT_SpecifiedItemID int32
+---@field ETCT_SpecifiedArea int32
+---@field ETCT_SpecifiedPlace int32
+---@field ETCT_TouchDownLocType int32
+---@field ETCT_Duration int32
+---@field ETCT_TakeDamage int32
+---@field ETCT_KillPlayer int32
+---@field ETCT_CollectItem int32
+---@field ETCT_TeamAction int32

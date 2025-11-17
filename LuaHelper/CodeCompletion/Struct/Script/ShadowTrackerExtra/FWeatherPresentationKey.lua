@@ -1,0 +1,5 @@
+---@class FWeatherPresentationKey
+---@field WeatherSequenceID uint32
+---@field WeatherTime float
+---@field LerpValue float
+---@field WeatherParametersID uint32

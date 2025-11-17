@@ -1,0 +1,4 @@
+---@class FSwarmDebugOptions
+---@field bDistributionEnabled uint8
+---@field bForceContentExport uint8
+---@field bInitialized uint8

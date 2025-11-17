@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ApplyMeshSpaceAdditive:UAnimGraphNode_Base
+---@field Node FAnimNode_ApplyMeshSpaceAdditive

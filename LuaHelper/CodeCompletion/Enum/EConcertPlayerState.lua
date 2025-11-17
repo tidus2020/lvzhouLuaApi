@@ -1,0 +1,5 @@
+---@class EConcertPlayerState
+---@field Close int32
+---@field Init int32
+---@field AssetReady int32
+---@field Playing int32

@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_And:UUAESkillCondition
+---@field Conditions ULuaArrayHelper
+---@field ShowPrompt bool
+---@field PromptID int32

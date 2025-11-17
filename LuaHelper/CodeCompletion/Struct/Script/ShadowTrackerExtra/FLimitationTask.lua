@@ -1,0 +1,4 @@
+---@class FLimitationTask
+---@field ExtraTag FString
+---@field Priority int32
+---@field LimitObject UObject

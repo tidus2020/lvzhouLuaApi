@@ -1,0 +1,12 @@
+---@class FDialogueScriptEntry
+---@field SpeakingVoice FString
+---@field TargetVoices ULuaArrayHelper
+---@field SpokenDialogue FString
+---@field VoiceActorDirection FString
+---@field AudioFileName FString
+---@field DialogueAsset FString
+---@field IsRecorded bool
+---@field LocalizationKeys ULuaArrayHelper
+---@field SpeakingVoiceGUID FString
+---@field TargetVoiceGUIDs ULuaArrayHelper
+---@field DialogueAssetGUID FString

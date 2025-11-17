@@ -1,0 +1,3 @@
+---@class UMoveStrategy_Default:UMoveStrategyBase
+---@field bUseDetourCrowd bool
+---@field bUseRVOAvoidance bool

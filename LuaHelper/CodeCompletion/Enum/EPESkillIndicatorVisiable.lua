@@ -1,0 +1,4 @@
+---@class EPESkillIndicatorVisiable
+---@field E_PESKILL_IndicatorVisiable_Invisible int32
+---@field E_PESKILL_IndicatorVisiable_AuthorityVisible int32
+---@field E_PESKILL_IndicatorVisiable_ClientVisible int32

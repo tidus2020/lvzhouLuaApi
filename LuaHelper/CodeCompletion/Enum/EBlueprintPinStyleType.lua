@@ -1,0 +1,3 @@
+---@class EBlueprintPinStyleType
+---@field BPST_Original int32
+---@field BPST_VariantA int32

@@ -1,0 +1,34 @@
+---@class AInputActionActor:AActor
+---@field GetSpecialMouseDebugInfo:fun():ULuaArrayHelper
+---@field HandleVisibilityChanged:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field SetInputModeOnVisibilityChanged:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field CollectPCWidgetInfo:fun(Widget:UUAEUserWidget)
+---@field MoveMouseCursorToWidget:fun(OnWidget:UWidget)
+---@field GetAllGISButtons:fun():ULuaArrayHelper
+---@field HandleOnActionMappingChanged:fun(ActionNames:ULuaArrayHelper)
+---@field OnUAEUserWidgetCreated_ScriptCustom:fun(Widget:UUAEUserWidget)
+---@field OnUAEUserWidgetCreated:fun(Widget:UUAEUserWidget)
+---@field MountHintUIsForNonLegacy:fun()
+---@field MountHintUIsForLegacy:fun()
+---@field IsIgnoringWidgetCreateBinding:fun(Widget:UUAEUserWidget):bool
+---@field CollectButtonsRespondToEscapeKey:fun(Widget:UUAEUserWidget)
+---@field HandleUAEWidgetVisibilityChanged:fun(Widget:UUAEUserWidget,OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility)
+---@field BindToBlockInputCounter:fun(Widget:UUAEUserWidget)
+---@field BindToMouseCursorCounter:fun(Widget:UUAEUserWidget)
+---@field BindHintUIRelatedWidget:fun(HintUI:UWidget,VisRelatedWidget:UWidget,IsVisOppositeRelated:bool)
+---@field UpdateHintKey:fun(HintUI:UUserWidget,ActionName:FName)
+---@field ShowHintKey:fun(HintUI:UUserWidget,ActionName:FName,CustomHintTextIndex:int32,IsAxisMapping:bool,AxisMappingScale:float,ShowKeyMode:int32,RowID:FString,ShowHUDStyle:int32)
+---@field VehicleChangeSeat_Release:fun()
+---@field VehicleChangeSeat8:fun()
+---@field VehicleChangeSeat7:fun()
+---@field VehicleChangeSeat6:fun()
+---@field VehicleChangeSeat5:fun()
+---@field VehicleChangeSeat4:fun()
+---@field VehicleChangeSeat3:fun()
+---@field VehicleChangeSeat2:fun()
+---@field VehicleChangeSeat1:fun()
+---@field UnbindVehicleRelatedAction:fun()
+---@field BindVehicleRelatedAction:fun()
+---@field ShowCursorUICount int32
+---@field InfoCache ULuaMapHelper
+---@field OnApplicationActivateStateChangedDelegate ULuaMulticastDelegateOnApplicationActivateStateChangedDelegate

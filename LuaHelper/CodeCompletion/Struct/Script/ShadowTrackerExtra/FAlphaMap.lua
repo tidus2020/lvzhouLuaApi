@@ -1,0 +1,4 @@
+---@class FAlphaMap
+---@field DeltaAlphaMap ULuaMapHelper
+---@field CurAlphaMap ULuaMapHelper
+---@field TargetAlphaMap ULuaMapHelper

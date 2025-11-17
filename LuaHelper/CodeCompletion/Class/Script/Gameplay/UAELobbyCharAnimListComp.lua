@@ -1,0 +1,10 @@
+---@class UAELobbyCharAnimListComp:UUAECharAnimListCompBase
+---@field BuildAnimMap:fun(animList:ULuaArrayHelper,sceneType:ECharacterShowSceneType):ULuaArrayHelper
+---@field OnAsyncLoadingFinished:fun(LoadingParam:FLobbyAsyncLoadCharAnimParams)
+---@field GetCharacterAnim:fun(PosIdx:ELobbyCharacterPosIndex,GenderType:ELobbyCharacterAnimType,WeaponAnimType:int32,sceneType:ECharacterShowSceneType):UAnimationAsset
+---@field InitPendingList:fun(animEditList:ULuaArrayHelper,PendingList:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field CharacterWeaponAnimEditList ULuaArrayHelper
+---@field AvatarSceneCharacterWeaponAnimEditList ULuaArrayHelper
+---@field LobbyWithCarCharacterWeaponAnimEditList ULuaArrayHelper
+---@field LobbySystemCharacterWeaponAnimEditList ULuaArrayHelper
+---@field bEnableWeaponAnimSync bool

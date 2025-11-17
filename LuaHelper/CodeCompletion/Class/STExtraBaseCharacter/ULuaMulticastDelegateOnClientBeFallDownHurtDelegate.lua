@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientBeFallDownHurtDelegate
+---@field Add:fun(Callback:fun(FallDownDirNum:uint8,DamageInstigatorPawn:APawn,DamageEvent:FDamageEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FallDownDirNum:uint8,DamageInstigatorPawn:APawn,DamageEvent:FDamageEvent),DelegateWrapper:UObject)

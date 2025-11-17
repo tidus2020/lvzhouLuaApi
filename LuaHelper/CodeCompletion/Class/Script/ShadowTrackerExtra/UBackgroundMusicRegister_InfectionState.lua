@@ -1,0 +1,3 @@
+---@class UBackgroundMusicRegister_InfectionState:UBackgroundMusicRegister
+---@field StateName FName
+---@field BGM UAkAudioEvent

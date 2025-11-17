@@ -1,0 +1,7 @@
+---@class FTOD_Stars
+---@field StarsColor FLinearColor
+---@field StarsIntensity float
+---@field StarsNumMin float
+---@field StarsUVScale float
+---@field TwinkleSpeed float
+---@field CloudMaskStars float

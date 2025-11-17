@@ -1,0 +1,21 @@
+---@class UPersistClientStateComponent:UPersistBaseComponent
+---@field StopDisplayActivityCountdownTip:fun(TipHandle:FActivityCountdownTipHandle)
+---@field DisplayActivityCountdownTip:fun(BeginGameStateServerTime:float,TotalCount:float,ShowUIName:FName,ActivityUIShowMode:EActivityUIShowMode,TipID:int32):FActivityCountdownTipHandle
+---@field RefreshForcePersonPerspective:fun()
+---@field SetUpForcePersonPerspective:fun(bSetUp:bool,bFpp:bool,LockTPPReason:ELockTPPReason)
+---@field SetUpRTPCValue:fun(bSetup:bool,RTPCValues:ULuaArrayHelper)
+---@field GetUIStyleList:fun():ULuaArrayHelper
+---@field SetUpActivityUIInfos:fun(bSetup:bool,ShowUINames:ULuaArrayHelper,OwningActor:UObject,ActivityUIShowMode:EActivityUIShowMode)
+---@field RefreshActivityUIInfo:fun()
+---@field SetUpActivityUIInfo:fun(bSetup:bool,ShowUIName:FName,OwningActor:UObject,ActivityUIShowMode:EActivityUIShowMode,ClientCheckParam:FName)
+---@field SetUpUIStyleInfo:fun(bSetup:bool,UserWidgetStyle:UUserWidgetStyle)
+---@field SetUpSubViewTargetServer:fun(bSetUp:bool,TargetActor:AActor,BlendTime:float)
+---@field SetUpSubAnimInstanceServer:fun(bSetUp:bool,SubInstanceClass:UClass,SlotName:FName,OwningActor:UObject,SubAnimTypes:int32)
+---@field RecoverClientStateApplicationReactivated:fun()
+---@field RecoverClientStateNetLoss:fun(PC:AUAEPlayerController)
+---@field ForcePersonPerspectiveInfo FPersistForcePersonPerspectiveInfo
+---@field ViewTargetInfo FPersistViewTargetInfo
+---@field SubAnimInfo FPersistSubAnimInfo
+---@field UIStyleInfo FPersistUIStyleInfo
+---@field ActivityUIInfo FPersistActivityUIInfo
+---@field RTPCValueInfo FPersistRTPCValueInfo

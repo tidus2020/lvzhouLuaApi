@@ -1,0 +1,8 @@
+---@class UAnimSequenceBase:UAnimationAsset
+---@field GetPlayLength:fun():float
+---@field Notifies ULuaArrayHelper
+---@field SequenceLength float
+---@field RateScale float
+---@field bEnableExcludeNotifiesWhenPlayAsMontage bool
+---@field RawCurveData FRawCurveTracks
+---@field AnimNotifyTracks ULuaArrayHelper

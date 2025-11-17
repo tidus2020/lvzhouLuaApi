@@ -1,0 +1,1 @@
+---@class UUniversalTaskNode_BlueprintBase:UUniversalTaskNode

@@ -1,0 +1,2 @@
+---@class FHapticFeedbackDetails_Curve
+---@field Combine FRuntimeFloatCurveHaptic

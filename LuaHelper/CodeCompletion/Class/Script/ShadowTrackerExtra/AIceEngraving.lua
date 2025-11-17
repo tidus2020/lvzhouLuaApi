@@ -1,0 +1,4 @@
+---@class AIceEngraving:AActor
+---@field Mesh UStaticMeshComponent
+---@field EngraveStage ULuaArrayHelper
+---@field StageIndex int32

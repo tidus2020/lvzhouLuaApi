@@ -1,0 +1,3 @@
+---@class FExtraStateScoreConfig
+---@field TargetDynamicState FGameplayTag
+---@field DynamicStateScore float

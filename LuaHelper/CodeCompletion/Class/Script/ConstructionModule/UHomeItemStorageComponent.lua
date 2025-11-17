@@ -1,0 +1,62 @@
+---@class UHomeItemStorageComponent:UActorComponent
+---@field SortItemDataList:fun(ItemWrapperList:ULuaArrayHelper,SortType:EHomeItemsSortType):ULuaArrayHelper
+---@field GetItemWrappersByItemIDs:fun(HomeID:int64,ItemIDs:ULuaArrayHelper,SortType:EHomeItemsSortType,IsMerge:bool):ULuaArrayHelper
+---@field GenerateItemInterface:fun(ItemDataList:ULuaArrayHelper,SortType:EHomeItemsSortType,IsMerge:bool):ULuaArrayHelper
+---@field UpdateDepotArray:fun(HomeID:uint64)
+---@field OnRep_DepotArray:fun()
+---@field BroadcastItemChange:fun(HomeID:int64)
+---@field SendGetStorageDataReq:fun(InstanceID:int64)
+---@field OnReceiveUseCountBatchChange:fun(HomeID:int64,ItemIDs:ULuaArrayHelper)
+---@field OnReceiveUseCountChange:fun(HomeID:int64,ItemID:int32)
+---@field ReconnectSendDepotData:fun()
+---@field CallClientDepotNewChanges:fun(HomeID:int64,ChangeList:ULuaArrayHelper)
+---@field CallClientDepotUpdate:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper)
+---@field CallClientReceiveDepot:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper,IsForceReceive:bool)
+---@field OnDepotItemUpdate:fun(HomeID:int64)
+---@field GMDelItem:fun(ItemID:int32)
+---@field GMAddItem:fun(ItemID:int32,Count:int32)
+---@field EnableClearNew:fun(IsEnable:bool)
+---@field IsHomeIDNeeded:fun(HomeID:uint64):bool
+---@field GetOperatorHomeID:fun():uint64
+---@field InitHomeStorage:fun(InstanceID:int64)
+---@field SwitchDepotSource:fun(HomeID:int64)
+---@field RequestClearItemNewWithInstID:fun(InstList:ULuaArrayHelper)
+---@field RequestClearItemNewWithType:fun(Type:int32,SubType:int32)
+---@field HasNewItem:fun(HomeID:int64,Type:int32,SubType:int32):bool
+---@field HasEnoughItem:fun(SpecificID:int32,Count:int32):bool
+---@field IsNeedRefresh:fun(Type:int32,SubType:int32):bool
+---@field GetAllItemSource:fun(HomeID:int64,Type:int32,SubType:int32,SortType:EHomeItemsSortType,IsMerge:bool):ULuaArrayHelper
+---@field SortItemsImpl:fun(List:ULuaArrayHelper,SortType:int32):ULuaArrayHelper
+---@field SortItems:fun(SortType:int32)
+---@field GetItemUseCountWithHomeID:fun(HomeID:int64,SpecificID:int32):int32
+---@field GetItemCountWithHomeID:fun(HomeID:int64,SpecificID:int32):int32
+---@field GetItemCount:fun(SpecificID:int32):int32
+---@field GetItemsByItemID:fun(SpecificID:int32):ULuaArrayHelper
+---@field GetItemWithHomeID:fun(HomeID:int64,SpecificID:int32):TScriptInterface
+---@field GetItemSource:fun(HomeID:int64,Type:int32,SubType:int32,SortType:EHomeItemsSortType):ULuaArrayHelper
+---@field HomeItemStorageDirtyDelegate ULuaMulticastDelegateHomeItemStorageDirtyDelegate
+---@field HomeItemStorageInsertDelegate ULuaMulticastDelegateHomeItemStorageInsertDelegate
+---@field HomeItemStorageUpdateDelegate ULuaMulticastDelegateHomeItemStorageUpdateDelegate
+---@field HomeItemStorageDeleteDelegate ULuaMulticastDelegateHomeItemStorageDeleteDelegate
+---@field HomeItemStorageExpireDelegate ULuaMulticastDelegateHomeItemStorageExpireDelegate
+---@field RepItemArray FNetRepHomeItemArray
+---@field HomelandDepotArray ULuaArrayHelper
+---@field CacheIDSet ULuaSetHelper
+---@field CurCacheItemIds ULuaArrayHelper
+---@field ItemIDMap ULuaMapHelper
+---@field HomeItemMap ULuaMapHelper
+---@field SelectedHomeID int64
+---@field EmptyItemTypeMap ULuaMapHelper
+---@field ItemTypeMap ULuaMapHelper
+---@field ItemWrapperPool ULuaArrayHelper
+---@field ItemIDUseCountMap ULuaMapHelper
+---@field HomeItemDataMap ULuaMapHelper
+---@field HomeItemDataCache ULuaMapHelper
+---@field HomeAllItemCache ULuaMapHelper
+---@field BroadcastInsertItemList ULuaArrayHelper
+---@field BroadcastUpdateItemList ULuaArrayHelper
+---@field BroadcastExpireItemList ULuaArrayHelper
+---@field BroadcastDeleteItemList ULuaArrayHelper
+---@field TempWrapperItemList ULuaArrayHelper
+---@field NullItemMap ULuaMapHelper
+---@field AlreadyReceiveDepot ULuaArrayHelper

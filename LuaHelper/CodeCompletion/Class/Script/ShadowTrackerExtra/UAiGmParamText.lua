@@ -1,0 +1,2 @@
+---@class UAiGmParamText:UAiGmParamBase
+---@field ValueText UEditableTextBox

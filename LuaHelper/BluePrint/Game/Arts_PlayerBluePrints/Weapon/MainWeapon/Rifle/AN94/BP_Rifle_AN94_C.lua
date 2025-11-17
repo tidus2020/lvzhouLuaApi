@@ -1,0 +1,4 @@
+---@class BP_Rifle_AN94_C:BP_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_AN94 WeaponAnimList_Rifle_AN94_C
+---@field bUseIdleAnim_0_0 bool

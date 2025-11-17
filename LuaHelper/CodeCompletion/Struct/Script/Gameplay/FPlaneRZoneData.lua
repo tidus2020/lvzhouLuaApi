@@ -1,0 +1,4 @@
+---@class FPlaneRZoneData
+---@field bHasPlaneRZone bool
+---@field RestrictedZoneLoc FVector2D
+---@field RestrictedZoneRadius float

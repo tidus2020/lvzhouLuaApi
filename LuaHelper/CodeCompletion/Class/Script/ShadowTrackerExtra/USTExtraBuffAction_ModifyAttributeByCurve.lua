@@ -1,0 +1,7 @@
+---@class USTExtraBuffAction_ModifyAttributeByCurve:USTExtraBuffAction
+---@field Curve UCurveFloat
+---@field AttributeName FString
+---@field bModifiyAutoRemovedOnDetached bool
+---@field bExclusiveAuthority bool
+---@field ModifyOperator EAttrOperator
+---@field LoadedCurve UCurveFloat

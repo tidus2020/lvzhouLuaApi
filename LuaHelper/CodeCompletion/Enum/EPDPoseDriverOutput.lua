@@ -1,0 +1,3 @@
+---@class EPDPoseDriverOutput
+---@field DrivePoses int32
+---@field DriveCurves int32

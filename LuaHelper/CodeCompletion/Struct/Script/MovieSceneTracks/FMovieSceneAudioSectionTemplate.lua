@@ -1,0 +1,2 @@
+---@class FMovieSceneAudioSectionTemplate
+---@field AudioData FMovieSceneAudioSectionTemplateData

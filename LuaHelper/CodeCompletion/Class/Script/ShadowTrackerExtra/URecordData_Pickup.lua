@@ -1,0 +1,3 @@
+---@class URecordData_Pickup:URecordData
+---@field AveragePickupSpan float
+---@field MissPickup int32

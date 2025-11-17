@@ -1,0 +1,7 @@
+---@class UUAESkillAction_HideAndSeekAddSkillTimes:UUAESkillAction
+---@field HiderItemID int32
+---@field HiderItemCount int32
+---@field SeekerItemID int32
+---@field SeekerItemCount int32
+---@field bForceUndo bool
+---@field bShowLog bool

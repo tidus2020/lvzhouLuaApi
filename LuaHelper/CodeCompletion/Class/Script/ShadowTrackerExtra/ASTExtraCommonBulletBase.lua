@@ -1,0 +1,17 @@
+---@class ASTExtraCommonBulletBase:AActor
+---@field PMComp UBulletMovementComponent
+---@field PunctureTimes int32
+---@field DamageTypeClass UClass
+---@field NormalTailFX UParticleSystem
+---@field bShowNormalTailFXImpactInfo bool
+---@field bDrawImpactNormal bool
+---@field BeamTailFX UParticleSystem
+---@field MaxShootDistance float
+---@field BulletIsActive bool
+---@field DamageValue int32
+---@field BeamTailFXComp UParticleSystemComponent
+---@field OwningActor AActor
+---@field CurPunctureTimes int32
+---@field BeamTailFXCompOriginDisLoc FVector
+---@field OriginLoc FVector
+---@field BulletMeshComponentRef UPrimitiveComponent

@@ -1,0 +1,27 @@
+---@class BP_PESkillProjectile_Missile_C:APESkillProjectileBase
+---@field GetLuaModule:fun():FString
+---@field LuaPreDestroy:fun()
+---@field OnReceiveTakeDamageEvent:fun(DamageItemID:int32,EventInstigator:AController,DamageCauser:AActor,DamageAmount:float)
+---@field LuaBeginPlay:fun()
+---@field OnReceiveMissileDestroyed:fun()
+---@field ToggleWarningNum:fun()
+---@field PreLaunch:fun()
+---@field ApplyMissileSettings:fun(LifeTime:int32,Acceleration:float,MaxSpeed:float,ExplosionDamage:int32,ExplosionCategoryRadius:float,AdjustTrackingCycle:float,bMissileCanBeAttack:bool,HP:int32,InOwnerMissileTrigger:BP_UGCMobileTrackingMissile_C,InColorList:ULuaArrayHelper)
+---@field UserConstructionScript:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field DestroyProjectile:fun()
+---@field P_CG32UGCMobile_Parkouritems_TailFlame_Number_001 UParticleSystemComponent
+---@field BP_UGCDamageableActorComponent BP_UGCDamageableActorComponent_C
+---@field P_CG32UGCMobile_Parkouritems_TailFlame_001 UParticleSystemComponent
+---@field StaticMesh UStaticMeshComponent
+---@field MaxHP int32
+---@field CurHP int32
+---@field bMissileCanBeAttack bool
+---@field PreWarningTime float
+---@field TimerHandle FTimerHandle
+---@field OwnerMissileTrigger BP_UGCMobileTrackingMissile_C
+---@field MyExplosionDamage float
+---@field MyExplosionCategoryRadius float
+---@field MyColorList ULuaArrayHelper
+---@field WarningColor FLinearColor
+---@field bMarkDestroyed bool

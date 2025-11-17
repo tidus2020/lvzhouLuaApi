@@ -1,0 +1,12 @@
+---@class FLTMultiLevelAmmoConfig_TabRes
+---@field MultiLevelAmmoID int32
+---@field ParentAmmoID int32
+---@field BaseDamageApplyRate_f float
+---@field BaseDamageApply_f float
+---@field MomentumApplyRate_f float
+---@field MomentumApply_f float
+---@field DefaultPriority int32
+---@field HitBuffList FString
+---@field SimpleAmmoSize FString
+---@field AmmoTypeImage FString
+---@field AmmoTypeName FString

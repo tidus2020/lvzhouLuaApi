@@ -1,0 +1,10 @@
+---@class FVehicleAvatarMaterialData
+---@field NamePair FVehicleAvatarMaterialName
+---@field VehicleStatusValueMap ULuaMapHelper
+---@field UseLerp bool
+---@field AverageLerpSpeed float
+---@field CurveRef UCurveFloat
+---@field RealValueCurveRef UCurveFloat
+---@field CurValue float
+---@field CurLoopSpeed float
+---@field CurState EAvatarVehicleStatus

@@ -1,0 +1,3 @@
+---@class FWS_Link
+---@field BlendTime float
+---@field BlendCurve UCurveFloat

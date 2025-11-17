@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowCongratulationsGetItemUIDelegate
+---@field Add:fun(Callback:fun(ItemInfoList:ULuaArrayHelper,AdditionInfo:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemInfoList:ULuaArrayHelper,AdditionInfo:FString),DelegateWrapper:UObject)

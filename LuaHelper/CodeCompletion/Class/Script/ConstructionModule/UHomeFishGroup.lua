@@ -1,0 +1,12 @@
+---@class UHomeFishGroup:UObject
+---@field ClearAllFish:fun()
+---@field Update:fun(DeltaTime:float)
+---@field EnableSimulation:fun(pFish:AHomeFishBase,bEnable:bool)
+---@field FishCount:fun():int32
+---@field HiddenFish:fun(pFish:AHomeFishBase,bHidden:bool,Reason:EFishHiddenReason)
+---@field PopFish:fun():AHomeFishBase
+---@field RemoveFish:fun(pFish:AHomeFishBase)
+---@field AddFish:fun(pNewFish:AHomeFishBase):bool
+---@field FlockingCount int32
+---@field FishArray ULuaArrayHelper
+---@field CurrentGroupType EHomeFishGroupType

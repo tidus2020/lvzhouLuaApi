@@ -1,0 +1,22 @@
+---@class UTextureFactory:UFactory
+---@field NoCompression uint8
+---@field NoAlpha uint8
+---@field bDeferCompression uint8
+---@field CompressionSettings TextureCompressionSettings
+---@field bCreateMaterial uint8
+---@field bRGBToBaseColor uint8
+---@field bRGBToEmissive uint8
+---@field bAlphaToRoughness uint8
+---@field bAlphaToEmissive uint8
+---@field bAlphaToOpacity uint8
+---@field bAlphaToOpacityMask uint8
+---@field bTwoSided uint8
+---@field Blending EBlendMode
+---@field ShadingModel EMaterialShadingModel
+---@field MipGenSettings TextureMipGenSettings
+---@field LODGroup TextureGroup
+---@field bDitherMipMapAlpha uint8
+---@field AlphaCoverageThresholds FVector4
+---@field bPreserveBorder uint8
+---@field bFlipNormalMapGreenChannel uint8
+---@field bUsingExistingSettings uint8

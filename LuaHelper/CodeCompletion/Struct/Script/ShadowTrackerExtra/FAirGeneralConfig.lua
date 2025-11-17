@@ -1,0 +1,8 @@
+---@class FAirGeneralConfig
+---@field bCheckRelativeAltitude bool
+---@field bForceCheckRelativeAltitude bool
+---@field MaxRelAltitudeDistInM float
+---@field MaxTraceDistInM float
+---@field bCheckRelativeWaterAltitude bool
+---@field MinSpeedForAirTick float
+---@field SpeedToAnimInputMap FMappedData

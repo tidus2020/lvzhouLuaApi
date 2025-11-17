@@ -1,0 +1,3 @@
+---@class AEliteProjectile_Balloon:AEliteProjectile_SkeletalMesh
+---@field bNeedAttachmentReplication bool
+---@field bNeedSuperOnRep_AttachmentReplication bool

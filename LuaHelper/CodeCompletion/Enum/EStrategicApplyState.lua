@@ -1,0 +1,4 @@
+---@class EStrategicApplyState
+---@field Fight int32
+---@field Lobby int32
+---@field All int32

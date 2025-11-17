@@ -1,0 +1,5 @@
+---@class ETextKeyOperation
+---@field Equal int32
+---@field NotEqual int32
+---@field Contain int32
+---@field NotContain int32

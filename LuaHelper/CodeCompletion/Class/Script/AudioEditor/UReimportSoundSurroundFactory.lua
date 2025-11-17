@@ -1,0 +1,2 @@
+---@class UReimportSoundSurroundFactory:USoundSurroundFactory
+---@field ReimportPaths ULuaArrayHelper

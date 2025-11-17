@@ -1,0 +1,4 @@
+---@class UAiGmParamMenuConent:UUserWidget
+---@field OnItemSelected:fun(Content:FString)
+---@field MenuContainer UVerticalBox
+---@field MenuItemClass UClass

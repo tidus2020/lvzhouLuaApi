@@ -1,0 +1,6 @@
+---@class EMeleeAttackComboJumpType
+---@field Default int32
+---@field ClickButton int32
+---@field LongPressButton int32
+---@field Timeout int32
+---@field Custom int32

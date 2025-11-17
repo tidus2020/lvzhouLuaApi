@@ -1,0 +1,39 @@
+---@class ULightningComponent:UMeshComponent
+---@field RefreshLightningMesh:fun()
+---@field SetAtlasNum:fun(InVal:int32)
+---@field GetAtlasNum:fun():float
+---@field SetShrinkWidth:fun(InBool:bool)
+---@field IsShrinkWidth:fun():bool
+---@field SetBrightnessDecay:fun(InDecay:float)
+---@field GetBrightnessDecay:fun():float
+---@field SetWidthDecay:fun(InDecay:float)
+---@field GetWidthDecay:fun():float
+---@field SetLightningWidth:fun(InWidth:float)
+---@field GetLightningWidth:fun():float
+---@field SetPatternMask:fun(InPatternMask:int32)
+---@field GetPatternMask:fun():int32
+---@field SetMaxFractalTime:fun(InMaxFractalTime:int32)
+---@field GetMaxFractalTime:fun():int32
+---@field MaxFractalTime int32
+---@field PatternMask int32
+---@field LightningWidth float
+---@field WidthDecay float
+---@field BrightnessDecay float
+---@field bShrinkWidth bool
+---@field AtlasNum int32
+---@field SeedStart FVector
+---@field SeedEnd FVector
+---@field ZigZagFraction FVector2D
+---@field ZigZagDeviationRight FVector2D
+---@field ZigZagDeviationUp FVector2D
+---@field ZigZagDeviationDecay float
+---@field ForkFraction FVector2D
+---@field ForkZigZagDeviationRight FVector2D
+---@field ForkZigZagDeviationUp FVector2D
+---@field ForkZigZagDeviationDecay float
+---@field ForkDeviationRight FVector2D
+---@field ForkDeviationUp FVector2D
+---@field ForkDeviationForward FVector2D
+---@field ForkDeviationDecay float
+---@field ForkLength FVector2D
+---@field ForkLengthDecay float

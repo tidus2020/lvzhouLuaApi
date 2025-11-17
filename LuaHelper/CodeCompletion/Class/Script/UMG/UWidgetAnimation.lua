@@ -1,0 +1,13 @@
+---@class UWidgetAnimation:UMovieSceneSequence
+---@field UnbindAllFromAnimationFinished:fun(Widget:UUserWidget)
+---@field UnbindFromAnimationFinished:fun(Widget:UUserWidget,Delegate:ULuaDelegateDelegate)
+---@field BindToAnimationFinished:fun(Widget:UUserWidget,Delegate:ULuaDelegateDelegate)
+---@field UnbindAllFromAnimationStarted:fun(Widget:UUserWidget)
+---@field UnbindFromAnimationStarted:fun(Widget:UUserWidget,Delegate:ULuaDelegateDelegate)
+---@field BindToAnimationStarted:fun(Widget:UUserWidget,Delegate:ULuaDelegateDelegate)
+---@field GetEndTime:fun():float
+---@field GetStartTime:fun():float
+---@field OnAnimationStarted ULuaMulticastDelegateOnAnimationStarted
+---@field OnAnimationFinished ULuaMulticastDelegateOnAnimationFinished
+---@field MovieScene UMovieScene
+---@field AnimationBindings ULuaArrayHelper

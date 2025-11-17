@@ -1,0 +1,3 @@
+---@class ERegionlMapActorPlusUIMountType
+---@field GlobalOverlay int32
+---@field PortionOverlay int32

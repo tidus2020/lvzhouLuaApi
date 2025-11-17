@@ -1,0 +1,10 @@
+---@class APartyBeaconClient:AOnlineBeaconClient
+---@field ClientSendReservationFull:fun()
+---@field ClientSendReservationUpdates:fun(NumRemainingReservations:int32)
+---@field ClientCancelReservationResponse:fun(ReservationResponse:EPartyReservationResult)
+---@field ClientReservationResponse:fun(ReservationResponse:EPartyReservationResult)
+---@field DestSessionId FString
+---@field PendingReservation FPartyReservation
+---@field RequestType EClientRequestType
+---@field bPendingReservationSent bool
+---@field bCancelReservation bool

@@ -1,0 +1,3 @@
+---@class UUGCLandscapeMaterialCaches:UObject
+---@field ParentMaterial UMaterialInterface
+---@field CachedMaterials ULuaMapHelper

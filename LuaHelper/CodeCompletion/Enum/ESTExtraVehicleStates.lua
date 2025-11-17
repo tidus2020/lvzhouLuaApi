@@ -1,0 +1,6 @@
+---@class ESTExtraVehicleStates
+---@field EVS_NONE int32
+---@field EVS_SPEED int32
+---@field EVS_ELECTRONIC_FAILURE int32
+---@field EVS_INVINCIBLE int32
+---@field EVS_MAX int32

@@ -1,0 +1,2 @@
+---@class UDynamicAtlasTexture2D:UTexture2D
+---@field ChildTexures_EditorOnly ULuaArrayHelper

@@ -1,0 +1,20 @@
+---@class AHomeBasePlayerState:ASTExtraPlayerState
+---@field ReceivedNewGameModeActor:fun(NewGameModeActor:AHomeGameModeActor)
+---@field UpdateParentGameModeActor:fun()
+---@field OnHomeInstanceChanged:fun(NewHomeIndex:FHomeIndexParams)
+---@field GetParentGameModeActor:fun():AHomeGameModeActor
+---@field SetParentGameModeActor:fun(GameModeActor:AHomeGameModeActor)
+---@field GetHomeIndex:fun():FHomeIndexParams
+---@field OnRep_HomeType:fun()
+---@field GetHomeType:fun():EHomeInstanceType
+---@field SetHomeVaultOpening:fun()
+---@field SetHomeType:fun(InHomeType:EHomeInstanceType)
+---@field NotifyHomeTeamChanged:fun(NewTeamID:uint64)
+---@field HomeTeamChangedDelegate ULuaMulticastDelegateHomeTeamChangedDelegate
+---@field OnHomelandHomeTypeChange ULuaMulticastDelegateOnHomelandHomeTypeChange
+---@field HomeType EHomeInstanceType
+---@field OnHomeInstanceChangedDelegate ULuaMulticastDelegateOnHomeInstanceChangedDelegate
+---@field ParentGameModeActor AHomeGameModeActor
+---@field LobbyLevelMark FString
+---@field ScreenAppearanceActorClass UClass
+---@field ConstructionComp UConstructionComponent

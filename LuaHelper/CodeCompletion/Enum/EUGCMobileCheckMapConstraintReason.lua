@@ -1,0 +1,3 @@
+---@class EUGCMobileCheckMapConstraintReason
+---@field Preview int32
+---@field Publish int32

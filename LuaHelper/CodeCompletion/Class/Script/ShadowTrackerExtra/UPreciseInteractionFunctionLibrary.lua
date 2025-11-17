@@ -1,0 +1,7 @@
+---@class UPreciseInteractionFunctionLibrary:UBlueprintFunctionLibrary
+---@field UpdateScopeInteractMultiTarget fun(PlayerController:APlayerController,Interactor:UObject,TargetObjects:ULuaArrayHelper,AreaIndicators:ULuaArrayHelper,DataOrigin:EInteractionDataOrigin)
+---@field LeaveScopeInteract fun(PlayerController:APlayerController,Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field EnterScopeInteract fun(PlayerController:APlayerController,Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field LeavePreciseInteract fun(PlayerController:APlayerController,Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field EnterPreciseInteract fun(PlayerController:APlayerController,Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field MergeInteractBehaviorWrapper fun(SelfWrapper:FInteractBehaviorWrapper,MergedWrapper:FInteractBehaviorWrapper)

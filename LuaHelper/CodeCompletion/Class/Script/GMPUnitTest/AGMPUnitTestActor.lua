@@ -1,0 +1,5 @@
+---@class AGMPUnitTestActor:AActor
+---@field Func22:fun(A:FGMPUnitTestStruct1):FGMPUnitTestStruct2
+---@field Func21:fun(A:FGMPUnitTestStruct1):FGMPUnitTestStruct2
+---@field Func20:fun(A:FGMPUnitTestStruct1):FGMPUnitTestStruct2,FGMPUnitTestStruct1
+---@field Func19:fun(A:FGMPUnitTestStruct1):FGMPUnitTestStruct2

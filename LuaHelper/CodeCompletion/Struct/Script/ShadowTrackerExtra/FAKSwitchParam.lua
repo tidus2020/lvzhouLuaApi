@@ -1,0 +1,3 @@
+---@class FAKSwitchParam
+---@field SwitchGroup FString
+---@field SwitchState FString

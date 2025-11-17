@@ -1,0 +1,4 @@
+---@class FPassWallCheck
+---@field bOpen bool
+---@field TraceChannel ECollisionChannel
+---@field SphereRadius float

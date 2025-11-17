@@ -1,0 +1,3 @@
+---@class ESurfaceAlignMode
+---@field WorldAlign int32
+---@field NormalAlign int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAnimMontageJumpSectionDelegate
+---@field Add:fun(Callback:fun(StartSection:FName,MontageToPlay:UAnimMontage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StartSection:FName,MontageToPlay:UAnimMontage),DelegateWrapper:UObject)

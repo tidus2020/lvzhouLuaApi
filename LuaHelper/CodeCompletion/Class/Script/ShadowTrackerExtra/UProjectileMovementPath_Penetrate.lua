@@ -1,0 +1,3 @@
+---@class UProjectileMovementPath_Penetrate:UProjectileMovementPath_Normal
+---@field MaxPenetrateCount int32
+---@field CurrentPenetrateCount int32

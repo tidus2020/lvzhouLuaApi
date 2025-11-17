@@ -1,0 +1,4 @@
+---@class UUAEBPCheckCommandlet:UCommandlet
+---@field CheckPaths ULuaArrayHelper
+---@field CheckPackageNames ULuaArrayHelper
+---@field CheckBlackPaths ULuaArrayHelper

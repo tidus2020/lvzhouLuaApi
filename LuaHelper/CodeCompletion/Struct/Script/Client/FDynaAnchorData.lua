@@ -1,0 +1,4 @@
+---@class FDynaAnchorData
+---@field Offsets FMargin
+---@field Anchors FAnchors
+---@field Alignment FVector2D

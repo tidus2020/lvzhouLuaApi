@@ -1,0 +1,4 @@
+---@class UAnimNotify_SpawnActorOnServer:UAnimNotify
+---@field ActorTemplate UClass
+---@field SocketName FName
+---@field TransformOffset FTransform

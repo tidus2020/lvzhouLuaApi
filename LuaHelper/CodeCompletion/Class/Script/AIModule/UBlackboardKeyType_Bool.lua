@@ -1,0 +1,1 @@
+---@class UBlackboardKeyType_Bool:UBlackboardKeyType

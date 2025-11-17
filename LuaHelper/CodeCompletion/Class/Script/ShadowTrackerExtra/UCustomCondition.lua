@@ -1,0 +1,5 @@
+---@class UCustomCondition:UObject
+---@field SafeGetPawn fun(Owner:UObject):ASTExtraCharacter
+---@field SetCndOwner:fun(Owner:UObject)
+---@field IsOK:fun():bool
+---@field CndOwner UObject

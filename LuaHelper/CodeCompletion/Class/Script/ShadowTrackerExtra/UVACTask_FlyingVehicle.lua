@@ -1,0 +1,2 @@
+---@class UVACTask_FlyingVehicle:UVACTContinuous
+---@field bTestBool bool

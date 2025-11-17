@@ -1,0 +1,8 @@
+---@class UPartDamageComponent:UActorComponent
+---@field SwitchedToNewPose:fun(activePart:EBodyPartName)
+---@field ProcessDamagePart:fun(activePart:EBodyPartName,active:bool)
+---@field HiddenMaterial UMaterialInterface
+---@field damageSkeletalMesh USkeletalMesh
+---@field originSkeletalMesh USkeletalMesh
+---@field IsPartDamaging bool
+---@field PartDamagePairs ULuaArrayHelper

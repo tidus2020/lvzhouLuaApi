@@ -1,0 +1,4 @@
+---@class UBTTask_PxgFindPawnSpline:UBTTaskNode
+---@field bIsUseInputSpline bool
+---@field InputSplineKey FBlackboardKeySelector
+---@field OutputSplineKey FBlackboardKeySelector

@@ -1,0 +1,5 @@
+---@class EGISActionStatus
+---@field EGISAS_NONE int32
+---@field EGISAS_START int32
+---@field EGISAS_INPROGRESS int32
+---@field EGISAS_FINISH int32

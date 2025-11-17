@@ -1,0 +1,2 @@
+---@class UNavigationFilterConfigComponent:UNavigationFilterConfigComponentBase
+---@field NavigationFilterConfigItems ULuaArrayHelper

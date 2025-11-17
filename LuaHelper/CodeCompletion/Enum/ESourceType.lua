@@ -1,0 +1,20 @@
+---@class ESourceType
+---@field SRC_PreviousRegexMatch int32
+---@field SRC_GpuFamily int32
+---@field SRC_GlVersion int32
+---@field SRC_AndroidVersion int32
+---@field SRC_DeviceMake int32
+---@field SRC_DeviceModel int32
+---@field SRC_VulkanVersion int32
+---@field SRC_UsingHoudini int32
+---@field SRC_VulkanAvailable int32
+---@field SRC_MemorySizeInGB int32
+---@field SRC_CPUCoreNum int32
+---@field SRC_CPUMaxFreq int32
+---@field SRC_GLExtensions int32
+---@field SRC_BrandROMVersion int32
+---@field SRC_VulkanVendorID int32
+---@field SRC_VulkanDriverVersion int32
+---@field SRC_VulkanApiVersion int32
+---@field SRC_MainBroadInfo int32
+---@field SRC_MAX int32

@@ -1,0 +1,10 @@
+---@class FCanvasUVTri
+---@field V0_Pos FVector2D
+---@field V0_UV FVector2D
+---@field V0_Color FLinearColor
+---@field V1_Pos FVector2D
+---@field V1_UV FVector2D
+---@field V1_Color FLinearColor
+---@field V2_Pos FVector2D
+---@field V2_UV FVector2D
+---@field V2_Color FLinearColor

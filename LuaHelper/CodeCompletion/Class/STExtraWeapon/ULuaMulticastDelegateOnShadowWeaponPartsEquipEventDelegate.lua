@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShadowWeaponPartsEquipEventDelegate
+---@field Add:fun(Callback:fun(WeaponSlotID:int32,IsEquipped:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponSlotID:int32,IsEquipped:bool),DelegateWrapper:UObject)

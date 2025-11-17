@@ -1,0 +1,2 @@
+---@class USubAnimInstance_Parachute_IK:USubAnimInstanceBase
+---@field IKParam FSTExtraAnimFM_Parachute_IK

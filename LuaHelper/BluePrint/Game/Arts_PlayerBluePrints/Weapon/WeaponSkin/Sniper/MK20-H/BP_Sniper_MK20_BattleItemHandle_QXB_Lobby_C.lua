@@ -1,0 +1,1 @@
+---@class BP_Sniper_MK20_BattleItemHandle_QXB_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_SceneInfo:UEventDataCollectionKeys
+---@field GetIsInHouse fun(ReturnValue:FString)

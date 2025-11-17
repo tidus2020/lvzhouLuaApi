@@ -1,0 +1,5 @@
+---@class UAiServiceWidget:UUserWidget
+---@field SyncAllCharacter:fun()
+---@field InfoPanel UCanvasPanel
+---@field PawnInfoClass UClass
+---@field InfoWidgets ULuaMapHelper

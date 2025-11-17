@@ -1,0 +1,78 @@
+---@class ULobbyModelVehicleShowEntity:ULobbyModelShowEntity
+---@field SetVehicleTranslucentDepthWrite:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetAnimAudio:fun(animAsset:UAnimationAsset,EnterAnimAudio:UAkAudioEvent)
+---@field SetBehaveParticle:fun(animAsset:UAnimationAsset,EnterParticleList:ULuaArrayHelper)
+---@field SetAnimParticle:fun(animAsset:UAnimationAsset,EnterParticleList:ULuaArrayHelper)
+---@field SetAnimTwinsConfig:fun(battleItemHandleBase:UBattleItemHandleBase,animAsset:UAnimationAsset)
+---@field SetTwinsPartical:fun(TwinsConfig:FVehicleTwinsCfg)
+---@field SetTwinsMaterial:fun(TwinsConfig:FVehicleTwinsCfg)
+---@field ShowTwinsAppearance:fun(battleItemHandleBase:UBattleItemHandleBase,id:int32)
+---@field GetRealId:fun(battleItemHandleBase:UBattleItemHandleBase,id:int32):int32
+---@field StopVehicleLaunchControl:fun()
+---@field PlayVehicleLaunchControl:fun(battleHandle:UBattleItemHandleBase,ParticleId:int32):bool
+---@field StopVehicleDrifting:fun()
+---@field PlayVehicleDrifting:fun(battleHandle:UBattleItemHandleBase,ParticleId:int32):bool
+---@field StopVehicleFlameMontage:fun()
+---@field PlayVehicleFlameMontage:fun(battleHandle:UBattleItemHandleBase,ParticleId:int32):bool
+---@field StopVehicleMontage:fun(slotname:FName)
+---@field PlayMontageWithParticleAndAudio:fun(AnimInst:UAnimInstance,Config:FMontageWithParticleAudio,ParticleId:int32):float
+---@field StopParticleAndAudio:fun()
+---@field PlayFaceParticleAndAudio:fun(battleHandle:UBattleItemHandleBase,ParticleId:int32,IsAudioPlay:bool):int32
+---@field ParticleDurationEnd:fun()
+---@field StopVehicleAudio:fun()
+---@field PlayVehicleAudio:fun(audioptr:UAkAudioEvent)
+---@field StopPendantShow:fun()
+---@field PendantShow:fun(battleHandle:UBattleItemHandleBase,PendantId:int32):bool
+---@field StopGroupParticleShow:fun()
+---@field GroupParticleShow:fun(battleHandle:UBattleItemHandleBase,ParticleName:FString):bool
+---@field DoStopBehave:fun(behaveType:EItemBehaviorType)
+---@field DoPlayBehave:fun(behaveType:EItemBehaviorType,battleHandle:UBattleItemHandleBase,additionParams:ULuaMapHelper):bool
+---@field DoStopAllBehave:fun()
+---@field IsEntityStillBehave:fun(behaveType:EItemBehaviorType):bool
+---@field GetVehicleBehaveType:fun():EItemBehaviorType
+---@field SetVehicleBehaveType:fun(behaveType:EItemBehaviorType)
+---@field ActivateParticleWhenTireStatic:fun()
+---@field DeactivateParticleWhenTireMove:fun()
+---@field SetItemAnimPos:fun(ratio:float)
+---@field SetVehicleStatic:fun()
+---@field SetVehicleTireAnimEnd:fun()
+---@field SetVehicleTireState:fun(state:EVehicleTireState,seq:UAnimSequence)
+---@field GetVehicleTireState:fun():EVehicleTireState
+---@field SetVehiclePengState:fun(state:EVehiclePengState,seq:UAnimSequence)
+---@field GetVehiclePengState:fun():EVehiclePengState
+---@field SetVehiclePengAnimEnd:fun()
+---@field PlayVehiclePengAnim:fun(battleItemHandleBase:UBattleItemHandleBase,animPath:FString,isOpen:bool):float
+---@field GetLobbyAnimIns:fun(battleItemHandleBase:UBattleItemHandleBase):ULobbyVehicleTireAnimInstance
+---@field VehicleIntroEnd:fun()
+---@field SetModelBeginDegre:fun(degre:float)
+---@field SetVehicleAnimEnd:fun()
+---@field PlayVehicleAnim:fun(battleItemHandleBase:UBattleItemHandleBase,animPath:FString,streamerId:int32):float
+---@field SetStreamerPartical:fun(battleItemHandleBase:UBattleItemHandleBase,animAsset:UAnimationAsset,id:int32):UAnimationAsset
+---@field SetStreamerMaterial:fun(battleItemHandleBase:UBattleItemHandleBase,id:int32)
+---@field BurnTireCurve UCurveFloat
+---@field BurnTireParticleComponentList ULuaArrayHelper
+---@field AudioEventID int32
+---@field AudioStopEventID int32
+---@field AudioEventRef UAkAudioEvent
+---@field ModelBeginDegre float
+---@field UTurnBeginDegre float
+---@field CurSeqPath FSoftObjectPath
+---@field CurSeq ULevelSequence
+---@field CurSeqActor ALevelSequenceActor
+---@field CurSeqPlayer ULevelSequencePlayer
+---@field ExtraMeshcomponent ULuaArrayHelper
+---@field ExtraParticleComponentList ULuaMapHelper
+---@field DefaultPendantEntity ULobbyModelCommonItemShowEntity
+---@field bIsAnimBPVehicle bool
+---@field bIsLobbyAnimBP bool
+---@field LobbyAnimIns ULobbyVehicleTireAnimInstance
+---@field PengState EVehiclePengState
+---@field TireState EVehicleTireState
+---@field VehicleBehaviorType EItemBehaviorType
+---@field PendantEntity ULobbyModelCommonItemShowEntity
+---@field ShortlivedParticleComponentList ULuaArrayHelper
+---@field MemberTimerHandle FTimerHandle
+---@field CurMontage UAnimMontage
+---@field CurrentFaceParticleId int32
+---@field CurrentFaceParticleComponents ULuaMapHelper
+---@field TwinsId int32

@@ -1,0 +1,45 @@
+---@class UDuoActionPerformanceSubSystem:UWorldSubsystem
+---@field SendTLog:fun(InTLogID:int32,InInviterPlayerController:ASTExtraPlayerController,InInviteePlayerController:ASTExtraPlayerController,InEmoteID:int32)
+---@field CheckActivateDuoActionPerformanceCD:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CheckSuccessfulPerformanceCD:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CanPlayByGender:fun(InInviterPlayerController:ASTExtraPlayerController,InInviteePlayerController:ASTExtraPlayerController,InEmoteID:int32):bool
+---@field CheckCanDo:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32,bInviter:bool,bInvitee:bool,bIgnoreTrace:bool):bool
+---@field CheckStartTimeOfGame:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32):bool
+---@field CheckClothBlackListEmoteIDs:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32):bool
+---@field CheckGender:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32,bInviter:bool):bool
+---@field DetectSurroundingTerrain:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32):bool
+---@field DetectSurroundingCollisions:fun(InPlayerController:ASTExtraPlayerController,InEmoteID:int32):bool
+---@field GetPlayerCharacter:fun(InPlayerController:ASTExtraPlayerController):ASTExtraPlayerCharacter
+---@field CheckIsInBlackSkill:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CheckIsInBlackBuff:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CheckIsInBlackDynamicPawnState:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CheckIsInBlackPawnState:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field CheckIsInWhitePawnState:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field WhitePawnStateMask uint64
+---@field BlackPawnStateMask uint64
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field DisableSkills ULuaArrayHelper
+---@field DisableBuffs ULuaArrayHelper
+---@field ClothBlackListEmoteIDs ULuaMapHelper
+---@field GlobalListOfAvailableModeIDs ULuaArrayHelper
+---@field GameModeIDToMaxInviteTime ULuaMapHelper
+---@field InviterAndInviteeCanInteractScopeSize float
+---@field InviteSamePlayerCD float
+---@field AfterSuccessfulPerformanceCD float
+---@field ActivateDuoActionPerformanceCD float
+---@field InviteeAndInviteeFacingAngles float
+---@field ClickICONTLogID int32
+---@field InvitationTLogID int32
+---@field HoldTLogID int32
+---@field DuoActionPerformanceTLogID int32
+---@field UseRotationLimit bool
+---@field YawMin float
+---@field YawMax float
+---@field PitchMin float
+---@field PitchMax float
+---@field ObjectPosUIInfo FObjectPosUIInfo
+---@field bOpenDebugInfo bool
+---@field DebugDrawTime float
+---@field DebugDuoActionPerformanceBattleConfig FDuoActionPerformanceBattleConfig
+---@field DebugDuoActionPerformanceCommonConfig FDuoActionPerformanceCommonConfig
+---@field bUseCustomData bool

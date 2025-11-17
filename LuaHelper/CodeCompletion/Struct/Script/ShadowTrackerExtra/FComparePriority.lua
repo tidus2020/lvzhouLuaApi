@@ -1,0 +1,3 @@
+---@class FComparePriority
+---@field SlotID EAvatarSlotType
+---@field Priority int32

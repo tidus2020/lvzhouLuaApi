@@ -1,0 +1,2 @@
+---@class UHapticFeedbackEffect_SoundWave:UHapticFeedbackEffect_Base
+---@field SoundWave USoundWave

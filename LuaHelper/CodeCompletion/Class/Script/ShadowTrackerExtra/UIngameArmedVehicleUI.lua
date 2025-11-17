@@ -1,0 +1,21 @@
+---@class UIngameArmedVehicleUI:UUAEUserWidget
+---@field UpdateCompassAngleAndMatScalePercent:fun(InDeltaTime:float)
+---@field Weapon AVehicleShootWeapon
+---@field bUsed bool
+---@field bShowControlButton bool
+---@field bShowCompass bool
+---@field AngleMatInstance UMaterialInstanceDynamic
+---@field AngleMatParamIndex int32
+---@field AngleMatParameterName FName
+---@field AngleText UTextBlock
+---@field bGotAngleMatParamIndex bool
+---@field ScalePercent float
+---@field Angle float
+---@field CompassMinAngle float
+---@field CompassMaxAngle float
+---@field CompassMatMinPercent float
+---@field CompassMatMaxPercent float
+---@field bEnableShowInterferenceLineByScreenAppearance bool
+---@field bShowInterference bool
+---@field InterferenceLineAppearanceName FString
+---@field CompassStrFormat FString

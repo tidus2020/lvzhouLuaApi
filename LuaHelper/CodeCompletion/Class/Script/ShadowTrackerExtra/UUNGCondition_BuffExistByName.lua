@@ -1,0 +1,2 @@
+---@class UUNGCondition_BuffExistByName:USTNewbieGuideConditionBase
+---@field BuffName FName

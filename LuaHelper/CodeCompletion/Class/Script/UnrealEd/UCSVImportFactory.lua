@@ -1,0 +1,2 @@
+---@class UCSVImportFactory:UFactory
+---@field AutomatedImportSettings FCSVImportSettings

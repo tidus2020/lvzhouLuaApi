@@ -1,0 +1,4 @@
+---@class UUAESkillAction_CameraShake:UUAESkillAction
+---@field CameraShakeTemplate UClass
+---@field ShakeScale float
+---@field MaxDistance float

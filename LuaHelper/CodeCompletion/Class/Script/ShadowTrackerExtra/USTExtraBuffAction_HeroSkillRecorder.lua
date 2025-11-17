@@ -1,0 +1,5 @@
+---@class USTExtraBuffAction_HeroSkillRecorder:USTExtraBuffAction
+---@field HeroID int32
+---@field SkillID int32
+---@field RecordName FString
+---@field RecordValueGetter USTExtraBuffAction_HeroSkillRecorder_RecordValueGetter

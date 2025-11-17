@@ -1,0 +1,5 @@
+---@class EAIStatParachuteState
+---@field NONE int32
+---@field IN_PLANE int32
+---@field FREE_FALL int32
+---@field PARACHUTE_OPEN int32

@@ -1,0 +1,2 @@
+---@class ABattleRoyalCorpsWarPlayerState:ASTExtraPlayerState
+---@field CorpsID int32

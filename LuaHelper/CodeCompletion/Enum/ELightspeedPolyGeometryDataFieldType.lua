@@ -1,0 +1,14 @@
+---@class ELightspeedPolyGeometryDataFieldType
+---@field Coords int32
+---@field TexCoords int32
+---@field Normals int32
+---@field Tangents int32
+---@field Bitangents int32
+---@field Colors int32
+---@field TriangleIds int32
+---@field MaterialIds int32
+---@field VertexIds int32
+---@field UserVertexField int32
+---@field UserCornerField int32
+---@field UserTriangleField int32
+---@field CustomField int32

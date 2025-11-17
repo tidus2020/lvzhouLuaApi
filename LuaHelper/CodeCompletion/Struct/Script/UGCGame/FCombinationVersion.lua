@@ -1,0 +1,2 @@
+---@class FCombinationVersion
+---@field Version int32

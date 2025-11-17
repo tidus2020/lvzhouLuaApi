@@ -1,0 +1,15 @@
+---@class UWidgetSkin:UObject
+---@field BasicUserWidget UClass
+---@field bNeedRevertSkin bool
+---@field ParentMatchingKey int32
+---@field LuaModulePath FString
+---@field bAutoLoadSubDefaultSkin bool
+---@field bAutoReplayAnim bool
+---@field ModifiedProperties FWSPropContext
+---@field SkinMountInfos ULuaArrayHelper
+---@field ModifiedPropertiesEditorOnly FWSPropContext
+---@field DynamicElemsEditorOnly FWSDynamicPropContext
+---@field DynamicElementInstanceID_EditorOnly int32
+---@field TransientDynamicElemsEditorOnly FWSDynamicPropContext
+---@field TransientDynamicDynamicElementInstanceID_EditorOnly int32
+---@field OriginalPropertiesMap ULuaMapHelper

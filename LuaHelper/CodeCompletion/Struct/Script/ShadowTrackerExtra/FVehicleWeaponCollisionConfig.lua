@@ -1,0 +1,4 @@
+---@class FVehicleWeaponCollisionConfig
+---@field VehicleWeapon_SeatIndex int32
+---@field VehicleWeapon_WeaponListID int32
+---@field ShapeConfigs ULuaArrayHelper

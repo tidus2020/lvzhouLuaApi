@@ -1,0 +1,3 @@
+---@class FWeaponVisualBulletItemConfig
+---@field bEnabled bool
+---@field VisualBulletTrackFX UParticleSystem

@@ -1,0 +1,4 @@
+---@class FRayInfo
+---@field Start FVector
+---@field End FVector
+---@field bIsOccluded bool

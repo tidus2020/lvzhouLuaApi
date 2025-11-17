@@ -1,0 +1,7 @@
+---@class FSkinMountInfo
+---@field MountPanelName FString
+---@field MountWidget UClass
+---@field MountAnchorData FAnchorData
+---@field ZOrder int32
+---@field SizeToContent bool
+---@field MountWidgetPtr UWidget

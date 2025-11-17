@@ -1,0 +1,4 @@
+---@class UUGCMobileRSHBatcher:URSHManager
+---@field UGCMobileMaterialManager UUGCMobileMaterialManager
+---@field ISMBatcher AUGCMobileISMBatcher
+---@field MaterialFliter UMaterialFilter

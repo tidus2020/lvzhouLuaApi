@@ -1,0 +1,8 @@
+---@class FRepMovementNew
+---@field Location FVector_NetQuantize100
+---@field BlockIDX int16
+---@field BlockIDY int16
+---@field BlockIDZ int16
+---@field SubLocation FVectorInt16
+---@field SubMovementData FCharacterRepSubMovement
+---@field bEnableVerify bool

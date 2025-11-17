@@ -1,0 +1,13 @@
+---@class EExcellentOperationResultType
+---@field ENull int32
+---@field ETeamGetFirstBlood int32
+---@field ETripleKill int32
+---@field EQuadraKill int32
+---@field EPentaKill int32
+---@field ETotalKill int32
+---@field EAceTeam int32
+---@field ESnipeHead int32
+---@field EAntitankGrenadeBoom int32
+---@field ERevenge int32
+---@field ETakeSpecialItem int32
+---@field ETypeMax int32

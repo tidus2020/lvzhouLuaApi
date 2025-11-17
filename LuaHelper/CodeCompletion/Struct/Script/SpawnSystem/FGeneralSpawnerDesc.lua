@@ -1,0 +1,8 @@
+---@class FGeneralSpawnerDesc
+---@field SpawnerClass UClass
+---@field SpawnID int32
+---@field bUseTable bool
+---@field SpawnerName FString
+---@field SpawnerTransform FTransform
+---@field bSmartSpawn bool
+---@field SpawnOffset FVector

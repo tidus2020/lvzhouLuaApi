@@ -1,0 +1,5 @@
+---@class FSTExtraVehicleWheelHP
+---@field HPMax float
+---@field DontDamageWheels bool
+---@field DontDamageWheelTransferDamageToVehicle bool
+---@field BoneName FName

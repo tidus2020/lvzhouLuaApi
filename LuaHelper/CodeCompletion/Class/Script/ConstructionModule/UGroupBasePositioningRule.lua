@@ -1,0 +1,7 @@
+---@class UGroupBasePositioningRule:UConstructionModuleRuleBase
+---@field GetUnHitResultOffset:fun(InConstructData:FConstructData):FVector
+---@field GetResultOffset:fun(InConstructData:FConstructData):FVector
+---@field ApplyLocationAndRotation:fun(InOutConstructDatas:ULuaArrayHelper,IsWallBase:bool,IsHitValid:bool,AnchorLoc:FVector,AnchorRot:FRotator):ULuaArrayHelper
+---@field IsHitActorAvailable:fun(HitActor:AActor):bool
+---@field ApplyRule:fun(InOutConstructDatas:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ImpactNormalZeroDelta float

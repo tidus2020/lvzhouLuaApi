@@ -1,0 +1,16 @@
+---@class UObserverSmoothComponent:UActorComponent
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field SmoothNetUpdateLocationTime float
+---@field SmoothNetUpdateRotationTime float
+---@field SmoothNetLocationTolerate float
+---@field SmoothNetRotationTolerate float
+---@field SimulateSyncSmooth FSimulateSyncSmooth
+---@field bIsOpenExceededDSMaxDisLimit bool
+---@field ExceededDSMaxDisLimit float
+---@field ZToFloorInterpSpeed float
+---@field bIsOpenInterpToFloor bool
+---@field bIsOpenZToFloor bool
+---@field MoveAlongFloorCheckMaxZDis float
+---@field CanMoveAlongFloorOffsetZ float
+---@field bIsOpenNotFloorZToServerZ bool

@@ -1,0 +1,3 @@
+---@class FBulletImpactExplosionConfig
+---@field ExplosionFinder UExplosionFinder
+---@field ExplosionEffectTemplate UClass

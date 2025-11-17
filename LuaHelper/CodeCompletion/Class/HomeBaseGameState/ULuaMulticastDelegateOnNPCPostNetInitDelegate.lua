@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNPCPostNetInitDelegate
+---@field Add:fun(Callback:fun(NPCActor:AHomeNPCBaseActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NPCActor:AHomeNPCBaseActor),DelegateWrapper:UObject)

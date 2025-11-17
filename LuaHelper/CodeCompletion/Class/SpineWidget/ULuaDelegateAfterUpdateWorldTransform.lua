@@ -1,0 +1,3 @@
+---@class ULuaDelegateAfterUpdateWorldTransform
+---@field Add:fun(Callback:fun(skeleton:USpineWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(skeleton:USpineWidget),DelegateWrapper:UObject)

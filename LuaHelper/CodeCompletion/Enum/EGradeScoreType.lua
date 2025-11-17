@@ -1,0 +1,6 @@
+---@class EGradeScoreType
+---@field GST_GPU int32
+---@field GST_Memory int32
+---@field GST_CPUCore int32
+---@field GST_CPUFreq int32
+---@field GST_MAX int32

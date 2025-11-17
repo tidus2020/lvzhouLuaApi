@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSequenceMontagePlayDelegate
+---@field Add:fun(Callback:fun(MontageToPlay:UAnimMontage,IsPlay:bool,PlayRate:float,StartSection:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MontageToPlay:UAnimMontage,IsPlay:bool,PlayRate:float,StartSection:FName),DelegateWrapper:UObject)

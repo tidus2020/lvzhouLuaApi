@@ -1,0 +1,2 @@
+---@class FLODRecipeSetting
+---@field Pipeline ULightspeedPolyPipeline

@@ -1,0 +1,10 @@
+---@class USkillFlowGraphNode_Root:USkillFlowGraphNode_State
+---@field SkillAsset UClass
+---@field SkillCategory FString
+---@field bEnableDebug bool
+---@field RoleToDebug ENetRole
+---@field StateCircle FVector
+---@field BaseTaskAsset USkillFlow
+---@field SkillID int32
+---@field LastSkillAsset AUTSkill
+---@field LastBaseTaskAsset USkillFlow

@@ -1,0 +1,6 @@
+---@class UUIManagerComponent:UActorComponent
+---@field OnReceivePlayerStateInitialized:fun(InPlayerState:ASTExtraPlayerState)
+---@field OnReceivePlayerPawnInitialized:fun(InPlayerPawn:ASTExtraPlayerCharacter)
+---@field OnReceivePlayerControllerInitialized:fun(InPlayerController:ASTExtraPlayerController)
+---@field OnReceiveGameStateCreated:fun(InGameState:ASTExtraGameStateBase)
+---@field SubModuleConfigMap ULuaMapHelper

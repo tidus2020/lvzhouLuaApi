@@ -1,0 +1,12 @@
+---@class UBulletHitInfoUploadComponent:UWeaponLogicBaseComponent
+---@field FlushCacheHitInfioList:fun()
+---@field CheckAndCacheBulletHitData:fun(HitData:FBulletHitInfoUploadData,HitDetail:FLocalShootHitData):bool
+---@field PostAddUploadData:fun()
+---@field Flush:fun()
+---@field ToggleBulletUpShootSplit fun(InUseSplit:bool)
+---@field ToggleBulletUploadSplit fun(InUseSplit:bool)
+---@field AddHitData:fun(Data:FBulletHitInfoUploadData,ShootData:FLocalShootHitData)
+---@field UploadInterval float
+---@field bUnregisterTickOnInit bool
+---@field bCheckFlushOnShoot bool
+---@field OwnerShootWeapon ASTExtraShootWeapon

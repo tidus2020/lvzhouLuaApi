@@ -1,0 +1,11 @@
+---@class UArrowComponent:UPrimitiveComponent
+---@field SetArrowColor:fun(NewColor:FLinearColor)
+---@field ArrowColor FColor
+---@field ArrowSize float
+---@field bIsScreenSizeScaled bool
+---@field ScreenSize float
+---@field bTreatAsASprite uint8
+---@field SpriteCategoryName_DEPRECATED FName
+---@field SpriteInfo FSpriteCategoryInfo
+---@field bLightAttachment uint8
+---@field bUseInEditorScaling bool

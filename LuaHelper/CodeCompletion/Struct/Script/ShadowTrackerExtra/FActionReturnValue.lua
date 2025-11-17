@@ -1,0 +1,2 @@
+---@class FActionReturnValue
+---@field ReturnValues ULuaArrayHelper

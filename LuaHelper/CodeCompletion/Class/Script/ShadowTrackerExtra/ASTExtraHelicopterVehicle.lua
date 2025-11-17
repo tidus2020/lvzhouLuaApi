@@ -1,0 +1,68 @@
+---@class ASTExtraHelicopterVehicle:ASTExtraVehicleBase
+---@field ActivateWingsEffectWithTimer:fun()
+---@field ServerAuthorizeStateNativeEvent:fun():bool
+---@field SetCameraMode:fun(isFreeMode:bool)
+---@field SetUseFreeCameraMode:fun(NewValue:bool)
+---@field OnRep_UseFreeCameraMode:fun()
+---@field SendToAllChangeCameraMode:fun(isFreeMode:bool)
+---@field SendToServerChangeCameraMode:fun(isFreeMode:bool)
+---@field UpdateOneDustEffect:fun(isShow:bool,isNowSurfaceType:bool,nowDustEffectName:FName):bool
+---@field UpdateDustEffect:fun(isShow:bool)
+---@field UpdateWingsEffect:fun(isShow:bool)
+---@field UpdateEngineStateByFuel:fun(isStart:bool)
+---@field HelicopterEngineUpdate:fun(isStart:bool)
+---@field GetDisToLand:fun():float
+---@field GetRotationInputDir:fun():FVector
+---@field GetHelicopeterForwardSpeed:fun():float
+---@field HelicopterVehicleMovement USTExtraHelicopterVehicleMovementComponent
+---@field CameraComponent UCameraComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field ForWardTorqueCurveList ULuaArrayHelper
+---@field RightTorqueCurveList ULuaArrayHelper
+---@field IdleForwardTorqueCurveFloat UCurveFloat
+---@field IdleForwardCountTime float
+---@field IdleRightTorqueCurveFloat UCurveFloat
+---@field IdleRightCountTime float
+---@field bShowDamagedEffect bool
+---@field FireAfterExplodeEffectName FName
+---@field bDisableSkeletonMeshUpdateWhenUsingWingsEffect bool
+---@field TopWingsEffectName FName
+---@field BackWingsEffectName FName
+---@field DustEffectName FName
+---@field WaterDustEffectName FName
+---@field SandDustEffectName FName
+---@field GrassDustEffectName FName
+---@field SnowDustEffectName FName
+---@field WaterPlaneEffectName FName
+---@field TopWingsBoneName FName
+---@field BackWingsBoneName FName
+---@field OnLandHeight float
+---@field IdleSpeed float
+---@field WingAccelerateMaxTime float
+---@field showWaterPlaneffectHeight float
+---@field WaterPlaneffectHeigh float
+---@field LeftRightMinInput float
+---@field bCanShowLandDustEffectOnLand bool
+---@field LandDustEffectHeight float
+---@field HelicopterDestoryMeshAssetRef USkeletalMesh
+---@field bUseBrokenMeshInSkin bool
+---@field TopWinsfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Start_Local UAkAudioEvent
+---@field Sfx_Stop_Local UAkAudioEvent
+---@field Sfx_Start_Remote UAkAudioEvent
+---@field Sfx_Stop_Remote UAkAudioEvent
+---@field TopWinsEnginefxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Helicopter_Topsloop_local UAkAudioEvent
+---@field Sfx_Helicopter_Topsloop_Remote UAkAudioEvent
+---@field Sfx_Helicopter_TopsloopStop_local UAkAudioEvent
+---@field Sfx_Helicopter_TopsloopStop_Remote UAkAudioEvent
+---@field Sfx_Helicopter_burning UAkAudioEvent
+---@field Sfx_Helicopter_burningStop UAkAudioEvent
+---@field helicoterBurningfxLoop FSTExtraVehicleSfxLoop
+---@field bUseFreeCameraModeSwitch bool
+---@field bUseFreeCameraMode bool
+---@field bEnableUpdateHelicopterTorqueSimulation bool
+---@field bEnableForceExitOnNoFuel bool
+---@field bForceActorForwardDontFollowControllerView bool
+---@field DefaultExpiredFuelConsumeFactor float
+---@field ActivateWingsEffectWithTimerDelayTime float

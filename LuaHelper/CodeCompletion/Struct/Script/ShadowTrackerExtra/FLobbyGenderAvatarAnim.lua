@@ -1,0 +1,3 @@
+---@class FLobbyGenderAvatarAnim
+---@field GenderType ELobbyCharacterAnimType
+---@field PoseAnimAsset ULuaArrayHelper

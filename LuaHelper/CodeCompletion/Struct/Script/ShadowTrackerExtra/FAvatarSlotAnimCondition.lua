@@ -1,0 +1,4 @@
+---@class FAvatarSlotAnimCondition
+---@field TargetAvatarSlot EAvatarSlotType
+---@field bDisableBoneSolver bool
+---@field bForceStopOverridePoseType bool

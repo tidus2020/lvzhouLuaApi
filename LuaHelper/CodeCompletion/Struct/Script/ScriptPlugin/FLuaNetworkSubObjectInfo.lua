@@ -1,0 +1,2 @@
+---@class FLuaNetworkSubObjectInfo
+---@field SubObject UObject

@@ -1,0 +1,2 @@
+---@class FMovieSceneLegacyTrackInstanceTemplate
+---@field Track UMovieSceneTrack

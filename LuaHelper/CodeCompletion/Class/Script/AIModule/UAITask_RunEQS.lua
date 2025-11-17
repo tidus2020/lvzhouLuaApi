@@ -1,0 +1,2 @@
+---@class UAITask_RunEQS:UAITask
+---@field RunEQS fun(Controller:AAIController,QueryTemplate:UEnvQuery):UAITask_RunEQS

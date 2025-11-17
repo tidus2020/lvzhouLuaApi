@@ -1,0 +1,7 @@
+---@class UWidgetNavigation:UObject
+---@field Up FWidgetNavigationData
+---@field Down FWidgetNavigationData
+---@field Left FWidgetNavigationData
+---@field Right FWidgetNavigationData
+---@field Next FWidgetNavigationData
+---@field Previous FWidgetNavigationData

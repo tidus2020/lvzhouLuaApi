@@ -1,0 +1,2 @@
+---@class UTestItemAsset:UObject
+---@field TestItems ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FGradeProfileMatchItem
+---@field SourceType ESourceType
+---@field CompareType ECompareType
+---@field MatchString FString

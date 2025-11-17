@@ -1,0 +1,8 @@
+---@class EActivityUIShowMode
+---@field EShowMode_OnlyLocal int32
+---@field EShowMode_OnlyOB int32
+---@field EShowMode_OnlyReplay int32
+---@field EShowMode_LocalAndOB int32
+---@field EShowMode_LocalAndReplay int32
+---@field EShowMode_OBAndReplay int32
+---@field EShowMode_All int32

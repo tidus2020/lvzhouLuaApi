@@ -1,0 +1,3 @@
+---@class UVirtualItemFuncBase:UObject
+---@field IsUseOnServerImpl:fun():bool
+---@field HandleUseImpl:fun(ItemWrapper:TScriptInterface):bool,TScriptInterface

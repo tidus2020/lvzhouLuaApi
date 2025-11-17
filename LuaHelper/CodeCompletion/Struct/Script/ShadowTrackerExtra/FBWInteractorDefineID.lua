@@ -1,0 +1,3 @@
+---@class FBWInteractorDefineID
+---@field IdipID int32
+---@field Params FString

@@ -1,0 +1,5 @@
+---@class FExtendTaskInfo
+---@field TaskID int32
+---@field TypeID int32
+---@field Params ULuaArrayHelper
+---@field TargetProgress int32

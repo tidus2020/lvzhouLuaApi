@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAirpathGenerateComplete
+---@field Add:fun(Callback:fun(order:FAirDropOrder),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(order:FAirDropOrder),DelegateWrapper:UObject)

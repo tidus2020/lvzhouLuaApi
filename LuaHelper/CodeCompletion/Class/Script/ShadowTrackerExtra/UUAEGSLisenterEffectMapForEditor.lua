@@ -1,0 +1,3 @@
+---@class UUAEGSLisenterEffectMapForEditor:UUTSkillEventEffectMapForEditor
+---@field GSLisenter FSkillGSLisenterWarpper
+---@field bIsInit bool

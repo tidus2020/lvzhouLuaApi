@@ -1,0 +1,8 @@
+---@class FModulatorContinuousParams
+---@field ParameterName FName
+---@field Default float
+---@field MinInput float
+---@field MaxInput float
+---@field MinOutput float
+---@field MaxOutput float
+---@field ParamMode ModulationParamMode

@@ -1,0 +1,5 @@
+---@class MethodStruct
+---@field MethodId int32
+---@field MethodDescription FString
+---@field MethodCommands FString
+---@field MethodTips FString

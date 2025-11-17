@@ -1,0 +1,4 @@
+---@class UBlockyMenuWidget:UUAEUserWidget
+---@field UpdateMenus:fun(Menus:ULuaArrayHelper,selectFirst:bool):bool,ULuaArrayHelper
+---@field OnAddMenuItemWidget:fun(MenuItemWidget:UBlockyMenuItemWidget)
+---@field SelectMenu:fun(MenuItemWidget:UBlockyMenuItemWidget):bool

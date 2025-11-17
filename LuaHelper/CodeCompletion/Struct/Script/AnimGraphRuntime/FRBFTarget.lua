@@ -1,0 +1,4 @@
+---@class FRBFTarget
+---@field ScaleFactor float
+---@field bApplyCustomCurve bool
+---@field CustomCurve FRichCurve

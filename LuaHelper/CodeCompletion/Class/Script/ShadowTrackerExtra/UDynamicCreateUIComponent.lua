@@ -1,0 +1,12 @@
+---@class UDynamicCreateUIComponent:UActorComponent
+---@field SetOwnerPawn:fun(Pawn:ASTExtraBaseCharacter)
+---@field GetOwnerPawn:fun():ASTExtraBaseCharacter
+---@field HideUI:fun()
+---@field ShowUI:fun():bool
+---@field UIConfig FUIWidgetConfig
+---@field ResetUIMsg FString
+---@field CloseUIMsg FString
+---@field bRemoveUIAfterDisabled bool
+---@field UIWidget UUAEUserWidget
+---@field CachedParentCanvas UCanvasPanel
+---@field CurDCOwnerPawn ASTExtraBaseCharacter

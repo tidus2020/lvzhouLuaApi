@@ -1,0 +1,6 @@
+---@class FExplosionProjectileHitInfo
+---@field ImpactPoint FVector
+---@field ImpactNormal FVector
+---@field BulletHitTime float
+---@field BulletLaunchTime float
+---@field BulletMovedDistance float

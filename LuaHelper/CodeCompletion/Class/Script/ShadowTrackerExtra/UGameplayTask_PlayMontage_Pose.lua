@@ -1,0 +1,3 @@
+---@class UGameplayTask_PlayMontage_Pose:UGameplayTask_PlayMontage
+---@field GameplayTask_PlayMontage_Pose fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,PlayMontagePoseData:FGameplayTask_PlayMontage_Pose_Data):UGameplayTask_PlayMontage_Pose
+---@field PlayMontage_Pose_Data FGameplayTask_PlayMontage_Pose_Data

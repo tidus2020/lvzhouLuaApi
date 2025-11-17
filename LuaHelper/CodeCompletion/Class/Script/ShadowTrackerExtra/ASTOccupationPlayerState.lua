@@ -1,0 +1,22 @@
+---@class ASTOccupationPlayerState:ASTExtraPlayerState
+---@field HandleSyncScoreList:fun(ScoreInfoList:ULuaArrayHelper)
+---@field RPC_SyncScoreInfoList:fun(ScoreInfoList:ULuaArrayHelper)
+---@field ClientEnterCDProtect:fun()
+---@field DisuseOccupationManager:fun(DisuseComp:UOccupationManagerComponent)
+---@field UseOccupationManager:fun(UseComp:UOccupationManagerComponent)
+---@field SetOccupationIDAndLevel:fun(NewID:int32,NewLevel:int32)
+---@field OnEnterCDProtectDelegate__DelegateSignature:fun()
+---@field OnOccupationLevelChangeDelegate__DelegateSignature:fun(PreHeroLevel:int32,HeroLevel:int32)
+---@field OnOccupationIDChangeDelegate__DelegateSignature:fun(HeroID:int32)
+---@field OccupationID int32
+---@field OnOccupationIDChangeDelegate ULuaMulticastDelegateOnOccupationIDChangeDelegate
+---@field OccupationLevel int32
+---@field OnOccupationLevelChangeDelegate ULuaMulticastDelegateOnOccupationLevelChangeDelegate
+---@field OnEnterCDProtectDelegate ULuaMulticastDelegateOnEnterCDProtectDelegate
+---@field CardChangeProtectTime int32
+---@field CurrentHeroEquipFlow FHeroEquipFlowInfo
+---@field bCanReport bool
+---@field FinalHeroId int32
+---@field FinalHeroLevel int32
+---@field HeroEquipStartTime int64
+---@field HeroSkillDatas ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FAttrPercentComparer
+---@field GameAttributeB FGameAttributeContainer
+---@field CompareOperation ECompareOperation
+---@field CompareValue FFloatGetter
+---@field GameAttributeA FGameAttributeContainer

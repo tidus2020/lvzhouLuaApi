@@ -1,0 +1,4 @@
+---@class FLocalizationImportDialogueSettings
+---@field RawAudioPath FDirectoryPath
+---@field ImportedDialogueFolder FString
+---@field bImportNativeAsSource bool

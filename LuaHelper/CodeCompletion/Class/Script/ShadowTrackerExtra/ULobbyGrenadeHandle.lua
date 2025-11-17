@@ -1,0 +1,16 @@
+---@class ULobbyGrenadeHandle:UBattleItemHandleBase
+---@field GetGrenadeActorEffect:fun(GrenadeId:FString):UParticleSystem
+---@field GetGrenadeTailEffect:fun(GrenadeId:FString):UParticleSystem
+---@field GetGrenadeHandleAudio:fun(GrenadeId:FString):UAkAudioEvent
+---@field GetGrenadeHandleEffect:fun(GrenadeId:FString):UParticleSystem
+---@field GetGrenadeMaterial:fun(GrenadeId:FString):UMaterialInstance
+---@field GetGrenadeMesh:fun(GrenadeId:FString):UStaticMesh
+---@field GetHandleAttachActorName:fun():FName
+---@field GetHandleAttachName:fun():FName
+---@field DataTable UUAEDataTable
+---@field TrailSeq ULevelSequence
+---@field BindGrenadeName FString
+---@field BindParticleName FString
+---@field GrenadeActor UClass
+---@field HandleAttachName FName
+---@field HandleAttachActorName FName

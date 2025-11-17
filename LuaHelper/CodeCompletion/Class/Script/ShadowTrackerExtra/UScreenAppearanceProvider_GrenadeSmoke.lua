@@ -1,0 +1,5 @@
+---@class UScreenAppearanceProvider_GrenadeSmoke:UScreenAppearanceProvider_Plane
+---@field AlphaCurve UCurveVector
+---@field ParameterName FName
+---@field bDisplayOnFPP uint8
+---@field bDisplayOnTPP uint8

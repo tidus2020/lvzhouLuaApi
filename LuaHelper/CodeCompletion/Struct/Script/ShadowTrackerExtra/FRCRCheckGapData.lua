@@ -1,0 +1,9 @@
+---@class FRCRCheckGapData
+---@field bHitBuilding bool
+---@field RCRBoxIndex int32
+---@field RCRBoxName FString
+---@field RCRBoxLoc FVector
+---@field StartLoc FVector
+---@field EndLoc FVector
+---@field GapDistance float
+---@field CheckGapType ERCRCheckGapType

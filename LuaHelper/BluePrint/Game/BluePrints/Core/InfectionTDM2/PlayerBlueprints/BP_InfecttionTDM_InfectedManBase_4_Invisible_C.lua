@@ -1,0 +1,16 @@
+---@class BP_InfecttionTDM_InfectedManBase_4_Invisible_C:BP_InfecttionTDM_BasePawn_MonsterBase_C
+---@field GetLuaModule:fun():FString
+---@field AddTlog:fun(TlogName:FString,TlogValue:float)
+---@field PlayBirthParticle:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field BPOnRespawned:fun()
+---@field ReceiveAnyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field BulletHitBuff UBulletHitBuffComponent
+---@field Ak UAkComponent
+---@field ParticleSystem UParticleSystemComponent
+---@field InvisibleTime float
+---@field VisibleTime float
+---@field AddTlogRate float
+---@field AddTlogTimerHandle FTimerHandle

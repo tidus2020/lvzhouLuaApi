@@ -1,0 +1,9 @@
+---@class AAvatarCopyPose:AUAERegionActor
+---@field ShowAvatar:fun(InVis:bool)
+---@field SetLogicVis:fun(InLogicVis:bool)
+---@field OnRep_LogicVis:fun()
+---@field IsRenderAllHandle:fun():bool
+---@field GetMasterComponent:fun():USkeletalMeshComponent
+---@field InitializeMasterComp:fun()
+---@field bLogicVis bool
+---@field bClientShow bool

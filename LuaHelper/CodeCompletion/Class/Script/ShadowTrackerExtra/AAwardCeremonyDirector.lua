@@ -1,0 +1,24 @@
+---@class AAwardCeremonyDirector:AActor
+---@field StopCameraMotion:fun()
+---@field TryStartCameraMotion:fun(InMotionPlayList:ULuaArrayHelper)
+---@field TryStartCameraMotionWithRank:fun(InTeamRank:int32,InTopXWin:int32)
+---@field ParseTeamIDAndPoseID:fun(PoseComp:UAvatarDisplayPoseComponent,TeamID:int32,PoseID:int32):int32:int32
+---@field FetchPlayerWearList:fun(TeamID:int32,PoseID:int32,WearList:ULuaArrayHelper):ULuaArrayHelper
+---@field SetCeremonyData:fun(CeremonyData:FAwardCeremonyData)
+---@field SpawnAvatar:fun()
+---@field InitCeremonyScene:fun(IsTeamMode:bool)
+---@field InitDirector:fun(OwnerDirector:AUAEAvatarDisplayDirector)
+---@field IsTeamMode bool
+---@field AvatarPoseList ULuaArrayHelper
+---@field OwnerDirector AUAEAvatarDisplayDirector
+---@field CeremonyProtocolData FAwardCeremonyData
+---@field TestCompArray ULuaArrayHelper
+---@field MaxTeamNum int32
+---@field MaxTeammateNum int32
+---@field CameraMotionConfig ULuaArrayHelper
+---@field CameraMotionUpdateDelta float
+---@field OnShowCeremonyRank ULuaMulticastDelegateOnShowCeremonyRank
+---@field CameraMotionPlayList ULuaArrayHelper
+---@field TimerHandle_CameraMotionDelay FTimerHandle
+---@field TimerHandle_CameraMotionUpdate FTimerHandle
+---@field TimerHandle_PlayerControllerChecker FTimerHandle

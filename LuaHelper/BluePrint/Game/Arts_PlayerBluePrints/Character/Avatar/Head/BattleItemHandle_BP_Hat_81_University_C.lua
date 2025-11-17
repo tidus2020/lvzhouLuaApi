@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Hat_81_University_C:BattleItemHandle_AvatarBP_C

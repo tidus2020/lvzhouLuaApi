@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_CollectedEventTypeChanged:UEventDataCollectionKeys
+---@field GetOldCircleCenter fun(ReturnValue:FString)
+---@field GetMapId fun(ReturnValue:FString)

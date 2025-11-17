@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSwitchDataPostRecover
+---@field Add:fun(Callback:fun(PC:UNewWorldTaskController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:UNewWorldTaskController),DelegateWrapper:UObject)

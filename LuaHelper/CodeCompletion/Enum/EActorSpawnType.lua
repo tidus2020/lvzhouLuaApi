@@ -1,0 +1,4 @@
+---@class EActorSpawnType
+---@field EStatic_Config int32
+---@field EDynamic_Generator int32
+---@field LevelEvent_Trrigger int32

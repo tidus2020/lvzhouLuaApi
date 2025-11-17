@@ -1,0 +1,4 @@
+---@class EEditorResToolRenameType
+---@field Prefix int32
+---@field Suffix int32
+---@field Replace int32

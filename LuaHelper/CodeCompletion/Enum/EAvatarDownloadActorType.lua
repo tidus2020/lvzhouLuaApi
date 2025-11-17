@@ -1,0 +1,4 @@
+---@class EAvatarDownloadActorType
+---@field Pawn int32
+---@field Gallery int32
+---@field MAX int32

@@ -1,0 +1,8 @@
+---@class FAutoAimingTaskConfig
+---@field Type EAutoAimingTaskConfigType
+---@field InnerSpeed float
+---@field InnerAdsorbMaxRange float
+---@field InnerAdsorbMinRange float
+---@field OuterSpeed float
+---@field OuterAdsorbMaxRange float
+---@field OuterAdsorbMinRange float

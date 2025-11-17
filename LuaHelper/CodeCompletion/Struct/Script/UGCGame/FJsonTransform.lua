@@ -1,0 +1,4 @@
+---@class FJsonTransform
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale FVector

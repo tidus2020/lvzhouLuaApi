@@ -1,0 +1,7 @@
+---@class FTraceQueryTestResultsInnerMost
+---@field SingleHit FHitResult
+---@field SingleNames FTraceQueryTestNames
+---@field bSingleResult bool
+---@field MultiHits ULuaArrayHelper
+---@field MultiNames ULuaArrayHelper
+---@field bMultiResult bool

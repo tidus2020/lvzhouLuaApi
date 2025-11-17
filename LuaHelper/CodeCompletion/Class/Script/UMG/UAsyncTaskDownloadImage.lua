@@ -1,0 +1,4 @@
+---@class UAsyncTaskDownloadImage:UBlueprintAsyncActionBase
+---@field DownloadImage fun(URL:FString):UAsyncTaskDownloadImage
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFail ULuaMulticastDelegateOnFail

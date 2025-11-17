@@ -1,0 +1,3 @@
+---@class ULuaDelegateForegroundColorDelegate
+---@field Add:fun(Callback:fun(ReturnValue:FSlateColor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:FSlateColor),DelegateWrapper:UObject)

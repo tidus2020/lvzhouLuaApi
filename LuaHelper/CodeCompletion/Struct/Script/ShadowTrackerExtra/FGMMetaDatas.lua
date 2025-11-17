@@ -1,0 +1,2 @@
+---@class FGMMetaDatas
+---@field MetaDataMap ULuaMapHelper

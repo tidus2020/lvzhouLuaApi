@@ -1,0 +1,2 @@
+---@class UWeaponTriggerEventHandleBase:UWeaponLogicBaseComponent
+---@field ProcessTriggerEvent:fun(Event:EWeaponTriggerEvent,EventData:FString)

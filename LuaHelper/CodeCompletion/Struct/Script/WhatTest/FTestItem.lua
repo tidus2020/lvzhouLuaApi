@@ -1,0 +1,3 @@
+---@class FTestItem
+---@field item UClass
+---@field FailedDesc FName

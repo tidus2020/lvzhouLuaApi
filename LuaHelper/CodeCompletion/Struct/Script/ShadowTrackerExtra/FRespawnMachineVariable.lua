@@ -1,0 +1,12 @@
+---@class FRespawnMachineVariable
+---@field RespawnTime float
+---@field StandardTime float
+---@field bNeedTeamBlueCell bool
+---@field bNeedStanding bool
+---@field bInvalidInCircle bool
+---@field AvailableBefore int32
+---@field RespawnMode ERevivalAirlineType
+---@field WaitingTime int32
+---@field MaximumUses int32
+---@field bActiveByCircle bool
+---@field ActiveAfter int32

@@ -1,0 +1,31 @@
+---@class UUGCMobileBindComponent:UActorComponent
+---@field GetRelativeTransform:fun():FTransform
+---@field SetNeedUpdateTransformNextTick:fun()
+---@field SetForbidUpdateTransform:fun(InAble:bool)
+---@field UpdateBindParentForChildren:fun()
+---@field DetachFromParent:fun()
+---@field AttachToParent:fun()
+---@field IsPlaying:fun():bool
+---@field UpdateBindParent:fun()
+---@field OnUpdateActorBindState:fun(InState:bool,InForce:bool)
+---@field HasAnyBindData:fun():bool
+---@field HasAnyBindChild:fun():bool
+---@field HasBindParent:fun():bool
+---@field GetBindDepth:fun():int32
+---@field GetLowerBindDepthWithoutSelf:fun():int32
+---@field GetUpperBindDepthWithoutSelf:fun():int32
+---@field IsSelfBindChild:fun(InChild:UUGCMobileBindComponent,Recursion:bool):bool
+---@field GetBindChildAt:fun(Idx:int32):UUGCMobileBindComponent
+---@field GetBindChildrenNum:fun():int32
+---@field GetBindAncestor:fun():UUGCMobileBindComponent
+---@field GetBindParent:fun():UUGCMobileBindComponent
+---@field BindOrUnbind:fun(InParentComp:UUGCMobileBindComponent):bool
+---@field UnbindAllChildren:fun(Recursion:bool):bool
+---@field UnbindFromParent:fun():bool
+---@field BindTo:fun(InParentComp:UUGCMobileBindComponent,NeedCheck:bool):bool
+---@field BindItemDelegate ULuaMulticastDelegateBindItemDelegate
+---@field UnbindItemDelegate ULuaMulticastDelegateUnbindItemDelegate
+---@field MaxDepth int32
+---@field BindParent UUGCMobileBindComponent
+---@field BindChildren ULuaArrayHelper
+---@field TransForOffsetParent FTransform

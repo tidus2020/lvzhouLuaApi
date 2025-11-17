@@ -1,0 +1,3 @@
+---@class ECharacterMovementDisableTickMask
+---@field Mask1 int32
+---@field Mask2 int32

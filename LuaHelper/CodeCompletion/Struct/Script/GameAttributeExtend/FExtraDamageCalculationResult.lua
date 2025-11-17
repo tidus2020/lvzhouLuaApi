@@ -1,0 +1,2 @@
+---@class FExtraDamageCalculationResult
+---@field ResultTags ULuaArrayHelper @伤害结果的额外Tags

@@ -1,0 +1,3 @@
+---@class FLockSightData
+---@field LockSightState int32
+---@field LockSightTarget ASTExtraCharacter

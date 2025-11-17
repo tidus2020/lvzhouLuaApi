@@ -1,0 +1,3 @@
+---@class UItemSpotObject:UObject
+---@field ItemClass UClass
+---@field MyWorld UWorld

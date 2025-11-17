@@ -1,0 +1,4 @@
+---@class ELightspeedPolyProxyType
+---@field API int32
+---@field Commandline int32
+---@field CloudService int32

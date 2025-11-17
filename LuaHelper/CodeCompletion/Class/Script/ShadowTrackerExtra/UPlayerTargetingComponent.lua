@@ -1,0 +1,14 @@
+---@class UPlayerTargetingComponent:UActorComponent
+---@field CancelTargetingServer:fun()
+---@field StartTargetingServer:fun():bool
+---@field TargetingActorSelector UMeleeAttackAbsorbTargetSelector
+---@field TargetingActorScorer UMeleeAttackTargetSelectScorer
+---@field DefaultTargetingSpeed float
+---@field TargetingRemainAngleSpeedCurve UCurveFloat
+---@field DefaultTargetingSocket FName
+---@field TargetingPitchCurve UCurveFloat
+---@field TargetingPitchRange FVector2D
+---@field ManualInputSkipTargetingTime float
+---@field TargetingSelectConfig FMeleeTargetSelectData
+---@field AutoCancelTargetingConfig FMeleeTargetSelectData
+---@field TargetingRepData FMeleeAttackTargetingRepData

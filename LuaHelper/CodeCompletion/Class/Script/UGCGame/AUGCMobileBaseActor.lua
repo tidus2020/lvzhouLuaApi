@@ -1,0 +1,181 @@
+---@class AUGCMobileBaseActor:AActor
+---@field IsGeneratedByAIGC:fun():bool
+---@field SetGeneratedByAIGC:fun()
+---@field UGCM_SetActorScale3D:fun(NewScale:FVector)
+---@field UGCM_SetActorRelativeScale3D:fun(NewRelativeScale:FVector)
+---@field UGCM_SetActorRelativeTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field UGCM_SetActorTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field IsMotionRunning:fun():bool
+---@field OnPostMotionComponentRegistered:fun()
+---@field HasAnyModuleReflexTransform:fun():bool
+---@field GetAllModuleReflexTransform:fun():FTransform
+---@field SetReflexTransformWithModule:fun(InModule:EUGCMobileTransformModule,InTransform:FTransform)
+---@field OnActorBindStateChanged:fun(BindStateAble:bool)
+---@field OnActorHiddenInGame:fun(InHidden:bool,InHiddenMask:EActorHiddenMask)
+---@field PostOnReused:fun()
+---@field PostOnRecycled:fun()
+---@field GetSplinePointComponent:fun(DefaultAdd:bool):UUGCMobileSplinePointComponent
+---@field GetBindComponent:fun():UUGCMobileBindComponent
+---@field GetOrAddBindComponent:fun():UUGCMobileBindComponent
+---@field GetEventActionProxy:fun():FUGCMobileEventActionProxy
+---@field GetShouldCalcDynamicBounds:fun():bool
+---@field GetMeshComponents:fun():ULuaArrayHelper
+---@field SetPhysicsSimulationEnable:fun(InEnable:bool)
+---@field SetCollisionEnabled:fun(InEnable:bool)
+---@field OnInitByDriverSpawn:fun()
+---@field SetOriginPhysicalMaterial:fun(PhyMaterial:UPhysicalMaterial)
+---@field GetOriginPhysicalMaterial:fun():UPhysicalMaterial
+---@field GetMotionCompCount:fun():int32
+---@field BPGetCurrentMaterialColor:fun(ColorNum:int32,Colors:ULuaArrayHelper):ULuaArrayHelper
+---@field SetBPActorReceiveShadow:fun(Flag:bool)
+---@field SetActorReceiveShadow:fun(Flag:bool)
+---@field GetActorReceiveShadow:fun():bool
+---@field SetBPActorCastShadow:fun(Flag:bool)
+---@field SetActorCastShadow:fun(Flag:bool)
+---@field GetActorCastShadow:fun():bool
+---@field GetEnableRuntimeCollision:fun():bool
+---@field ExecActorPlayMap:fun(EnvType:EUGCMobileEnvType)
+---@field GetChildActorGroupTitle:fun():FString
+---@field SetActorStateType:fun(InStateType:int32)
+---@field GetActorStateType:fun():int32
+---@field UpdateItemOccupancy:fun()
+---@field ReceiveOnTransformChange:fun()
+---@field GetCopySourceActor:fun():AActor
+---@field GetCopySourceActorUID:fun():int32
+---@field SetCopySourceActorUID:fun(InActorUID:int32)
+---@field GetParentActorImageIndex:fun():int32
+---@field SetParentActorImageIndex:fun(Index:int32)
+---@field ClearChildActorSplineMap:fun()
+---@field UpdateAllChildActorSplines:fun()
+---@field UpdateChildActorSpline:fun(Index:int32,StartPoint:FVector,EndPoint:FVector)
+---@field SetAllChildActorSplineHide:fun(bHide:bool)
+---@field SetChildActorSplineHide:fun(Index:int32,bHide:bool)
+---@field UpdateChildActorSplineMap:fun()
+---@field InitChildActorSplineMap:fun()
+---@field GetParentActorIsVaild:fun():bool
+---@field GetParentActor:fun():AActor
+---@field SetParentActorUID:fun(UID:int32)
+---@field GetParentActorUID:fun():int32
+---@field GetChildActorWithIndex:fun(Index:int32,IsRTEActor:bool):AActor
+---@field GetChildActorWithUID:fun(UID:int32,IsRTEActor:bool):AActor
+---@field GetIsChildActor:fun():bool
+---@field SetIsChildActor:fun(flag:bool)
+---@field GetIsHaveChildActor:fun():bool
+---@field SetIsHaveChildActor:fun(flag:bool)
+---@field ClearChildActorUIDMap:fun()
+---@field GetChildActorUIDMap:fun():ULuaArrayHelper
+---@field ClearChildActorConfigList:fun()
+---@field GetChildActorConfigList:fun():ULuaArrayHelper
+---@field InitRuntimeCollision:fun()
+---@field InitCollisionType:fun()
+---@field IsGlobalCollisionDisplay:fun():bool
+---@field GetActorCollisionRawData:fun()
+---@field InitEnableShowShadowSettings:fun()
+---@field InitEnableShowCollisionSettings:fun()
+---@field ResetInstanceInfos:fun()
+---@field OnTransformChangedPost:fun()
+---@field OnTransformChangedPre:fun()
+---@field OnActorSelectStageChanged:fun(IsSelected:bool)
+---@field IsEditCheckOk:fun():bool
+---@field OnItemPropertyChanged:fun()
+---@field SetActorCategory:fun(InActorCategory:EUGCMobileActorCategory)
+---@field GetActorCategory:fun():EUGCMobileActorCategory
+---@field GetHiddenManually:fun():bool
+---@field SetHiddenManuallyOnly:fun(bNewHidden:bool)
+---@field SetHiddenManually:fun(bNewHidden:bool)
+---@field IsHiddenManually:fun():bool
+---@field RefreshHiddenManually:fun()
+---@field IsChildActor:fun():bool
+---@field SetbEnableShowCollisionSettings:fun(Flag:bool)
+---@field SetCollisionResp:fun(flag:bool)
+---@field GetDefaultCollisionResp:fun():uint8
+---@field SetCollisionType:fun(InCollisionType:ECollisionType,IsGameState:bool)
+---@field GetCollisionType:fun():ECollisionType
+---@field SetbVisibilityCollision:fun(InFlag:bool)
+---@field GetbVisibilityCollision:fun():bool
+---@field SetActorHiddenInGameMaskWithoutMod:fun(bNewHidden:bool,HiddenMask:EActorHiddenMask)
+---@field SetActorEditableName:fun(InActorEditableName:FString):bool
+---@field GetSingleMotionOccupancy:fun():int32
+---@field GetCurMotionOccupancy:fun():int32
+---@field SetCurMotionOccupancy:fun(Occupancy:int32)
+---@field GetSingleActorOccupancy:fun():int32
+---@field SetSingleActorOccupancy:fun(Occupancy:int32)
+---@field GetCurItemOccupancy:fun():int32
+---@field SetCurItemOccupancy:fun(Occupancy:int32)
+---@field GetActorEditableName_CompressedID:fun():int32
+---@field GetActorEditableName:fun():FString
+---@field ResetActorUUID:fun()
+---@field SetActorUUID:fun(InUUID:int32)
+---@field GetActorUUID:fun():int32
+---@field PostSetActorUID:fun()
+---@field ClearChildActor:fun()
+---@field RemoveTargetChildActor:fun(Index:int32)
+---@field SpawnTheLatestChildActor:fun()
+---@field AddNewChildActorConfig:fun(InChildActorItemID:int32,RelativePosition:FVector,AbsoluteRotation:FRotator,AbsoluteScale:FVector,ShowInGame:bool)
+---@field CheckAndResetChildActor:fun()
+---@field PostLoadAndSpawnChildActor:fun()
+---@field LoadAndSpawnChildActor:fun()
+---@field PostSpawnActorAndDragFinish:fun()
+---@field CallPropertyEditChangeTransformFunctions:fun()
+---@field CallPropertyEditChangeHandleFunctions:fun()
+---@field IsCollisionEnabledDuringPlay:fun():bool
+---@field SetAsMapNative:fun(bIsMapNative:bool)
+---@field ImportVersionStruct:fun()
+---@field ExportVersionStruct:fun()
+---@field ExportToJson:fun()
+---@field MeasureCost:fun()
+---@field PostCustomizedSerialize_Lua:fun(Msg:FString)
+---@field RefreshEvtAndActions:fun()
+---@field ActorUUID int32
+---@field ActorEditableName FString
+---@field ActorEditableName_CompressedID int32
+---@field CurOccupancy int32
+---@field SingleActorOccupancy int32
+---@field CurMotionOccupancy int32
+---@field CollisionChannelList ULuaArrayHelper
+---@field NewCollisionChannelList ULuaArrayHelper
+---@field ChildActorConfigList ULuaArrayHelper
+---@field NonCollisionChannelList ULuaArrayHelper
+---@field RawCollisionChannelList ULuaArrayHelper
+---@field bInitRawCollision bool
+---@field ChildActorGroupTitle FString
+---@field bActorCastShadow bool
+---@field bActorReceiveShadow bool
+---@field bEnableShowShadowSettings bool
+---@field CachedItemID int32
+---@field CachedTipID int32
+---@field PropertyChangedProxy FUGCMobileActorPropertyChangedProxy
+---@field EventActionProxy FUGCMobileEventActionProxy
+---@field ActorCategory EUGCMobileActorCategory
+---@field bVisibilityCollision bool
+---@field CollisionType ECollisionType
+---@field bEnableShowCollisionSettings bool
+---@field bShowTransformSettings bool
+---@field bChildActor bool
+---@field bHaveChildActor bool
+---@field ParentActorUID int32
+---@field ParentActorImageIndex int32
+---@field CopySourceActorUID int32
+---@field PhysicalMaterial UPhysicalMaterial
+---@field TempLockState bool
+---@field InitTransform FTransform
+---@field ModuleTransforms ULuaMapHelper
+---@field bMotionRunning bool
+---@field bShouldCalcDynamicBounds bool
+---@field SingleMotionOccupancy int32
+---@field UpdateOverlapComponents ULuaArrayHelper
+---@field MyBindComponent UUGCMobileBindComponent
+---@field MySplinePointComponent UUGCMobileSplinePointComponent
+---@field bBindTransformChanged bool
+---@field ActorStateType_Transient int32
+---@field ActorStateType_Persist int32
+---@field bHiddenManually bool
+---@field bDisableBatch bool
+---@field ChildActorUIDMap ULuaArrayHelper
+---@field BindParentUUID int32
+---@field ActorPoolingPolicy EUGCMobileActorPoolingPolicy
+---@field ScaleUpperBound FVector
+---@field ScaleLowerBound FVector
+---@field RotationLimit uint8
+---@field OriRotation FRotator
+---@field bGeneratedByAIGC bool

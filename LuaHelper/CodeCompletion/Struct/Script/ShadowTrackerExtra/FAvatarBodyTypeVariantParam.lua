@@ -1,0 +1,5 @@
+---@class FAvatarBodyTypeVariantParam
+---@field TargetBodyType int32
+---@field BodyTypeVariantClass UClass
+---@field BaseVarientParam FABTV_BaseVariant_Param
+---@field HeadVarientParam FABTV_HeadVariant_Param

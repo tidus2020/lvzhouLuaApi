@@ -1,0 +1,2 @@
+---@class AUAEIndependentSpot:AActor
+---@field bIsEditorOnly bool

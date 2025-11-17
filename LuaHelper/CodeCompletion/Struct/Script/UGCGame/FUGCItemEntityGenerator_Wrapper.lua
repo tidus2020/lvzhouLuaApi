@@ -1,0 +1,2 @@
+---@class FUGCItemEntityGenerator_Wrapper
+---@field WrapperItemLifeSpan float

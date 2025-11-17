@@ -1,0 +1,2 @@
+---@class USoundNodeConcatenator:USoundNode
+---@field InputVolume ULuaArrayHelper

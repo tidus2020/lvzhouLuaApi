@@ -1,0 +1,6 @@
+---@class FInputControlInfo
+---@field WidgetPtr UWidget
+---@field UserWidgetPtr UUAEUserWidget
+---@field bBlockInputOnShow bool
+---@field CustomActionWhiteList ULuaSetHelper
+---@field ActionBlackListOnShow ULuaSetHelper

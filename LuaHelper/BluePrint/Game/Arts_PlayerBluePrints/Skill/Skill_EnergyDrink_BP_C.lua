@@ -1,0 +1,23 @@
+---@class Skill_EnergyDrink_BP_C:AUAESkill
+---@field ForceFinishSwitchWeapon:fun()
+---@field HideEnergyDrinkStaticMesh:fun()
+---@field UserConstructionScript:fun()
+---@field UTSkillEventEffectMapForEditor1 UUTSkillEventEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor UUTSkillEventEffectMapForEditor
+---@field UTSkillSpecificAction1 UUTSkillSpecificAction
+---@field UAESkillEventEffectMapForEditor5 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor4 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor3 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor2 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor1 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor UUAESkillEventEffectMapForEditor
+---@field UAESkillAction_ReportReplayItemUseData1 UUAESkillAction_ReportReplayItemUseData
+---@field UAESkillAction_ReportReplayItemUseData UUAESkillAction_ReportReplayItemUseData
+---@field UAESkillAction_SetPlayerState UUAESkillAction_SetPlayerState
+---@field UAESkillAction_BroadcastGMPEvent UUAESkillAction_BroadcastGMPEvent
+---@field UAESkillAction_BroadcastStringEvent UUAESkillAction_BroadcastStringEvent
+---@field UTSkillSpecificAction UUTSkillSpecificAction
+---@field UAESkillAction_ActionWithConditions UUAESkillAction_ActionWithConditions
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

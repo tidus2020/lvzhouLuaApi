@@ -1,0 +1,4 @@
+---@class FSyncDetectActorsDataStruct
+---@field DetectTime float
+---@field DetectPawns ULuaArrayHelper
+---@field DetectActors ULuaArrayHelper

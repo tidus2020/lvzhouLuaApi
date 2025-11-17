@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_ReplaceCharAnimByCurrentWeapon:USTExtraBuffAction_ReplaceCharAnim
+---@field ReplaceCharAnimByCurrentWeaponDatas ULuaArrayHelper

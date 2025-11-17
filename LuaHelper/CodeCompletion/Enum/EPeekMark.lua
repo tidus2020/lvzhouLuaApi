@@ -1,0 +1,4 @@
+---@class EPeekMark
+---@field PeekNone int32
+---@field PeekLeft int32
+---@field PeekRight int32

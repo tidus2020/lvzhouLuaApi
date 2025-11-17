@@ -1,0 +1,7 @@
+---@class FAIMoveTurnInPlaceCurveRootMotionConfig
+---@field AngleRangeStart float
+---@field AngleRangeEnd float
+---@field CurveAssetName FString
+---@field SyncStartTransform bool
+---@field EnableWarping bool
+---@field MotionWarpingKeyName FName

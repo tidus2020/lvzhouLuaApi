@@ -1,0 +1,14 @@
+---@class FVehicleTorqueControlConfig
+---@field Enabled bool
+---@field YawTorqueScaling float
+---@field YawFromSteering float
+---@field YawFromRollTorqueScaling float
+---@field PitchTorqueScaling float
+---@field RollTorqueScaling float
+---@field RollFromSteering float
+---@field RotationDamping float
+---@field RotationDampingMinSpeedInKM float
+---@field RotationDampingMinHeight float
+---@field SpeedToRollForceMap FMappedData
+---@field SpeedToPitchForceMap FMappedData
+---@field SpeedToYawForceMap FMappedData

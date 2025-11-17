@@ -1,0 +1,37 @@
+---@class BP_RTEActorCache_C:UUGCMobile_RTEActorCache
+---@field GetLuaModule:fun():FString
+---@field LuaGetItemVolume:fun(InItemID:int32):int32
+---@field UpdateActorEnable:fun(InActor:AActor,InEnable:bool):bool
+---@field AddActorsToScene:fun(InActorList:ULuaArrayHelper):bool
+---@field BreakUpCombination:fun(InCombinationActor:AUGCMobileCombinationActor):bool
+---@field MoveOutActorFromCombination:fun(InActor:AActor,MoveOutChild:bool):bool
+---@field GetSpawnTransform:fun():FVector,FRotator,FVector,bool
+---@field BindActorCombination:fun(InCombineName:FName,InActorList:ULuaArrayHelper):ERTEBindActorResultType
+---@field CopyTargetActorList:fun(InTemplateActors:ULuaArrayHelper,InNeedCreateImage:bool):ULuaArrayHelper,bool
+---@field BreakUpLink:fun(SourceActor:AActor):bool
+---@field BindActorLink:fun(SourceActorList:ULuaArrayHelper,BindTarget:AActor):ERTEBindActorResultType
+---@field RemoveTargetActor:fun(InActor:AActor,forceDel:bool,onlyRemoveCache:bool):bool
+---@field AddActorToRTEActorMap:fun(InActor:AActor,InItemID:int32,InNeedCreateImage:bool):int32
+---@field SpawnTargetActor:fun(InItemID:int32,ActorClass:UClass,InNeedCreateImage:bool):AActor
+---@field LuaPostBreakUpCombination:fun(CombinationActor:UObject,BreakResult:bool)
+---@field LuaPreBreakUpCombination:fun(CombinationActor:UObject)
+---@field LuaPostMoveOutActorFromCombination:fun(RemoveResult:bool,InActor:AActor,MoveOutChild:bool)
+---@field LuaPreMoveOutActorFromCombination:fun(InActor:AActor,MoveOutChild:bool)
+---@field LuaPostSpawnTargetActorFail:fun(InItem:int32)
+---@field LuaPreAddActorToRTEActorMap:fun(InActor:AActor,InItemID:int32)
+---@field CreateActorCombination:fun(InCombineName:FName,InActorList:ULuaArrayHelper):uint8
+---@field LuaPostBindActorCombination:fun(InCombineName:FName,InActor:AActor,CombineResult:uint8)
+---@field CanCombineActors:fun(InActors:ULuaArrayHelper):int32
+---@field LuaCopyTargetActorList:fun(InActors:ULuaArrayHelper)
+---@field LuaPreBreakUpLink:fun(SourceActor:AActor)
+---@field LuaPostBreakUpLink:fun(SourceActor:AActor,BreakResult:bool)
+---@field LuaPostBindActorLink:fun(SourceList:ULuaArrayHelper,BindTarget:AActor,BindResult:ERTEBindActorResultType)
+---@field LuaPostSceneVolumChange:fun()
+---@field SpawnTargetActorFail:fun(InItemID:int32)
+---@field OutMaxCountTipsID int32
+---@field MaxCombineCount_0 int32
+---@field ActorCombineDistance float
+---@field MaxMoveActorCombineDistance float
+---@field MaxLinkDepth int32
+---@field OutBoundTipsID int32
+---@field NewVar_0 AActor

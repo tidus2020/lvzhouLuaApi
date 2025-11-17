@@ -1,0 +1,6 @@
+---@class UBTDecorator_DoesDirectionSatisfy:UBTDecorator
+---@field TestDegree float
+---@field TestDirectionType EAIDirectionTestType
+---@field bCustomSrcActor bool
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field SrcBlackboardKey FBlackboardKeySelector

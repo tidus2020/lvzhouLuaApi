@@ -1,0 +1,9 @@
+---@class UAvatarStrategyProxy_Weapon:UAvatarStrategyProxy
+---@field ApplyAvatarRenderConfig:fun(InAC:UAvatarComponent,InAE:UAvatarEntity):bool
+---@field GetRawMeshTypeByMeshPack:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InMeshPack:FWeaponMeshCfg,OutMeshType:EMeshType):bool
+---@field GetAnimBPPath:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InMeshPack:FWeaponMeshCfg,OutAssetRef:FSoftObjectPath):bool
+---@field GetStaticMesh:fun(InAC:UAvatarComponent,InMeshPack:FWeaponMeshCfg,bUseLod00:bool,OutStaticMesh:UStaticMesh):bool
+---@field GetSkeletalMesh:fun(InAC:UAvatarComponent,InMeshPack:FWeaponMeshCfg,bUseLod00:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetMeshResRef:fun(InAC:UAvatarComponent,InHandle:UBattleItemHandleBase,InIsUseLod00:bool,InIsOffHand:bool,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategyProxy:fun()
+---@field InitStrategyProxy:fun()

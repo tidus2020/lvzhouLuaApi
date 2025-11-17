@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemChangeDelegate
+---@field Add:fun(Callback:fun(ChangeType:EUGCItemChangeType,DefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChangeType:EUGCItemChangeType,DefineID:FItemDefineID),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMultiEmoteEnd
+---@field Add:fun(Callback:fun(CallbackArgs:FLobbyMultiEmoteFinishCallbackArgs),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CallbackArgs:FLobbyMultiEmoteFinishCallbackArgs),DelegateWrapper:UObject)

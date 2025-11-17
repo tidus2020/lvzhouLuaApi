@@ -1,0 +1,4 @@
+---@class FBPTableItem
+---@field ID int32
+---@field Name FString
+---@field Path FString

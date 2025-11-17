@@ -1,0 +1,3 @@
+---@class FUGCPercentTaskLineAwardState
+---@field Percent int32
+---@field AwardState EUGCTaskLineAwardState

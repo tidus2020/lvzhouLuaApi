@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMonsterAnimLoadedFinished
+---@field Add:fun(Callback:fun(MonsterAsyncloadAnimParams:FMonsterAsyncloadAnimParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MonsterAsyncloadAnimParams:FMonsterAsyncloadAnimParams),DelegateWrapper:UObject)

@@ -1,0 +1,9 @@
+---@class FSTExtraAnimFM_TDM
+---@field b_ShouldPlayTurnAnim bool
+---@field b_ShouldSlowMoveAnimX bool
+---@field b_ShouldSlowMoveAnimY bool
+---@field v_ScopeAimSpine03TranslationModify FVector
+---@field r_ScopeAimSpine03RotationModifiy FRotator
+---@field b_WalkToJumpStart bool
+---@field b_JumpStartToWalk bool
+---@field b_FallingToLand bool

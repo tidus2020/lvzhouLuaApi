@@ -1,0 +1,26 @@
+---@class UAvatarBreatheAnimInstance:USkirtAnimInstanceBase
+---@field UpdateAnim:fun(InDeltaTime:float)
+---@field SwitchState:fun(InState:EAvatarIdleState)
+---@field IsTriggerProneState:fun(InTestState:EPawnState):bool
+---@field IsTriggerCrouchState:fun(InTestState:EPawnState):bool
+---@field IsTriggerSprintState:fun(InTestState:EPawnState):bool
+---@field IsTriggerJumpState:fun(InTestState:EPawnState):bool
+---@field IsTriggerMoveState:fun(InTestState:EPawnState):bool
+---@field IsTriggerIdleState:fun(InTestState:EPawnState):bool
+---@field RefreshState:fun(InTargetState:EPawnState,InInterruptState:EPawnState,InIsInterrupted:bool)
+---@field OnSimulateCharStateChangedBP:fun(InCurrentStates:int64,InPrevStates:int64)
+---@field ShouldHoldWeaponAdaptionMatchSpecialState:fun(InSpecialStateTag:FName):bool
+---@field bOnGroundIdle bool
+---@field bJumping bool
+---@field bFalling bool
+---@field bMove bool
+---@field bSprint bool
+---@field bCrouch bool
+---@field bProne bool
+---@field JumpToFallingThresholdTime float
+---@field STExtraPlayerCharacter ASTExtraPlayerCharacter
+---@field PawnMovementComponent UPawnMovementComponent
+---@field EPawnStateWeight ULuaMapHelper
+---@field CommonHoldWeaponAdaption FHoldWeaponAdaptionConfig
+---@field HoldWeaponAdaptionMap ULuaMapHelper
+---@field HoldWeaponAdaptionRecorder FHoldWeaponAdaptionRuntimeRecorder

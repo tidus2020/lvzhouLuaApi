@@ -1,0 +1,5 @@
+---@class USTExtraUserWidgetViewModel:UUAEUserWidget
+---@field RegisterEvent:fun(EventName:FName,Delegate:ULuaDelegateDelegate)
+---@field RegisterPrpperty:fun(Class:UClass,PrppertyName:FName,Delegate:ULuaDelegateDelegate)
+---@field GetDataModelByClass:fun(Class:UClass):UUAEDataModel
+---@field RefDataModel ULuaArrayHelper

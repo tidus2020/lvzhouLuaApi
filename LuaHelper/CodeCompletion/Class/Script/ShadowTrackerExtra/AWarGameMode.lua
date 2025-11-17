@@ -1,0 +1,17 @@
+---@class AWarGameMode:ABattleRoyaleGameModeTeam
+---@field IsWinTeam:fun(TeamID:int32):bool
+---@field RespawnPlayer:fun(PlayerKey:uint32,bAI:bool)
+---@field GetScoreKill:fun():int32
+---@field GetScoreRescueOthers:fun():int32
+---@field SetMatchDurationTime:fun(NewDurationTime:int32)
+---@field GetMatchDurationTime:fun():int32
+---@field GetWinScore:fun():int32
+---@field CheckAndGotoMatchEnd:fun(InScore:int32)
+---@field WinTeamID int32
+---@field MatchDurationTime int32
+---@field WinScore int32
+---@field Score_MakeOtherGotoNearDeath int32
+---@field Score_RescueOthers int32
+---@field Score_TeamAllDeath int32
+---@field Score_Kill int32
+---@field FlyToWhiteCircleRadius float

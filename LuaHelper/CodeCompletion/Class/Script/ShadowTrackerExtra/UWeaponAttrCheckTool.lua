@@ -1,0 +1,5 @@
+---@class UWeaponAttrCheckTool:UObject
+---@field CheckConfigAndData ULuaArrayHelper
+---@field CheckRate float
+---@field MsgURL FString
+---@field OwnerShootWeapon ASTExtraShootWeapon

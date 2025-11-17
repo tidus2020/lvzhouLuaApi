@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGMUpdateDynamicLevels
+---@field Add:fun(Callback:fun(DynamicLevels:ULuaArrayHelper,BlackLevels:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DynamicLevels:ULuaArrayHelper,BlackLevels:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,9 @@
+---@class UAvatarBehaviorFeature_ModifyAllMatParams:UAvatarBehaviorFeature
+---@field CollectAllMatData:fun()
+---@field OnCharacterAvatarLoadFinishedEvent:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field ActiveItem:fun(Name:FString)
+---@field TickLerpMatData:fun(ItemValue:FModifyAllMatBehaviorFeatureParamItem):FModifyAllMatBehaviorFeatureParamItem
+---@field TryStartLerpMatData:fun(ItemValue:FModifyAllMatBehaviorFeatureParamItem):FModifyAllMatBehaviorFeatureParamItem
+---@field BP_PostAvatarRender:fun()
+---@field ModifyAllMatBehaviorFeatureParam FModifyAllMatBehaviorFeatureParam
+---@field TickLerpInterval float

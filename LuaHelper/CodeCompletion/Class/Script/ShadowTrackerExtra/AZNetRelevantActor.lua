@@ -1,0 +1,3 @@
+---@class AZNetRelevantActor:AActivityBaseActor
+---@field bConsiderSuperLogic bool
+---@field Delta float

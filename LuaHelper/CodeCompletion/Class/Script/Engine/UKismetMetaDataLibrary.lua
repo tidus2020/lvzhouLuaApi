@@ -1,0 +1,13 @@
+---@class UKismetMetaDataLibrary:UBlueprintFunctionLibrary
+---@field ForEachObjectWithOuterDelegate__DelegateSignature:fun(InObject:UObject)
+---@field GetObjectsWithOuter:fun(Outer:UObject,bIncludeNestedObjects:bool,ExclusionFlags:int32,ExclusionInternalFlags:int32):ULuaArrayHelper
+---@field GetClassOfObjectPropertyBase fun(ObjectPropertyBase:UObjectPropertyBase):UClass
+---@field GetScriptStructOfStructProperty fun(StructProperty:UStructProperty):UScriptStruct
+---@field GetEnumIndexByValue fun(Enum:UEnum,Value:int64):int32
+---@field GetEnumValue fun(Enum:UEnum,NameIndex:int32):int64
+---@field GetEnumName fun(Enum:UEnum,NameIndex:int32):FName
+---@field GetNumOfEnum fun(Enum:UEnum):int32
+---@field GetEnumFromByte fun(ByteProperty:UByteProperty):UEnum
+---@field GetEnum fun(EnumProperty:UEnumProperty):UEnum
+---@field GetMetaData fun(Field:UField,Key:FName,NameIndex:int32):FString
+---@field HasMetaData fun(Field:UField,Key:FName,NameIndex:int32):bool

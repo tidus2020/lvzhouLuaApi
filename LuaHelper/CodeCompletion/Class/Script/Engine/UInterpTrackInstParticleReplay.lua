@@ -1,0 +1,2 @@
+---@class UInterpTrackInstParticleReplay:UInterpTrackInst
+---@field LastUpdatePosition float

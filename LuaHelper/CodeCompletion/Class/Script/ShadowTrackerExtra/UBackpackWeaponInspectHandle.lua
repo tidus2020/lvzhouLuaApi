@@ -1,0 +1,8 @@
+---@class UBackpackWeaponInspectHandle:UBackpackWeaponAbilityHandle
+---@field WeaponInspectedAnim UAnimMontage
+---@field CharInspectAnim UAnimMontage
+---@field InspectDuration float
+---@field bHideWeaponMesh bool
+---@field bIsOldSkeletonAnim bool
+---@field bForceUseSpecificFOV bool
+---@field bForceUseOldFPP bool

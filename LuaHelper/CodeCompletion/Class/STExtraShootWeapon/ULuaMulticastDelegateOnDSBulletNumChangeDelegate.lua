@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDSBulletNumChangeDelegate
+---@field Add:fun(Callback:fun(ShootWeaponPtr:ASTExtraShootWeapon),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShootWeaponPtr:ASTExtraShootWeapon),DelegateWrapper:UObject)

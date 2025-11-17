@@ -1,0 +1,7 @@
+---@class UBoxReflectionCaptureComponent:UReflectionCaptureComponent
+---@field BoxTransitionDistance float
+---@field PerformShapeTestOnMobile bool
+---@field PreviewInfluenceBox UBoxComponent
+---@field PreviewCaptureBox UBoxComponent
+---@field bShowPreviewVolumeBox bool
+---@field PreviewVolumeBox UStaticMeshComponent

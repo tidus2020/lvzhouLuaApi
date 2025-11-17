@@ -1,0 +1,4 @@
+---@class EDamageBoxDetectType
+---@field SweepCharacterInTimer int32
+---@field ComponentBeginOverlapEvent int32
+---@field HitActor int32

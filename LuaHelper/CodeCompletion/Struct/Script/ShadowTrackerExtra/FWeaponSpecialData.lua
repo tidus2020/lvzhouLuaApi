@@ -1,0 +1,3 @@
+---@class FWeaponSpecialData
+---@field WeaponID int32
+---@field FloatData float

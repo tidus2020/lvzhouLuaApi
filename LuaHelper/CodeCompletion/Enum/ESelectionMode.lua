@@ -1,0 +1,5 @@
+---@class ESelectionMode
+---@field None int32
+---@field Single int32
+---@field SingleToggle int32
+---@field Multi int32

@@ -1,0 +1,6 @@
+---@class MeleeAttackDamageShape_Infecttion_Hook_Combo_C:AMeleeAttackDamageShapeDebugActor
+---@field UserConstructionScript:fun()
+---@field Box UBoxComponent
+---@field WeaponDebugMesh UStaticMeshComponent
+---@field MeleeAttackDamageSphere UMeleeAttackDamageSphere
+---@field DefaultSceneRoot USceneComponent

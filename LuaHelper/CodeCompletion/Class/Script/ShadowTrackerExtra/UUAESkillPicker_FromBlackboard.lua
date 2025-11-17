@@ -1,0 +1,8 @@
+---@class UUAESkillPicker_FromBlackboard:UUAESkillPicker
+---@field PickerType EPickerFromBlackboard_DataType
+---@field ObjectNames ULuaArrayHelper
+---@field LocationNames ULuaArrayHelper
+---@field bNeedCheckRange bool
+---@field Radius float
+---@field Angle float
+---@field bIncludeAI bool

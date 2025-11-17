@@ -1,0 +1,3 @@
+---@class FUGCBVHLeaf
+---@field AABB FBox
+---@field TriangleIndex int32

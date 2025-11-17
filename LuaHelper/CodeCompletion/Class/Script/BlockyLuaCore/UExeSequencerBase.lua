@@ -1,0 +1,3 @@
+---@class UExeSequencerBase:UExecuteable
+---@field SlotBrush UBrushData
+---@field TailBrush UBrushData

@@ -1,0 +1,2 @@
+---@class FClothCollisionPrim_SphereConnection
+---@field SphereIndices int32

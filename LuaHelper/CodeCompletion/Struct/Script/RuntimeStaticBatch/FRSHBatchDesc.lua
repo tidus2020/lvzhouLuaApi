@@ -1,0 +1,3 @@
+---@class FRSHBatchDesc
+---@field TextureCompoundBunch ULuaMapHelper
+---@field OverrideMaterial UMaterialInstanceDynamic

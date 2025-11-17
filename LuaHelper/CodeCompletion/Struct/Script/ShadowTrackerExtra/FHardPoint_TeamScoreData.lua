@@ -1,0 +1,3 @@
+---@class FHardPoint_TeamScoreData
+---@field TeamID int32
+---@field OccupyScore int32

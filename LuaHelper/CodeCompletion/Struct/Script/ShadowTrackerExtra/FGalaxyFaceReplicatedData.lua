@@ -1,0 +1,5 @@
+---@class FGalaxyFaceReplicatedData
+---@field FaceBoneControllersKeys ULuaArrayHelper
+---@field FaceBoneControllersValues ULuaArrayHelper
+---@field MakeupCommandsKeys ULuaArrayHelper
+---@field MakeupCommandsValues ULuaArrayHelper

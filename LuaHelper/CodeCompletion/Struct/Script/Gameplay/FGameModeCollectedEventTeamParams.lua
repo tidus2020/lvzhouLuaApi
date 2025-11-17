@@ -1,0 +1,5 @@
+---@class FGameModeCollectedEventTeamParams
+---@field TeamID int32
+---@field UIDs ULuaArrayHelper
+---@field bCollectedEventDataReportingEnabled bool
+---@field CollectedEventType int32

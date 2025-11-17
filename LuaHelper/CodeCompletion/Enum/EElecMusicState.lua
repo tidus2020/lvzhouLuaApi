@@ -1,0 +1,7 @@
+---@class EElecMusicState
+---@field StartState int32
+---@field StartToPlay int32
+---@field Playing int32
+---@field DropItemAdvanced int32
+---@field DropItemOrdinary int32
+---@field GameEnd int32

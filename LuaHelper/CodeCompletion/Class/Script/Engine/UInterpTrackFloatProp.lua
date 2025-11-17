@@ -1,0 +1,2 @@
+---@class UInterpTrackFloatProp:UInterpTrackFloatBase
+---@field PropertyName FName

@@ -1,0 +1,4 @@
+---@class FUGCMobileActorRedoUndoInfo
+---@field IsUndo bool
+---@field ImageType EObjectImageType
+---@field TargetActor AActor

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOverlookStateDelegate
+---@field Add:fun(Callback:fun(State:EOverlookState,EndTimestape:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:EOverlookState,EndTimestape:float),DelegateWrapper:UObject)

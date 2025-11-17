@@ -1,0 +1,5 @@
+---@class UEventDataCollectionValues_GameStatus_LeaveType:UEventDataCollectionValues
+---@field GetHelicopter fun(ReturnValue:FString)
+---@field GetChickenTaxi fun(ReturnValue:FString)
+---@field GetEscapeBunker fun(ReturnValue:FString)
+---@field FromEscapeType fun(EscapeType:int32,ReturnValue:FString)

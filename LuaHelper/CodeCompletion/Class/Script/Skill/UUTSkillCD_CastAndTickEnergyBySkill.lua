@@ -1,0 +1,2 @@
+---@class UUTSkillCD_CastAndTickEnergyBySkill:UUTSkillCD_TickEnergyBySkill
+---@field InstantEnergyCost float

@@ -1,0 +1,6 @@
+---@class FAirdropType
+---@field AirdropId int32
+---@field AirdropBoxPath FString
+---@field SuperAirdropBoxPath FString
+---@field AirdropPlanePath FString
+---@field OnOff bool

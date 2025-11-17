@@ -1,0 +1,7 @@
+---@class FItemValidateFailedBlockConfig_TabRes
+---@field ID int32
+---@field Type int32
+---@field ItemMainTypeList FString
+---@field ItemIDList FString
+---@field GameModeIDList FString
+---@field ItemSubTypeList FString

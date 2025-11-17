@@ -1,0 +1,2 @@
+---@class UUAESkillAction_SubAction:UUAESkillAction
+---@field SubAction UUAESkillSubAction

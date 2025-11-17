@@ -1,0 +1,2 @@
+---@class ALevelBounds:AActor
+---@field bAutoUpdateBounds bool

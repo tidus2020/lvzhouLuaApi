@@ -1,0 +1,7 @@
+---@class FVehicleSpawn_TabRes
+---@field KeyID int32
+---@field VehicleType FString
+---@field VehicleSubTypeType FString
+---@field Vehicle FString
+---@field Weight int32
+---@field SnapFloor bool

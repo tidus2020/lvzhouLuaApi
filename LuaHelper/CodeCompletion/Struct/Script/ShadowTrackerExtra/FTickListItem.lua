@@ -1,0 +1,3 @@
+---@class FTickListItem
+---@field Comp UActorComponent
+---@field RoleType ECustomTickRoleType

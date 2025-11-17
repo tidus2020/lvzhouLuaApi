@@ -1,0 +1,5 @@
+---@class ETrail2SourceMethod
+---@field PET2SRCM_Default int32
+---@field PET2SRCM_Particle int32
+---@field PET2SRCM_Actor int32
+---@field PET2SRCM_MAX int32

@@ -1,0 +1,3 @@
+---@class URoomWidgetBoxComponent:UBoxComponent
+---@field Index int32
+---@field ExStr FString

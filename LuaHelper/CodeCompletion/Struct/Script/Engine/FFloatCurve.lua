@@ -1,0 +1,2 @@
+---@class FFloatCurve
+---@field FloatCurve FRichCurve

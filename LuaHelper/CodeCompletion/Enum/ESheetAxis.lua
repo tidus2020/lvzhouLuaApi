@@ -1,0 +1,5 @@
+---@class ESheetAxis
+---@field AX_Horizontal int32
+---@field AX_XAxis int32
+---@field AX_YAxis int32
+---@field AX_MAX int32

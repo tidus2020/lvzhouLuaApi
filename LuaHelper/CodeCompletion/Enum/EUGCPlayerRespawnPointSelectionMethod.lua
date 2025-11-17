@@ -1,0 +1,4 @@
+---@class EUGCPlayerRespawnPointSelectionMethod
+---@field RespawnOnTheSpot int32
+---@field DesignatedRespawnLocation int32
+---@field RespawnBySpawnMethod int32

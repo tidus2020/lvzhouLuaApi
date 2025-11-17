@@ -1,0 +1,1 @@
+---@class FMmc_JumpMon

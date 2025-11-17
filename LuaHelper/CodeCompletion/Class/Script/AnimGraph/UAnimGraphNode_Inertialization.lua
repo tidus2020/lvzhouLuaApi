@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_Inertialization:UAnimGraphNode_Base
+---@field Node FAnimNode_Inertialization

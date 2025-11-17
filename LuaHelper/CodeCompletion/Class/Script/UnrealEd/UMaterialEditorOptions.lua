@@ -1,0 +1,12 @@
+---@class UMaterialEditorOptions:UObject
+---@field bShowGrid uint8
+---@field bShowBackground uint8
+---@field bHideUnusedConnectors uint8
+---@field bRealtimeMaterialViewport uint8
+---@field bRealtimeExpressionViewport uint8
+---@field bLivePreviewUpdate uint8
+---@field bHideUnrelatedNodes uint8
+---@field bAlwaysRefreshAllPreviews uint8
+---@field bUseUnsortedMenus uint8
+---@field bShowMobileStats uint8
+---@field FavoriteExpressions ULuaArrayHelper

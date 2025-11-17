@@ -1,0 +1,5 @@
+---@class FAvatarMatDynamicParam_FromBoneSocket
+---@field MatSlotName FName
+---@field MatResourceReference UMaterialInterface
+---@field MatResourceSoftPath FSoftObjectPath
+---@field VectorParam_BoneSocket_List ULuaArrayHelper

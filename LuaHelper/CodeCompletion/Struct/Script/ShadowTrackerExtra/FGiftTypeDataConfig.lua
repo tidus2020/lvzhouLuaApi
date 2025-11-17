@@ -1,0 +1,2 @@
+---@class FGiftTypeDataConfig
+---@field IconTexture FSoftObjectPath

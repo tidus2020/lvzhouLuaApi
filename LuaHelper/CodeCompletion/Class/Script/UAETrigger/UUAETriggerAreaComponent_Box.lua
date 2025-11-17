@@ -1,0 +1,2 @@
+---@class UUAETriggerAreaComponent_Box:UUAETriggerAreaComponent
+---@field BoxExtent FVector

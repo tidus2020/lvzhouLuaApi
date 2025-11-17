@@ -1,0 +1,10 @@
+---@class FInteriorSettings
+---@field bIsWorldSettings uint8
+---@field ExteriorVolume float
+---@field ExteriorTime float
+---@field ExteriorLPF float
+---@field ExteriorLPFTime float
+---@field InteriorVolume float
+---@field InteriorTime float
+---@field InteriorLPF float
+---@field InteriorLPFTime float

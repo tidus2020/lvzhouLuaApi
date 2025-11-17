@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_SaveCachedPose:UAnimGraphNode_Base
+---@field Node FAnimNode_SaveCachedPose
+---@field CacheName FString

@@ -1,0 +1,3 @@
+---@class FCharacterOutlineAndColoringParam
+---@field OcclusionHighLightColor FLinearColor
+---@field CharacterOutlineAndColoringParamItems ULuaArrayHelper

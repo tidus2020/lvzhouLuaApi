@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBoxEmptyDelegate
+---@field Add:fun(Callback:fun(boxId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(boxId:int32),DelegateWrapper:UObject)

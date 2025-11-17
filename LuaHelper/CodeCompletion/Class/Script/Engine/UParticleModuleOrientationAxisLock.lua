@@ -1,0 +1,2 @@
+---@class UParticleModuleOrientationAxisLock:UParticleModuleOrientationBase
+---@field LockAxisFlags EParticleAxisLock

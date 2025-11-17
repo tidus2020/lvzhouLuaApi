@@ -1,0 +1,9 @@
+---@class FSkeletalMeshClothBuildParams
+---@field TargetAsset UClothingAssetBase
+---@field TargetLod int32
+---@field bRemapParameters bool
+---@field AssetName FString
+---@field LODIndex int32
+---@field SourceSection int32
+---@field bRemoveFromMesh bool
+---@field PhysicsAsset UPhysicsAsset

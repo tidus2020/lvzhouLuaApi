@@ -1,0 +1,4 @@
+---@class EPersistRollState
+---@field Not_Roll int32
+---@field Rolling int32
+---@field Rolled int32

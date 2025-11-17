@@ -1,0 +1,3 @@
+---@class UEscapeRoomMatchComponent:UGameModeBaseComponent
+---@field UpdateAttachmentID:fun(InPickUpItemDataList:ULuaArrayHelper,OutPickUpItemDataList:ULuaArrayHelper):ULuaArrayHelper
+---@field PlayerCustomTombBoxItemList:fun(InPlayerController:ASTExtraPlayerController,bItemHasinsurance:bool,CasuerTeamId:int32,InDefaultItemList:ULuaArrayHelper,Caches:ULuaArrayHelper,PlayerRst:FESPlayerRst,OutDropItemList:ULuaArrayHelper):FESPlayerRst:ULuaArrayHelper

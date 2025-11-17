@@ -1,0 +1,2 @@
+---@class FExtraPVSInfo
+---@field ExtraVisibleZone ULuaArrayHelper

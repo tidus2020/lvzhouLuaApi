@@ -1,0 +1,5 @@
+---@class EGUCM_RETFUNC_TYPE
+---@field Map int32
+---@field Actor int32
+---@field Input int32
+---@field UnKnow int32

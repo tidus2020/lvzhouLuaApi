@@ -1,0 +1,24 @@
+---@class FClothConfig
+---@field WindMethod EClothingWindMethod
+---@field VerticalConstraintConfig FClothConstraintSetup
+---@field HorizontalConstraintConfig FClothConstraintSetup
+---@field BendConstraintConfig FClothConstraintSetup
+---@field ShearConstraintConfig FClothConstraintSetup
+---@field SelfCollisionRadius float
+---@field SelfCollisionStiffness float
+---@field SelfCollisionCullScale float
+---@field Damping FVector
+---@field Friction float
+---@field WindDragCoefficient float
+---@field WindLiftCoefficient float
+---@field LinearDrag FVector
+---@field AngularDrag FVector
+---@field LinearInertiaScale FVector
+---@field AngularInertiaScale FVector
+---@field CentrifugalInertiaScale FVector
+---@field SolverFrequency float
+---@field StiffnessFrequency float
+---@field GravityScale float
+---@field TetherStiffness float
+---@field TetherLimit float
+---@field CollisionThickness float

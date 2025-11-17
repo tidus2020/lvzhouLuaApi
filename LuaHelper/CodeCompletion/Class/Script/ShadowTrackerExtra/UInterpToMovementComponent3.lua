@@ -1,0 +1,3 @@
+---@class UInterpToMovementComponent3:UInterpToMovementComponent2
+---@field FinaliseInterp3ControlPoints:fun()
+---@field Interp3ControlPoints ULuaArrayHelper

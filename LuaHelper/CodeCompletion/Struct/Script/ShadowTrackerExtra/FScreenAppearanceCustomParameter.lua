@@ -1,0 +1,3 @@
+---@class FScreenAppearanceCustomParameter
+---@field Material UMaterialInterface
+---@field Duration float

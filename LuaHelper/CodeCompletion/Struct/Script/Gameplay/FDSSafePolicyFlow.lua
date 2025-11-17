@@ -1,0 +1,9 @@
+---@class FDSSafePolicyFlow
+---@field UID FString
+---@field PolicyName FString
+---@field ReportCount int32
+---@field PunishSwitch int32
+---@field PunishOn int32
+---@field ReportType int32
+---@field CheckTimes ULuaArrayHelper
+---@field ExtStr FString

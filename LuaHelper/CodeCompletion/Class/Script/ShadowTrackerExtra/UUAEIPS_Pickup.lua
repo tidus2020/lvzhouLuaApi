@@ -1,0 +1,4 @@
+---@class UUAEIPS_Pickup:UUAEProductionStrategy
+---@field PickupSpotGroupProperties ULuaArrayHelper
+---@field SpotRateCurve UCurveFloat
+---@field RateCurve UCurveFloat

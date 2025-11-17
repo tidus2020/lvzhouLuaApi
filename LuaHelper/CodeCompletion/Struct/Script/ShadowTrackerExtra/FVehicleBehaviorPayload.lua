@@ -1,0 +1,5 @@
+---@class FVehicleBehaviorPayload
+---@field VehiclePawn APawn
+---@field BehaviorTree UBehaviorTree
+---@field BlackboardData UBlackboardData
+---@field StartingPath FWaypointNetworkConnection

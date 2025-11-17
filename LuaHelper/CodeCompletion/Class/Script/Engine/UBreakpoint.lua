@@ -1,0 +1,6 @@
+---@class UBreakpoint:UObject
+---@field bEnabled uint8
+---@field Node UEdGraphNode
+---@field bStepOnce uint8
+---@field bStepOnce_WasPreviouslyDisabled uint8
+---@field bStepOnce_RemoveAfterHit uint8

@@ -1,0 +1,8 @@
+---@class EParticleCollisionComplete
+---@field EPCC_Kill int32
+---@field EPCC_Freeze int32
+---@field EPCC_HaltCollisions int32
+---@field EPCC_FreezeTranslation int32
+---@field EPCC_FreezeRotation int32
+---@field EPCC_FreezeMovement int32
+---@field EPCC_MAX int32

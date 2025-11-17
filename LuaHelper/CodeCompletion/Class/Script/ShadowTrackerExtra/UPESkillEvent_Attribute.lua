@@ -1,0 +1,4 @@
+---@class UPESkillEvent_Attribute:UPESkillEventBase
+---@field AttrValueChangedDelegate ULuaDelegateAttrValueChangedDelegate
+---@field GameAttribute FGameAttributeContainer
+---@field CurrentValue FFloatSetter

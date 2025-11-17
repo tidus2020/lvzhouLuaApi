@@ -1,0 +1,6 @@
+---@class FMovieScene2DTransformSectionTemplate
+---@field Translation FRichCurve
+---@field Rotation FRichCurve
+---@field Scale FRichCurve
+---@field Shear FRichCurve
+---@field BlendType EMovieSceneBlendType

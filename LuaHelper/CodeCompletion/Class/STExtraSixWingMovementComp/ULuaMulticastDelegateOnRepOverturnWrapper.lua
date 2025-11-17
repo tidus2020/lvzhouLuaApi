@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepOverturnWrapper
+---@field Add:fun(Callback:fun(PreviousOverturnWrapper:FOverturnWrapper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PreviousOverturnWrapper:FOverturnWrapper),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class UVehicleCraftParachuteComponent:UBaseParachuteComponent
+---@field GetOwnerController:fun():ASTExtraPlayerController
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter
+---@field GetOwnerVehicleCraft:fun():AVehicleCraftCharacter

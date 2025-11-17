@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleApplyUISkin
+---@field Add:fun(Callback:fun(NewVehicleUISkin:UVehicleUISkin),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewVehicleUISkin:UVehicleUISkin),DelegateWrapper:UObject)

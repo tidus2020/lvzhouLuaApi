@@ -1,0 +1,5 @@
+---@class UMaterialExpressionTemporalSobol:UMaterialExpression
+---@field Index FExpressionInput
+---@field Seed FExpressionInput
+---@field ConstIndex uint32
+---@field ConstSeed FVector2D

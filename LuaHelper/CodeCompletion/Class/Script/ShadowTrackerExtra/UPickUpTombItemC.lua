@@ -1,0 +1,5 @@
+---@class UPickUpTombItemC:UUAEUserWidget
+---@field SetBoxColumn:fun(BoxColumn:int32)
+---@field SetParentToBpC:fun(parentWidgetC:UUserWidget)
+---@field UpdateTombBoxItem:fun(Box:APlayerTombBox,Count:int32)
+---@field PanelWidget UPanelWidget

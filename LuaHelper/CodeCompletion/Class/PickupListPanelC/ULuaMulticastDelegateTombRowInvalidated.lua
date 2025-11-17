@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTombRowInvalidated
+---@field Add:fun(Callback:fun(Item:UUAEUserWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Item:UUAEUserWidget),DelegateWrapper:UObject)

@@ -1,0 +1,9 @@
+---@class ACarRacingCheckpointActor:AActor
+---@field OverlapComponent UBoxComponent
+---@field TextRenderComponent UTextRenderComponent
+---@field AssociatedRoadActor ACarRacingRoadActor
+---@field CheckPointID int32
+---@field NextCheckpointActors ULuaArrayHelper
+---@field bIsStart bool
+---@field bIsFinal bool
+---@field DisplayTextSize float

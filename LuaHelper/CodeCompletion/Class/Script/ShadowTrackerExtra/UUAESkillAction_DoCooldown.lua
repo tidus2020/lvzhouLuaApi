@@ -1,0 +1,3 @@
+---@class UUAESkillAction_DoCooldown:UUAESkillAction
+---@field coolDownIndex int32
+---@field bCoolDownOnlyOk bool

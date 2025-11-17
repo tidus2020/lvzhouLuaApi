@@ -1,0 +1,2 @@
+---@class FProjectileInstanceData
+---@field ProjectileClass UClass

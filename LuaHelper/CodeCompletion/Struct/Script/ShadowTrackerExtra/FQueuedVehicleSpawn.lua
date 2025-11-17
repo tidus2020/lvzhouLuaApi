@@ -1,0 +1,7 @@
+---@class FQueuedVehicleSpawn
+---@field Id FGuid
+---@field SpawnId FString
+---@field VehicleClass UClass
+---@field BehaviorTree UBehaviorTree
+---@field BlackboardData UBlackboardData
+---@field SpawnSettings FSpawnFilter

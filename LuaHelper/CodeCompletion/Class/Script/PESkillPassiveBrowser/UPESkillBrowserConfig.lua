@@ -1,0 +1,6 @@
+---@class UPESkillBrowserConfig:UObject
+---@field WindowSize FVector2D
+---@field LastOpenedDirectory FString
+---@field CustomSearchDirectories ULuaArrayHelper
+---@field BlueprintSavePath FString
+---@field GameplayConfigs ULuaArrayHelper

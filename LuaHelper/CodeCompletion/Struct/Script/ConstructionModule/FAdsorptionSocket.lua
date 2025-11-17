@@ -1,0 +1,5 @@
+---@class FAdsorptionSocket
+---@field SocketPos FVector
+---@field OffsetYaw int32
+---@field AvailableBuildingIDs ULuaArrayHelper
+---@field AvailableDistance int32

@@ -1,0 +1,16 @@
+---@class ULeftQueueControlWidget:UUAEUserWidget
+---@field CleanInnerData:fun()
+---@field CheckRefreshExecuteInfo:fun()
+---@field OnHandleExecuteInfosData:fun(Index:int32)
+---@field LoadAssetsSucCallBack:fun(LoadedObjects:ULuaArrayHelper,resID:int32):ULuaArrayHelper
+---@field GetAssetsResPathsC:fun(AssetsPaths:ULuaArrayHelper,RecordData:FClientFatalDamageRecordData):ULuaArrayHelper
+---@field GetAssetsResPaths:fun(AssetsPaths:ULuaArrayHelper,RecordData:FClientFatalDamageRecordData):ULuaArrayHelper
+---@field CheckExecuteInfos:fun(RecordInfo:FClientFatalDamageRecordData)
+---@field MaxShowItemCount int32
+---@field bGlobalObserverMode bool
+---@field CurWidgetItems ULuaArrayHelper
+---@field CurShowInfos ULuaArrayHelper
+---@field LoadedResMap ULuaMapHelper
+---@field LoadAssetsListSucDelegate ULuaDelegateLoadAssetsListSucDelegate
+---@field DeadBoxTableName FString
+---@field AnchorTableName FString

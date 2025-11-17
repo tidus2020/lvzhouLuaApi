@@ -1,0 +1,23 @@
+---@class ASimulateRouteActor:AMoveablePlatformBaseActor
+---@field OnRep_ServerRouteTimes:fun()
+---@field AddTagsToRouteActorAndComponents:fun(InTagsList:ULuaArrayHelper)
+---@field GetRouteVelocity:fun():float
+---@field StartRoute:fun(InRouteData:FRepRouteData)
+---@field OnRep_RouteData:fun()
+---@field ReceiveOnRouteConfirmed:fun()
+---@field ReceiveOnStartRoute:fun()
+---@field ReceiveOnStopRoute:fun()
+---@field GetIsMoving:fun():bool
+---@field RepRouteData FRepRouteData
+---@field OnStopRouteDelegate ULuaMulticastDelegateOnStopRouteDelegate
+---@field OnStartRouteDelegate ULuaMulticastDelegateOnStartRouteDelegate
+---@field ServerRouteTimes float
+---@field LocalRouteTimes float
+---@field ServerClientMaxTimeDif float
+---@field MarkType int32
+---@field MarkInWhichMap EAddMarkFlag
+---@field bShouldSetRotation bool
+---@field UpdateInterval float
+---@field ServerClientMinTimeDif float
+---@field ClientSlowdownRate float
+---@field ActionLogicTag FString

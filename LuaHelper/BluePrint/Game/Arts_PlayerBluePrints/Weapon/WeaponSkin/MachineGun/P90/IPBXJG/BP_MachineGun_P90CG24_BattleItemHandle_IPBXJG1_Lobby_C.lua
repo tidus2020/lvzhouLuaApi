@@ -1,0 +1,1 @@
+---@class BP_MachineGun_P90CG24_BattleItemHandle_IPBXJG1_Lobby_C:UBackpackWeaponHandle

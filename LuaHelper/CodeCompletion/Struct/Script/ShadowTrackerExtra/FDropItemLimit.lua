@@ -1,0 +1,2 @@
+---@class FDropItemLimit
+---@field DropItemLimits ULuaArrayHelper

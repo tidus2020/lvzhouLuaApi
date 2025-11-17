@@ -1,0 +1,3 @@
+---@class FLocationBoneSocketInfo
+---@field BoneSocketName FName
+---@field Offset FVector

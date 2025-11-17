@@ -1,0 +1,1 @@
+---@class USecondCollisionCapsuleComponent:UCapsuleComponent

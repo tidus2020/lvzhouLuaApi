@@ -1,0 +1,5 @@
+---@class FFireEventConfig
+---@field EventID int32
+---@field RandomOccur float
+---@field RandomTimeRange float
+---@field EventParam int32

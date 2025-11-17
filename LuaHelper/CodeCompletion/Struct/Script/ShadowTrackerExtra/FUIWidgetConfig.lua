@@ -1,0 +1,9 @@
+---@class FUIWidgetConfig
+---@field ZOrder int32
+---@field MarginData FMargin
+---@field AnchorsData FAnchors
+---@field Position FVector2D
+---@field MountName FString
+---@field MountOuterName FString
+---@field bMountUIRoot bool
+---@field UIWidgetClass UClass

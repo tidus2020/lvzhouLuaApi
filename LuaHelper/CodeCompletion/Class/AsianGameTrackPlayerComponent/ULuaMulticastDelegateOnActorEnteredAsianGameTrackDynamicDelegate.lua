@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorEnteredAsianGameTrackDynamicDelegate
+---@field Add:fun(Callback:fun(Sender:UAsianGameTrackPlayerComponent,Track:UAsianGameTrackComponent,Actor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UAsianGameTrackPlayerComponent,Track:UAsianGameTrackComponent,Actor:AActor),DelegateWrapper:UObject)

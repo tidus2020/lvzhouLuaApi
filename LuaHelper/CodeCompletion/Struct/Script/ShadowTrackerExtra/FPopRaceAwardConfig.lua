@@ -1,0 +1,7 @@
+---@class FPopRaceAwardConfig
+---@field PassDoor int32
+---@field CharacterNum int32
+---@field ItemIDList ULuaArrayHelper
+---@field DropBoxIDList ULuaArrayHelper
+---@field DropItemCurrentCount int32
+---@field DropItemElapse float

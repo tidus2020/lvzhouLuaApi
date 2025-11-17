@@ -1,0 +1,5 @@
+---@class FItemBPClass_TabRes
+---@field ID int32
+---@field CName FString
+---@field Path FString
+---@field Wrapper FString

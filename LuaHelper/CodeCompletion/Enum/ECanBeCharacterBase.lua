@@ -1,0 +1,5 @@
+---@class ECanBeCharacterBase
+---@field ECB_No int32
+---@field ECB_Yes int32
+---@field ECB_Owner int32
+---@field ECB_MAX int32

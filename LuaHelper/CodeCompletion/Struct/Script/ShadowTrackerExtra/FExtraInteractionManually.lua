@@ -1,0 +1,6 @@
+---@class FExtraInteractionManually
+---@field Interactor UObject
+---@field TargetObject UObject
+---@field AreaIndicator UObject
+---@field DataOrigin EInteractionDataOrigin
+---@field InteractionAdapter UPreciseInteractionAdapter

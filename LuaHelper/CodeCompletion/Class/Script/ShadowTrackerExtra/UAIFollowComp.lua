@@ -1,0 +1,16 @@
+---@class UAIFollowComp:UActorComponent
+---@field LockSpeedTypeAndValue:fun(bInLockSpeedTypeAndValue:bool)
+---@field LockSpeedType:fun(InLockedSpeedType:EAIFollowSpeedType,bInLockSpeedType:bool)
+---@field GetCurFormationType:fun():EAIFollowFormationType
+---@field GetSyncSpeed:fun():EAIFollowSpeedType
+---@field GetCurSpeed:fun():EAIFollowSpeedType
+---@field GetFollowLocation:fun(FollowLocation:FVector,RaycastAngle:int32):int32,FVector,int32
+---@field SetInFollowStatus:fun(bInFollowStatus:bool)
+---@field GetInFollowStatus:fun():bool
+---@field SetEnableFollow:fun(bInEnableFollow:bool)
+---@field ChangeFollowPlayer:fun(InFollowPawn:ASTExtraCharacter)
+---@field Init:fun(InOwnerAIC:AAIController,InOwnerPawn:ASTExtraSimpleCharacter,InOwnerPlayer:ASTExtraCharacter,InFollowPawn:ASTExtraCharacter)
+---@field FollowPartnerDataConfig FAIFollowDataConfig
+---@field OwnerPlayerBBName FName
+---@field FollowPawnBBName FName
+---@field FollowStatusBBName FName

@@ -1,0 +1,3 @@
+---@class FHitEffectConfig
+---@field HitEffectType int32
+---@field HitEffectColor int32

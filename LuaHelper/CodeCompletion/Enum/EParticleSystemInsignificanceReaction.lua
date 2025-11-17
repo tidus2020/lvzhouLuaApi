@@ -1,0 +1,6 @@
+---@class EParticleSystemInsignificanceReaction
+---@field Auto int32
+---@field Complete int32
+---@field DisableTick int32
+---@field DisableTickAndKill int32
+---@field Num int32

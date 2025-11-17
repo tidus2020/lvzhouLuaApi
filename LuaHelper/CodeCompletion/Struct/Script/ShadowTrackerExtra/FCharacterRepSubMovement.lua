@@ -1,0 +1,10 @@
+---@class FCharacterRepSubMovement
+---@field LocationX uint16
+---@field LocationY uint16
+---@field LocationZ uint16
+---@field LinearVelocity FVector
+---@field Rotation FRotator
+---@field AngularVelocity FVector
+---@field bSimulatedPhysicSleep uint8
+---@field bRepPhysics uint8
+---@field bEnableSerializeSeparate uint8

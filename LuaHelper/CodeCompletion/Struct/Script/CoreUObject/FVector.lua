@@ -1,0 +1,4 @@
+---@class FVector
+---@field X float
+---@field Y float
+---@field Z float

@@ -1,0 +1,3 @@
+---@class UParallelLevelManager:UObject
+---@field OnUnLoadStreamLevelCompleted:fun()
+---@field OnLoadStreamLevelCompleted:fun()

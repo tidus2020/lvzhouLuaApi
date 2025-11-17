@@ -1,0 +1,4 @@
+---@class UUAESkillPicker_InfectionFireFan:UUAESkillPicker_Fan
+---@field BreakSphereLength ULuaArrayHelper
+---@field BreakSphereRadius ULuaArrayHelper
+---@field MinFailedTraceTime int32

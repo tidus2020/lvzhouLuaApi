@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInfPlayerLevelUp
+---@field Add:fun(Callback:fun(PlayerUID:uint64,Level:int32,bRealTime:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerUID:uint64,Level:int32,bRealTime:bool),DelegateWrapper:UObject)

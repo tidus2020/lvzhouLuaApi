@@ -1,0 +1,3 @@
+---@class FTrainingStatisticsItem
+---@field ItemName FString
+---@field ItemValue float

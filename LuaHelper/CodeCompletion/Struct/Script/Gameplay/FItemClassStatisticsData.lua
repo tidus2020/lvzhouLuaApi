@@ -1,0 +1,7 @@
+---@class FItemClassStatisticsData
+---@field ItemPath FString
+---@field bValidPath bool
+---@field ItemCount int32
+---@field ItemTogetherPath FString
+---@field ItemTogetherCount int32
+---@field bValidTogetherPath bool

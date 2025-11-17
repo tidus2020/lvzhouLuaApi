@@ -1,0 +1,2 @@
+---@class UInterpTrackInstVectorProp:UInterpTrackInstProperty
+---@field ResetVector FVector

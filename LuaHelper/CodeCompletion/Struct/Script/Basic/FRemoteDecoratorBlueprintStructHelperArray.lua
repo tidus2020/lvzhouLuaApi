@@ -1,0 +1,3 @@
+---@class FRemoteDecoratorBlueprintStructHelperArray
+---@field Decorators ULuaArrayHelper
+---@field bIsClass bool

@@ -1,0 +1,2 @@
+---@class USecurityLogWeaponCollector:UActorComponent
+---@field OwnerCH ASTExtraBaseCharacter

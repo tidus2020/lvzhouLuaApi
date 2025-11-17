@@ -1,0 +1,9 @@
+---@class UPlatformInterfaceWebResponse:UObject
+---@field GetHeaderValue:fun(HeaderName:FString):FString
+---@field GetHeader:fun(HeaderIndex:int32,Header:FString,Value:FString):FString:FString
+---@field GetNumHeaders:fun():int32
+---@field OriginalURL FString
+---@field ResponseCode int32
+---@field Tag int32
+---@field StringResponse FString
+---@field BinaryResponse ULuaArrayHelper

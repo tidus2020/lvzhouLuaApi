@@ -1,0 +1,3 @@
+---@class UUGCBattleItemInstanceDataRepProxy_Backpack:UUGCBattleItemInstanceDataRepProxy
+---@field CareItem:fun(InstanceID:FItemDefineID):bool
+---@field BackpackComponent UBackpackComponentV2

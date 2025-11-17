@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDropItem
+---@field Add:fun(Callback:fun(ItemActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemActor:AActor),DelegateWrapper:UObject)

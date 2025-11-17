@@ -1,0 +1,8 @@
+---@class UOnHurtEffectsDataAsset:UDataAsset
+---@field Particle FOnHurtEffect_Particle
+---@field Sound FOnHurtEffect_Sound
+---@field CameraShake FOnHurtEffect_CameraShake
+---@field Fresnel FOnHurtEffect_Fresnel
+---@field HitBack FOnHurtEffect_HitBack
+---@field OnHurtEffectHandlerClass UClass
+---@field OnHurtEffectHandlerPool ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FFunctionParameter
+---@field BlockType UClass
+---@field Editor_OnParamChange FString

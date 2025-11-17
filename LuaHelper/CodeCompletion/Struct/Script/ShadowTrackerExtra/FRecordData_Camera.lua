@@ -1,0 +1,4 @@
+---@class FRecordData_Camera
+---@field FOV float
+---@field Location FVector
+---@field Rotation FRotator

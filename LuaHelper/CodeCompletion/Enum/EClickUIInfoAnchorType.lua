@@ -1,0 +1,6 @@
+---@class EClickUIInfoAnchorType
+---@field Custom int32
+---@field DefaultPoint int32
+---@field Down int32
+---@field Up int32
+---@field CheckIn int32

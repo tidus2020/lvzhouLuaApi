@@ -1,0 +1,4 @@
+---@class ENodeAdvancedPins
+---@field NoPins int32
+---@field Shown int32
+---@field Hidden int32

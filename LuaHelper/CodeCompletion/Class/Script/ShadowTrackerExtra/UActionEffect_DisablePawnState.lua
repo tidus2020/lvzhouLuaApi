@@ -1,0 +1,3 @@
+---@class UActionEffect_DisablePawnState:UActionEffect
+---@field DisablePawnStateList ULuaArrayHelper
+---@field DisablePawnDynamicStateList ULuaArrayHelper

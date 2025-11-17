@@ -1,0 +1,1 @@
+---@class UMatineeTrackBoolPropHelper:UInterpTrackHelper

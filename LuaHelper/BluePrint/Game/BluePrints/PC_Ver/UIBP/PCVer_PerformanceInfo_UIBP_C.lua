@@ -1,0 +1,18 @@
+---@class PCVer_PerformanceInfo_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_FrameRate UCanvasPanel
+---@field CanvasPanel_NetworkDelay UCanvasPanel
+---@field CanvasPanel_PacketLoss UCanvasPanel
+---@field CanvasPanel_Temperature UCanvasPanel
+---@field HorizontalBox_PCInfo UHorizontalBox
+---@field TextBlock_FrameRate UTextBlock
+---@field TextBlock_FrameRateValue UTextBlock
+---@field TextBlock_NetworkDelay UTextBlock
+---@field TextBlock_NetworkDelayValue UTextBlock
+---@field TextBlock_PacketLoss UTextBlock
+---@field TextBlock_PacketLossValue UTextBlock
+---@field TextBlock_Temperature UTextBlock
+---@field TextBlock_TemperatureValue UTextBlock
+---@field TextColor_Threshold_White FSlateColor
+---@field TextColor_Threshold_Yellow FSlateColor
+---@field TextColor_Threshold_Red FSlateColor

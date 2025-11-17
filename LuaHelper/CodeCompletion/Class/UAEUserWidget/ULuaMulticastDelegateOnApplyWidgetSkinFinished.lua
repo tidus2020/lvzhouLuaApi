@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnApplyWidgetSkinFinished
+---@field Add:fun(Callback:fun(Skin:UWidgetSkin),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Skin:UWidgetSkin),DelegateWrapper:UObject)

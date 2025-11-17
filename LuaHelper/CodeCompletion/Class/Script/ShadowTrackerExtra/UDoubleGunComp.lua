@@ -1,0 +1,15 @@
+---@class UDoubleGunComp:UWeaponLogicBaseComponent
+---@field ModifyNeedPlaySwapAnim:fun(bPlay:bool)
+---@field GetCurClipNumInOtherHand:fun():int32
+---@field GetCurClipNumInMainHand:fun():int32
+---@field SwapGunOnServer:fun(bApplySwap:bool)
+---@field GetNextShootUsingOtherHandClip:fun():bool
+---@field CacheShootWeapon ASTExtraShootWeapon
+---@field CacheShadowWeapon ASTExtraShadowWeapon
+---@field CurBulletNumInOtherHandClip int32
+---@field SyncCurBulletNumInOtherHandClip int32
+---@field bCacheLastShootUsingOtherHandClip bool
+---@field bHasSwappedGun bool
+---@field SyncSwapData FDoubleGunSwapData
+---@field bNeedPlaySwapAnim bool
+---@field CachedLocalFireTypeStatus ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class FScratchInfo
+---@field Size float
+---@field RandomSizeRange FVector2D
+---@field LerpStep float
+---@field Duration float
+---@field bAutoAdjustSize bool
+---@field MaxCount int32

@@ -1,0 +1,28 @@
+---@class UBigWorldTaskAction:UUniversalTaskNode
+---@field ChangeTargetProgress:fun(InValue:int32):bool
+---@field HasAuthority:fun():bool
+---@field SetCurNodeState:fun(NodeState:EBigWorldTaskNodeState)
+---@field RunNextPin:fun(PinIdx:int32)
+---@field RestoreInfo:fun()
+---@field GenerateParamName:fun(BehaviorName:FString,NodeID:int32,TaskID:int32):FName
+---@field GetBWTask:fun():UBigWorldTask
+---@field GetBWTaskController:fun():UBigWorldTaskController
+---@field OnStopTrace:fun()
+---@field OnTraceTask:fun()
+---@field OnReceiveServerSendBlackboardInfo:fun(InBlackboard:ULuaArrayHelper)
+---@field OnReceiveClientRequestBlackboardInfo:fun()
+---@field OnReceiveVerificationMsg:fun(InResult:bool,CustomEvent:FBigWorldTaskCustomMsg)
+---@field OnReceiveClientMsg:fun(InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field OnPreDestory:fun()
+---@field OnEndPlay:fun()
+---@field OnBeginPlay:fun()
+---@field GetExtraPinName:fun(PinIdx:int32,Desc:FString):FString
+---@field GetExtraPinNumber:fun(num:int32):int32
+---@field NodeOutPinNumber int32
+---@field OutPinNames ULuaArrayHelper
+---@field NodeShowName FString
+---@field NodeCategory FString
+---@field NodeIdx int32
+---@field TargetProgress int32
+---@field bNeedDSControl bool
+---@field bEnableTick bool

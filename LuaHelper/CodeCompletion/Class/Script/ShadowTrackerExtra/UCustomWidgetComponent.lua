@@ -1,0 +1,16 @@
+---@class UCustomWidgetComponent:UWidgetComponent
+---@field Clear:fun()
+---@field UpdateMaterialDisableDepthTest:fun()
+---@field SetMaterialDisableDepthTest:fun(bInDisableDepthTest:bool)
+---@field SetupAttachMeshComponent:fun(MeshComp:UMeshComponent,AttachSocket:FName,RelativeTrans:FTransform)
+---@field GetAttachedMeshComponent:fun():UMeshComponent
+---@field CreateParticle:fun(ParticleRes:UParticleSystem,MeshComp:UMeshComponent,SocketName:FName,RelativeTrans:FTransform)
+---@field GetBindOwner:fun():AActor
+---@field BindOwner:fun(Owner:AActor)
+---@field BindEvent:fun(bShowWidget:bool)
+---@field OwnerActor AActor
+---@field AttachedMeshComponent UMeshComponent
+---@field UIParticleComp UParticleSystemComponent
+---@field SurfaceEffectMesh UStaticMeshComponent
+---@field bDisableDepthTest bool
+---@field bNeedTickCustomWidget bool

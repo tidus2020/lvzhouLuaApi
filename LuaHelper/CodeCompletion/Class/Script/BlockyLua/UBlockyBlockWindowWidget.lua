@@ -1,0 +1,11 @@
+---@class UBlockyBlockWindowWidget:UUAEUserWidget
+---@field RemoveCollectListItem:fun()
+---@field CollectListItem:fun()
+---@field ScrollToCategory:fun(categoryIndex:int32)
+---@field FilterWithBlockyMenuItem:fun(menuItem:UBlockyMenuItemObject,MenuItemWidget:UBlockyMenuItemWidget)
+---@field SetWidgetBPToShow:fun(widget:UUserWidget)
+---@field SetWidgetCustomToShow:fun(item_Custom:UBlockyMenuItemObject_Custom)
+---@field SetWidgetVariableToShow:fun(item_Variable:UBlockyMenuItemObject_Variable)
+---@field SetWidgetCommonToShow:fun(menuItem:UBlockyMenuItemObject)
+---@field GraphData UBlockyGraphData
+---@field WidgetToPaint UBlockyBlockListWidget

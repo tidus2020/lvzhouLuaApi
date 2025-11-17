@@ -1,0 +1,4 @@
+---@class FWeatherParameters_PostProcess
+---@field bEnablePostProcess bool
+---@field ACESParameters ULuaArrayHelper
+---@field RenderStyleToPPSMapping ULuaMapHelper

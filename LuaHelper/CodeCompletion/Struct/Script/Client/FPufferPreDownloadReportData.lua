@@ -1,0 +1,6 @@
+---@class FPufferPreDownloadReportData
+---@field Patchfile FString
+---@field PatchfileMd5 FString
+---@field PatchMatchMd5 FString
+---@field SourceExist FString
+---@field TargetExist FString

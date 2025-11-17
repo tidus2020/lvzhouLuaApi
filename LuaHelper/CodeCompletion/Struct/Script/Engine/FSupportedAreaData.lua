@@ -1,0 +1,4 @@
+---@class FSupportedAreaData
+---@field AreaClassName FString
+---@field AreaID int32
+---@field AreaClass UClass

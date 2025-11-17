@@ -1,0 +1,1 @@
+---@class FAvatarBuffParam_Player

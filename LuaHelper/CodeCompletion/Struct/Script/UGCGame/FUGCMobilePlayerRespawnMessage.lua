@@ -1,0 +1,2 @@
+---@class FUGCMobilePlayerRespawnMessage
+---@field Controller AController

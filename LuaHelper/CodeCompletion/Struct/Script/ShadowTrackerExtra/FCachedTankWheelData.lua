@@ -1,0 +1,4 @@
+---@class FCachedTankWheelData
+---@field WheelsInAir bool
+---@field WheelSuspensionOffset float
+---@field WheelContactMaterial UPhysicalMaterial

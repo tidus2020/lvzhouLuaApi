@@ -1,0 +1,4 @@
+---@class UGameEngine:UEngine
+---@field MaxDeltaTime float
+---@field ServerFlushLogInterval float
+---@field GameInstance UGameInstance

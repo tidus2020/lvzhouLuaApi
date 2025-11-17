@@ -1,0 +1,23 @@
+---@class UBotModeComponent:UActorComponent
+---@field ForceSyncAIState:fun(PlayerKey:uint32)
+---@field GetMapName:fun():FString
+---@field OnGameModeInitFinished:fun()
+---@field GetCachedList:fun():ULuaArrayHelper
+---@field IsStateCached:fun(PlayerKey:uint32):bool
+---@field GetCachedInnerStateData:fun(PlayerKey:uint32):ULuaArrayHelper
+---@field GetCachedStateData:fun(PlayerKey:uint32):ULuaArrayHelper
+---@field GetInstance fun(GameModeBase:AGameModeBase):UBotModeComponent
+---@field AddBotConnection:fun(BotConnection:UBotConnection):bool
+---@field GetBotConnection:fun(BotType:FString):UBotConnection
+---@field GetRPC:fun():UBotRPC
+---@field StateSyncIntervalOnline int32
+---@field StateSyncIntervalTraining int32
+---@field BotRPC UBotRPC
+---@field BotConnections ULuaArrayHelper
+---@field ServiceProviders FString
+---@field CachedStatePerFrame ULuaMapHelper
+---@field MLAIModeId uint32
+---@field StateSyncInterval int32
+---@field bTrainingMode bool
+---@field TrainingModePerFrameLimitMin int32
+---@field TimerTickRate int32

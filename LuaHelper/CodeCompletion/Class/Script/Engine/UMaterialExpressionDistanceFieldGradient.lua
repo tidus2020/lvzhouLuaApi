@@ -1,0 +1,2 @@
+---@class UMaterialExpressionDistanceFieldGradient:UMaterialExpression
+---@field Position FExpressionInput

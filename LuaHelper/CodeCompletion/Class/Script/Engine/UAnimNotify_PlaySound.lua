@@ -1,0 +1,6 @@
+---@class UAnimNotify_PlaySound:UAnimNotify
+---@field Sound USoundBase
+---@field VolumeMultiplier float
+---@field PitchMultiplier float
+---@field bFollow uint8
+---@field AttachName FName

@@ -1,0 +1,2 @@
+---@class UAimOffsetViewComponent:UOnlyActorComponent
+---@field SetUseEyeLocation:fun(InValue:bool)

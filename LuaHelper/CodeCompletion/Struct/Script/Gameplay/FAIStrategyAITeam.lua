@@ -1,0 +1,2 @@
+---@class FAIStrategyAITeam
+---@field teamMember ULuaArrayHelper

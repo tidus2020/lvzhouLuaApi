@@ -1,0 +1,5 @@
+---@class FMatrix
+---@field XPlane FPlane
+---@field YPlane FPlane
+---@field ZPlane FPlane
+---@field WPlane FPlane

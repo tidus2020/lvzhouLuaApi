@@ -1,0 +1,2 @@
+---@class FGM
+---@field GrassEnable uint8

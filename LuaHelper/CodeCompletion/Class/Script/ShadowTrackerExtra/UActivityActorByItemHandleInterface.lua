@@ -1,0 +1,5 @@
+---@class UActivityActorByItemHandleInterface:UInterface
+---@field SetItemUsingInfo:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason)
+---@field OnStopUse:fun(PC:ASTExtraPlayerController)
+---@field OnStartUse:fun(PC:ASTExtraPlayerController)
+---@field SetItemHandle:fun(Handle:UBackpackActivityActorItemHandle)

@@ -1,0 +1,9 @@
+---@class USoundCue:USoundBase
+---@field bOverrideAttenuation uint8
+---@field FirstNode USoundNode
+---@field VolumeMultiplier float
+---@field PitchMultiplier float
+---@field AttenuationOverrides FSoundAttenuationSettings
+---@field AllNodes ULuaArrayHelper
+---@field SoundCueGraph UEdGraph
+---@field SubtitlePriority float

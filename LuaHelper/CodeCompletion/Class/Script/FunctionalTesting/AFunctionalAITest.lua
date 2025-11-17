@@ -1,0 +1,12 @@
+---@class AFunctionalAITest:AFunctionalTest
+---@field IsOneOfSpawnedPawns:fun(Actor:AActor):bool
+---@field SpawnSets ULuaArrayHelper
+---@field SpawnLocationRandomizationRange float
+---@field SpawnedPawns ULuaArrayHelper
+---@field PendingDelayedSpawns ULuaArrayHelper
+---@field OnAISpawned ULuaMulticastDelegateOnAISpawned
+---@field OnAllAISPawned ULuaMulticastDelegateOnAllAISPawned
+---@field NavMeshDebugOrigin FVector
+---@field NavMeshDebugExtent FVector
+---@field bWaitForNavMesh uint8
+---@field bDebugNavMeshOnTimeout uint8

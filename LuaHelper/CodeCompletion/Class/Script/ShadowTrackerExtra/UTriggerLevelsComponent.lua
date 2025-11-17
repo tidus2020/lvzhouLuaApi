@@ -1,0 +1,19 @@
+---@class UTriggerLevelsComponent:UActorComponent
+---@field OnRep_DebugForCurTriggerLevelName:fun()
+---@field BuildDebugCurTriggerLevelName:fun()
+---@field UpdateClientBlackList:fun(InClientBlackList:ULuaArrayHelper)
+---@field UpdateClientWhiteList:fun(InClientWhiteList:ULuaArrayHelper)
+---@field ActiveTriggerLevels ULuaArrayHelper
+---@field TickInterval float
+---@field ClientCheckDistance float
+---@field LevelCheckWhiteList ULuaArrayHelper
+---@field LODOnlyLevelDirPaths ULuaArrayHelper
+---@field LevelDirector AUAELevelDirector
+---@field OnRepActiveTriggerCheckEnable bool
+---@field CheckTriggerLevelName ULuaArrayHelper
+---@field CheckTriggerLevelNum int32
+---@field ReactiveAppReportDelay float
+---@field DebugForCurTriggerLevelName ULuaArrayHelper
+---@field DebugForCurTriggerLevelNameChange ULuaMulticastDelegateDebugForCurTriggerLevelNameChange
+---@field OnTriggerLevelLoadDelegate ULuaMulticastDelegateOnTriggerLevelLoadDelegate
+---@field OnTriggerLevelUnloadDelegate ULuaMulticastDelegateOnTriggerLevelUnloadDelegate

@@ -1,0 +1,3 @@
+---@class ESkillEditorSperatorMode
+---@field SE_SPERATOR_MODE_AVARAGE int32
+---@field SE_SPERATOR_MODE_DOUBLE_ACTION int32

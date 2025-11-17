@@ -1,0 +1,2 @@
+---@class UUniversalTaskCompositeNode:UUniversalTaskActionNode
+---@field ConditionRoot UUniversalTaskConditionNode

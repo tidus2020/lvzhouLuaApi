@@ -1,0 +1,6 @@
+---@class EClientFatalItemType
+---@field ENormalType int32
+---@field EPlayerPrompt int32
+---@field EBeMaxKiller int32
+---@field EKLJEscape int32
+---@field EObGmKill int32

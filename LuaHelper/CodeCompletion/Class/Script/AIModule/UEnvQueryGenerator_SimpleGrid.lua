@@ -1,0 +1,4 @@
+---@class UEnvQueryGenerator_SimpleGrid:UEnvQueryGenerator_ProjectedPoints
+---@field GridSize FAIDataProviderFloatValue
+---@field SpaceBetween FAIDataProviderFloatValue
+---@field GenerateAround UClass

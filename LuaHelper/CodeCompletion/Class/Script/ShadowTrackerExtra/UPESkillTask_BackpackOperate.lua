@@ -1,0 +1,5 @@
+---@class UPESkillTask_BackpackOperate:UPESkillTaskPeriod
+---@field OperateType EPESkillTaskBackpackOperateType
+---@field ItemIDWrapper FIntGetter
+---@field EnableTips bool
+---@field ForceOperate bool

@@ -1,0 +1,18 @@
+---@class USTExtrDriftVehicleAnimInstance:USTVehicleAnimInstance
+---@field DriftComp UVehicleDriftComponent
+---@field MaxDriftDropLength float
+---@field RiseRate float
+---@field DownRate float
+---@field CurRightDropLength float
+---@field CurLeftDropLength float
+---@field YawVelocityRange float
+---@field OutBodyRollRange float
+---@field MinDriftTireAngel float
+---@field MaxDriftTireAngel float
+---@field ShowBodyRoll float
+---@field CalcTireAngelFlag float
+---@field ShowTireAngel float
+---@field bDriftState bool
+---@field CurSlipAngel float
+---@field bCalcTireAngleCPP bool
+---@field ShowWheelPitchRotation float

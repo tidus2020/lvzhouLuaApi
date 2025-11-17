@@ -1,0 +1,5 @@
+---@class EOffsetDisVerifyRet
+---@field EOffsetDisVerifyRet_OK int32
+---@field EOffsetDisVerifyRet_FailedDis1 int32
+---@field EOffsetDisVerifyRet_FailedDis2 int32
+---@field EOffsetDisVerifyRet_FailedDis3 int32

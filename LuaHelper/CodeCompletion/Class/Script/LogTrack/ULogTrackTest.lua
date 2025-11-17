@@ -1,0 +1,5 @@
+---@class ULogTrackTest:UBlueprintFunctionLibrary
+---@field LogTrackTest_Profile_TestException fun()
+---@field LogTrackTest_Profile_NoString_1 fun()
+---@field LogTrackTest_LogFormat fun()
+---@field SetCanLog fun(canLog:bool)

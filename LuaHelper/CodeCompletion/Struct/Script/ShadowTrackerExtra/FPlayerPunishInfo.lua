@@ -1,0 +1,5 @@
+---@class FPlayerPunishInfo
+---@field bPunished bool
+---@field PunishSchemeNum uint32
+---@field TotalPunishTime uint32
+---@field PunishInfo ULuaMapHelper

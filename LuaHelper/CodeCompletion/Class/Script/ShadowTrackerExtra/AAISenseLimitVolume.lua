@@ -1,0 +1,1 @@
+---@class AAISenseLimitVolume:AVolume

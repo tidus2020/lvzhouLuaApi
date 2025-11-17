@@ -1,0 +1,4 @@
+---@class EGameplayCondition_SpeedType
+---@field EGameplayCondition_SpeedType_All int32
+---@field EGameplayCondition_SpeedType_Horizontal int32
+---@field EGameplayCondition_SpeedType_Vertical int32

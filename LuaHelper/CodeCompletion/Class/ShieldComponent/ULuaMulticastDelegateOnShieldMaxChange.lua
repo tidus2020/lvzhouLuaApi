@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShieldMaxChange
+---@field Add:fun(Callback:fun(PrevValue:float,NewValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PrevValue:float,NewValue:float),DelegateWrapper:UObject)

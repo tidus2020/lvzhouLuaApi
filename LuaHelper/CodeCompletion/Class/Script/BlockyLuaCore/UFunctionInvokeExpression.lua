@@ -1,0 +1,12 @@
+---@class UFunctionInvokeExpression:UExpressionBase
+---@field SetComment fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetReturnValue fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetArguments fun(ptr:FBlockyLuaHandle,value:ULuaArrayHelper)
+---@field SetFunctionName fun(ptr:FBlockyLuaHandle,value:FString)
+---@field SetHost fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field GetComment fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetReturnValue fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetArguments fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetFunctionName fun(ptr:FBlockyLuaHandle):FString
+---@field GetHost fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateFunctionInvokeExpression fun():FBlockyLuaHandle

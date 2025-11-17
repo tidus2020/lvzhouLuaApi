@@ -1,0 +1,1 @@
+---@class BP_Other_PKM_BattleItemHandle_YR_Lobby_C:UBackpackWeaponHandle

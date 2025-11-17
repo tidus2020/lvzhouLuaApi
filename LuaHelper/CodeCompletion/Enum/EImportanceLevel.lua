@@ -1,0 +1,9 @@
+---@class EImportanceLevel
+---@field IL_Off int32
+---@field IL_Lowest int32
+---@field IL_Low int32
+---@field IL_Normal int32
+---@field IL_High int32
+---@field IL_Highest int32
+---@field TEMP_BROKEN2 int32
+---@field EImportanceLevel_MAX int32

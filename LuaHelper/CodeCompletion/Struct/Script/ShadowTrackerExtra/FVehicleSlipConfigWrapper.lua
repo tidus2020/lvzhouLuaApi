@@ -1,0 +1,3 @@
+---@class FVehicleSlipConfigWrapper
+---@field InSlipState bool
+---@field VehicleSlipConfig FVehicleSlipConfig

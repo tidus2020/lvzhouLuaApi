@@ -1,0 +1,11 @@
+---@class FAnimNode_UseCachedBoneTransform
+---@field Source FPoseLink
+---@field BoneToUseBeforeCache FBoneReference
+---@field CacheFlagName FName
+---@field bModifyBoneTransformInNode bool
+---@field bUseTranslation bool
+---@field bUseTranslationX bool
+---@field bUseTranslationY bool
+---@field bUseTranslationZ bool
+---@field bUseRotation bool
+---@field CachedUseBoneTransform FTransform

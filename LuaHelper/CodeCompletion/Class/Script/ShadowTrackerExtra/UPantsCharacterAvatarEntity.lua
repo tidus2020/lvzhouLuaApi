@@ -1,0 +1,3 @@
+---@class UPantsCharacterAvatarEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper

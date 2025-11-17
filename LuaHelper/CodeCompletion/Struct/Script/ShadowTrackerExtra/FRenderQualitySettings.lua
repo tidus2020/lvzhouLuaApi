@@ -1,0 +1,6 @@
+---@class FRenderQualitySettings
+---@field RenderQualitySetting ERenderQuality
+---@field RenderStyleSetting ERenderStyle
+---@field RenderMSAASetting bool
+---@field TeamQualityEnhanceSetting int32
+---@field IsClassicalSetting bool

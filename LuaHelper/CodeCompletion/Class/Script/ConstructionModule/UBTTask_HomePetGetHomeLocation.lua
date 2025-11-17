@@ -1,0 +1,4 @@
+---@class UBTTask_HomePetGetHomeLocation:UBTTaskNode
+---@field InGetHomeLocationType EHomePetGetHomeLocationType
+---@field OutHomeLoc FBlackboardKeySelector
+---@field OutHomeRot FBlackboardKeySelector

@@ -1,0 +1,37 @@
+---@class UActorMarkComponent:UActorComponent
+---@field OnSceneMarkTimeout:fun()
+---@field OnSceneMarkMgrCreated:fun()
+---@field RemoveSceneMark:fun()
+---@field CreateSceneMark:fun()
+---@field SetNeedPrintLog:fun(Value:bool)
+---@field CreateMark:fun(State:int32,CustomString:FString)
+---@field SetRefPlayerState:fun(PlayerStateRef:ASTExtraPlayerState)
+---@field NodifyCustomEvent:fun(bHidden:bool,State:int32,CustomString:FString)
+---@field OnOwnerPawnStateChanged:fun(NewState:EPawnState)
+---@field bObjectPoolEnabled bool
+---@field bMarkFromDS bool
+---@field MarkTemplateID int32
+---@field SyncRange EMarkDispatchRange
+---@field bCreateMarkFromBeginPlay bool
+---@field bTickable bool
+---@field bTickUpdateLocation bool
+---@field bTickUpdateRotation bool
+---@field UpdateLocationIntervalSec float
+---@field bEnablePlayerStateControl bool
+---@field bUseDefaultCustomEvent bool
+---@field DefaultCustomEventCreateTime float
+---@field DefaultCustomEventCustomState int32
+---@field DefaultCustomEventCustomString FString
+---@field DefaultCustomEventInWhichMap EAddMarkFlag
+---@field PawnStatesForNotification ULuaArrayHelper
+---@field PawnStatesForHidden ULuaArrayHelper
+---@field MapMarkInstanceID int32
+---@field OnCreateMapMark ULuaMulticastDelegateOnCreateMapMark
+---@field SceneMarkInstanceID int32
+---@field bCreateSceneMarkFromBeginPlay bool
+---@field SceneMarkInfo FObjectPosUIInfo
+---@field SceneMarkTimerHandle FTimerHandle
+---@field OwnerPlayerStateRef ASTExtraPlayerState
+---@field CustomEventData FCustomMarkEventData
+---@field bRegisterReplayEvents bool
+---@field TeamID int32

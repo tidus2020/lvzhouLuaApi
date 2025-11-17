@@ -1,0 +1,4 @@
+---@class FTerrainLayerTA
+---@field UV FExpressionInput
+---@field Name FName
+---@field PreviewWeight float

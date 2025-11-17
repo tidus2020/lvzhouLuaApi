@@ -1,0 +1,24 @@
+---@class FAnimNode_BoneDrivenController
+---@field SourceBone FBoneReference
+---@field SourceComponent EComponentType
+---@field DrivingCurve UCurveFloat
+---@field Multiplier float
+---@field bUseRange bool
+---@field RangeMin float
+---@field RangeMax float
+---@field RemappedMin float
+---@field RemappedMax float
+---@field DestinationMode EDrivenDestinationMode
+---@field ParameterName FName
+---@field TargetBone FBoneReference
+---@field TargetComponent_DEPRECATED EComponentType
+---@field bAffectTargetTranslationX uint8
+---@field bAffectTargetTranslationY uint8
+---@field bAffectTargetTranslationZ uint8
+---@field bAffectTargetRotationX uint8
+---@field bAffectTargetRotationY uint8
+---@field bAffectTargetRotationZ uint8
+---@field bAffectTargetScaleX uint8
+---@field bAffectTargetScaleY uint8
+---@field bAffectTargetScaleZ uint8
+---@field ModificationMode EDrivenBoneModificationMode

@@ -1,0 +1,5 @@
+---@class UPixUIInput:UObject
+---@field OnInputText fun(fstrInsert:FString,bEndInput:bool,bLostFocus:bool,bReplace:bool)
+---@field Get fun():UPixUIInput
+---@field DelegateActivateInput ULuaDelegateDelegateActivateInput
+---@field DelegateDeactivateInput ULuaDelegateDelegateDeactivateInput

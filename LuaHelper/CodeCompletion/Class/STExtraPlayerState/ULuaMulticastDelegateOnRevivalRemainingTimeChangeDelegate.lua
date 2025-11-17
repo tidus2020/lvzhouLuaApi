@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRevivalRemainingTimeChangeDelegate
+---@field Add:fun(Callback:fun(RemainingTime:int32,MaxTime:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RemainingTime:int32,MaxTime:int32),DelegateWrapper:UObject)

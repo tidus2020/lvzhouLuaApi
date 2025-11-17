@@ -1,0 +1,3 @@
+---@class FMovieSceneSubtitleParams
+---@field SubTitleText FText
+---@field Tags ULuaArrayHelper

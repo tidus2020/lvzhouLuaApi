@@ -1,0 +1,4 @@
+---@class EGraphPanningMouseButton
+---@field Right int32
+---@field Middle int32
+---@field Both int32

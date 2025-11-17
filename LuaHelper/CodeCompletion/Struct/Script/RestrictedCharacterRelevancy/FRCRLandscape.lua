@@ -1,0 +1,6 @@
+---@class FRCRLandscape
+---@field Transform FTransform
+---@field WorldBox FBox
+---@field CollisionSizeQuads int32
+---@field CollisionScale int32
+---@field DebugName FName

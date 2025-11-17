@@ -1,0 +1,5 @@
+---@class UBTDecorator_UGC_DistanceCheck:UBTDecorator
+---@field SrcBlackBoardKey FBlackboardKeySelector
+---@field TargetBlackBoardKey FBlackboardKeySelector
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field TestDistance float

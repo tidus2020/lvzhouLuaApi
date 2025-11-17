@@ -1,0 +1,8 @@
+---@class UAudioPlotterSettings:UObject
+---@field RegionToolPath FString
+---@field WwiseAudioPath FString
+---@field RegionFileName FString
+---@field Windows uint8
+---@field IOS uint8
+---@field Android uint8
+---@field Switch uint8

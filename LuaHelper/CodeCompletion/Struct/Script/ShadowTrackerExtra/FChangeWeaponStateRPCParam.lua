@@ -1,0 +1,4 @@
+---@class FChangeWeaponStateRPCParam
+---@field ControllerShootNum int32
+---@field DSBulletNum int32
+---@field ShootMuzzlePos FVector

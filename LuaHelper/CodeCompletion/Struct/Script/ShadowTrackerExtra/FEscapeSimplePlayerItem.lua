@@ -1,0 +1,3 @@
+---@class FEscapeSimplePlayerItem
+---@field TypeSpecificID int32
+---@field Count int32

@@ -1,0 +1,2 @@
+---@class EBuildingDirection
+---@field EDir_Up int32

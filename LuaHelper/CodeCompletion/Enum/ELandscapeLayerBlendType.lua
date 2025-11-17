@@ -1,0 +1,4 @@
+---@class ELandscapeLayerBlendType
+---@field LB_WeightBlend int32
+---@field LB_AlphaBlend int32
+---@field LB_HeightBlend int32

@@ -1,0 +1,4 @@
+---@class MobileEditor_Combination_Label_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field TextBlock_Name UTextBlock
+---@field WrapGroupBox_Tags UWrapGroupBox

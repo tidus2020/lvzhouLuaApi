@@ -1,0 +1,2 @@
+---@class FAddonParameterFloat
+---@field ParameterValue float

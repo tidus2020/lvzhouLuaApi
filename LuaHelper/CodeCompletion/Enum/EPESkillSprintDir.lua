@@ -1,0 +1,6 @@
+---@class EPESkillSprintDir
+---@field E_PESKILL_SprintDir_AimForward int32
+---@field E_PESKILL_SprintDir_SelectDirection int32
+---@field E_PESKILL_SprintDir_SelectTransform int32
+---@field E_PESKILL_SprintDir_SelectTarget int32
+---@field E_PESKILL_SprintDir_SelfForward int32

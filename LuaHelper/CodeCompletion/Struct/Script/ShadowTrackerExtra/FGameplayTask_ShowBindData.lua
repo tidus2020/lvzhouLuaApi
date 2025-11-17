@@ -1,0 +1,6 @@
+---@class FGameplayTask_ShowBindData
+---@field TransformScene USceneComponent
+---@field AttachScene USceneComponent
+---@field TypedBindings ULuaMapHelper
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field RelativeTransfrom FTransform

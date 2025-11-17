@@ -1,0 +1,3 @@
+---@class FSyncAKEvent
+---@field AkEventID int32
+---@field AkLocation FVector

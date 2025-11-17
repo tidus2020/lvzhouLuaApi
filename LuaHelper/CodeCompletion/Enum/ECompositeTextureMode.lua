@@ -1,0 +1,7 @@
+---@class ECompositeTextureMode
+---@field CTM_Disabled int32
+---@field CTM_NormalRoughnessToRed int32
+---@field CTM_NormalRoughnessToGreen int32
+---@field CTM_NormalRoughnessToBlue int32
+---@field CTM_NormalRoughnessToAlpha int32
+---@field CTM_MAX int32

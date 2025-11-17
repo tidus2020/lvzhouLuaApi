@@ -1,0 +1,3 @@
+---@class USTCharacterMovementMonitorTeammateVehicleHit:USTCharacterMovementMonitorBase
+---@field OnActorHitNew:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnDetachedFromVehicle:fun(LastVehicle:ASTExtraVehicleBase)

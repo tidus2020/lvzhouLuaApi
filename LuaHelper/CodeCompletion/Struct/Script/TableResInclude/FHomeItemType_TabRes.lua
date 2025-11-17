@@ -1,0 +1,5 @@
+---@class FHomeItemType_TabRes
+---@field id int32
+---@field ItemType int32
+---@field ItemTypeName FString
+---@field ItemTypeIconPath FString

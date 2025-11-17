@@ -1,0 +1,6 @@
+---@class UPVEBaseTask:UObject
+---@field GetOuterObject:fun():UObject
+---@field LuaExecute:fun(InstanceId:int64):bool
+---@field Execute:fun(InstanceId:uint64)
+---@field OuterObject UObject
+---@field GameInstanceId uint64

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBakeFaceFinished
+---@field Add:fun(Callback:fun(GalaxyComponent:UActorComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GalaxyComponent:UActorComponent),DelegateWrapper:UObject)

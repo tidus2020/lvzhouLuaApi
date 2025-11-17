@@ -1,0 +1,5 @@
+---@class UWeaponTriggerEventHandleSkill:UWeaponTriggerEventHandleBase
+---@field GetSelfWeaponSkillIDList:fun(Weapon:ASTExtraWeapon):ULuaArrayHelper
+---@field IsTriggerSkillConditionOK:fun():bool
+---@field GetWeaponSkillIDList fun(Weapon:ASTExtraWeapon):ULuaArrayHelper
+---@field SkillConfigList ULuaArrayHelper

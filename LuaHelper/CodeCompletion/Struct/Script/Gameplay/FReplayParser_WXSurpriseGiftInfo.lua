@@ -1,0 +1,8 @@
+---@class FReplayParser_WXSurpriseGiftInfo
+---@field EventTime float
+---@field UID int64
+---@field EventID int32
+---@field EventState int32
+---@field SourceItems ULuaArrayHelper
+---@field PossibleItems ULuaArrayHelper
+---@field ResultItems ULuaArrayHelper

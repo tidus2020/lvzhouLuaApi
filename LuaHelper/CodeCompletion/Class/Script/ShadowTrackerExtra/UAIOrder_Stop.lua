@@ -1,0 +1,2 @@
+---@class UAIOrder_Stop:UAIOrder
+---@field MaxTime float

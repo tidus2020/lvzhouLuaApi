@@ -1,0 +1,11 @@
+---@class ESGLuaUnitTestFuncImplType
+---@field Invalid int32
+---@field Cpp int32
+---@field BP int32
+---@field LuaClass int32
+---@field LuaInst int32
+---@field LuaClassChild int32
+---@field LuaClassNone int32
+---@field LuaInstChild int32
+---@field LuaInstNone int32
+---@field Count int32

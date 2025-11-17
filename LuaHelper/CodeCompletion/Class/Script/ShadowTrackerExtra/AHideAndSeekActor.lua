@@ -1,0 +1,3 @@
+---@class AHideAndSeekActor:AActor
+---@field HAS_ActorID int32
+---@field SubItemLocAndRotInfoList ULuaArrayHelper

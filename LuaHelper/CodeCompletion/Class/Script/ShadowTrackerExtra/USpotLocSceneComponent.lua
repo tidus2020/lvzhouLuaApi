@@ -1,0 +1,7 @@
+---@class USpotLocSceneComponent:USceneComponent
+---@field SpotType ESpotType
+---@field SpotProbability int32
+---@field bNearItem bool
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface

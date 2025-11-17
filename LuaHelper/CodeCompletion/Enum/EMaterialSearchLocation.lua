@@ -1,0 +1,5 @@
+---@class EMaterialSearchLocation
+---@field Local int32
+---@field UnderParent int32
+---@field UnderRoot int32
+---@field AllAssets int32

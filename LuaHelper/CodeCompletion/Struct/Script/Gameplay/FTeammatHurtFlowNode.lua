@@ -1,0 +1,5 @@
+---@class FTeammatHurtFlowNode
+---@field HurtPlayerName FString
+---@field GameModeType int32
+---@field MakeHurtPlayerName FString
+---@field DataTimes FString

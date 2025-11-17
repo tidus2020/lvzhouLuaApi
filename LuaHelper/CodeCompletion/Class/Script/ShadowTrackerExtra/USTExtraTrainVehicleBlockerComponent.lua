@@ -1,0 +1,2 @@
+---@class USTExtraTrainVehicleBlockerComponent:UBoxComponent
+---@field OnHit:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)

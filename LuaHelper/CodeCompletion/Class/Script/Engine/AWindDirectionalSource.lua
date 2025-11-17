@@ -1,0 +1,3 @@
+---@class AWindDirectionalSource:AInfo
+---@field Component UWindDirectionalSourceComponent
+---@field ArrowComponent UArrowComponent

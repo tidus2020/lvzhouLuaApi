@@ -1,0 +1,6 @@
+---@class UAvatarStrategy_Control_Player_PC:UAvatarStrategy_Control_Player
+---@field IsForceUseHighQualityMat_ByMeshPack:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage):bool
+---@field IsForceUseHighQualityMat:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InSlotID:int32):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bFallbackToNonPCConfig bool

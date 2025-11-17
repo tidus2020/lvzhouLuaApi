@@ -1,0 +1,71 @@
+---@class UPickupListPanelC:UUAEUserWidget
+---@field SetIsShowAirDropBoxInOB:fun(bYes:bool)
+---@field StatisticAutoPick:fun()
+---@field OnHasTombBoxesAvailableChanged:fun(bIsAvailable:bool)
+---@field OnHasPickupPropsAvailableChanged:fun(bIsAvailable:bool)
+---@field OnPlayerControllerRespawnedDelegate:fun(PlayerController:AUAEPlayerController)
+---@field OnBeforePaint:fun()
+---@field PCRefreshGroundListHeight:fun(SortNum:int32)
+---@field CheckItemIsPickUpByForbitComp:fun(DefineID:FItemDefineID):bool
+---@field ReportUnVisible:fun(ItemNum:int32,Remote:bool,Aim:bool)
+---@field PlayPCItemOptSound:fun(ItemID:int32,OptType:EBattleItemOperationType):bool
+---@field ClearCheckC:fun()
+---@field UpdateTombList:fun(itemRow:UUserWidget,LogicID:int32,index:int32)
+---@field UpdateTombBoxCheck:fun()
+---@field AutoOpenDeadBox:fun(LastDeadBoxNum:int32)
+---@field GetPauseAutoPickupDelay:fun(ItemID:int32,DelayTime:int32,Modify:bool):int32:bool
+---@field AutoPickOneEvent:fun(result:FSearchedPickUpItemResult)
+---@field UpdateListDataC:fun()
+---@field ItemOperationC:fun(DefineID:FItemDefineID,optType:EBattleItemOperationType,Reason:uint8)
+---@field UnBindCustomDelegates:fun()
+---@field CustomCheckShouldSkipShowBox:fun(InBox:APlayerTombBox):bool
+---@field CustomCheckAutoPickItem:fun(InBox:APlayerTombBox,pickup:FSearchedPickUpItemResult):bool
+---@field CustomCheckAutoPickItem__DelegateSignature:fun(InBox:APlayerTombBox,pickup:FSearchedPickUpItemResult):bool
+---@field CustomCheckShouldSkipShowBox__DelegateSignature:fun(InPickupPanel:UPickupListPanelC,InBox:APlayerTombBox):bool
+---@field PostUpdateListData:fun(TombBoxResultList:ULuaArrayHelper):ULuaArrayHelper
+---@field PostUpdateListData__DelegateSignature:fun(InPickupPanel:UPickupListPanelC,TombBoxResultList:ULuaArrayHelper):ULuaArrayHelper
+---@field _PostUpdateListData ULuaDelegate_PostUpdateListData
+---@field _CustomCheckShouldSkipShowBox ULuaDelegate_CustomCheckShouldSkipShowBox
+---@field _CustomCheckAutoPickItem ULuaDelegate_CustomCheckAutoPickItem
+---@field LastOperationSecondC float
+---@field BrokenString FText
+---@field DoAfterPaintWhenFillTombBox bool
+---@field UsefulCountC int32
+---@field DeadBoxNumC int32
+---@field AutoShowTombBoxPanel bool
+---@field SortInfoListC ULuaArrayHelper
+---@field TombBoxListC ULuaArrayHelper
+---@field BoxColumnC int32
+---@field CustomizePickUpPanelBPGridPanelPickUPListC UGridPanel
+---@field BTReuseListC UBTReuseList
+---@field SizeBoxPanelListC USizeBox
+---@field SizeBoxPanelItemHeight int32
+---@field SingleItemHeight int32
+---@field GridPanelPickUpListC UGridPanel
+---@field ScrollBoxPickUpListModeC UCustomScrollBox
+---@field CustomizePickShortSwitch UWidgetSwitcher
+---@field ShortSwitch UWidgetSwitcher
+---@field CloseNormalC bool
+---@field CloseNormalAutoC bool
+---@field RowClass UClass
+---@field TombBoxReuseListC UBTReuseListNew
+---@field DirtyC bool
+---@field UsefulLimitC int32
+---@field TickLimitRateC float
+---@field DisableAutoPickupSwitcherC bool
+---@field ForbitAutoPickByModeC bool
+---@field AutoPickupSwitcherC bool
+---@field HideForAimC bool
+---@field IsTrainingModeC bool
+---@field RefreshByDirty bool
+---@field ForbitAutoPickMap ULuaSetHelper
+---@field PauseAutoPickItemC ULuaMapHelper
+---@field ListRowHeight int32
+---@field ListCacheNum int32
+---@field ListMaxHeight int32
+---@field TombRowInvalidated ULuaMulticastDelegateTombRowInvalidated
+---@field TombRowHandled ULuaMulticastDelegateTombRowHandled
+---@field NeedReportTimes int32
+---@field ForceHidePickupList bool
+---@field bIsPCNEWList bool
+---@field bIsShowAirDropBoxInOB bool

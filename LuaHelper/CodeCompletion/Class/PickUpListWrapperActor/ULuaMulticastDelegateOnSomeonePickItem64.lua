@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSomeonePickItem64
+---@field Add:fun(Callback:fun(PlayerKey:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:int64),DelegateWrapper:UObject)

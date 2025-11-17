@@ -1,0 +1,8 @@
+---@class UGameplayTask_ActivityEventStateView:UUAEGameplayTask
+---@field GetStructTime:fun(ViewTime:FActivityEventStateViewTime):bool,FActivityEventStateViewTime
+---@field GetFormatTime:fun(FormatTime:FString):bool,FString
+---@field GetCurrentViewResult:fun():FActivityEventStateViewResult
+---@field GameplayTask_ActivityEventStateView fun(TaskOwner:UObject,ShowCenterConfig:FActivityEventStateViewConfig):UGameplayTask_ActivityEventStateView
+---@field ViewConfig FActivityEventStateViewConfig
+---@field CacheData UActivityEventState_NAD
+---@field CurrentViewResult FActivityEventStateViewResult

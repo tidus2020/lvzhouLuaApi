@@ -1,0 +1,3 @@
+---@class USTExtraBuffAction_StopSkillAll:USTExtraBuffAction
+---@field StopReason UTSkillStopReason
+---@field IgnoredSkillClasses ULuaArrayHelper

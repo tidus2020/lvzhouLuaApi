@@ -1,0 +1,39 @@
+---@class ASTExtraReconDrone:ASTExtraUAVVehicle
+---@field IsTargetMarActorInRecon:fun(Target:AActor):bool
+---@field HighLightMarkActorTarget:fun(SelfCharacter:ASTExtraBaseCharacter,Target:AActor,IsHighLight:bool)
+---@field UpdateSeekActor:fun(DeltaTime:float)
+---@field InitAllAllActorCanMark:fun()
+---@field UpdateServerMarkActorTargetList:fun(NewTargetList:ULuaArrayHelper)
+---@field OnRep_ReplicatedMarkActorTargetList:fun()
+---@field HighLightTarget:fun(SelfCharacter:ASTExtraBaseCharacter,Target:ASTExtraBaseCharacter,IsHighLight:bool)
+---@field OnRep_ReplicatedTargetList:fun()
+---@field UpdateServerTargetList:fun(NewTargetList:ULuaArrayHelper)
+---@field IsTargetShouldRemove:fun(Target:ASTExtraBaseCharacter):bool
+---@field IsTargetInRecon:fun(Target:ASTExtraBaseCharacter):bool
+---@field AddCharacterTarget:fun(Target:ASTExtraBaseCharacter)
+---@field CheckTargetIsVisible:fun(Target:AActor,ZOffset:float):bool
+---@field ClientOnVehicleHealthStateChangedNativeEvent:fun(HealthState:ESTExtraVehicleHealthState)
+---@field GlobalTargetList ULuaArrayHelper
+---@field ReconTargetList ULuaArrayHelper
+---@field ReplicatedTargetList ULuaArrayHelper
+---@field ReconTargetTimer float
+---@field ReconTargetKeepTimer float
+---@field IsKeepingReconTarget bool
+---@field ReconTargetInterval float
+---@field ReconDistance float
+---@field ReconTargetKeepTime float
+---@field ShowRedDotMsg FString
+---@field HideRedDotMsg FString
+---@field HighLightColor FLinearColor
+---@field HighLightThickness float
+---@field bEnableReconMarkActorTarget bool
+---@field ReconMarkActorTargetTimer float
+---@field ReconMarkActorTargetInterval float
+---@field ReconMarkActorDistance float
+---@field CheckActorZOffset float
+---@field ReconMarkActorTargetKeepTime float
+---@field ActorCanMarkClass UClass
+---@field ActorCanMarkTag FName
+---@field ReplicatedMarkActorTargetList ULuaArrayHelper
+---@field ReconMarkActorTargetList ULuaArrayHelper
+---@field AllActorReconCanMark ULuaArrayHelper

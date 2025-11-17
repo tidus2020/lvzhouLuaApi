@@ -1,0 +1,2 @@
+---@class UDistributionFloatConstant:UDistributionFloat
+---@field Constant float

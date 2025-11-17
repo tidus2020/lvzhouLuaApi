@@ -1,0 +1,11 @@
+---@class USTStrategyTiming_Wave:USTStrategyTiming
+---@field TickStrategy:fun(DeltaTime:float)
+---@field GetCurrentWave:fun():int32
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field ConfigWaveAlive ULuaArrayHelper
+---@field WaveInterval int32
+---@field bTriggerToStart uint8
+---@field bDelayToStart uint8
+---@field DelayDurationToStart int32
+---@field TriggerHelper USTStrategyTiming_Trigger
+---@field CurrentWave int32

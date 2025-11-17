@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSnowboardBroadcastClientEnterVehicle
+---@field Add:fun(Callback:fun(InPlayTakeOut:bool,InVelocityInhert:bool,InHertVelocity:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPlayTakeOut:bool,InVelocityInhert:bool,InHertVelocity:FVector),DelegateWrapper:UObject)

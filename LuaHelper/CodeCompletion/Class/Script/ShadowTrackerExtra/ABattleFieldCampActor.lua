@@ -1,0 +1,23 @@
+---@class ABattleFieldCampActor:ACampActor
+---@field BattleFieldCampActorNotifyDelegate__DelegateSignature:fun(Sender:ABattleFieldCampActor)
+---@field OnRep_EnemyCampVehicleMapItems:fun()
+---@field OnRep_MyCampVehicleMapItems:fun()
+---@field OnRep_EnemyCampCharacterMapItems:fun()
+---@field OnRep_MyCampCharacterMapItems:fun()
+---@field VehicleClassToVehicleType ULuaMapHelper
+---@field MyCampCharacterMapItemsRepDelegate ULuaMulticastDelegateMyCampCharacterMapItemsRepDelegate
+---@field EnemyCampCharacterMapItemsRepDelegate ULuaMulticastDelegateEnemyCampCharacterMapItemsRepDelegate
+---@field MyCampVehicleMapItemsRepDelegate ULuaMulticastDelegateMyCampVehicleMapItemsRepDelegate
+---@field EnemyCampVehicleMapItemsRepDelegate ULuaMulticastDelegateEnemyCampVehicleMapItemsRepDelegate
+---@field MyCampCharacterMapItems ULuaArrayHelper
+---@field EnemyCampCharacterMapItems ULuaArrayHelper
+---@field bIsAlwaysShowEnemyInMap bool
+---@field MyCampCharacterMapItems_Local ULuaArrayHelper
+---@field MyCampVehicleMapItems ULuaArrayHelper
+---@field EnemyCampVehicleMapItems ULuaArrayHelper
+---@field PendingUpdateVisibilityEnemyCampVehicleMapItems ULuaArrayHelper
+---@field BattleFieldVisualFieldComponent UBattleFieldVisualFieldComponent
+---@field VisualFieldFrame FVisualFieldFrame
+---@field ManualVisualFieldFrame FVisualFieldFrame
+---@field ManualVisualFieldUpdatedId uint64
+---@field bVisualFieldFrameConsumed bool

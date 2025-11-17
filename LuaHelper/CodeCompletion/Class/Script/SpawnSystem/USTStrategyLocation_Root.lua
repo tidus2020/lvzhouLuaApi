@@ -1,0 +1,3 @@
+---@class USTStrategyLocation_Root:USTStrategyLocation
+---@field GetSpawnLocation:fun(Requester:AActor,ReferenceCount:int32,OutArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field SpotConfig FUnitConfig

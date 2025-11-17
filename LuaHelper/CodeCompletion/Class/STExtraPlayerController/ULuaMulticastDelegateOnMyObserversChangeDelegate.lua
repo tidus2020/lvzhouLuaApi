@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMyObserversChangeDelegate
+---@field Add:fun(Callback:fun(ObserverController:ASTExtraPlayerController,IsEnter:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ObserverController:ASTExtraPlayerController,IsEnter:bool),DelegateWrapper:UObject)

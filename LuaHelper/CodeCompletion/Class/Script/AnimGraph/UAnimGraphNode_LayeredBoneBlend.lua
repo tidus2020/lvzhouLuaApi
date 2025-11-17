@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_LayeredBoneBlend:UAnimGraphNode_BlendListBase
+---@field Node FAnimNode_LayeredBoneBlend

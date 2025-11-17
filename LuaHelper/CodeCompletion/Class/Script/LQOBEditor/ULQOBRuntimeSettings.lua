@@ -1,0 +1,6 @@
+---@class ULQOBRuntimeSettings:UObject
+---@field bEnableLQOB bool
+---@field ServerHost FString
+---@field ServerPort uint16
+---@field bEnableTrace bool
+---@field bSyncPlayerInfoByClientOnly bool

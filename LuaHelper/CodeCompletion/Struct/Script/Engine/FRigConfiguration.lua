@@ -1,0 +1,3 @@
+---@class FRigConfiguration
+---@field Rig URig
+---@field BoneMappingTable ULuaArrayHelper

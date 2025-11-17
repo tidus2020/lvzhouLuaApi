@@ -1,0 +1,8 @@
+---@class UKismetGuidLibrary:UBlueprintFunctionLibrary
+---@field Parse_StringToGuid fun(GuidString:FString,OutGuid:FGuid,Success:bool):FGuid:bool
+---@field Conv_GuidToString fun(InGuid:FGuid):FString
+---@field NewGuid fun():FGuid
+---@field Invalidate_Guid fun(InGuid:FGuid)
+---@field IsValid_Guid fun(InGuid:FGuid):bool
+---@field NotEqual_GuidGuid fun(A:FGuid,B:FGuid):bool
+---@field EqualEqual_GuidGuid fun(A:FGuid,B:FGuid):bool

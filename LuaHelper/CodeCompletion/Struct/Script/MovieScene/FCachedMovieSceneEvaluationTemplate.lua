@@ -1,0 +1,3 @@
+---@class FCachedMovieSceneEvaluationTemplate
+---@field CachedCompilationParams FMovieSceneTrackCompilationParams
+---@field CachedSignatures ULuaArrayHelper

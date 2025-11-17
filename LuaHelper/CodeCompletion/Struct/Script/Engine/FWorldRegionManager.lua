@@ -1,0 +1,6 @@
+---@class FWorldRegionManager
+---@field World UWorld
+---@field ObjectToRegionID_NonStatic ULuaMapHelper
+---@field OverlapObjectToRegionID_Dynamic ULuaMapHelper
+---@field OverlapObjectToRegionID_Player ULuaMapHelper
+---@field OverlapObjectToRegionID_Vehicle ULuaMapHelper

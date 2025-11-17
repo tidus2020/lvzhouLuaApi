@@ -1,0 +1,3 @@
+---@class AHomeStoreGameState:AHomeBaseGameState
+---@field RPC_ClientOnEventTrigger:fun(PlayerUID:FString,Type:EHomeStoreGlobalEventType,param:FString)
+---@field GlobalEventTriggerDelegate ULuaMulticastDelegateGlobalEventTriggerDelegate

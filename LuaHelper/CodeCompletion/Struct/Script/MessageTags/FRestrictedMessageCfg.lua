@@ -1,0 +1,3 @@
+---@class FRestrictedMessageCfg
+---@field RestrictedConfigName FString
+---@field Owners ULuaArrayHelper

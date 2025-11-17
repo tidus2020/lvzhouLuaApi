@@ -1,0 +1,4 @@
+---@class EAI_BlockType
+---@field NoneBlock int32
+---@field HaveNoNavMesh int32
+---@field HaveNavMesh int32

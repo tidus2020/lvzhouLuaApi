@@ -1,0 +1,5 @@
+---@class ETutorialContent
+---@field None int32
+---@field Text int32
+---@field UDNExcerpt int32
+---@field RichText int32

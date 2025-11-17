@@ -1,0 +1,4 @@
+---@class UScriptBlueprintGeneratedClass:UBlueprintGeneratedClass
+---@field ByteCode ULuaArrayHelper
+---@field SourceCode FString
+---@field ScriptProperties ULuaArrayHelper

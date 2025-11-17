@@ -1,0 +1,5 @@
+---@class FAnimMapData
+---@field SubAnimSlotName FName
+---@field bRecursiveSearch bool
+---@field BlendTime float
+---@field CallBackAction USubAnimCallBackAction

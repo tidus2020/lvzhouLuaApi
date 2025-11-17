@@ -1,0 +1,2 @@
+---@class UBTDecorator_Mob_IsBodyDamage:UBTDecorator
+---@field BodyDamageType EBodyDamageType

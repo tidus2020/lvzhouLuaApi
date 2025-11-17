@@ -1,0 +1,59 @@
+---@class BP_MonsterSpawner_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field DetectAroundEnemy:fun()
+---@field UnRegistTick:fun()
+---@field RegistTick:fun()
+---@field GetSkeletalMesh:fun():USkeletalMesh
+---@field UnitConversion:fun(m:float):float
+---@field UpdateLandLocation:fun()
+---@field LuaSetMonsterProperty:fun(MonsterInstance:BP_UGC_GenericMobPawn_Base_C,MonsterInfo:Struct_UGCM_MonsterInfo)
+---@field StopMonsterSpawnTimer:fun()
+---@field GetMonsterInfoByID:fun(MonsterID:int32):Struct_UGCM_MonsterInfo
+---@field UpdateSkeletalMesh:fun()
+---@field MonsterAliveChange:fun(InMonster:BP_UGC_GenericMobPawn_Base_C,bAlive:bool)
+---@field SpawnOneMonster:fun()
+---@field SetMonsterProperty:fun(MonsterInstance:BP_UGC_GenericMobPawn_Base_C,MonsterInfo:Struct_UGCM_MonsterInfo)
+---@field CanSpawnMonster:fun():bool
+---@field AdjustSpawnerEnable:fun(IsEnable:bool)
+---@field SpawnWaveMonster:fun()
+---@field StartSpawnMonster:fun()
+---@field PrintDebugString:fun(Info:FString)
+---@field GetMonsterClassPathByID:fun(MonsterID:int32):FString
+---@field GenerateMonsterBaseIndex:fun():Struct_UGCM_MonsterInfo
+---@field GenerateMonsterBaseWeight:fun():Struct_UGCM_MonsterInfo
+---@field GetNextMonster:fun():Struct_UGCM_MonsterInfo
+---@field UserConstructionScript:fun()
+---@field SkeletalMesh USkeletalMeshComponent
+---@field UGCPrefabBillBoard UUGCPrefabBillBoardComponent
+---@field MonsterCampRelation Enum_MonsterCampRelation
+---@field MonsterCampID int32
+---@field GenerationStrategy Enum_MonsterGenerationStrategy
+---@field WeightMonsterList Struct_UGCM_WeightMonsterInfosList
+---@field OrderMonsterList Struct_UGCM_WeightMonsterInfosList
+---@field GenerationTiming Enum_MonsterGenerationTiming
+---@field MonsterNum int32
+---@field DetectionArea float
+---@field GenerateInterval int32
+---@field GenerationPosition Enum_MonsterGenerationPosition
+---@field PositionRadius float
+---@field PlayerMinDistance float
+---@field MonsterBehavior Enum_MonsterBehavior
+---@field PatrolRadius float
+---@field NumLimit int32
+---@field AliveLimit int32
+---@field AutoEnable bool
+---@field Event_SendAllMonsterDead FUGCMobileObjectEvent
+---@field Event_SendMonsterDead FUGCMobileObjectEvent
+---@field Action_ReceiveSpawnerEnable FUGCMobileObjectAction
+---@field Action_ReceiveSpawnerDisable FUGCMobileObjectAction
+---@field Action_ReceiveSpawnMonster FUGCMobileObjectAction
+---@field Action_ReceiveClearMonster FUGCMobileObjectAction
+---@field OrderIdx int32
+---@field SpawnMonsterHandle FTimerHandle
+---@field SpawnMonsterNum int32
+---@field SpawnerEnable bool
+---@field IsStarting bool
+---@field WayPointStruct Struct_UGCM_WayPoints
+---@field AliveMonsterNum int32
+---@field MonsterClassReference ULuaArrayHelper
+---@field DefaultMonster Struct_DefaultMonsterShow

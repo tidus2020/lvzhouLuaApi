@@ -1,0 +1,8 @@
+---@class UUAESkillAction_AddCameraViewInfo:UUAESkillAction
+---@field bNotUseSelect bool
+---@field SelectCurve int32
+---@field WeighstCurves ULuaArrayHelper
+---@field bAutoProgress bool
+---@field bExecuteOnReset bool
+---@field bResetAdditiveFOVGradually bool
+---@field ResetAdditiveFOVPerFrame float

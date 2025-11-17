@@ -1,0 +1,2 @@
+---@class FCarMusic_TabRes_Wrapper
+---@field Rows ULuaArrayHelper

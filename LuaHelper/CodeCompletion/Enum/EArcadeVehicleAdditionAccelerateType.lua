@@ -1,0 +1,4 @@
+---@class EArcadeVehicleAdditionAccelerateType
+---@field None int32
+---@field DriftFinishAccelerate int32
+---@field NIOAccelearte int32

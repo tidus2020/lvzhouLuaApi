@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOverlookSlideErrorDelegate
+---@field Add:fun(Callback:fun(ErrorType:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ErrorType:int32),DelegateWrapper:UObject)

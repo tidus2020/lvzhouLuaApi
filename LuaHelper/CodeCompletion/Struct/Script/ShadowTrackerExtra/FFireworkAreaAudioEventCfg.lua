@@ -1,0 +1,3 @@
+---@class FFireworkAreaAudioEventCfg
+---@field EffectPath FString
+---@field AudioPath FString

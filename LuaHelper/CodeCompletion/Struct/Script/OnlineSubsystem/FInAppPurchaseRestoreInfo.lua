@@ -1,0 +1,4 @@
+---@class FInAppPurchaseRestoreInfo
+---@field Identifier FString
+---@field ReceiptData FString
+---@field TransactionIdentifier FString

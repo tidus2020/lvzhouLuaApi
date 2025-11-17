@@ -1,0 +1,3 @@
+---@class UBTTask_FollowDecision:UBTTaskNode
+---@field MaxExecDurationTime float
+---@field CurrentFollowStatusKey FBlackboardKeySelector

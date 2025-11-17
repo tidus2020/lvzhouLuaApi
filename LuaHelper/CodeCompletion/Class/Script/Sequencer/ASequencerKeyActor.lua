@@ -1,0 +1,5 @@
+---@class ASequencerKeyActor:AActor
+---@field KeyMeshComponent UStaticMeshComponent
+---@field AssociatedActor AActor
+---@field TrackSection UMovieScene3DTransformSection
+---@field KeyTime float

@@ -1,0 +1,2 @@
+---@class FTrackToSkeletonMap
+---@field BoneTreeIndex int32

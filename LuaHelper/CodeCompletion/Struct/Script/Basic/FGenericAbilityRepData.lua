@@ -1,0 +1,2 @@
+---@class FGenericAbilityRepData
+---@field GenericAbilityIDList ULuaArrayHelper

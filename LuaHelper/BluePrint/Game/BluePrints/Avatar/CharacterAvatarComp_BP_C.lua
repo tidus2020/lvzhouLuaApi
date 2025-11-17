@@ -1,0 +1,11 @@
+---@class CharacterAvatarComp_BP_C:UCharacterAvatarComponent
+---@field GetBattleItemFromResID:fun(ResID:int32):UBackpackAvatarHandle
+---@field CreateMeshData:fun(meshPackage:FMeshPackage,defineID:FItemDefineID,SlotID:int32):FMeshData
+---@field PutOnDefaultEquipment:fun(itemHandle:UBackpackAvatarHandle):bool
+---@field GetBPID:fun(RowName:int32):int32
+---@field PutOffEquimentByResID:fun(resID:int32):bool
+---@field PutOnEquipmentByResID:fun(resID:int32):bool
+---@field ReceiveBeginPlay:fun()
+---@field CachedHairMesh ULuaArrayHelper
+---@field WholeBodyClothID int32
+---@field WholeBodyClothList ULuaArrayHelper

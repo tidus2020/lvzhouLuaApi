@@ -1,0 +1,15 @@
+---@class FTableRowStyle
+---@field SelectorFocusedBrush FSlateBrush
+---@field ActiveHoveredBrush FSlateBrush
+---@field ActiveBrush FSlateBrush
+---@field InactiveHoveredBrush FSlateBrush
+---@field InactiveBrush FSlateBrush
+---@field EvenRowBackgroundHoveredBrush FSlateBrush
+---@field EvenRowBackgroundBrush FSlateBrush
+---@field OddRowBackgroundHoveredBrush FSlateBrush
+---@field OddRowBackgroundBrush FSlateBrush
+---@field TextColor FSlateColor
+---@field SelectedTextColor FSlateColor
+---@field DropIndicator_Above FSlateBrush
+---@field DropIndicator_Onto FSlateBrush
+---@field DropIndicator_Below FSlateBrush

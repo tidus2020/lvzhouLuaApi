@@ -1,0 +1,3 @@
+---@class UScopeInteractionInterface:UInterface
+---@field GetScopeInteractionTarget:fun():AActor
+---@field IsRelevantToPickUpList:fun():bool

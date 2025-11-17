@@ -1,0 +1,10 @@
+---@class FCacheBulletHitDataSimple
+---@field HitActor AActor
+---@field HitComp UPrimitiveComponent
+---@field ShootID int32
+---@field ClipID int32
+---@field CostBulletNum int32
+---@field bIsFirstImpact bool
+---@field bIsFinalImpact bool
+---@field MuzzlePoint FVector
+---@field ImpactPoint FVector

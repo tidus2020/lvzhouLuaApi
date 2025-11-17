@@ -1,0 +1,1 @@
+---@class UConditionEffect_PreEnterFireWeaponCheck:UConditionEffect

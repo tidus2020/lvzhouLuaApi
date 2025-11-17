@@ -1,0 +1,4 @@
+---@class UBTDecorator_AttrObserver:UBTDecorator
+---@field AttrObserverList ULuaArrayHelper
+---@field bUseBBTarget bool
+---@field WatchTarget FBlackboardKeySelector

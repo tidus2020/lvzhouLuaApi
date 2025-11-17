@@ -1,0 +1,5 @@
+---@class FWidgetInputBinding
+---@field HandlerFunctionName FName
+---@field bTriggeredEvenNotRendered bool
+---@field bTriggeredWhenPCVisible bool
+---@field bPlaySoundFx bool

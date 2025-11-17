@@ -1,0 +1,4 @@
+---@class FQuestionAnswerStatusType
+---@field Normal int32
+---@field Correct int32
+---@field Wrong int32

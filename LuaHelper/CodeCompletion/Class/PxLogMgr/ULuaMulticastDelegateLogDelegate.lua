@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLogDelegate
+---@field Add:fun(Callback:fun(logGroup:EPxLogGroups,LogLevel:EPxLogLevels,logContent:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(logGroup:EPxLogGroups,LogLevel:EPxLogLevels,logContent:FString),DelegateWrapper:UObject)

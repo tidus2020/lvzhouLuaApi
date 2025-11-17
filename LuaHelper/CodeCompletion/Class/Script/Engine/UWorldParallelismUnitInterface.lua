@@ -1,0 +1,2 @@
+---@class UWorldParallelismUnitInterface:UInterface
+---@field GetWorldParallelismIDWrapper:fun():FWorldParallelismIDWrapper

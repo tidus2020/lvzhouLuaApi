@@ -1,0 +1,2 @@
+---@class FAnimNode_ConvertLocalToComponentSpace
+---@field LocalPose FPoseLink

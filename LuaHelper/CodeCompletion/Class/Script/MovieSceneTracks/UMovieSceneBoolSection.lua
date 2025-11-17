@@ -1,0 +1,3 @@
+---@class UMovieSceneBoolSection:UMovieSceneSection
+---@field DefaultValue_DEPRECATED bool
+---@field BoolCurve FIntegralCurve

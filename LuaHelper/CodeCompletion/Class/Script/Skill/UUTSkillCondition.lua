@@ -1,0 +1,3 @@
+---@class UUTSkillCondition:UUTSkillBaseWidget
+---@field IsTargetOK:fun(SkillManagerComponent:UObject,Target:AActor):bool
+---@field IsOK:fun(SkillManagerComponent:UObject):bool

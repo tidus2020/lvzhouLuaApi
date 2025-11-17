@@ -1,0 +1,4 @@
+---@class EGraphAxisStyle
+---@field Lines int32
+---@field Notches int32
+---@field Grid int32

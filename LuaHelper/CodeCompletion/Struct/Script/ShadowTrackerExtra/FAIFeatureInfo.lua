@@ -1,0 +1,18 @@
+---@class FAIFeatureInfo
+---@field HP float
+---@field DamageScale float
+---@field TakeDamageScale float
+---@field DropID int32
+---@field HitRates ULuaArrayHelper
+---@field EnemyHpHitRateMap ULuaMapHelper
+---@field EnemyHpDamageRateMap ULuaMapHelper
+---@field bHasDeadBox bool
+---@field MissOnPurposeTimeRange FVector2D
+---@field OutViewMissOnPurposeTimeRange FVector2D
+---@field MissOnPurposeCD float
+---@field MissOnPurposeResetTime float
+---@field MissOnPurposeHitRate float
+---@field NearDeathTargetStopFireTime float
+---@field NearDeathTargetFixedHitRate float
+---@field bDoMissOnPurposeWhenNearDeathToNormal bool
+---@field NearDeathTargetFixedDamageRate float

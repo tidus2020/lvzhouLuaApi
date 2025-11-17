@@ -1,0 +1,4 @@
+---@class ESpawnProjectileType
+---@field Linear int32
+---@field Ring int32
+---@field Fan int32

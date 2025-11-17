@@ -1,0 +1,6 @@
+---@class FVehicleSupplyData
+---@field VehicleType ESTExtraVehicleType
+---@field fCurRecoverPencent float
+---@field fCurSupplyCD float
+---@field fSupplyEffectTime float
+---@field fSupplyEffectMoveDisSquLimit float

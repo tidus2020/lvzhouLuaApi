@@ -1,0 +1,2 @@
+---@class URSHManager:UObject
+---@field RSHHandler URSHHandler

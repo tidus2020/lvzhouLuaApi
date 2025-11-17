@@ -1,0 +1,2 @@
+---@class UUAEAvartarHandlePerMeshLODCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

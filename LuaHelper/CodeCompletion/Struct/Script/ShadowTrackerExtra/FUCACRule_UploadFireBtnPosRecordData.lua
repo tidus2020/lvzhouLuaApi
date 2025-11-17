@@ -1,0 +1,4 @@
+---@class FUCACRule_UploadFireBtnPosRecordData
+---@field FireBtnPosRight FVector2D
+---@field FireBtnPosLeft FVector2D
+---@field AimBtnPos FVector2D

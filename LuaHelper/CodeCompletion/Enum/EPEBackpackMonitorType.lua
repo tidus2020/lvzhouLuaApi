@@ -1,0 +1,3 @@
+---@class EPEBackpackMonitorType
+---@field EPEBackpackMonitorType_Id int32
+---@field EPEBackpackMonitorType_Tag int32

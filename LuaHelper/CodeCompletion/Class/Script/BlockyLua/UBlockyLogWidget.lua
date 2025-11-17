@@ -1,0 +1,16 @@
+---@class UBlockyLogWidget:UUAEUserWidget
+---@field ShowLog:fun()
+---@field GetItemTextWidth:fun():float
+---@field GetBtnErrorText:fun():FString
+---@field GetBtnWarnText:fun():FString
+---@field GetBtnInfoText:fun():FString
+---@field SetBtnErrorText:fun(Error:FString)
+---@field SetBtnWarnText:fun(Warn:FString)
+---@field SetBtnInfoText:fun(Info:FString)
+---@field OnClickErrorShow:fun()
+---@field OnClickWarnShow:fun()
+---@field OnClickInfoShow:fun()
+---@field OnClickAllShow:fun()
+---@field GetLogContainer:fun():UPanelWidget
+---@field GraphWidget UBlockyGraphData
+---@field LogItemWidgetType UClass

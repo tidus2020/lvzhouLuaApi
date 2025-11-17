@@ -1,0 +1,5 @@
+---@class EInputTypes
+---@field VALUE int32
+---@field STATEMENT int32
+---@field DUMMY int32
+---@field CUSTOM int32

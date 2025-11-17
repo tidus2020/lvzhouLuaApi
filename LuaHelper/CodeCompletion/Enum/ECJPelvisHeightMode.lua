@@ -1,0 +1,4 @@
+---@class ECJPelvisHeightMode
+---@field AllLegs int32
+---@field AllPlantedFeet int32
+---@field FrontPlantedFeetUphill_FrontFeetDownhill int32

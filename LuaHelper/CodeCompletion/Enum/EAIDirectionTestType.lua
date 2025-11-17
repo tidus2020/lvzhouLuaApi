@@ -1,0 +1,4 @@
+---@class EAIDirectionTestType
+---@field None int32
+---@field Left int32
+---@field Right int32

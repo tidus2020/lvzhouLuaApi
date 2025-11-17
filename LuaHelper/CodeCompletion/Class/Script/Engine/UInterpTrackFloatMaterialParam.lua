@@ -1,0 +1,3 @@
+---@class UInterpTrackFloatMaterialParam:UInterpTrackFloatBase
+---@field TargetMaterials ULuaArrayHelper
+---@field ParamName FName

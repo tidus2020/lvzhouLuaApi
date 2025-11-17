@@ -1,0 +1,3 @@
+---@class FEscapeProducedItemRestriction
+---@field ItemID int32
+---@field MaxNumProduced int32

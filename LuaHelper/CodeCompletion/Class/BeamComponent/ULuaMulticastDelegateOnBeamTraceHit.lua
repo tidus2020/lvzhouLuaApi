@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBeamTraceHit
+---@field Add:fun(Callback:fun(HitResult:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitResult:FHitResult),DelegateWrapper:UObject)

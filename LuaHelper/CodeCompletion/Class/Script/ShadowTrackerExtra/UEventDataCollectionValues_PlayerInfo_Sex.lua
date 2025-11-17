@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_PlayerInfo_Sex:UEventDataCollectionValues
+---@field GetFemale fun(ReturnValue:FString)
+---@field GetMale fun(ReturnValue:FString)

@@ -1,0 +1,2 @@
+---@class UShowcaseBoardModeComponent:UGameModeBaseComponent
+---@field AvatarSyncActorClass UClass

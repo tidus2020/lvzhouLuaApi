@@ -1,0 +1,3 @@
+---@class FDynamicMatImageInfo
+---@field MatParmName FName
+---@field DynamicMatImage UImage

@@ -1,0 +1,74 @@
+---@class UUniversalTask:UUAETriggerObject
+---@field GetEventValueAsVector:fun(Key:FName):FVector
+---@field GetEventValueAsObject:fun(Key:FName):UObject
+---@field GetEventValueAsBool:fun(Key:FName):bool
+---@field GetEventValueAsFloat:fun(Key:FName):float
+---@field GetEventValueAsString:fun(Key:FName):FString
+---@field GetEventValueAsInt:fun(Key:FName):int32
+---@field GetTableValueAsString:fun(ParamType:EUniversalTaskTableParamType):FString
+---@field GetTableValueAsInt32:fun(ParamType:EUniversalTaskTableParamType):int32
+---@field SetCurrentTaskBlackboard:fun(InBlackboard:UUniversalTaskBlackboard)
+---@field ReceiveTaskExecute:fun()
+---@field SetOwnerComponent:fun(NewOwner:UActorComponent)
+---@field GetOwnerComponent:fun():UActorComponent
+---@field SetOwnerActor:fun(NewOwner:AActor)
+---@field GetOwnerActor:fun():AActor
+---@field GetCurrentListeningActor:fun():AActor
+---@field OnEndPlay:fun()
+---@field OnTick:fun(DeltaSeconds:float)
+---@field OnBeginPlay:fun()
+---@field EndPlay:fun()
+---@field Tick:fun(DeltaSeconds:float)
+---@field BeginPlay:fun()
+---@field GetRootNode:fun():UUniversalTaskNode
+---@field RunFlowOnce:fun()
+---@field ResumeFlow:fun()
+---@field PauseFlow:fun()
+---@field StopFlow:fun()
+---@field RunFlow:fun()
+---@field GetPlayerTaskController:fun():UUniversalTaskController
+---@field AddPlayerTaskListener:fun(InTaskListener:UUniversalTaskController)
+---@field SetSharedTaskBlackboard:fun(SharedBlackboard:UUniversalTaskBlackboard)
+---@field TriggerTaskEventFrequently:fun(EventRoot:UUniversalTaskNode,InTaskListener:UUniversalTaskController,Blackboard:UUniversalTaskBlackboard)
+---@field TriggerTaskEventByFrequency:fun(TimeDelta:float)
+---@field TriggerTaskEvent:fun(EventName:FString)
+---@field TriggerTaskEventByListener:fun(EventName:FString,InTaskListener:UUniversalTaskController)
+---@field ExecuteTaskByListener:fun(InTaskListener:UUniversalTaskController)
+---@field GetSharedTaskBlackboard:fun():UUniversalTaskBlackboard
+---@field GetTaskBlackboard:fun():UUniversalTaskBlackboard
+---@field InitTaskBlackboard:fun()
+---@field TaskID int32
+---@field TaskTypeID int32
+---@field TargetTaskProgress int32
+---@field CurrentTaskProgress int32
+---@field TaskRunningState EUniversalTaskState
+---@field RootNode UUniversalTaskNode
+---@field bIsLuaTask bool
+---@field TaskBlackboard UUniversalTaskBlackboard
+---@field SharedBlackboardAsset USharedBlackboardAsset
+---@field TaskFuncBP UUniversalTaskFuncBPBase
+---@field AllTaskNodes ULuaArrayHelper
+---@field EventRoots ULuaArrayHelper
+---@field AutoTriggerEvents ULuaArrayHelper
+---@field DerivedTaskModifiedNodesDetail ULuaMapHelper
+---@field bIsEventTriggerTask bool
+---@field BlackboardParamList ULuaArrayHelper
+---@field BaseTaskAsset UUniversalTask
+---@field TaskEventFunctionLibrary UClass
+---@field TaskEventSelector FTriggerEventKeySelector
+---@field BindingLua FString
+---@field bIsUsingScopeActors bool
+---@field UniversalTaskGraph UEdGraph
+---@field LastEditedDocuments ULuaArrayHelper
+---@field CacheBreakNode UUniversalTaskNode
+---@field OwnerActor AActor
+---@field OwnerComp UActorComponent
+---@field ContextString FString
+---@field NodeEntryList ULuaArrayHelper
+---@field NodeTickList ULuaArrayHelper
+---@field TempTickList ULuaArrayHelper
+---@field PlayerTaskListenerList ULuaArrayHelper
+---@field PlayerTaskListenerTempList ULuaArrayHelper
+---@field CurrentTaskControllerRef UUniversalTaskController
+---@field CurrentTaskBlackboardRef UUniversalTaskBlackboard
+---@field SharedTaskBlackboardRef UUniversalTaskBlackboard

@@ -1,0 +1,84 @@
+---@class UBaseParachuteComponent:UActorComponent
+---@field PostNetReceivedParachuteMove:fun()
+---@field StopParachute:fun()
+---@field StartParachute:fun()
+---@field SendClientMoveToServerInternal:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector):bool
+---@field SendServerMoveToClientInternal:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field ApplyPrachuteState:fun(NewPosition:FVector,NewRotation:FRotator,NewVelocity:FVector,bCheckWall:bool)
+---@field TickParachuteComponent:fun(DeltaTime:float,ThrottleInput:float,SteeringInput:float,ControlRotation:FRotator)
+---@field SetParachuteSpeeds:fun(ForwardSpeed:float,RightSpeed:float,FallingSpeed:float,GlidingSpeed:float)
+---@field SetParachuteVelocity:fun(NewVelocity:FVector)
+---@field SetCurVelocity:fun(InVelocity:FVector)
+---@field GetCurrentFallingSpeed:fun():float
+---@field GetParachuteVelocity:fun():FVector
+---@field GetCurVelocity:fun():FVector
+---@field CorrectionTimes int32
+---@field CurrentDiveRate float
+---@field CachedLastLoc FVector
+---@field FollowerDist float
+---@field bUseCompressedInputRPC bool
+---@field bParaglidingMode bool
+---@field AllowMaxDiatanceAtServer float
+---@field AllowVelocityZErrorTolerance float
+---@field AllowVelocityXYErrorTolerance float
+---@field CorrectClientInterval float
+---@field FreeFall_InputTriggerThreshold float
+---@field FreeFall_AcceFall float
+---@field FreeFall_MaxFreeFallSpeed float
+---@field FreeFall_MaxFallSpeedChangeAccel float
+---@field FreeFall_AcceForward float
+---@field FreeFall_MaxForwardSpeed float
+---@field FreeFall_MaxForwardExtraFallSpeed float
+---@field FreeFall_AcceRight float
+---@field FreeFall_MaxRightSpeed float
+---@field FreeFall_MaxRightExtraFallSpeed float
+---@field FreeFall_MaxPitchForwardAngle float
+---@field FreeFall_MaxPitchBackAngle float
+---@field FreeFall_RotationYawInterpSpeed float
+---@field FreeFall_RotationPitchInterpSpeed float
+---@field DifferencePitchBetweenCharcterAndCamera float
+---@field bFreeFallRotFollowController bool
+---@field FreeFall_MinDiveAngle float
+---@field FreeFall_DiveExtraAcceFall float
+---@field FreeFall_MaxDiveExtraFallSpeed float
+---@field bOpened_EnableInputMode8Dirs bool
+---@field Opened_AcceFall float
+---@field Opened_MaxFreeFallSpeed float
+---@field Opened_AcceForward float
+---@field Opened_MaxForwardSpeed float
+---@field Opened_MaxBackwardSpeed float
+---@field Opened_MaxForwardExtraFallSpeed float
+---@field Opened_MaxBackExtraFallSpeed float
+---@field Opened_GlidingSpeedRemainPercent float
+---@field Opened_AcceRight float
+---@field Opened_MaxRightSpeed float
+---@field Opened_MaxLeftRightExtraFallSpeed float
+---@field Opened_MaxRollAngle float
+---@field Opened_MaxPitchForwardAngle float
+---@field Opened_MaxPitchBackAngle float
+---@field Opened_MaxYawAngleSpeed float
+---@field Opened_RotationInterpSpeed float
+---@field ServerReceivedMoveStateTimeStamp float
+---@field LastReceivedMoveStateTimestamp float
+---@field CurVelocity FVector
+---@field StartParachuteLoc FVector
+---@field InputForwardTriggered int32
+---@field InputRightTriggered int32
+---@field CurrentForwardSpeed float
+---@field CurrentRightSpeed float
+---@field CurrentFallSpeed float
+---@field CurrentFreeFallPitchAngle float
+---@field CurrentGlidingSpeed float
+---@field CurrentClientTimeStamp float
+---@field ServerCorrectTimestamp float
+---@field LastReceiveClientStateTime float
+---@field LastCorrectionTime float
+---@field StartParachuteTime float
+---@field ParachuteTimestamp float
+---@field SendClientMoveToServerTimeSeconds float
+---@field LastSimSetMeshOffsetTimer float
+---@field bRestServerCorrectTime bool
+---@field bResetTime bool
+---@field bUseServerAuthorize bool
+---@field bStartParachute bool
+---@field HandleAdjustFollower FTimerHandle

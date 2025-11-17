@@ -1,0 +1,13 @@
+---@class UAssetRefStrategicManager:UObject
+---@field GetStrategicByClass:fun(Class:UClass):UAssetRefStrategicBase
+---@field OnAvatarAsyncLoadFinished__DelegateSignature:fun(AssetRefList:ULuaArrayHelper)
+---@field OnCheckCacheObject__DelegateSignature:fun(Object:UObject)
+---@field OnPreloadContentForURL__DelegateSignature:fun(URL:FURL)
+---@field CurrentGameModeID int32
+---@field OnPreloadContentForURLDelegate ULuaMulticastDelegateOnPreloadContentForURLDelegate
+---@field OnCheckCacheObjectDelegate ULuaMulticastDelegateOnCheckCacheObjectDelegate
+---@field OnAvatarAsyncLoadFinishedDelegate ULuaMulticastDelegateOnAvatarAsyncLoadFinishedDelegate
+---@field InitStrategicClass ULuaArrayHelper
+---@field LobbyMapName FString
+---@field Strategics ULuaArrayHelper
+---@field TickableStrategics ULuaArrayHelper

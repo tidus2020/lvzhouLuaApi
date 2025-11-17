@@ -1,0 +1,9 @@
+---@class AStreamVolumeEx:AActor
+---@field OnVolumeUnregistered:fun()
+---@field OnVolumeRegistered:fun()
+---@field StreamMgr AStreamVolumeExManager
+---@field StreamInLevels ULuaArrayHelper
+---@field StreamOutLevels ULuaArrayHelper
+---@field NewWCStreamDistFactor float
+---@field bVolumeDisabled bool
+---@field BoxComponent UBoxComponent

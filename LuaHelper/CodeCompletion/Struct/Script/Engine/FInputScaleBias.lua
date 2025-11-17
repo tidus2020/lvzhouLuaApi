@@ -1,0 +1,3 @@
+---@class FInputScaleBias
+---@field Scale float
+---@field Bias float

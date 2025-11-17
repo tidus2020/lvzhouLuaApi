@@ -1,0 +1,7 @@
+---@class FTriggerAction_ShowHideUIInfo
+---@field MountName FString
+---@field MountOuterName FString
+---@field LayoutData FAnchorData
+---@field LogicManagerNames FName
+---@field bAutoSize bool
+---@field ZOrder int32

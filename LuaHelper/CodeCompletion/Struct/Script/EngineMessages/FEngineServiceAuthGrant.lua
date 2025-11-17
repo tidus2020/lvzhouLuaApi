@@ -1,0 +1,3 @@
+---@class FEngineServiceAuthGrant
+---@field UserName FString
+---@field UserToGrant FString

@@ -1,0 +1,5 @@
+---@class FVehicleBoneShapePair
+---@field BoneName FName
+---@field ShapeIndex int32
+---@field ShapeIndexArray ULuaArrayHelper
+---@field ShapeOffset FVector

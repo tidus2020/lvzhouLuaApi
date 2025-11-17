@@ -1,0 +1,2 @@
+---@class UPathNameMappingManager:UObject
+---@field PathNameMappingDataAsset UPathNameMappingDataAsset

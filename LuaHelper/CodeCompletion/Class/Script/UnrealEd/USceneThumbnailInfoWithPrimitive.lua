@@ -1,0 +1,4 @@
+---@class USceneThumbnailInfoWithPrimitive:USceneThumbnailInfo
+---@field PrimitiveType EThumbnailPrimType
+---@field PreviewMesh FSoftObjectPath
+---@field bUserModifiedShape bool

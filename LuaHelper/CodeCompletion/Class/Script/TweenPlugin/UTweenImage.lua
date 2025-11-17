@@ -1,0 +1,5 @@
+---@class UTweenImage:UTweenBase
+---@field DoColor fun(TweenName:FString,EndColorAndOpacity:FSlateColor,DeltaTime:float,Image:UImage,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenImage
+---@field OnFirst ULuaMulticastDelegateOnFirst
+---@field OnUpdate ULuaMulticastDelegateOnUpdate
+---@field OnComplete ULuaMulticastDelegateOnComplete

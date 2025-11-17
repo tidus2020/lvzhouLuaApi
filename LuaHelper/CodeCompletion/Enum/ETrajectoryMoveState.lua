@@ -1,0 +1,6 @@
+---@class ETrajectoryMoveState
+---@field ETMS_Empty int32
+---@field ETMS_StayInit int32
+---@field ETMS_Forward int32
+---@field ETMS_StayTar int32
+---@field ETMS_Reverse int32

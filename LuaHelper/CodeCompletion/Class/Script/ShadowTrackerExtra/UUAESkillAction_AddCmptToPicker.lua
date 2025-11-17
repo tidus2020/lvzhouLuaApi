@@ -1,0 +1,5 @@
+---@class UUAESkillAction_AddCmptToPicker:UUAESkillAction
+---@field DamagePicker UUAESkillPicker
+---@field bCheckDuplicated bool
+---@field bKeepComponent bool
+---@field Components ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UPESkillDirectionPicker_Spline:UPESkillDirectionPickerBase
+---@field PickerParam FSplinePickerParams
+---@field SplineIndicator FPESkillIndicator_Spline

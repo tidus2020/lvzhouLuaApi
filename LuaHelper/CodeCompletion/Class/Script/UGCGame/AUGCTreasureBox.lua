@@ -1,0 +1,9 @@
+---@class AUGCTreasureBox:AUGCSpawnItemBaseActor
+---@field OnPickUpDataEmptyOnServer:fun(SelfRef:AActor)
+---@field GenerateWrappersBox:fun(BoxLoc:FVector)
+---@field WrapperBoxName FText
+---@field TlogID int32
+---@field bRecordAllPlayerPickUpData bool
+---@field DeadInventoryBoxTemplate UClass
+---@field WrapperBox APlayerTombBox
+---@field MeshComp UStaticMeshComponent

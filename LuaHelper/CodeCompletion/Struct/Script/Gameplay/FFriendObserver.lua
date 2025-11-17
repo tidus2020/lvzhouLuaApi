@@ -1,0 +1,4 @@
+---@class FFriendObserver
+---@field PlayerName FString
+---@field Gender uint8
+---@field Type int32

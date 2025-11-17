@@ -1,0 +1,1 @@
+---@class UCharacterAvatarActionEffects_UseConsumables:UCharacterAvatarActionEffects

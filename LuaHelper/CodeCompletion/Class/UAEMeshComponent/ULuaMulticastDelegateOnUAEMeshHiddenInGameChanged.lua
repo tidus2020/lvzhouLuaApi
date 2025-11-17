@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUAEMeshHiddenInGameChanged
+---@field Add:fun(Callback:fun(MeshComp:USkeletalMeshComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MeshComp:USkeletalMeshComponent),DelegateWrapper:UObject)

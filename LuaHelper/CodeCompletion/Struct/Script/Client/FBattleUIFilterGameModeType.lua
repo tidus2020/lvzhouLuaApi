@@ -1,0 +1,2 @@
+---@class FBattleUIFilterGameModeType
+---@field FilterModeType EGameModeType

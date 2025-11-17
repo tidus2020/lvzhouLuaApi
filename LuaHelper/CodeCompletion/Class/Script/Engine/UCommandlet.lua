@@ -1,0 +1,11 @@
+---@class UCommandlet:UObject
+---@field HelpDescription FString
+---@field HelpUsage FString
+---@field HelpWebLink FString
+---@field HelpParamNames ULuaArrayHelper
+---@field HelpParamDescriptions ULuaArrayHelper
+---@field IsServer uint8
+---@field IsClient uint8
+---@field IsEditor uint8
+---@field LogToConsole uint8
+---@field ShowErrorCount uint8

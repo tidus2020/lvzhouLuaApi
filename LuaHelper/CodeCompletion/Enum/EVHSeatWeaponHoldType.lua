@@ -1,0 +1,6 @@
+---@class EVHSeatWeaponHoldType
+---@field ESeatWeapon_None int32
+---@field ESeatWeapon_ShortOnly int32
+---@field ESeatWeapon_RifleOnly int32
+---@field ESeatWeapon_All int32
+---@field ESeatWeapon_AllExceptMelee int32

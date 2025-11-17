@@ -1,0 +1,31 @@
+---@class UCarRacingRoadManager:UGameModeBaseComponent
+---@field UserFinishedAllRoundsDelegate__DelegateSignature:fun(Controller:AController)
+---@field GMForceUserFinishAllRounds:fun(PlayerUID:uint64)
+---@field RelocatePlayer:fun(PlayerUID:uint64,bIsRequest:bool)
+---@field NotifyGameOver:fun()
+---@field NotifyStartRunning:fun()
+---@field NotifyGameStart:fun()
+---@field OnReceivedAICAdd:fun(InPlayerKey:uint32,InAIC:AFakePlayerAIController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field RegisterRoadVergeCelebrationActor:fun(CelebrationActor:ACarRacingRoadVergeCelebrationActor)
+---@field RegisterRoadActor:fun(RoadActor:ACarRacingRoadActor)
+---@field RegisterCheckpointActor:fun(CheckpointActor:ACarRacingCheckpointActor)
+---@field UserFinishedAllRoundsDelegate ULuaMulticastDelegateUserFinishedAllRoundsDelegate
+---@field NumTotalRounds int32
+---@field WrongAngleThreshold float
+---@field WrongAngleRelocationTime float
+---@field OutsideRoadRelocationTime float
+---@field InAirTimeRelocationTime float
+---@field PlayerAutoPlayBehaviorTreePath UBehaviorTree
+---@field PlayerAutoPlayTime float
+---@field GameMode ACarRacingGameMode
+---@field TotalDistance float
+---@field RoadManagerState ECarRacingRoadManagerState
+---@field UserRoadInfos ULuaArrayHelper
+---@field AuthLeaderBoard FCarRacingLeaderBoard
+---@field CheckpointGraphNodes ULuaArrayHelper
+---@field RoadGraphNodes ULuaArrayHelper
+---@field RoadVergeCelebrationInfos ULuaArrayHelper
+---@field StartCheckpointID int32
+---@field FinalCheckpointID int32
+---@field RootRoadID int32

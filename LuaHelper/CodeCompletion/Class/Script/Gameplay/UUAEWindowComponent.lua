@@ -1,0 +1,14 @@
+---@class UUAEWindowComponent:UStaticMeshComponent
+---@field ReleaseWindowBP:fun()
+---@field ReleaseWindow:fun()
+---@field ReuseWindowBP:fun()
+---@field ReuseWindow:fun()
+---@field HandleBroken:fun(Instigator:APlayerController,bLocal:bool,InCount:bool)
+---@field GetRepData:fun():FUAEWindowRepData
+---@field ID int32
+---@field bBroken bool
+---@field LastInstigatorPawn APawn
+---@field NormalMesh UStaticMesh
+---@field BrokenMesh UStaticMesh
+---@field BrokenEffect UParticleSystem
+---@field CachedRepData FUAEWindowRepData

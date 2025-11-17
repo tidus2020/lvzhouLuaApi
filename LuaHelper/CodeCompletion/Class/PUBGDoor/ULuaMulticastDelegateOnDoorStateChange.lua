@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDoorStateChange
+---@field Add:fun(Callback:fun(Door:APUBGDoor,character:ACharacter,TargetState:int32,IsExDoor:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Door:APUBGDoor,character:ACharacter,TargetState:int32,IsExDoor:bool),DelegateWrapper:UObject)

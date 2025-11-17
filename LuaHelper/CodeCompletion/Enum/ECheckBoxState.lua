@@ -1,0 +1,4 @@
+---@class ECheckBoxState
+---@field Unchecked int32
+---@field Checked int32
+---@field Undetermined int32

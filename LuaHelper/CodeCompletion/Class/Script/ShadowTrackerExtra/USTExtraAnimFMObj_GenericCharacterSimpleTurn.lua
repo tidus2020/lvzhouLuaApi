@@ -1,0 +1,3 @@
+---@class USTExtraAnimFMObj_GenericCharacterSimpleTurn:USTExtraAnimFMObj_GenericCharacterBase
+---@field bIsTurning bool
+---@field TurnAnimSeq UAnimSequence

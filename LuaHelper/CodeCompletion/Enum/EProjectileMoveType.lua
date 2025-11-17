@@ -1,0 +1,6 @@
+---@class EProjectileMoveType
+---@field HitActor int32
+---@field InValid int32
+---@field HitGround int32
+---@field Stop int32
+---@field Penetrate int32

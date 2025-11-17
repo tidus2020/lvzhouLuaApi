@@ -1,0 +1,4 @@
+---@class EFlowLightGenderType
+---@field OnlyBoy int32
+---@field OnlyGirl int32
+---@field General int32

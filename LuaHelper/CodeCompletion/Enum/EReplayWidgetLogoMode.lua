@@ -1,0 +1,4 @@
+---@class EReplayWidgetLogoMode
+---@field VideoPatrol int32
+---@field EaglePatol int32
+---@field CrowdJudging int32

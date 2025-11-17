@@ -1,0 +1,3 @@
+---@class UFootstepSoundOverrideInterface:UInterface
+---@field GetOverrideFallLandingSound:fun():FFootstepSoundOverrideData
+---@field GetOverrideFootstepSound:fun(FootstepSoundType:EFootStepState):FFootstepSoundOverrideData

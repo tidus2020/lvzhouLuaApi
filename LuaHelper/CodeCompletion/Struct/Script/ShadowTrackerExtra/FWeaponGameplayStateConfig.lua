@@ -1,0 +1,13 @@
+---@class FWeaponGameplayStateConfig
+---@field StateDuration float
+---@field Attr_StateDuration FGameAttributeContainer
+---@field StateCD float
+---@field PreStateConditionList ULuaArrayHelper
+---@field StateConditionList ULuaArrayHelper
+---@field LeaveStateConditionList ULuaArrayHelper
+---@field DisabledStateWrapper FGameplayTagWrapper
+---@field StageConfigMap ULuaMapHelper
+---@field EnterLeaveWrapperPairConfig FLogicEffectSequenceWrapper
+---@field OldWeaponStatePreEnterConfig FLogicEffectSequenceWrapper
+---@field StateStartTime float
+---@field StateEndTime float

@@ -1,0 +1,17 @@
+---@class UWeatherConfigComponent:UActorComponent
+---@field OnUnLoadStreamLevelCompleted:fun()
+---@field OnLoadStreamLevelCompleted:fun()
+---@field LoadDefaultWeatherLevel:fun()
+---@field LoadWeatherLevel:fun()
+---@field OnRep_WeatherSyncCount:fun()
+---@field Init:fun()
+---@field UnloadStreamLevel:fun(LevelName:FString)
+---@field LoadStreamLevel:fun(LevelName:FString,weatherid:int32)
+---@field bLoadWeatherLevel bool
+---@field bLoadPCWeatherLevel bool
+---@field UseShouldBlockOnLoad bool
+---@field UltimateHighWeatherLevelRedirections ULuaArrayHelper
+---@field WeatherLevelInfo FWeatherInfo
+---@field LastLoadedWeatherLevelName FString
+---@field DefaultWeatherLevelName FString
+---@field bDefaulLevelLoaded bool

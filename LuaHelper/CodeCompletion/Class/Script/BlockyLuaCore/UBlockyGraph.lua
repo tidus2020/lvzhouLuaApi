@@ -1,0 +1,30 @@
+---@class UBlockyGraph:UObject
+---@field LoadGraphFromTemplate:fun(Data:ULuaArrayHelper)
+---@field SaveGraphAsTemplate:fun(OutData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field CanSaveAsTemplate:fun(OutFailedReason:FString):bool,FString
+---@field SaveGraphToFile:fun(FileName:FString,IsNewFile:bool)
+---@field IsBasicTemplateGraph:fun():bool
+---@field IsCustomTemplateGraph:fun():bool
+---@field IsCustomGraph:fun():bool
+---@field SetIsDisable:fun(disable:bool)
+---@field CanBeRemove:fun(GraphData:UBlockyGraphData):bool
+---@field CanBeDuplicated:fun():bool
+---@field CaptureScreenshot:fun(Widget:UUserWidget)
+---@field GetTotalBlockNum:fun():int32
+---@field Name FString
+---@field Type FString
+---@field DisplayName FString
+---@field TemplateName FString
+---@field Description FString
+---@field CategoryMode FString
+---@field CapturePath FString
+---@field JsonPath FString
+---@field bCanBeDuplicated bool
+---@field bIsDisable bool
+---@field RootBlocks ULuaArrayHelper
+---@field LocalVars ULuaArrayHelper
+---@field CurrentVisibleBlockNum int32
+---@field RenderTarget UCanvasRenderTarget2D
+---@field ViewPosition FVector2D
+---@field ViewSize FBlockPoint
+---@field ViewScale float

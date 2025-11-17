@@ -1,0 +1,4 @@
+---@class AUGCPickUpWrapperActor:APickUpWrapperActor
+---@field ItemID int32
+---@field ShowCount int32
+---@field StaticMeshComp UStaticMeshComponent

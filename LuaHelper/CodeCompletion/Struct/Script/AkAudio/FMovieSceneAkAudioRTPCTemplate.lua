@@ -1,0 +1,2 @@
+---@class FMovieSceneAkAudioRTPCTemplate
+---@field Section UMovieSceneAkAudioRTPCSection

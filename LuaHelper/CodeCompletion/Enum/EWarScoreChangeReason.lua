@@ -1,0 +1,9 @@
+---@class EWarScoreChangeReason
+---@field WarScoreChangeReason_NONE int32
+---@field WarScoreChangeReason_WHOLETEAMKILLED int32
+---@field WarScoreChangeReason_SAVETEAMMATE int32
+---@field WarScoreChangeReason_KNOCKDOWNENEMY int32
+---@field WarScoreChangeReason_KILLENEMY int32
+---@field WarScoreChangeReason_PICKUPSCOREITEM int32
+---@field WarScoreChangeReason_GRABSCORE int32
+---@field WarScoreChangeReason_MAX int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBeginCursorOver
+---@field Add:fun(Callback:fun(TouchedActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TouchedActor:AActor),DelegateWrapper:UObject)

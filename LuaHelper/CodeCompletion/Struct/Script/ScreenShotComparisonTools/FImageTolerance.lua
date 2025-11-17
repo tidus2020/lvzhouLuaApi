@@ -1,0 +1,11 @@
+---@class FImageTolerance
+---@field Red uint8
+---@field Green uint8
+---@field Blue uint8
+---@field Alpha uint8
+---@field MinBrightness uint8
+---@field MaxBrightness uint8
+---@field IgnoreAntiAliasing bool
+---@field IgnoreColors bool
+---@field MaximumLocalError float
+---@field MaximumGlobalError float

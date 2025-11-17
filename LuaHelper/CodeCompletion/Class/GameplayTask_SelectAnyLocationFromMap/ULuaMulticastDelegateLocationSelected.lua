@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLocationSelected
+---@field Add:fun(Callback:fun(SelectedLocation:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelectedLocation:FVector2D),DelegateWrapper:UObject)

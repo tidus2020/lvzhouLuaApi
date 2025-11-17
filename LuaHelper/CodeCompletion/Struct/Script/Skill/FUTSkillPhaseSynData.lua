@@ -1,0 +1,3 @@
+---@class FUTSkillPhaseSynData
+---@field Index int32
+---@field Token int32

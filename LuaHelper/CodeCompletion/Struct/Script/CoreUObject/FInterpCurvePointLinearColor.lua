@@ -1,0 +1,6 @@
+---@class FInterpCurvePointLinearColor
+---@field InVal float
+---@field OutVal FLinearColor
+---@field ArriveTangent FLinearColor
+---@field LeaveTangent FLinearColor
+---@field InterpMode EInterpCurveMode

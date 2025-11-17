@@ -1,0 +1,3 @@
+---@class EFortressDoorCategory
+---@field Outter int32
+---@field Inner int32

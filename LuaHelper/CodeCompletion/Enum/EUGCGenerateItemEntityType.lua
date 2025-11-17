@@ -1,0 +1,3 @@
+---@class EUGCGenerateItemEntityType
+---@field GenerateItemEntity_BackPack int32 @ 掉落物类型
+---@field GenerateItemEntity_WrapperActor int32 @ 掉落物类型

@@ -1,0 +1,7 @@
+---@class FCurrentPlayEmoteState
+---@field EmoteID int32
+---@field StartTime int32
+---@field IsLocal bool
+---@field CurrentLoadedEmoteSequence UAnimSequenceBase
+---@field CurrentLoadedEmoteBlendTime float
+---@field bIsLoopAnimation bool

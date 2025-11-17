@@ -1,0 +1,1 @@
+---@class UAnimNotify_EnableMoveExitSkillFreeCamera:UAnimNotify

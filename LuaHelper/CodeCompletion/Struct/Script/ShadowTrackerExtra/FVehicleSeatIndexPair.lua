@@ -1,0 +1,3 @@
+---@class FVehicleSeatIndexPair
+---@field Vehicle ASTExtraVehicleBase
+---@field SeatIndex int32

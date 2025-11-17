@@ -1,0 +1,2 @@
+---@class UMovieSceneSubtitleSection:UMovieSceneSection
+---@field Params FMovieSceneSubtitleParams

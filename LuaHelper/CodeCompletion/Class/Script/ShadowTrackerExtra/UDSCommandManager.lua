@@ -1,0 +1,3 @@
+---@class UDSCommandManager:UObject
+---@field DSCommands ULuaArrayHelper
+---@field GrayPushCommands UGrayPushCommand

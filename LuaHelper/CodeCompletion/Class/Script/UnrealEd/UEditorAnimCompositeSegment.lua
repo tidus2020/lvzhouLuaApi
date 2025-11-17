@@ -1,0 +1,2 @@
+---@class UEditorAnimCompositeSegment:UEditorAnimBaseObj
+---@field AnimSegment FAnimSegment

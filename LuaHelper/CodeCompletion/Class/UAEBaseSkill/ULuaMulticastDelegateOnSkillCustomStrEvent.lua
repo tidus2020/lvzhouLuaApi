@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillCustomStrEvent
+---@field Add:fun(Callback:fun(SkillEventStr:FString,SkillOwner:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillEventStr:FString,SkillOwner:AActor),DelegateWrapper:UObject)

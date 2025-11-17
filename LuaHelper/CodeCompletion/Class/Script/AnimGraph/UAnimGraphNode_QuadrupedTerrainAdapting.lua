@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_QuadrupedTerrainAdapting:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_QuadrupedTerrainAdapting
+---@field bEnableDebugDraw bool

@@ -1,0 +1,1 @@
+---@class USceneCapture2DComponentForBP:USceneCaptureComponent2D

@@ -1,0 +1,17 @@
+---@class FClickUIInfo
+---@field ButtonName FName
+---@field ButtonUI UTexture2D
+---@field MountWidgetName FString
+---@field ClientCD float
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field SortOrder int32
+---@field AnchorData FAnchorData
+---@field ButtonClass UClass
+---@field UIOverrideClass UClass
+---@field ExtraMessage FString
+---@field AnchorType EClickUIInfoAnchorType
+---@field RenderOpacity float
+---@field GlobalCDEndTimeStamp float
+---@field GlobalCDBeginTimeStamp float
+---@field BisPostEventAtPlayerLocation bool

@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_IsGameModeInAnyStage:UUAESkillCondition
+---@field StageNames ULuaArrayHelper

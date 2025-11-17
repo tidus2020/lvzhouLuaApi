@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMovementModeChangedDelegate
+---@field Add:fun(Callback:fun(Character:ASTExtraMyriapodVehicle,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraMyriapodVehicle,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8),DelegateWrapper:UObject)

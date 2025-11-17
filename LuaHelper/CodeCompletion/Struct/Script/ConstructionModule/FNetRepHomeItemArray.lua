@@ -1,0 +1,4 @@
+---@class FNetRepHomeItemArray
+---@field ItemList ULuaArrayHelper
+---@field ArrayIndex ULuaMapHelper
+---@field UnusePool ULuaArrayHelper

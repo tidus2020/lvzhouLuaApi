@@ -1,0 +1,4 @@
+---@class UBTService_DelayModifyBlackboardValue:UBTService
+---@field InDurationBlackboardKey FBlackboardKeySelector
+---@field InModifyBlackboardKey FBlackboardKeySelector
+---@field InSetValue FString

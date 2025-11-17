@@ -1,0 +1,5 @@
+---@class EPropertyOwner
+---@field Controller int32
+---@field Character int32
+---@field Weapon int32
+---@field Custom int32

@@ -1,0 +1,5 @@
+---@class URCRBuildingVisualizerComponent:UPrimitiveComponent
+---@field VisualizeRCRBoxInfo:fun(bShow:bool)
+---@field OnRep_BoxList:fun()
+---@field MainMesh UStaticMeshComponent
+---@field BoxList ULuaArrayHelper

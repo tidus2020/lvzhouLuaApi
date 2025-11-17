@@ -1,0 +1,5 @@
+---@class UUAESkillAction_BroadcastStringEvent:UUAESkillAction
+---@field OnDoEvent FUAESkillAction_BroadcastStringEventParamStruct
+---@field OnTickEvent FUAESkillAction_BroadcastStringEventParamStruct
+---@field OnUndoEvent FUAESkillAction_BroadcastStringEventParamStruct
+---@field OnResetEvent FUAESkillAction_BroadcastStringEventParamStruct

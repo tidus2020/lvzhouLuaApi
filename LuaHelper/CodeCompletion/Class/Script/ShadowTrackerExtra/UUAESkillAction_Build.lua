@@ -1,0 +1,2 @@
+---@class UUAESkillAction_Build:UUAESkillAction
+---@field QuickSignType EQuickSignType

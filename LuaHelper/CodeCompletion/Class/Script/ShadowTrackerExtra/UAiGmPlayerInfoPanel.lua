@@ -1,0 +1,11 @@
+---@class UAiGmPlayerInfoPanel:UUserWidget
+---@field UpdateAIDeliveryInfo:fun()
+---@field MaxLogCnt int32
+---@field AIDeliveryInfoQueryInterval float
+---@field HistLogInfoClass UClass
+---@field TxtCurPlayerTrans UTextBlock
+---@field TxtAIDeliveryInfo UTextBlock
+---@field PlayerInfoList UScrollBox
+---@field LogCurrentInfo UButton
+---@field BtnClose UButton
+---@field HistLogs ULuaArrayHelper

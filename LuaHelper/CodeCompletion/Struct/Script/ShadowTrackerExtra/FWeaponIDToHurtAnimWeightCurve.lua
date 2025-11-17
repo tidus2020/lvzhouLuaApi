@@ -1,0 +1,4 @@
+---@class FWeaponIDToHurtAnimWeightCurve
+---@field WeaponGroupName FName
+---@field WeaponIDArray ULuaArrayHelper
+---@field WeaponWeightCurveConfig FHurtAnimWeightCurveConfig

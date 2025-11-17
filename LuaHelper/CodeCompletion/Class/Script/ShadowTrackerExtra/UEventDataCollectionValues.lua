@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues:UObject
+---@field GetTeammatePositionsFromContext fun(ActorContext:AActor):FString
+---@field GetTeammatePositions fun(STExtraPlayerState:ASTExtraPlayerState):FString

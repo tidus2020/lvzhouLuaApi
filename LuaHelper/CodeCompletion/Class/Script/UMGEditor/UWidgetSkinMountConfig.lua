@@ -1,0 +1,3 @@
+---@class UWidgetSkinMountConfig:UObject
+---@field MountPanel UPanelWidget
+---@field MountInfos ULuaArrayHelper

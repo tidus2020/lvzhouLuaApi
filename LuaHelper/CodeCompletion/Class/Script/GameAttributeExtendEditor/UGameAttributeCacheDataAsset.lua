@@ -1,0 +1,3 @@
+---@class UGameAttributeCacheDataAsset:UDataAsset
+---@field SavedActorPackageDatas ULuaMapHelper
+---@field SavedGroupPackageDatas ULuaMapHelper

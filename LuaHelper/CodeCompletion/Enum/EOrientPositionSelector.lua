@@ -1,0 +1,4 @@
+---@class EOrientPositionSelector
+---@field Orientation int32
+---@field Position int32
+---@field OrientationAndPosition int32

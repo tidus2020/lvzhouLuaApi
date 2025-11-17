@@ -1,0 +1,4 @@
+---@class EGameFeatureFileCellHandleType
+---@field None int32
+---@field One int32
+---@field Any int32

@@ -1,0 +1,2 @@
+---@class UUAESkillAction_FireWeapon:UUAESkillAction
+---@field FireType ESkillActionFireType

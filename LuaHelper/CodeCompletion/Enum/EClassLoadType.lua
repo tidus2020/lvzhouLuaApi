@@ -1,0 +1,3 @@
+---@class EClassLoadType
+---@field EClassLoadType_None int32
+---@field EClassLoadType_Cach int32

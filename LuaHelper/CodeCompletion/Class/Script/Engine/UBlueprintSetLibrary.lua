@@ -1,0 +1,13 @@
+---@class UBlueprintSetLibrary:UBlueprintFunctionLibrary
+---@field SetSetPropertyByName fun(Object:UObject,PropertyName:FName,Value:ULuaSetHelper)
+---@field Set_Difference fun(A:ULuaSetHelper,B:ULuaSetHelper,Result:ULuaSetHelper):ULuaSetHelper
+---@field Set_Union fun(A:ULuaSetHelper,B:ULuaSetHelper,Result:ULuaSetHelper):ULuaSetHelper
+---@field Set_Intersection fun(A:ULuaSetHelper,B:ULuaSetHelper,Result:ULuaSetHelper):ULuaSetHelper
+---@field Set_Contains fun(TargetSet:ULuaSetHelper,ItemToFind:int32):bool
+---@field Set_Length fun(TargetSet:ULuaSetHelper):int32
+---@field Set_Clear fun(TargetSet:ULuaSetHelper)
+---@field Set_ToArray fun(A:ULuaSetHelper,Result:ULuaArrayHelper):ULuaArrayHelper
+---@field Set_RemoveItems fun(TargetSet:ULuaSetHelper,Items:ULuaArrayHelper)
+---@field Set_Remove fun(TargetSet:ULuaSetHelper,Item:int32):bool
+---@field Set_AddItems fun(TargetSet:ULuaSetHelper,NewItems:ULuaArrayHelper)
+---@field Set_Add fun(TargetSet:ULuaSetHelper,NewItem:int32)

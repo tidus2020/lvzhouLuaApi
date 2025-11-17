@@ -1,0 +1,4 @@
+---@class EShootTimeDataTransType
+---@field ESTDT_None int32
+---@field ESTDT_DynamicFloor int32
+---@field ESTDT_VehicleWeapon int32

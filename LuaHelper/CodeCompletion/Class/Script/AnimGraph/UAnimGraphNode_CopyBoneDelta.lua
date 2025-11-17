@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CopyBoneDelta:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_CopyBoneDelta

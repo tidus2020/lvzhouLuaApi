@@ -1,0 +1,25 @@
+---@class UCACRule_FingerMoveInfoForTlog:UCheckAimCheatRule
+---@field ClientJoyStickInfoRecordFinish:fun()
+---@field ServerJoyStickInfoReport:fun(ReportJoyStickDegrees:ULuaArrayHelper)
+---@field ClientFireFingerPosInfoRecordFinish:fun()
+---@field ServerFireFingerPosInfoReport:fun(ReportFireFingerPos:ULuaArrayHelper)
+---@field OnPlayerSendBattleResult:fun(PlayerKey:uint32,Reason:FString)
+---@field OnStopFire:fun()
+---@field OnStartFire:fun()
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InitControllerInputEvent:fun()
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ViewPortDPIScale float
+---@field bHasServerUploadData bool
+---@field FireFingerPosRecord_Interval int32
+---@field FireFingerPosRecord_MaxFrameCounter int32
+---@field FireFingerPosRecord_MaxDataCounter int32
+---@field FireFingerPosReportToDS_Interval float
+---@field ClientCacheFireDataStr ULuaArrayHelper
+---@field ServerCacheFireDataStr ULuaArrayHelper
+---@field JoyStickDegreeRecord_Interval float
+---@field JoyStickDegreeRecord_MaxCounter int32
+---@field JoyStickDegreeReportToDS_Interval float
+---@field ClientCacheJoyStickDegree ULuaArrayHelper
+---@field ServerCacheJoyStickDegree ULuaArrayHelper

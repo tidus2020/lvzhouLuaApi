@@ -1,0 +1,1 @@
+---@class BP_Pistol_DoubleFlaregun_BattleItemHandle_Lobby_C:UBackpackWeaponHandle

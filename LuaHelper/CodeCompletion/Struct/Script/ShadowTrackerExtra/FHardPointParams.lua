@@ -1,0 +1,6 @@
+---@class FHardPointParams
+---@field AttackerWeight int32
+---@field DefenderWeight int32
+---@field AttackerReverseWeight int32
+---@field DefenderReverseWeight int32
+---@field OnlyEnemyHardPointWeight int32

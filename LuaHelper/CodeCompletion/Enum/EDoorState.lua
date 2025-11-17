@@ -1,0 +1,4 @@
+---@class EDoorState
+---@field Close int32
+---@field Open int32
+---@field Opening int32

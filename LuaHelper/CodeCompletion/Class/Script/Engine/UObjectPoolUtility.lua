@@ -1,0 +1,2 @@
+---@class UObjectPoolUtility:UBlueprintFunctionLibrary
+---@field IsAllocatingObject fun():bool

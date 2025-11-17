@@ -1,0 +1,6 @@
+---@class FMeshSynData
+---@field defineID FItemDefineID
+---@field gender int32
+---@field operationType ESyncOperation
+---@field SynAdditionalData FSyncAdditionDataArray
+---@field VersionNum int32

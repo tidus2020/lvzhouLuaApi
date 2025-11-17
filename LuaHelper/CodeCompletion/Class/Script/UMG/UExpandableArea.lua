@@ -1,0 +1,14 @@
+---@class UExpandableArea:UWidget
+---@field SetIsExpanded_Animated:fun(IsExpanded:bool)
+---@field SetIsExpanded:fun(IsExpanded:bool)
+---@field GetIsExpanded:fun():bool
+---@field Style FExpandableAreaStyle
+---@field BorderBrush FSlateBrush
+---@field BorderColor FSlateColor
+---@field bIsExpanded bool
+---@field MaxHeight float
+---@field HeaderPadding FMargin
+---@field AreaPadding FMargin
+---@field OnExpansionChanged ULuaMulticastDelegateOnExpansionChanged
+---@field HeaderContent UWidget
+---@field BodyContent UWidget

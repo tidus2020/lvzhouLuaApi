@@ -1,0 +1,1 @@
+---@class UWeaponSlot_MainShootWeapon1:UWeaponSlot_MainWeapon

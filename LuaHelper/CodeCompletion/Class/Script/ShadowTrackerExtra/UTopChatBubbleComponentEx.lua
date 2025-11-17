@@ -1,0 +1,4 @@
+---@class UTopChatBubbleComponentEx:UTopChatBubbleComponent
+---@field SetCurPosUIID:fun(UIID:int32)
+---@field InitInstanceID:fun()
+---@field PosUIID int32

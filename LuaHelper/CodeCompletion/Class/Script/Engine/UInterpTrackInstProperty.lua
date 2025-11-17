@@ -1,0 +1,3 @@
+---@class UInterpTrackInstProperty:UInterpTrackInst
+---@field InterpProperty UProperty
+---@field PropertyOuterObjectInst UObject

@@ -1,0 +1,2 @@
+---@class UBatchOperation_HasAnyTag:UBatchOperationSearcher
+---@field MarkedTags ULuaArrayHelper

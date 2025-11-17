@@ -1,0 +1,6 @@
+---@class FHLConstrainRule
+---@field MaxStructureNum int32
+---@field MaxDecorationNum int32
+---@field MaxHeight float
+---@field QuadRect FHLRect
+---@field PositionRect FHLRect

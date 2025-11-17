@@ -1,0 +1,3 @@
+---@class ULuaDelegateCanEnterMovementDelegate
+---@field Add:fun(Callback:fun(CharacterOwner:ACharacter,param:FCustomMovementRequestParam,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CharacterOwner:ACharacter,param:FCustomMovementRequestParam,ReturnValue:bool),DelegateWrapper:UObject)

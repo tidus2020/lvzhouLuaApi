@@ -1,0 +1,3 @@
+---@class UMovieSceneActorReferenceSection:UMovieSceneSection
+---@field ActorGuidIndexCurve FIntegralCurve
+---@field ActorGuidStrings ULuaArrayHelper

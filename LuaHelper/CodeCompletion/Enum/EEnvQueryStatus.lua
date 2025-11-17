@@ -1,0 +1,7 @@
+---@class EEnvQueryStatus
+---@field Processing int32
+---@field Success int32
+---@field Failed int32
+---@field Aborted int32
+---@field OwnerLost int32
+---@field MissingParam int32

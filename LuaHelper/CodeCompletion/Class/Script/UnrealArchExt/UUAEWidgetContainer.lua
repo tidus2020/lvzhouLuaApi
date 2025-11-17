@@ -1,0 +1,4 @@
+---@class UUAEWidgetContainer:UUAEUserWidget
+---@field RemoveWidget:fun(Widget:UUAEUserWidget)
+---@field AddWidget:fun(Widget:UUAEUserWidget)
+---@field WidgetList ULuaArrayHelper

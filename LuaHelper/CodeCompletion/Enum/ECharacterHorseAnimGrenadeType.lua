@@ -1,0 +1,10 @@
+---@class ECharacterHorseAnimGrenadeType
+---@field ECharHorseGrenadeAnim_HighThrowAim int32
+---@field ECharHorseGrenadeAnim_LowThrowAim int32
+---@field ECharHorseGrenadeAnim_HighThrowAimLimit int32
+---@field ECharHorseGrenadeAnim_LowThrowAimLimit int32
+---@field ECharHorseGrenadeAnim_HighThrowStart int32
+---@field ECharHorseGrenadeAnim_HighThrowEnd int32
+---@field ECharHorseGrenadeAnim_LowThrowStart int32
+---@field ECharHorseGrenadeAnim_LowThrowEnd int32
+---@field ECharHorseGrenadeAnim_Max int32

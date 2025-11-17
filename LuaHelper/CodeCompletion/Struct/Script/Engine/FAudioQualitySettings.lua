@@ -1,0 +1,3 @@
+---@class FAudioQualitySettings
+---@field DisplayName FText
+---@field MaxChannels int32

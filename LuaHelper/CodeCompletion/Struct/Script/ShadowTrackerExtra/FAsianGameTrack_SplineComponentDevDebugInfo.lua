@@ -1,0 +1,5 @@
+---@class FAsianGameTrack_SplineComponentDevDebugInfo
+---@field bDrawDebug bool
+---@field SplineWidth float
+---@field QuadTreeUnionWorldBox2D FBox2D
+---@field PlayerDevDebugInfos ULuaArrayHelper

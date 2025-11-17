@@ -1,0 +1,3 @@
+---@class FSpawnZombieActiveMaxCfg
+---@field Name FString
+---@field Max int32

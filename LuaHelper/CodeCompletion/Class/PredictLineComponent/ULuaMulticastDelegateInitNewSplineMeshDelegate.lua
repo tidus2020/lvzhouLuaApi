@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateInitNewSplineMeshDelegate
+---@field Add:fun(Callback:fun(SplineMesh:USplineMeshComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SplineMesh:USplineMeshComponent),DelegateWrapper:UObject)

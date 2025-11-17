@@ -1,0 +1,12 @@
+---@class UConfigOverriderFor120fps:UObject
+---@field EnableTextureFilterOverrider:fun(bEnable:bool)
+---@field RecoverEnergySavingModeConfigs:fun()
+---@field Recover120fpsConfigs:fun()
+---@field RecoverConfigs:fun()
+---@field EnableEnergySavingModeConfigs:fun(bEnergySaving:bool)
+---@field Enable120fpsConfigs:fun(bEnable:bool)
+---@field ConfigFor120fps ULuaArrayHelper
+---@field ConfigForEnergySaving ULuaArrayHelper
+---@field TextureLODGroupFilterOverride ULuaArrayHelper
+---@field bHadApplyConfigFor120fps bool
+---@field bHadApplyForEnergySaving bool

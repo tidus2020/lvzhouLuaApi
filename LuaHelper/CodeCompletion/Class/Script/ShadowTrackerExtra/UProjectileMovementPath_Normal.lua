@@ -1,0 +1,10 @@
+---@class UProjectileMovementPath_Normal:UProjectileMovementPathBase
+---@field OnRep_MaxSpeed:fun()
+---@field GetMaxSpeed:fun():float
+---@field SetMaxSpeed:fun(InMaxSpeed:float)
+---@field OnRep_ProjectileGravityScale:fun()
+---@field GetProjectileGravityScale:fun():float
+---@field SetProjectileGravityScale:fun(InProjectileGravityScale:float)
+---@field ProjectileGravityScale float
+---@field InitialSpeed float
+---@field MaxSpeed float

@@ -1,0 +1,4 @@
+---@class FTrueSightTestCameraInfo
+---@field DirectionType ETrueSightCameraDirectionType
+---@field ZOffset float
+---@field Pivot FVector2D

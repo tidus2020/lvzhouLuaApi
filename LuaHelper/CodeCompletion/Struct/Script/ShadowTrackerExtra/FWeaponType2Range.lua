@@ -1,0 +1,4 @@
+---@class FWeaponType2Range
+---@field WeaponType EWeaponTypeNew
+---@field Range float
+---@field NightRange float

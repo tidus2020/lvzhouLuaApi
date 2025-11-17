@@ -1,0 +1,7 @@
+---@class FCharacterOutlineAndColoringParamItem
+---@field MatParamName FString
+---@field bIsFloatValue bool
+---@field TargetScalarMaterialValue float
+---@field OriginalScalarMaterialValue float
+---@field TargetVectorMaterialColor FLinearColor
+---@field OriginalVectorMaterialColor FLinearColor

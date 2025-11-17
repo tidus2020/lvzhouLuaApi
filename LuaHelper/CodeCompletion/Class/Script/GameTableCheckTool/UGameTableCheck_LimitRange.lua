@@ -1,0 +1,2 @@
+---@class UGameTableCheck_LimitRange:UGameTableCheck_FieldCheckBase
+---@field Range FVector2D

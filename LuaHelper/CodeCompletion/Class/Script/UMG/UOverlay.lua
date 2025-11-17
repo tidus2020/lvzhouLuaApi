@@ -1,0 +1,2 @@
+---@class UOverlay:UPanelWidget
+---@field AddChildToOverlay:fun(Content:UWidget):UOverlaySlot

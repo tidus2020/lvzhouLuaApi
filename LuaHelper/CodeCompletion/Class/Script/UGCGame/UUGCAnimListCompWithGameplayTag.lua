@@ -1,0 +1,19 @@
+---@class UUGCAnimListCompWithGameplayTag:UUAEAnimListComponentBase
+---@field GetAnimAsset_AimOffset1D:fun(AnimGameplayTag:FGameplayTag):UAimOffsetBlendSpace1D
+---@field GetAnimAsset_AimOffset:fun(AnimGameplayTag:FGameplayTag):UAimOffsetBlendSpace
+---@field GetAnimAsset_BlendSpace1D:fun(AnimGameplayTag:FGameplayTag):UBlendSpace1D
+---@field GetAnimAsset_BlendSpace:fun(AnimGameplayTag:FGameplayTag):UBlendSpace
+---@field GetAnimAsset_Composite:fun(AnimGameplayTag:FGameplayTag):UAnimComposite
+---@field GetAnimAsset_Montage:fun(AnimGameplayTag:FGameplayTag):UAnimMontage
+---@field GetAnimAsset_Sequence:fun(AnimGameplayTag:FGameplayTag):UAnimSequence
+---@field GetAnimAsset:fun(AnimGameplayTag:FGameplayTag):UAnimationAsset
+---@field PlayAnimation:fun(AnimationToPlay:UAnimationAsset,AnimLayerName:FName,bIsLoop:bool):bool
+---@field GameplayTagAnimLayerList ULuaArrayHelper
+---@field GameplayTagAnimDataListDefault ULuaArrayHelper
+---@field GameplayTagAnimDataListExtend ULuaArrayHelper
+---@field GameplayTagAnimListMap ULuaMapHelper
+---@field AnimListCompType EGameplayTagAnimListCompType
+---@field OwnerSkMeshComp USkeletalMeshComponent
+---@field AnimPlayerActor TScriptInterface
+---@field AnimPlaying UAnimationAsset
+---@field AnimLayerCacheLoopAnimation ULuaMapHelper

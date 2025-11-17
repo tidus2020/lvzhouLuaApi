@@ -1,0 +1,3 @@
+---@class UNewbieGuideWidget:UUAEUserWidget
+---@field OnRemove:fun()
+---@field OnCreateAndShow:fun(GuideId:int32,UIConfigIndex:int32)

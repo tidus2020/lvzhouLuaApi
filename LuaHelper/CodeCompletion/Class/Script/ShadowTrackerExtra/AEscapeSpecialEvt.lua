@@ -1,0 +1,4 @@
+---@class AEscapeSpecialEvt:AActor
+---@field UnRegGmpMsg:fun()
+---@field RegGmpMsg:fun()
+---@field OnGMPMsg:fun(GameMode:AGameModeBase,EvtRound:int32)

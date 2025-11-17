@@ -1,0 +1,18 @@
+---@class ESequencerTimeSnapInterval
+---@field STSI_0_001 int32
+---@field STSI_0_01 int32
+---@field STSI_0_1 int32
+---@field STSI_1 int32
+---@field STSI_10 int32
+---@field STSI_100 int32
+---@field STSI_15Fps int32
+---@field STSI_24Fps int32
+---@field STSI_25Fps int32
+---@field STSI_29_97Fps int32
+---@field STSI_30Fps int32
+---@field STSI_48Fps int32
+---@field STSI_50Fps int32
+---@field STSI_59_94Fps int32
+---@field STSI_60Fps int32
+---@field STSI_120Fps int32
+---@field STSI_Custom int32

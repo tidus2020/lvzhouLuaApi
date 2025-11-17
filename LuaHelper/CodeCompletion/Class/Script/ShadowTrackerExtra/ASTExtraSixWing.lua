@@ -1,0 +1,7 @@
+---@class ASTExtraSixWing:ASTExtraAircraftVehicleBase
+---@field GetSixWingMovement:fun():USTExtraSixWingMovementComp
+---@field SixWingMovementComp USTExtraSixWingMovementComp
+---@field ServerAuthorizeSpeed float
+---@field ServerAuthorizeSpeed_Z float
+---@field ServerAuthorizeSpeed_Back float
+---@field ServerAuthorizeSpeed_Height float

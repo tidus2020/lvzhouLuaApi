@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandSpaceTypeSwitched
+---@field Add:fun(Callback:fun(bSuccessful:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSuccessful:bool),DelegateWrapper:UObject)

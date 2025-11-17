@@ -1,0 +1,4 @@
+---@class UBackpackWeaponNewbieGuideAbilityHandle:UBackpackWeaponAbilityHandle
+---@field RegisterNewbieGuide:fun(WorldContextObject:UObject)
+---@field NewbieGuideItems ULuaArrayHelper
+---@field GameModeIDs ULuaArrayHelper

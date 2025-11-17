@@ -1,0 +1,4 @@
+---@class UUMGSequencePlayer:UObject
+---@field SetUserTag:fun(InUserTag:FName)
+---@field GetUserTag:fun():FName
+---@field Animation UWidgetAnimation

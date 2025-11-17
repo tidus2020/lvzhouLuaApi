@@ -1,0 +1,4 @@
+---@class EMicroTransactionDelegate
+---@field MTD_PurchaseQueryComplete int32
+---@field MTD_PurchaseComplete int32
+---@field MTD_MAX int32

@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnItemLoaded
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,BattleItemHandle:UBattleItemHandleBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,BattleItemHandle:UBattleItemHandleBase),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class USpawnManagerStrategy_Night:USpawnManagerStrategy_Direct
+---@field SchemeTableName FString
+---@field AttrTableName FString

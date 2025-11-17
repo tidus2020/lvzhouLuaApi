@@ -1,0 +1,4 @@
+---@class FDropItemAnimGroup
+---@field GroupIndex int32
+---@field GroupTime float
+---@field List ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UActorSequence:UMovieSceneSequence
+---@field MovieScene UMovieScene
+---@field ObjectReferences FActorSequenceObjectReferenceMap
+---@field bHasBeenInitialized bool

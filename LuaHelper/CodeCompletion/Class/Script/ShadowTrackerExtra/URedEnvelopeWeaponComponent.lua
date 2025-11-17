@@ -1,0 +1,9 @@
+---@class URedEnvelopeWeaponComponent:UWeaponLogicBaseComponent
+---@field bEnableGetEnvelope bool
+---@field RedEnvelopeID FItemDefineID
+---@field MaxShootNumToGetRedEnvelope int32
+---@field RedEnvelopeEffectSocket FName
+---@field RedEnvelopeEffectTemplate UParticleSystem
+---@field RedEnvelopeEffectRotator FRotator
+---@field RedEnvelopeEffectSound UAkAudioEvent
+---@field ParticleEffectComp UParticleSystemComponent

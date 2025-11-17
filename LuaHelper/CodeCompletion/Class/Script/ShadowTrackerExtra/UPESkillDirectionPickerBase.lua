@@ -1,0 +1,2 @@
+---@class UPESkillDirectionPickerBase:UPESkillPickerBase
+---@field PickedDirection FVector

@@ -1,0 +1,13 @@
+---@class ATreasureBox:AUAENetActor
+---@field GetPlayerTombBox:fun():APlayerTombBox
+---@field OnPickUpDataEmptyOnServer:fun(SelfRef:AActor)
+---@field GenerateWrappersBox:fun(DataList:ULuaArrayHelper,BoxLoc:FVector)
+---@field GeneratorGroupName FString
+---@field DeadInventoryBoxTemplate UClass
+---@field WrapperBoxName FText
+---@field Mesh UStaticMeshComponent
+---@field TlogID int32
+---@field bRecordAllPlayerPickUpData bool
+---@field WrapperBox APlayerTombBox
+---@field bCheckHasInteractiveMesh bool
+---@field WrapperBoxClient APlayerTombBox

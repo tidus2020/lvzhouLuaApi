@@ -1,0 +1,3 @@
+---@class FStructPhysAssetInfo
+---@field PhysAsset UPhysicsAsset
+---@field COMOffset FVector

@@ -1,0 +1,4 @@
+---@class FInterpCurveQuat
+---@field Points ULuaArrayHelper
+---@field bIsLooped bool
+---@field LoopKeyOffset float

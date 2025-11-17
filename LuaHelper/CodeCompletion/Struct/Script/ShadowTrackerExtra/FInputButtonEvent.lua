@@ -1,0 +1,6 @@
+---@class FInputButtonEvent
+---@field EventID FName
+---@field CurrentFrameIndex int32
+---@field CurrentDelta double
+---@field EventType EButtonEventType
+---@field TouchEvent FPointerEvent

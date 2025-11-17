@@ -1,0 +1,6 @@
+---@class UUGCMSerializeHelper:UObject
+---@field ItemClassPathToItemIdMap ULuaMapHelper
+---@field ItemIdToItemClassPathMap ULuaMapHelper
+---@field ItemIdToSerializationPriority ULuaMapHelper
+---@field UGCItemTableName FString
+---@field SerializationPriority ULuaArrayHelper

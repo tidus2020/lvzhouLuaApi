@@ -1,0 +1,2 @@
+---@class UAnimNotify_MeleeAttackPoint:UAnimNotify
+---@field PointType EMeleeAttackMontagePointType

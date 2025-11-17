@@ -1,0 +1,2 @@
+---@class FStaticMeshPointLightVertexDataBuffer
+---@field VertexData ULuaArrayHelper

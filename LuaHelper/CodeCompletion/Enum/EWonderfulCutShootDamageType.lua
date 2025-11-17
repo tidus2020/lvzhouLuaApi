@@ -1,0 +1,5 @@
+---@class EWonderfulCutShootDamageType
+---@field WonderfulCutHurtType_None int32
+---@field WonderfulCutHurtType_Kill int32
+---@field WonderfulCutHurtType_LastBreath int32
+---@field WonderfulCutHurtType_Hurt int32

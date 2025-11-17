@@ -1,0 +1,41 @@
+---@class UCustomMovementRocketBoy:UCustomMovementFlying
+---@field FallingProtect:fun()
+---@field GetFallingAcceleration:fun(deltaTime:float):FVector
+---@field GetAccelerationZ:fun(DeltaTime:float):float
+---@field ReachFallingProtectHeight:fun():bool
+---@field SetFlyingMoveFlag:fun(MoveFlag:ECustomFlyingMoveFlag,ResetFlagEnterTime:bool):bool
+---@field SetMaxJetCDReducePercent:fun(Percent:float)
+---@field GetToString:fun():FString
+---@field ExceedsAllowablePositionError:fun(LocDiff:FVector):bool
+---@field TrySetMoveFlag:fun(Flag:uint8,bTestSet:bool):bool
+---@field TrySetMoveMode:fun(NewMoveMode:ECustomFlyingMoveMode,NewMoveFlag:ECustomFlyingMoveFlag,bTestSet:bool):bool
+---@field GetMoveFlag:fun():ECustomFlyingMoveFlag
+---@field GetJetCDPercent:fun():float
+---@field GetJetCD:fun():float
+---@field GetEnergyPercent:fun():float
+---@field GetBurstCDPercent:fun():float
+---@field OnCharScopeOutComplete:fun()
+---@field OnCharScopeInComplete:fun()
+---@field BurstDuration float
+---@field MaxVelocityZWhenJetCancled float
+---@field BurstCD float
+---@field JetCD float
+---@field ForwardAngle float
+---@field AdditiveAccOnFalling float
+---@field FallingProtectActiveHeight float
+---@field FallingProtectSpeedCurve UCurveFloat
+---@field ScopeAccCurve UCurveFloat
+---@field EnergyMax float
+---@field EnergyRecoverySpeed float
+---@field BurstEnergyCost float
+---@field KeepFlyingEnergyCost float
+---@field ReplicateCD float
+---@field RisingTLogId int32
+---@field InAirTLogId int32
+---@field Energy float
+---@field BurstElapsedTime float
+---@field JetElapsedTime float
+---@field FallingProtectSpeedThreshold float
+---@field ScopeInTime float
+---@field LastReplicatedTime float
+---@field MaxJetCDReducePercent float

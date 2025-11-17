@@ -1,0 +1,9 @@
+---@class EVehicleUpgradeDataType
+---@field None int32
+---@field DragCoefficient int32
+---@field MaxRPM int32
+---@field Torque int32
+---@field NIOAccelerateFactor int32
+---@field NIOAccumulateFactor int32
+---@field StartAccelerateFactor int32
+---@field DriftDampVelocityFactor int32

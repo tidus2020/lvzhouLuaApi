@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnKillEventDetailedData
+---@field Add:fun(Callback:fun(Killer:ASTExtraPlayerState,DamageData:FDamageCauserRecordData,Assists:ULuaArrayHelper,Victim:AUAECharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Killer:ASTExtraPlayerState,DamageData:FDamageCauserRecordData,Assists:ULuaArrayHelper,Victim:AUAECharacter),DelegateWrapper:UObject)

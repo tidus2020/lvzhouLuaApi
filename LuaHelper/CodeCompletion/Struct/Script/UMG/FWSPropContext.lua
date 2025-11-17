@@ -1,0 +1,2 @@
+---@class FWSPropContext
+---@field Properties ULuaMapHelper

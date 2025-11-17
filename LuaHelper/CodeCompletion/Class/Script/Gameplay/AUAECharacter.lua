@@ -1,0 +1,74 @@
+---@class AUAECharacter:ACharacter
+---@field ResetAvatarAssembleInfo:fun()
+---@field SetAvatarAssembleInfo:fun(InAvatarIDList:ULuaArrayHelper)
+---@field UnlockAvatarDisassemblingState:fun()
+---@field LockToAvatarDisassemblingState:fun():bool
+---@field UnlockAvatarAssemblingState:fun(InIsCheckDefaultFallback:bool)
+---@field LockToAvatarAssemblingState:fun():bool
+---@field UnLockAvatarAssemblingDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason)
+---@field LockAvatarAssemblingDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason):bool
+---@field GetAvatarAppearanceGender:fun():int32
+---@field GetAvatarSuitGender:fun():ECharacterGender
+---@field IsSuitGenderEnable:fun():bool
+---@field OnRep_ShowNicknameChangeEx:fun()
+---@field ServerSetShowNicknameValue:fun(flag:bool)
+---@field SetShowNickname:fun(isShow:bool)
+---@field ForceUpdateSpringArm:fun()
+---@field GetInPlayerActiveRegions:fun():bool
+---@field BPOnPlayerActiveRegionsChanged:fun(bEnter:bool)
+---@field SetBaseAndJumpOff:fun(NewBaseComponent:UPrimitiveComponent,InBoneName:FName,bNotifyPawn:bool,JumpOffBaseComponent:UPrimitiveComponent)
+---@field OnInitWithParams:fun(Params:FGameModePlayerParams)
+---@field ClientAcknowledgeReconnection_2:fun(Token:uint32)
+---@field OnRep_SecMarkType:fun()
+---@field OnRep_bIsAI:fun()
+---@field OnRep_bIsAIHosting:fun()
+---@field SetIsAIHosting:fun(IsAIHosting:bool,Reason:FString)
+---@field OnRep_TeamID:fun()
+---@field OnRep_RemarkName:fun()
+---@field OnRep_PlayerName:fun()
+---@field OnRep_PlayerKey:fun()
+---@field OnRep_PlayerOpenID:fun()
+---@field OnRep_PlayerUIDLua:fun()
+---@field OnRep_PlayerUID:fun()
+---@field GetInt64UID:fun():int64
+---@field GetInstanceID:fun():int64
+---@field GetInt64PlayerKey:fun():int64
+---@field GetPlayerKey:fun():FString
+---@field IsAlive:fun():bool
+---@field GetCachedcampID:fun():uint8
+---@field GetNonSimulatedComponents_OnFighting:fun():ULuaArrayHelper
+---@field GetNonSimulatedComponents_NonTeammates:fun():ULuaArrayHelper
+---@field GetNonSimulatedComponents:fun():ULuaArrayHelper
+---@field GetNonDedicatedComponents:fun():ULuaArrayHelper
+---@field GetToString:fun():FString
+---@field CharacterRegionSize EUAECharacterRegionSize
+---@field PlayerType FName
+---@field PlayerName FString
+---@field RemarkName FString
+---@field PlayerKey uint32
+---@field PlayerUID FString
+---@field UID uint64
+---@field PlayerOpenID FString
+---@field IsPossessed bool
+---@field TeamID int32
+---@field bTeamLeader bool
+---@field DefaultCharacterGender ECharacterGender
+---@field InitialItemList ULuaArrayHelper
+---@field playerFaceHandleID int32
+---@field bIsAI bool
+---@field bIsMLAI bool
+---@field bIsPartner bool
+---@field bIsAIHosting bool
+---@field AIModelType int32
+---@field MLAIGatherSN int32
+---@field AIStyle int32
+---@field SecMarkType uint8
+---@field PawnInputRollScale float
+---@field PawnInputPitchScale float
+---@field PawnInputYawScale float
+---@field bCalcuPawn bool
+---@field TimerHandle_ForceUpdateSpringArm FTimerHandle
+---@field TimerHandle_DelayCalcuPawn FTimerHandle
+---@field SpringArmStateList ULuaArrayHelper
+---@field CompManagerComponent UOnlyActorCompManagerComponent
+---@field showNickname bool

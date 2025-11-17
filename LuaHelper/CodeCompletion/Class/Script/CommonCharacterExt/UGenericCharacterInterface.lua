@@ -1,0 +1,15 @@
+---@class UGenericCharacterInterface:UInterface
+---@field GetGenericCharacterIsInvincible:fun():bool
+---@field SetGenericCharacterIsInvincible:fun(bInvincible:bool)
+---@field RecoverGenericCharacterHealth:fun(RecoverValue:float,RecoveryInstigator:AController,RecoveryCauser:AActor,RecoverTags:ULuaArrayHelper)
+---@field UpdateTargetEnemy:fun(NewTarget:AActor)
+---@field OnRep_TargetEnemy:fun(OldTarget:AActor)
+---@field GetTargetEnemy:fun():AActor @生效范围SC; 获取当前敌人; @return 当前敌人
+---@field SetGenericCharacterName:fun(NewName:FString) @生效范围SC; 设置角色名; @param NewName 新角色名
+---@field GetGenericCharacterName:fun():FString @生效范围SC; 获取角色名; @return 角色名
+---@field GetLogicPartManagerInterface:fun():TScriptInterface @生效范围SC; 获取逻辑单元管理器; @return 逻辑单元管理器
+---@field GetAvatarAbilityInterface:fun():TScriptInterface
+---@field GetAnimationAccessInterface:fun():TScriptInterface @生效范围SC; 获取动画相关组件; @return 动画相关组件
+---@field GetTakeDamageLogicInterface:fun():TScriptInterface @生效范围SC; 获取受伤逻辑组件; @return 受伤逻辑组件
+---@field GetBehaviorAbilityInterface:fun():TScriptInterface @生效范围SC; 获取行为能力组件; @return 行为能力组件
+---@field GetMoveAbilityInterface:fun():TScriptInterface @生效范围SC; 获取移动能力组件; @return 移动能力组件

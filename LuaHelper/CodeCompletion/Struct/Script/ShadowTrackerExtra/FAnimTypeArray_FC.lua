@@ -1,0 +1,2 @@
+---@class FAnimTypeArray_FC
+---@field DynamicLoadingAnimType ULuaArrayHelper

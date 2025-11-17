@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnSucceeded
+---@field Add:fun(Callback:fun(MobilePendingContent:UMobilePendingContent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MobilePendingContent:UMobilePendingContent),DelegateWrapper:UObject)

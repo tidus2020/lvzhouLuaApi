@@ -1,0 +1,3 @@
+---@class UVehicleSupplyRegionComponent:UVehicleNoEntryRegionComponent
+---@field DefaultSupplyData FVehicleSupplyData
+---@field SupplyDataArray ULuaArrayHelper

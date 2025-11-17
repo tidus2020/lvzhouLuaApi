@@ -1,0 +1,1 @@
+---@class BP_MachineGun_UMP9_BattleItemHandle_FRUT_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,5 @@
+---@class UPythonScript:UObject
+---@field Run:fun()
+---@field ScriptPath FString
+---@field FunctionToCall FString
+---@field FunctionArgs ULuaArrayHelper

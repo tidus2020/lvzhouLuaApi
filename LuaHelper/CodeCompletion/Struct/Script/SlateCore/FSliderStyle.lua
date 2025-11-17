@@ -1,0 +1,6 @@
+---@class FSliderStyle
+---@field NormalBarImage FSlateBrush
+---@field DisabledBarImage FSlateBrush
+---@field NormalThumbImage FSlateBrush
+---@field DisabledThumbImage FSlateBrush
+---@field BarThickness float

@@ -1,0 +1,9 @@
+---@class FISMSingleBatchInfo
+---@field StaticMesh UStaticMesh
+---@field MaterialInstance UMaterialInstance
+---@field DIPCount int32
+---@field bCastShadow uint8
+---@field bReceiveShadow uint8
+---@field ScaleLevel int32
+---@field ScaleMin FVector
+---@field ScaleMax FVector

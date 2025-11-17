@@ -1,0 +1,5 @@
+---@class EPathFollowingStatus
+---@field Idle int32
+---@field Waiting int32
+---@field Paused int32
+---@field Moving int32

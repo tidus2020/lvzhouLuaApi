@@ -1,0 +1,4 @@
+---@class FAdditionalItem
+---@field SlotID EAvatarSlotType
+---@field ItemID int32
+---@field bFallbackToChildItem bool

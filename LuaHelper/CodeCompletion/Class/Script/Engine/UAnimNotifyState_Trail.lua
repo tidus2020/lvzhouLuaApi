@@ -1,0 +1,14 @@
+---@class UAnimNotifyState_Trail:UAnimNotifyState
+---@field OverridePSTemplate:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase):UParticleSystem
+---@field PSTemplate UParticleSystem
+---@field FirstSocketName FName
+---@field SecondSocketName FName
+---@field FirstSocketRelativeOffset FTransform
+---@field SecondSocketRelativeOffset FTransform
+---@field WidthScaleMode ETrailWidthMode
+---@field WidthScaleCurve FName
+---@field bRecycleSpawnedSystems uint8
+---@field bRenderGeometry uint8
+---@field bRenderSpawnPoints uint8
+---@field bRenderTangents uint8
+---@field bRenderTessellation uint8

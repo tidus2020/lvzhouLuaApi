@@ -1,0 +1,18 @@
+---@class UUGCMItemsSerializeMgr:UObject
+---@field GetCombinationItemSerializer:fun():UGCMCombinationItemSerializer
+---@field GetAIGCSerializer:fun():UUGCMAIGCSerializer
+---@field ForceSetSetMapStatus:fun(InStatus:int32)
+---@field UpdatePendingObjectRefs:fun()
+---@field DuplicateActor:fun(InTemplate:AActor):AActor
+---@field SetComponentSerializeFlag:fun(OwnerCmp:UActorComponent,NeedSerialize:bool)
+---@field SetPropSerializeFlag:fun(InProp:UProperty,NeedSerialize:bool)
+---@field CheckPayloadDataValid:fun(InMapData:ULuaArrayHelper,InWorld:UWorld):bool
+---@field DuplicateActors:fun(InWorld:UWorld,InTemplates:ULuaArrayHelper,OutActors:ULuaArrayHelper)
+---@field RestoreTransitionRecord:fun(InWorld:UWorld,Parameters:FUGCMItemsSerializeParameters,lookup:FTransactionObjLookup,InRecordData:ULuaArrayHelper,OutActors:ULuaArrayHelper):bool
+---@field BackupTransitionRecord:fun(InWorld:UWorld,Parameters:FUGCMItemsSerializeParameters,lookup:FTransactionObjLookup,OutRecordsData:ULuaArrayHelper):bool
+---@field GetInstance fun():UUGCMItemsSerializeMgr
+---@field ClassPathToIdMap ULuaMapHelper
+---@field IdToClassPathMap ULuaMapHelper
+---@field bHasInit bool
+---@field AIGCSerializer UUGCMAIGCSerializer
+---@field CombinationItemSerializer UGCMCombinationItemSerializer

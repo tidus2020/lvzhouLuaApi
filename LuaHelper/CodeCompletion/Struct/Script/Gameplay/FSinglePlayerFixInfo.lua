@@ -1,0 +1,9 @@
+---@class FSinglePlayerFixInfo
+---@field PlayerName FString
+---@field PlayerKey uint32
+---@field PlayerUID FString
+---@field AnchorPlatformResID int32
+---@field AnchorPlatformColorID int32
+---@field PicURL FString
+---@field MedalClubLevel int32
+---@field MedalClubID FString

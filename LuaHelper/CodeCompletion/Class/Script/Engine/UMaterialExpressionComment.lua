@@ -1,0 +1,6 @@
+---@class UMaterialExpressionComment:UMaterialExpression
+---@field SizeX int32
+---@field SizeY int32
+---@field Text FString
+---@field CommentColor FLinearColor
+---@field FontSize int32

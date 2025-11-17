@@ -1,0 +1,3 @@
+---@class UBlockyMenuItemObject_BP:UBlockyMenuItemObject
+---@field WidgetBP UUserWidget
+---@field bHideCategory bool

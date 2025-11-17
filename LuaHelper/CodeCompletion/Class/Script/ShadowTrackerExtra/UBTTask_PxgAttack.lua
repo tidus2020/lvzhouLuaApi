@@ -1,0 +1,4 @@
+---@class UBTTask_PxgAttack:UBTTaskNode
+---@field AlwaysSuccess bool
+---@field InTargetEnemy FBlackboardKeySelector
+---@field OutReload FBlackboardKeySelector

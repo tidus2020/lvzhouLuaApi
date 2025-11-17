@@ -1,0 +1,20 @@
+---@class UGC_DataCenter_Mark_UIBP_C:UUAEUserWidget
+---@field CanvasPanel1 UCanvasPanel
+---@field CanvasPanel2 UCanvasPanel
+---@field CanvasPanel3 UCanvasPanel
+---@field CanvasPanel4 UCanvasPanel
+---@field CanvasPanel5 UCanvasPanel
+---@field CanvasPanel6 UCanvasPanel
+---@field CanvasPanel7 UCanvasPanel
+---@field CanvasPanel8 UCanvasPanel
+---@field Image_0 UImage
+---@field Image_1 UImage
+---@field Image_2 UImage
+---@field Image_3 UImage
+---@field Image_4 UImage
+---@field Image_5 UImage
+---@field Image_Icon UImage
+---@field Image_IconSelect UImage
+---@field NewButton_Mark UNewButton
+---@field UGC_DataCenter_DetailsTips UGC_DataCenter_DetailsTips_UIBP_C
+---@field WidgetSwitcher_BG UWidgetSwitcher

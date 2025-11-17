@@ -1,0 +1,12 @@
+---@class EAirDropType
+---@field AirDrop_None int32
+---@field AirDrop_NormalAirDrop int32
+---@field AirDrop_SuperAirDrop int32
+---@field AirDrop_FestivalSuperAirDrop int32
+---@field AirDrop_VehicleAirDrop int32
+---@field AirDrop_TyrantZombieAirDrop int32
+---@field AirDrop_VehicleAndSuperAirDrop int32
+---@field AirDrop_FourTheions int32
+---@field AirDrop_Tank int32
+---@field AirDrop_Wingman int32
+---@field AirDrop_Revival int32

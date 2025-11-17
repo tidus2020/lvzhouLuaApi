@@ -1,0 +1,3 @@
+---@class FLevelDirectorInstCondition
+---@field ConditionUniqueID int64
+---@field Condition UTriggerCondition

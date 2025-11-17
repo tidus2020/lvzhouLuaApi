@@ -1,0 +1,5 @@
+---@class UMovieScenePESkillTaskSection:UMovieSceneSection
+---@field Task UMovieScenePESkillTask
+---@field Name FString
+---@field SectionColor FColor
+---@field bUseCustomColor bool

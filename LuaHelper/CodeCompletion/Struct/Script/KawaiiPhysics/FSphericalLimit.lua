@@ -1,0 +1,3 @@
+---@class FSphericalLimit
+---@field Radius float
+---@field LimitType ESphericalLimitType

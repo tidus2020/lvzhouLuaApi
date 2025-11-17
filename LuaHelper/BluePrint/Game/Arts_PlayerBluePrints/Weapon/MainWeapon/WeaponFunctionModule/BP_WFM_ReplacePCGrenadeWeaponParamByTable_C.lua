@@ -1,0 +1,1 @@
+---@class BP_WFM_ReplacePCGrenadeWeaponParamByTable_C:BP_WFM_ReplacePCWeaponParamByTable_C

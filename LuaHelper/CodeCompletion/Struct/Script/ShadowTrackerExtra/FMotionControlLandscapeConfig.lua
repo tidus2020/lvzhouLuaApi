@@ -1,0 +1,6 @@
+---@class FMotionControlLandscapeConfig
+---@field MotionControlPitchReverce_C float
+---@field MotionControlPitchLeft_C float
+---@field MotionControlPitchRight_C float
+---@field MotionControlYawLeft_C float
+---@field MotionControlYawRight_C float

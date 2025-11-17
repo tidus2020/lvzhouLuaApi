@@ -1,0 +1,7 @@
+---@class ELandscapeImportLayerError
+---@field None int32
+---@field MissingLayerInfo int32
+---@field FileNotFound int32
+---@field FileSizeMismatch int32
+---@field CorruptFile int32
+---@field ColorPng int32

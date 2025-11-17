@@ -1,0 +1,428 @@
+---@class USTCharacterMovementComponent:USTCharacterMovementComponentBase
+---@field OnRep_IsActive:fun()
+---@field GetAllowablePositionErrorDistSquared:fun():float
+---@field CanSwim:fun():bool
+---@field ClearLastLocationOuter:fun(ClearReason:FString)
+---@field BindGetLaunchVelocityDelegate:fun(LaunchDelegate:ULuaDelegateLaunchDelegate):int32
+---@field UnbindGetLaunchVelocityDelegate:fun(ID:int32)
+---@field GetDebugState:fun():FString
+---@field SetCombineMoveNotRestoreRotation:fun(bNotRestoreRotation:bool,Mask:ECombineMoveNotRestoreRotationMask)
+---@field SetDisableTickMask:fun(bNewDisable:bool,InDisableMask:ECharacterMovementDisableTickMask)
+---@field DoMultiJump:fun()
+---@field TryMultiJump:fun():bool
+---@field CanJump:fun():bool
+---@field IsProning:fun():bool
+---@field GetSTCharacter:fun():ASTExtraBaseCharacter
+---@field OuterLoadShowShovelingEffect:fun()
+---@field GetShovelingEffectParticle:fun():UParticleSystem
+---@field FlushServerMove:fun()
+---@field CustomFindDownMultiTest:fun(OutHits:ULuaArrayHelper,CustomComponent:UPrimitiveComponent,IgnoreActor:AActor,StartLocation:FVector,DwonLineDistance:float,RotationQuat:FQuat,bDwonLineAddShrinkHeight:bool):bool,ULuaArrayHelper
+---@field CustomFindDownTest:fun(OutHit:FHitResult,CustomComponent:UPrimitiveComponent,IgnoreActor:AActor,StartLocation:FVector,DwonLineDistance:float,RotationQuat:FQuat,bDwonLineAddShrinkHeight:bool):bool,FHitResult
+---@field FindDownMultiTest:fun(OutHits:ULuaArrayHelper,CapsuleLocation:FVector,DwonLineDistance:float,RotationQuat:FQuat,bDwonLineAddShrinkHeight:bool):bool,ULuaArrayHelper
+---@field FindDownTest:fun(OutHit:FHitResult,CapsuleLocation:FVector,DwonLineDistance:float,bDwonLineAddShrinkHeight:bool):bool,FHitResult
+---@field CapsuleResolvePenetrationByFloorHit:fun(Hit:FHitResult,NewRotation:FQuat):bool
+---@field BoxResolvePenetrationByHit:fun(Hit:FHitResult,NewRotation:FQuat):bool
+---@field CapsuleResolvePenetrationByHit:fun(Hit:FHitResult,NewRotation:FQuat):bool
+---@field TryResolveMultiPenetration:fun():bool
+---@field OnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field GetLastServerMoveTime:fun():float
+---@field ServerMoveDualLite:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InClientVelocity:FVector_NetQuantize10)
+---@field ServerMoveLite:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InClientVelocity:FVector_NetQuantize10)
+---@field ServerMoveDualEx:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveDualExtraParams)
+---@field ServerMoveEx:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveExtraParams)
+---@field ServerMoveFloor:fun(TimeStamp:float,HitActor:AActor,HitComp:UPrimitiveComponent,ImpactPoint:FVector,ImpactNormal:FVector,ClientMovementMode:uint8)
+---@field SendLevelTime:fun(LevelTime:float)
+---@field OnReconnectOnServerSuccessful:fun()
+---@field OnRecoverOnServer:fun()
+---@field OnPreReconnectOnServer:fun()
+---@field OnClientLostOnServer:fun()
+---@field IsMovingOnGround:fun():bool
+---@field ResetEnterShovelingMoveModeTime:fun()
+---@field GetShovelingBaseDCCFactor:fun():float
+---@field SetConsecutivelyShovelingCount:fun(ConsecutivelyShovelingCount:int32)
+---@field GetConsecutivelyShovelingCount:fun():int32
+---@field UpdateConsecutivelyShovelingCount:fun()
+---@field GetShovelingMaxDis:fun():float
+---@field GetShovelingNowDCC:fun(DeltaTime:float):float
+---@field CalcShovelingVelocity:fun(DeltaTime:float)
+---@field SetIsInShovelingAnimation:fun(value:bool)
+---@field IsInShovelingAnimation:fun():bool
+---@field IsUseVelocityDirByShoveling:fun():bool
+---@field IsInShoveling:fun():bool
+---@field StopShoveling:fun()
+---@field EnterShoveling:fun()
+---@field SetNotMergerMovePacketCD:fun(InNotMergerMovePacketCD:float)
+---@field ResetReceiveFloorData_Server:fun()
+---@field ResetPendingSendFloorData_Client:fun()
+---@field GetLastMoveSmoothTime:fun():float
+---@field GetShovelingBaseSpeed:fun():float
+---@field GetWalkingTimeSpace:fun():float
+---@field GetMoveSmoothTimeSpace:fun():float
+---@field SetTeleportToSetClientLocationOrRotationClientNotExec:fun(bValue:bool)
+---@field GetTeleportToSetClientLocationOrRotationClientNotExec:fun():bool
+---@field UpdateShovelingHoldState:fun(ishold:bool):bool
+---@field UpdateShovelingState:fun():bool
+---@field IsCanEnterShoveling:fun():bool
+---@field IsToFloorDisInShovelingRange:fun():bool
+---@field GetConsecutivelyShovelingEndDCC:fun():float
+---@field GetConsecutivelyShovelingEnterDCC:fun():float
+---@field GetMaxShovelingSpeed:fun():float
+---@field GetStopShovelingSpeed:fun():float
+---@field GetDefaultShovelingSpeed:fun():float
+---@field GetEnterShovelingMoveModeMinTime:fun():float
+---@field GetIsOpenCrouchShovelingAbility:fun():bool
+---@field GetIsOpenLongPressShovelingAbility:fun():bool
+---@field GetIsOpenShovelingAbility:fun():bool
+---@field ClientSetShovelEnabledFlags:fun(InShovelEnabledFlags:EShovelEnabledFlags)
+---@field SetShovelEnabledFlags:fun(InShovelEnabledFlags:EShovelEnabledFlags)
+---@field GetShovelEnabledFlags:fun():EShovelEnabledFlags
+---@field ChangePhysxShapeFlag:fun()
+---@field DragOnGround:fun(DeltaTime:float):bool
+---@field PhysicsFlyDistance:fun(DeltaTime:float,FlyVelocity:FVector)
+---@field ClientAdjustPositionAndRotation:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientVeryShortAdjustPositionReliable:fun(TimeStamp:float,NewLoc:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientVeryShortAdjustPositionAndRotationReliable:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientVeryShortAdjustPositionAndRotation:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientTeleportToSetClientLocationOrRotation:fun(Location:FVector,Rotation:FRotator,bSetLoc:bool,bSetRot:bool,bResetVelocity:bool)
+---@field ServerTeleportToSetClientLocationOrRotationAck:fun(Location:FVector,Rotation:FRotator,bSetLoc:bool,bSetRot:bool,bResetVelocity:bool)
+---@field ClearClientSavedMoves:fun()
+---@field SetJumpFloorZ:fun(InJumpFloorZ:float)
+---@field K2_GetJumpFloorZ:fun():float
+---@field CheckCanTickMove:fun():bool
+---@field SetJumpFloorAngle:fun(InJumpFloorAngle:float)
+---@field K2_GetJumpFloorAngle:fun():float
+---@field SetProneFloorZ:fun(InProneFloorZ:float)
+---@field K2_GetProneFloorZ:fun():float
+---@field SetProneFloorAngle:fun(InProneFloorAngle:float)
+---@field K2_GetProneFloorAngle:fun():float
+---@field IsWalkable:fun(Hit:FHitResult):bool
+---@field SetEnableServerMoveDualBaseOptimize:fun(Value:bool)
+---@field PushUpToActor:fun(TheActor:AActor,BeforeLocation:FVector,HitResult:FHitResult,ZOffset:float)
+---@field ResetObserverCharacterMovementData:fun()
+---@field GetMaxSpeedFactor:fun():float
+---@field SetMaxSpeedFactor:fun(Factor:float)
+---@field GetPawnRealVelocity:fun():float
+---@field ClientAdjustPositionWithCustomMovement:fun(TimeStamp:float,NewLoc:FVector,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8,StartParam:FCustomMovementRequestParam,param:ULuaArrayHelper)
+---@field ClientAdjustLocationAndRotation:fun(NewLocation:FVector,NewVelocity:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ServerMoveOldEx:fun(OldTimeStamp:float,OldAccel:FVector_NetQuantize10,OldClientLoc:FVector_NetQuantize100,OldMoveFlags:uint8,OldClientRoll:uint8,OldView:uint32,OldClientMovementBase:UPrimitiveComponent,OldClientBaseBoneName:FName,OldClientMovementMode:uint8,OldExtraParams:FServerMoveExtraParams)
+---@field ServerAddVelocity:fun(AddType:int32,ClientTime:int64,ClientMovementMode:uint8,AddVelocity:FVector,InExtendStr:FString)
+---@field ClientAddVelocity:fun(AddType:int32,AddVelocity:FVector,InExtendStr:FString)
+---@field DSSendVelocityToTlog:fun(ClientMovementMode:uint8,ClientVelocity:FVector)
+---@field HasAccumulatedForcesOrLaunch:fun():bool
+---@field ResetPredictionData_Server:fun()
+---@field ResetPredictionData_Client:fun()
+---@field InvalidateBulletTrackVerifyShootFrame:fun()
+---@field MarkShootFrame:fun()
+---@field ShowSinglePersonMoveLog_BP:fun(CallType:int32,ShowMoveLogFlag:int32,ShowMoveLogCharacterFlag:int32,ShowMoveLogMaxTime:float)
+---@field PrintSmoothClientData:fun(Title:FString,Subtitle:FString,bShippingPrint:bool)
+---@field PrintHit:fun(Title:FString,Subtitle:FString,Hit:FHitResult,bShippingPrint:bool)
+---@field PrintCurrentFloor:fun(Title:FString,Subtitle:FString,bShippingPrint:bool)
+---@field PrintExtendInfoHasMiddleSimply:fun(Title:FString,Subtitle:FString,MiddleSimplyStr:FString,EndStr:FString,bIsShowMesh:bool,bIsShowCamera:bool,bShippingPrint:bool)
+---@field ToStringHasExtendInfoHasMiddleSimply:fun(Subtitle:FString,MiddleSimplyStr:FString,bIsShowMesh:bool):FString
+---@field ToStringHasExtendInfo:fun(Subtitle:FString):FString
+---@field ToStringHasLocation:fun(Subtitle:FString):FString
+---@field GetToString:fun():FString
+---@field OnSwitchDSLogin:fun()
+---@field OnSwitchInDS:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field bClientAdjustPositionApplyNetworkMovementMode bool
+---@field bSendClientAdjustmentUseRealMovementMode bool
+---@field bSendClientAdjustmentUseRealVelocity bool
+---@field bServerMoveHandleClientErrorTrustClient bool
+---@field bCheckPassWallIsOnlyCheckStatic bool
+---@field bServerMoveCheckPassWall bool
+---@field bCheckPassWallUseSweep bool
+---@field CheckPassWallShapeShrinkScale float
+---@field CheckPassWallHeightShrinkScale float
+---@field AdjustRadiusScaleWhenPassWall float
+---@field RadiusScaleWhenCheckPassWall float
+---@field bPassWallAdjustmentIsOpenSecondCheck bool
+---@field bServerPassWallForceSafty bool
+---@field bOpenPassWallCheck bool
+---@field bOpenPassWallPenetratingRevise bool
+---@field bPassWallIgnoreHitPawnBox bool
+---@field bOpenCombinePassWallCheck bool
+---@field bServerCheckIfClientAuthorativeUseSweep bool
+---@field bPassWallCheckNotMoveStatus bool
+---@field CombinePassWallCheckDeltaTime float
+---@field bAroundHasDynamicBodybyUseAIWorldVolume bool
+---@field PassWallBoxOverlapCheckHalfExtentWidth float
+---@field PassWallBoxOverlapCheckHalfExtentHeight float
+---@field OverlapTestCapsuleScaleWhenUpdateBasedMovement float
+---@field MaxPrisonmentMove float
+---@field NoPrisonReport bool
+---@field bIgnoreClientRotationErrorChecksAndCorrection bool
+---@field TimeThresholdForceLeaveFallingState float
+---@field FallingInPlaceDistanceSq float
+---@field bDoSecondCollisionTest bool
+---@field bDoShapeTransformTest bool
+---@field bSimulateStaticFallingToWalking bool
+---@field ShootFrameNumber uint64
+---@field BulletTrackVerifyShootFrameNumber uint64
+---@field ShootFrameCacheRotationInputPitch FVector
+---@field LastFrameCacheControlRotPitch float
+---@field ShootFrameCacheIndex uint8
+---@field LatestActiveTime float
+---@field bIsBigBattleMove bool
+---@field CharacterMovementInfoDataAssetSoftPtr UCharacterMovementInfoDataAsset
+---@field CharacterMovementInfoDataAsset UCharacterMovementInfoDataAsset
+---@field ClientIntervalOfNetMovePacketLossFPS float
+---@field CustomMovementServerMoveProxy UCustomMovementServerMoveProxy
+---@field CumulativeNotCheckPassWallTime float
+---@field PassWallBoxOverlapCheckHalfExtent FVector
+---@field bAroundHasDynamicBody bool
+---@field bCurrentBaseHadBeenStatic bool
+---@field OldMovementBase UPrimitiveComponent
+---@field ZeroMoveFallingDuration float
+---@field FallingLocations ULuaArrayHelper
+---@field FallingDistance float
+---@field FallingDuration float
+---@field FallingVelocity_AvarageInOneFrame float
+---@field ProneRotationVelocity FVector
+---@field ProneRotationReactionElapsedTime float
+---@field ProneRotationReactionTime float
+---@field MaxSpeedFactor float
+---@field SlopeHorizontalBoostingScale float
+---@field bStepUpIngoreHeadHit bool
+---@field CheckPushUpType int32
+---@field bEnablePushup bool
+---@field bCombineMoveBagCheckActorNotMoveStatus bool
+---@field bCombineMoveBagOverlapTestByDynamic bool
+---@field bIgnoreClientMovementMoveModeErrorChecksAndCorrection bool
+---@field bIsOpenCheckClientFallingFloorHit bool
+---@field CheckClientFallingFloorHitByClientPosXYOffset float
+---@field CheckClientFallingFloorHitByClientPosHeightOffset float
+---@field CheckClientFallingFloorHitImpactPointOffset float
+---@field CheckClientFallingFloorHitTimeStamp float
+---@field bIsServerPriorityControlShoveling bool
+---@field ShovelingStopMaxRelianceClientTime float
+---@field EnterShovelingMoveModeMinTime float
+---@field bIsOpenEnterShovelingMoveModeCheck bool
+---@field bShowEnterShovelingMoveModeBox bool
+---@field EnterShovelingMoveModeCheckTimeout float
+---@field EnterShovelCD float
+---@field DSEnterShovelCD float
+---@field ShovelingCollisionLength float
+---@field ShovelingCollisionWidth float
+---@field ShovelingCollisionHalfHeight float
+---@field MaxShovelFloorAngle float
+---@field UseVelocityDirMinSpeed float
+---@field StandMinEnterShovelingSpeed float
+---@field CrounchMinEnterShovelingSpeed float
+---@field bEnableEnterShovelingToBackAngle bool
+---@field MaxEnterShovelingHorizontalAngle float
+---@field DefaultShovelingSpeed float
+---@field DefaultShovelingDCC float
+---@field ExtraShovelingDCC1 float
+---@field ExtraShovelingDCC2 float
+---@field ExtraShovelingDCC3 float
+---@field ConsecutivelyShovelingDCCCD float
+---@field ConsecutivelyShovelingDCC float
+---@field ConsecutivelyShovelingEnterDCC1 float
+---@field ConsecutivelyShovelingEnterDCC2 float
+---@field ConsecutivelyShovelingEnterDCC3 float
+---@field ConsecutivelyShovelingEnterDCC4 float
+---@field ConsecutivelyShovelingEndDCC1 float
+---@field ConsecutivelyShovelingEndDCC2 float
+---@field ConsecutivelyShovelingEndDCC3 float
+---@field ConsecutivelyShovelingEndDCC4 float
+---@field MinusGradeShovelingACC float
+---@field MinusGradeShovelingDCC1 float
+---@field MinusGradeShovelingDCC2 float
+---@field MaxShovelingSpeed float
+---@field bIsAchieveMaxShovelingSpeed bool
+---@field StopShovelingSpeed float
+---@field MinNoDCCInShovelingSlopeAngle float
+---@field MAxNoDCCInShovelingSlopeAngle float
+---@field EnterShovelingMinHeightInFalling float
+---@field ShovelingTPPFovVaule float
+---@field EnterShovelingTPPFovChangeSpeed float
+---@field ExitShovelingTPPFovChangeSpeed float
+---@field ShovelingLegBodyMaxAngle float
+---@field ShovelingLegStartFollowBodyMinAngle float
+---@field ShovelingLegFollowBodySpeed float
+---@field MaxAngleShovelingLegFollowBodySpeed float
+---@field ShovelingLegFollowFloorSpeed float
+---@field ShovelingEffectPath FSoftObjectPath
+---@field ExtraShovelingEffectPath FSoftObjectPath
+---@field EnterShovelingSound UAkAudioEvent
+---@field ExitShovelingSound UAkAudioEvent
+---@field InterruptShovelingSound UAkAudioEvent
+---@field ShovelCameraModifyFovMinFactor float
+---@field ShovelCameraModifyOffsetXMinFactor float
+---@field ShovelCameraModifyOffsetZMinFactor float
+---@field ShovelingCoefficient float
+---@field nowShovelingSpeed float
+---@field ShovelingRotation FRotator
+---@field ShovelingIsTrigger bool
+---@field ShovelingIsHold bool
+---@field ShovelingPrePoseState ESTEPoseState
+---@field PreShovelFov float
+---@field bIsForcePositionUpdate bool
+---@field AddVelocityLogCDConfig float
+---@field bForceShowCameraLog bool
+---@field LastClientVelocityNotEqualServerValidTime float
+---@field LastClientVelocityNotEqualServerTime float
+---@field LastClientVelocityNotEqualServerClientVelocity FVector
+---@field LastClientVelocityNotEqualServerServerVelocity FVector
+---@field LastClientVelocityNotEqualServerClientMovementMode uint8
+---@field LastClientVelocityNotEqualServerServerMovementMode uint8
+---@field LastClientVelocityNotEqualNum int32
+---@field MoveStuckCheck FMoveStuckCheck
+---@field MovePackStackingBag FMovePackStackingBag
+---@field DSSendVelocityToTlogCDConfig float
+---@field DSSendClientVelocityNotEqualDSToTlogCDConfig float
+---@field DSSendClientVelocityNotEqualDSLastSendTime float
+---@field OnShovelEnabledFlagChange ULuaMulticastDelegateOnShovelEnabledFlagChange
+---@field OnTeleportToSetClientLocationOrRotationBegin ULuaMulticastDelegateOnTeleportToSetClientLocationOrRotationBegin
+---@field OnTeleportToSetClientLocationOrRotationEnd ULuaMulticastDelegateOnTeleportToSetClientLocationOrRotationEnd
+---@field bTeleportToSetClientLocationOrRotationClientNotExec bool
+---@field DSWalkingFirstNotRelianceClientFallingTime float
+---@field StopVaultTime float
+---@field bIsInShovelingAnimation bool
+---@field StopShovelingTime float
+---@field StopServerPriorityMovementTime float
+---@field ShovelEnabledFlags EShovelEnabledFlags
+---@field NotMergerMovePacketCD float
+---@field LastMoveSmoothTime float
+---@field LastWalkingTime float
+---@field StopTick bool
+---@field TimeSpeedFactor float
+---@field CheatCheckSumFailed bool
+---@field bCanSendCmdAck bool
+---@field bCheatClientLocation bool
+---@field MaxPenetrationAdjustmentSize float
+---@field JumpOffVelocityFactor float
+---@field LastMovementBase UPrimitiveComponent
+---@field mb_UseVehiclePushSwim bool
+---@field mb_UseVehiclePushUp bool
+---@field SimulatedNearDistanceSqAtClient float
+---@field SimulatedNearTickIntervalAtClient float
+---@field SimulatedMiddleDistanceSqAtClient float
+---@field SimulatedMiddleTickIntervalAtClient float
+---@field SimulatedFarDistanceSqAtClient float
+---@field SimulatedFarTickIntervalAtClient float
+---@field SimulatedTickNearDistanceSqAtClient float
+---@field SimulatedTickNearTickIntervalAtClient float
+---@field SimulatedTickMiddleDistanceSqAtClient float
+---@field SimulatedTickMiddleTickIntervalAtClient float
+---@field SimulatedTickFarDistanceSqAtClient float
+---@field SimulatedTickFarTickIntervalAtClient float
+---@field WalkSpeedCurveScale float
+---@field MaxWalkSpeedCurve UCurveFloat
+---@field EnableVelocityCalcMaxSpeed bool
+---@field ProneFloorAngle float
+---@field ProneFloorZ float
+---@field bIgnorePawnsBasedOnWhenWalking bool
+---@field JumpFloorAngle float
+---@field JumpFloorZ float
+---@field ResolvePenetrationPosDiffSq float
+---@field ResolvePenetrationAdjustment float
+---@field bOpenLocationSmoothOnDynamicMovementBase bool
+---@field DistSqOnDynamicMovementBaseAtSimulateProxy float
+---@field DistAngleOnDynamicMovementBaseAtSimulateProxy float
+---@field bProcessDeltaRotationWhenKnockedDown uint8
+---@field bEnableAdjustWhenStepUpFailed uint8
+---@field AdjustDistanceWhenStepUpFailed float
+---@field CheatSpeedModifier float
+---@field LastSendClientAckTime float
+---@field bSwimmingHitBlock bool
+---@field SimulatedLastTickTime float
+---@field DragOnGroundTimer float
+---@field bIsRecoverOnServer bool
+---@field CurrentEnterShovelingMoveModeTime float
+---@field TestClientMoveDataCache ULuaArrayHelper
+---@field ServerMoveSubframe FCharacterMovementServerMoveSubframe
+---@field MovementSimulatePredictMaxTime float
+---@field MovementSimulatePredictMaxDistanceSquared float
+---@field MovementSimulatePredictToStandMaxTime float
+---@field bFixParachuteEnabled bool
+---@field CheckDistanceAhead float
+---@field ShovelingParticleSystemComponent UParticleSystemComponent
+---@field ExtraShovelingParticleSystemComponent UParticleSystemComponent
+---@field ShovelingEffectParticle UParticleSystem
+---@field ExtraShovelingEffectParticle UParticleSystem
+---@field ShovelingEffectParticleOverride UParticleSystem
+---@field ExtraShovelingEffectParticleOverride UParticleSystem
+---@field STCharacter_PRIVATE ASTExtraBaseCharacter
+---@field AIMovementSimulatePredictTime float
+---@field AIMovementSimulatePredictTimeDelta float
+---@field LastReceiveServerStateTimestamp float
+---@field LastSimulatedTickTime float
+---@field bOpenHitTest bool
+---@field LastHitTestTime float
+---@field bUseClientAdjustReliable bool
+---@field GMMovedTimestamp float
+---@field CacheCriticalVerifyMoveParamList ULuaArrayHelper
+---@field CurCacheCriticalVerifyMoveParamIdx int32
+---@field MaxMultiJumpCount int32
+---@field CurrentMultiJumpCount int32
+---@field MultiJumpSpeed float
+---@field LocationDiff float
+---@field LocationInterpSpeed float
+---@field RotationDiff float
+---@field RotationInterpSpeed float
+---@field MinMovebaseSpeed float
+---@field SendStuckLogCD float
+---@field MinInStuckTime float
+---@field NotMoveableDistance float
+---@field MinMoveableVelocity float
+---@field CheckInStuckDelayTime float
+---@field SendFallingLogCD float
+---@field MinInFallingTime float
+---@field MinFallingZChangeDistance float
+---@field MaxDSPullCount int32
+---@field MaxDSPullTime float
+---@field SendDSPullReportCD float
+---@field ForbidMovementErrorReportAfterTeleportCD float
+---@field MinTriggerClientExceedBigDisReportDis float
+---@field MaxTriggerClientExceedBigDisReportDis float
+---@field SendClientExceedDisReportCD float
+---@field TriggerTeleportMovementReportDis float
+---@field SendTeleportMovementReportCD float
+---@field AllowReportWithinVehicleHitTime float
+---@field MaxClientBaseErrorCount int32
+---@field SendClientBaseErrorReportCD float
+---@field ClientBaseTag FName
+---@field MaxClientBaseDisZ int32
+---@field MaxClientBaseDisType1 int32
+---@field MaxClientBaseDisType2 int32
+---@field MaxClientBaseDisType3 int32
+---@field MaxClientBaseDisType4 int32
+---@field MaxClientBaseDisType5 int32
+---@field MaxClientBaseDisType6 int32
+---@field CurrentClientVelocity FVector
+---@field CurrentPendingClientVelocity FVector
+---@field MovementMonitor USTCharacterMovementMonitor
+---@field PassWallChecker FCharacterMovementPassWallChecker
+---@field OverlapChecker FCharacterMovementOverlapChecker
+---@field SimulatorMovementProxy FSimulatorMovementProxy
+---@field NewLocationOnMoveableBase FVector
+---@field PhysicsInteractSkipFaseMoveTime float
+---@field HasNewCorrectData bool
+---@field ServerPlayerClientMoveInfoCacheFrameNum int32
+---@field OldCamLoc FVector
+---@field LastLocation FVector
+---@field LastSendStuckLogTime float
+---@field EnteredStuckTime float
+---@field LastEnteredStuckWorldTime float
+---@field LastSendFallingLogTime float
+---@field EnteredFallingTime float
+---@field bIgnoreCharactersBlockingOverlaps bool
+---@field MinPenetrationDepth float
+---@field CurrentConsecutivelyShovelingCount int32
+---@field NotMoveTimeThreshold float
+---@field LastOutHits ULuaArrayHelper
+---@field ServerCheckIfClientMovementModeErrorTlogCDConfig float
+---@field ServerCheckIfClientMovementModeErrorTlogLastSendTime float
+---@field LaunchVelocityDelegateMap ULuaMapHelper
+---@field PendingExtraParams FServerMoveExtraParams
+---@field bSkipPassWallCheck bool
+---@field AIFindFloorFrameInterval int32
+---@field ActiveMoveStuck FActiveMoveStuckCheck
+---@field LastClientErrorBase UPrimitiveComponent
+---@field CheatingClientBase UPrimitiveComponent
+---@field ImpactedComponent UPrimitiveComponent
+---@field bEnableSingleFaceWallCheck bool
+---@field ImpartedMovementBaseVelocityLowerLimitZ float

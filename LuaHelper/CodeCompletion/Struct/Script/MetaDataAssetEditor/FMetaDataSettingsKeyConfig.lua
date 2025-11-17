@@ -1,0 +1,3 @@
+---@class FMetaDataSettingsKeyConfig
+---@field KeyName FName
+---@field KeyDescription FText

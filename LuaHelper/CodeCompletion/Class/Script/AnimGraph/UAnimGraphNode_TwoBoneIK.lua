@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_TwoBoneIK:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_TwoBoneIK
+---@field bEnableDebugDraw bool

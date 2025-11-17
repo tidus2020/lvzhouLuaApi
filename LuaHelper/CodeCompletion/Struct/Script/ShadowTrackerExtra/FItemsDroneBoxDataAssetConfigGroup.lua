@@ -1,0 +1,4 @@
+---@class FItemsDroneBoxDataAssetConfigGroup
+---@field GroupName FString
+---@field Weight float
+---@field ConfigItems ULuaArrayHelper

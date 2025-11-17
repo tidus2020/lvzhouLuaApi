@@ -1,0 +1,4 @@
+---@class FDeathMatchDamageCauserRecordData
+---@field DamageType int32
+---@field MurderWeaponID int32
+---@field Damage float

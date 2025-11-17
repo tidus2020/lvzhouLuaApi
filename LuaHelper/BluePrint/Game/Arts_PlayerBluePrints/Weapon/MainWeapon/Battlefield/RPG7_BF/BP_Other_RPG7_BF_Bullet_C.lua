@@ -1,0 +1,7 @@
+---@class BP_Other_RPG7_BF_Bullet_C:AExplosionProjectileBullet
+---@field UserConstructionScript:fun()
+---@field HandlePostDamageOther:fun(InstigatorController:AController,OtherActor:AActor,Damage:float)
+---@field ParticleSystem UParticleSystemComponent
+---@field Ak UAkComponent
+---@field StaticMesh UStaticMeshComponent
+---@field TriggerDustEffectDistance float

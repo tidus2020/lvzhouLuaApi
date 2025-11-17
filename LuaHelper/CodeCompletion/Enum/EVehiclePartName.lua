@@ -1,0 +1,14 @@
+---@class EVehiclePartName
+---@field Default int32
+---@field Turret int32
+---@field Engine int32
+---@field LeftTrack int32
+---@field RightTrack int32
+---@field Underpan int32
+---@field Body int32
+---@field LeftForwardTrack int32
+---@field RightForwardTrack int32
+---@field LeftBackTrack int32
+---@field RightBackTrack int32
+---@field Backup int32
+---@field EVehiclePartNameMax int32

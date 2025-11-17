@@ -1,0 +1,11 @@
+---@class UAIFindEnemyBySenseComponent:UActorComponent
+---@field ClearFightingPosition:fun(PlayerKey:uint32)
+---@field MaxEnemyNumPerPlyer int32
+---@field MaxFindWayTime int32
+---@field BFAIShootConfig FString
+---@field bUseDifficultyLevel bool
+---@field bDebugFindFightingPoint bool
+---@field bUseAggressiveness bool
+---@field BattleFieldThreatConfigMap ULuaMapHelper
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector

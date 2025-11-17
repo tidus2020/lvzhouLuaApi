@@ -1,0 +1,20 @@
+---@class UDynamicRainController:UDynamicWeatherController
+---@field GetMainPawn:fun():ASTExtraPlayerCharacter
+---@field OnUserQualitySettingChanged:fun(renderlevel:int32)
+---@field CreateThunderOnClient:fun(angle:float,distance:float)
+---@field CreateThunderOnServer:fun()
+---@field OnThunder ULuaMulticastDelegateOnThunder
+---@field bWetEnable bool
+---@field WetCurve UCurveFloat
+---@field MaxRainParticle float
+---@field MaxRainParticleLow float
+---@field MaxRainParticleDummy float
+---@field RainBlendInCurve UCurveFloat
+---@field RainBlendOutCurve UCurveFloat
+---@field bThunderEnable bool
+---@field ThunderIntervalMin float
+---@field ThunderIntervalMax float
+---@field ThunderDistanceMin float
+---@field ThunderDistanceMax float
+---@field ThunderAngleMax float
+---@field MainPawn ASTExtraPlayerCharacter

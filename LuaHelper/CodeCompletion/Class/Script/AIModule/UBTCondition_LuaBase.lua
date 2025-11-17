@@ -1,0 +1,5 @@
+---@class UBTCondition_LuaBase:UBTDecorator
+---@field AIOwner AAIController
+---@field ObservedKeyNames ULuaArrayHelper
+---@field bCheckConditionOnlyBlackBoardChanges uint8
+---@field bIsObservingBB uint8

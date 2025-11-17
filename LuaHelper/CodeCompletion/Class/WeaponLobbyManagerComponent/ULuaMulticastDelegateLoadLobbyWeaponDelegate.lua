@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLoadLobbyWeaponDelegate
+---@field Add:fun(Callback:fun(LoadedWepaon:ASTExtraWeapon,WeaponItemID:int32,WeaponSlot:int32,SuitIndex:int32,AsyncLoadMeshReqID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadedWepaon:ASTExtraWeapon,WeaponItemID:int32,WeaponSlot:int32,SuitIndex:int32,AsyncLoadMeshReqID:int32),DelegateWrapper:UObject)

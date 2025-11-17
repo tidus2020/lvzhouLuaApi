@@ -1,0 +1,13 @@
+---@class FOBReplayInfo
+---@field RoomName FString
+---@field GameId uint64
+---@field GameModeId int32
+---@field SubGameModeId int32
+---@field MapId int32
+---@field PlayerNum int32
+---@field ReplayVersion FString
+---@field ReplayFileSize int64
+---@field ReplayDateTime int64
+---@field ReplayLengthTime float
+---@field Url FString
+---@field PlayerUIDs ULuaArrayHelper

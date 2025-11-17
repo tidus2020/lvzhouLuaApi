@@ -1,0 +1,11 @@
+---@class EGameModeWeaponModuleSchemeType
+---@field EGameModeWeaponModuleSchemeType_None int32
+---@field EGameModeWeaponModuleSchemeType_Default int32
+---@field EGameModeWeaponModuleSchemeType_1 int32
+---@field EGameModeWeaponModuleSchemeType_2 int32
+---@field EGameModeWeaponModuleSchemeType_3 int32
+---@field EGameModeWeaponModuleSchemeType_4 int32
+---@field EGameModeWeaponModuleSchemeType_5 int32
+---@field EGameModeWeaponModuleSchemeType_6 int32
+---@field EGameModeWeaponModuleSchemeType_7 int32
+---@field EGameModeWeaponModuleSchemeType_8 int32

@@ -1,0 +1,3 @@
+---@class UOnlinePIESettings:UDeveloperSettings
+---@field bOnlinePIEEnabled bool
+---@field Logins ULuaArrayHelper

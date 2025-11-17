@@ -1,0 +1,17 @@
+---@class UHTML5TargetSettings:UObject
+---@field TargetWebGL1 bool
+---@field EnableIndexedDB bool
+---@field UseFixedTimeStep bool
+---@field EnableTracing bool
+---@field Compressed bool
+---@field DeployServerPort int32
+---@field LevelTransitions ULuaArrayHelper
+---@field UploadToS3 bool
+---@field S3Region FString
+---@field S3KeyID FString
+---@field S3SecretAccessKey FString
+---@field S3BucketName FString
+---@field S3FolderName FString
+---@field SpatializationPlugin FString
+---@field ReverbPlugin FString
+---@field OcclusionPlugin FString

@@ -1,0 +1,7 @@
+---@class FDragonBreathRepMovement
+---@field LinearVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

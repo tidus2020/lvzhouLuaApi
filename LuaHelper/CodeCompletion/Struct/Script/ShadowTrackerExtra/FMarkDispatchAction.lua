@@ -1,0 +1,12 @@
+---@class FMarkDispatchAction
+---@field ActionType EMarkDispatchActionType
+---@field RangeType EMarkDispatchRange
+---@field SyncData FMarkSyncData
+---@field DispatchDelayTime float
+---@field RangeRad float
+---@field WeakPlayerState ASTExtraPlayerState
+---@field luaPlayerState ASTExtraPlayerState
+---@field LocalUseQueue bool
+---@field DispatchTime float
+---@field bIsFromLocal bool
+---@field OnMapAlertSet ULuaDelegateOnMapAlertSet

@@ -1,0 +1,6 @@
+---@class EOpacitySourceMode
+---@field OSM_Alpha int32
+---@field OSM_ColorBrightness int32
+---@field OSM_RedChannel int32
+---@field OSM_GreenChannel int32
+---@field OSM_BlueChannel int32

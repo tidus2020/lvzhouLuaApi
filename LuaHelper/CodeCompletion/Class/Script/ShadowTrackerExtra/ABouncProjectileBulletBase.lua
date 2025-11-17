@@ -1,0 +1,8 @@
+---@class ABouncProjectileBulletBase:AProjectileBulletBase
+---@field OnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field bCanEnterWarter bool
+---@field bCanBreakGlass bool
+---@field bDestroyWhenImpact bool
+---@field BounceSound UAkAudioEvent
+---@field ApplyDamageTargetClassList ULuaArrayHelper
+---@field bHasEnterWater bool

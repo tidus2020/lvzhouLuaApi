@@ -1,0 +1,2 @@
+---@class UPeacefullZoneManager:UObject
+---@field PeacefullZoneList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ESyncOperation
+---@field PutOn int32
+---@field PutOff int32

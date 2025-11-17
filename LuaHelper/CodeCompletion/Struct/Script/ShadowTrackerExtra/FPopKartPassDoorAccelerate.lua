@@ -1,0 +1,5 @@
+---@class FPopKartPassDoorAccelerate
+---@field CanUsePassDoorAccelerate bool
+---@field PassAcceleratePercent float
+---@field MaxSpeed float
+---@field MinSpeed float

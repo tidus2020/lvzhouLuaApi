@@ -1,0 +1,5 @@
+---@class TextureAddress
+---@field TA_Wrap int32
+---@field TA_Clamp int32
+---@field TA_Mirror int32
+---@field TA_MAX int32

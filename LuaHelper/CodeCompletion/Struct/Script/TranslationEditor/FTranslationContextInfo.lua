@@ -1,0 +1,4 @@
+---@class FTranslationContextInfo
+---@field Key FString
+---@field Context FString
+---@field Changes ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FDataStorageStruct
+---@field Data ULuaMapHelper

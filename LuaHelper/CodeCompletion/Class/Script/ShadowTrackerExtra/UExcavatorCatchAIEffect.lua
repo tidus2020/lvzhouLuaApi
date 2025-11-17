@@ -1,0 +1,22 @@
+---@class UExcavatorCatchAIEffect:UPersistEffectWithState
+---@field HandleClearState:fun(Character:ASTExtraBaseCharacter,bRecover:bool)
+---@field HandleRegistEvent:fun(Character:ASTExtraBaseCharacter,bRecover:bool)
+---@field OnExitPawn:fun()
+---@field OnClientInteractive:fun(PC:ASTExtraPlayerController)
+---@field OnLostPawn:fun()
+---@field OnDestroyPawn:fun(Actor:AActor)
+---@field OnGameEnd:fun(PlayerKey:uint32,Reason:FString)
+---@field OnHit:fun(Character:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field OnEventMeetEnter:fun()
+---@field OnPawnDynamicStateEnter:fun(State:FGameplayTag)
+---@field OnPawnStateEnterNew:fun(State:EPawnState)
+---@field GetCurrentPossesser:fun():ASTExtraBaseCharacter
+---@field OnUnPossessWithReason:fun(Reason:EUnPossessReason)
+---@field OnPossess:fun()
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field FakeUnPossess:fun(Reason:EUnPossessReason)
+---@field FakePossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field PossessValue FRegistPossessValue
+---@field bHandleFakePossess bool
+---@field bHandleFakeUnPossess bool
+---@field CurrentPossessCharacter ASTExtraBaseCharacter

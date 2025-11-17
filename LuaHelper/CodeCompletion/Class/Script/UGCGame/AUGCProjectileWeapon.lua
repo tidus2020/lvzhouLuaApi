@@ -1,0 +1,1 @@
+---@class AUGCProjectileWeapon:ASTExtraWeapon_Throw

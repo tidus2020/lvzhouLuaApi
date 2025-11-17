@@ -1,0 +1,16 @@
+---@class ARadiationCircleBase:AActor
+---@field UpperCylinderMesh FSoftObjectPath
+---@field BottomCylinderMesh FSoftObjectPath
+---@field CircleZScaleMap ULuaMapHelper
+---@field CircleCylinderMaterialHigh ULuaMapHelper
+---@field CircleCylinderMaterialLow ULuaMapHelper
+---@field CircleBuffMap ULuaMapHelper
+---@field AddCircleBuffConditions ULuaMapHelper
+---@field CircleActivityIDMap ULuaMapHelper
+---@field CircleTipsIDMap ULuaMapHelper
+---@field CircleTipsIDTag FName
+---@field AppearanceTipsMap ULuaMapHelper
+---@field AppearanceTipsDelayTime float
+---@field MapIconID int32
+---@field InnerCircleType EInnerCircleType
+---@field InCirclePlayerList ULuaArrayHelper

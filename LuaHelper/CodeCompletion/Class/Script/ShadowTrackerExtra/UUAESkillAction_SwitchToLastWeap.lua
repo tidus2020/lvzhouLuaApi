@@ -1,0 +1,8 @@
+---@class UUAESkillAction_SwitchToLastWeap:UUAESkillAction
+---@field bUseAnimation bool
+---@field bForceFinishPreviousSwitch bool
+---@field bServer bool
+---@field bDiffSlot bool
+---@field bDelaySwitch bool
+---@field IgnoreSwitchCurSlotList ULuaArrayHelper
+---@field IgnoreSwitchCurPawnStates ULuaArrayHelper

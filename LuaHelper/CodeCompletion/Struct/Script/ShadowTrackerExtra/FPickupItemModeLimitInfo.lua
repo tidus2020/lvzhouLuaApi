@@ -1,0 +1,3 @@
+---@class FPickupItemModeLimitInfo
+---@field LimitedItemID int32
+---@field ReplaceToItemID int32

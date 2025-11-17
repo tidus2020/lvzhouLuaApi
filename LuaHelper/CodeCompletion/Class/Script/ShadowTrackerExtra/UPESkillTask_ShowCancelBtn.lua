@@ -1,0 +1,2 @@
+---@class UPESkillTask_ShowCancelBtn:UPESkillTaskBase
+---@field CancelBtn UPESkillWidget

@@ -1,0 +1,3 @@
+---@class FDamageApplyFunction
+---@field DamageTypeClass UClass
+---@field ItemID int32

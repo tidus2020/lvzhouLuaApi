@@ -1,0 +1,10 @@
+---@class FGameModeTeamBattleResultData
+---@field Reason FString
+---@field RemainTeamCount int32
+---@field RemainAlivePlayerCount int32
+---@field PlayersLogoutTime ULuaMapHelper
+---@field RealTimeCorpsRank ULuaArrayHelper
+---@field bIsGameTerminator bool
+---@field RevengeEventList ULuaMapHelper
+---@field type_chat_count ULuaMapHelper
+---@field GenItems ULuaMapHelper

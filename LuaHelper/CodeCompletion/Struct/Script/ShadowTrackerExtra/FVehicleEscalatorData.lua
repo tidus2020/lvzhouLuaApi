@@ -1,0 +1,3 @@
+---@class FVehicleEscalatorData
+---@field EscalatorAcceleration float
+---@field EscalatorDirection FVector

@@ -1,0 +1,8 @@
+---@class UCubeBuilder:UEditorBrushBuilder
+---@field X float
+---@field Y float
+---@field Z float
+---@field WallThickness float
+---@field GroupName FName
+---@field Hollow uint8
+---@field Tessellated uint8

@@ -1,0 +1,4 @@
+---@class UParticleModuleLocation:UParticleModuleLocationBase
+---@field StartLocation FRawDistributionVector
+---@field DistributeOverNPoints float
+---@field DistributeThreshold float

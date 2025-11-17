@@ -1,0 +1,5 @@
+---@class EFieldOfViewNotificationStatus
+---@field None int32
+---@field Rendered int32
+---@field Traced int32
+---@field EnumMax int32

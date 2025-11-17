@@ -1,0 +1,3 @@
+---@class ULuaDelegate_PostUpdateListData
+---@field Add:fun(Callback:fun(InPickupPanel:UPickupListPanelC,TombBoxResultList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPickupPanel:UPickupListPanelC,TombBoxResultList:ULuaArrayHelper),DelegateWrapper:UObject)

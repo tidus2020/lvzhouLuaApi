@@ -1,0 +1,4 @@
+---@class EEnvTestPurpose
+---@field Filter int32
+---@field Score int32
+---@field FilterAndScore int32

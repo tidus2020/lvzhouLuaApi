@@ -1,0 +1,9 @@
+---@class FStartFireInfo
+---@field CurShootID uint32
+---@field CurClipID uint32
+---@field CurBulletNumInClip int32
+---@field ShootMode EShootWeaponShootMode
+---@field StartFireTime float
+---@field StartFireSysTime double
+---@field ShootType ESTEWeaponShootType
+---@field MuzzlePos FVector

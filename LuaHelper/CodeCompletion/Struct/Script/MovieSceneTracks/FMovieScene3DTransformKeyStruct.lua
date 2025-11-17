@@ -1,0 +1,5 @@
+---@class FMovieScene3DTransformKeyStruct
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale FVector
+---@field Time float

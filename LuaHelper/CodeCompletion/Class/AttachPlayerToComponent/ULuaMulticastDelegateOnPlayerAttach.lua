@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerAttach
+---@field Add:fun(Callback:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent,IsDetach:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent,IsDetach:bool),DelegateWrapper:UObject)

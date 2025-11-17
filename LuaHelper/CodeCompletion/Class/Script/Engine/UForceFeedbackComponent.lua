@@ -1,0 +1,17 @@
+---@class UForceFeedbackComponent:USceneComponent
+---@field BP_GetAttenuationSettingsToApply:fun(OutAttenuationSettings:FForceFeedbackAttenuationSettings):bool,FForceFeedbackAttenuationSettings
+---@field AdjustAttenuation:fun(InAttenuationSettings:FForceFeedbackAttenuationSettings)
+---@field SetIntensityMultiplier:fun(NewIntensityMultiplier:float)
+---@field Stop:fun()
+---@field Play:fun(StartTime:float)
+---@field SetForceFeedbackEffect:fun(NewForceFeedbackEffect:UForceFeedbackEffect)
+---@field ForceFeedbackEffect UForceFeedbackEffect
+---@field bAutoDestroy uint8
+---@field bStopWhenOwnerDestroyed uint8
+---@field bLooping uint8
+---@field bIgnoreTimeDilation uint8
+---@field bOverrideAttenuation uint8
+---@field IntensityMultiplier float
+---@field AttenuationSettings UForceFeedbackAttenuation
+---@field AttenuationOverrides FForceFeedbackAttenuationSettings
+---@field OnForceFeedbackFinished ULuaMulticastDelegateOnForceFeedbackFinished

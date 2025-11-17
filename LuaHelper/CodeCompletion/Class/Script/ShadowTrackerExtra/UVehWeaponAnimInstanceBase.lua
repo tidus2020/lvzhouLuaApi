@@ -1,0 +1,18 @@
+---@class UVehWeaponAnimInstanceBase:UAnimInstance
+---@field GetCachedWeaponWarmUpStateComp:fun():UWeaponWarmUpState
+---@field SetCachedWeaponWarmUpStateComp:fun(InWeaponWarmUpStateComp:UWeaponWarmUpState)
+---@field HandleOnLocalUseWeaponStateChanged:fun(NewLocalUseWeapon:bool)
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field CacheWeaponWarmUpStateComp:fun()
+---@field C_OwnerVehShootWeapon AVehicleShootWeapon
+---@field C_OwnerVehicle ASTExtraVehicleBase
+---@field bReload bool
+---@field bBindLocalUseWeaponStateChangedDelegate bool
+---@field C_Controlled bool
+---@field C_CameraRotator FRotator
+---@field C_VehicleWeaponIdle UAnimSequence
+---@field C_VehicleWeaponReload UAnimSequence
+---@field C_VehicleWeaponUnuseIdle UAnimSequence
+---@field C_VehicleWeaponReloadRate float
+---@field C_VehicleWeaponFireMontage UAnimMontage
+---@field CachedWeaponWarmUpStateComp UWeaponWarmUpState

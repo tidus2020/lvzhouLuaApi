@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ScaleChainLength:UAnimGraphNode_Base
+---@field Node FAnimNode_ScaleChainLength

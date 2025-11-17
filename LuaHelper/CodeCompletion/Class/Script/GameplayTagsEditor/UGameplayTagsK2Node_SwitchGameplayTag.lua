@@ -1,0 +1,3 @@
+---@class UGameplayTagsK2Node_SwitchGameplayTag:UK2Node_Switch
+---@field PinTags ULuaArrayHelper
+---@field PinNames ULuaArrayHelper

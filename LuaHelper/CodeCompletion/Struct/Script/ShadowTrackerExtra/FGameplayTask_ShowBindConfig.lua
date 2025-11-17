@@ -1,0 +1,2 @@
+---@class FGameplayTask_ShowBindConfig
+---@field ShowBindConfigs ULuaArrayHelper

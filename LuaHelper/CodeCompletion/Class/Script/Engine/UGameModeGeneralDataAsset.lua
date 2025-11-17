@@ -1,0 +1,5 @@
+---@class UGameModeGeneralDataAsset:UDataAsset
+---@field CampConfigs ULuaArrayHelper
+---@field CampRelationConfigs ULuaArrayHelper
+---@field DefaultCampRelation ECampRelation
+---@field bDifferentTeamHasDifferentCamp bool

@@ -1,0 +1,6 @@
+---@class FMVVMBlueprintViewModelContext
+---@field ViewModelID FGuid
+---@field ViewModelPath FString
+---@field ViewModelName FName
+---@field ViewModelProperties ULuaArrayHelper
+---@field ViewModelFunctions ULuaArrayHelper

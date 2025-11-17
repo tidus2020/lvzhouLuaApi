@@ -1,0 +1,3 @@
+---@class FActionCluster
+---@field ClusterID int32
+---@field ClusterActionNames ULuaArrayHelper

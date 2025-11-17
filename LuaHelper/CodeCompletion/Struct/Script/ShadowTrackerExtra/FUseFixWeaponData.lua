@@ -1,0 +1,2 @@
+---@class FUseFixWeaponData
+---@field PlayerMiniTreeRef AActor

@@ -1,0 +1,4 @@
+---@class ESTExtraZiplineDirection
+---@field A2B int32
+---@field B2A int32
+---@field Both int32

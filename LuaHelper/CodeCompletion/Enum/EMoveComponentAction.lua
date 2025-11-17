@@ -1,0 +1,4 @@
+---@class EMoveComponentAction
+---@field Move int32
+---@field Stop int32
+---@field Return int32

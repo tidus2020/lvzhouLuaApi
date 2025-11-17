@@ -1,0 +1,2 @@
+---@class UDemoBusinessProxy:UObject
+---@field ExecuteProxyLogic:fun(PC:ASTExtraPlayerController)

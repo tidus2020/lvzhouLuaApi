@@ -1,0 +1,3 @@
+---@class EAIWarningNotifyCharType
+---@field NotifyBaseCharacter int32
+---@field NotifySimpleCharacter int32

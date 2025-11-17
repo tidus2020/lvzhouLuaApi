@@ -1,0 +1,6 @@
+---@class USTExtraFPPAnimInstance:USTExtraAnimInstance
+---@field M2Param FSTExtraAnimFM_Weapon_M2
+---@field PeekParam FSTExtraAnimFM_WeaponPeek
+---@field PeekFlareGunParam FSTExtraAnimFM_WeaponPeek_FlareGun
+---@field PeekPistolParam FSTExtraAnimFM_WeaponPeek_Pistol
+---@field FPPParam FSTExtraAnimFM_FPP

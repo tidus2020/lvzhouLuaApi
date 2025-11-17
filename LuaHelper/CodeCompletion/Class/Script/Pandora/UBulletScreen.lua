@@ -1,0 +1,13 @@
+---@class UBulletScreen:UCanvasPanel
+---@field AddBullets:fun(content:ULuaArrayHelper)
+---@field AddBullet:fun(content:FString)
+---@field Stop:fun()
+---@field Resume:fun()
+---@field Pause:fun()
+---@field Start:fun()
+---@field TemplateWidget UClass
+---@field MaxBulletLines int32
+---@field BulletSpeed float
+---@field LineHeight float
+---@field HorizontalInterval float
+---@field MaxCachedBulletCount int32

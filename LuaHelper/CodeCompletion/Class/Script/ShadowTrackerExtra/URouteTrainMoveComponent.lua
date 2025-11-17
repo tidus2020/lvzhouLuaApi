@@ -1,0 +1,47 @@
+---@class URouteTrainMoveComponent:UActorComponent
+---@field SetComponentSpeed:fun(ComponentVelocity:FVector)
+---@field ApplyCharacterImpulse:fun(LastDamageBoxTrans:FTransform,CurDamageBoxTrans:FTransform,BoxExtend:FVector,Character:ACharacter,ApplyVelocity:FVector)
+---@field TraceDamageActor:fun(LastDamageBoxTrans:FTransform)
+---@field SetDamageInstigator:fun(Instigator:AController)
+---@field GetServerTime:fun():float
+---@field CalcTrainPosition:fun(CurveValue:float,DeltaTime:float)
+---@field StopMove:fun(TargetT:float)
+---@field StartMove:fun(TargetT:float)
+---@field ForceSetSplineComponent:fun(SplineComp:USplineComponent)
+---@field InitTrain:fun(SplineComp:USplineComponent)
+---@field OnTrainArrivedDelegate ULuaMulticastDelegateOnTrainArrivedDelegate
+---@field OnTrainNearlyArrivedDelegate ULuaMulticastDelegateOnTrainNearlyArrivedDelegate
+---@field RailCarTag FName
+---@field RailCarFrontContactTag FName
+---@field RailCarBackContactTag FName
+---@field HeadingDir ETrainHeadingDir
+---@field MoveTotalTime float
+---@field MoveCurve UCurveFloat
+---@field bNeedForceUpdateChild bool
+---@field bMoveSweep bool
+---@field TrainLength float
+---@field RodeLength float
+---@field NearlyArriveTipsAheadTime float
+---@field TrainHitPlayerVelocityMulti float
+---@field TrainHitPlayerSetRelativeLoc bool
+---@field TrainHitPlayerAddRightVel float
+---@field DamageInstigator AController
+---@field DamageBoxTag FName
+---@field DamageValue float
+---@field DamageTimeInterval float
+---@field DamageTypeClass UClass
+---@field DamageSpeedCurve UCurveFloat
+---@field RoadSpline USplineComponent
+---@field TrainState FRouteTrainState
+---@field SplineInfo FRouteSplineInfo
+---@field ClientSpline USplineComponent
+---@field bClientIsMoving bool
+---@field ClientMoveTime float
+---@field ClientStopMoveValue float
+---@field bHasShowNearlyArriveTip bool
+---@field CurSpeed FVector
+---@field bHasInit bool
+---@field DamageBoxComponent UBoxComponent
+---@field DamagedPlayerTime ULuaMapHelper
+---@field TrainOverlappedActors ULuaArrayHelper
+---@field RailCars ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FWeaponAttrValueCheckResult
+---@field BPName FString
+---@field Paths FString
+---@field AttrName FString
+---@field Result FString

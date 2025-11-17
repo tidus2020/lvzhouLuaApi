@@ -1,0 +1,8 @@
+---@class FWeaponPendantSocket
+---@field PendantSocketType EWeaponPendantSocketType
+---@field PendantIndex int32
+---@field IsOpenConstraint bool
+---@field AnimConstraint FAvatarPendantConfig
+---@field OverrideLocalJoinOffset bool
+---@field LocalJoinOffset FVector
+---@field LocalOffset FVector

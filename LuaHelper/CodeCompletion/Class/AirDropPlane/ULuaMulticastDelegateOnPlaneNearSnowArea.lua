@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlaneNearSnowArea
+---@field Add:fun(Callback:fun(AirDropLoc:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AirDropLoc:FVector),DelegateWrapper:UObject)

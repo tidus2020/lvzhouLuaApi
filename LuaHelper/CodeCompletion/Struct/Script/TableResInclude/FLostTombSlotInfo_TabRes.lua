@@ -1,0 +1,4 @@
+---@class FLostTombSlotInfo_TabRes
+---@field SlotID int32
+---@field Type int32
+---@field Attachments_a ULuaArrayHelper

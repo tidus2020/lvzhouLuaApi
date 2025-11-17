@@ -1,0 +1,2 @@
+---@class UParticleModuleVectorFieldRotationRate:UParticleModuleVectorFieldBase
+---@field RotationRate FVector

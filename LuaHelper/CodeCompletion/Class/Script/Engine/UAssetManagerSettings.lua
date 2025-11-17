@@ -1,0 +1,20 @@
+---@class UAssetManagerSettings:UDeveloperSettings
+---@field PrimaryAssetTypesToScan ULuaArrayHelper
+---@field DirectoriesToExclude ULuaArrayHelper
+---@field PrimaryAssetRules ULuaArrayHelper
+---@field bOnlyCookProductionAssets bool
+---@field bShouldGuessTypeAndNameInEditor bool
+---@field bShouldAcquireMissingChunksOnLoad bool
+---@field IndexOfUsingAutoChunkName int32
+---@field PrimaryAssetIdRedirects ULuaArrayHelper
+---@field PrimaryAssetTypeRedirects ULuaArrayHelper
+---@field AssetPathRedirects ULuaArrayHelper
+---@field MetaDataTagsForAssetRegistry ULuaSetHelper
+---@field bParsePAWhenDroped bool
+---@field DefaultChunkName FString
+---@field BlacklistFilePath FFilePath
+---@field BlacklistForPackageFilePath FFilePath
+---@field bAlwaysReloadCSVConfig bool
+---@field bUseBlacklistMap bool
+---@field bEnableCheckBlacklist bool
+---@field SearchingDepth int32

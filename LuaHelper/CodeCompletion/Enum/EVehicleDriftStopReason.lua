@@ -1,0 +1,16 @@
+---@class EVehicleDriftStopReason
+---@field NormalStop int32
+---@field HitStop int32
+---@field InAirStop int32
+---@field ReverseStop int32
+---@field NegativeAngular int32
+---@field SpeedLimit int32
+---@field SlipAngelLimit int32
+---@field PitchLimit int32
+---@field ReverseVelocity int32
+---@field ReverseForwardInput int32
+---@field HPError int32
+---@field ServerAuthorized int32
+---@field DamageWheel int32
+---@field Success int32
+---@field None int32

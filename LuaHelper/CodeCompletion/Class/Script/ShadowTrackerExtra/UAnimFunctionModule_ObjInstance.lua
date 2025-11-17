@@ -1,0 +1,10 @@
+---@class UAnimFunctionModule_ObjInstance:UObject
+---@field GetFMContainer:fun():FAnimFunctionModule_Container
+---@field Enable bool
+---@field EnableUpdate bool
+---@field EnableAsyncUpdate bool
+---@field EnableOverrideNeedUpdate bool
+---@field UpdatePriorty int32
+---@field OnlyCopy bool
+---@field CopyFromAnimInsClass UClass
+---@field CachedNeedUpdate bool

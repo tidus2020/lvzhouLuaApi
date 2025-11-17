@@ -1,0 +1,4 @@
+---@class URegisterSelfToGameModeComponent:UActorComponent
+---@field RegisterToGameModeClass UClass
+---@field RegisterToGameModePropertyName FName
+---@field RegisterChangedFunctionName FName

@@ -1,0 +1,7 @@
+---@class UBackpackLobbyItemCarplateHandle:UBackpackLobbyItemHandle
+---@field FrontCarPlateStMesh UStaticMesh
+---@field BackCarPlateStMesh UStaticMesh
+---@field FrontCarPlateslotID ELobbyItemSlotType
+---@field BackCarPlateslotID ELobbyItemSlotType
+---@field NamTBColor FSlateColor
+---@field NamTBFontInfo FSlateFontInfo

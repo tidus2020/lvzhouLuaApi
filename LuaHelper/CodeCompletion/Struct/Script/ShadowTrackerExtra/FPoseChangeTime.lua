@@ -1,0 +1,5 @@
+---@class FPoseChangeTime
+---@field PoseChange_Prone_Stand float
+---@field PoseChange_Prone_Move float
+---@field PoseChange_UnProne_Stand float
+---@field PoseChange_UnProne_Move float

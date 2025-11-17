@@ -1,0 +1,2 @@
+---@class FSTExtraVehicleSeatPerformConfig
+---@field SocketName FName

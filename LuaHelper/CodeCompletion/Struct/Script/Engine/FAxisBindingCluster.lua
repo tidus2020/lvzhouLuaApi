@@ -1,0 +1,2 @@
+---@class FAxisBindingCluster
+---@field AxisBindingInfos ULuaArrayHelper

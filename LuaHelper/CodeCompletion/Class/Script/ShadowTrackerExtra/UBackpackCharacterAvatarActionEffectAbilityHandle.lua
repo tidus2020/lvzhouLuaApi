@@ -1,0 +1,13 @@
+---@class UBackpackCharacterAvatarActionEffectAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field GetResourceByDeviceRole:fun(InPawnState:EPawnState,InCharacter:ASTExtraPlayerCharacter,InClothID:int32,PlayerCameraMode:EPlayerCameraMode):UParticleSystem
+---@field GetConfigByPawnState:fun(InPawnState:EPawnState,InClothID:int32,InGender:int32,InCharacter:ASTExtraPlayerCharacter):FCharacterAvatarActionEffectsDataItem
+---@field GetAllAssetPathsByType:fun(InType:EResourceType,InClothID:int32,InGender:int32,InCharacter:ASTExtraPlayerCharacter):ULuaArrayHelper
+---@field GetAllConfigByClothID:fun(InClothID:int32,InGender:int32):FCharacterAvatarActionEffectsDataForAbility
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()
+---@field CharacterAvatarActionEffectsDataSettingForAbilityMale ULuaMapHelper
+---@field CharacterAvatarActionEffectsDataSettingForAbilityFemale ULuaMapHelper
+---@field ParticleSystemDeviceRoleAEParam ULuaMapHelper
+---@field PawnState EPawnState

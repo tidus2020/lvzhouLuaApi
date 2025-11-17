@@ -1,0 +1,3 @@
+---@class FMutualAidData
+---@field RescuedPlayer ULuaArrayHelper
+---@field RescuedNum ULuaArrayHelper

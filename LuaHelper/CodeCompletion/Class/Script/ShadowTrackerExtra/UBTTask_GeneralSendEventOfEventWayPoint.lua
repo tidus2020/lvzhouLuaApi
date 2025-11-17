@@ -1,0 +1,3 @@
+---@class UBTTask_GeneralSendEventOfEventWayPoint:UBTTaskNode
+---@field CurrentEventWayPointActor FBlackboardKeySelector
+---@field EventName FBlackboardKeySelector

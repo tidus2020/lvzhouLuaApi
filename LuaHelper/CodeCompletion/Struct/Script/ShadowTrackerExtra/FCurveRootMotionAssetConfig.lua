@@ -1,0 +1,10 @@
+---@class FCurveRootMotionAssetConfig
+---@field AnimMontage UAnimMontage
+---@field TranslationCurve UMotionWarpingTranslationCurve
+---@field RotationCurve UMotionWarpingRotationCurve
+---@field PlayScale float
+---@field bMoveAlongFloor bool
+---@field MoveModeOnExit EMovementMode
+---@field bShouldSkipReplicateMovement bool
+---@field MoveModeStartRole ECustomMoveModeStartRole
+---@field bStopMontageOnExit bool

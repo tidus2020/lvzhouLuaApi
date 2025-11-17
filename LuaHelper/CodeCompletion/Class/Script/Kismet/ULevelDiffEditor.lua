@@ -1,0 +1,2 @@
+---@class ULevelDiffEditor:UObject
+---@field Actors ULuaMapHelper

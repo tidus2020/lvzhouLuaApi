@@ -1,0 +1,3 @@
+---@class UKiteCableComponent:UCableComponent
+---@field bUseWorldEndLocation bool
+---@field EndWorldLocation FVector

@@ -1,0 +1,4 @@
+---@class FCircleDataMining
+---@field WhiteCircleCenter FVector
+---@field bDestinyCircle bool
+---@field LeftPlayerNum int32

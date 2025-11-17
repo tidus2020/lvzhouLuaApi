@@ -1,0 +1,7 @@
+---@class UBTTaskNode_FindBuilding:UBTTask_BlackboardBase
+---@field RatingConfig ULuaArrayHelper
+---@field OnlySafeBuildings bool
+---@field MaxMoveSpeed float
+---@field findSpotXYOffset float
+---@field findSpotZOffset float
+---@field GoBackThreshold float

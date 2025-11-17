@@ -1,0 +1,5 @@
+---@class EAutoChangeMode
+---@field AutoKey int32
+---@field AutoTrack int32
+---@field All int32
+---@field None int32

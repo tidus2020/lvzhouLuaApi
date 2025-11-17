@@ -1,0 +1,6 @@
+---@class UBTTask_ChangeWalkSpeed:UBTTaskNode
+---@field iWalkType EMobWalkType
+---@field bAccelerationConfig bool
+---@field KeyDefaultMaxAcceleration FBlackboardKeySelector
+---@field IsEnableAcceleration bool
+---@field MaxAcceleration float

@@ -1,0 +1,2 @@
+---@class FPCPanelSlotList
+---@field SlotList ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ECNP_Target_Type
+---@field Target_None int32
+---@field Target_Client int32
+---@field Target_DS int32
+---@field Target_Svr int32

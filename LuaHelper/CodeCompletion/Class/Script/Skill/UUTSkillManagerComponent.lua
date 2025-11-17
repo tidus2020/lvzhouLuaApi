@@ -1,0 +1,240 @@
+---@class UUTSkillManagerComponent:UActorComponent
+---@field GetSkillPhaseListSynDataString:fun():FString
+---@field GetSkillSimulateRecord:fun(SkillUID:int32):FString
+---@field GetAllSkillSimulateRecord:fun():FString
+---@field AddSkillSimulateRecord:fun(SkillUID:int32,RecordKey:FString,RecordValue:FString)
+---@field ClientCheckSkillGlobalUIDDataAssetVersion:fun(ServerVersionCode:FString)
+---@field UploadRecordSkillLog_Lua:fun(Key:FString,Content:FString)
+---@field UploadRecordSkillLog:fun(Key:FString,Content:FString)
+---@field EndRecordSkillLog:fun()
+---@field StopRecordSkillLog:fun(bUpload:bool)
+---@field StartRecordSkillLog:fun(fMaxTime:float)
+---@field RefreshSkillCDFromRepData_One fun(CurWorld:UWorld,TargetSkillCD:UUTSkillCDBase,FromCDData:FUTSkillSyncData_CD,NetRole:ENetRole)
+---@field GetSkillGlobalUIDByClass fun(SkillClass:UClass):int32
+---@field GetSkillMemberByTag:fun(SkillClass:UClass,Tag:FString):UUTSkillBaseWidget
+---@field GetSkillPhaseByIndex:fun(SkillClass:UClass,PhaseIndex:int32):UUTSkillPhase
+---@field GetSkillCDCurrentTime:fun(SkillUID:int32):float
+---@field ModifySkillCD:fun(skillName:FString,index:int32,op:ESkillAttrOperator,Value:float)
+---@field QuarySkillParamatersBySkillBP:fun(skill:AUTSkill,ParamResult:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RemoveSkillParameter:fun(Parameter:FSkillParamater)
+---@field AddSkillParameter:fun(Parameter:FSkillParamater)
+---@field OnEndViewTarget:fun(controller:APlayerController)
+---@field OnBecomeViewTarget:fun(controller:APlayerController)
+---@field OnControllerArrived_BP:fun()
+---@field OnControllerArrived:fun()
+---@field CheckSkillCover:fun(SkillID:int32):int32
+---@field ReplicateBlackboard:fun(SkillUID:int32,Name:FName,Type:EUAEBlackboardType)
+---@field ReplicateBlackboardOnce:fun(SkillUID:int32)
+---@field OnRep_ReplicatedBlackboard:fun()
+---@field GetRealOwnerRoleSafety:fun():ENetRole
+---@field ResetAllSkillCD:fun()
+---@field GetAllMaxCDTimeAverage:fun():float
+---@field GetAllCDTimeAverage:fun():float
+---@field SetAllCDTime:fun(InNewCDTime:float)
+---@field UnRegisterActorBlackBorad:fun(InActor:AActor)
+---@field RegisterActorBlackBorad:fun(InActor:AActor,RegisterBlackboard:UUAEBlackboard)
+---@field IsForceStartSkillAction:fun():bool
+---@field LoadSyncIfLoadingByClassName:fun(SkillClassName:FString):bool
+---@field LoadSyncIfLoadingBySkillUID:fun(SkillUID:int32):bool
+---@field RemoveAddedSkill:fun(SkillUID:int32)
+---@field OnRep_AddedSkillList:fun(originList:ULuaArrayHelper)
+---@field GetParamBySelector:fun(SelectedKeyName:FName,InSlotIndex:int32,OutData:FSkillBlackBoardSyncData):bool,FSkillBlackBoardSyncData
+---@field BothSideSetParameters:fun(InData:ULuaArrayHelper,InSlotIndex:int32)
+---@field ServerSetParameters:fun(InData:ULuaArrayHelper,InSlotIndex:int32)
+---@field OnAsyncLoadFinishedByItem:fun(SkillUID:int32)
+---@field RemoveSkillRecord:fun(skill:AUTSkill,reserveTime:float)
+---@field TryActivateSkill:fun(SkillIndex:int32,bActive:bool)
+---@field CheckRemoveSkill:fun(SkillClassList:ULuaArrayHelper,AutoStopSkill:bool):ULuaArrayHelper
+---@field RemoveTriggerSkillPair:fun(Skill:AUTSkill)
+---@field AddTriggerSkillPair:fun(InSkill:AUTSkill)
+---@field InitSkillSystemAync:fun()
+---@field FindRelatedCurSkillIndex:fun(SkillID:int32,tempRelatedSkillSlot:int32,PeekSlotIndex:bool):int32,int32
+---@field GetCastingSlotBySkillID:fun(SkillID:int32):int32
+---@field GetCurMonopolizeSkills:fun():ULuaArrayHelper
+---@field GetCurSkillIndex:fun():int32
+---@field GetSkillSlotBySkill:fun(param1:AUTSkill):int32
+---@field GetRestCoolDownTime:fun(SkillID:int32):float
+---@field ShouldTriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType):bool
+---@field OnRep_SkillHitInfo:fun()
+---@field IsHasInitSkillSystem:fun():bool
+---@field SetCurSkill:fun(SkillIndex:int32,SKillSlot:int32)
+---@field OnRep_SkillCDDatas:fun()
+---@field GetSyncSkillCDDataByUID:fun(SkillUID:int32,bFindRepData:bool):FSkillCDRepData,bool
+---@field UpdateSyncSkillCDData_Immediately:fun(SkillUID:int32)
+---@field UpdateSyncSkillCDData:fun(SkillUID:int32)
+---@field OnRep_SkillActiveState:fun()
+---@field UpdateSyncSkillActiveState:fun(SkillUID:int32)
+---@field SyncOneSkillState:fun(RepSkillCD:bool,RepSkillActiveState:bool,RequestUID:int32)
+---@field RequestSkillStates:fun(RepSkillCD:bool,RepSkillActiveState:bool,RequestUIDs:ULuaArrayHelper)
+---@field SetSkillState:fun(syncStateDatas:ULuaArrayHelper)
+---@field SetSkillActiveByUID:fun(SkillUID:int32,bActive:bool):bool
+---@field IsSkillActivate:fun(SkillIndex:int32):bool
+---@field SetSkillActive:fun(skillIndex:int32,bActive:bool,bForceSet:bool):bool
+---@field GetSkillState:fun():ULuaArrayHelper
+---@field ForEachSkillWithTag:fun(Functor:ULuaDelegateFunctor,Tag:FName)
+---@field K2_ForEachSkill:fun(Functor:ULuaDelegateFunctor)
+---@field ForEachSkillFunctor__DelegateSignature:fun(Skill:AUTSkill,SkillIndex:int32)
+---@field SetupOwnerAndSystem:fun():bool
+---@field ResimulateSkillStringEvent:fun(SkillUID:int32)
+---@field ResimulateSkillEvent:fun(SkillUID:int32)
+---@field ResimulateSkillSynData:fun(SkillUID:int32)
+---@field ResimulateAllSynData:fun(StopReason:UTSkillStopReason)
+---@field SynOneSkillSynData:fun(SkillSlot:int32,theLastSkill:int32,PhaseDataList:ULuaArrayHelper)
+---@field OnRepSkillData_BP:fun()
+---@field OnSkillSynSinglePhaseDataChange:fun(WithRPC:bool)
+---@field RepSkillSynSinglePhaseData:fun()
+---@field OnRep_SkillPhaseListSynData:fun()
+---@field MulticastTrySetSinglePhaseSkillUIDBySlot:fun(SkillSlot:int32,SkillUID:int32)
+---@field MulticastTrySetSinglePhaseIndexBySlot:fun(SkillSlot:int32,PhaseIndex:int32)
+---@field MulticastInitSinglePhaseDataOnSetSkillIndex:fun(SkillSlot:int32,SkillIndex:int32,SkillUID:int32)
+---@field TraceTarget:fun(StartTrace:FVector,EndTrace:FVector,TargetType:UTPickerTargetType,Radius:float,TargetActor:AActor):bool,AActor
+---@field GetCurSkills:fun():ULuaArrayHelper
+---@field GetCurSkill:fun(SkillSlot:int32):AUTSkill
+---@field GetCurSkillPhases:fun():ULuaArrayHelper
+---@field GetCurSkillPhase:fun(SKillSlot:int32):UUTSkillPhase
+---@field CheckAutoSkill:fun()
+---@field CheckNewSkill:fun(SkillID:int32,ReplaceSkillSlot:int32):bool,int32
+---@field PreCheckNewSkill:fun(SkillID:int32):bool
+---@field GetSkillByClassFName:fun(SkillClassName:FName):AUTSkill
+---@field ForceInitSkillByClassName:fun(SkillClassName:FString):bool
+---@field GetSkillsByGroup:fun(SkillGroup:FName):ULuaArrayHelper
+---@field GetSkillUIDByIndex:fun(SkillIndex:int32):int32
+---@field GetSkillIndexByPathFormArchetype:fun(PathName:FString):int32
+---@field GetSkillUIDByClassPath:fun(SkillClassPath:FString,AutoGenerateNewID:bool):int32
+---@field GetSkillClassPathByUID:fun(SkillUID:int32):FString
+---@field GetSkillClassNameByUID:fun(SkillUID:int32):FString
+---@field GetSkillIndexByUID:fun(SkillUID:int32,FindFromArchetype:bool):int32
+---@field GetSkillIndexByClassName:fun(ClassName:FString):int32
+---@field GetSkillIndexByClass:fun(SkillClass:UClass,bFetchArchetypes:bool):int32
+---@field GetSkillIndicesByTag:fun(Tag:FName,bIncludeDeactivateSkill:bool):ULuaArrayHelper
+---@field GetSkillIndexByTag:fun(Tag:FName,bIncludeDeactivateSkill:bool):int32
+---@field GetSkillsByTag:fun(Tag:FName,bIncludeDeactivateSkill:bool):ULuaArrayHelper
+---@field GetSkillByTag:fun(Tag:FName,bIncludeDeactivateSkill:bool):AUTSkill
+---@field GetSkillByUID:fun(SkillUID:int32):AUTSkill
+---@field GetSkillByClassName:fun(SkillClassName:FString):AUTSkill
+---@field GetSkillByName:fun(SkillName:FString):AUTSkill
+---@field InitAndGetSkill:fun(SkillID:int32,SkillSlotIndex:int32):AUTSkill,int32
+---@field GetSkillByIndex:fun(SkillIndex:int32):AUTSkill
+---@field GetSkill:fun(SkillIndex:int32):AUTSkill
+---@field RemoveRecordSkillUIByClass:fun(skillClassName:FString)
+---@field RemoveRecordSkillUIByPath:fun(skillClassName:FString,objPath:FSoftObjectPath)
+---@field RemoveSkillUIWidget:fun(skillClassName:FString,objPath:FSoftObjectPath)
+---@field SkillUIShow:fun(UID:int32,bShow:bool,bForce:bool)
+---@field ToggleAllSkillUIShow:fun(bShow:bool,bForce:bool)
+---@field RemoveAllSkillUI:fun()
+---@field RegistSkillUIWidgetBP:fun(skillClassName:FString,objPath:FSoftObjectPath)
+---@field AsyncInitOneSkill:fun(SkillUID:int32,bAutoActive:bool)
+---@field InitOneSkill:fun(SkillTemplate:UClass,SkillIndex:int32,bActive:bool,UIElemType:int32):bool
+---@field InitSkillSystem:fun(isDedicateServer:bool)
+---@field IsTheSkillInCasting:fun(SkillIndex:int32):bool
+---@field GetAllCastingSkillIndex:fun():ULuaArrayHelper
+---@field IsCastingSkillIndex:fun(SkillIndex:int32):bool
+---@field IsCastingSkill:fun(bFilterPassiveSkill:bool):bool
+---@field IsReadyToCastSkill:fun(SkillID:int32):bool
+---@field ClearSkill:fun(bDeleteSkill:bool,bDestroySkillActor:bool)
+---@field OnStopSkill:fun(skill:AUTSkill,StopReason:UTSkillStopReason)
+---@field OnInterruptSkill:fun(skill:AUTSkill,StopReason:UTSkillStopReason)
+---@field StopSkillSpecific:fun(skill:AUTSkill,reason:UTSkillStopReason)
+---@field StopAllSkillButThis:fun(ThisSkill:AUTSkill,StopReason:UTSkillStopReason,bStopPassiveSkill:bool)
+---@field StopSkillAllButClasses:fun(SkillClasses:ULuaArrayHelper,StopReason:UTSkillStopReason,bStopPassiveSkill:bool)
+---@field StopSkillAll:fun(StopReason:UTSkillStopReason,bStopPassiveSkill:bool)
+---@field StopSkillWithSlot:fun(SkillSlot:int32,StopReason:UTSkillStopReason):bool
+---@field StopSkillWithID:fun(SkillID:int32,StopReason:UTSkillStopReason):int32
+---@field ServerStartSkill:fun(SkillID:int32,bAutoCast:bool):bool
+---@field ClientStartSkill:fun(SkillID:int32,bAutoCast:bool)
+---@field SwitchSkill:fun(SkillID:int32,EventType:UTSkillEventType)
+---@field OnRep_SkillUIDRepDataList:fun()
+---@field ClientStopSkill:fun(SkillUID:int32)
+---@field StopSkillWithClient:fun(SkillUID:int32)
+---@field ServerRequestGenerateSkillUID:fun(SkillPath:FString)
+---@field TriggerSkillEventBySkillPath:fun(InEventEume:UTSkillEventType,SkillPath:FString)
+---@field ServerNotifyRandomSeed:fun(seed:int32)
+---@field ServerTriggerEvent:fun(SkillUID:int32,EventType:UTSkillEventType)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType):bool
+---@field SetSkillOwner:fun(tempActor:AActor)
+---@field SetSkillLastPhase:fun(skill:AUTSkill,phaseIndex:int32)
+---@field GetSkillLastPhase:fun(skill:AUTSkill):int32
+---@field SetSkillCurPhase:fun(skill:AUTSkill,phaseIndex:int32)
+---@field GetSkillCurPhase:fun(skill:AUTSkill):int32
+---@field GetCurSkillIndexes:fun(ReturnValue:ULuaArrayHelper)
+---@field K2_GetBlackboard:fun(InSkill:AUTSkill):UUAEBlackboard
+---@field GetBlackboard:fun(SkillUID:int32):UUAEBlackboard
+---@field GetUAEBlackboard:fun(InSkill:AUTSkill):UUAEBlackboard
+---@field GetSkillName:fun(SkillIndex:int32):FString
+---@field GetSkillBaseDataByUID:fun(SkillUID:int32):FUTSkillCreateData
+---@field GetSkillBaseDataByClass:fun(skillClass:UClass):FUTSkillCreateData
+---@field GetSkillBaseDataByIndex:fun(skillIndex:int32):FUTSkillCreateData
+---@field GetSkillBaseDataBySkill:fun(skill:AUTSkill):FUTSkillCreateData
+---@field GetSkillIndex:fun(skill:AUTSkill):int32
+---@field GetCurSkillIndexBySlot:fun(SkillSlot:int32):int32
+---@field LazyLoadGlobalUIDData:fun()
+---@field SkillPhaseListSynData ULuaArrayHelper
+---@field SinglePhaseData FSkillSinglePhaseData
+---@field SinglePhaseDataWithRPC FSkillSinglePhaseData
+---@field SkillUIDRepDataList ULuaArrayHelper
+---@field OnTickEvent ULuaMulticastDelegateOnTickEvent
+---@field OnInitOneSkillFinish ULuaMulticastDelegateOnInitOneSkillFinish
+---@field bHideUIOnEndViewTarget bool
+---@field OnSkillCDRepChange ULuaMulticastDelegateOnSkillCDRepChange
+---@field SkillCDScale float
+---@field SyncSkillCDDatas ULuaArrayHelper
+---@field RepAddedSkillStructList ULuaArrayHelper
+---@field CustomGetSkillRootUI_Override ULuaDelegateCustomGetSkillRootUI_Override
+---@field ChangeActorBlackboard ULuaMulticastDelegateChangeActorBlackboard
+---@field OwnerActor AActor
+---@field TestList ULuaArrayHelper
+---@field SkillArchetypes ULuaArrayHelper
+---@field SkillHardReferenceList ULuaArrayHelper
+---@field SkillInitIndices ULuaArrayHelper
+---@field SkillInitIndicesOnHighLevelDevices ULuaArrayHelper
+---@field Skills ULuaArrayHelper
+---@field bShowSkillUI bool
+---@field AsyncLoadedSkillUI ULuaArrayHelper
+---@field SkillsBlackboardMap ULuaMapHelper
+---@field ReplicatedBlackboard FReplicatedBlackboardCollection
+---@field OnPostRep_ReplicatedBlackboard ULuaMulticastDelegateOnPostRep_ReplicatedBlackboard
+---@field ActorBlackboardMap ULuaMapHelper
+---@field SkillToIndexMap ULuaMapHelper
+---@field SkillCurPhaseIndexes ULuaMapHelper
+---@field LastPhaseIndexes ULuaMapHelper
+---@field PendingSkillForResume ULuaSetHelper
+---@field SkillBaseDatas ULuaArrayHelper
+---@field SkillUIDToBaseData ULuaMapHelper
+---@field OnSkillHit ULuaMulticastDelegateOnSkillHit
+---@field OnSkillCast ULuaMulticastDelegateOnSkillCast
+---@field OnPostSkillCast ULuaMulticastDelegateOnPostSkillCast
+---@field bForceStartSkillAction bool
+---@field PhasePercentage float
+---@field UIDToSyncSkillActiveStateData ULuaMapHelper
+---@field SyncSkillActiveStateDatas ULuaArrayHelper
+---@field UIDToSyncSkillCDDatas ULuaMapHelper
+---@field SkillHitInfo FUTSkillHitInfo
+---@field SkillHitEnvInfo FUTSkillHitEnvInfo
+---@field bDebugSkillInfo bool
+---@field bNeedBeginInitOnSimulate bool
+---@field SkillStopEvent ULuaMulticastDelegateSkillStopEvent
+---@field SkillStringEvent ULuaMulticastDelegateSkillStringEvent
+---@field LoadingSkillStructList ULuaArrayHelper
+---@field RemovingSkillClass ULuaArrayHelper
+---@field PendingRemoveSkillClass ULuaArrayHelper
+---@field CurrentParameters ULuaMapHelper
+---@field SkillStartEvent ULuaMulticastDelegateSkillStartEvent
+---@field PendingPassiveSkills ULuaArrayHelper
+---@field SkillGlobalUIDDataAsset USkillGlobalUIDDataAsset
+---@field LastESkillTargetDesc FString
+---@field SkillSynRandomSeed int32
+---@field SkillSynRandStream FRandomStream
+---@field SkillSynRandomSeedExpireCount int32
+---@field SkillTimerMap ULuaMapHelper
+---@field SkillUIWaitForController ULuaArrayHelper
+---@field SkillCoverUIDMap ULuaArrayHelper
+---@field bEnableSkillCover bool
+---@field SkillParamaters ULuaArrayHelper
+---@field SkillCDCurEnergyChanged ULuaMulticastDelegateSkillCDCurEnergyChanged
+---@field SkillPreStartDelegate ULuaMulticastDelegateSkillPreStartDelegate
+---@field SkillStopAllDelegate ULuaMulticastDelegateSkillStopAllDelegate
+---@field RecordSkillLogKeyStr FString
+---@field UGC_SkillActiveDelegate ULuaMulticastDelegateUGC_SkillActiveDelegate @ 技能激活;生效范围：SC;@param SkillPath 技能路径
+---@field UGC_SkillStartDelegate ULuaMulticastDelegateUGC_SkillStartDelegate @ 技能开始;生效范围：SC;@param SkillPath 技能路径
+---@field UGC_SkillEndDelegate ULuaMulticastDelegateUGC_SkillEndDelegate @ 技能结束;生效范围：SC;@param SkillPath 技能路径
+---@field UGC_SkillCDDelegate ULuaMulticastDelegateUGC_SkillCDDelegate @ 技能进入冷却;生效范围：SC;@param SkillPath 技能路径

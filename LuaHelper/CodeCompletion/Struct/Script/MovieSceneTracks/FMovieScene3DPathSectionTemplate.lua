@@ -1,0 +1,8 @@
+---@class FMovieScene3DPathSectionTemplate
+---@field PathGuid FGuid
+---@field TimingCurve FRichCurve
+---@field FrontAxisEnum MovieScene3DPathSection_Axis
+---@field UpAxisEnum MovieScene3DPathSection_Axis
+---@field bFollow uint8
+---@field bReverse uint8
+---@field bForceUpright uint8

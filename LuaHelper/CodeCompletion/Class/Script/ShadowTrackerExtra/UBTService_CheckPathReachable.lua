@@ -1,0 +1,5 @@
+---@class UBTService_CheckPathReachable:UBTService
+---@field InTargetBlackboardKey FBlackboardKeySelector
+---@field InCheckPathFilterClass UClass
+---@field bSetBlockedWhenBecomeNotInNavmesh bool
+---@field OutBlockedBlackboardKey FBlackboardKeySelector

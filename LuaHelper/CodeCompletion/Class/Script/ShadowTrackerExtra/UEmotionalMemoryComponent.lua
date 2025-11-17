@@ -1,0 +1,22 @@
+---@class UEmotionalMemoryComponent:UGameModeBaseComponent
+---@field RecordWhoRescuedMe:fun(SavorKey:uint32,RescuedKey:uint32)
+---@field AddWinnerTeammates:fun(PlayerKey:uint32)
+---@field RecordMutualAid:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field CalculateMutualAid:fun(SavorKey:uint32,RescuerKey:uint32)
+---@field AddDestroyedObject:fun(PlayerKey:uint32,ObjectID:uint32,Num:int32)
+---@field CalculateRemainPlayer:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field CalculateKnockDownTimes:fun(PlayerKey:uint32)
+---@field CalculateKillType:fun(PlayerKey:uint32,KillType:int32)
+---@field CalculateTreatmentAmount:fun(PlayerKey:uint32,InjuredKey:uint32,TreatmentAmount:float)
+---@field CalculateKillDistance:fun(PlayerKey:uint32,KillDistance:float)
+---@field AddDestroyedVehicleType:fun(PlayerKey:uint32,VehicleID:uint32)
+---@field AddDeathType:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field CalculateProneAndCrawlTime:fun(PlayerKey:uint32,NewPoseState:int32,bIsGameEnd:bool)
+---@field CalculateKillNum:fun(PlayerKey:uint32)
+---@field CalculateTotalDamage:fun(PlayerKey:uint32,Damage:float)
+---@field AddVoiceType:fun(PlayerKey:uint32,MsgID:int32)
+---@field AddParachutePlayerUID:fun(PlayerKey:uint32)
+---@field AddRescuedPlayerUID:fun(SavorKey:uint32,RescuerKey:uint32)
+---@field TerminatorAreaID int32
+---@field MutualAid ULuaMapHelper
+---@field CrawlData ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class EBPCTarget
+---@field BPC_UI int32
+---@field BPC_Module int32

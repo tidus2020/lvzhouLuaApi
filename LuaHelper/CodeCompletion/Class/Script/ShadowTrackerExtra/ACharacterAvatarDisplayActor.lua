@@ -1,0 +1,6 @@
+---@class ACharacterAvatarDisplayActor:AActor
+---@field OverrideColor FVector
+---@field OverrideMaterial UMaterialInterface
+---@field MasterComponent USkeletalMeshComponent
+---@field AllCharacterMeshComponents ULuaMapHelper
+---@field AllWeaponMeshComponents ULuaMapHelper

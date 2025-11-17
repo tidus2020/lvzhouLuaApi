@@ -1,0 +1,4 @@
+---@class FEditedDocumentInfo
+---@field EditedObject UObject
+---@field SavedViewOffset FVector2D
+---@field SavedZoomAmount float

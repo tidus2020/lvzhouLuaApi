@@ -1,0 +1,2 @@
+---@class FAutomationWorkerRequestNextNetworkCommand
+---@field ExecutionCount uint32

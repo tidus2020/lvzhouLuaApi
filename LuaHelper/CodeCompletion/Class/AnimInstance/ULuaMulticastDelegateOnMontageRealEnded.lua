@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMontageRealEnded
+---@field Add:fun(Callback:fun(Montage:UAnimMontage,bInterrupted:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Montage:UAnimMontage,bInterrupted:bool),DelegateWrapper:UObject)

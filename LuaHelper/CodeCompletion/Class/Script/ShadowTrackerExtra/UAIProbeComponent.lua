@@ -1,0 +1,36 @@
+---@class UAIProbeComponent:UGameModeBaseComponent
+---@field GetAISpawnPosActor:fun(AIPlayer:AController,PlayerBornPointID:int32,bRespawn:bool):AActor
+---@field ClearUsedAITeamParachuteJumpPoints:fun()
+---@field GetUsedAITeamParachuteJumpPoint:fun():ULuaArrayHelper
+---@field AddUsedAITeamParachuteJumpPoint:fun(JumpPoint:FVector)
+---@field GetAITeamParachuteJumpPoint:fun(MaxDistance:float,AIPlayer:AController):FVector
+---@field RegisterAIPickupPoint:fun(BuildingLoc:FVector,SpotLoc:FVector,PickupActor:AActor)
+---@field OnNotifyAIEnterPlane:fun(PlaneData:FPlaneData)
+---@field OnInitializeAIParachutePoints:fun(PlaneFlyStart:FVector,PlaneFlyEnd:FVector):bool
+---@field GetDefaultRelevantPlayerAIPolicyDecisionCheckDistanceSqurad fun():float
+---@field GetRelevantPlayerAIPolicyDecisionCheckDistanceSqurad:fun():float
+---@field ChooseAIPolicyTarget:fun()
+---@field NotifyNewAIPlayerEnter:fun(PlayerKey:uint32)
+---@field PreSpawnAIWhenGameModeInited:fun()
+---@field SMComp UUAEStateMachineComponent
+---@field bEnableAIPolicyDecisionLog int32
+---@field bEnableAIPolicyDecisionLogShipping int32
+---@field AIPolicyDecisionRelevantUpdateInterval float
+---@field RelevantPlayerAIPolicyDecisionCheckDistanceSqurad float
+---@field AIPolicyDecisionTargetPlayerNum int32
+---@field bVisibleCheck bool
+---@field AIItemList ULuaArrayHelper
+---@field AIPlayers ULuaArrayHelper
+---@field TimeIntervalDelta float
+---@field TimeInterval float
+---@field CurPolicyDecisionRelevantUpdateInterval float
+---@field bEnableAIPolicyLog bool
+---@field AIParachutePoints ULuaArrayHelper
+---@field AICanJumpPoint FVector
+---@field AIForceJumpPoint FVector
+---@field PlaneFlyStartPoint FVector
+---@field PlaneFlyEndPoint FVector
+---@field AISpawnTypeCache ULuaMapHelper
+---@field RealAiIdxMap ULuaMapHelper
+---@field VaildSpawnPointActors ULuaArrayHelper
+---@field AIProbeData UGMDataSource_AIProbe

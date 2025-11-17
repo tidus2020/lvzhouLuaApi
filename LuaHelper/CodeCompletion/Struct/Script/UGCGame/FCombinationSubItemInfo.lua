@@ -1,0 +1,5 @@
+---@class FCombinationSubItemInfo
+---@field AssetId int32
+---@field Transform FJsonTransform
+---@field TextureColors ULuaArrayHelper
+---@field TextureID int32

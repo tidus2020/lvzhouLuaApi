@@ -1,0 +1,3 @@
+---@class FMVVMBlueprintFieldPath
+---@field BindingReference FString
+---@field BindingKind uint8

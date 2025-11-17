@@ -1,0 +1,3 @@
+---@class EWeaponMeshType
+---@field StaticMesh int32
+---@field SkeletalMesh int32

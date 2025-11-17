@@ -1,0 +1,118 @@
+---@class USTExtraAircraftMovementComponent:UPawnMovementComponent
+---@field AfterCurrentFloorChange:fun()
+---@field TickDelayOutCurrentFloor:fun(DeltaTime:float)
+---@field ShouldDelayOutCurrentFloor:fun():bool
+---@field OnDelayOutCurrentFloor:fun()
+---@field CheckFloorShouldFollow:fun(Floor:UPrimitiveComponent):bool
+---@field OnAircraftFloorChangeFunctionBP:fun()
+---@field OnAircraftFloorChangeFunction:fun()
+---@field UpdateBasedMovement:fun(DeltaTime:float)
+---@field ResetOnEngineStart:fun()
+---@field SetEnableGravity:fun()
+---@field IsShouldDsControl:fun():bool
+---@field GetAdaptAcceleration:fun():float
+---@field IsHasPower:fun():bool
+---@field GetNowSpeed:fun():float
+---@field UpdateDistanceToLand:fun()
+---@field ServerUpdateOnlyPlayerInput:fun(FowardInput:float,RightInput:float,UpInput:float)
+---@field ServerUpdateInput:fun(FowardInput:float,RightInput:float,UpInput:float,nowcameraRationYaw:float,nowverticalUpDis:float)
+---@field PowerBoneName FName
+---@field NewtonFixedRate float
+---@field TorqueFixedRate float
+---@field MaxbodyPitchAngle float
+---@field MaxBodyPitchTorqueVaule float
+---@field ForwardMaxAcceleration float
+---@field BackMaxAcceleration float
+---@field MaxForwardMaxAccelerationPitchAngle float
+---@field StartOffForwardTorqueBySpeedVaule float
+---@field StartOffForwardTorqueBySpeedAngle float
+---@field OffForwardTorqueBySpeedVaule float
+---@field MaxbodRollAngle float
+---@field MaxBodyRollTorqueVaule float
+---@field RightMaxAcceleration float
+---@field MaxRightMaxAccelerationRollAngle float
+---@field MaxBackWingTorqueVaule float
+---@field MaxBackWingPowerAngle float
+---@field isSecondControlMode bool
+---@field SecondMaxBackWingTorqueVaule float
+---@field SecondRightMaxAcceleration float
+---@field PowerSmokeScale float
+---@field PowerburnningScale float
+---@field TorqueScale float
+---@field VerticalAccelerationCurve UCurveFloat
+---@field OffGravityRate float
+---@field EnterAdaptiveStateSpeed float
+---@field BeyondMaxHeightAddaptiveExtra float
+---@field VerticalAdaptiveAccelerationCurve UCurveFloat
+---@field MaxDistanceToLand float
+---@field MaxDistanceToLandRange float
+---@field EnterFlyStateHeight float
+---@field ComponentLocationOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field bUseBoxSweepLandAccurate bool
+---@field UseBoxSweepLandAccurateTraceHeight float
+---@field UseBoxSweepExtent FVector
+---@field LandTraceInterval float
+---@field CloseDustEffectHeight float
+---@field BeginPlayTrace bool
+---@field InWaterNoPower bool
+---@field ZVauleCheckTime float
+---@field ZVauleCheckScale float
+---@field DSControlSpeed float
+---@field CaveProtectTestLength float
+---@field CaveMoveOffset float
+---@field AddGForceHeight float
+---@field SpwanCloseGrivitiyTime float
+---@field SpwanCheckLandDis float
+---@field bEnableRealitySim bool
+---@field IdleSpeed float
+---@field OnLandHeight float
+---@field SteeringWheelRate float
+---@field bEnableYawRotator bool
+---@field bEnablePitchRotator bool
+---@field bEnableRollRotator bool
+---@field bEnableMoveForce bool
+---@field bEnableFollowMoveFromBase bool
+---@field bEnableFollowRotationFromBase bool
+---@field MovedBaseActorTag FName
+---@field bDynamicChangeTraceInterval bool
+---@field TraceIntervalOnDynamicBase float
+---@field bAddTickDependencyOnFloor bool
+---@field bDisableAdaptHeightWhenFollowed bool
+---@field bDisableServerPreventPenetratingWhenFollowed bool
+---@field DelayDontFollowCurrentFloorTime float
+---@field ForWardTorqueCurveList ULuaArrayHelper
+---@field RightTorqueCurveList ULuaArrayHelper
+---@field IdleForwardTorqueCurve FVehicleTorqueCurveFloat
+---@field IdleRightTorqueCurve FVehicleTorqueCurveFloat
+---@field upInputRate float
+---@field forWardInputRate float
+---@field rightInputRate float
+---@field cameraRationYaw float
+---@field verticalUpDis float
+---@field STUpInputRate float
+---@field STForWardInputRate float
+---@field STRightInputRate float
+---@field STcameraRationYaw float
+---@field STverticalUpDis float
+---@field backWingsOutput float
+---@field TopWingsOutput float
+---@field rollTorqueRate float
+---@field rightForceRightRate float
+---@field pitchTorqueRate float
+---@field ForceForwardRate float
+---@field AutonomousverticalUpDis float
+---@field nowDisToLand float
+---@field LandHitResult FHitResult
+---@field SweepHitResult FHitResult
+---@field nowLandSurfaceType EPhysicalSurface
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field vehicleSpringArm UVehicleSpringArmComponent
+---@field bIsShouldDsControl bool
+---@field CurrentFloor UPrimitiveComponent
+---@field LastFloor UPrimitiveComponent
+---@field FloorToDelaySet UPrimitiveComponent
+---@field CurrentFloorHasFollowedTag bool
+---@field OnAircraftFloorChange ULuaMulticastDelegateOnAircraftFloorChange
+---@field LastFrameBaseTransform FTransform
+---@field DelayDontFollowCurrentFloorTimer float

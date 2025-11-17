@@ -1,0 +1,2 @@
+---@class FGameFeatureNode
+---@field Value FString

@@ -1,0 +1,2 @@
+---@class USoundNodeParamCrossFade:USoundNodeDistanceCrossFade
+---@field ParamName FName

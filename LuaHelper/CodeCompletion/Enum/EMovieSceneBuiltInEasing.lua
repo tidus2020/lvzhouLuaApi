@@ -1,0 +1,23 @@
+---@class EMovieSceneBuiltInEasing
+---@field Linear int32
+---@field SinIn int32
+---@field SinOut int32
+---@field SinInOut int32
+---@field QuadIn int32
+---@field QuadOut int32
+---@field QuadInOut int32
+---@field CubicIn int32
+---@field CubicOut int32
+---@field CubicInOut int32
+---@field QuartIn int32
+---@field QuartOut int32
+---@field QuartInOut int32
+---@field QuintIn int32
+---@field QuintOut int32
+---@field QuintInOut int32
+---@field ExpoIn int32
+---@field ExpoOut int32
+---@field ExpoInOut int32
+---@field CircIn int32
+---@field CircOut int32
+---@field CircInOut int32

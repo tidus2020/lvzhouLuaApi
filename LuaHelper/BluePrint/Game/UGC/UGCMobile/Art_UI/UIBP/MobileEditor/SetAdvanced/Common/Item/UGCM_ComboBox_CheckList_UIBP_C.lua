@@ -1,0 +1,11 @@
+---@class UGCM_ComboBox_CheckList_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_Mask UButton
+---@field CanvasPanel_Details UCanvasPanel
+---@field Configure_CheckItem UGCM_ComboBox_CheckItem_UIBP_C
+---@field HorizontalBox_Sort UHorizontalBox
+---@field NewButton_Reset UNewButton
+---@field TextBlock_ItemTitle UTextBlock
+---@field TextBlock_SelectNum UTextBlock
+---@field UGC_ReuseList2_Item UGC_ReuseList2_C
+---@field UnConfigure_CheckItem UGCM_ComboBox_CheckItem_UIBP_C

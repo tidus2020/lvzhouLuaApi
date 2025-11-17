@@ -1,0 +1,7 @@
+---@class FMikuRhythmGameCooperateHistory
+---@field bSuccessA uint8
+---@field bSuccessB uint8
+---@field bIsLongPress uint8
+---@field bTouchedByPlayerA uint8
+---@field bTouchedByPlayerB uint8
+---@field bHasAddedToScore uint8

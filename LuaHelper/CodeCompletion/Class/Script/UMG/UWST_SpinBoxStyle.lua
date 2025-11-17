@@ -1,0 +1,2 @@
+---@class UWST_SpinBoxStyle:UWigetSkinType
+---@field Value FSpinBoxStyle

@@ -1,0 +1,5 @@
+---@class UUTSkillLocationPicker_IndoorLoc:UUTSkillLocationPicker
+---@field OffsetFromCenter float
+---@field TraceDistanceUpward float
+---@field bUseOwnerAsCenter bool
+---@field bIsEnableDebug bool

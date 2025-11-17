@@ -1,0 +1,4 @@
+---@class FSpecialAmbientData
+---@field Sound UAkAudioEvent
+---@field SwitchGroupName FString
+---@field SwitchValue FString

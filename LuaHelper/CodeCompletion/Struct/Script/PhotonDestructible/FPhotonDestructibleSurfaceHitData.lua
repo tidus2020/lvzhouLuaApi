@@ -1,0 +1,6 @@
+---@class FPhotonDestructibleSurfaceHitData
+---@field InstanceIndex uint16
+---@field HitType EPhotonDestructibleSurfaceHitType
+---@field HitParam int32
+---@field HitParam2 int32
+---@field HitPoint FVector

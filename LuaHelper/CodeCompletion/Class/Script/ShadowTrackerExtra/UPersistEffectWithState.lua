@@ -1,0 +1,33 @@
+---@class UPersistEffectWithState:UPersistEffectBase
+---@field GetCheckClientParam_BP:fun():FString
+---@field CheckClientValid_BP:fun(Type:EClientCheckType,Params:FString):bool
+---@field GetPlayRate:fun():float
+---@field SetPlayRate:fun(Rate:float)
+---@field OverrideSkillPlayRate:fun():float
+---@field SetScreenProvider:fun(bEnable:bool)
+---@field RemoveEventReceiver:fun(Object:UObject)
+---@field AddEventReceiver:fun(Object:UObject)
+---@field GetBindingObject:fun(Binding:FMovieSceneObjectBindingID):ULuaArrayHelper
+---@field RemoveSequenceTag:fun(Tag:FString)
+---@field AddSequenceTag:fun(Tag:FString)
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field BP_GetTransform_Interface:fun():FTransform
+---@field JumpToState:fun(StateName:FName,EnterTime:float,bPause:bool) @获取跳转到指定状态; 生效范围: 服务器; @param StateName 跳转的目标状态名; @param EnterTime 跳转到目标状态的时间; @param bPause 是否暂停sequence播放
+---@field GetCurrentStateTime:fun():float @获取状态的运行时间; 生效范围: 服务器&客户端
+---@field GetCurrentStateName:fun():FName @获取当前状态的名字; 生效范围: 服务器&客户端
+---@field bOverrideTransform bool
+---@field SkillPlayRate float
+---@field StateMachineInfo ULuaArrayHelper
+---@field SequenceLoadingAppearance UClass
+---@field bUseSureTimeRestore bool
+---@field RestoreThreshold float
+---@field bMarkClientSequenceTimeDirty bool
+---@field bInClientLimit bool
+---@field bAutoBindingSelfLevelSequnce bool
+---@field PendingState FPEPendingStateParams
+---@field OnPersistEffectChangeState ULuaMulticastDelegateOnPersistEffectChangeState
+---@field CurrentTransform FTransform
+---@field CurrentIndex FActivityStateRep
+---@field SequenceWrapper FActivitySequenceWrapper
+---@field PlaybackSetting FActorPlaybackSetting

@@ -1,0 +1,3 @@
+---@class ETimelineLengthMode
+---@field TL_TimelineLength int32
+---@field TL_LastKeyFrame int32

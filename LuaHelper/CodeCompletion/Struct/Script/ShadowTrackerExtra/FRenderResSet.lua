@@ -1,0 +1,4 @@
+---@class FRenderResSet
+---@field MeshRes FSoftObjectPath
+---@field MatRes ULuaArrayHelper
+---@field ParticleRes ULuaArrayHelper

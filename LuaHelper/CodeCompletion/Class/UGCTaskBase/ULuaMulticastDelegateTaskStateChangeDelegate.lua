@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTaskStateChangeDelegate
+---@field Add:fun(Callback:fun(TaskState:EUGCTaskState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskState:EUGCTaskState),DelegateWrapper:UObject)

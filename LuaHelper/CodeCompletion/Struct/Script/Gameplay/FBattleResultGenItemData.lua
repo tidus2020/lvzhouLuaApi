@@ -1,0 +1,2 @@
+---@class FBattleResultGenItemData
+---@field item_map ULuaMapHelper

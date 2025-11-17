@@ -1,0 +1,2 @@
+---@class FMeleeAttackSocketFramesTrans
+---@field SocketRelativeToRoots ULuaArrayHelper

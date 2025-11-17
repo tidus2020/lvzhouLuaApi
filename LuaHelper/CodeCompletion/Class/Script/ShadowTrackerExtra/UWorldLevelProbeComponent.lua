@@ -1,0 +1,11 @@
+---@class UWorldLevelProbeComponent:UGameModeProbeComponent
+---@field InitWorldActiveRange:fun()
+---@field IgnoreClassesNeverRemove ULuaArrayHelper
+---@field CurDestroyActorTime float
+---@field CanUnLoadLand bool
+---@field CanUnLoadCollision bool
+---@field CurLandUpdateTime float
+---@field UpdateLandState float
+---@field SafeArearList ULuaArrayHelper
+---@field SafeArearCollisionList ULuaArrayHelper
+---@field DistanceToUnloadcollision float

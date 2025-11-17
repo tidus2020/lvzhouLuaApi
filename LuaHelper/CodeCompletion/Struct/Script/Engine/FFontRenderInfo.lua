@@ -1,0 +1,4 @@
+---@class FFontRenderInfo
+---@field bClipText uint8
+---@field bEnableShadow uint8
+---@field GlowInfo FDepthFieldGlowInfo

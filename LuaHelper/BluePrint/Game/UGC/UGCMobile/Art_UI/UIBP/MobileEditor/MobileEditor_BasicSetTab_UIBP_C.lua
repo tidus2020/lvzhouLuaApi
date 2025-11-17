@@ -1,0 +1,9 @@
+---@class MobileEditor_BasicSetTab_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_Trans UCanvasPanel
+---@field MotionDetailViewWidget UGCMobileDetailViewWidget_C
+---@field NewButton_Delete UNewButton
+---@field NewButton_Quit UNewButton
+---@field NewButton_StartTest UNewButton
+---@field NewButton_StopTest UNewButton
+---@field WidgetSwitcher_Test UWidgetSwitcher

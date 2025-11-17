@@ -1,0 +1,4 @@
+---@class EWheelSweepType
+---@field SimpleAndComplex int32
+---@field Simple int32
+---@field Complex int32

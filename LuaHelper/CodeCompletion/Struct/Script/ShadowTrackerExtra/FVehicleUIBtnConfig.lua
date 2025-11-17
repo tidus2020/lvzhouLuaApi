@@ -1,0 +1,3 @@
+---@class FVehicleUIBtnConfig
+---@field WidgetNames ULuaArrayHelper
+---@field BtnStyle FButtonStyle

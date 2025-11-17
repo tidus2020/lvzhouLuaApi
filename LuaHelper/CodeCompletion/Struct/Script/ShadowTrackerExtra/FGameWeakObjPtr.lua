@@ -1,0 +1,2 @@
+---@class FGameWeakObjPtr
+---@field WeakObjPtr UObject

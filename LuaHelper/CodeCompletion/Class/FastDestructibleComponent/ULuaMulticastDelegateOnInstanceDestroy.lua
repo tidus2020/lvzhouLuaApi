@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInstanceDestroy
+---@field Add:fun(Callback:fun(param:FFastDestructibleParameters),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(param:FFastDestructibleParameters),DelegateWrapper:UObject)

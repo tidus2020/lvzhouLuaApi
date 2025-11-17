@@ -1,0 +1,4 @@
+---@class ERefractionMode
+---@field RM_IndexOfRefraction int32
+---@field RM_PixelNormalOffset int32
+---@field RM_ScopeDistortion int32

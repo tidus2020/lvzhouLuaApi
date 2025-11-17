@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarAppearanceGenderDirtyDelegate
+---@field Add:fun(Callback:fun(InOldAppearanceGender:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InOldAppearanceGender:int32),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class ETouchFingerFlag
+---@field None int32
+---@field FirstTouchBegin int32
+---@field FirstTouchEnd int32
+---@field SecondTouchBegin int32
+---@field SecondTouchEnd int32

@@ -1,0 +1,5 @@
+---@class FVehicleWeaponCollisionShapeTransformConfig
+---@field AnimatedDriven_ShapeIndex int32
+---@field AnimatedDriven_IgnoreChannel ULuaArrayHelper
+---@field VehicleWeapon_ShapeLocation FVector
+---@field ShapeTransformConfigs ULuaArrayHelper

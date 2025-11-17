@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_VehicleConnection:UEventDataCollectionKeys
+---@field GetSlaveVehicleObjectNames fun(ReturnValue:FString)
+---@field GetMasterVehicleObjectNames fun(ReturnValue:FString)
+---@field GetSlaveVehicleUIds fun(ReturnValue:FString)
+---@field GetMasterVehicleUIds fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

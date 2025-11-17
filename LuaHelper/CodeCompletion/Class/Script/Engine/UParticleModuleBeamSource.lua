@@ -1,0 +1,11 @@
+---@class UParticleModuleBeamSource:UParticleModuleBeamBase
+---@field SourceMethod Beam2SourceTargetMethod
+---@field SourceName FName
+---@field bSourceAbsolute uint8
+---@field Source FRawDistributionVector
+---@field bLockSource uint8
+---@field SourceTangentMethod Beam2SourceTargetTangentMethod
+---@field SourceTangent FRawDistributionVector
+---@field bLockSourceTangent uint8
+---@field SourceStrength FRawDistributionFloat
+---@field bLockSourceStength uint8

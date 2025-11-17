@@ -1,0 +1,2 @@
+---@class UAnalyticsPrivacySettings:UObject
+---@field bSendUsageData bool

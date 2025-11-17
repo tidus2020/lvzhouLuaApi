@@ -1,0 +1,3 @@
+---@class USoundNodeDelay:USoundNode
+---@field DelayMin float
+---@field DelayMax float

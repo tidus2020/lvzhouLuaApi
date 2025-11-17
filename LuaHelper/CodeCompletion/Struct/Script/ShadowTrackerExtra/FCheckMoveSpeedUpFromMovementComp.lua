@@ -1,0 +1,9 @@
+---@class FCheckMoveSpeedUpFromMovementComp
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxLogTimes int32
+---@field MaxVerificationTimeInSeconds float
+---@field MaxClientSideTimeLagInSeconds float
+---@field MaxClientAndServerVelocityDiff float
+---@field MaxClientAndServerLocationDiff float
+---@field MaxMoveDistanceScaleFactor float
+---@field MinCheckTimeIntervalWhenExceedMaxTimes float

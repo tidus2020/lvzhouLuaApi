@@ -1,0 +1,168 @@
+---@class UVehicleMotorbikeComponent:UVehicleComponent
+---@field OnVehicleAvatarHandleEquipped:fun(VehicleItemHandle:UBattleItemHandleBase)
+---@field TickMotorSteerRoll:fun(DeltaSeconds:float)
+---@field OnVehicleTakeDamage:fun(Damage:float)
+---@field ClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,VehicleSeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ServerExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field CheckKickstandWhenRegionChanged:fun()
+---@field OnRep_KickstandStabilize:fun()
+---@field GetKickstandStabilize:fun():bool
+---@field SetKickstandStabilize:fun(benable:bool)
+---@field GetPitchSpeed:fun():float
+---@field GetRollSpeed:fun():float
+---@field GetYawSpeed:fun():float
+---@field HandleOnVehicleHit:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)
+---@field GetAirControlRightInput:fun():float
+---@field GetIsContact:fun():bool
+---@field ForceSyncVelocity:fun(ServerLinearVelocity:FVector,ServerAngularVelocity:FVector)
+---@field OnContactChanged ULuaMulticastDelegateOnContactChanged
+---@field Curve_Roll UCurveFloat
+---@field Curve_ReturnClamp UCurveFloat
+---@field Curve_Steer UCurveFloat
+---@field Curve_Yaw UCurveFloat
+---@field Curve_TorqueStab UCurveFloat
+---@field Curve_Roll_Cart UCurveFloat
+---@field Curve_ReturnClamp_Cart UCurveFloat
+---@field Curve_Steer_Cart UCurveFloat
+---@field Curve_Yaw_Cart UCurveFloat
+---@field Curve_TorqueStab_Cart UCurveFloat
+---@field bHasSidecart bool
+---@field LowStabBoneName FName
+---@field HighStabBoneName FName
+---@field SideCartHighStabCOM FVector
+---@field MinSuspensionOffsetForContact float
+---@field StabStaticVector FVector
+---@field StabXVelocityIn FVector2D
+---@field StabXVelocityOut FVector2D
+---@field StabXPitchIn FVector2D
+---@field StabXPitchOut FVector2D
+---@field StabZVelocityIn FVector2D
+---@field StabZVelocityOut FVector2D
+---@field StabZRollIn FVector2D
+---@field StabZRollOut FVector2D
+---@field StabZPitchIn FVector2D
+---@field StabZPitchOut FVector2D
+---@field StabTorqueIn FVector2D
+---@field StabTorqueOut FVector2D
+---@field StabTorqueForceScalar float
+---@field StabTorquePitchIn FVector2D
+---@field StabTorquePitchOut FVector2D
+---@field StablizeAddTorqueThreshold float
+---@field StablizeSetCOMThreshold float
+---@field bUseNewCOMCal bool
+---@field ScaleTorque float
+---@field ScaleCenterOfMass float
+---@field CurrentTorque FVector
+---@field CurrentCenterOfMass FVector
+---@field bEnableAirControl bool
+---@field AirControlFVelMap FVector2D
+---@field AirControlBVelMap FVector2D
+---@field AirControlFBTorque float
+---@field bEnableAirYawControl bool
+---@field AirControlRVelMap FVector2D
+---@field AirControlLRTorque float
+---@field EnableAirPitchAdjust bool
+---@field EnablePitchNearLandAdjust bool
+---@field NearLandAdjustMaxPitch float
+---@field AdjustMaxPitchNeraLand float
+---@field AdjustMaxPitch float
+---@field AdjustRateF float
+---@field AdjustRateB float
+---@field AdjustPitchRateScale float
+---@field EnableAirRollAdjust bool
+---@field EnableRollNearLandAdjust bool
+---@field NearLandAdjustMaxRoll float
+---@field AdjustMaxRollNeraLand float
+---@field AdjustMaxRoll float
+---@field AdjustRateR float
+---@field AdjustRateL float
+---@field AdjustRollRateScale float
+---@field bResetRotationSafeCheckEnabled bool
+---@field bResetRotationCanRideCheckEnabled bool
+---@field bResetRotationAdjustLoc bool
+---@field bNewStableMode bool
+---@field NewStabilizeMaxAngVel float
+---@field NewStabilizeMaxAngVelAngle float
+---@field NewStabilizeMinAngle float
+---@field NewStabilizeStopLinearVel float
+---@field LeanAngleScale float
+---@field MainSteerWheelIndex int32
+---@field NewStabilizeTireLoadTorque float
+---@field NewStabilizeTireLoadDesiredYaw float
+---@field NewStabilizeTireLoadSmoothFactor float
+---@field AirSteerAngVel float
+---@field bUseCustomRideCheck bool
+---@field bContact bool
+---@field bLastContact bool
+---@field COMOffsetSteer float
+---@field RotSteeringFinal float
+---@field RollConstraintComp UPhysicsConstraintComponent
+---@field bUseConstraintStabilize bool
+---@field LinearStabilizeRollCutoff float
+---@field bStabilizeWithoutDriver bool
+---@field bStabilizeOnRemoteClient bool
+---@field bStabilizeOnServer bool
+---@field ConstraintSpringForce float
+---@field ConstraintDamperForce float
+---@field PitchForceAlphaMapIn FVector2D
+---@field PitchForceAlphaMapOut FVector2D
+---@field bUseCalculatedVelocityAdjustedUpVector bool
+---@field RootBodyName FName
+---@field FrameShiftBodyRollAlpha float
+---@field FrameShiftAdjustedUpVectorSpeedMapIn FVector2D
+---@field bStabilizeWithContactNormal bool
+---@field StabilizeWithContactNormalAlpha float
+---@field bShouldResetLocation bool
+---@field bUseNewResetLocationLogic bool
+---@field bRecordRotateSpeedDataOnClient bool
+---@field bRecordRotateSpeedDataOnServer bool
+---@field bRecordRotateDataOnClient bool
+---@field bRecordRotateDataOnServer bool
+---@field bCollectAirStunts bool
+---@field AirStunts_YawDegree float
+---@field AirStunts_PitchDegree float
+---@field AirStunts_RollDegree float
+---@field AirStunts_ValidRotateMinValue float
+---@field OnServerSnowboardFinishAirStuntRoll ULuaMulticastDelegateOnServerSnowboardFinishAirStuntRoll
+---@field OnServerSnowboardFinishAirStuntPitch ULuaMulticastDelegateOnServerSnowboardFinishAirStuntPitch
+---@field OnServerSnowboardFinishAirStuntYaw ULuaMulticastDelegateOnServerSnowboardFinishAirStuntYaw
+---@field KickstandAngularDamping float
+---@field KickstandMaxAngVelocity float
+---@field KickstandEnableMaxSpeed float
+---@field bKickstandStabilizeEnabled bool
+---@field bKickstandStabilizeActive bool
+---@field bNeedCheckKickstandWhenRegionChanged bool
+---@field StopTickKickstandRoll float
+---@field bUseLinearStabilizeInterp bool
+---@field DirectStabilizeSpeedKickstand float
+---@field MinVelocityForStabilizeOverride float
+---@field MaxRollForStabilizeOverride float
+---@field bUseKickstandStabilize bool
+---@field bOpenClientKickstandStabilize bool
+---@field DisableKickstandMaxImpluse float
+---@field StablizeDoneToSleepMotorbike bool
+---@field StablizeDoneToSleepVelocityThreshold float
+---@field MotorSteerRoll float
+---@field bTickMotorbikeSteerRoll bool
+---@field bUseForwardSpeed bool
+---@field COMOffsetSteerFactorMap FVector4
+---@field SteerRollInterpSpeed float
+---@field InverseVelocityFactorMap FVector4
+---@field InverseVelocity_YFactor float
+---@field InverseVelocitySteerFactorMap FVector4
+---@field SteerRollFactorByVelocityClamp FVector2D
+---@field SteerRollAngularFactorByVelocityMap FVector4
+---@field SteerRollByAngularScale float
+---@field SteerRollFactorByAngularVelocityClamp FVector2D
+---@field FinalSteerRollInterpSpeed float
+---@field bDriverUseHandGripIKRot bool
+---@field DriverVehicleSteerAngleMax float
+---@field PassengerVehicleSteerAngleMax float
+---@field DriverSpineBoneName FName
+---@field DriverSpineOffset FVector
+---@field DriverVehGroundPitchAngleMax float
+---@field DriverSpineOffsetAddictiveLeftHand FVector
+---@field DriverSpineOffsetAddictiveRightHand FVector
+---@field DriverSpineSafeArea FBox

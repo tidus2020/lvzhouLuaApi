@@ -1,0 +1,3 @@
+---@class FOnHurtEffect_CameraShake
+---@field ShakeClass UClass
+---@field Scale float

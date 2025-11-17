@@ -1,0 +1,4 @@
+---@class EHomeBlueprintType
+---@field Invalid int32
+---@field MyBlueprint int32
+---@field CreatorBlueprint int32

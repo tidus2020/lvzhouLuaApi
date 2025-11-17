@@ -1,0 +1,3 @@
+---@class FVehicleFollowingVehicleInfo
+---@field Following bool
+---@field VehicleFollowingSelf ASTExtraVehicleBase

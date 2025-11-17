@@ -1,0 +1,12 @@
+---@class UOverlapCheckRule:UConstructionModuleRuleBase
+---@field CheckReport:fun(ConstructData:FConstructData,OverlapActor:AActor):bool,FConstructData
+---@field RecoverCameraCollision:fun(Actor:AActor)
+---@field DisableCameraCollision:fun(Actor:AActor)
+---@field CheckPreciseCameraCollision:fun(Overlaps:ULuaArrayHelper)
+---@field GetOverlapConstructionName:fun(OverlapConstruction:AActor):FString
+---@field IsHomeLevelActor:fun(OverlapActor:AActor):bool
+---@field IsHomelandGameModeActor:fun(OverlapActor:AActor):bool
+---@field IsHomeAreaActor:fun(OverlapActor:AActor):bool
+---@field IsBoundaryActor:fun(OverlapActor:AActor):bool
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData
+---@field CollisionMap ULuaMapHelper

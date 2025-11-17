@@ -1,0 +1,9 @@
+---@class UAvatarStrategy_Entity_Weapon:UAvatarStrategy
+---@field ApplyAvatarRenderConfig:fun(InWAC:UWeaponAvatarComponent,InAE:UAvatarEntity):bool
+---@field GetRawMeshTypeByMeshPack:fun(InWAC:UWeaponAvatarComponent,InAE:UAvatarEntity,InMeshPack:FWeaponMeshCfg,OutMeshType:EMeshType):bool
+---@field GetAnimBPPath:fun(InWAC:UWeaponAvatarComponent,InAE:UAvatarEntity,InMeshPack:FWeaponMeshCfg,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_GetAnimBPPath bool
+---@field bOverride_GetRawMeshTypeByMeshPack bool
+---@field bOverride_ApplyAvatarRenderConfig bool

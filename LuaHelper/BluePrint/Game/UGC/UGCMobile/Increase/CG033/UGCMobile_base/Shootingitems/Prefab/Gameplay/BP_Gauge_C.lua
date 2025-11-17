@@ -1,0 +1,9 @@
+---@class BP_Gauge_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field EditorCollision UBoxComponent
+---@field Mesh_BG UStaticMeshComponent
+---@field Text UWidget3DInstancedComponent
+---@field Mesh_Gauge UStaticMeshComponent
+---@field Length int32
+---@field VisibleInPlay bool

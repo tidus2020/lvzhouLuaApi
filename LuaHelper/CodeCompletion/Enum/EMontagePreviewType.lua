@@ -1,0 +1,4 @@
+---@class EMontagePreviewType
+---@field EMPT_Normal int32
+---@field EMPT_AllSections int32
+---@field EMPT_MAX int32

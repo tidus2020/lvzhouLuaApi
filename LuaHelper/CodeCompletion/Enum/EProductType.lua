@@ -1,0 +1,3 @@
+---@class EProductType
+---@field Currency int32 @ 商品类型
+---@field Item int32 @ 商品类型

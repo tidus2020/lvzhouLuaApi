@@ -1,0 +1,7 @@
+---@class UTriggerItem_CommonAreaComponent:USphereComponent
+---@field OnTriggerExit:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnTriggerEnter:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field UniqueID int32
+---@field TipMsgID int32
+---@field bOnlyTriggerTipOnce bool
+---@field EventID int32

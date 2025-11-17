@@ -1,0 +1,4 @@
+---@class FReplayFileItem
+---@field HeaderInfo FReplayFileHeader
+---@field FullPath FString
+---@field FileSize int64

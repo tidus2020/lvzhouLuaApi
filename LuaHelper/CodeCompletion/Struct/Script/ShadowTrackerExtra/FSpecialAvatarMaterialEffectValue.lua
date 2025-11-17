@@ -1,0 +1,3 @@
+---@class FSpecialAvatarMaterialEffectValue
+---@field SpecialAvatarMaterialEffectValueMap ULuaMapHelper
+---@field bUseSameParameter bool

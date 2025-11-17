@@ -1,0 +1,2 @@
+---@class UEventDataCollectionValues_EscapePlayerStatus:UEventDataCollectionValues
+---@field GetIsEscape fun(ReturnValue:FString)

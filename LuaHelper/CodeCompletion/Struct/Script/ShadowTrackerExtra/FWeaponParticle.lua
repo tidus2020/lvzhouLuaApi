@@ -1,0 +1,4 @@
+---@class FWeaponParticle
+---@field SocketForParticle FName
+---@field WeaponParticle UParticleSystem
+---@field OffsetTrans FTransform

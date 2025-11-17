@@ -1,0 +1,13 @@
+---@class UHomeItemWrapper:UObject
+---@field GetItemData:fun():FHomeItemData
+---@field SetItemData:fun(ItemData:FHomeItemData)
+---@field GetIsShowInWarehouse:fun():bool
+---@field GetItemPrice:fun():int32
+---@field GetItemMallId:fun():int32
+---@field GetItemIsNew:fun():bool
+---@field GetItemIsExpired:fun():bool
+---@field GetItemExpireTime:fun():int32
+---@field GetItemAddTime:fun():int32
+---@field GetItemUseCount:fun():int32
+---@field GetItemInstanceId:fun():int64
+---@field ItemRepType EHomeItemRepType

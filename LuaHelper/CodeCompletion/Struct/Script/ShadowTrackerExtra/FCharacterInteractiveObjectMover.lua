@@ -1,0 +1,5 @@
+---@class FCharacterInteractiveObjectMover
+---@field NumSteps int32
+---@field UpdateCharactersInterval float
+---@field SlowComponents ULuaSetHelper
+---@field SavedAllActors ULuaArrayHelper

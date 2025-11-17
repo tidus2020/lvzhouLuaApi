@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNodeExcuteResultDelegate
+---@field Add:fun(Callback:fun(Node:UATTaskNodeBase,Result:EATTaskNodeExcuteResult,ResultMsg:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Node:UATTaskNodeBase,Result:EATTaskNodeExcuteResult,ResultMsg:FString),DelegateWrapper:UObject)

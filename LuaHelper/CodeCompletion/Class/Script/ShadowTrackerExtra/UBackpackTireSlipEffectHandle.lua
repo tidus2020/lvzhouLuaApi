@@ -1,0 +1,4 @@
+---@class UBackpackTireSlipEffectHandle:UBackpackVehicleAbilityHandle
+---@field ModifyFocusTarget:fun():bool
+---@field DustConfig FSoftObjectPath
+---@field WheelSlipEffectThrsholdConfigs ULuaArrayHelper

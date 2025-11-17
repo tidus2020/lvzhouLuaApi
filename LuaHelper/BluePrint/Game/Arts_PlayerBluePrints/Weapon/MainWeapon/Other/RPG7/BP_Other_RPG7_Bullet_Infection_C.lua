@@ -1,0 +1,5 @@
+---@class BP_Other_RPG7_Bullet_Infection_C:AExplosionProjectileBullet
+---@field UserConstructionScript:fun()
+---@field ParticleSystem UParticleSystemComponent
+---@field Ak UAkComponent
+---@field StaticMesh UStaticMeshComponent

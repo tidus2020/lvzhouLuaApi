@@ -1,0 +1,26 @@
+---@class ASTSpectatorPawn:ASpectatorPawn
+---@field SetMotionBlurParams:fun(InAmount:float,InMax:float,InPerObjSize:float)
+---@field EnableMotionBlur:fun()
+---@field CheckUseBackupMovementAndCameraParams:fun()
+---@field SetToAirPhotoSpectorPawnOpData:fun()
+---@field SetToDefaultSpectorPawnOpData:fun()
+---@field SetSpeedLevel:fun(inLevel:int32)
+---@field GetAirPhotoPitchRotSpeedLevel:fun():int32
+---@field GetRotSpeedLevel:fun():int32
+---@field GetSpeedLevel:fun():int32
+---@field SpectatorMovement USTSpectatorPawnMovementComponent
+---@field RunSpeedScale float
+---@field WalkSpeedScale float
+---@field bIsRunning bool
+---@field bIsWalking bool
+---@field SpeedLevelConfig ULuaArrayHelper
+---@field RotSpeedLevelConfig ULuaArrayHelper
+---@field AirPhotoPichRotSpeedLevelConfig ULuaArrayHelper
+---@field ScreenAppearanceComp USTScreenAppearanceComponent
+---@field CameraSpringArm USpringArmComponent
+---@field bIgnoreFellOutOfWorld bool
+---@field BackUpAcceleration float
+---@field BackUpDeceleration float
+---@field BackUpCameraRotationLagSpeed float
+---@field DefaultSpectatorOpData FSpectatorPawnOpData
+---@field AirPhotoSpecatorOpData FSpectatorPawnOpData

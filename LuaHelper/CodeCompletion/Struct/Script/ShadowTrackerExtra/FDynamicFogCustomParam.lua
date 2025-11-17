@@ -1,0 +1,14 @@
+---@class FDynamicFogCustomParam
+---@field FogDensity float
+---@field bUseCustomFog bool
+---@field CustomFogLow_Height float
+---@field CustomFogLow_DensityCoefficient float
+---@field CustomFogLow_Color FLinearColor
+---@field CustomFogHigh_Height float
+---@field CustomFogHigh_DensityCoefficient float
+---@field CustomFogHigh_Color FLinearColor
+---@field FogInscatteringColor FLinearColor
+---@field FogHeightFalloff float
+---@field FogMaxOpacity float
+---@field StartDistance float
+---@field FogCutoffDistance float

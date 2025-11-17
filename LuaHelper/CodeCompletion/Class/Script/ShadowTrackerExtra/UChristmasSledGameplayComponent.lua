@@ -1,0 +1,27 @@
+---@class UChristmasSledGameplayComponent:UActorComponent
+---@field GetCurComboStage:fun():int32
+---@field GetCurComboValue:fun():int32
+---@field SwitchToSledWeapon:fun(bEquip:bool)
+---@field AddComboValue:fun(Value:int32)
+---@field HandleComboValueChange:fun()
+---@field OnRep_ComboValue:fun(OldVal:int32)
+---@field OnRep_IsInShootingGameplay:fun(bOldVal:bool)
+---@field ResetComboValueOnServer:fun()
+---@field StopShootingGameplayOnServer:fun()
+---@field StartShootingGameplayOnServer:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field OnComboValueChange__DelegateSignature:fun(CurComboValue:int32,CurComboStage:int32)
+---@field SledWeaponID int32
+---@field WidgetStyle_HideMainWeaponUI UUserWidgetStyle
+---@field WidgetStyle_HideSpecialWeaponUI UUserWidgetStyle
+---@field MaxComboValue int32
+---@field MaxComboSledSpeedUpRate float
+---@field MaxComboValueLastTime float
+---@field SecondsLosePreCombo float
+---@field MaxComboRewardItemID int32
+---@field bIsInShootingGameplay bool
+---@field ComboValue int32
+---@field OnComboValueChangeDelegate ULuaMulticastDelegateOnComboValueChangeDelegate
+---@field ClientMainPlayer ASTExtraPlayerCharacter
+---@field GetRewardPlayerList ULuaArrayHelper

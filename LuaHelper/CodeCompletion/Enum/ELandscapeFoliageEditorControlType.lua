@@ -1,0 +1,4 @@
+---@class ELandscapeFoliageEditorControlType
+---@field IgnoreCtrl int32
+---@field RequireCtrl int32
+---@field RequireNoCtrl int32

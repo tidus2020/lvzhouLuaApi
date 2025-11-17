@@ -1,0 +1,2 @@
+---@class UActorFilter_ActorHasTag:UActorFilter
+---@field Tag FName

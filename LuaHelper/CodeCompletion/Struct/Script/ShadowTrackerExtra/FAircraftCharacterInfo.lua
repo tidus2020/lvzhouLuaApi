@@ -1,0 +1,3 @@
+---@class FAircraftCharacterInfo
+---@field AvatarList ULuaArrayHelper
+---@field bIsEnable bool

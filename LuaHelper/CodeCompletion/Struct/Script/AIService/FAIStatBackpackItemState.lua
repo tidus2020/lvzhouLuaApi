@@ -1,0 +1,5 @@
+---@class FAIStatBackpackItemState
+---@field Category int32
+---@field ItemID int32
+---@field Count uint32
+---@field Name FString

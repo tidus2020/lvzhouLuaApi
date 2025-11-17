@@ -1,0 +1,7 @@
+---@class URecoderData_Script:UObject
+---@field Tick:fun(DelatTime:float,AddtiveTime:float,CurrentFrame:int32)
+---@field OnFinsh:fun()
+---@field StartPlay:fun(PC:ASTExtraPlayerController)
+---@field Init:fun(PC:ASTExtraPlayerController)
+---@field LuaPath FString
+---@field Component UInputRecordComponent

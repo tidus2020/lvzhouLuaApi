@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDoorAniFinsihDelegate
+---@field Add:fun(Callback:fun(Door:APUBGDoor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Door:APUBGDoor),DelegateWrapper:UObject)

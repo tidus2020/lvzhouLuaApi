@@ -1,0 +1,4 @@
+---@class UBTService_MobaHero_SkillInfo:UBTService
+---@field SkillOneCDTime FBlackboardKeySelector
+---@field SkillTwoCDTime FBlackboardKeySelector
+---@field SkillUltimateCDTime FBlackboardKeySelector

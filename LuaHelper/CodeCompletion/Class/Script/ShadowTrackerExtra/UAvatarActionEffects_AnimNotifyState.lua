@@ -1,0 +1,1 @@
+---@class UAvatarActionEffects_AnimNotifyState:UAnimNotifyState

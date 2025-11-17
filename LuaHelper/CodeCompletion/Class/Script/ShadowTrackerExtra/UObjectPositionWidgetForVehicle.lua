@@ -1,0 +1,2 @@
+---@class UObjectPositionWidgetForVehicle:UObjectPositionWidget
+---@field Event_UpdateOcclusion:fun(HasOcclusion:bool)

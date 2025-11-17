@@ -1,0 +1,3 @@
+---@class UTriggerAction_LoadLevels:UTriggerAction
+---@field LevelInfos ULuaArrayHelper
+---@field bDSFlushLoading bool

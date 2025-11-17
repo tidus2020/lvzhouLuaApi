@@ -1,0 +1,4 @@
+---@class FParachuteReplicatedMoveState
+---@field Location FVector_NetQuantize100
+---@field Rotation FRotator
+---@field Velocity FVector_NetQuantize100

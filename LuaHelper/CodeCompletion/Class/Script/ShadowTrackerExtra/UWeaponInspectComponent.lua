@@ -1,0 +1,29 @@
+---@class UWeaponInspectComponent:UWeaponLogicBaseComponent
+---@field ShouldUseOldFPP:fun():bool
+---@field ShouldUseSpecificFOVWhenInspecting:fun():bool
+---@field ShouldHideWeaponMeshWhenInspecting:fun():bool
+---@field GetOverrideInspectDuration:fun():float
+---@field LeaveInspecting:fun()
+---@field EnterInspecting:fun()
+---@field GetWeaponIsOldSkeleton:fun():bool
+---@field GetOverrideWeaponInspectAnim:fun():UAnimMontage
+---@field GetOverrideCharInspectAnim:fun():UAnimMontage
+---@field OnCancleInspectPersistEffect:fun(Buff:UPersistEffectBase)
+---@field CanInspectWeapon:fun():bool
+---@field ServerInspectWeapon:fun(InspectDuration:float)
+---@field ClientInspectWeapon:fun():bool
+---@field GetWeaponOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field bIsInspecting bool
+---@field InspectPersistEffectClass UClass
+---@field InspectDuration float
+---@field ClientInspectDuration float
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field WeaponInspectedAnim UAnimMontage
+---@field CharInspectAnim UAnimMontage
+---@field MutexPawnState ULuaArrayHelper
+---@field ServerInspectFailedTipID int32
+---@field bUseDefaultAnimInSimulated bool
+---@field bDisableInSimulated bool
+---@field bHideWeaponMesh bool
+---@field bEnableMutexCastingSkill bool
+---@field MutexSkillWhiteList ULuaArrayHelper

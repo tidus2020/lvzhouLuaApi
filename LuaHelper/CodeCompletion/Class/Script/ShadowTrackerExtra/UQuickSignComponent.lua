@@ -1,0 +1,87 @@
+---@class UQuickSignComponent:UActorComponent
+---@field CheckCampToolCanShow:fun(EventInstigatorPlayerController:ASTExtraPlayerController,DamagedPawn:ASTExtraBaseCharacter):bool
+---@field SetCampToolDeleyPointTime:fun(InCampToolDeleyPointTime:float)
+---@field DealWithCampToolNewMsg:fun(MsgItem:FQuickSignMsg)
+---@field ShowAllCommonMapMarks:fun(bShow:bool)
+---@field BlueprintDealWithDelMsg:fun(MsgID:FString)
+---@field GetConfigKeyByClass:fun(ConfigClass:UClass):FString
+---@field GetConfigKeyBySignType:fun(SignType:uint8):FString
+---@field CanMakeQuickMarkOrCommand:fun():bool
+---@field SpecialActorState:fun(targetActor:AActor,InputConfigKey:FString,ConfigKey:FString):FString
+---@field IsRepliedMark:fun(MsgID:FString):bool
+---@field SetTouchPointStatus:fun()
+---@field DealWithNewMsg:fun(MsgItem:FQuickSignMsg,IsSelf:bool,ShowChat:bool)
+---@field AddActorMask:fun(ActorNetGUID:int32)
+---@field RemoveActorMask:fun(ActorNetGUID:int32)
+---@field SwitchAndLoadBankAndPlay:fun(SwitchGroup:FName,SwitchState:FName,BankName:FString,EventName:FString)
+---@field DelAllMarkFromPool:fun()
+---@field DelMarkFromPool:fun(MsgMark:FString)
+---@field AddMarkToPool:fun(MsgMark:FQuickSignMark)
+---@field GenerateMarkInfo:fun(MsgItem:FQuickSignMsg,MarkInfo:FQuickSignMark):bool,FQuickSignMark
+---@field ShowMsgTipsVoice:fun(MsgItem:FQuickSignMsg,IsSelf:bool)
+---@field ClientDelMsg:fun(MsgID:FString)
+---@field ServerDelMsg:fun(MsgID:FString)
+---@field ClientReceiveMsg:fun(MsgItem:FQuickSignMsg,IsSelf:bool)
+---@field ServerSendQuickFireEvent:fun(SignPos2D:FVector2D)
+---@field ServerSendMsg:fun(MsgItem:FQuickSignMsg)
+---@field TryServerSendMsg:fun(MsgItem:FQuickSignMsg)
+---@field IsSelfMark:fun(MsgID:FString):bool
+---@field GetNewMsgID:fun(Idx:int32):FString
+---@field OperMark:fun(InputSignType:uint8,MsgID:FString)
+---@field MakeQuickMark_BackpackItem:fun(BattleItemData:FBattleItemData)
+---@field MakeQuickMark_BattleItem:fun(TypeSpecificID:int32,Count:int32,MsgConfigKey:FString)
+---@field GetNetGUIDOffsetValue:fun(NetActor:AActor,ItemID:int32):int32
+---@field MakeQuickMark_StoreItem:fun(StoreActor:ASTBuildingActorBase,MsgConfigKey:FString,ItemID:int32,Count:int32):int32
+---@field MakeQuickMark_PickupActorTombox:fun(PickupActor:APickUpWrapperActor,TypespeacialID:int32,InstanceID:int32)
+---@field MakeQuickMark_SpecificActor:fun(SpecificActor:AActor):bool
+---@field MakeQuickMark_CommonItem:fun(MsgConfigKey:FString,ItemID:int32,Count:int32,MinimapID:int32,Location:FVector):FString
+---@field MakeQuickMark_PickupActor:fun(PickupActor:APickUpWrapperActor)
+---@field MakeQuickCommand:fun(InputSignType:uint8,AudioTextId:int32,audioID:int32,SignType:uint8)
+---@field ShouldRecordHitActor:fun():bool
+---@field RemoveNetGUIDForGeekStore:fun(NetActor:AActor,ItemID:int32)
+---@field MakeQuickMark:fun()
+---@field AnalysisConfigKeyClass:fun(ConfigID:FString,ConfigScriptParam:FString,ActorTag:FString)
+---@field OnAddSignMarkDelegate ULuaMulticastDelegateOnAddSignMarkDelegate
+---@field OnDelSignMarkDelegate ULuaMulticastDelegateOnDelSignMarkDelegate
+---@field OnClearAllMarkDelegate ULuaMulticastDelegateOnClearAllMarkDelegate
+---@field OnAfterDealWithNewMsgDelegate ULuaMulticastDelegateOnAfterDealWithNewMsgDelegate
+---@field OnServerSendQuickSignMsgDelegate ULuaMulticastDelegateOnServerSendQuickSignMsgDelegate
+---@field IsBlockWhomInVoiceBlackList bool
+---@field TextID_OutRange int32
+---@field PreFix_Command FString
+---@field PreFix_Command_Res FString
+---@field PreFix_Mark FString
+---@field MinTraceDist int32
+---@field MaxTraceDist int32
+---@field ItemTraceDist int32
+---@field RobotItemTraceDist int32
+---@field MaxAirDropMarkDist int32
+---@field MarkMutualExclusionDist int32
+---@field MiniMapAttentionIconID int32
+---@field MiniMapThingIconID int32
+---@field IgnoreBlockTag FName
+---@field IgnoreDistCheckTag FName
+---@field IsBlockingQuickSign bool
+---@field QuickSignAttachTag FName
+---@field ConfigKey_MarkBackpackItem FString
+---@field CommandTypeIDMap ULuaMapHelper
+---@field MarkNameClassMap ULuaMapHelper
+---@field MarkNameTagMap ULuaMapHelper
+---@field MarkInfoMap ULuaMapHelper
+---@field MarkLifeTimeMap ULuaMapHelper
+---@field MarkTypeArrayMap ULuaMapHelper
+---@field AutoSignWeakActorMap ULuaMapHelper
+---@field MsgIDActorNetGUIDMap ULuaMapHelper
+---@field ActorNetGUIDTrashArray ULuaArrayHelper
+---@field TempIDArray ULuaArrayHelper
+---@field MsgKey2MiniMapID ULuaMapHelper
+---@field MsgKey2MiniMapIconTypeID ULuaMapHelper
+---@field ConfigKeyToTextID ULuaMapHelper
+---@field CommonMarkTypeID int32
+---@field ValidSignConfigKey ULuaSetHelper
+---@field bShowCommonMapMarks bool
+---@field LastValidMsgs ULuaMapHelper
+---@field CommonMapMarkInstIDs ULuaMapHelper
+---@field CampToolDeleyPointTime float
+---@field bPCShowAllMapMark bool
+---@field PCMapMarkTypeID int32

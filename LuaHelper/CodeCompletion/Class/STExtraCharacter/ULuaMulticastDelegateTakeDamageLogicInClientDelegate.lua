@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTakeDamageLogicInClientDelegate
+---@field Add:fun(Callback:fun(DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageCauser:AActor),DelegateWrapper:UObject)

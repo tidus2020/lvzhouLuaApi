@@ -1,0 +1,3 @@
+---@class FSTMyriapodVehicleDust
+---@field ContactSurface EPhysicalSurface
+---@field MyriapodFootEffect UParticleSystem

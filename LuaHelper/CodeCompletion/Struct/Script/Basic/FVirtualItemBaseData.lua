@@ -1,0 +1,5 @@
+---@class FVirtualItemBaseData
+---@field DefineID FItemDefineID
+---@field Count int32
+---@field ExpireTime int32
+---@field IsNew uint8

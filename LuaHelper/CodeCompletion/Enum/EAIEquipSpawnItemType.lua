@@ -1,0 +1,4 @@
+---@class EAIEquipSpawnItemType
+---@field Shoot_Weap int32
+---@field Backpack int32
+---@field other int32

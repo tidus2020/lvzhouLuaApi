@@ -1,0 +1,7 @@
+---@class FProjectileExplosionNoise
+---@field NoiseRadius float
+---@field AkEvent UAkAudioEvent
+---@field RTPC_ExplosionDistance_1 FString
+---@field RTPC_ExplosionDistance_2 FString
+---@field RTPCValue_2 float
+---@field DistScale UCurveFloat

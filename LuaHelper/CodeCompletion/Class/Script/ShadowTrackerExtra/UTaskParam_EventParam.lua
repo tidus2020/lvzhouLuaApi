@@ -1,0 +1,2 @@
+---@class UTaskParam_EventParam:UTaskParamBase
+---@field ParamKeySelector FTriggerEventParamKeySelector

@@ -1,0 +1,3 @@
+---@class UTaskCondition_OwnerKeyCompare:UTaskCondition_Base
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field IsEqualOperation bool

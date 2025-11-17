@@ -1,0 +1,3 @@
+---@class FFastRemoteReplicationBridge
+---@field NetDriver UNetDriver
+---@field TargetActor AActor

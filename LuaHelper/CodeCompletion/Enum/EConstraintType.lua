@@ -1,0 +1,4 @@
+---@class EConstraintType
+---@field Transform int32
+---@field Aim int32
+---@field MAX int32

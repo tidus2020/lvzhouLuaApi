@@ -1,0 +1,3 @@
+---@class FPluginRedirect
+---@field OldPluginName FString
+---@field NewPluginName FString

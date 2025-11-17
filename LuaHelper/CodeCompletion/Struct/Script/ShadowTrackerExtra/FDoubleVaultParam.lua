@@ -1,0 +1,7 @@
+---@class FDoubleVaultParam
+---@field State EDoubleVaultState
+---@field bLift bool
+---@field Height float
+---@field Location FVector
+---@field Rotation FRotator
+---@field VaultMate ASTExtraBaseCharacter

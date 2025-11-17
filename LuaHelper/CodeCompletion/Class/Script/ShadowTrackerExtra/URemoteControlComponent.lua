@@ -1,0 +1,82 @@
+---@class URemoteControlComponent:UActorComponent
+---@field TickCharacterAnimState:fun()
+---@field OnRecycled:fun()
+---@field DriverAttachementLoadFinish:fun()
+---@field SetDriverAttachement:fun(InDriver:ACharacter,EnableAttach:bool,InAttachmentDataName:FName,IngoreDelay:bool)
+---@field CanUseRemmoteControl:fun():bool
+---@field OnRep_FPPCameraFovChanged:fun()
+---@field SendToServerUAVFPPCameraFovPercent:fun(percent:float)
+---@field SetUAVFPPCameraFovPercent:fun(NewValue:float)
+---@field SetFPPCameraFovEvent:fun(factor:float)
+---@field SetFPPCameraFov:fun(factor:float)
+---@field SetCurFuel:fun(fuel:float)
+---@field SetMaxFuel:fun(fuel:float)
+---@field GetMaxFuel:fun():float
+---@field GetCurFuel:fun():float
+---@field SetMaxHP:fun(hp:float)
+---@field SetCurHP:fun(hp:float)
+---@field GetMaxHP:fun():float
+---@field GetCurHP:fun():float
+---@field SetSkillRecallingTimerRemain:fun(NewValue:float)
+---@field SetMaxRecallTime:fun(NewValue:float)
+---@field OnStateChangeEvent:fun()
+---@field OnRep_RemoteControlState:fun()
+---@field ForceExit:fun(Reason:FString)
+---@field HandleRemoteControlReconnect:fun(PC:ASTExtraPlayerController)
+---@field SetRemoteControlState:fun(NewState:ESTRemoteControlState)
+---@field SendClientOkToServer:fun()
+---@field GetDisToPlayer:fun():float
+---@field GetItemHandle:fun():UBattleItemHandleBase
+---@field RegisterItemHandle:fun(BindingHandle:UBattleItemHandleBase)
+---@field RefreshCharacterAnim:fun(PlayerCharacter:ASTExtraBaseCharacter)
+---@field OnRep_Character:fun()
+---@field SetCurCharacter:fun(NewValue:ASTExtraBaseCharacter)
+---@field ServerShutDown:fun()
+---@field ServerRecall:fun(PC:ASTExtraPlayerController):bool
+---@field ServerPause:fun(PC:ASTExtraPlayerController):bool
+---@field ServerControl:fun(PC:ASTExtraPlayerController):bool
+---@field OnRep_SpawnedFromBackPack:fun()
+---@field SetSpawnedFromBackPack:fun(NewValue:bool)
+---@field bSpawnedFromBackPack bool
+---@field OnSpawnedFromBackPack ULuaMulticastDelegateOnSpawnedFromBackPack
+---@field Character ASTExtraBaseCharacter
+---@field OnRepCharacterEvent ULuaMulticastDelegateOnRepCharacterEvent
+---@field OnRefreshCharacterAnimEvent ULuaMulticastDelegateOnRefreshCharacterAnimEvent
+---@field BindingHandle UBattleItemHandleBase
+---@field HPFuelChangedDelegate ULuaMulticastDelegateHPFuelChangedDelegate
+---@field DistanceToPlayer float
+---@field ShutdownNeedDestroy bool
+---@field CanControlInVehicle bool
+---@field bSendClientOkMsg bool
+---@field RemoteControlState ESTRemoteControlState
+---@field LastRemoteControlState ESTRemoteControlState
+---@field CharacterAnimState ESTRemoteControlState
+---@field RemoteControlStateChanged ULuaMulticastDelegateRemoteControlStateChanged
+---@field RemoteControlReconnect ULuaMulticastDelegateRemoteControlReconnect
+---@field OnEnterRemoteControlClient ULuaMulticastDelegateOnEnterRemoteControlClient
+---@field OnRemoteControlPause ULuaMulticastDelegateOnRemoteControlPause
+---@field OnRemoteControlRecall ULuaMulticastDelegateOnRemoteControlRecall
+---@field OnRemoteControlReconnect ULuaMulticastDelegateOnRemoteControlReconnect
+---@field CurRemoteControlType ESTRemoteControlPawnType
+---@field CoolDownTimeSpeed float
+---@field CoolDownTimeMin float
+---@field MaxOperateDistanceToPlayer float
+---@field MaxOperateFalloffDistance float
+---@field LowFuelWarning float
+---@field SkillRecallingTime float
+---@field SkillDisappearingTime float
+---@field SkillDestoryTime float
+---@field RemoteControlDyingTime float
+---@field DestoryPawnTipID int32
+---@field MaxRecallTime float
+---@field SkillRecallingTimerRemain float
+---@field MaxCameraFOV float
+---@field MinCameraFOV float
+---@field UAVFPPCameraFovPercent float
+---@field OnEnterRemoteControl ULuaMulticastDelegateOnEnterRemoteControl
+---@field OnOverMaxOperateDistance ULuaMulticastDelegateOnOverMaxOperateDistance
+---@field DriverAttachmentDataList ULuaArrayHelper
+---@field OnCharAnimStateDiff ULuaMulticastDelegateOnCharAnimStateDiff
+---@field CantUseRemoteControlTips int32
+---@field NeedForceSetViewTarget bool
+---@field CantIgnoreDamageTypeArr ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class URelativeMoveGlobalMethods:UBlueprintFunctionLibrary
+---@field RemoveTickDependencyOnRelativeMoveActor fun(NeedRelativeMoveActor:UObject,OldBase:USceneComponent)
+---@field AddTickDependencyOnRelativeMoveActor fun(NeedRelativeMoveActor:UObject,NewBase:USceneComponent)

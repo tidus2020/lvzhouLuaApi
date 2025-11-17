@@ -1,0 +1,7 @@
+---@class AudioPlotterActionType
+---@field APA_Create int32
+---@field APA_Record int32
+---@field APA_Pause int32
+---@field APA_Delete int32
+---@field APA_Load int32
+---@field APA_Show int32

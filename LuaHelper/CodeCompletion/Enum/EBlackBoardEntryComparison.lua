@@ -1,0 +1,3 @@
+---@class EBlackBoardEntryComparison
+---@field Equal int32
+---@field NotEqual int32

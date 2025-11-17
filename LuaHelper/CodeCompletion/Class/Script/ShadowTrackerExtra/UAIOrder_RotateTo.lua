@@ -1,0 +1,2 @@
+---@class UAIOrder_RotateTo:UAIOrder
+---@field RotateTargetPosition FVector

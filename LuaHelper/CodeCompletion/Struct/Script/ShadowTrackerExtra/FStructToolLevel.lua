@@ -1,0 +1,4 @@
+---@class FStructToolLevel
+---@field ToolId int32
+---@field ToolLevel int32
+---@field ToolName FString

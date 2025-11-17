@@ -1,0 +1,6 @@
+---@class USTBaseBuffManager:UObject
+---@field TryGetInstance fun():USTBaseBuffManager
+---@field BuffListTemplateToIDs ULuaMapHelper
+---@field BuffInstancedTemplateMap ULuaMapHelper
+---@field AllBuffIDNameMap ULuaMapHelper
+---@field BuffManagerBlueprintPath FString

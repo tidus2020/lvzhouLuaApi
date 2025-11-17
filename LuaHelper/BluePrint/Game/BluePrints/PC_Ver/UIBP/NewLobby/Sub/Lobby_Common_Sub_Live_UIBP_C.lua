@@ -1,0 +1,10 @@
+---@class Lobby_Common_Sub_Live_UIBP_C:UUAEUserWidget
+---@field DX_tongzhi UWidgetAnimation
+---@field Button_GoLive UButton
+---@field CanvasPanel_GoLive UCanvasPanel
+---@field CanvasPanel_Hover UCanvasPanel
+---@field CanvasPanel_Order_Tips UCanvasPanel
+---@field CanvasPanel_ResDownLoading UCanvasPanel
+---@field Overlay_GoLive UOverlay
+---@field TextBlock_Txt UTextBlock
+---@field TextBlock_UpdateCourtesy_Tips UTextBlock

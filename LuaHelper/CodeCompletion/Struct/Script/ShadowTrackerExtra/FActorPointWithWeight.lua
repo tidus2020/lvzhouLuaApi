@@ -1,0 +1,3 @@
+---@class FActorPointWithWeight
+---@field ActorPoint AActor
+---@field Weight float

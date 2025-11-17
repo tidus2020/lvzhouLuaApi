@@ -1,0 +1,3 @@
+---@class FHitFlowArrayReplay
+---@field WeaponID int32
+---@field HitFlow ULuaArrayHelper

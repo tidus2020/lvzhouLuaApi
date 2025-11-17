@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreSwitchState
+---@field Add:fun(Callback:fun(NewState:EFastDestructibleState,InstanceIDs:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewState:EFastDestructibleState,InstanceIDs:ULuaArrayHelper),DelegateWrapper:UObject)

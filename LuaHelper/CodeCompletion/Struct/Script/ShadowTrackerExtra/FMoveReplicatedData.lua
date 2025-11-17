@@ -1,0 +1,6 @@
+---@class FMoveReplicatedData
+---@field WorldTime double
+---@field bHasControl bool
+---@field Velocity FVector
+---@field LastReplicatedLocation FTransform
+---@field TeleportCount uint16

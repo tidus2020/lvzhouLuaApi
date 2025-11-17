@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateApplicationReceivedRemoteNotificationDelegate
+---@field Add:fun(Callback:fun(inString:FString,inAppState:EApplicationState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(inString:FString,inAppState:EApplicationState),DelegateWrapper:UObject)

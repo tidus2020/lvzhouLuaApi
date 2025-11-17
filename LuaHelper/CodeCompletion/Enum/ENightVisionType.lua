@@ -1,0 +1,6 @@
+---@class ENightVisionType
+---@field None int32
+---@field NightVision int32
+---@field HelmetNightVision int32
+---@field SightNightVision int32
+---@field ThermalImaging int32

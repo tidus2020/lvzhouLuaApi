@@ -1,0 +1,3 @@
+---@class FDoubleGunSwapData
+---@field CurBulletNumInOtherHandClip int32
+---@field bHasSwappedGun int32

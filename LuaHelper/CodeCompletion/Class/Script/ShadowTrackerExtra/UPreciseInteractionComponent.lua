@@ -1,0 +1,56 @@
+---@class UPreciseInteractionComponent:UActorComponent
+---@field GetTracedActor:fun():AActor
+---@field GetActorPriority:fun(Actor:AActor):int32
+---@field IsScopeInteractMode:fun():bool
+---@field UpdateScopeInteract:fun()
+---@field GetBehaviorFromInteraction:fun(Interaction:FExtraInteractionManually):FInteractBehaviorWrapper
+---@field RemoveExtraInteractor:fun(Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field AddExtraInteractor:fun(Interactor:UObject,TargetObject:UObject,AreaIndicator:UObject,DataOrigin:EInteractionDataOrigin)
+---@field GetExtraInteractorBehavior:fun(DataOrigin:EInteractionDataOrigin):FInteractBehaviorWrapper
+---@field GetClosestOnePickup:fun(Character:ASTExtraBaseCharacter):FInteractionOverlapResult
+---@field RemoveInteractionPriorityMap:fun(PriorityClass:UClass)
+---@field AddInteractionPriorityMap:fun(PriorityClass:UClass,Priority:int32)
+---@field GetBehaviorCanInteract:fun():FInteractBehaviorWrapper
+---@field HandleBehaviorWrapper:fun(CurWrapper:FInteractBehaviorWrapper,LastWrapper:FInteractBehaviorWrapper):bool,FInteractBehaviorWrapper,FInteractBehaviorWrapper
+---@field UpdateInteracte:fun()
+---@field GetInteractionMode:fun():EPCInteractionMode
+---@field IsPreciseInteractionMode:fun():bool
+---@field DisablePreciseInteraction:fun()
+---@field IsEnableInteraction:fun():bool
+---@field DisableInteraction:fun()
+---@field EnableInteraction:fun()
+---@field PIOverlapPerFilter ULuaMulticastDelegatePIOverlapPerFilter
+---@field PIOverlapPostFilter ULuaMulticastDelegatePIOverlapPostFilter
+---@field PIOverlapSelected ULuaMulticastDelegatePIOverlapSelected
+---@field bOnlyEnableOnPurePC bool
+---@field InteractionCollisionData FInteractionCollisionData
+---@field QueryObjectTypes ULuaArrayHelper
+---@field bDefaultLineTraceForPrecise bool
+---@field bOpenSecondaryPreciseTrace bool
+---@field bEnableSortDistanceAndPriority bool
+---@field bEnableSortByIntersection bool
+---@field AdapterClasses ULuaArrayHelper
+---@field InteractionPriorityMap ULuaMapHelper
+---@field MaxInteractorAtSameTime int32
+---@field MaxShowPreciseAtSameTime int32
+---@field IgnorePreciseTraceTag FName
+---@field LastBehavior FInteractBehaviorWrapper
+---@field LastExtraBehavior FInteractBehaviorWrapper
+---@field bEnabled bool
+---@field AdapterInstance ULuaArrayHelper
+---@field ExtraInteractor ULuaMapHelper
+---@field CurBehaviorWrapper FInteractBehaviorWrapper
+---@field ExtraBehaviorWrapper FInteractBehaviorWrapper
+---@field bIsPreciseInteractionMode bool
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field PreciseTraceDist float
+---@field PreciseTraceSphereRadius float
+---@field InteractorPriorityArray ULuaArrayHelper
+---@field ParentClassIterateMaxDepth int32
+---@field CurPriorScopeInfo FScopeInteractionInfo
+---@field LastPriorScopeInfo FScopeInteractionInfo
+---@field ScopeInfos ULuaArrayHelper
+---@field TracedActor AActor
+---@field TracedComponent UPrimitiveComponent
+---@field bIsScopeInteractionMode bool
+---@field OnPickUpPriorStateChange ULuaMulticastDelegateOnPickUpPriorStateChange

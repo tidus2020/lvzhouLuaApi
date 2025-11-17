@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWarDogShowInVehicleDelegate
+---@field Add:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle,WarDogPreviousSeatIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle,WarDogPreviousSeatIndex:int32),DelegateWrapper:UObject)

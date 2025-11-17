@@ -1,0 +1,34 @@
+---@class ASTPlayerCameraManager:APlayerCameraManager
+---@field ResetAdditiveFOVGradually:fun(DecreasePerFrame:float)
+---@field SetAdditiveViewInfoBlendWeight:fun(NewWeight:float)
+---@field SetAdditiveFOV:fun(AdditiveFOV:float)
+---@field ClearAdditiveViewInfo:fun()
+---@field GetAdditiveViewInfoBlendWeight:fun():float
+---@field GetAdditiveViewInfo:fun(ReturnValue:FMinimalViewInfo)
+---@field UpdateViewLimitByType:fun(ViewLimitType:EViewLimitType)
+---@field UpdateViewLimit:fun()
+---@field RemoveViewLimit:fun(LimitName:FName,LimitType:EViewLimitType,bIsAdditive:bool):bool
+---@field AddOrOverrideViewLimit:fun(NewLimit:FViewLimitRange):bool
+---@field AddViewLimit:fun(NewLimit:FViewLimitRange):bool
+---@field FindViewLimit:fun(OutViewLimit:FViewLimitRange,LimitName:FName,ViewLimitType:EViewLimitType,bIsAdditive:bool):bool,FViewLimitRange
+---@field ReviseViewLimit:fun(NewLimit:FViewLimitRange):bool
+---@field LimitViewRotationDelegate__DelegateSignature:fun(CameraManager:ASTPlayerCameraManager,ViewRotation:FRotator):FRotator
+---@field ScreenAppearanceActor AActor
+---@field bApplyCameraModifiers bool
+---@field bApplyCameraShake bool
+---@field bEnableBlueprintUpdateCamera bool
+---@field InVehicleFPPViewPitchLimitMin float
+---@field InVehicleFPPViewYawLimit float
+---@field InVehicleNarrowSeatGrenadesYawLimit float
+---@field InVehicleNarrowSeatMeleeThrowYawLimit float
+---@field InVehicleFPPViewPitchLimitName FName
+---@field InVehicleFPPViewYawLimitName FName
+---@field DynamicViewYawLimitName FName
+---@field SeatSpecial_NarrowViewYawLimitName FName
+---@field PostUpdateCameraDynamicDelegate ULuaMulticastDelegatePostUpdateCameraDynamicDelegate
+---@field ModifyProcessViewRotation ULuaDelegateModifyProcessViewRotation
+---@field Custom_ViewLimit FCustom_ViewLimit
+---@field DontReportPawnStates ULuaArrayHelper
+---@field DiffViewLimitTime float
+---@field CameraInfoAdditive FMinimalViewInfo
+---@field CameraInfoAdditiveWeight float

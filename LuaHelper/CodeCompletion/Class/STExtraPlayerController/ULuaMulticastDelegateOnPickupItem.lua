@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPickupItem
+---@field Add:fun(Callback:fun(ItemID:int32,Count:int32,PC:ASTExtraPlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemID:int32,Count:int32,PC:ASTExtraPlayerController),DelegateWrapper:UObject)

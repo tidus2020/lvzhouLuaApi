@@ -1,0 +1,7 @@
+---@class BP_Other_M134_Es_C:BP_ShootWeaponNewBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Other_M134_Es WeaponAnimList_Other_M134_Es_C
+---@field WeaponWarmUpState UWeaponWarmUpState
+---@field bUseIdleAnim_0_0 bool
+---@field AKCompRef UAkComponent
+---@field SoundID int32

@@ -1,0 +1,15 @@
+---@class AInfluenceMapActor:AActor
+---@field SyncInfulenceMapInfos:fun(pos:FVector,_circles:ULuaArrayHelper,_lines:ULuaArrayHelper,dest:FVector)
+---@field SyncToClients:fun()
+---@field SetDestination:fun(dest:FVector)
+---@field AddSegment:fun(lineStart:FVector,lineEnd:FVector,cost:int32)
+---@field AddCircle:fun(center:FVector,radius:float,cost:int32)
+---@field CellSize float
+---@field MapExtent FVector2D
+---@field SegmentHPadLength float
+---@field SegmentVPadLength float
+---@field SegmentVRadius float
+---@field bFlipSegmentNormal bool
+---@field bRunOnServer bool
+---@field bRunOnClient bool
+---@field debugDrawHeightOffset float

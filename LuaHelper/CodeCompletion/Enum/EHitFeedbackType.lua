@@ -1,0 +1,12 @@
+---@class EHitFeedbackType
+---@field HTT_HITWHEEL int32
+---@field HTT_HITVehicle int32
+---@field HTT_ENEMYDEAD int32
+---@field HTT_WHEELBURST int32
+---@field HTT_ENEMYDOWN int32
+---@field HTT_KILLALL int32
+---@field HTT_HEADSHOT int32
+---@field HTT_BODY int32
+---@field HTT_UPPERLIMBS int32
+---@field HTT_LOWERLIMBS int32
+---@field HTT_LESSHEALTH int32

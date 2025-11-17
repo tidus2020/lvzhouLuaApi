@@ -1,0 +1,16 @@
+---@class ABounceExplosionProjectileBullet:AExplosionProjectileBullet
+---@field MakeBulletHitInfoUploadData:fun(UploadData:FBulletHitInfoUploadData,Hit:FHitResult):FBulletHitInfoUploadData
+---@field OnImpactEnd:fun(_ImpactResult:FHitResult)
+---@field OnImpact:fun(_ImpactResult:FHitResult)
+---@field RPC_Multicast_StartLaunch:fun(speed:float,Trans:FTransform,InOwningWeapon:AActor,InInstigator:AActor,_ShootID:uint32)
+---@field BPOnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field OnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field ExplosionTimeAfterFirstBounce float
+---@field EnableExplosionAfterLastBounce bool
+---@field ExplosionTimeAfterLasttBounce float
+---@field ExplosionTimeAfterEnetrWater float
+---@field BounceSound UAkAudioEvent
+---@field bExplosionImmediately bool
+---@field bHasEnterWater bool
+---@field bHasBounced bool
+---@field bHasImpacted bool

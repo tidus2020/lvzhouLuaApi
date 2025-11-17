@@ -1,0 +1,10 @@
+---@class UMaterialExpressionTextureSample:UMaterialExpressionTextureBase
+---@field Coordinates FExpressionInput
+---@field TextureObject FExpressionInput
+---@field MipValue FExpressionInput
+---@field CoordinatesDX FExpressionInput
+---@field CoordinatesDY FExpressionInput
+---@field MipValueMode ETextureMipValueMode
+---@field SamplerSource ESamplerSourceMode
+---@field ConstCoordinate uint32
+---@field ConstMipValue int32

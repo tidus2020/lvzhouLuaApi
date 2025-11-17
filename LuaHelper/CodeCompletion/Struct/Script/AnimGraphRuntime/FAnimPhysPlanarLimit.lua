@@ -1,0 +1,4 @@
+---@class FAnimPhysPlanarLimit
+---@field DrivingBone FBoneReference
+---@field PlaneTransform FTransform
+---@field IsEnabled bool

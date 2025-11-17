@@ -1,0 +1,5 @@
+---@class UPenetrationdamageComponent:UActorComponent
+---@field CanBlockDamage:fun(OriPoint:FVector,Victim:AActor):bool
+---@field PenetrateItemCfg ULuaMapHelper
+---@field ForceBlockedActorTags ULuaArrayHelper
+---@field ObjectTypesCanBlockDamage ULuaArrayHelper

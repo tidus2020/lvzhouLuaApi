@@ -1,0 +1,3 @@
+---@class FMLAITTKCheckReportConfig
+---@field ReportExceptionType FString
+---@field TTKCheckTime float

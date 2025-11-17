@@ -1,0 +1,7 @@
+---@class UAIGridLocationManagerComponent:UActorComponent
+---@field bOpenAIAvoidPlayerGrid bool
+---@field AIAvoidPlayerGridData FAIGridLocationDataAvoidPlayer
+---@field bGetCharacterFromWorld bool
+---@field bDrawAIAvoidPlayerGrid bool
+---@field DrawAIAvoidPlayerGridInterval float
+---@field DrawAIAvoidPlayerGridZOffset float

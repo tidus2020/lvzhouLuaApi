@@ -1,0 +1,6 @@
+---@class FConstraintBaseParams
+---@field Stiffness float
+---@field Damping float
+---@field Restitution float
+---@field ContactDistance float
+---@field bSoftConstraint uint8

@@ -1,0 +1,17 @@
+---@class AAvatarAnimalCollisionTestActor:ASTExtraPlayerCharacter
+---@field bHitStop bool
+---@field DelayHitTime float
+---@field DelayTest float
+---@field bDrawRay bool
+---@field bDrawHit bool
+---@field HitDrawTime float
+---@field HitPointSize float
+---@field TestTaskList ULuaArrayHelper
+---@field CurrentTask FAvatarAnimalCollisionCurrentTask
+---@field MeshTriangle USkeletalMeshTriangleCollisionComponent
+---@field RootRuntimeMeshCom USceneComponent
+---@field RuntimeMeshCom URuntimeMeshComponent
+---@field BoneRuntimeMeshCom URuntimeMeshComponent
+---@field TestBonesData ULuaArrayHelper
+---@field IgnoreBonesData ULuaArrayHelper
+---@field HitTipsMesh UStaticMesh

@@ -1,0 +1,9 @@
+---@class UFbxAssetImportData:UAssetImportData
+---@field ImportTranslation FVector
+---@field ImportRotation FRotator
+---@field ImportUniformScale float
+---@field bConvertScene bool
+---@field bForceFrontXAxis bool
+---@field bConvertSceneUnit bool
+---@field bImportAsScene bool
+---@field FbxSceneImportDataReference UFbxSceneImportData

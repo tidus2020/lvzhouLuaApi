@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCalcVoiceIndex_VehicleStatus
+---@field Add:fun(Callback:fun(),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(),DelegateWrapper:UObject)

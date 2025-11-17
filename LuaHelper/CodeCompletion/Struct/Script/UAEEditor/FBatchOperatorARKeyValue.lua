@@ -1,0 +1,3 @@
+---@class FBatchOperatorARKeyValue
+---@field Key FName
+---@field Value FString

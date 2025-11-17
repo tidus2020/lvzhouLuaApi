@@ -1,0 +1,33 @@
+---@class UProjectileMovementPath_Tracking:UProjectileMovementPathBase
+---@field LocalSetProjectileGravityScale:fun(InProjectileGravityScale:float)
+---@field OnRep_ProjectileGravityScale:fun()
+---@field OnRep_RepVelocity:fun()
+---@field UpdateTargetPosition:fun()
+---@field ReceiveReachTargetPosition:fun()
+---@field ReceiveToTargetPosition:fun(DeltaTime:float)
+---@field GetTargetPosition:fun():FVector
+---@field GetProjectileGravityScale:fun():float
+---@field SetProjectileGravityScale:fun(InProjectileGravityScale:float)
+---@field GetFastRotateTrackDistance:fun():float
+---@field SetAttractionSquaredDistance:fun(InDistance:float)
+---@field OnRep_MaxSpeed:fun()
+---@field GetMaxSpeed:fun():float
+---@field SetMaxSpeed:fun(InMaxSpeed:float)
+---@field GetAcceleration:fun():float
+---@field SetAcceleration:fun(InAcceleration:float)
+---@field OnRep_Speed:fun(InSpeed:float)
+---@field GetSpeed:fun():float
+---@field Speed float
+---@field Acceleration float
+---@field MaxSpeed float
+---@field RadSpeed float
+---@field RadAcceleration float
+---@field MaxRadSpeed float
+---@field AttractionSquaredDistance float
+---@field ProjectileGravityScale float
+---@field AttachPos FMeshSocketSelector
+---@field RepVelocity FVector
+---@field TargetPosition FVector
+---@field bRepAttractionFlag bool
+---@field ReachDistSquared float
+---@field bEnableTracking bool

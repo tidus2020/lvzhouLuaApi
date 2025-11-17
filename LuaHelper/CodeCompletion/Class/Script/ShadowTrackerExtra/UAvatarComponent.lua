@@ -1,0 +1,257 @@
+---@class UAvatarComponent:USceneComponent
+---@field ClientParseAvatarData:fun(CurrentItemHandleList:ULuaArrayHelper,CurrentAsyncLoadMeshReqID:int32)
+---@field HandleClientAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field ClientOnItemHandleListLoaded:fun(CurrentItemHandleList:ULuaArrayHelper,CurrentAsyncLoadMeshReqID:int32)
+---@field ClientCreateItemHandleListData:fun(CurrentCharacterAvatarItemIDList:ULuaArrayHelper)
+---@field ClientRefreshAvatarData:fun(CurrentCharacterAvatarItemIDList:ULuaArrayHelper)
+---@field ClearAllSubSystem:fun()
+---@field DeactiveSubSystem:fun(InSubSystemClass:UAvatarSubSystem)
+---@field ActiveSubSystem:fun(InSubSystemClass:UAvatarSubSystem)
+---@field DestorySubSystem:fun(InSubSystemClass:UAvatarSubSystem)
+---@field GetOrCreateSubSystem:fun(InSubSystemClass:UClass):UAvatarSubSystem
+---@field SetSkeletalMeshNegativeTickState:fun(bShouldNegativeTick:bool,IgnoreSlotList:ULuaArrayHelper,bIgnoreMasterBone:bool)
+---@field CheckUseMaterialEffectSystem:fun():bool
+---@field IsConfigSelectedForLobbyOrBattle:fun(InRoleAndQualitySelector:FRoleAndQualitySelector,InRoleAndQualityLobbySelector:FRoleAndQualityLobbySelector,InIsAutonomouse:bool,InIsTeammate:bool):bool
+---@field GetOriginalIDBySlotID:fun(InSlotID:int32):int32
+---@field CheckIsFlowLightAvatar:fun():bool
+---@field GetAvatarCompState:fun():bool
+---@field SetSolidficationActorOutline:fun(bDrawIdeaOutline:uint8,InIdeaOutlineColor:FLinearColor,InThickness:float)
+---@field QuitSolidfication:fun(bAvatarNeedDestroy:bool)
+---@field EnterSolidfication:fun()
+---@field CheckAvatarCanDownload:fun():bool
+---@field TickAvatarDownload:fun(InDeltaTime:float)
+---@field GetIsDownloading:fun():bool
+---@field GetDownloadingTasksNum:fun():int32
+---@field GetAvatarDownloadManager:fun():UAvatarDownloadManager
+---@field AvatarSourceDownloadFinished:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field OnClientModeIDChangedForAvatarDownload:fun(ClientModeID:int32)
+---@field OnGameModeStateChangedForAvatarDownload:fun(InNewGameState:FName)
+---@field OnGameModeIDChangedForAvatarDownload:fun(GameModeID:FString)
+---@field HandleGameStateClassChangedForAvatarDownload:fun(InGameStateName:FString)
+---@field TryDownloadNotExistAvatarResponse:fun(InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback):bool
+---@field TrySuspensionDownloadNotExistAvatar:fun()
+---@field TryStopDownloadNotExistAvatar:fun()
+---@field TryDownloadNotExistAvatar:fun(InAvatarDownloadType:EAvatarDownloadSourceType,bAutoDownload:bool):bool
+---@field CollectAdditionalResources:fun():ULuaArrayHelper
+---@field GetAutonomousProxyAvatarComponent:fun():UAvatarComponent
+---@field CheckShouldForceUseLobbyMesh:fun():bool
+---@field CheckCanDownloadAvatar:fun():bool
+---@field CheckDisplayAvatarDontHideParticle:fun():bool
+---@field CheckIsDisplayAvatarInteracting:fun():bool
+---@field CheckIsDisplayAvatar:fun():bool
+---@field CanReinitSkCompOrAnim:fun():bool
+---@field GetLobbyRole:fun():ESelectorConditionLobbyRole
+---@field GetLobbyLod00State:fun():bool
+---@field GetAdditionalDataBySlot:fun(InSlotID:int32):FSyncAdditionDataArray
+---@field SetFlowLightIndex:fun(InFlowLightIndex:int32)
+---@field GetEntityBP:fun():ULuaMapHelper
+---@field GetEntityBP_Internal:fun(SubSlotIDList:ULuaArrayHelper):ULuaMapHelper,ULuaArrayHelper
+---@field GetEnableEntityBP:fun():bool
+---@field SetAvatarVisibility:fun(slotType:EAvatarSlotType,visible:bool,isForce:bool,MaskValue:uint8)
+---@field SetAvatarOuterVisiblity:fun(SlotID:int32,IsVisible:bool,MaskValue:uint8)
+---@field GetAvatarOuterVisiblity:fun(SlotID:int32):bool
+---@field GetAvatarModule:fun(ModuleType:EAvatarModule):UAvatarModule
+---@field RefreshForAvatarVisibilityFreature:fun(InTargetVisibility:bool)
+---@field CheckIfAvatarPakDownloaded:fun(itemHandle:UBattleItemHandleBase):bool
+---@field OnSinglePakAsyncCheckCompleted:fun(bSucess:bool,AsyncProcessID:int32,ResId:int32)
+---@field SetupOnReadyPakAsync:fun(ResIdList:ULuaArrayHelper)
+---@field SetupOnReadyPak:fun(resId:int32):bool
+---@field IsDebugSyncLoadFlush:fun():bool
+---@field GetSoftRefLatestAsyncLoadType:fun(AssetRef:FSoftObjectPath):int32,FSoftObjectPath
+---@field GetAvatarStrategyProxy:fun(InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field GetAvatarStrategyProxyByHandleBase:fun(InHandleBase:UBattleItemHandleBase,InCustomTag:FName):UAvatarStrategyProxy
+---@field ModifyAvatarAppearanceGender:fun(InTargetAppearanceGender:int32)
+---@field AvatarAppearanceGenderDirty:fun(InOldAppearanceGender:int32)
+---@field RefreshAvatarAppearanceGender:fun()
+---@field ExtractAvatarAppearanceGenderByHandleBaseList:fun(InHandleBaseList:ULuaArrayHelper)
+---@field ExtractAvatarAppearanceGenderByIDList:fun(InHandleIDList:ULuaArrayHelper)
+---@field IsAppearanceGenderMale:fun():bool
+---@field BP_GetAvatarAppearanceGender:fun():int32
+---@field GetAvatarAppearanceGender:fun():int32
+---@field ClearDelayReleaseAvatarBehavior:fun()
+---@field DelayReleaseAvatarBehavior:fun(InDelayReleaseBehavior:UAvatarBehaviorFeature)
+---@field ClearDelayReleaseBodyTypeVariant:fun()
+---@field DelayReleaseBodyTypeVariant:fun(InDelayReleaseVariant:UAvatarBodyTypeVariant)
+---@field FetchAvatarBodyTypeVariantClassByEntity:fun(InTargetEntity:UAvatarEntity):UClass
+---@field FetchAvatarBodyTypeVariantClassByHandle:fun(InTargetHandle:UBattleItemHandleBase):UClass
+---@field ModifyAvatarBodyType:fun(InTargetBodyType:int32)
+---@field AvatarBodyTypeDirty:fun(InOldBodyType:int32)
+---@field RefreshAvatarBodyType:fun()
+---@field ExtractAvatarBodyTypeByHandleBaseList:fun(InHandleBaseList:ULuaArrayHelper)
+---@field ExtractAvatarBodyTypeByIDList:fun(InHandleIDList:ULuaArrayHelper)
+---@field AutoPutOnEquipmentByResID:fun(ResID:int32)
+---@field GetBaseMatMapping:fun():ULuaMapHelper
+---@field GetDisplayQuality:fun():EDisplayQuality
+---@field SetDisplayQuality:fun(Quality:EDisplayQuality)
+---@field OnTriggerOutline:fun()
+---@field GetAvatarSlotTypeFromInt fun(SlotTypeValue:int32):EAvatarSlotType
+---@field GetMeshResRef:fun(handle:UBattleItemHandleBase,AssetRef:FSoftObjectPath,bUseLod00:bool,bExtraConfig:bool,InIsIgnoreBodyTypeVariant:bool):bool,FSoftObjectPath
+---@field IsDefaultChildItem:fun(InTargetItemID:int32):bool
+---@field IsDefaultChildEntity:fun(InTargetEntity:UAvatarEntity):bool
+---@field IsDefaultChildSlot:fun(InTargetSlot:int32):bool
+---@field GetAvatarEntityList:fun():ULuaMapHelper
+---@field DestroyMeshComponent:fun(SlotID:int32)
+---@field CreateAvatarEntity:fun(SlotID:int32,SubSlotID:int32,bSkipAddtoEntityList:bool):UAvatarEntity
+---@field GetAllLoadedHandleBase:fun():ULuaArrayHelper
+---@field GetLoadedHandleBase:fun(SlotID:int32):UBattleItemHandleBase
+---@field GetAvatarEntity:fun(SlotID:int32,Option:FName,SubSlotID:int32):UAvatarEntity
+---@field IsNeedReplaced:fun(DoReplaceHandle:UBackpackAvatarHandle):bool
+---@field ShowAttachmentByIndex:fun(Index:int32,bIsVisible:bool)
+---@field IsTeammate:fun():bool
+---@field IsAutonomousAvatar:fun():bool
+---@field IsForceUseHighQualityMat_ByMeshPack:fun(meshPack:FMeshPackage):bool
+---@field IsMatHighDeviceQuality:fun(meshPack:FMeshPackage):bool
+---@field SetByPassSystemQuality:fun(matBase:UMaterialInterface,matOrigion:UMaterialInstance,IsForceHighQuality:bool,IsIgnoreMatOrigionStaticSwitchParamCheck:bool):UMaterialInterface
+---@field SetStreamingLOD:fun(matInterface:UMaterialInterface,isOpen:bool):bool
+---@field DrawOutlineEffect:fun(Enable:bool,SlotID:int32)
+---@field MarkAvatarSyncDataDirty:fun()
+---@field NetSyncData:fun(slot:int32,type:ESyncOperation,handle:UBattleItemHandleBase)
+---@field ReleaseMeshResourceMaterial:fun(MeshComp:UMeshComponent,SkMesh:USkeletalMesh,StMesh:UStaticMesh):bool
+---@field LoadMeshListAsync:fun(handleList:ULuaArrayHelper,needDirectLoad:bool):bool,ULuaArrayHelper
+---@field LoadMeshsAsync:fun(handleList:UBattleItemHandleBase,needDirectLoad:bool):bool
+---@field GetMaterial_BP:fun(meshPack:FMeshPackage):UMaterialInstance
+---@field GetStaticMesh_BP:fun(meshPack:FMeshPackage):UStaticMesh
+---@field GetSkeletalMesh_BP:fun(meshPack:FMeshPackage):USkeletalMesh
+---@field GetMaterialAndSlotName:fun(meshPack:FWeaponMeshCfg,InRole:ESelectorConditionLobbyRole,ConfigArray:ULuaArrayHelper):FWeaponMeshCfg:ULuaArrayHelper
+---@field GetQualityLevel:fun():int32
+---@field ERenderQualityToQualityLevel fun(InQuality:ERenderQuality):int32
+---@field IsOptUpdateIBLCall:fun():bool
+---@field UpdateIBL:fun(renderlevel:int32)
+---@field UpdateRenderQualityApply:fun()
+---@field OnApplyingShadowChanged:fun(InIsApplyingShadow:bool)
+---@field OnUserQualitySettingChanged:fun(renderlevel:int32)
+---@field IsAvatarActionEffectsValid:fun(InHandle:UBattleItemHandleBase,InSlotID:int32):bool
+---@field GetAvatarActionEffectsManagerClass:fun(InHandle:UBattleItemHandleBase,InSlotID:int32):UClass
+---@field TryCreateAvatarActionEffectsManager:fun(SlotID:int32,IsEquipped:bool)
+---@field IsAvatarMaterialEffectValid:fun(InHandle:UBattleItemHandleBase,InSlotID:int32):bool
+---@field GetAvatarMaterialEffectManagerClass:fun(InHandle:UBattleItemHandleBase,InSlotID:int32):UClass
+---@field TryCreateAvatarMaterialEffectManager:fun(SlotID:int32,IsEquipped:bool)
+---@field UnBindDelegates:fun()
+---@field InitBindDelegates:fun()
+---@field IsAvatarDisabled:fun():bool
+---@field TickEntity:fun(DeltaTime:float)
+---@field IsRunOnServer:fun():bool
+---@field IsTeamAthleticsMode:fun():bool
+---@field IsStandAloneMode:fun():bool
+---@field IsClientMode:fun():bool
+---@field IsConsiderAnimHiddenByLOD:fun(InSlotID:int32):bool
+---@field IsGameGenderMale:fun():bool
+---@field GetAvatarGameGender:fun():int32
+---@field GetMeshComponentList:fun(MeshCompList:ULuaArrayHelper,IncludingMaster:bool):ULuaArrayHelper
+---@field GetEntityFactory:fun():UAvatarEntityFactory
+---@field ReloadAllEquippedAvatar:fun(ForceAutonoumous:bool)
+---@field ResetComponentMaster:fun()
+---@field OnAsyncLoadRes:fun(AssetRef:FSoftObjectPath,MeshComp:UMeshComponent,MatIdx:int32)
+---@field OnAsyncLoadMeshList:fun(AssetRef:ULuaArrayHelper,AsyncLoadID:int32)
+---@field OnAsyncLoadMesh:fun(AssetRef:FSoftObjectPath,isReplaced:bool)
+---@field GetMeshCompBySlotID:fun(SlotID:int32,IncludingMaster:bool):UMeshComponent
+---@field GetMeshCompBySlot:fun(SlotType:EAvatarSlotType,IncludingMaster:bool):UMeshComponent
+---@field PutOffEquimentByResID:fun(resID:int32):bool
+---@field PutOnEquipmentByResID:fun(resID:int32):bool
+---@field ApplyMaterial:fun(itemHandle:UBattleItemHandleBase,meshComp:UMeshComponent)
+---@field ReinitSkeletalCompAnim:fun(InTargetSkeletalMeshComp:USkeletalMeshComponent):bool
+---@field ReinitSkeletalComp:fun(InTargetSkeletalMeshComp:USkeletalMeshComponent):bool
+---@field ApplyMesh:fun(Component:UMeshComponent,SkeletalMesh:USkeletalMesh,StaticMesh:UStaticMesh,ReinitPose:bool)
+---@field PutOffEquiment:fun(Slot:int32,InTargetHandleBase:UBattleItemHandleBase):bool
+---@field PutOnEquipmentByItemHandle:fun(itemHandle:UBattleItemHandleBase,skMesh:USkeletalMesh,stMesh:UStaticMesh,InInstanceID:int32):bool
+---@field ClearMeshByItemHandle:fun(itemHandle:UBattleItemHandleBase)
+---@field ClearMeshBySlot:fun(slot:int32,putDefault:bool)
+---@field GetEquipmentMeshBySlot:fun(slot:int32,meshPack:FMeshData):bool,FMeshData
+---@field IsSlotHasEquipped:fun(slot:int32):bool
+---@field ResetSkinWeightProfileByHandle:fun(slot:int32,handle:UBattleItemHandleBase,TargetComp:USkeletalMeshComponent):bool
+---@field ResetSkinWeightProfile:fun(slot:int32,states:FSkinWeightProfileStates):bool,FSkinWeightProfileStates
+---@field GetApplyMeshType:fun(slot:int32,SelfMesh:USkeletalMesh):EMeshType
+---@field ApplyStaticMeshByID:fun(slot:int32,pSM:UStaticMesh,handle:UBattleItemHandleBase):bool
+---@field ApplySkeletalMeshByID:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field PreAvatarMeshCompDestroy:fun(InTargetSlot:int32)
+---@field HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field IsForceRecreateMeshBoneRetargetAdaptSlot:fun(InTestSlot:EAvatarSlotType):bool
+---@field RefreshEntityLogicDataForKeySlotDirty:fun(InDirtySlot:int32,InIsPuton:bool)
+---@field InitializeAvatarModules:fun()
+---@field InitDefaultAvatar:fun(handle:UBattleItemHandleBase)
+---@field InitDefaultMesh:fun(handle:UBattleItemHandleBase)
+---@field ResetAllAvataSlot:fun()
+---@field GetLuaModule:fun():FString
+---@field MasterBoneComponent UMeshComponent
+---@field MeshAttachTransform FTransform
+---@field bDisableAvatarComp bool
+---@field DefaultAvatarMaterialEffectManagerClass UClass
+---@field AvatarMaterialEffectManagerList ULuaArrayHelper
+---@field DefaultAvatarActionEffectsManagerClass UClass
+---@field AvatarActionEffectsManager UAvatarActionEffectsManager
+---@field bOptGetQualityLevel bool
+---@field OnAvatarBodyTypeDirtyDelegate ULuaMulticastDelegateOnAvatarBodyTypeDirtyDelegate
+---@field AvatarBodyType int32
+---@field DelayReleaseBodyTepeVariantList ULuaArrayHelper
+---@field DelayReleaseBehaviorFeatureList ULuaArrayHelper
+---@field AvatarAppearanceGender int32
+---@field OnAvatarAppearanceGenderDirtyDelegate ULuaMulticastDelegateOnAvatarAppearanceGenderDirtyDelegate
+---@field bHotUpdate_Func_GetAvatarAppearanceGender bool
+---@field SkinWeightProfileName FName
+---@field RegisteredUseSkinWeightProfileState ULuaSetHelper
+---@field RegisteredUseSkinWeightProfileState_IgnoreHandle ULuaSetHelper
+---@field RegisteredDisableSkinWeightProfileState_IgnoreHandle ULuaMapHelper
+---@field IgnoreHandleWaitingFinishEmoteID int32
+---@field Slot_UseSkinWeightProfileStatus_Map ULuaMapHelper
+---@field meshComponentList ULuaMapHelper
+---@field slotToSocket ULuaMapHelper
+---@field DefaultAvataConfig ULuaMapHelper
+---@field loadedItemList ULuaMapHelper
+---@field gender int32
+---@field IsNeedRefresh bool
+---@field forceClientMode bool
+---@field bFakeClientState bool
+---@field PendingLoadRes ULuaMapHelper
+---@field OnAvatarPreMeshCompDestroy ULuaMulticastDelegateOnAvatarPreMeshCompDestroy
+---@field OnAvatarEquipped ULuaMulticastDelegateOnAvatarEquipped
+---@field OnAvatarEquippedWithPath ULuaMulticastDelegateOnAvatarEquippedWithPath
+---@field OnAvatarMeshChangedEvent ULuaMulticastDelegateOnAvatarMeshChangedEvent
+---@field OnAvatarAsyncLoadingFinished ULuaMulticastDelegateOnAvatarAsyncLoadingFinished
+---@field OnAllAvatarRenderFinished ULuaMulticastDelegateOnAllAvatarRenderFinished
+---@field OnAvatarApplyAnimationFinished ULuaMulticastDelegateOnAvatarApplyAnimationFinished
+---@field OnAutonomousAvatarChange ULuaMulticastDelegateOnAutonomousAvatarChange
+---@field ForceEntityVisible bool
+---@field EntityTickList ULuaArrayHelper
+---@field EnableMaterialOptimize bool
+---@field OnItemLoaded ULuaDelegateOnItemLoaded
+---@field OnItemListLoaded ULuaDelegateOnItemListLoaded
+---@field StreamableHandles ULuaArrayHelper
+---@field bCheckAutonomousAvatarWhenStandAlone bool
+---@field AvatarCacheResFilterRuleByAssetRefStrategicManager FAvatarCacheResFilterRule
+---@field AvatarEntityList ULuaMapHelper
+---@field EntityFactory UAvatarEntityFactory
+---@field PendingLoadMeshRequestList ULuaMapHelper
+---@field BaseMatMapping ULuaMapHelper
+---@field MatInstanceMapping ULuaMapHelper
+---@field DisplayQuality EDisplayQuality
+---@field DynamicCacheStrategy UAvatarDynamicCacheStrategy
+---@field LoadedPath ULuaArrayHelper
+---@field AvatarModuleTemplates ULuaArrayHelper
+---@field AvatarModules ULuaMapHelper
+---@field AvatarOuterVisibilities ULuaMapHelper
+---@field AvatarVisibilityOpStack ULuaMapHelper
+---@field bEnableAvatarVisibilityTrack bool
+---@field CachedEntityBP ULuaMapHelper
+---@field CachedSubSlotIDList ULuaArrayHelper
+---@field FlowLightIndex int32
+---@field bIsBigWorldMarket bool
+---@field Lod00MatEndWith FString
+---@field bAvatarDownloading bool
+---@field TickAvatarDownloadInterval float
+---@field ClientModeIDWhiteListForAvatarDownload ULuaArrayHelper
+---@field GameModeIDWhiteListForAvatarDownload ULuaArrayHelper
+---@field bConsiderDownloadNumber bool
+---@field bEnterSolidfication bool
+---@field CustomAbilityIDs ULuaArrayHelper
+---@field SkeletalMeshNegativeDelayTime float
+---@field IgnoreItemIDList ULuaArrayHelper
+---@field bNeedNegativeTick bool
+---@field TwinsMap ULuaMapHelper
+---@field DefaultAvatarSubSystemList ULuaArrayHelper
+---@field AvatarSubSystemToBPAvatarSubSystem ULuaMapHelper
+---@field LocalSubSystemList ULuaArrayHelper
+---@field LocalActiveSubSystemList ULuaArrayHelper
+---@field ClientCharacterAvatarItemIDList ULuaArrayHelper
+---@field OnClientItemListLoaded ULuaDelegateOnClientItemListLoaded
+---@field ClientLoadedItemHandleList ULuaArrayHelper
+---@field bIsClientBeginLoad bool

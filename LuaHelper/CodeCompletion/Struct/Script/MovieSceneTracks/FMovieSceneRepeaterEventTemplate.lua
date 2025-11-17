@@ -1,0 +1,4 @@
+---@class FMovieSceneRepeaterEventTemplate
+---@field Event FMovieSceneEvent
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8

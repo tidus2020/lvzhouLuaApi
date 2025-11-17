@@ -1,0 +1,2 @@
+---@class UBlackboardKeyType_Class:UBlackboardKeyType
+---@field BaseClass UClass

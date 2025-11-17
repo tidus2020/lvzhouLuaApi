@@ -1,0 +1,11 @@
+---@class ASTExtraPlayerStart:APlayerStart
+---@field SetMarkNotOccupied:fun()
+---@field SetMarkOccupied:fun()
+---@field IsMarkOccupied:fun():bool
+---@field bAutoResetOccupiedMark bool
+---@field ResetOccupiedMarkTime float
+---@field UseForActivity bool
+---@field PlayerBornPointID int32
+---@field PlayerBornRegionID int32
+---@field bMarkOccupied bool
+---@field PlayerStartSerialNum int32

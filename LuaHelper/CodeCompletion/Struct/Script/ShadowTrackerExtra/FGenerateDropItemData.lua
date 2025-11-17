@@ -1,0 +1,3 @@
+---@class FGenerateDropItemData
+---@field ItemDataMap ULuaMapHelper
+---@field BoxName FString

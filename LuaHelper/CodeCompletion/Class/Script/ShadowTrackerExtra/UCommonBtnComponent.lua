@@ -1,0 +1,70 @@
+---@class UCommonBtnComponent:UActorComponent
+---@field GetPlayerName:fun():FString
+---@field GetDoorActorList:fun(InPos:FVector,OutDoorList:ULuaArrayHelper,NotCheckRange:int32,CheckDoorDis:float):ULuaArrayHelper
+---@field GetRepDoorList:fun(InUseControllerList:bool):ULuaArrayHelper
+---@field ClientReportErrorMsg:fun(ErrorMsg:FString)
+---@field RepDoorListToClient:fun()
+---@field FindDoorGUIDWithPath:fun(DoorPathName:FName):uint32
+---@field GetCanUsePathNameMapping:fun():bool
+---@field DoRepNotNetRelevantDoorList:fun(InUseControllerList:bool)
+---@field OnRep_NotNetRelevantDoorList:fun()
+---@field UpdateNotNetRelevantDoorList:fun(InDeltaTime:float)
+---@field UpdateDoorInfoState:fun(InDoorActor:APUBGDoor)
+---@field SetDoorState:fun(InDoorActor:APUBGDoor,InState:uint8)
+---@field GetDoorState:fun(InDoorActor:APUBGDoor):uint8
+---@field RemoveDoorFromMap:fun(InDoorActor:APUBGDoor)
+---@field AddDoorToMap:fun(InDoorActor:APUBGDoor)
+---@field PlayerIsInDoorAABB:fun(InPawn:APawn,InDoor:APUBGDoor):bool
+---@field ClearDoorCache:fun(NewPawn:APawn)
+---@field ControllerOnRepNewCharacter:fun(NewCharacter:ASTExtraBaseCharacter)
+---@field ControllerOnRepNewPawn:fun(NewPawn:APawn)
+---@field UpdateClientPlayerOurDoorRange:fun()
+---@field UpdateClientPlayerInDoorRange:fun()
+---@field GetPriorityDoor:fun():APUBGDoor
+---@field IsAimingExtraDoor:fun(actionDoor:APUBGDoor):bool
+---@field BP_SimulateUIClick:fun(bExtraDoor:bool,IsAutoOpen:bool)
+---@field UpdateDoorBtnShow:fun()
+---@field BP_ShowDoorBtn:fun(bShow:bool,bOpen:bool,doorOpenMode:int32)
+---@field SetAutoOpenDoorMode:fun(mode:int32)
+---@field SetAutoOpenDoorEnable:fun(bEnable:bool)
+---@field DoorRequireRPC:fun(actionDoor:APUBGDoor,bAimingExtraDoor:bool,IsSimulate:bool)
+---@field TriggeredDoor APUBGDoor
+---@field TriggeredDoorAux APUBGDoor
+---@field InRangeDoorList ULuaArrayHelper
+---@field bOutRangeTryEndOverride bool
+---@field bInRangeTryEndOverride bool
+---@field InRangeDoorListSize int32
+---@field CheckRangeSize int32
+---@field CheckRangeSizeOffset int32
+---@field CheckRangeInterval int32
+---@field CurrentCheckRangeFrames int32
+---@field HitInRangeFrameInterval int32
+---@field HitOutRangeFrameInterval int32
+---@field HitDoorUseSweep bool
+---@field DebugDrawShape bool
+---@field DebugDrawShapeTime float
+---@field OpenDoorDisSq float
+---@field IsUGCCacheDoorList bool
+---@field ChenkDistanceUseRange bool
+---@field CanUsePathNameMapping bool
+---@field bOnlyRepNotNetRelevantDoor bool
+---@field bForceRepNotNetRelevantDoorList bool
+---@field ForceRepNotNetRelevantDoorListTime float
+---@field CheckNotNetRelevantDoorTime float
+---@field CurNotNetRelevantDoorTime float
+---@field CheckDistanceCell float
+---@field CheckNotNetRelevantDoorDistanceSqr float
+---@field CheckNotNetRelevantDoorRange float
+---@field CheckNotNetRelevantDoorRangeOnVeryLowDevice float
+---@field NotCheckCellDoorSubValue int32
+---@field NotCheckCellDoorSubValueOnVeryLowDevice int32
+---@field LastCheckCellX int32
+---@field LastCheckCellY int32
+---@field WorldLeftBottom FVector
+---@field LastCheckLocation FVector
+---@field NotNetRelevantDoorList ULuaArrayHelper
+---@field NotNetRelevantDoorMap ULuaMapHelper
+---@field DoorIDActorMap ULuaMapHelper
+---@field DoorPathIDMap ULuaMapHelper
+---@field CachePlayerName FString
+---@field CacheDoorDoorList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHighlightGenerated
+---@field Add:fun(Callback:fun(Highlight:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Highlight:FString),DelegateWrapper:UObject)

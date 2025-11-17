@@ -1,0 +1,2 @@
+---@class FNewFPPPoseOffset
+---@field Map ULuaMapHelper

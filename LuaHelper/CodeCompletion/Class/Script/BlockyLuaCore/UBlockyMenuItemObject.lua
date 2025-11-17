@@ -1,0 +1,20 @@
+---@class UBlockyMenuItemObject:UObject
+---@field Name FText
+---@field Categories ULuaArrayHelper
+---@field CurrentCategoryIndex int32
+---@field DrawType FString
+---@field DrawTopDelta int32
+---@field DrawBottomDelta int32
+---@field IconType FString
+---@field Type FString
+---@field Visible bool
+---@field ItemInterval float
+---@field PaddingLeft float
+---@field CategoryStringColor FLinearColor
+---@field CategoryHeight float
+---@field ItemStringColor FLinearColor
+---@field GraphData UBlockyGraphData
+---@field DefaultRectBrush UBrushData
+---@field CurrentItemBrush UBrushData
+---@field CurrentIconBrush UBrushData
+---@field SelectedIconBrush UBrushData

@@ -1,0 +1,2 @@
+---@class UUAESkillAction_SetNeckRotation:UUAESkillAction
+---@field bForceDisableNeckRotation bool

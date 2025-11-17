@@ -1,0 +1,11 @@
+---@class FRTEViewTargetLocationInfo
+---@field bIsTransition bool
+---@field TargetMoveType ERTEMViewTargetMoveType
+---@field CurAlpha float
+---@field TotalTime float
+---@field CurTime float
+---@field DestinLocation FVector
+---@field SourceLocation FVector
+---@field TimeRange FVector2D
+---@field DistanceRange FVector2D
+---@field LerpCurve UCurveFloat

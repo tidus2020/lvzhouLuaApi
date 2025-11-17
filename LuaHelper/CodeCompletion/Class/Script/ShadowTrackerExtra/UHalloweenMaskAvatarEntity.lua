@@ -1,0 +1,2 @@
+---@class UHalloweenMaskAvatarEntity:UCharacterAvatarEntity
+---@field EquipedParticleRendered bool

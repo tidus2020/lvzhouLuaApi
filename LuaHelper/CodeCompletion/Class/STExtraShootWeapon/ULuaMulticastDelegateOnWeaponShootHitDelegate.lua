@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponShootHitDelegate
+---@field Add:fun(Callback:fun(DamageDetail:FShootWeaponDamageEvent,HitData:FBulletHitInfoUploadData,LocalHitData:FLocalShootHitData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageDetail:FShootWeaponDamageEvent,HitData:FBulletHitInfoUploadData,LocalHitData:FLocalShootHitData),DelegateWrapper:UObject)

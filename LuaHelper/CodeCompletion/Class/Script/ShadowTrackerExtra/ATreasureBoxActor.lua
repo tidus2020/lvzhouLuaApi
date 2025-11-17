@@ -1,0 +1,8 @@
+---@class ATreasureBoxActor:AActor
+---@field GenerateWrappersBox:fun(DataList:ULuaArrayHelper,BoxLoc:FVector):APlayerTombBox
+---@field DeadInventoryBoxTemplate UClass
+---@field WrapperBoxName FText
+---@field AirDropBoxId int32
+---@field PickupBoxType EPickUpBoxType
+---@field OBUIShowDistance float
+---@field DeadTombBox APlayerTombBox

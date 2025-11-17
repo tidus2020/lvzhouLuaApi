@@ -1,0 +1,1 @@
+---@class FPersistSkillEdGraphSchemaAction_FreshSkillData

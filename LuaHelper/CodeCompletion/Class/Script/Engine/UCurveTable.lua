@@ -1,0 +1,3 @@
+---@class UCurveTable:UObject
+---@field AssetImportData UAssetImportData
+---@field ImportPath_DEPRECATED FString

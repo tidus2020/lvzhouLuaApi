@@ -1,0 +1,3 @@
+---@class UGMDataManager:UObject
+---@field DataSources ULuaArrayHelper
+---@field GenericDataSources ULuaArrayHelper

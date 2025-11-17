@@ -1,0 +1,3 @@
+---@class FIDIPInfo
+---@field ActivityActorID int32
+---@field TimesForSort int32

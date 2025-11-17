@@ -1,0 +1,9 @@
+---@class ECustomDamageEventReactionType
+---@field SpawnActor int32
+---@field ActiveParticles int32
+---@field DetactiveParticles int32
+---@field HideMesh int32
+---@field HideMeshInstance int32
+---@field HideBone int32
+---@field ApplyPhysicalAnimationProfile int32
+---@field SetCollisionEnabled int32

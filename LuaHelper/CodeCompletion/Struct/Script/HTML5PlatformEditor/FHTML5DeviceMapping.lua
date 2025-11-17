@@ -1,0 +1,3 @@
+---@class FHTML5DeviceMapping
+---@field BrowserName FString
+---@field BrowserPath FFilePath

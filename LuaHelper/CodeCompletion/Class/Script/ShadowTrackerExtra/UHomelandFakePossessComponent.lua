@@ -1,0 +1,51 @@
+---@class UHomelandFakePossessComponent:UActorComponent
+---@field HandleRegisterEvent:fun(Character:ASTExtraBaseCharacter,IsRegister:bool)
+---@field UndoAction_DS:fun(ActionNames:ULuaArrayHelper,Character:ASTExtraBaseCharacter)
+---@field ExecuteAction_DS:fun(ActionNames:ULuaArrayHelper,Character:ASTExtraBaseCharacter)
+---@field HasAuthority:fun():bool
+---@field ExecuteCondition:fun(ConditionName:FName,Character:ASTExtraBaseCharacter):bool
+---@field UndoAction:fun(ActionName:FName,RPCToClient:bool,Character:ASTExtraBaseCharacter)
+---@field ExecuteAction:fun(ActionName:FName,RPCToClient:bool,Character:ASTExtraBaseCharacter):bool
+---@field GetPossessCharacters:fun():ULuaArrayHelper
+---@field GetPossessCharacterNum:fun():int32
+---@field GetPlayerPossessIndex:fun(Character:ASTExtraBaseCharacter):int32
+---@field IsPlayerInPossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field IsPossessFull:fun():bool
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field FakeUnPossessWithDetach:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason)
+---@field FakePossessWithAttach:fun(PC:ASTExtraPlayerController,AttachScene:USceneComponent,SocketName:FName,bMulticastToClient:bool):bool
+---@field FakeUnPossess:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason)
+---@field FakePossess:fun(PC:ASTExtraPlayerController):bool
+---@field SwitchPossess:fun(PC:ASTExtraPlayerController)
+---@field InitActionContainer:fun()
+---@field OnPossess ULuaMulticastDelegateOnPossess
+---@field OnUnPossess ULuaMulticastDelegateOnUnPossess
+---@field OnPossessPawnChange ULuaMulticastDelegateOnPossessPawnChange
+---@field OnUnPossessWithReason ULuaMulticastDelegateOnUnPossessWithReason
+---@field bSetLocationToDettachScene bool
+---@field DetachSceneName FString
+---@field bDetachDoTrace bool
+---@field DetachSweepHight float
+---@field DetachSpareOffsetZ float
+---@field bDetachSetMovementMode bool
+---@field bOnDetachedRecoverMovement bool
+---@field DetachSceneCache USceneComponent
+---@field IsAttachPossessMap ULuaMapHelper
+---@field PossessCharacters ULuaArrayHelper
+---@field ClientPossessCharactersCache ULuaArrayHelper
+---@field PossessMaxNum int32
+---@field IsReconnectReject bool
+---@field DisablePawnState ULuaArrayHelper
+---@field DisableDynamicPawnState FGameplayTagContainer
+---@field RejectPawnState ULuaArrayHelper
+---@field RejectDynamicPawnState FGameplayTagContainer
+---@field CantPossessState ULuaArrayHelper
+---@field CantPossessDynamicState FGameplayTagContainer
+---@field ClearPawnState ULuaArrayHelper
+---@field RejectEvent ULuaArrayHelper
+---@field SubInstanceSlotName FName
+---@field SubInstanceClass UClass
+---@field ActionConditionContainer UActionConditionContainer
+---@field bIsInitActionContainer bool
+---@field bHandleFakeUnPossessPCList ULuaArrayHelper
+---@field UPCDelegateWrappers ULuaArrayHelper

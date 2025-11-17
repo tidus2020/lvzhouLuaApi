@@ -1,0 +1,2 @@
+---@class UPEBuffLua:UPEBuffEffectBase
+---@field LuaFunction FBindFunctionSelector

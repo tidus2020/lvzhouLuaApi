@@ -1,0 +1,11 @@
+---@class UVehicleSoundComponentBase:UActorComponent
+---@field OnMarkMap UAkAudioEvent
+---@field OnUserSkin UAkAudioEvent
+---@field OnDirverGetOn UAkAudioEvent
+---@field OnPassagerGetOn UAkAudioEvent
+---@field OnPassagerFull UAkAudioEvent
+---@field OnGassLow UAkAudioEvent
+---@field OnGassLowPrecent float
+---@field bIsHaveSendLowGassEvent bool
+---@field bIsHaveSendPassagerGetOn bool
+---@field bIsHaveSendDirverGetOn bool

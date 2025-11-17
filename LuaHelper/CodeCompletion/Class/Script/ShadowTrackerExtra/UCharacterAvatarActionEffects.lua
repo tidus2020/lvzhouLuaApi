@@ -1,0 +1,6 @@
+---@class UCharacterAvatarActionEffects:UAvatarActionEffectsBase
+---@field PlaySound:fun()
+---@field PlayEffect:fun(InSocket:FName)
+---@field CanDoAction:fun():bool
+---@field ReDoAction:fun(bSound:bool,bParticle:bool,bEffecting:bool)
+---@field DoAction:fun(bSound:bool,bParticle:bool,InSocket:FName)

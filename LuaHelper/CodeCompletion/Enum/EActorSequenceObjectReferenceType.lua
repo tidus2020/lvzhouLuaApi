@@ -1,0 +1,4 @@
+---@class EActorSequenceObjectReferenceType
+---@field ContextActor int32
+---@field ExternalActor int32
+---@field Component int32

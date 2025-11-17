@@ -1,0 +1,10 @@
+---@class EIdeaBakingLayout
+---@field Sun3Sky int32
+---@field Sun1SkyLocal1 int32
+---@field Sun3SkyLocal3 int32
+---@field Sun2SkyLocal1 int32
+---@field Local3Sky int32
+---@field Sun1PortalSkyLocal1 int32
+---@field Sun1OccLocal1 int32
+---@field Sun1SkyLocal1Occ int32
+---@field Sun3SkyLocal3Occ int32

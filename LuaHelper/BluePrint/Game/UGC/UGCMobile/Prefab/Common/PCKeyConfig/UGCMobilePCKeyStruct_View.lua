@@ -1,0 +1,9 @@
+---@class UGCMobilePCKeyStruct_View
+---@field PCKey_EditorMoveForward UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveBack UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveLeft UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveRight UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveUp UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveDown UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveRotation UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveReScale UGCMobilePCKeyInternalStruct

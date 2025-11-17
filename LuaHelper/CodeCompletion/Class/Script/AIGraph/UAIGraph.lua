@@ -1,0 +1,2 @@
+---@class UAIGraph:UEdGraph
+---@field GraphVersion int32

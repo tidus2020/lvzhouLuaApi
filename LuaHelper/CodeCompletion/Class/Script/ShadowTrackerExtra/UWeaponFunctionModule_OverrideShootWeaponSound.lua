@@ -1,0 +1,3 @@
+---@class UWeaponFunctionModule_OverrideShootWeaponSound:UWeaponFunctionModuleBase
+---@field OverrideShootWeaponSpecialSound:fun(SoundType:EWeaponSpecialSoundType):UAkAudioEvent
+---@field OverrideShootWeaponSound:fun(Action:EWeaponAction):UAkAudioEvent

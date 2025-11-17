@@ -1,0 +1,2 @@
+---@class ZD_NewResult_EventItem_UIBP_C:UUAEUserWidget
+---@field UTRichTextBlock_Text UUTRichTextBlock

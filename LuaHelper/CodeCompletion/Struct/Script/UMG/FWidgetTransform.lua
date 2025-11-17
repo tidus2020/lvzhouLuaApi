@@ -1,0 +1,5 @@
+---@class FWidgetTransform
+---@field Translation FVector2D
+---@field Scale FVector2D
+---@field Shear FVector2D
+---@field Angle float

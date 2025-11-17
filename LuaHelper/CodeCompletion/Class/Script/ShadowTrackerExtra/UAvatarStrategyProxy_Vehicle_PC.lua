@@ -1,0 +1,1 @@
+---@class UAvatarStrategyProxy_Vehicle_PC:UAvatarStrategyProxy_Vehicle

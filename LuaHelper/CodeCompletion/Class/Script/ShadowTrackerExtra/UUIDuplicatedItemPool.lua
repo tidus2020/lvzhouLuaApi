@@ -1,0 +1,24 @@
+---@class UUIDuplicatedItemPool:UObject
+---@field GetAllIdleItem:fun(ItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllUsedItem:fun(ItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field RecycleUnusedItem:fun()
+---@field GetAllTagFromItemPool:fun(TagList:ULuaArrayHelper):ULuaArrayHelper
+---@field ItemPoolHasAllTag:fun(TagNameList:ULuaArrayHelper):bool
+---@field ItemPoolHasOneTagAtLeast:fun(TagNameList:ULuaArrayHelper):bool
+---@field ItemPoolHasTag:fun(TagName:FString):bool
+---@field RemoveAllTagFromItemPool:fun()
+---@field RemoveTagFromItemPool:fun(TagName:FString)
+---@field AddMultiTagToItemPool:fun(TagNameList:ULuaArrayHelper)
+---@field AddTagToItemPool:fun(TagName:FString)
+---@field CreateDefaultItem:fun()
+---@field CreateDefaultAssignItem:fun(CurItemClass:UClass)
+---@field GetOneAssignItem:fun(ClassPath:FString):UUserWidget
+---@field GetOneItem:fun():UUserWidget
+---@field FreeOneItem:fun(IdleItem:UUserWidget)
+---@field InitItemsPool:fun(MultipleClassInitMaps:ULuaMapHelper)
+---@field InitItemPool:fun(ClassPath:FString,DefaultItemCounts:int32)
+---@field TagArray ULuaArrayHelper
+---@field ItemClass UClass
+---@field ItemClassMap ULuaMapHelper
+---@field UsedItemList ULuaArrayHelper
+---@field IdleItemList ULuaArrayHelper

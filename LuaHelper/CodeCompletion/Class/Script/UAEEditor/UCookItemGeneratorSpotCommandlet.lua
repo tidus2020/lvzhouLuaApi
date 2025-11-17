@@ -1,0 +1,3 @@
+---@class UCookItemGeneratorSpotCommandlet:UCommandlet
+---@field IntermiediateRelRoot FString
+---@field IntermiediateArgsExtension FString

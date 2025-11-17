@@ -1,0 +1,2 @@
+---@class USkillFlowGraph:UEdGraph
+---@field NodesMap ULuaMapHelper

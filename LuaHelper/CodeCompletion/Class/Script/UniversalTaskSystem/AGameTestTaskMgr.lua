@@ -1,0 +1,7 @@
+---@class AGameTestTaskMgr:AUniversalTaskMgr
+---@field OnReceiveAnyKey:fun(Key:FKey,bPress:bool)
+---@field StopTaskFlow:fun()
+---@field RunTaskFlow:fun(TaskAsset:UGameTestTask)
+---@field CurrentTask UGameTestTask
+---@field CurrentBigWorldTask UBigWorldTask
+---@field bPIETesting bool

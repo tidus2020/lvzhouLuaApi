@@ -1,0 +1,20 @@
+---@class ASeasonTaskMgr:ATaskPoolObjBase
+---@field IsRealTimeComputingTask:fun(TaskType:int32):bool
+---@field GetEscapeTaskNeedPickupTipsItems:fun(InTaskID:int32):ULuaArrayHelper
+---@field CheckEscapeTaskNeedPickupTips:fun(InTaskID:int32):bool
+---@field CheckEscapeTaskNeedFinishedTips:fun(InTaskID:int32):bool
+---@field CheckEscapeSeasonTaskByTaskID:fun(InTaskID:int32):bool
+---@field CheckEscapeTaskByTaskID:fun(InTaskID:int32):bool
+---@field CheckReelTaskByTaskID:fun(InTaskID:int32):bool
+---@field GetShowTaskTypeFormDataTable:fun(TaskType:int32):int32
+---@field GetTargetProgressFormDataTable:fun(TaskID:int32):int32
+---@field GetTaskTypeFormDataTable:fun(TaskID:int32):int32
+---@field GetTaskParamsFromDataTableBlueprint:fun(InTaskID:int32,StringParam:FString,StringParamSec:FString):bool,FString,FString
+---@field GetStrParamsFromCacheData:fun(InTaskID:int32,ParamsArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetIntParamsFromCacheData:fun(InTaskID:int32,ParamsArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field EditorTestData ULuaArrayHelper
+---@field FiltRealTimeTaskTypeList ULuaArrayHelper
+---@field CouncilReelTaskSet ULuaSetHelper
+---@field TaskTableInfoMap ULuaMapHelper
+---@field TableParamCache ULuaMapHelper
+---@field TaskShowTypeCache ULuaMapHelper

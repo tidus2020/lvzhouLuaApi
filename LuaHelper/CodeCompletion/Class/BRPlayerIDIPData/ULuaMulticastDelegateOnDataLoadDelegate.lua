@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDataLoadDelegate
+---@field Add:fun(Callback:fun(UID:FString,bIsPersist:bool,IDIPKey:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UID:FString,bIsPersist:bool,IDIPKey:int32),DelegateWrapper:UObject)

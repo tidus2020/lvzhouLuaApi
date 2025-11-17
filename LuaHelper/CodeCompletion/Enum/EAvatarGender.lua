@@ -1,0 +1,3 @@
+---@class EAvatarGender
+---@field Male int32
+---@field Female int32

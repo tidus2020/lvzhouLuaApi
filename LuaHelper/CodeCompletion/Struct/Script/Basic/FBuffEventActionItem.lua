@@ -1,0 +1,3 @@
+---@class FBuffEventActionItem
+---@field EventType USTBaseBuffEventType
+---@field BuffEventAction UUTSkillAction

@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_FirstCountTargets:UUTSkillPickerFilter
+---@field TargetsCount uint8

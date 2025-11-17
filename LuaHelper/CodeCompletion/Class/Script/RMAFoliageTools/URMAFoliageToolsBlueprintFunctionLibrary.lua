@@ -1,0 +1,9 @@
+---@class URMAFoliageToolsBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field StaticMeshActorToFoliageInstance_Fc fun(_RemoveReferences:bool):bool
+---@field FoliageInstanceToStaticMeshActor_Fc fun(_SelectionMode:ERMAFoliageToolsFoliageSelectionMode,_RemoveReferences:bool):bool
+---@field ApplyFoliageBuffer_Fc fun(_Buffer:FRMAFoliageToolsFoliageBuffer):bool
+---@field CreateFoliageBuffer_Fc fun(_Buffer:FRMAFoliageToolsFoliageBuffer,_SelectionMode:ERMAFoliageToolsFoliageSelectionMode,_RemoveReferences:bool):bool,FRMAFoliageToolsFoliageBuffer
+---@field FoliageBufferIsValid_Fc fun(_Buffer:FRMAFoliageToolsFoliageBuffer):bool
+---@field RemoveFoliageInstance_Fc fun(_InstancedFoliageActor:AInstancedFoliageActor,_SelectionMode:ERMAFoliageToolsFoliageSelectionMode):bool
+---@field AddFoliageInstance_Fc fun(_InstancedFoliageActor:AInstancedFoliageActor,_StaticMesh:UStaticMesh,_Transform:FTransform):bool
+---@field GetInstancedFoliageActor_Fc fun():AInstancedFoliageActor

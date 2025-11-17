@@ -1,0 +1,3 @@
+---@class FUGCPercentTaskAward
+---@field Percent int32
+---@field ItemList ULuaArrayHelper

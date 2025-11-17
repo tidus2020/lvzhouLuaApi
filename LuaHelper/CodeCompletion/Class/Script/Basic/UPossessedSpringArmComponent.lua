@@ -1,0 +1,4 @@
+---@class UPossessedSpringArmComponent:USpringArmComponent
+---@field bShouldTraceArmOrigin uint8
+---@field SpringArmRestoreInterpSpeed float
+---@field OwnerManager UCameraPossessManager

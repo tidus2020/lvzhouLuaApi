@@ -1,0 +1,6 @@
+---@class UGameplayTask_ReplaceSubAnim:UUAEGameplayTask
+---@field DoReplaceSubAnimClass fun(TaskOwner:UObject,InOwnerCharacter:ASTExtraCharacter,InSubAnimSlotName:FName,InSubAnimClass:UClass,InIsServer:bool,InSubAnimTypes:int32):UGameplayTask_ReplaceSubAnim
+---@field SubAnimSlotName FName
+---@field SubAnimClass UClass
+---@field OwnerCharacter ASTExtraCharacter
+---@field SubAnimTypes int32

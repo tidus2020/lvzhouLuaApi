@@ -1,0 +1,7 @@
+---@class AAIWayPointPathSelectorBase:AActor
+---@field GetAIWayPoints fun(WayPoints:ULuaArrayHelper):ULuaArrayHelper
+---@field GetBornLocation fun():FVector
+---@field GetBestWayPointBySelectorName fun(NameOFAIWayPointSelector:FName):AAIWayPointActor
+---@field GetAIWayPointSelectorByName fun(NameOfAIWayPointSelector:FName):AAIWayPointPathSelectorBase
+---@field GetBestWayPoint:fun():AAIWayPointActor
+---@field Name FName

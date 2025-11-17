@@ -1,0 +1,2 @@
+---@class UUTSkillAppearance_AnimHurtingState:UUAESkillAction
+---@field Target EAnimHurtingTarget

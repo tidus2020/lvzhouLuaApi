@@ -1,0 +1,2 @@
+---@class FUGCMobileObjectEvent
+---@field DisplayName FName

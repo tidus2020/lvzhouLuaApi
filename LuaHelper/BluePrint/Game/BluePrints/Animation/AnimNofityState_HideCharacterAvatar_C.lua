@@ -1,0 +1,5 @@
+---@class AnimNofityState_HideCharacterAvatar_C:UAnimNofityState_HideCharAvatar
+---@field Received_NotifyEnd:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,InvokeAnimInstance:UAnimInstance):bool
+---@field Received_NotifyBegin:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,TotalDuration:float,InvokeAnimInstance:UAnimInstance):bool
+---@field EntityVisiblity ULuaMapHelper
+---@field HideAll bool

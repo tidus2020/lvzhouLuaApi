@@ -1,0 +1,8 @@
+---@class UBlockyColorPickerWidget:UUserWidget
+---@field LoadColors:fun()
+---@field SetResult:fun(value:FLinearColor)
+---@field SetColor:fun(value:FLinearColor)
+---@field LinkedSlotHost UBlockBase
+---@field HostWidget UBlockyGraphData
+---@field RecommendedColors ULuaArrayHelper
+---@field StoredColors ULuaArrayHelper

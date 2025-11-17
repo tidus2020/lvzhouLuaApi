@@ -1,0 +1,11 @@
+---@class FCompressMarkSyncData
+---@field Status EMarkStatus
+---@field TypeID int16
+---@field WidgetClassPath FString
+---@field Location FVector_NetQuantize
+---@field View uint32
+---@field Roll uint8
+---@field InstanceID int16
+---@field CustomMarkEvent FCustomMarkEventData
+---@field MapAdded EAddMarkFlag
+---@field SyncDataType EMarkSyncDataType

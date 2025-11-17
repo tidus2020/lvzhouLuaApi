@@ -1,0 +1,4 @@
+---@class FJsonColor
+---@field B uint8
+---@field G uint8
+---@field R uint8

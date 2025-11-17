@@ -1,0 +1,4 @@
+---@class FTagListDescription
+---@field TagListId int32
+---@field TagListStr FString
+---@field TagListComment FString

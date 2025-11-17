@@ -1,0 +1,7 @@
+---@class UCharacterSubSystem:UWorldSubsystem
+---@field RemoveOcclusionHighlight:fun(Id:int32)
+---@field AddOcclusionHighlight:fun(Target:ACharacter,Causer:AActor,InType:EPEBuffOcclusionHighlightType,InColor:FLinearColor):int32
+---@field HoldGun FGameplayTag
+---@field Invincible FGameplayTag
+---@field OHInfosMap ULuaMapHelper
+---@field CharacterMap ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class FRBFEntry
+---@field Values ULuaArrayHelper

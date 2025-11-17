@@ -1,0 +1,2 @@
+---@class FEngineData
+---@field TorqueCurve ULuaArrayHelper

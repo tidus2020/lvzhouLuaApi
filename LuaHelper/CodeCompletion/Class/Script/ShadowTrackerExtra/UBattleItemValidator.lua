@@ -1,0 +1,9 @@
+---@class UBattleItemValidator:UBaseItemReporter
+---@field AddLegalValuableItem:fun(ItemID:int32)
+---@field IsIllegalValuableItem:fun(ItemID:int32):bool
+---@field IsIllegalModeSpecificItem:fun(ItemID:int32):bool
+---@field GetLuaModule:fun():FString
+---@field ReportTimes int32
+---@field ErrorType FString
+---@field IllegalModeSpecificItems ULuaSetHelper
+---@field IllegalValuableItems ULuaSetHelper

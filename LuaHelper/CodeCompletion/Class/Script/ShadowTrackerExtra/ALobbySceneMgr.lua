@@ -1,0 +1,26 @@
+---@class ALobbySceneMgr:AActor
+---@field GetAllLoadedLevel:fun():ULuaArrayHelper
+---@field IsLevelVisible:fun(levelId:int32):bool
+---@field IsLevelContainActor:fun(LevelName:FString,InActor:AActor):bool
+---@field LobbyUnLoadStreamLevelComplete:fun(linkage:int32)
+---@field LobbyLoadStreamLevelComplete:fun(linkage:int32)
+---@field IsSubLevelLoaded:fun(levelId:int32):bool
+---@field SetLevelNameById:fun(levelId:int32,newLevelName:FString):bool
+---@field GetLevelNameById:fun(levelId:int32):FString
+---@field GetLevelTransformById:fun(levelId:int32):FTransform
+---@field ResetTransform:fun(levelId:int32)
+---@field ApplyTransform:fun(levelId:int32,transform:FTransform)
+---@field EnableSubLevelBybShouldBeVisible:fun(levelId:int32,enable:bool)
+---@field EnableSubLevel:fun(levelId:int32,enable:bool)
+---@field UnLoadStreamLevelComplete:fun(linkage:int32)
+---@field LoadStreamLevelComplete:fun(linkage:int32)
+---@field FlushStreamLevel:fun()
+---@field UnloadStreamLevel:fun(LevelName:FString,levelId:int32,levelType:int32)
+---@field LoadStreamLevel:fun(LevelName:FString,levelId:int32,levelType:int32)
+---@field SetNeedSyncMultiCharacterAnim:fun(bNeedSync:bool)
+---@field MovetreamLevelInRuntime:fun(levelId:int32,InWorldOffset:FVector,bWorldShift:bool):bool
+---@field AddStreamLevelInRuntime:fun(LevelPath:FString,bShouldBeLoad:bool):bool
+---@field LobbyMagicEmoteEventDelagte ULuaMulticastDelegateLobbyMagicEmoteEventDelagte
+---@field MagicEmoteFinishEvent ULuaMulticastDelegateMagicEmoteFinishEvent
+---@field MagicEmoteStopEvent ULuaMulticastDelegateMagicEmoteStopEvent
+---@field LightParamCollection UMaterialParameterCollection

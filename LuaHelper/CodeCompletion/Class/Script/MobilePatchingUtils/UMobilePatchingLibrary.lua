@@ -1,0 +1,6 @@
+---@class UMobilePatchingLibrary:UBlueprintFunctionLibrary
+---@field GetSupportedPlatformNames fun():ULuaArrayHelper
+---@field GetActiveDeviceProfileName fun():FString
+---@field HasActiveWiFiConnection fun():bool
+---@field RequestContent fun(RemoteManifestURL:FString,CloudURL:FString,InstallDirectory:FString,OnSucceeded:ULuaDelegateOnSucceeded,OnFailed:ULuaDelegateOnFailed)
+---@field GetInstalledContent fun(InstallDirectory:FString):UMobileInstalledContent

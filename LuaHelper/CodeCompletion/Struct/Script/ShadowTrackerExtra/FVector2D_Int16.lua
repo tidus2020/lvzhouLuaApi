@@ -1,0 +1,3 @@
+---@class FVector2D_Int16
+---@field X int16
+---@field Y int16

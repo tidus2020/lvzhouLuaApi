@@ -1,0 +1,2 @@
+---@class UBrushBinding:UPropertyBinding
+---@field GetValue:fun():FSlateBrush

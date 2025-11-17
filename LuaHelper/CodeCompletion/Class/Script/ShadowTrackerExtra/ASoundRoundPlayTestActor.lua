@@ -1,0 +1,10 @@
+---@class ASoundRoundPlayTestActor:AActor
+---@field SetAudoToPlay:fun(path:FString)
+---@field StopRoundPlay:fun()
+---@field StartRoundPlay:fun(Radius:float,Interval:float,HorizontalNum:int32,VertialNum:int32)
+---@field Radius float
+---@field PlayInterval float
+---@field HorizontalNum int32
+---@field VertialNum int32
+---@field AkEventToPlay UAkAudioEvent
+---@field CaptureFileName FString

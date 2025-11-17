@@ -1,0 +1,4 @@
+---@class FTotalWeaponReport
+---@field BattleId FString
+---@field BattleMode int32
+---@field TotalWeaponRecord ULuaArrayHelper

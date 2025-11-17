@@ -1,0 +1,8 @@
+---@class FVehicleTeleportDesc
+---@field TeleportSkillState EVehicleTeleportSkillState
+---@field TeleportDestination FVector
+---@field OriginalLinearVelocity FVector
+---@field OriginalAngularVelocity FVector
+---@field TeleportDir FVector
+---@field TeleportDistance float
+---@field bBlocked bool

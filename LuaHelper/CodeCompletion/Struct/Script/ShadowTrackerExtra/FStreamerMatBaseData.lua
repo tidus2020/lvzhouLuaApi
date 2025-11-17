@@ -1,0 +1,4 @@
+---@class FStreamerMatBaseData
+---@field StreamerId int32
+---@field StreamerMat ULuaArrayHelper
+---@field StreamerParticle ULuaArrayHelper

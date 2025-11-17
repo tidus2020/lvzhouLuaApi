@@ -1,0 +1,10 @@
+---@class S_UGCMCameraShakeConfig
+---@field ShakeType EUGCMCameraShakeType
+---@field PosAmplitude FVector
+---@field PosFrequency FVector
+---@field RotAmplitude FVector
+---@field RotFrequency FVector
+---@field InitPos EUGCMCameraShakeInitPos
+---@field Duration float
+---@field BlendIn float
+---@field BlendOut float

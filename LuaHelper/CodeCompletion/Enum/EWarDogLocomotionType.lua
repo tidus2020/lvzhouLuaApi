@@ -1,0 +1,6 @@
+---@class EWarDogLocomotionType
+---@field Normal int32
+---@field Combat_Stand int32
+---@field Combat_Sit int32
+---@field Combat_Prone int32
+---@field Swim int32

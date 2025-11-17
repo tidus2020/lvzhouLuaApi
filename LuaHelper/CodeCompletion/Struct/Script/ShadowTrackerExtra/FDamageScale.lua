@@ -1,0 +1,3 @@
+---@class FDamageScale
+---@field TypeIDs ULuaArrayHelper
+---@field DamageScale float

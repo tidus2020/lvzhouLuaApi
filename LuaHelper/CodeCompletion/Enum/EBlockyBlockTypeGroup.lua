@@ -1,0 +1,8 @@
+---@class EBlockyBlockTypeGroup
+---@field BBTG_Event int32
+---@field BBTG_Action int32
+---@field BBTG_Logic int32
+---@field BBTG_Value int32
+---@field BBTG_Undefine int32
+---@field BBTG_Custom int32
+---@field BBTG_Max int32

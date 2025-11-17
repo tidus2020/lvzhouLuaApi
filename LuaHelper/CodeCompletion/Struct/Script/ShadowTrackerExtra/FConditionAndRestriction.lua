@@ -1,0 +1,4 @@
+---@class FConditionAndRestriction
+---@field bEnable uint8
+---@field bSatisfied uint8
+---@field bRestriction uint8

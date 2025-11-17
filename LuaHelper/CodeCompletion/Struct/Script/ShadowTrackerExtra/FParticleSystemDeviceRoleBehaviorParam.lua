@@ -1,0 +1,2 @@
+---@class FParticleSystemDeviceRoleBehaviorParam
+---@field ParticleSystemSelectorList ULuaArrayHelper

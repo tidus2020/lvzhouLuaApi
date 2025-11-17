@@ -1,0 +1,7 @@
+---@class FHLComponentSetup
+---@field Height float
+---@field Sockets ULuaArrayHelper
+---@field MirrorAxis int32
+---@field LinkConfigID int32
+---@field RotationValue int32
+---@field ReplaceType int32

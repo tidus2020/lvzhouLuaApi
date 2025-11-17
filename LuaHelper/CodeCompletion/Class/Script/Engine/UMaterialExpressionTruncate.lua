@@ -1,0 +1,2 @@
+---@class UMaterialExpressionTruncate:UMaterialExpression
+---@field Input FExpressionInput

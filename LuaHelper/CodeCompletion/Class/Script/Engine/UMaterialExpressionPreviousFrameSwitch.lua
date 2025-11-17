@@ -1,0 +1,3 @@
+---@class UMaterialExpressionPreviousFrameSwitch:UMaterialExpression
+---@field CurrentFrame FExpressionInput
+---@field PreviousFrame FExpressionInput

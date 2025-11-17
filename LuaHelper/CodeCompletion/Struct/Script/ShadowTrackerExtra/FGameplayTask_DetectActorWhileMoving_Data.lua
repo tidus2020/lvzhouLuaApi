@@ -1,0 +1,6 @@
+---@class FGameplayTask_DetectActorWhileMoving_Data
+---@field ValidActorClasses ULuaArrayHelper
+---@field bAutoDiscardDuplicatedActor bool
+---@field bShouldCheckActorCamp bool
+---@field ValidCampRelation ECampRelation
+---@field DetectedActors ULuaArrayHelper

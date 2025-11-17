@@ -1,0 +1,3 @@
+---@class ULuaDelegateInDelegate
+---@field Add:fun(Callback:fun(Successed:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Successed:bool),DelegateWrapper:UObject)

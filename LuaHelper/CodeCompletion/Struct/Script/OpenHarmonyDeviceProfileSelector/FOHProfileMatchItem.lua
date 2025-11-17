@@ -1,0 +1,4 @@
+---@class FOHProfileMatchItem
+---@field SourceType EOHSourceType
+---@field CompareType EOHCompareType
+---@field MatchString FString

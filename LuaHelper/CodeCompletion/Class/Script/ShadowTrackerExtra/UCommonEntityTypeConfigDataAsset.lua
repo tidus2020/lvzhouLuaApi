@@ -1,0 +1,2 @@
+---@class UCommonEntityTypeConfigDataAsset:UDataAsset
+---@field EntityTypeConfigs ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ETextureMipCount
+---@field TMC_ResidentMips int32
+---@field TMC_AllMips int32
+---@field TMC_AllMipsBiased int32
+---@field TMC_MAX int32

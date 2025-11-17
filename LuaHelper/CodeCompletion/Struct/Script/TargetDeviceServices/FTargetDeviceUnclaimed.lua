@@ -1,0 +1,4 @@
+---@class FTargetDeviceUnclaimed
+---@field DeviceName FString
+---@field HostName FString
+---@field HostUser FString

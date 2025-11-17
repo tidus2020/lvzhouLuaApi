@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEscapeUnderCoverExposeStatusChanged
+---@field Add:fun(Callback:fun(bExposed:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bExposed:bool),DelegateWrapper:UObject)

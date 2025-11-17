@@ -1,0 +1,2 @@
+---@class UMaterialFactoryNew:UFactory
+---@field InitialTexture UTexture

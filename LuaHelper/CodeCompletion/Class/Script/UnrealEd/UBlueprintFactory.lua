@@ -1,0 +1,2 @@
+---@class UBlueprintFactory:UFactory
+---@field ParentClass UClass

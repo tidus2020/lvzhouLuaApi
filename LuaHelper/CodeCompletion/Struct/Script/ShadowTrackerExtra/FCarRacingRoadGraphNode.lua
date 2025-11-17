@@ -1,0 +1,6 @@
+---@class FCarRacingRoadGraphNode
+---@field RoadActor ACarRacingRoadActor
+---@field RoadID int32
+---@field PrevNodes ULuaArrayHelper
+---@field NextNodes ULuaArrayHelper
+---@field AccumulatedDistance float

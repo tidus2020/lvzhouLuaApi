@@ -1,0 +1,5 @@
+---@class EUGCMobileEndPreviewReason
+---@field UserRequest int32
+---@field Win int32
+---@field Lose int32
+---@field Reconnect int32

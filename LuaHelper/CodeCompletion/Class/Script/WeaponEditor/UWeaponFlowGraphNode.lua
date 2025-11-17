@@ -1,0 +1,6 @@
+---@class UWeaponFlowGraphNode:UEdGraphNode
+---@field ClassData FWeaponFlowGraphNodeClassData
+---@field NodeInstance UObject
+---@field ParentNode UWeaponFlowGraphNode
+---@field CustomNodeTitle FString
+---@field CustomNodeColor FLinearColor

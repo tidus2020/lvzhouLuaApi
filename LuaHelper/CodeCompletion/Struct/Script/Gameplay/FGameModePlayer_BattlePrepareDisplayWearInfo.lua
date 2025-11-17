@@ -1,0 +1,6 @@
+---@class FGameModePlayer_BattlePrepareDisplayWearInfo
+---@field DisplayWearAvatarInfoList ULuaArrayHelper
+---@field DisplayWearWeaponInfoList ULuaArrayHelper
+---@field DisplayWearBackpackInfoList ULuaArrayHelper
+---@field DisplayWearHelmetInfoList ULuaArrayHelper
+---@field DisplayVehicleInfoList ULuaArrayHelper

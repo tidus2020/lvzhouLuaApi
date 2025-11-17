@@ -1,0 +1,2 @@
+---@class UPaperTileMapPromotionFactory:UFactory
+---@field AssetToRename UPaperTileMap

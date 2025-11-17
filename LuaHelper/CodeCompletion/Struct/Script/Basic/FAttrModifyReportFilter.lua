@@ -1,0 +1,3 @@
+---@class FAttrModifyReportFilter
+---@field bFilterClient bool
+---@field bFilterDS bool

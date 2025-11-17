@@ -1,0 +1,10 @@
+---@class UForeachLoopStatement:UStatementBase
+---@field SetLoopItemName fun(ptr:FBlockyLuaHandle,loopIndexName:FString)
+---@field SetLoopIndexName fun(ptr:FBlockyLuaHandle,loopIndexName:FString)
+---@field SetLoopBody fun(ptr:FBlockyLuaHandle,loopBody:FBlockyLuaHandle)
+---@field SetLoopItemExp fun(ptr:FBlockyLuaHandle,loopItemExp:FBlockyLuaHandle)
+---@field GetLoopItemName fun(ptr:FBlockyLuaHandle):FString
+---@field GetLoopIndexName fun(ptr:FBlockyLuaHandle):FString
+---@field GetLoopBody fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetLoopItemExp fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateForeachLoopStatement fun():FBlockyLuaHandle

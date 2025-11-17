@@ -1,0 +1,18 @@
+---@class UGameModeStateFighting_TeamMatch:UGameModeStateFightingTeam
+---@field GM_SetStageTime:fun(Stage:FString,Time:float)
+---@field GotoNextTeamMatchStage:fun()
+---@field CheckNextTeamMatchStage:fun(PresentStage:FTeamMatchStage,TestStage:FTeamMatchStage):bool
+---@field InitTeamMatchStage:fun()
+---@field ChangeGameModeStage:fun(TargetGameModeStage:FString)
+---@field GetTeamMatchStage:fun(Stage:FString):UGameModeStage
+---@field LuaExecute:fun()
+---@field LuaExit:fun()
+---@field LuaEnter:fun()
+---@field CurrentStage UGameModeStage
+---@field PreviousTeamMatchStage FTeamMatchStage
+---@field PresentTeamMatchStage FTeamMatchStage
+---@field StartMatchStage FString
+---@field TeamMatchStagesConfig ULuaArrayHelper
+---@field OnTeamMatchStageChangedDelegate ULuaMulticastDelegateOnTeamMatchStageChangedDelegate
+---@field TeamMatchStages ULuaMapHelper
+---@field TeamMatchStagesConfigCache ULuaArrayHelper

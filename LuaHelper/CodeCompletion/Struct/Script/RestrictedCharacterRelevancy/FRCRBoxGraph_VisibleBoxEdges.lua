@@ -1,0 +1,3 @@
+---@class FRCRBoxGraph_VisibleBoxEdges
+---@field EdgeA uint8
+---@field EdgeB uint8

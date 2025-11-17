@@ -1,0 +1,3 @@
+---@class FBigWorldTaskCustomMsg
+---@field CustomState int32
+---@field CustomParam int32

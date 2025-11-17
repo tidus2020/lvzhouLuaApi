@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerRespawnedDelegate
+---@field Add:fun(Callback:fun(PlayerKey:uint32,bIsAI:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:uint32,bIsAI:bool),DelegateWrapper:UObject)

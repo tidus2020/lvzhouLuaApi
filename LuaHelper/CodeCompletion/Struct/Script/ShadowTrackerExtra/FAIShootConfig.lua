@@ -1,0 +1,21 @@
+---@class FAIShootConfig
+---@field ID FString
+---@field DifficultyLevel uint8
+---@field WeaponType int32
+---@field ShootDistance FVector2D
+---@field WeaponShootType int32
+---@field DamageScale float
+---@field DeviationScale float
+---@field HitRate float
+---@field ShootLeftRightRange FVector2D
+---@field ShootUpDownRange FVector2D
+---@field ShootTargetSpeedRange FVector2D
+---@field ShootTargetDistanceRangeDueToSpeed FVector2D
+---@field ShootCount int32
+---@field SingleShootInterval FVector2D
+---@field MinSingleShootIntervalDeta float
+---@field StrafeBulletNumScale FVector2D
+---@field MinStrafeBulletNumScaleDeta float
+---@field ShootInterval FVector2D
+---@field MinShootIntervalDeta float
+---@field Weight int32

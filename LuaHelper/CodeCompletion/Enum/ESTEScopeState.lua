@@ -1,0 +1,3 @@
+---@class ESTEScopeState
+---@field ScopeOut int32
+---@field ScopeIn int32

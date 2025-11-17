@@ -1,0 +1,25 @@
+---@class UReplayProgressbarWidget:UUAEUserWidget
+---@field OnPressedEnterButtonEvent:fun()
+---@field OnReleasedReplayPauseButton:fun()
+---@field OnPressedReplayRewindButton:fun()
+---@field OnPressedReplayFastForwardButton:fun()
+---@field OnReleasedReplayRewindButton:fun()
+---@field OnReleasedReplayFastForwardButton:fun()
+---@field HideReConnetionLoadingUI:fun()
+---@field ShowReConnetionLoadingUI:fun()
+---@field OnChangeInDilation:fun(InDilation:float)
+---@field OnLeaveFreeView:fun()
+---@field OnEnterFreeView:fun()
+---@field RefreshUIInfoOnAttachCameraViewFinished:fun()
+---@field OnResetViewTarget_BP:fun()
+---@field OnWidgetInitialize:fun()
+---@field UpdateKillorHitDownUIData:fun()
+---@field RefreshKillorHitDownUIData:fun(hasData:bool,IsHadData:bool)
+---@field OnReplayFinishPlay:fun()
+---@field ShowReplayProgressUI:fun()
+---@field ShowReplayEventListUI:fun()
+---@field bPressedReplayFastForwardButton bool
+---@field bPressedReplayRewindButton bool
+---@field MouseIsHoveredOnProgressEventItem bool
+---@field KillOrHitdownInfoUIModels ULuaArrayHelper
+---@field NextChunkKillOrHitdownInfoUIModels ULuaArrayHelper

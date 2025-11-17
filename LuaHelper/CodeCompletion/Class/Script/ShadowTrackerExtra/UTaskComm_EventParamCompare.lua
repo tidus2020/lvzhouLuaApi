@@ -1,0 +1,7 @@
+---@class UTaskComm_EventParamCompare:UTaskComm_ParamCompareBase
+---@field ParamKeySelector FTriggerEventParamKeySelector
+---@field ParamType EUniversalTaskEventParamType
+---@field CompareType EParamCompareType
+---@field CompareValue FString
+---@field TaskTableParamType EUniversalTaskTableParamType
+---@field StrValue FString

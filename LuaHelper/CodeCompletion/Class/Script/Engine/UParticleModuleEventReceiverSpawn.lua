@@ -1,0 +1,8 @@
+---@class UParticleModuleEventReceiverSpawn:UParticleModuleEventReceiverBase
+---@field SpawnCount FRawDistributionFloat
+---@field bUseParticleTime uint8
+---@field bUsePSysLocation uint8
+---@field bInheritVelocity uint8
+---@field InheritVelocityScale FRawDistributionVector
+---@field PhysicalMaterials ULuaArrayHelper
+---@field bBanPhysicalMaterials uint8

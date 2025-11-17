@@ -1,0 +1,8 @@
+---@class EContextTargetFlags
+---@field TARGET_Blueprint int32
+---@field TARGET_SubComponents int32
+---@field TARGET_NodeTarget int32
+---@field TARGET_PinObject int32
+---@field TARGET_SiblingPinObjects int32
+---@field TARGET_BlueprintLibraries int32
+---@field ContextTargetFlagsEnd int32

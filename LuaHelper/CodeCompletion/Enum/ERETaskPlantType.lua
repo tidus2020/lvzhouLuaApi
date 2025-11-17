@@ -1,0 +1,4 @@
+---@class ERETaskPlantType
+---@field Task_Type_1 int32
+---@field Task_Type_2 int32
+---@field Task_Type_3 int32

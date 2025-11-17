@@ -1,0 +1,3 @@
+---@class UColorBinding:UPropertyBinding
+---@field GetLinearValue:fun():FLinearColor
+---@field GetSlateValue:fun():FSlateColor

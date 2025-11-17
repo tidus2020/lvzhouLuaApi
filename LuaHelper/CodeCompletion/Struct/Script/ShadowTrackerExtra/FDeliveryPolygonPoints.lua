@@ -1,0 +1,2 @@
+---@class FDeliveryPolygonPoints
+---@field DeliveryPolygonPoint ULuaArrayHelper

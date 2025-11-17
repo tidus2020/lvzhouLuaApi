@@ -1,0 +1,10 @@
+---@class UUGCItemEquipTargetInterface:UInterface
+---@field GetExtraSlotEnable:fun(SlotName:FName):bool
+---@field GetAllowSlots:fun(ChildItemID:int32):ULuaArrayHelper
+---@field OnDetachBySlot:fun(SlotName:FName,ItemDefineID:FItemDefineID) @当物品从此槽位移除
+---@field OnAttachToSlot:fun(SlotName:FName,ItemDefineID:FItemDefineID) @当其它物品附加到此槽位
+---@field CanAttachToSlot:fun(SlotName:FName,ItemDefineID:FItemDefineID):bool @其它物品是否能附加到此槽位
+---@field GetSlotsConfig:fun():ULuaArrayHelper
+---@field GetEquippedItemBySlotName:fun(SlotName:FName):FItemDefineID
+---@field GetDisplayNameBySlotName:fun(QuerySlot:FName):FName
+---@field GetEquipSlots:fun():ULuaArrayHelper

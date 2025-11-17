@@ -1,0 +1,5 @@
+---@class FStrongholdWeaponBoxConfig
+---@field WeaponBoxType FString
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field bAttachToLifer bool

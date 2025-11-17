@@ -1,0 +1,2 @@
+---@class FTTVectorTrack
+---@field CurveVector UCurveVector

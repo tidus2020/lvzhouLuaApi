@@ -1,0 +1,2 @@
+---@class UUAESkillAction_PostEventAtLoc:USTExtraBuffAction
+---@field in_pAkEvent UAkAudioEvent

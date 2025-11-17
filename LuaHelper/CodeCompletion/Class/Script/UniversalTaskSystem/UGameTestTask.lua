@@ -1,0 +1,4 @@
+---@class UGameTestTask:UUniversalTask
+---@field Title FString
+---@field bCommTestTask bool
+---@field LevelFilterFilePath FString

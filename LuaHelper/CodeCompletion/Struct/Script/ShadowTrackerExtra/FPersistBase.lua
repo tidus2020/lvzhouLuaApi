@@ -1,0 +1,2 @@
+---@class FPersistBase
+---@field StructClass UScriptStruct

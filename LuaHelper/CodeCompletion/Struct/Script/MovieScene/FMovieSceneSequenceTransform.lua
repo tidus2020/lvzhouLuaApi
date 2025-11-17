@@ -1,0 +1,3 @@
+---@class FMovieSceneSequenceTransform
+---@field TimeScale float
+---@field Offset float

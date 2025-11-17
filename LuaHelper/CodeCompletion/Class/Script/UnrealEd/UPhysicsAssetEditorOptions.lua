@@ -1,0 +1,24 @@
+---@class UPhysicsAssetEditorOptions:UObject
+---@field PhysicsBlend float
+---@field bUpdateJointsFromAnimation bool
+---@field PhysicsUpdateMode EPhysicsTransformUpdateMode
+---@field PokePauseTime float
+---@field PokeBlendTime float
+---@field GravScale float
+---@field MaxFPS int32
+---@field HandleLinearDamping float
+---@field HandleLinearStiffness float
+---@field HandleAngularDamping float
+---@field HandleAngularStiffness float
+---@field InterpolationSpeed float
+---@field PokeStrength float
+---@field bShowConstraintsAsPoints uint8
+---@field ConstraintDrawSize float
+---@field MeshViewMode EPhysicsAssetEditorRenderMode
+---@field CollisionViewMode EPhysicsAssetEditorRenderMode
+---@field ConstraintViewMode EPhysicsAssetEditorConstraintViewMode
+---@field SimulationMeshViewMode EPhysicsAssetEditorRenderMode
+---@field SimulationCollisionViewMode EPhysicsAssetEditorRenderMode
+---@field SimulationConstraintViewMode EPhysicsAssetEditorConstraintViewMode
+---@field CollisionOpacity float
+---@field bSolidRenderingForSelectedOnly bool

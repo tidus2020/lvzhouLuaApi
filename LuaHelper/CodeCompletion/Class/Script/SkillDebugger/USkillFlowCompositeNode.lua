@@ -1,0 +1,2 @@
+---@class USkillFlowCompositeNode:USkillFlowActionNode
+---@field ConditionRoot USkillFlowConditionNode

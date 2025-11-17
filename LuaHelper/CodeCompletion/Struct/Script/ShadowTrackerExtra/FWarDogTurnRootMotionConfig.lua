@@ -1,0 +1,17 @@
+---@class FWarDogTurnRootMotionConfig
+---@field MoveTurnRMOppositeAngle_FollowLocation float
+---@field MoveTurnRMOppositeAngle_Follower float
+---@field bCanOnlyTurnWhileMove bool
+---@field FollowLocationBehindRange FVector2D
+---@field MoveTurnRootMotionWarpingDistance float
+---@field TurnTimeAfterMoveForward float
+---@field FollowerMoveInSameDirectionAngle float
+---@field FollowerMoveInSameDirectionTime float
+---@field OwnerMoveInSameDirectionAngle float
+---@field OwnerMoveInSameDirectionTime float
+---@field TurnRootMotionConfig ULuaMapHelper
+---@field TurnRootMotionConfig_Left ULuaMapHelper
+---@field TurnRootMotionConfig_Alert ULuaMapHelper
+---@field TurnRootMotionConfig_Alert_Left ULuaMapHelper
+---@field TurnRootMotionConfig_Alert_Prone FAICurveRotationConfig
+---@field TurnRootMotionConfig_Alert_Prone_Left FAICurveRotationConfig

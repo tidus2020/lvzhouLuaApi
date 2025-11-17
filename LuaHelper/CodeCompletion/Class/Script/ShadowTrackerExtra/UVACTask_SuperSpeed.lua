@@ -1,0 +1,2 @@
+---@class UVACTask_SuperSpeed:UVACTContinuous
+---@field MaxAllowedSyncSpeedDiff float

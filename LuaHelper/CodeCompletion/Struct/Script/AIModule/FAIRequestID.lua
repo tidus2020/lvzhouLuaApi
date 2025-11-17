@@ -1,0 +1,2 @@
+---@class FAIRequestID
+---@field RequestID uint32

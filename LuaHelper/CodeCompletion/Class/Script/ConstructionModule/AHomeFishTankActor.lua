@@ -1,0 +1,35 @@
+---@class AHomeFishTankActor:AActor
+---@field AddOneFish:fun(RandomFish:AHomeRandomFish,FishID:int32,FishTypeID:int32)
+---@field GetHomeFishCullingComponent:fun():UHomeFishCullingComponent
+---@field InitFishTankDataLua:fun()
+---@field NeedToHideTheFish:fun(FishID:int32):bool
+---@field ShowFishes:fun()
+---@field HideFishes:fun()
+---@field ClearAllFishes:fun()
+---@field UpdateFishes:fun(HomeOwner:int64,NewFishInfoArray:ULuaArrayHelper)
+---@field RemoveFishFromFishTank:fun(FishID:int32)
+---@field AddFishToFishTank:fun(HomeOwner:int64,FishID:int32)
+---@field GetSettingLayer:fun():EAquariumLayerCategory
+---@field GetWayPointByLayerType:fun(eType:EAquariumLayerType,outArray:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ProcessFishTick:fun(DeltaTime:float)
+---@field OnVisibleStateChange:fun(bVisible:bool)
+---@field InitFishParam:fun(pFish:AHomeRandomFish,FishID:int32,FishTypeID:int32)
+---@field InitFishBornLocation:fun(pFish:AHomeRandomFish)
+---@field RemoveFishFromLayers:fun(pFish:AHomeRandomFish)
+---@field AddFishToLayers:fun(pFish:AHomeRandomFish)
+---@field InitTankWaterLayer:fun()
+---@field InitStaticMeshComponents:fun()
+---@field RebuildTankParam:fun()
+---@field TopBornPointList ULuaArrayHelper
+---@field MidBornPointList ULuaArrayHelper
+---@field BottomBornPointList ULuaArrayHelper
+---@field m_nTankInited bool
+---@field TankStaticMeshComponent UStaticMeshComponent
+---@field WaterLayerArray ULuaArrayHelper
+---@field TankVisible bool
+---@field TankLayerCategory EAquariumLayerCategory
+---@field FishTankID int32
+---@field SphereRadius float
+---@field FishArray ULuaArrayHelper
+---@field FishInfoArray ULuaArrayHelper
+---@field FishCullingComponent UHomeFishCullingComponent

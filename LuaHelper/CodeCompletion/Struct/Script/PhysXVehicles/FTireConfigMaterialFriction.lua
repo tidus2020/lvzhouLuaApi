@@ -1,0 +1,3 @@
+---@class FTireConfigMaterialFriction
+---@field PhysicalMaterial UPhysicalMaterial
+---@field FrictionScale float

@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnAddBlockyLog
+---@field Add:fun(Callback:fun(Mode:FString,BlockSource:UBlockBase,Info:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Mode:FString,BlockSource:UBlockBase,Info:FString),DelegateWrapper:UObject)

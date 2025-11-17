@@ -1,0 +1,6 @@
+---@class FMeleeCombatHitInfo
+---@field ToPawn ULuaArrayHelper
+---@field FromPawn AActor
+---@field HitSurfaceType EPhysicalSurface
+---@field HitEnvLocation FVector
+---@field bFlag bool

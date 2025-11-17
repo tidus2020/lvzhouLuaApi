@@ -1,0 +1,35 @@
+---@class UComparePropertyCondition:UCompareBaseCondition
+---@field CompareValue:fun():ECompareConditionResult
+---@field SetPropertyValue:fun(InOrigin:bool)
+---@field SetDestinProperty:fun():bool
+---@field SetOriginProperty:fun():bool
+---@field SetCustomObjectData:fun(InValue:UObject,InOrigin:bool)
+---@field SetCustomBooleanData:fun(InValue:bool,InOrigin:bool)
+---@field SetCustomFloatData:fun(InValue:float,InOrigin:bool)
+---@field SetCustomInt64Data:fun(InValue:int64,InOrigin:bool)
+---@field SetCustomIntData:fun(InValue:int32,InOrigin:bool)
+---@field SetCustomObject:fun(InTarget:AActor)
+---@field IsConditionValid:fun():bool
+---@field InitPropertyOwner:fun()
+---@field DataType EPropertyDataType
+---@field PropertyOwner EPropertyOwner
+---@field PropertyTargetOwner EPropertyTargetOwner
+---@field CompareLogic ECompareLogicType
+---@field SourcePropertyName ULuaArrayHelper
+---@field DestinPropertyName FName
+---@field ComponentClass UClass
+---@field ComponentName FName
+---@field UseStaticValue bool
+---@field StaticBooleanValue bool
+---@field StaticFloatValue float
+---@field StaticInt32Value int32
+---@field StaticUInt32Value int32
+---@field StaticInt64Value int64
+---@field StaticUInt64Value int64
+---@field StaticEnumValue int64
+---@field StaticObjectValue UObject
+---@field ParamList ULuaArrayHelper
+---@field CacheController ASTExtraPlayerController
+---@field CacheCharacter ASTExtraBaseCharacter
+---@field CacheWeapon ASTExtraShootWeapon
+---@field CacheFrameCount int32

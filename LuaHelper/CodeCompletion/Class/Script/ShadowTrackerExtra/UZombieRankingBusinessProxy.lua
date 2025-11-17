@@ -1,0 +1,2 @@
+---@class UZombieRankingBusinessProxy:UObject
+---@field ExecuteProxyLogic:fun(PC:ASTExtraPlayerController)

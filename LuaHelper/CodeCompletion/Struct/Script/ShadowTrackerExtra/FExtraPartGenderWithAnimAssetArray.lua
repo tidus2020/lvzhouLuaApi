@@ -1,0 +1,2 @@
+---@class FExtraPartGenderWithAnimAssetArray
+---@field GenderWithAnimAssetArray ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EAutoEndTaskType
+---@field AutoEndTaskType_None int32
+---@field AutoEndTaskType_Deactivate int32
+---@field AutoEndTaskType_LeaveCurrentState int32

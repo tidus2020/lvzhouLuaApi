@@ -1,0 +1,7 @@
+---@class FCookItemGeneratorSpotInput
+---@field Value FString
+---@field SaveDirectory FString
+---@field bIncludeRotData bool
+---@field bIncludePercentData bool
+---@field bTraceGround bool
+---@field bCollectAll bool

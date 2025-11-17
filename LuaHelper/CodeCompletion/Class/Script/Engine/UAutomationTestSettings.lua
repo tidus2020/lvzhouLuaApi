@@ -1,0 +1,15 @@
+---@class UAutomationTestSettings:UObject
+---@field EngineTestModules ULuaArrayHelper
+---@field EditorTestModules ULuaArrayHelper
+---@field AutomationTestmap FSoftObjectPath
+---@field EditorPerformanceTestMaps ULuaArrayHelper
+---@field AssetsToOpen ULuaArrayHelper
+---@field BuildPromotionTest FBuildPromotionTestSettings
+---@field MaterialEditorPromotionTest FMaterialEditorPromotionSettings
+---@field ParticleEditorPromotionTest FParticleEditorPromotionSettings
+---@field BlueprintEditorPromotionTest FBlueprintEditorPromotionSettings
+---@field TestLevelFolders ULuaArrayHelper
+---@field ExternalTools ULuaArrayHelper
+---@field ImportExportTestDefinitions ULuaArrayHelper
+---@field LaunchOnSettings ULuaArrayHelper
+---@field DefaultScreenshotResolution FIntPoint

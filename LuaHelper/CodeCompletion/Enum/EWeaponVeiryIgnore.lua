@@ -1,0 +1,3 @@
+---@class EWeaponVeiryIgnore
+---@field None int32
+---@field WVI_HitCheck int32

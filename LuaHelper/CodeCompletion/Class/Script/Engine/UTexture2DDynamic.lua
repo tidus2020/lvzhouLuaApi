@@ -1,0 +1,2 @@
+---@class UTexture2DDynamic:UTexture
+---@field Format EPixelFormat

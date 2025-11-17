@@ -1,0 +1,7 @@
+---@class FParticleReplaceDeviceRoleSelector
+---@field FromParticleResRef UParticleSystem
+---@field ParticleSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field ToParticleResRef UParticleSystem
+---@field MatchCameraModeList ULuaMapHelper
+---@field MatchStateList ULuaMapHelper

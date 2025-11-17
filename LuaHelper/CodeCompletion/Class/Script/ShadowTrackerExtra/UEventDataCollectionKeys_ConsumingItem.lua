@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_ConsumingItem:UEventDataCollectionKeys
+---@field GetItemConsumedCount fun(ReturnValue:FString)
+---@field GetItemLeftCount fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)

@@ -1,0 +1,7 @@
+---@class UBTTask_TeleportToLocation:UBTTaskNode
+---@field TeleportTargetKey FBlackboardKeySelector
+---@field TeleportMinDistance float
+---@field bAdvancedCheck bool
+---@field AdvancedCheckDistance float
+---@field TeleportTargetVisibleKey FBlackboardKeySelector
+---@field TeleportTargetOnNavmeshKey FBlackboardKeySelector

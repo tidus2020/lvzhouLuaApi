@@ -1,0 +1,2 @@
+---@class FAICurveRotationConfigArray
+---@field RootMotionConfigArray ULuaArrayHelper

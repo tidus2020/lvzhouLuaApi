@@ -1,0 +1,6 @@
+---@class FAnimPhysSphericalLimit
+---@field DrivingBone FBoneReference
+---@field SphereLocalOffset FVector
+---@field LimitRadius float
+---@field LimitType ESphericalLimitType
+---@field IsEnabled bool

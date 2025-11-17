@@ -1,0 +1,9 @@
+---@class UWidgetCollapseManagerComp:UActorComponent
+---@field PrintWidgetCollapseInfo:fun()
+---@field InitCollapseHeap:fun()
+---@field HandleVisibilityChanged:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field RemoveWidgetCollapseInfo:fun(Info:FWidgetCollapseInfo)
+---@field AddWidgetCollapseInfo:fun(Info:FWidgetCollapseInfo)
+---@field CollapseAllWidgets:fun()
+---@field CollapseHighestPriorityWidget:fun():bool
+---@field HasWidgetToBeCollpased:fun():bool

@@ -1,0 +1,3 @@
+---@class FClientMoveInfo
+---@field CurMaxSpeed float
+---@field CurWorldTime float

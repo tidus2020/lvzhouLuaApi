@@ -1,0 +1,2 @@
+---@class UPostProcessor_SpawnActorAction:UInterface
+---@field PostProcessActorSpawn:fun(ActionTag:FString,ActionPosition:FVector)

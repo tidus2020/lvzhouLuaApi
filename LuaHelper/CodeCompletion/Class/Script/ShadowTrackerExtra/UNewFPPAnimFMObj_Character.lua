@@ -1,0 +1,14 @@
+---@class UNewFPPAnimFMObj_Character:USTExtraAnimFMObj_Character
+---@field HandlePlayerEnterBeRescueingStatus:fun(bIsBeingRescued:bool)
+---@field HandlePlayerEnterRescueState:fun(bIsRescuing:bool,bIsRescuingSelf:bool)
+---@field bIsInTPPMeshMode bool
+---@field bIsInOldFPPAnimMode bool
+---@field bIsSpineAttachHead bool
+---@field bIsPlayingTPPMontage bool
+---@field bIsOldFPPAnimAttachHead bool
+---@field bIsOldFPPAnimCover bool
+---@field bIsInTPPMeshRenderFlexMode bool
+---@field bIsInForceNewFPPMode bool
+---@field TPPMeshComponent USkeletalMeshComponent
+---@field MontageRescue UAnimMontage
+---@field NewFPPController UNewFPPControllerComponent

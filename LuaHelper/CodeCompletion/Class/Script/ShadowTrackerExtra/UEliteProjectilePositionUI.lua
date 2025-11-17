@@ -1,0 +1,7 @@
+---@class UEliteProjectilePositionUI:UUAEAttachActorUI
+---@field SetInstanceID:fun(InInstanceID:int32)
+---@field FormatSeconds:fun(Seconds:float,NumDecimalPlaces:int32):FText
+---@field UpdateUIByRemaingTime:fun(RemainingTime:float)
+---@field GetRemainingTime:fun(DeltaTime:float):float
+---@field MaxRemainingTime float
+---@field InstanceID int32

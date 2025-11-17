@@ -1,0 +1,5 @@
+---@class ECustomMovementMode
+---@field CMOVE_None int32
+---@field CMOVE_Climb int32
+---@field CMOVE_ClimbEnd int32
+---@field CMOVE_MAX int32

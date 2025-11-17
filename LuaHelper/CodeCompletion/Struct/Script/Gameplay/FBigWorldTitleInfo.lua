@@ -1,0 +1,2 @@
+---@class FBigWorldTitleInfo
+---@field CurTitle int32

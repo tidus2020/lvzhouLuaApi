@@ -1,0 +1,40 @@
+---@class UEditableText:UWidget
+---@field SetColorAndOpacity:fun(Color:FSlateColor)
+---@field SetFont:fun(Font:FSlateFontInfo)
+---@field SetIsReadOnly:fun(InbIsReadyOnly:bool)
+---@field SetHintText:fun(InHintText:FText)
+---@field SetIsPassword:fun(InbIsPassword:bool)
+---@field SetText:fun(InText:FText)
+---@field GetText:fun():FText
+---@field OnEditableTextFocusReceivedEvent__DelegateSignature:fun()
+---@field OnEditableTextEndEditTransactionEvent__DelegateSignature:fun(Text:FText)
+---@field OnEditableTextBeginEditTransationEvent__DelegateSignature:fun()
+---@field OnEditableTextCommittedEvent__DelegateSignature:fun(Text:FText,CommitMethod:ETextCommit)
+---@field OnEditableTextChangedEvent__DelegateSignature:fun(Text:FText)
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field HintText FText
+---@field HintTextDelegate ULuaDelegateHintTextDelegate
+---@field WidgetStyle FEditableTextStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field BackgroundImageSelected_DEPRECATED USlateBrushAsset
+---@field BackgroundImageComposing_DEPRECATED USlateBrushAsset
+---@field CaretImage_DEPRECATED USlateBrushAsset
+---@field Font_DEPRECATED FSlateFontInfo
+---@field ColorAndOpacity_DEPRECATED FSlateColor
+---@field IsReadOnly bool
+---@field IsPassword bool
+---@field MinimumDesiredWidth float
+---@field IsCaretMovedWhenGainFocus bool
+---@field SelectAllTextWhenFocused bool
+---@field RevertTextOnEscape bool
+---@field ClearKeyboardFocusOnCommit bool
+---@field SelectAllTextOnCommit bool
+---@field AllowContextMenu bool
+---@field KeyboardType EVirtualKeyboardType
+---@field ShapedTextOptions FShapedTextOptions
+---@field OnTextChanged ULuaMulticastDelegateOnTextChanged
+---@field OnTextCommitted ULuaMulticastDelegateOnTextCommitted
+---@field OnTextBeginEditTransation ULuaMulticastDelegateOnTextBeginEditTransation
+---@field OnTextEndEditTransaction ULuaMulticastDelegateOnTextEndEditTransaction
+---@field OnTextFocusReceived ULuaMulticastDelegateOnTextFocusReceived

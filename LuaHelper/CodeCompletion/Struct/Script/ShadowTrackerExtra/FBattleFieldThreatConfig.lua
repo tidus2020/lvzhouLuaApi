@@ -1,0 +1,10 @@
+---@class FBattleFieldThreatConfig
+---@field FindEnemyDistanceRange float
+---@field bSectorView bool
+---@field ViewDistanceRange float
+---@field InViewScore float
+---@field SoundScoreRange float
+---@field CloseDistanceRange FVector2D
+---@field AttackedByEnemy float
+---@field ViewAngleYaw float
+---@field BattleFieldThreatSoures ULuaMapHelper

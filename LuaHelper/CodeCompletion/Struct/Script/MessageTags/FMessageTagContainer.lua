@@ -1,0 +1,3 @@
+---@class FMessageTagContainer
+---@field MessageTags ULuaArrayHelper
+---@field ParentTags ULuaArrayHelper

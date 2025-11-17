@@ -1,0 +1,7 @@
+---@class FActivitySyncData
+---@field bIsDuringActivity bool
+---@field bIsAttachedToActor bool
+---@field bIsMovementDisabled bool
+---@field AttachedOffsetLocation FVector
+---@field AttachedOffsetRotation FRotator
+---@field bUseSkinWeightProfile bool

@@ -1,0 +1,2 @@
+---@class FPersistUIStyleInfo
+---@field UserWidgetStyle ULuaArrayHelper

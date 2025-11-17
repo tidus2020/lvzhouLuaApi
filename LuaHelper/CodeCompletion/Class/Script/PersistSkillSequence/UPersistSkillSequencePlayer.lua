@@ -1,0 +1,4 @@
+---@class UPersistSkillSequencePlayer:UMovieSceneSequencePlayer
+---@field GetEventReceivers:fun():ULuaArrayHelper
+---@field OnCameraCut ULuaMulticastDelegateOnCameraCut
+---@field AdditionalEventReceivers ULuaArrayHelper

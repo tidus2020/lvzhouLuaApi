@@ -1,0 +1,18 @@
+---@class UParticleModuleLocationSkelVertSurface:UParticleModuleLocationBase
+---@field SourceType ELocationSkelVertSurfaceSource
+---@field UniversalOffset FVector
+---@field bUpdatePositionEachFrame uint8
+---@field bOrientMeshEmitters uint8
+---@field bInheritBoneVelocity uint8
+---@field InheritVelocityScale float
+---@field SkelMeshActorParamName FName
+---@field EditorSkelMesh USkeletalMesh
+---@field ValidAssociatedBones ULuaArrayHelper
+---@field bEnforceNormalCheck uint8
+---@field NormalToCompare FVector
+---@field NormalCheckToleranceDegrees float
+---@field NormalCheckTolerance float
+---@field ValidMaterialIndices ULuaArrayHelper
+---@field bInheritVertexColor uint8
+---@field bInheritUV uint8
+---@field InheritUVChannel uint32

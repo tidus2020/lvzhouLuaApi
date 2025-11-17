@@ -1,0 +1,6 @@
+---@class FProfilerServiceFileChunk
+---@field InstanceId FGuid
+---@field Filename FString
+---@field HexData FString
+---@field Header ULuaArrayHelper
+---@field ChunkHash ULuaArrayHelper

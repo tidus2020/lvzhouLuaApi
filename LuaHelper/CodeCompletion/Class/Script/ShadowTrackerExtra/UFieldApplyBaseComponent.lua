@@ -1,0 +1,9 @@
+---@class UFieldApplyBaseComponent:UActorComponent
+---@field EvaluateVector:fun(Target:EFieldLogicApplyType,InContext:FFieldLogicOneContext,Result:FVector):FVector
+---@field HasFieldLogicNode:fun(Target:EFieldLogicApplyType):bool
+---@field RemoveActorFieldSystem:fun(ActorFieldSystem:UActorFieldSystemComponent)
+---@field AddActorFieldSystem:fun(ActorFieldSystem:UActorFieldSystemComponent)
+---@field GetToString:fun():FString
+---@field OnPreReconnectOnServer:fun()
+---@field OnClientLostOnServer:fun()
+---@field ActorFieldSystems ULuaArrayHelper

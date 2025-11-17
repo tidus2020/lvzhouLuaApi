@@ -1,0 +1,3 @@
+---@class FLobbyGenderAnimData
+---@field BoyAnim UAnimationAsset
+---@field GirlAnim UAnimationAsset

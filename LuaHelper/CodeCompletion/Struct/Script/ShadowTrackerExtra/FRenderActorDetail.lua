@@ -1,0 +1,2 @@
+---@class FRenderActorDetail
+---@field RenderPawnList ULuaArrayHelper

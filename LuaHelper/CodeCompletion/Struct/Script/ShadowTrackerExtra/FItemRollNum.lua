@@ -1,0 +1,4 @@
+---@class FItemRollNum
+---@field Player ASTExtraPlayerController
+---@field RollNumber int32
+---@field bGiveup bool

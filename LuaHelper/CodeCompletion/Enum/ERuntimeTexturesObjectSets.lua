@@ -1,0 +1,2 @@
+---@class ERuntimeTexturesObjectSets
+---@field ObjectSets_RuntimeClientLevel int32

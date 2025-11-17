@@ -1,0 +1,3 @@
+---@class FRotateCalculatorRuntimeInfo
+---@field RotateCalculatorInstance UVehicleShootWeaponRotateCalculator
+---@field bCalculatorActive bool

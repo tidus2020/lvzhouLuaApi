@@ -1,0 +1,6 @@
+---@class ESTExtraVehicleWindowState
+---@field VWS_Opening int32
+---@field VWS_Opened int32
+---@field VWS_Closing int32
+---@field VWS_Closed int32
+---@field VWS_Destroied int32

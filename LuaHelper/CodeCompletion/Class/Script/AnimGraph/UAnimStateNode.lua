@@ -1,0 +1,7 @@
+---@class UAnimStateNode:UAnimStateNodeBase
+---@field BoundGraph UEdGraph
+---@field StateType EAnimStateType
+---@field StateEntered FAnimNotifyEvent
+---@field StateLeft FAnimNotifyEvent
+---@field StateFullyBlended FAnimNotifyEvent
+---@field bAlwaysResetOnEntry bool

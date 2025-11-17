@@ -1,0 +1,3 @@
+---@class FPromotionProfileMatchItem
+---@field ProfileName FString
+---@field Match ULuaArrayHelper

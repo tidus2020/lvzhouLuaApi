@@ -1,0 +1,2 @@
+---@class UUNGCondition_SitOnSpecifiedSeat:USTNewbieGuideConditionBase
+---@field CheckSeatType ESTExtraVehicleUserState

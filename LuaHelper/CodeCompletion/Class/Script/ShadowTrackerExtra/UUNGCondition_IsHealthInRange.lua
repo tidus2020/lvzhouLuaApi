@@ -1,0 +1,4 @@
+---@class UUNGCondition_IsHealthInRange:USTNewbieGuideConditionBase
+---@field HealthUpperLimit float
+---@field HealthLowerLimit float
+---@field PlayerCharacter ASTExtraBaseCharacter

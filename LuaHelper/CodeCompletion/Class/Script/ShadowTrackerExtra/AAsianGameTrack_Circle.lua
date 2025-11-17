@@ -1,0 +1,1 @@
+---@class AAsianGameTrack_Circle:AAsianGameTrack

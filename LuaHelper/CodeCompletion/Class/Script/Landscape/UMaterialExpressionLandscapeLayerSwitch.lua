@@ -1,0 +1,6 @@
+---@class UMaterialExpressionLandscapeLayerSwitch:UMaterialExpression
+---@field LayerUsed FExpressionInput
+---@field LayerNotUsed FExpressionInput
+---@field ParameterName FName
+---@field PreviewUsed uint8
+---@field ExpressionGUID FGuid

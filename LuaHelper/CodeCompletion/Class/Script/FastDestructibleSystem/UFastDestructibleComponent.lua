@@ -1,0 +1,29 @@
+---@class UFastDestructibleComponent:UActorComponent
+---@field OnRep_HPChange:fun()
+---@field CanInstanceImpact:fun(InstanceID:int32):bool
+---@field IsInstanceDestroyed:fun(InstanceID:int32):bool
+---@field GetInstanceTransform:fun(InstanceID:int32):FTransform
+---@field GetInstanceCenter:fun(InstanceID:int32):FVector
+---@field OnRep_HItEvents:fun()
+---@field OnRep_DestroyedEvent:fun()
+---@field OnRep_DestroyedInstances:fun()
+---@field TargetComponent UStaticMeshComponent
+---@field DestructibleObjects ULuaArrayHelper
+---@field DestructParticleSys UParticleSystem
+---@field OnHitParticleSys UParticleSystem
+---@field DestroyAkEvent UAkAudioEvent
+---@field TriggerHitEventOnDestroyed bool
+---@field HP float
+---@field ShowFracturedTime float
+---@field FragmentsPoolSize int32
+---@field HiddenZ float
+---@field LimitHitEventFrame int32
+---@field FragmentsPool FFDFragmentsPool
+---@field OnInstanceDestroy ULuaMulticastDelegateOnInstanceDestroy
+---@field OnPreSwitchState ULuaMulticastDelegateOnPreSwitchState
+---@field OnPostSwitchState ULuaMulticastDelegateOnPostSwitchState
+---@field OnInstanceHit ULuaMulticastDelegateOnInstanceHit
+---@field DestroyedInstancesId ULuaArrayHelper
+---@field DestroyedEvents FImpactstateNet
+---@field HitEvents FHitEventsNet
+---@field InstancesHP ULuaArrayHelper

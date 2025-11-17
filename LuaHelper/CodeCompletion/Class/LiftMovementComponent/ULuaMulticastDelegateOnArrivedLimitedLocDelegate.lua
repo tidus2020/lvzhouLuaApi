@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnArrivedLimitedLocDelegate
+---@field Add:fun(Callback:fun(ArrivedLoc:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ArrivedLoc:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class FStarFallBallParameter
+---@field StarFallBall APVEProjectileBase
+---@field StartTime float
+---@field CurTime float
+---@field StageIndex int32
+---@field DirectionOffset float
+---@field DisOffset float
+---@field YawOffset float

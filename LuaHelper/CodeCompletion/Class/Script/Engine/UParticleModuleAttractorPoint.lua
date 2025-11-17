@@ -1,0 +1,14 @@
+---@class UParticleModuleAttractorPoint:UParticleModuleAttractorBase
+---@field Position FRawDistributionVector
+---@field Range FRawDistributionFloat
+---@field Strength FRawDistributionFloat
+---@field StrengthByDistance uint8
+---@field bAffectBaseVelocity uint8
+---@field bOverrideVelocity uint8
+---@field bUseWorldSpacePosition uint8
+---@field Positive_X uint8
+---@field Positive_Y uint8
+---@field Positive_Z uint8
+---@field Negative_X uint8
+---@field Negative_Y uint8
+---@field Negative_Z uint8

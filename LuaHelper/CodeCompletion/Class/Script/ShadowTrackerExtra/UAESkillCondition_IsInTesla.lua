@@ -1,0 +1,2 @@
+---@class UAESkillCondition_IsInTesla:UUAESkillCondition
+---@field TeslaSkinIDArr ULuaArrayHelper

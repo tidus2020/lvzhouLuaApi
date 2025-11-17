@@ -1,0 +1,2 @@
+---@class FMeshLODBiasCondition
+---@field MeshLODBiasConfig int32

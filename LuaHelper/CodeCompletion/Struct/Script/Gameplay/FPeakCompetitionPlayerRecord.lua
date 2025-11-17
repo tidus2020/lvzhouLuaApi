@@ -1,0 +1,2 @@
+---@class FPeakCompetitionPlayerRecord
+---@field StageKillRecordList ULuaArrayHelper

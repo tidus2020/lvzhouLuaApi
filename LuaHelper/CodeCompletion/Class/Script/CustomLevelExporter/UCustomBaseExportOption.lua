@@ -1,0 +1,23 @@
+---@class UCustomBaseExportOption:UObject
+---@field WhiteListActorCls ULuaArrayHelper
+---@field BlackListActorCls ULuaArrayHelper
+---@field BlackListMesh ULuaArrayHelper
+---@field ActorUsingCollisionCls ULuaArrayHelper
+---@field UsingCollisionMeshes ULuaArrayHelper
+---@field WhiteListLOD0 ULuaArrayHelper
+---@field WhiteListSkeletalMesh ULuaArrayHelper
+---@field bExportHiddenInGame bool
+---@field bExportEditorOnly bool
+---@field bExportPersistentLevel bool
+---@field bLoadLevels bool
+---@field bExportAllInOne bool
+---@field bExportLandscape bool
+---@field bExportObject bool
+---@field bExportGrass bool
+---@field bExportGlass bool
+---@field bExportRoad bool
+---@field LandscapeLOD int32
+---@field ObjectLOD int32
+---@field GrassLOD int32
+---@field BrushLOD int32
+---@field TreeLOD int32

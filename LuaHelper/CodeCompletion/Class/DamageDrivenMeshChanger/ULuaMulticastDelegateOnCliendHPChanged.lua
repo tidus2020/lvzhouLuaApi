@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCliendHPChanged
+---@field Add:fun(Callback:fun(HP:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HP:float),DelegateWrapper:UObject)

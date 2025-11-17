@@ -1,0 +1,4 @@
+---@class FBloodCoreData
+---@field SpawnTime float
+---@field Location FVector_NetQuantize
+---@field PickedTime float

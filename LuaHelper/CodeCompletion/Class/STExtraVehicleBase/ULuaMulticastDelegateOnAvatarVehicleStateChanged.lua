@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarVehicleStateChanged
+---@field Add:fun(Callback:fun(InState:EAvatarVehicleState,IsAdd:bool,Value:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InState:EAvatarVehicleState,IsAdd:bool,Value:float),DelegateWrapper:UObject)

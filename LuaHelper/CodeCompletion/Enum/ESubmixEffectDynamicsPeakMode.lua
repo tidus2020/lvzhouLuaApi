@@ -1,0 +1,5 @@
+---@class ESubmixEffectDynamicsPeakMode
+---@field MeanSquared int32
+---@field RootMeanSquared int32
+---@field Peak int32
+---@field Count int32

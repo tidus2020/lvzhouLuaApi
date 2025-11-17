@@ -1,0 +1,27 @@
+---@class UUIDataProcessingFunctionLibrary:UBlueprintFunctionLibrary
+---@field ApplySingleCustomizeChange fun(CustomizePanel:UUAECustomizePanel,pSaveGame:USaveGame,CrtUseIndex:int32)
+---@field ApplyAllCustomizeChange:fun(RootUI:UUAEUserWidget,SaveGame:USaveGame,CrtUseIndex:int32)
+---@field GetTargetSignalTime fun(PreSignal:float,CurrSignal:float,SingleChangeCostTime:float):float
+---@field GetTargetSignalRadio fun(PreSignal:float,CurrSignal:float,SignalMax:float,Radio:float):float
+---@field IsInCircle fun(widget:UUAEUserWidget):bool
+---@field GetCurrToTargetValue fun(CurrRadio:float,TargetRadio:float,deltaRadio:float,change:bool):float,bool
+---@field CalSignalCD fun(SimSignal:float,DeltaSec:float,DecreaseRate:float,SimulatingTime:float,SignalMax:float,CDRatio:float,CDText:FText):float,float,FText
+---@field IsHitPointValidInCircularHitTestPolicy:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent,HitAreaRadius:float):bool
+---@field GetServerWorldSecond fun(WorldContextObject:UObject):float
+---@field GetCurPlatformType:fun():int32
+---@field SortGrenadeItemArray:fun(GrenadeArray:ULuaArrayHelper,PlayerCharacter:ASTExtraBaseCharacter,CurListFirstID:FItemDefineID):ULuaArrayHelper
+---@field SetUnitLayoutCustomData fun(PanelWidget:UPanelWidget,Border:UBorder,Anchors:FAnchors,Scale:FVector2D,Opacity:float,Offset:FVector2D)
+---@field SetUnitPosAndOpacityAndSize fun(GPanel:UPanelWidget,BBorder:UBorder,Scale:FVector2D,Opacity:float,OffsetVector:FVector2D)
+---@field GetConsumableArrayByType:fun(type:int32,ConsumableArray:ULuaArrayHelper):ULuaArrayHelper
+---@field SortConsumableBatteryArray:fun(ConsumableArray:ULuaArrayHelper,IgnoreFirst:bool,FirstItemType:EConsumeItemType,widget:UUAEUserWidget,FirstItemID:int32):ULuaArrayHelper
+---@field SortConsumableItemArray:fun(ConsumableArray:ULuaArrayHelper,IgnoreFirst:bool,FirstItemType:EConsumeItemType,FirstItemID:int32):ULuaArrayHelper
+---@field BatteryRecommand_ByHpAndSignal:fun(widget:UUAEUserWidget):bool
+---@field UpdatePlayerBreathAmmount:fun(PC:ASTExtraPlayerController)
+---@field UpdatePlayerDyingHealth:fun(PC:ASTExtraPlayerController)
+---@field UpdatePlayerPredictHealthUI:fun(PC:ASTExtraPlayerController)
+---@field GetCharacterEnergyValue:fun(CharaterPawn:APawn):float
+---@field UpdatePlayerEnergyUI:fun(PC:ASTExtraPlayerController)
+---@field UpdatePlayerHealthUI:fun(PC:ASTExtraPlayerController)
+---@field HandleCharacterAttrChange:fun(AttrName:FString,Character:ASTExtraBaseCharacter)
+---@field IsPlayerCanDoSprintOperation fun(Player:ASTExtraPlayerCharacter):bool
+---@field UILibraryInstance fun():UUIDataProcessingFunctionLibrary

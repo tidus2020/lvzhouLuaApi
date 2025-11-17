@@ -1,0 +1,4 @@
+---@class FBoneRetargetBackWeaponAdaptInfo
+---@field bUseAdaptTrasnform bool
+---@field AdaptTransform_L FTransform
+---@field AdaptTransform_R FTransform

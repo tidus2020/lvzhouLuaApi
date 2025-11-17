@@ -1,0 +1,65 @@
+---@class ASTBuildingActorAIBase:ASTBuildingActorBase
+---@field TriggerAkEvent:fun(AkEvent:UAkAudioEvent):int32
+---@field OnCharacterDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field OnActorOverlapEnd:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnActorOverlapBegin:fun(OverlappedActor:AActor,Other:AActor)
+---@field RemoveCharacter:fun(InCharacter:ASTExtraCharacter)
+---@field AddCharacter:fun(InCharacter:ASTExtraCharacter)
+---@field CheckTargetCharacter:fun()
+---@field TurnToTarget:fun(YawOffset:float,PitchOffset:float)
+---@field IsTurnPitch:fun():bool
+---@field IsTurnYaw:fun():bool
+---@field TurnPitch:fun(InDestinPitch:float)
+---@field TurnYaw:fun(InDestinYaw:float)
+---@field ChangeState:fun(NewStateType:EBuildingStateType)
+---@field OnLeaveState:fun(StateType:EBuildingStateType)
+---@field OnEnterState:fun(LastState:EBuildingStateType,StateType:EBuildingStateType)
+---@field FireRPG:fun(Dir:FVector,Position:FVector,Rotation:FRotator)
+---@field IgnoreSelfCharacter bool
+---@field UpDownBoneName FString
+---@field TurnBoneName FString
+---@field BulletTemplate UClass
+---@field BulletReloadCount int32
+---@field LifeTime float
+---@field MaxShootDistance float
+---@field DamageValue int32
+---@field ButtleScale FVector
+---@field BulletSpeed float
+---@field InitStateType EBuildingStateType
+---@field UseTurnUpDown bool
+---@field AlertnessUseTurnUpDown bool
+---@field PitchTurnRange FVector2D
+---@field YawTurnRange FVector2D
+---@field ButtleMaxAngleSpeed FVector2D
+---@field MaxAngleSpeed FVector2D
+---@field FireInterval float
+---@field FireOffset float
+---@field LockDistance FVector2D
+---@field ReloadWaitTime float
+---@field IdleToAlertnessTime FVector2D
+---@field CheckTargetInterval float
+---@field ViewAngle float
+---@field IsFireNeedForwardTarget bool
+---@field TargetTagList ULuaArrayHelper
+---@field InfactableActors ULuaArrayHelper
+---@field ReloadAnimation UAnimSequence
+---@field FireAudio UAkAudioEvent
+---@field TurnAudio UAkAudioEvent
+---@field BattleTurnAudioInterval float
+---@field NormalTurnAudioInterval float
+---@field ReloadSkeletalMesh USkeletalMeshComponent
+---@field TargetCharacter ASTExtraCharacter
+---@field TurnMeshComponent UMeshComponent
+---@field TurnMeshOriginalWorldTran FTransform
+---@field SimpleCharacterList ULuaArrayHelper
+---@field StateMgr UActorStateMgr
+---@field ControllerPawn ASTExtraCharacter
+---@field BulletList ULuaArrayHelper
+---@field CurBulletCount int32
+---@field DestinLocalYaw float
+---@field DestinLocalPitch float
+---@field CurrentLocalRotator FRotator
+---@field CurrentCheckTime float
+---@field HalfViewCos float
+---@field CurrentMaxSpeed FVector2D
+---@field CurrentAudioInterval float

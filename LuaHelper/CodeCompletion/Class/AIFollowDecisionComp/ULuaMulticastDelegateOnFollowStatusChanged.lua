@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFollowStatusChanged
+---@field Add:fun(Callback:fun(bInFollowStatus:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bInFollowStatus:bool),DelegateWrapper:UObject)

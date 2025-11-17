@@ -1,0 +1,2 @@
+---@class FWeaponAttachmentConfigWrapper
+---@field WeaponAttachmentAttrList ULuaArrayHelper

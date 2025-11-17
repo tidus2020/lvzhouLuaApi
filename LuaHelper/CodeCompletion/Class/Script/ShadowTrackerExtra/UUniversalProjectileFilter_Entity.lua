@@ -1,0 +1,2 @@
+---@class UUniversalProjectileFilter_Entity:UUniversalProjectileFilter
+---@field IncludedEntityTypes FGameplayTagContainer

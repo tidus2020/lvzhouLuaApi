@@ -1,0 +1,3 @@
+---@class ESkillEventRecoverListenTimer
+---@field ESkillEventRecoverListenTimer_Before int32
+---@field ESkillEventRecoverListenTimer_After int32

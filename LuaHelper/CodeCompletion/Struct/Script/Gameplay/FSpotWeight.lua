@@ -1,0 +1,3 @@
+---@class FSpotWeight
+---@field Name FString
+---@field Weight int32

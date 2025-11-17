@@ -1,0 +1,5 @@
+---@class ETeamNumber
+---@field POLICE int32
+---@field TERRORIST int32
+---@field CIVILIAN int32
+---@field UNKNOWN int32

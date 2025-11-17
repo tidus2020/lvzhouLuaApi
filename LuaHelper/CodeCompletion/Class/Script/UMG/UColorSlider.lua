@@ -1,0 +1,18 @@
+---@class UColorSlider:UWidget
+---@field SetUseHandleColorOrCurrentColor:fun(bUse:bool)
+---@field SetColorSliderChannels:fun(InChannel:EColorSliderChannels)
+---@field GetColorSliderChannels:fun():EColorSliderChannels
+---@field SetSliderHandleColor:fun(InSliderHandleColor:FLinearColor)
+---@field SetColor:fun(InColorHSV:FLinearColor)
+---@field GetColor:fun():FLinearColor
+---@field OnInteractiveChangeBegin ULuaMulticastDelegateOnInteractiveChangeBegin
+---@field OnInteractiveChangeEnd ULuaMulticastDelegateOnInteractiveChangeEnd
+---@field OnValueChanged ULuaMulticastDelegateOnValueChanged
+---@field ColorHSVDelegate ULuaDelegateColorHSVDelegate
+---@field SliderHandleColorDelegate ULuaDelegateSliderHandleColorDelegate
+---@field bUseHandleColorOrCurrentColor bool
+---@field ColorHSV FLinearColor
+---@field SliderHandleColor FLinearColor
+---@field Channel EColorSliderChannels
+---@field SliderStyle FSliderStyle
+---@field SliderBarFrame FSlateBrush

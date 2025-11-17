@@ -1,0 +1,3 @@
+---@class PickUp_YXR_BP_Shoes_367_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field ST_ShortShoes_Pickup UStaticMeshComponent

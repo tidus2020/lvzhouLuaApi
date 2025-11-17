@@ -1,0 +1,25 @@
+---@class UHeadMountedDisplayFunctionLibrary:UBlueprintFunctionLibrary
+---@field SetSpectatorScreenModeTexturePlusEyeLayout fun(EyeRectMin:FVector2D,EyeRectMax:FVector2D,TextureRectMin:FVector2D,TextureRectMax:FVector2D,bDrawEyeFirst:bool,bClearBlack:bool)
+---@field SetSpectatorScreenTexture fun(InTexture:UTexture)
+---@field SetSpectatorScreenMode fun(Mode:ESpectatorScreenMode)
+---@field IsSpectatorScreenModeControllable fun():bool
+---@field GetVRFocusState fun(bUseFocus:bool,bHasFocus:bool):bool:bool
+---@field GetTrackingOrigin fun():EHMDTrackingOrigin
+---@field SetTrackingOrigin fun(Origin:EHMDTrackingOrigin)
+---@field GetWorldToMetersScale fun(WorldContext:UObject):float
+---@field SetWorldToMetersScale fun(WorldContext:UObject,NewScale:float)
+---@field GetScreenPercentage fun():float
+---@field SetClippingPlanes fun(Near:float,Far:float)
+---@field ResetOrientationAndPosition fun(Yaw:float,Options:EOrientPositionSelector)
+---@field EnableLowPersistenceMode fun(bEnable:bool)
+---@field IsInLowPersistenceMode fun():bool
+---@field GetPositionalTrackingCameraParameters fun(CameraOrigin:FVector,CameraRotation:FRotator,HFOV:float,VFOV:float,CameraDistance:float,NearPlane:float,FarPlane:float):FVector:FRotator:float:float:float:float:float
+---@field GetTrackingSensorParameters fun(Origin:FVector,Rotation:FRotator,LeftFOV:float,RightFOV:float,TopFOV:float,BottomFOV:float,Distance:float,NearPlane:float,FarPlane:float,IsActive:bool,Index:int32):FVector:FRotator:float:float:float:float:float:float:float:bool
+---@field GetNumOfTrackingSensors fun():int32
+---@field HasValidTrackingPosition fun():bool
+---@field GetOrientationAndPosition fun(DeviceRotation:FRotator,DevicePosition:FVector):FRotator:FVector
+---@field GetHMDWornState fun():EHMDWornState
+---@field GetHMDDeviceName fun():FName
+---@field EnableHMD fun(bEnable:bool):bool
+---@field IsHeadMountedDisplayConnected fun():bool
+---@field IsHeadMountedDisplayEnabled fun():bool

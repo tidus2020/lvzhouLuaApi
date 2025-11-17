@@ -1,0 +1,5 @@
+---@class DragonBoatPathNodeType
+---@field StandBy int32
+---@field PathNode int32
+---@field End int32
+---@field None int32

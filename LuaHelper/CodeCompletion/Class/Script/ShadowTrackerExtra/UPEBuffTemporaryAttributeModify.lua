@@ -1,0 +1,3 @@
+---@class UPEBuffTemporaryAttributeModify:UPEBuffEffectBase
+---@field CalculatorClass UClass
+---@field AttrItems ULuaArrayHelper

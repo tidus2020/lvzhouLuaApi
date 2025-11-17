@@ -1,0 +1,2 @@
+---@class FSTExtraAnimMontageData
+---@field Montage UAnimMontage

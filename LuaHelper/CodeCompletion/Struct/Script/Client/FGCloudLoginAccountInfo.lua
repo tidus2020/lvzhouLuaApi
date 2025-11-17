@@ -1,0 +1,7 @@
+---@class FGCloudLoginAccountInfo
+---@field LoginChannel int32
+---@field OpenID FString
+---@field OpenKey FString
+---@field PayToken FString
+---@field Pf FString
+---@field PfKey FString

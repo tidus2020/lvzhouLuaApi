@@ -1,0 +1,4 @@
+---@class UReferenceViewerSettings:UObject
+---@field bIsMarkAssetsInSpecifiedPath bool
+---@field MarkColors ULuaArrayHelper
+---@field SpecifiedPaths ULuaArrayHelper

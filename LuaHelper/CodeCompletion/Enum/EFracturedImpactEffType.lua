@@ -1,0 +1,3 @@
+---@class EFracturedImpactEffType
+---@field FracturedImpactEffType_Normal int32
+---@field FracturedImpactEffType_SpreadOut int32

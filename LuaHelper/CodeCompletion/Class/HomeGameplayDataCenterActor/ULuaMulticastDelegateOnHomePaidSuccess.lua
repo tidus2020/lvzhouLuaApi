@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomePaidSuccess
+---@field Add:fun(Callback:fun(ServiceType:int32,ServiceId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ServiceType:int32,ServiceId:int32),DelegateWrapper:UObject)

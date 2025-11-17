@@ -1,0 +1,11 @@
+---@class AFloatingBoardActor:APlatformBoardBaseActor
+---@field SceneRoot USceneComponent
+---@field MeshCom UStaticMeshComponent
+---@field DownSpeed int32
+---@field UpSpeed int32
+---@field DownHeight int32
+---@field DelayDownTime float
+---@field PlayerCharacterExistingAera FVector
+---@field ExistingPlayerCharacterArray ULuaArrayHelper
+---@field OverLappingCount int32
+---@field CurLocationZ float

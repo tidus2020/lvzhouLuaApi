@@ -1,0 +1,11 @@
+---@class UBountyHunterControllerComponent:UActorComponent
+---@field LuaOperateRadarMsg:fun(Actor:AActor,MsgID:int32,OperateType:int32)
+---@field OperateRadarMsg:fun(Actor:AActor,MsgID:int32,OperateType:int32)
+---@field LuaOperateRadar:fun(Actor:AActor,OperateType:int32)
+---@field ServerOperateRadar:fun(Actor:AActor,OperateType:int32)
+---@field ClientOperateRadar:fun(Actor:AActor,OperateType:int32)
+---@field LuaOperateProductMsg:fun(Actor:AActor,MsgID:int32,OperateType:int32,ProductId:int32)
+---@field LuaOperateProduct:fun(Actor:AActor,OperateType:int32,ProductId:int32)
+---@field OperateProductMsg:fun(Actor:AActor,MsgID:int32,OperateType:int32,ProductId:int32)
+---@field ServerOperateProduct:fun(Actor:AActor,OperateType:int32,ProductId:int32)
+---@field ClientOperateProduct:fun(Actor:AActor,OperateType:int32,ProductId:int32)

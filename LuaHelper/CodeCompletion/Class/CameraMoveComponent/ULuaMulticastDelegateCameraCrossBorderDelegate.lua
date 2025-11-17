@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCameraCrossBorderDelegate
+---@field Add:fun(Callback:fun(EnumBorderType:ECameraBorderType,EnumPosType:ECameraPosType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EnumBorderType:ECameraBorderType,EnumPosType:ECameraPosType),DelegateWrapper:UObject)

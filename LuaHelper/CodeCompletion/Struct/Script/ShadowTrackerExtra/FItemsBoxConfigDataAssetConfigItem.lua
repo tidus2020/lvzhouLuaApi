@@ -1,0 +1,3 @@
+---@class FItemsBoxConfigDataAssetConfigItem
+---@field ProbabilityPercent float
+---@field CategoryFilter FString

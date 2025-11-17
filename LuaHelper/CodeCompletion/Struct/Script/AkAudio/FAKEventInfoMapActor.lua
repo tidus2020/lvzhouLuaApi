@@ -1,0 +1,2 @@
+---@class FAKEventInfoMapActor
+---@field InfoListForActor ULuaMapHelper

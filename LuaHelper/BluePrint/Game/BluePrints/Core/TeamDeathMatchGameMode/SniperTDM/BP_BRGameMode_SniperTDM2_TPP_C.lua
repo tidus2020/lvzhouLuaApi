@@ -1,0 +1,1 @@
+---@class BP_BRGameMode_SniperTDM2_TPP_C:BP_BRGameMode_SniperTDM2_C

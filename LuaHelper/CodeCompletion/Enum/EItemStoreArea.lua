@@ -1,0 +1,4 @@
+---@class EItemStoreArea
+---@field InBag int32
+---@field InSafetyBox int32
+---@field InEquiping int32

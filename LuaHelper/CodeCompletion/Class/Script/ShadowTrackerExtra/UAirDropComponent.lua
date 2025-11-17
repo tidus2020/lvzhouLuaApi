@@ -1,0 +1,74 @@
+---@class UAirDropComponent:UTimerRegistComponent
+---@field StartNormalAirDropUGC:fun(StartPos:FVector2D,EndPos:FVector2D,DropDis:float,AirDropType:EAirDropType)
+---@field ExecuteAirDropUGC:fun(AirDropIndex:int32,AirDropType:EAirDropType)
+---@field IsGroupAirDropAndIDIPOFF:fun(index:int32):bool
+---@field SetAirdropCfgParam:fun(NewAirdropCfgParam:int32)
+---@field DoRoomCfgModifyAirDropConfigs:fun()
+---@field IDIPModifyAirDropConfigs:fun(Cmd:FString)
+---@field DoIDIPModifyAirDropConfigs:fun()
+---@field SyncAirDropBoxToObserver:fun()
+---@field OnAirDropBoxDestroy:fun(boxId:int32)
+---@field OnAirDropBoxEmpty:fun(boxId:int32)
+---@field OnAirDropBoxLanded:fun(boxId:int32,pos:FVector)
+---@field AddAirDropBox:fun(boxId:int32,pos:FVector)
+---@field CallFlareGunAirDrop_BP:fun(InDropLoc:FVector,DropType:EAirDropType,SummonerKey:int32,InIsFlareGun:bool)
+---@field CallFlareGunAirDrop:fun(InDropLoc:FVector,DropType:EAirDropType,SummonerKey:uint32,InIsFlareGun:bool)
+---@field CallFourTheionsAirDrop:fun(type:EInnerCircleType)
+---@field GetSpotTypeByAirDropType:fun(SpotTypes:ULuaArrayHelper,type:EAirDropType):ULuaArrayHelper
+---@field SetDoubleAssetsTrigger:fun(Triggered:bool)
+---@field CallWingmanAirDropByUseItem:fun(PlayerController:ASTExtraPlayerController,WingmanID:int32,EffectID:int32):ACallerWingPlane
+---@field CallWingmanAirDropByWingmanEffect:fun(InDropLoc:FVector,WingmanHandle:UBackpackWingPlaneHandle,WingmanEffect:FWingmanEffect):ACallerWingPlane,FWingmanEffect
+---@field CallWingmanAirDrop:fun(DropLoc:FVector,WingmanMeshClass:UStaticMesh,WingmanMaterialClass:UMaterialInterface,WingmanParticleClass:UParticleSystem,CallAirdropAkAudioEvent:UAkAudioEvent,WingmanEffect:FWingmanEffect,WingmanHandle:UBackpackWingPlaneHandle):ACallerWingPlane,FWingmanEffect
+---@field IDIPSwitchGroupAirDrop:fun(OnOff:bool)
+---@field CallSuperAirDrop:fun(DropLoc:FVector,SummonerKey:uint32)
+---@field ModifyAirDropLoc:fun(X:float,Y:float,InTargetDropIndex:int32,FlyHeight:float)
+---@field AirDropSpecifiedLocAndDropIndex:fun(X:float,Y:float,InTargetDropIndex:int32)
+---@field AirDropSpecified:fun(X:float,Y:float,Index:int32)
+---@field ExecuteAirDrop:fun(AirDropIndex:int32)
+---@field HandleLoadAirDropConfigPlaneFinished:fun()
+---@field HandleLoadPlaneFinished:fun()
+---@field HandleLoadGundamAirdropBoxFinished:fun()
+---@field HandleLoadGundamPlaneFinished:fun()
+---@field HandleLoadFourTheionsAirdropBoxFinished:fun()
+---@field HandleLoadFourTheionsPlaneFinished:fun()
+---@field HandleLoadSuperPlaneFinished:fun()
+---@field AirDropPlaneParams FAirDropPlaneParams
+---@field SuperAirDropPlaneParams FAirDropPlaneParams
+---@field FourTheionsAirDropPlaneParams FAirDropPlaneParams
+---@field GundamAirDropPlaneParams FAirDropPlaneParams
+---@field OnAirDropPosLocated ULuaMulticastDelegateOnAirDropPosLocated
+---@field OnAirDropStartDelegate ULuaMulticastDelegateOnAirDropStartDelegate
+---@field OnCustomAirdropLocationModify ULuaDelegateOnCustomAirdropLocationModify
+---@field SuperPlaneTemplateClass UClass
+---@field FourTheionsPlaneTemplateClass UClass
+---@field FourTheionsAirdropBoxTemplateClass UClass
+---@field GundamPlaneTemplateClass UClass
+---@field GundamAirdropBoxTemplateClass UClass
+---@field PlaneTemplateClass UClass
+---@field VehicleAirDropPlaneParams FAirDropPlaneParams
+---@field ZombieAirDropPlaneParams FAirDropPlaneParams
+---@field ZombieAirDropTargetSourceID int32
+---@field AirDropConfigs ULuaArrayHelper
+---@field bCanUseDelayDrop bool
+---@field SuperAirDropRandomParams FFlareGunAirDropRandomParams
+---@field VehicleAirDropRandomParams FFlareGunAirDropRandomParams
+---@field SpotType ULuaArrayHelper
+---@field TankSpotType ULuaArrayHelper
+---@field MaxDist float
+---@field MinDist float
+---@field RoomCfgTemplates ULuaArrayHelper
+---@field AirDropBoundOffset FVector2D
+---@field StuffBoxToWorldBoundaryMinDis float
+---@field OffsetForDoubleAirDrop FVector
+---@field AirDropOrder FAirDropOrder
+---@field SuperAirDropOrder FAirDropOrder
+---@field FourTheionsAirDropOrder FAirDropOrder
+---@field DelayOrder ULuaArrayHelper
+---@field WingmanAirDropOrder FAirDropOrder
+---@field TyrantZombieAirDropOrder FAirDropOrder
+---@field AirdropCfgParam int32
+---@field bDoubleAirdropTriggered bool
+---@field AirdropTypes ULuaArrayHelper
+---@field AirDropBoxInfoList ULuaArrayHelper
+---@field SpawnedAirplaneCount int32
+---@field DataSource UGMDataSource_AirDrop

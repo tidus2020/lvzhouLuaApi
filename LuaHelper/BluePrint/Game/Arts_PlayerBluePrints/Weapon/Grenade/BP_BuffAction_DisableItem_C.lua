@@ -1,0 +1,14 @@
+---@class BP_BuffAction_DisableItem_C:USTExtraBuffAction
+---@field Function_Update:fun()
+---@field Function_Reset:fun()
+---@field Function_Undo:fun()
+---@field GetOwnerBackpack:fun():UBackpackComponent
+---@field OnRealDoAction:fun():bool
+---@field OnUndoAction:fun()
+---@field OnReset:fun()
+---@field OnUpdateAction:fun(DeltaSeconds:float)
+---@field ItemTagToDisable FName
+---@field bNewDisableOnRealDo bool
+---@field bNewDisableOnUpdate bool
+---@field bNewDisableOnReset bool
+---@field bNewDisableOnUndo bool

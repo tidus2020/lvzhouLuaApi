@@ -1,0 +1,17 @@
+---@class USplineGeneratorComponent:UActorComponent
+---@field RemoveAllSpline:fun()
+---@field RemoveSpline:fun(Index:int32)
+---@field AddSpline:fun(InstigatorActor:AActor,SocketName:FName,StartLocationOffset:FVector,LengthPerPiece:float,FinishedTime:float):int32
+---@field SplineHeadMesh UStaticMesh
+---@field SplineMesh UStaticMesh
+---@field SplineBaseDataArray ULuaArrayHelper
+---@field MaxLineInstance int32
+---@field bEnableJitterCurve bool
+---@field PosOffsetCurve UCurveVector
+---@field PosOffsetIntensityCurve UCurveFloat
+---@field PosOffsetTimeAttenuationCurve UCurveFloat
+---@field bUseTimeRotationCurve bool
+---@field TimeRotationAngleCurve UCurveFloat
+---@field JitterTime float
+---@field DistanceScale float
+---@field TimeScale float

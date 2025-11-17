@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenAnimationPopup
+---@field Add:fun(Callback:fun(AnimationPath:FString,AnimationName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AnimationPath:FString,AnimationName:FString),DelegateWrapper:UObject)

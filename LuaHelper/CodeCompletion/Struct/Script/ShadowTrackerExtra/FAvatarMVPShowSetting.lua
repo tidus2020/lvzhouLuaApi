@@ -1,0 +1,3 @@
+---@class FAvatarMVPShowSetting
+---@field EmoteID int32
+---@field DelayTime float

@@ -1,0 +1,25 @@
+---@class UPESkillTransformPicker_MultRing:UPESkillTransformPickerBase
+---@field StartTransform FPESkillTransformOffset
+---@field MinDistance float
+---@field MaxDistance float
+---@field CountMin int32
+---@field CountMax int32
+---@field CollisionActorFilter FProjectileFilterContainer
+---@field bShowRing bool
+---@field CircleRadius float
+---@field IgnoreOverlap bool
+---@field bCanReach bool
+---@field UpRange float
+---@field MaxSlopeAngle float
+---@field bSnapToNavMesh bool
+---@field SnapToNavMeshRadius float
+---@field RandomTimes int32
+---@field ColorMin FLinearColor
+---@field ColorMax FLinearColor
+---@field BlockingChannels ULuaArrayHelper
+---@field CircleActorClass FSoftClassPath
+---@field TransparentMaterialPath FSoftObjectPath
+---@field MeshActors ULuaArrayHelper
+---@field CircleActors ULuaArrayHelper
+---@field CircleMin AEmitter
+---@field CircleMax AEmitter

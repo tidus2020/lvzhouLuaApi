@@ -1,0 +1,5 @@
+---@class UPlayerNetAlienationData:UNetAlienationData
+---@field GetRelativePlayerController:fun():APlayerController
+---@field SetRelativePlayerController:fun(PC:APlayerController)
+---@field GetPlayerKey:fun():FString
+---@field InitPlayerKey:fun(PC:APlayerController)

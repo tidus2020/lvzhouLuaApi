@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_BuffAttachedDelegate
+---@field Add:fun(Callback:fun(BuffName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BuffName:FName),DelegateWrapper:UObject)

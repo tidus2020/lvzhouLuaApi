@@ -1,0 +1,2 @@
+---@class AActivityHomeActor:AActivityBaseActor
+---@field GetObjectFromSoftObject:fun(softObj:UObject):UObject

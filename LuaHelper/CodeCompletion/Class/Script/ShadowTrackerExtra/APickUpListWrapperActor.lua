@@ -1,0 +1,35 @@
+---@class APickUpListWrapperActor:APickUpWrapperActor
+---@field SetFastDistBasedNetRelevancy:fun(NewValue:bool)
+---@field BP_LifeSpanExpired:fun()
+---@field GetWrapperDefineID:fun(AdditionalParam:int32):FItemDefineID
+---@field FlushDataListRepOnServerExtra:fun()
+---@field ClearActorFlag:fun()
+---@field PostChangePickUpDataListOnServer:fun()
+---@field DoPickUp:fun(PickUpOwner:AActor,AdditionalParam:int32,pickCount:int32)
+---@field RemoveAdditionalDataInFinalPickUpData:fun(Index:int32)
+---@field AddAdditionalDataInPickUpDataList:fun(AdditionalData:FBattleItemAdditionalData,InSpecificID:int32)
+---@field AddDataListOnServer:fun(DataList:ULuaArrayHelper):ULuaArrayHelper
+---@field SetDataListOnServer:fun(DataList:ULuaArrayHelper)
+---@field GetDataList:fun():ULuaArrayHelper
+---@field OnPickUpDataListChangedDelegate__DelegateSignature:fun()
+---@field OnSomeonePickItemDelegate64WithItemID__DelegateSignature:fun(PlayerKey:int64,PickUpWrapperItem:FPickUpWrapperItem)
+---@field OnSomeonePickItemDelegate64__DelegateSignature:fun(PlayerKey:int64)
+---@field OnSomeonePickItemDelegate__DelegateSignature:fun(PlayerKey:uint32)
+---@field OnWrapperEmptyDelegate__DelegateSignature:fun()
+---@field OnBoxEmptyDelegate__DelegateSignature:fun(boxId:int32)
+---@field PickUpDataList ULuaArrayHelper
+---@field OnPickUpDataListChanged ULuaMulticastDelegateOnPickUpDataListChanged
+---@field PickUpFailedCountCache int32
+---@field PickUpFailedPawnCache AActor
+---@field LastPickUpFailedTime float
+---@field bUseDataListDoRepMode bool
+---@field bUseModifyCountRPC bool
+---@field bDestroyAfterEmpty bool
+---@field bAutoRecoverData bool
+---@field AutoRecoverDataInterval float
+---@field OnBoxEmptyDelegate ULuaMulticastDelegateOnBoxEmptyDelegate
+---@field OnWrapperEmpty ULuaMulticastDelegateOnWrapperEmpty
+---@field CachePickUpDataList ULuaArrayHelper
+---@field OnSomeonePickItem64 ULuaMulticastDelegateOnSomeonePickItem64
+---@field OnSomeOnePickItem64WithItemID ULuaMulticastDelegateOnSomeOnePickItem64WithItemID
+---@field BoxType EPickUpBoxType

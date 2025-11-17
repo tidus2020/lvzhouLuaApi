@@ -1,0 +1,3 @@
+---@class FDamageKillData
+---@field KillNum int32
+---@field DamageAmount float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterChange
+---@field Add:fun(Callback:fun(OldCharacter:ASTExtraCharacter,NewCharacter:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldCharacter:ASTExtraCharacter,NewCharacter:ASTExtraCharacter),DelegateWrapper:UObject)

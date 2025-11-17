@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerEnterPlane
+---@field Add:fun(Callback:fun(PlayerController:ASTExtraPlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:ASTExtraPlayerController),DelegateWrapper:UObject)

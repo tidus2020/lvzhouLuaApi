@@ -1,0 +1,3 @@
+---@class FRecorderEncodeError
+---@field FrameNum int32
+---@field ErrorCode int32

@@ -1,0 +1,4 @@
+---@class ESkillEventWeaponScopeType
+---@field ESkillEventWeaponScopeType_None int32
+---@field ESkillEventWeaponScopeType_ScopeIn int32
+---@field ESkillEventWeaponScopeType_ScopeOut int32

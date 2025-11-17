@@ -1,0 +1,7 @@
+---@class FTUIMappingExtra
+---@field VisibleMap ULuaMapHelper
+---@field TextMap ULuaMapHelper
+---@field RichTextMap ULuaMapHelper
+---@field ImageMap ULuaMapHelper
+---@field ProgressMap ULuaMapHelper
+---@field SwitcherMap ULuaMapHelper

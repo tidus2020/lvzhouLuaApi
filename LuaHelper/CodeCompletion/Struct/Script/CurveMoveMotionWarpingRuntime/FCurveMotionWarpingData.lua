@@ -1,0 +1,5 @@
+---@class FCurveMotionWarpingData
+---@field WarpType ECurveMoveMotionWarpingType
+---@field StartTime float
+---@field Duration float
+---@field WarpedLocationOffset FVector

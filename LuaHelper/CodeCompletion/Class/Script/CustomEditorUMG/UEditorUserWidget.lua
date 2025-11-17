@@ -1,0 +1,2 @@
+---@class UEditorUserWidget:UUserWidget
+---@field GetEditorWorld:fun():UWorld

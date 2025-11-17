@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_Falling:UEventDataCollectionKeys
+---@field GetStatus fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

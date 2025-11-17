@@ -1,0 +1,56 @@
+---@class UPlayerGunCollosionComp:UActorComponent
+---@field CalCrossHairOffset:fun(Deviation:float,SpreadScale:float,Offset:float,UIScale:float,bIsLeft:bool):float
+---@field AdaptTipsUIToCrossHair:fun(bIsLeft:bool)
+---@field AdaptScopeAutoPeekTips:fun(bIsLeft:bool,AdaptOffset:float)
+---@field ShowScopeAutoPeekTips:fun(bIsShow:bool,bIsLeft:bool)
+---@field RestoreScopeAutoPeek:fun()
+---@field TempStopScopeAutoPeek:fun()
+---@field ShouldAutoPeekWhenScope:fun():bool
+---@field IsCanCheckScopeAutoPeek:fun():bool
+---@field SetEffect:fun(Visbile:bool,EffectLoc:FVector)
+---@field CheckVehicleFolderCollision:fun()
+---@field CheckCollision:fun(InFoldFactor:int32,FoldPoint:FVector,FoldNormal:FVector)
+---@field OnReconnectOnClient:fun()
+---@field TraceRotPitchLimitConfigMap ULuaMapHelper
+---@field DetectInterval float
+---@field DetectThreshold int32
+---@field FoldFactor float
+---@field pCharOwner ASTExtraBaseCharacter
+---@field BlockChannel ECollisionChannel
+---@field BoxHalfSize FVector
+---@field QEoffsetPeekLeftOnVehicle FVector
+---@field QEoffsetPeekRightOnVehicle FVector
+---@field QEoffsetPeekLeft FVector
+---@field QEoffsetPeekRight FVector
+---@field StaticTraceLengthOffset float
+---@field QEoffsetPeekStandAdd FVector
+---@field QEoffsetPeekCrouchAdd FVector
+---@field QEoffsetPeekProneAdd FVector
+---@field FoldFactorDelt int32
+---@field FoldFactorDeltChange int32
+---@field TraceDisOffset float
+---@field TraceDisForSfate float
+---@field TickDeltTime float
+---@field bEnableVehicleOnHandFolder bool
+---@field VehicleHandFolderArea_MIN float
+---@field VehicleHandFolderArea_MAX float
+---@field TickDeltTimeAutoPeek float
+---@field TickExecAutoPeekCD float
+---@field QEoffsetPeekStandAddSAP FVector
+---@field QEoffsetPeekStandLeftAddSAP FVector
+---@field QEoffsetPeekStandRightAddSAP FVector
+---@field QEoffsetPeekCrouchAddSAP FVector
+---@field QEoffsetPeekCrouchLeftAddSAP FVector
+---@field QEoffsetPeekCrouchRightAddSAP FVector
+---@field BoxHalfSizeForwardSAP FVector
+---@field BoxHalfSizeLeftSAP FVector
+---@field BoxHalfSizeRightSAP FVector
+---@field BoxAdditiveLengthSAP float
+---@field bHasAdditiveSweepSAP bool
+---@field AdditiveLengthSweepSAP float
+---@field bEnableAdaptCrossHair bool
+---@field bMutexAutoScopeWhenPeek bool
+---@field TempStopSAPTime float
+---@field TempStopSAP bool
+---@field bEnableRestoreNoPeek bool
+---@field bNeedRestorePeek bool

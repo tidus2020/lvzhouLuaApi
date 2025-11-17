@@ -1,0 +1,9 @@
+---@class UUAETriggerBlueprintFuncLib:UBlueprintFunctionLibrary
+---@field GetValueAsRotator fun(Node:UObject,KeyName:FName):FRotator
+---@field GetValueAsVector fun(Node:UObject,KeyName:FName):FVector
+---@field GetValueAsString fun(Node:UObject,KeyName:FName):FString
+---@field GetValueAsBool fun(Node:UObject,KeyName:FName):bool
+---@field GetValueAsFloat fun(Node:UObject,KeyName:FName):float
+---@field GetValueAsUInt32 fun(Node:UObject,KeyName:FName):FString
+---@field GetValueAsInt32 fun(Node:UObject,KeyName:FName):int32
+---@field GetValueAsActor fun(Node:UObject,KeyName:FName):AActor

@@ -1,0 +1,9 @@
+---@class UAILivingRangeLimitComponent:UAIAbilityComponent
+---@field SetLivingRangeOverlapArea:fun(InOverlapArea:UOverlapCheckAreaComponent)
+---@field SetLivingRangeBox:fun(InBox:UBoxComponent)
+---@field bForceSetToSpawnLocWhenRunFarAway bool
+---@field ForceSetToSpawnLocCheckInterval float
+---@field ForceSetToSpawnLocXTolerance float
+---@field ForceSetToSpawnLocYTolerance float
+---@field ForceSetToSpawnLocZUpTolerance float
+---@field ForceSetToSpawnLocZDownTolerance float

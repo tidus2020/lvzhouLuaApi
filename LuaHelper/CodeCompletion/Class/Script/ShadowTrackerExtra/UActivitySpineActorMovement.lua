@@ -1,0 +1,6 @@
+---@class UActivitySpineActorMovement:UActorComponent
+---@field EndMove:fun()
+---@field StarMove:fun(spline:USplineComponent,IndexKey:float,EndIndexKey:float,obj:USceneComponent,fStateName:FName,bIsA2B:bool)
+---@field fMoveTime float
+---@field Spline USplineComponent
+---@field MoveObj USceneComponent

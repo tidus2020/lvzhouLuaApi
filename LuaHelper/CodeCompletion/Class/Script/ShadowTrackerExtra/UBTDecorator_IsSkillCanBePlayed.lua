@@ -1,0 +1,4 @@
+---@class UBTDecorator_IsSkillCanBePlayed:UBTDecorator
+---@field SkillIndex int32
+---@field SkillClass UClass
+---@field SkillType UTSkillEventType

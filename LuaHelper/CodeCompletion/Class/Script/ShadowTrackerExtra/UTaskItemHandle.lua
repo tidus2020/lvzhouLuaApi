@@ -1,0 +1,4 @@
+---@class UTaskItemHandle:UBattleItemHandleBase
+---@field RegisterTask:fun():bool
+---@field TaskID int32
+---@field Backpack UBackpackComponent

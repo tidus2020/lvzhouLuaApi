@@ -1,0 +1,5 @@
+---@class USplineComponentWithVolume:USplineComponent
+---@field InvertedReparamTable FInterpCurveFloat
+---@field SplineRadius float
+---@field ArrowLengthFactor float
+---@field ArrowSize float

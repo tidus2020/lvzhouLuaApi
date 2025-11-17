@@ -1,0 +1,3 @@
+---@class UPESkillTask_ChargeCDEnergy:UPESkillTaskPeriod
+---@field ChargeRate float
+---@field TargetSlot FGameplayTag

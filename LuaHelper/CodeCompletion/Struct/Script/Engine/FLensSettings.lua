@@ -1,0 +1,4 @@
+---@class FLensSettings
+---@field Bloom FLensBloomSettings
+---@field Imperfections FLensImperfectionSettings
+---@field ChromaticAberration float

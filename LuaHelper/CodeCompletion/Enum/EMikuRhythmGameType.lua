@@ -1,0 +1,3 @@
+---@class EMikuRhythmGameType
+---@field Stage int32
+---@field BigWorld int32

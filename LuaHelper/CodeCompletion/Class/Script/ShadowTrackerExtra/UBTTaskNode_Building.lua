@@ -1,0 +1,9 @@
+---@class UBTTaskNode_Building:UBTTaskNode
+---@field BuildID int32
+---@field MaxStraightLineDistanceRate float
+---@field MaxCanBuidingHeight float
+---@field bIgnoreBuildActorNum bool
+---@field bEnableInWater bool
+---@field bFreeBuild bool
+---@field InTargetBlackboardKey FBlackboardKeySelector
+---@field BuildingPositionType EBuildingPositionType

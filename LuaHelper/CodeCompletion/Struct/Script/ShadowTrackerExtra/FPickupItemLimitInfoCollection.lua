@@ -1,0 +1,5 @@
+---@class FPickupItemLimitInfoCollection
+---@field bIsShowExceedLimitTip bool
+---@field PickupItemLimitList ULuaArrayHelper
+---@field PickupItemListLimitList ULuaArrayHelper
+---@field PickupModeLimitedInfo ULuaArrayHelper

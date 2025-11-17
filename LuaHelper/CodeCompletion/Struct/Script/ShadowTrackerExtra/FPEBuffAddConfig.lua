@@ -1,0 +1,4 @@
+---@class FPEBuffAddConfig
+---@field BuffClass UClass
+---@field StackNum FIntGetter
+---@field OverwriteTime FFloatGetter

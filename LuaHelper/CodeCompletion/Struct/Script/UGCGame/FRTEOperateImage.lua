@@ -1,0 +1,11 @@
+---@class FRTEOperateImage
+---@field IsFillDataTo bool
+---@field IsFillDataFrom bool
+---@field ImageType EObjectImageType
+---@field DataID int32
+---@field ObjectImageList ULuaArrayHelper
+---@field RecordActorTo ULuaArrayHelper
+---@field RecordActorFrom ULuaArrayHelper
+---@field RecordDataTo ULuaArrayHelper
+---@field RecordDataFrom ULuaArrayHelper
+---@field CachedActorFunc UUGCM_RTEFunc_Actor

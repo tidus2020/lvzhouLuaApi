@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSimpleCharacterBirthEvent
+---@field Add:fun(Callback:fun(PawnState:EMonsterState,BirthType:EMonsterBornType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PawnState:EMonsterState,BirthType:EMonsterBornType),DelegateWrapper:UObject)

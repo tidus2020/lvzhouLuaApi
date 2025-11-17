@@ -1,0 +1,8 @@
+---@class UFbxMeshImportData:UFbxAssetImportData
+---@field bTransformVertexToAbsolute bool
+---@field bBakePivotInVertex bool
+---@field bImportMeshLODs uint8
+---@field NormalImportMethod EFBXNormalImportMethod
+---@field NormalGenerationMethod EFBXNormalGenerationMethod
+---@field ImportMaterialOriginalNameData ULuaArrayHelper
+---@field ImportMeshLodData ULuaArrayHelper

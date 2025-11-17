@@ -1,0 +1,3 @@
+---@class FHLRect
+---@field Min FVector2D
+---@field Max FVector2D

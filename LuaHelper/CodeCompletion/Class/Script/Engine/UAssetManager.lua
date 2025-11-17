@@ -1,0 +1,14 @@
+---@class UAssetManager:UObject
+---@field ObjectReferenceList ULuaArrayHelper
+---@field bIsGlobalAsyncScanEnvironment bool
+---@field bShouldGuessTypeAndName bool
+---@field bShouldUseSynchronousLoad bool
+---@field bIsLoadingFromPakFiles bool
+---@field bShouldAcquireMissingChunksOnLoad bool
+---@field bOnlyCookProductionAssets bool
+---@field bIsBulkScanning bool
+---@field bIsPrimaryAssetDirectoryCurrent bool
+---@field bIsManagementDatabaseCurrent bool
+---@field bUpdateManagementDatabaseAfterScan bool
+---@field bIncludeOnlyOnDiskAssets bool
+---@field NumberOfSpawnedNotifications int32

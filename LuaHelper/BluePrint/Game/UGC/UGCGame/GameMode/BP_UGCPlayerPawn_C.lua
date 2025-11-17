@@ -1,0 +1,10 @@
+---@class BP_UGCPlayerPawn_C:BP_PlayerPawn_C
+---@field GetAngledSightRotator:fun(NewParam:ASTExtraShootWeapon):FRotator
+---@field InitializeSkillSubAnim:fun(NewParam:ASTExtraBaseCharacter)
+---@field OverrideUGCDefaultCameraParam:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field UGCPresetCommonDropItemComponent UGCPresetCommonDropItemComponent_C
+---@field LogicPartManager ULogicPartManagerComponent
+---@field UGCDefaultCameraParam FCameraOffsetData
+---@field UseUGCDefaultCameraParam bool

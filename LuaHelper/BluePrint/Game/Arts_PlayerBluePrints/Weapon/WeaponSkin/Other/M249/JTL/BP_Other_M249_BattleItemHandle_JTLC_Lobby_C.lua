@@ -1,0 +1,1 @@
+---@class BP_Other_M249_BattleItemHandle_JTLC_Lobby_C:UBackpackWeaponHandle

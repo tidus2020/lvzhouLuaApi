@@ -1,0 +1,11 @@
+---@class FStructSerializerNumericTestStruct
+---@field Int8 int8
+---@field Int16 int16
+---@field Int32 int32
+---@field Int64 int64
+---@field UInt8 uint8
+---@field UInt16 uint16
+---@field UInt32 uint32
+---@field UInt64 uint64
+---@field Float float
+---@field Double double

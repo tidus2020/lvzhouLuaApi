@@ -1,0 +1,16 @@
+---@class AShootingPracticeTarget:AUAERegionActor
+---@field ResetAndGetUpOnServer:fun()
+---@field SetUpOrDownOnServer:fun(bUp:bool)
+---@field BPHandleHealthZero:fun(EventInstigator:AController)
+---@field MaxHealth float
+---@field UpDownChangeSpeed float
+---@field HorizontalMeshRelativeRot FRotator
+---@field VerticalMeshRelativeRot FRotator
+---@field ResetAndGetUpTimeAfterShootDown float
+---@field CurHealth float
+---@field bIsUp bool
+---@field bHasActivatedMove bool
+---@field MoveDatas ULuaArrayHelper
+---@field DestroyShootingPracticeTargetDelegate ULuaMulticastDelegateDestroyShootingPracticeTargetDelegate
+---@field StaticMeshComp UStaticMeshComponent
+---@field MoveComp USmoothActorMoveComponent

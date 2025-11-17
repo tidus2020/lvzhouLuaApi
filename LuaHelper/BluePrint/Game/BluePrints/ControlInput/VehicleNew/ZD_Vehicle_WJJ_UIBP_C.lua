@@ -1,0 +1,106 @@
+---@class ZD_Vehicle_WJJ_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field ShowExtraUI:fun(bDriver:bool):bool
+---@field SetVehicleControlParent:fun(VehicleControl:UUAEUserWidget):bool
+---@field IsAsyncUIValid:fun():bool
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field GetEasyInputMode:fun():bool
+---@field UIMSG_PC_ExcavatorRightPanel_Dig:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Right_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Right:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Left_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Left:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Down_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Down:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Up_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorRightPanel_Up:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Right_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Right:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Left_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Left:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Down_RELEASED:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Down:fun()
+---@field UIMSG_PC_ExcavatorLeftPanel_Up_RELEASED:fun()
+---@field OnYInputChange:fun(YInput:float,InputType:int32)
+---@field OnXInputChange:fun(XInput:float,InputType:int32)
+---@field PCPanelShouldVisible:fun(InputType:int32):bool
+---@field UIMSG_PC_ExcavatorLeftPanel_Up:fun()
+---@field OnInputChange:fun(XInput:float,YInput:float,InputType:int32)
+---@field UIMsg_UpdateTwoPersonOperationMode:fun()
+---@field OnPanelTouchDeltaChange:fun(PointerIndex:int32,Position:FVector2D)
+---@field GetExcavatorComp:fun():UExcavatorComponent
+---@field OnTouchEnded:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchMoved:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field Tick:fun(MyGeometry:FGeometry,InDeltaTime:float)
+---@field Border_196 UBorder
+---@field Border_197 UBorder
+---@field Border_198 UBorder
+---@field BtnImg UImage
+---@field CanvasPanel_3 UCanvasPanel
+---@field CanvasPanel_4 UCanvasPanel
+---@field CanvasPanel_196 UCanvasPanel
+---@field CanvasPanel_197 UCanvasPanel
+---@field CanvasPanel_198 UCanvasPanel
+---@field CanvasPanel_Easy UCanvasPanel
+---@field CanvasPanel_HardLeft UCanvasPanel
+---@field CanvasPanel_HardRight UCanvasPanel
+---@field CanvasPanel_PCKey UCanvasPanel
+---@field CanvasPanel_PCKey2 UCanvasPanel
+---@field CanvasPanel_PCKey3 UCanvasPanel
+---@field CustomizeCanvasPanel_BP_196 CustomizeCanvasPanel_BP_C
+---@field CustomizeCanvasPanel_BP_197 CustomizeCanvasPanel_BP_C
+---@field CustomizeCanvasPanel_BP_198 CustomizeCanvasPanel_BP_C
+---@field HardInputLeftControl UImage
+---@field HardInputRightControl UImage
+---@field NewButton_Difficulty UNewButton
+---@field NewButton_EasyCancelThrow UNewButton
+---@field NewButton_EasyDown UNewButton
+---@field NewButton_EasyLeft UNewButton
+---@field NewButton_EasyRight UNewButton
+---@field NewButton_EasySight UNewButton
+---@field NewButton_EasyThrow UNewButton
+---@field NewButton_EasyUp UNewButton
+---@field NewButton_Excavate UNewButton
+---@field NewButton_Grab UNewButton
+---@field NewButton_HardCancelThrow UNewButton
+---@field NewButton_HardThrow UNewButton
+---@field NewButton_HightExcavate UNewButton
+---@field NewButton_HightGrab UNewButton
+---@field NewButton_HightLayDown UNewButton
+---@field NewButton_HightRelease UNewButton
+---@field NewButton_LayDown UNewButton
+---@field NewButton_Left_Down UNewButton
+---@field NewButton_Left_Left UNewButton
+---@field NewButton_Left_Right UNewButton
+---@field NewButton_Left_Up UNewButton
+---@field NewButton_Release UNewButton
+---@field NewButton_Right_Down UNewButton
+---@field NewButton_Right_Left UNewButton
+---@field NewButton_Right_Right UNewButton
+---@field NewButton_Right_Up UNewButton
+---@field NewButton_Sight UNewButton
+---@field WidgetSwitcher_Controls UWidgetSwitcher
+---@field WidgetSwitcher_Difficulty UWidgetSwitcher
+---@field WidgetSwitcher_EasyExcavate UWidgetSwitcher
+---@field WidgetSwitcher_EasyThrow UWidgetSwitcher
+---@field WidgetSwitcher_HardExcavate UWidgetSwitcher
+---@field WidgetSwitcher_HardThrow UWidgetSwitcher
+---@field WidgetSwitcher_LeftIcon UWidgetSwitcher
+---@field WidgetSwitcher_RightIcon UWidgetSwitcher
+---@field EasyInputPressDownPosition FVector2D
+---@field EasyInputPressingPointerIndex int32
+---@field FingerPointSensitivity float
+---@field FingerMaxDist float
+---@field ResetButtonPressTime float
+---@field IsResetButtonPressed bool
+---@field ResetButtonPressTimeThreshoold float
+---@field LeftControlMode int32
+---@field RightControlMode int32
+---@field HardInputLeftPressingPointerIndex int32
+---@field HardInputLeftPressDownPosition FVector2D
+---@field HardInputRightPressingPointerIndex int32
+---@field HardInputRightPressDownPosition FVector2D
+---@field ActorToCatch AActor
+---@field DriverUI ULuaArrayHelper
+---@field DeadAreaValue float

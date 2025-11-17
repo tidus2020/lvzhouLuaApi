@@ -1,0 +1,2 @@
+---@class UGameTableCheck_NotifyAuthor:UGameTableCheck_FieldCheckBase
+---@field NotifyAuthorData FGameTableCheckNotifyAuthor

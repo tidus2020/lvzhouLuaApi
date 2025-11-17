@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMouseMoveEvent
+---@field Add:fun(Callback:fun(MouseInput:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MouseInput:FVector2D),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class FAvatarScaleConfigCollection
+---@field AvatarScaleList ULuaArrayHelper

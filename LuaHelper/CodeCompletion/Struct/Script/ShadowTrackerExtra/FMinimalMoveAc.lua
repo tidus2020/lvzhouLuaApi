@@ -1,0 +1,5 @@
+---@class FMinimalMoveAc
+---@field MoveLimitor FMmc_SrvLimitor
+---@field FallingMon FMmc_FallingMon
+---@field JumpMon FMmc_JumpMon
+---@field TimeResetThreshold float

@@ -1,0 +1,7 @@
+---@class USTExtraAnimFMObj_LOD:UAnimFunctionModule_ObjInstance
+---@field u_LODLevel uint8
+---@field b_LODLevel_Bigger_0 bool
+---@field b_LODLevel_Bigger_1 bool
+---@field LODLevel2DistanceFactorMin float
+---@field LODLevel2DistanceFactorMax float
+---@field LODLevel1DistanceFactorMax float

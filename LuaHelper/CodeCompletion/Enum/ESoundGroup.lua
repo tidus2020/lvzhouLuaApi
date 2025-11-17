@@ -1,0 +1,26 @@
+---@class ESoundGroup
+---@field SOUNDGROUP_Default int32
+---@field SOUNDGROUP_Effects int32
+---@field SOUNDGROUP_UI int32
+---@field SOUNDGROUP_Music int32
+---@field SOUNDGROUP_Voice int32
+---@field SOUNDGROUP_GameSoundGroup1 int32
+---@field SOUNDGROUP_GameSoundGroup2 int32
+---@field SOUNDGROUP_GameSoundGroup3 int32
+---@field SOUNDGROUP_GameSoundGroup4 int32
+---@field SOUNDGROUP_GameSoundGroup5 int32
+---@field SOUNDGROUP_GameSoundGroup6 int32
+---@field SOUNDGROUP_GameSoundGroup7 int32
+---@field SOUNDGROUP_GameSoundGroup8 int32
+---@field SOUNDGROUP_GameSoundGroup9 int32
+---@field SOUNDGROUP_GameSoundGroup10 int32
+---@field SOUNDGROUP_GameSoundGroup11 int32
+---@field SOUNDGROUP_GameSoundGroup12 int32
+---@field SOUNDGROUP_GameSoundGroup13 int32
+---@field SOUNDGROUP_GameSoundGroup14 int32
+---@field SOUNDGROUP_GameSoundGroup15 int32
+---@field SOUNDGROUP_GameSoundGroup16 int32
+---@field SOUNDGROUP_GameSoundGroup17 int32
+---@field SOUNDGROUP_GameSoundGroup18 int32
+---@field SOUNDGROUP_GameSoundGroup19 int32
+---@field SOUNDGROUP_GameSoundGroup20 int32

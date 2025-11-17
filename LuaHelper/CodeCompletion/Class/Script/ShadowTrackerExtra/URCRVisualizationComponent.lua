@@ -1,0 +1,10 @@
+---@class URCRVisualizationComponent:UPrimitiveComponent
+---@field MainMesh UStaticMeshComponent
+---@field VisualizationLevel uint8
+---@field VisualizationInfo FRCRVisualizationInfo
+---@field bRCRelevant bool
+---@field bTargetInHidden bool
+---@field bPVSResult bool
+---@field bConfirmTraceError bool
+---@field PC ASTExtraPlayerController
+---@field HUD ASurviveHUD

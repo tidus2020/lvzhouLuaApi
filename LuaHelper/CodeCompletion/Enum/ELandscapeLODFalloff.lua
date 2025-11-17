@@ -1,0 +1,3 @@
+---@class ELandscapeLODFalloff
+---@field Linear int32
+---@field SquareRoot int32

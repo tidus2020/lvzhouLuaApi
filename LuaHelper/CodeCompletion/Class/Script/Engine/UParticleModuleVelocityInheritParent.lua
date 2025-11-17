@@ -1,0 +1,2 @@
+---@class UParticleModuleVelocityInheritParent:UParticleModuleVelocityBase
+---@field Scale FRawDistributionVector

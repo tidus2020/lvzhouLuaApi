@@ -1,0 +1,5 @@
+---@class EPEBuffTriggerTypeDisplay
+---@field PEBuffTriggerTypeDisplay_Begin int32
+---@field PEBuffTriggerTypeDisplay_End int32
+---@field PEBuffTriggerTypeDisplay_Interval int32
+---@field PEBuffTriggerTypeDisplay_Stack int32

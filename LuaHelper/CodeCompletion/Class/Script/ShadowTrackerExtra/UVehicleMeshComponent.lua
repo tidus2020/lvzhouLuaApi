@@ -1,0 +1,3 @@
+---@class UVehicleMeshComponent:USkeletalMeshComponent
+---@field bUseCustomSocketTransform bool
+---@field OwnerVehicle ASTExtraVehicleBase

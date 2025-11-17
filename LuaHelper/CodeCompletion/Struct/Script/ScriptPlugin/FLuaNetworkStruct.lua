@@ -1,0 +1,6 @@
+---@class FLuaNetworkStruct
+---@field Index int32
+---@field ReferencedObjects ULuaArrayHelper
+---@field Content ULuaArrayHelper
+---@field ContentNumBits uint32
+---@field ScriptStruct UScriptStruct

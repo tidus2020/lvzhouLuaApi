@@ -1,0 +1,4 @@
+---@class FAppearanceMatIndoorData
+---@field IndoorParamName FName
+---@field IndoorRatio float
+---@field prevValue float

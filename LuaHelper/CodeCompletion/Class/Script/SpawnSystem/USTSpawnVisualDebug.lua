@@ -1,0 +1,2 @@
+---@class USTSpawnVisualDebug:UObject
+---@field Get fun():USTSpawnVisualDebug

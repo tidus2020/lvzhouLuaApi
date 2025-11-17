@@ -1,0 +1,5 @@
+---@class FCustomMarkEventData
+---@field CreateTime float
+---@field CustomState int32
+---@field CustomString FString
+---@field InWhichMap EAddMarkFlag

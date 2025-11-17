@@ -1,0 +1,19 @@
+---@class EMaterialUsage
+---@field MATUSAGE_SkeletalMesh int32
+---@field MATUSAGE_ParticleSprites int32
+---@field MATUSAGE_BeamTrails int32
+---@field MATUSAGE_MeshParticles int32
+---@field MATUSAGE_StaticLighting int32
+---@field MATUSAGE_MorphTargets int32
+---@field MATUSAGE_SplineMesh int32
+---@field MATUSAGE_InstancedStaticMeshes int32
+---@field MATUSAGE_Clothing int32
+---@field MATUSAGE_NiagaraSprites int32
+---@field MATUSAGE_NiagaraRibbons int32
+---@field MATUSAGE_NiagaraMeshParticles int32
+---@field MATUSAGE_IBL int32
+---@field MATUSAGE_GFur int32
+---@field MATUSAGE_VertexPointLight int32
+---@field MATUSAGE_DynamicBatching int32
+---@field MATUSAGE_DynamicMergeSkeletalMesh int32
+---@field MATUSAGE_MAX int32

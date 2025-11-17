@@ -1,0 +1,9 @@
+---@class FCollectedEvent_TabRes
+---@field EventId int32
+---@field bChuangYiJianJiNeeded bool
+---@field bJingYingZhanBaoNeeded bool
+---@field bDiWuRenNeeded bool
+---@field bTeammatesNeeded bool
+---@field bWeiXinVideoNeeded bool
+---@field bWeiXinVideoTeammatesNeeded bool
+---@field bMatchNeeded bool

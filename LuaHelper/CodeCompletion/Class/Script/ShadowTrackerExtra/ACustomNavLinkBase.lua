@@ -1,0 +1,3 @@
+---@class ACustomNavLinkBase:ANavLinkProxy
+---@field bIsManuallyAdd bool
+---@field CustomeSmartLinkComp UCustomNavLinkCustomComponentBase

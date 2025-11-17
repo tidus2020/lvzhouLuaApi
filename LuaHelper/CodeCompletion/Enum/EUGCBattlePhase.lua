@@ -1,0 +1,7 @@
+---@class EUGCBattlePhase
+---@field None int32
+---@field Matching int32
+---@field Prepare int32
+---@field InGame int32
+---@field End int32
+---@field All int32

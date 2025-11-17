@@ -1,0 +1,9 @@
+---@class FRuntimeSetting
+---@field FeatureLevelOverride ERuntimeSettingFeatureLevel
+---@field DeviceName FString
+---@field DeviceProfileName FString
+---@field RenderQuality ERenderQualityEngine
+---@field DeviceQuality uint8
+---@field MaxDrawCallCount int32
+---@field MaxTriangleCount int32
+---@field MaxMemoryUsage int32

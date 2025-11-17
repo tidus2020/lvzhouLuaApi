@@ -1,0 +1,1 @@
+---@class UCustomCondition_IsNewFPP:UUAESkillCondition

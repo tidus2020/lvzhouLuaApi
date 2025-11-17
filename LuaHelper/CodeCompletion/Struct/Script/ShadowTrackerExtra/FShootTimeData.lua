@@ -1,0 +1,17 @@
+---@class FShootTimeData
+---@field ShootPos FVector
+---@field GunPos FVector
+---@field MuzzleDir FVector_NetQuantizeNormalSv
+---@field ShootID uint32
+---@field CurrentStates uint64
+---@field CapsuleHalfHeight uint8
+---@field SkeletonLength uint8
+---@field FBInfos FBInfo
+---@field ShootInfo FShootTimeInfo_NetQuantize
+---@field ShootSystemTime double
+---@field ShootLevelTime float
+---@field bFakeTraceBlock bool
+---@field GunTailPos FVector
+---@field bFireShotNotCostBullet bool
+---@field ShootProjectileCriticalFrameNumber uint32
+---@field ShootProjectileSimulateSystemTime double

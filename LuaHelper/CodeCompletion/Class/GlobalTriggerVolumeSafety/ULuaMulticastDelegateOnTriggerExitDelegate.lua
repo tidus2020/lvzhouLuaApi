@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTriggerExitDelegate
+---@field Add:fun(Callback:fun(TriggerActor:AActor,EntorActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TriggerActor:AActor,EntorActor:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class FDropItemHistoryDataArray
+---@field HistoryData ULuaArrayHelper

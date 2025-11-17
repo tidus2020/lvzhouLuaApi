@@ -1,0 +1,5 @@
+---@class FPriorityChooseTargetViewInfo
+---@field ViewDistanceRange FVector2D
+---@field ViewAngleYaw float
+---@field ViewAnglePitch float
+---@field ViewPriorityBase int32

@@ -1,0 +1,3 @@
+---@class FCustomCullingSimpleBox
+---@field Bound FBox
+---@field bFlipVisibility bool

@@ -1,0 +1,12 @@
+---@class FAvatarAsyncLoadRequest
+---@field FuncName FString
+---@field TableName FString
+---@field LuaCallBack ULuaMulticastDelegateLuaCallBack
+---@field HeadHandle UBackpackAvatarHandle
+---@field NeedPutonHandles ULuaArrayHelper
+---@field RequestId int32
+---@field ResIdArray ULuaArrayHelper
+---@field AvatarSex int32
+---@field HairId int32
+---@field CurType EAvatarAsyncLoadRequestType
+---@field CurState EAvatarAsyncLoadRequestState

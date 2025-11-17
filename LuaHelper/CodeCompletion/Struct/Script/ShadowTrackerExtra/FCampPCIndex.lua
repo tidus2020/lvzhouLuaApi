@@ -1,0 +1,3 @@
+---@class FCampPCIndex
+---@field PC ASTExtraPlayerController
+---@field Index int32

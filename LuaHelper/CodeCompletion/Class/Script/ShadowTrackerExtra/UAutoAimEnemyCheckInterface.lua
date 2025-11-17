@@ -1,0 +1,2 @@
+---@class UAutoAimEnemyCheckInterface:UInterface
+---@field IsEnemy:fun(Target:ACharacter):bool

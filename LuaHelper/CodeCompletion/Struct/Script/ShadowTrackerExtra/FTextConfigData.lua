@@ -1,0 +1,8 @@
+---@class FTextConfigData
+---@field StartAwake bool
+---@field TextFinishTime float
+---@field TextDelayTime float
+---@field OneLineLen int32
+---@field TextFinishCurve UCurveFloat
+---@field DynamicShowText FString
+---@field CurText FString

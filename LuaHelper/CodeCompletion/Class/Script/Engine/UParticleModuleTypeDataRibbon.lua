@@ -1,0 +1,21 @@
+---@class UParticleModuleTypeDataRibbon:UParticleModuleTypeDataBase
+---@field MaxTessellationBetweenParticles int32
+---@field SheetsPerTrail int32
+---@field MaxTrailCount int32
+---@field MaxParticleInTrailCount int32
+---@field bDeadTrailsOnDeactivate uint8
+---@field bDeadTrailsOnSourceLoss uint8
+---@field bClipSourceSegement uint8
+---@field bEnablePreviousTangentRecalculation uint8
+---@field bTangentRecalculationEveryFrame uint8
+---@field bSpawnInitialParticle uint8
+---@field RenderAxis ETrailsRenderAxisOption
+---@field TangentSpawningScalar float
+---@field bRenderGeometry uint8
+---@field bRenderSpawnPoints uint8
+---@field bRenderTangents uint8
+---@field bRenderTessellation uint8
+---@field TilingDistance float
+---@field DistanceTessellationStepSize float
+---@field bEnableTangentDiffInterpScale uint8
+---@field TangentTessellationScalar float

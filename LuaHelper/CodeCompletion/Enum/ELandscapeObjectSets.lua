@@ -1,0 +1,4 @@
+---@class ELandscapeObjectSets
+---@field ELandscapeObjectSets_Level int32
+---@field ELandscapeObjectSets_Landscape int32
+---@field ELandscapeObjectSets_Component int32

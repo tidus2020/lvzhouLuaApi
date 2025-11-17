@@ -1,0 +1,14 @@
+---@class FUIShowConfig
+---@field bUseDefault bool
+---@field bShowCurrency bool
+---@field bShowDetails bool
+---@field bShowNewFlag bool
+---@field bEnableDefaultSelect bool
+---@field TitleName FString
+---@field ShowTabs ULuaArrayHelper
+---@field bShowAvatarSuitTab bool
+---@field ExtendItemWidget UClass
+---@field MultiSelectedItemLimit int32
+---@field SingleItemCountLimit int32
+---@field ItemChangeDelegate ULuaDelegateItemChangeDelegate
+---@field ItemChangeCache ULuaMapHelper

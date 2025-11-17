@@ -1,0 +1,5 @@
+---@class ULevelToolSettingObject:UObject
+---@field InputWorld ULuaArrayHelper
+---@field OutputWorld ULuaArrayHelper
+---@field FindActorSetting ULuaArrayHelper
+---@field BisUseActorInstanceTemplate bool

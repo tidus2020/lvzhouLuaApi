@@ -1,0 +1,9 @@
+---@class UAiGmParamEditableComboBox:UAiGmParamBase
+---@field OnItemSelected:fun(Content:FString)
+---@field OnGetMenuWidget:fun():UWidget
+---@field OnOpenMenuButtonClicked:fun()
+---@field OpenMenuButton UButton
+---@field ValueText UEditableTextBox
+---@field ParamMenuAnchor UMenuAnchor
+---@field MenuContentClass UClass
+---@field ValueGetter UAiGmParamEditableComboBoxValueGetterBase

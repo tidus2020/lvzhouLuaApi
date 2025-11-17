@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnScopeZoomChangeDelegate
+---@field Add:fun(Callback:fun(WeaponID:int32,ScopeID:int32,LastValue:float,NewValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponID:int32,ScopeID:int32,LastValue:float,NewValue:float),DelegateWrapper:UObject)

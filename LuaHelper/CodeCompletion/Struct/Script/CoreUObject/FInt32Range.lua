@@ -1,0 +1,3 @@
+---@class FInt32Range
+---@field LowerBound FInt32RangeBound
+---@field UpperBound FInt32RangeBound

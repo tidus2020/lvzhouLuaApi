@@ -1,0 +1,6 @@
+---@class FTimedActor_DeviceActorSelectorCollection
+---@field bUseNumberSelector bool
+---@field DeviceLevelActorSelectorList ULuaArrayHelper
+---@field LobbyDeviceLevelActorSelectorList ULuaArrayHelper
+---@field DeviceQualityActorSelectorList ULuaArrayHelper
+---@field LobbyDeviceQualityActorSelectorList ULuaArrayHelper

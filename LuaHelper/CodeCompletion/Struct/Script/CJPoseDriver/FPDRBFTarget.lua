@@ -1,0 +1,6 @@
+---@class FPDRBFTarget
+---@field ScaleFactor float
+---@field bApplyCustomCurve bool
+---@field CustomCurve FRichCurve
+---@field DistanceMethod EPDRBFDistanceMethod
+---@field FunctionType EPDRBFFunctionType

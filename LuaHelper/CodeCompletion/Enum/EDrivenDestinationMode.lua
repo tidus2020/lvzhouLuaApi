@@ -1,0 +1,4 @@
+---@class EDrivenDestinationMode
+---@field Bone int32
+---@field MorphTarget int32
+---@field MaterialParameter int32

@@ -1,0 +1,5 @@
+---@class EMediaVideoCaptureDeviceFilter
+---@field Card int32
+---@field Software int32
+---@field Unknown int32
+---@field Webcam int32

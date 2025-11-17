@@ -1,0 +1,3 @@
+---@class ULandCheckComp:UActorComponent
+---@field DeaultDistance int32
+---@field CheckGaps int32

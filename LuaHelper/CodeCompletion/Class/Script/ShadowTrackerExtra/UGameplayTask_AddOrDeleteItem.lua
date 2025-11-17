@@ -1,0 +1,6 @@
+---@class UGameplayTask_AddOrDeleteItem:UUAEGameplayTask
+---@field OnBigWorldItemDelegateFailed__DelegateSignature:fun(ReqID:int32,ErrorCode:int32)
+---@field OnBigworldItemDelegateSucceed__DelegateSignature:fun(ReqID:int32,ErrorCode:int32)
+---@field SucceedAddOrDelete ULuaMulticastDelegateSucceedAddOrDelete
+---@field FailedAddOrDelete ULuaMulticastDelegateFailedAddOrDelete
+---@field Controller ASTExtraPlayerController

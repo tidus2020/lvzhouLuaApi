@@ -1,0 +1,3 @@
+---@class ObsAvoidDir
+---@field LeftAvoid int32
+---@field RightAvoid int32

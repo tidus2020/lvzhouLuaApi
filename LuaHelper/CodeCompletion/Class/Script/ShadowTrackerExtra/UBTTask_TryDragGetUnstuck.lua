@@ -1,0 +1,6 @@
+---@class UBTTask_TryDragGetUnstuck:UBTTaskNode
+---@field InTraceZOffsetCapsuleTopUp float
+---@field InTraceZOffsetCapsuleBottonDown float
+---@field InTraceChannel ECollisionChannel
+---@field InTraceQueryMobilityType EOverrideQueryMobilityType
+---@field InTraceIgnoreCollisionChannels ULuaArrayHelper

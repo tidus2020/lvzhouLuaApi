@@ -1,0 +1,5 @@
+---@class ECheatCommandAirDropType
+---@field ECCADT_None int32
+---@field ECCADT_Normal int32
+---@field ECCADT_Vehicle int32
+---@field ECCADT_Max int32

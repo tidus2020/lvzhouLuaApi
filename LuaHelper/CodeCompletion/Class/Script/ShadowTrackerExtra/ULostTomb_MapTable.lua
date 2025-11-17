@@ -1,0 +1,3 @@
+---@class ULostTomb_MapTable:UDataAsset
+---@field GenerateMap:fun()
+---@field MapDetail FLostTomb_MapDetail

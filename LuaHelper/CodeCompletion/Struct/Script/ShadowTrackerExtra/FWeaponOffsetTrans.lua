@@ -1,0 +1,3 @@
+---@class FWeaponOffsetTrans
+---@field WeaponId int32
+---@field WeaponOffsetTrans FTransform

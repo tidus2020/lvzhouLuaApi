@@ -1,0 +1,5 @@
+---@class FNodeTargetSpeedOverrides
+---@field ForwardTargetSpeedOverride float
+---@field ForwardMaxSpeedOverride float
+---@field ReverseTargetSpeedOverride float
+---@field ReverseMaxSpeedOverride float

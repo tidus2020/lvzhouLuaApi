@@ -1,0 +1,4 @@
+---@class ACirleAreaVolume:AActor
+---@field AvoidAreaTag ULuaArrayHelper
+---@field TryCount int32
+---@field CircleBoxArea UBoxComponent

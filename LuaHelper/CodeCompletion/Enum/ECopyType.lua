@@ -1,0 +1,5 @@
+---@class ECopyType
+---@field MemCopy int32
+---@field BoolProperty int32
+---@field StructProperty int32
+---@field ObjectProperty int32

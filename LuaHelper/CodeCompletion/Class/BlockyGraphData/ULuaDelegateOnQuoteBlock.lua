@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnQuoteBlock
+---@field Add:fun(Callback:fun(quoteBlocks:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(quoteBlocks:ULuaArrayHelper),DelegateWrapper:UObject)

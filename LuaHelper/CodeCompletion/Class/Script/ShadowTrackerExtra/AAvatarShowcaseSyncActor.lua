@@ -1,0 +1,34 @@
+---@class AAvatarShowcaseSyncActor:AActor
+---@field SetVehicleToPoseByID:fun(VehicleAvatarID:int32,PoseIndex:int32)
+---@field SetWeaponToPoseByID:fun(WeaponAvatarID:int32,PoseIndex:int32,weaponSocketSlot:FName,ShowcaseLevelIndex:int32)
+---@field CleanSyncAvatarInfo:fun()
+---@field RefreshSyncAvatarInfo:fun()
+---@field ResetAvatarToEnterBattle:fun(PoseIndex:int32,slotID:EAvatarSlotType)
+---@field ResetAllAvatarToEnterBattle:fun(PoseIndex:int32)
+---@field InitAllAvatarMaster:fun()
+---@field SetAvatarHandleToPose_DS:fun(avatarItemHandle:UBackpackAvatarHandle,PoseIndex:int32)
+---@field SetAvatarToPose_DS:fun(CharAvatarCom:UCharacterAvatarComponent,PoseIndex:int32)
+---@field SetTargetPlayerStates:fun(InputTargetPlayerState:ULuaArrayHelper)
+---@field UpdateWeaponSocket:fun()
+---@field PreSpawnActor:fun(num:int32)
+---@field GetLastMemberDuringTime:fun():float
+---@field SetMemberCount_DS:fun(count:int32)
+---@field SetPlayerStateDirty:fun(dirty:bool)
+---@field IsAllAvatarLoaded:fun():bool
+---@field IsResLoading:fun():bool
+---@field CopySlots ULuaArrayHelper
+---@field QualitySetting ULuaMapHelper
+---@field TargetPlayerStateInfos ULuaArrayHelper
+---@field ShowcasePawnInfos ULuaArrayHelper
+---@field ShowcaseCharacterAvatarTemplate UClass
+---@field ShowcaseWeaponAvatarTemplate UClass
+---@field ShowcaseWeaponSocket FName
+---@field DontCopyAvatarID ULuaArrayHelper
+---@field ShowcasePoseNum int32
+---@field bShowCloth bool
+---@field bShowWeapon bool
+---@field LoadFinishDelay float
+---@field RefreshAvatarInterval float
+---@field CongratulationTip int32
+---@field ShowcaseConfigs ULuaArrayHelper
+---@field LastChangeMemberCountTime float

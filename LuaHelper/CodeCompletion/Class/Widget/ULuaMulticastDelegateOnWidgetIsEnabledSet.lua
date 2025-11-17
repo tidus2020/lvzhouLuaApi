@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWidgetIsEnabledSet
+---@field Add:fun(Callback:fun(bIsEnabled:bool,Widget:UWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsEnabled:bool,Widget:UWidget),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class URecordDataInstance_Camera:URecordDataInstance
+---@field FOVAbs float
+---@field LocationAbs float
+---@field RotationAbs float
+---@field CameraData URecordData_CameraData
+---@field OldCameraData URecordData_CameraData

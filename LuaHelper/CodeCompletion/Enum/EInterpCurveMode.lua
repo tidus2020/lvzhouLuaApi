@@ -1,0 +1,7 @@
+---@class EInterpCurveMode
+---@field CIM_Linear int32
+---@field CIM_CurveAuto int32
+---@field CIM_Constant int32
+---@field CIM_CurveUser int32
+---@field CIM_CurveBreak int32
+---@field CIM_CurveAutoClamped int32

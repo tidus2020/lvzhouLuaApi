@@ -1,0 +1,3 @@
+---@class FCompositeFont
+---@field DefaultTypeface FTypeface
+---@field SubTypefaces ULuaArrayHelper

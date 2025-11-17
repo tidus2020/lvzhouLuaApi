@@ -1,0 +1,11 @@
+---@class UAssetImportTask:UObject
+---@field Filename FString
+---@field DestinationPath FString
+---@field DestinationName FString
+---@field bReplaceExisting bool
+---@field bAutomated bool
+---@field bSave bool
+---@field Factory UFactory
+---@field Options UObject
+---@field ImportedObjectPaths ULuaArrayHelper
+---@field Result UObject

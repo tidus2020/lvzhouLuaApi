@@ -1,0 +1,6 @@
+---@class UMapUIMarkFixedPathWidget:UMapUIMarkBaseWidget
+---@field AdjustScale float
+---@field LeftBottomWorldStart FVector
+---@field RightTopWorldEnd FVector
+---@field MapMarkLoacationRotation ULuaArrayHelper
+---@field Material UMaterialInstanceDynamic

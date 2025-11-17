@@ -1,0 +1,5 @@
+---@class EAutoColumnType
+---@field EACT_INVALID int32
+---@field EACT_WALL int32
+---@field EACT_RAILINGS int32
+---@field EACT_ROOF int32

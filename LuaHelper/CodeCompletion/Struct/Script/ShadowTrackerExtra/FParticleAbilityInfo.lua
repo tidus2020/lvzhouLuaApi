@@ -1,0 +1,3 @@
+---@class FParticleAbilityInfo
+---@field ParticleArray ULuaArrayHelper
+---@field bActive bool

@@ -1,0 +1,35 @@
+---@class ASTExtraWheeledWingManVehicle:ASTExtraWheeledVehicle
+---@field ServerSetMovementMode:fun(MovementMode:ESWingManMovementMode)
+---@field AirCraftMovement USTExtraAircraftMovementComponent
+---@field CameraComponent UCameraComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field TopWingsEffectName FName
+---@field BackWingsEffectName FName
+---@field DustEffectName FName
+---@field WaterDustEffectName FName
+---@field SandDustEffectName FName
+---@field GrassDustEffectName FName
+---@field SnowDustEffectName FName
+---@field WaterPlaneEffectName FName
+---@field TopWingsBoneName FName
+---@field BackWingsBoneName FName
+---@field OnLandHeight float
+---@field IdleSpeed float
+---@field WingAccelerateMaxTime float
+---@field showWaterPlaneffectHeight float
+---@field WaterPlaneffectHeigh float
+---@field LeftRightMinInput float
+---@field TopWinsfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Start_Local UAkAudioEvent
+---@field Sfx_Stop_Local UAkAudioEvent
+---@field Sfx_Start_Remote UAkAudioEvent
+---@field Sfx_Stop_Remote UAkAudioEvent
+---@field TopWinsEnginefxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Helicopter_Topsloop_local UAkAudioEvent
+---@field Sfx_Helicopter_Topsloop_Remote UAkAudioEvent
+---@field Sfx_Helicopter_TopsloopStop_local UAkAudioEvent
+---@field Sfx_Helicopter_TopsloopStop_Remote UAkAudioEvent
+---@field helicoterBurningfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Helicopter_burning UAkAudioEvent
+---@field Sfx_Helicopter_burningStop UAkAudioEvent
+---@field CurMovementMode ESWingManMovementMode

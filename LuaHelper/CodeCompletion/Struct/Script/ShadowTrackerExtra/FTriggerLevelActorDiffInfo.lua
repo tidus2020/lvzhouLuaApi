@@ -1,0 +1,3 @@
+---@class FTriggerLevelActorDiffInfo
+---@field ParamName FString
+---@field ParamVal FString

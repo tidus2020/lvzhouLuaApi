@@ -1,0 +1,16 @@
+---@class UBTTask_Vehicle_FindRandomPoint:UBTTaskNode
+---@field SearchRadiusRange FVector2D
+---@field TraceHeightOffset float
+---@field TryFindLocNum uint32
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bDoOnlyStaticTrace bool
+---@field bDoWaterTest bool
+---@field bDoLimitFindPointArea bool
+---@field CollisionExcludeAngle float
+---@field bLimitResultInForwardAngle bool
+---@field LimitInForwardAngle float
+---@field CenterBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

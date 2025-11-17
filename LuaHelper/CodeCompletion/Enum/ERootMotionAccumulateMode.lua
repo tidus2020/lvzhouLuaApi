@@ -1,0 +1,3 @@
+---@class ERootMotionAccumulateMode
+---@field Override int32
+---@field Additive int32

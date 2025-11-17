@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnQuerySettingsDone
+---@field Add:fun(Callback:fun(Success:bool,Settings:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Success:bool,Settings:FString),DelegateWrapper:UObject)

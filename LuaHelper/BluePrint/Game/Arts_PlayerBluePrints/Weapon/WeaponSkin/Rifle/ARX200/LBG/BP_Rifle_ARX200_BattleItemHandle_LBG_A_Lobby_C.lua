@@ -1,0 +1,1 @@
+---@class BP_Rifle_ARX200_BattleItemHandle_LBG_A_Lobby_C:UBackpackWeaponHandle

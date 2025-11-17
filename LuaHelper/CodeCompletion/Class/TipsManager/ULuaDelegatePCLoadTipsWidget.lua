@@ -1,0 +1,3 @@
+---@class ULuaDelegatePCLoadTipsWidget
+---@field Add:fun(Callback:fun(TipsID:int32,ReturnValue:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TipsID:int32,ReturnValue:FString),DelegateWrapper:UObject)

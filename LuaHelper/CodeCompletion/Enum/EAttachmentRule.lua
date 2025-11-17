@@ -1,0 +1,4 @@
+---@class EAttachmentRule
+---@field KeepRelative int32
+---@field KeepWorld int32
+---@field SnapToTarget int32

@@ -1,0 +1,6 @@
+---@class AAIPickupResouce:AActor
+---@field GroupID int32
+---@field CapsuleComponent UCapsuleComponent
+---@field SignSprite UBillboardComponent
+---@field GoodSprite UBillboardComponent
+---@field BadSprite UBillboardComponent

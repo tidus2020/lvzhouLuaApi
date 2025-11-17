@@ -1,0 +1,13 @@
+---@class UMaterialInterface:UObject
+---@field SetStreamingTextureMipOffset:fun(NewMipOffset:int32,SizeLimited:bool)
+---@field SetForceMipLevelsToBeResident:fun(OverrideForceMiplevelsToBeResident:bool,bForceMiplevelsToBeResidentValue:bool,ForceDuration:float,CinematicTextureGroups:int32)
+---@field GetPhysicalMaterial:fun():UPhysicalMaterial
+---@field GetBaseMaterial:fun():UMaterial
+---@field SubsurfaceProfile USubsurfaceProfile
+---@field LightmassSettings FLightmassMaterialInterfaceSettings
+---@field bTextureStreamingDataSorted bool
+---@field TextureStreamingDataVersion int32
+---@field TextureStreamingData ULuaArrayHelper
+---@field PreviewMesh FSoftObjectPath
+---@field ThumbnailInfo UThumbnailInfo
+---@field LightingGuid FGuid

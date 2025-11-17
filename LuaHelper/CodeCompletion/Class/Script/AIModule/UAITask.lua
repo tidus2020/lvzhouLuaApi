@@ -1,0 +1,2 @@
+---@class UAITask:UGameplayTask
+---@field OwnerController AAIController

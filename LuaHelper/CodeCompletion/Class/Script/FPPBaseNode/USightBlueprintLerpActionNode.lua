@@ -1,0 +1,8 @@
+---@class USightBlueprintLerpActionNode:USightActionLerpNode
+---@field BP_LerpEnd:fun(NodeOwner:USightScopeMgr,InLerpAlpha:float)
+---@field BP_LerpUpdate:fun(NodeOwner:USightScopeMgr,InLerpAlpha:float):bool
+---@field BP_LerpStart:fun(NodeOwner:USightScopeMgr,InLerpAlpha:float):bool
+---@field BP_GetNeedTickNode:fun():bool
+---@field BP_LeaveNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float)
+---@field BP_TickNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool
+---@field BP_EnterNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool

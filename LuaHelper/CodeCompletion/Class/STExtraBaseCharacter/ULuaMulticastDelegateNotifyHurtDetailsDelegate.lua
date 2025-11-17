@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyHurtDetailsDelegate
+---@field Add:fun(Callback:fun(FinalDamage:float,HurtDirection:FVector,HurtBodyType:EAvatarDamagePosition,HurtDamageType:EDamageType,HurtDamageDistance:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalDamage:float,HurtDirection:FVector,HurtBodyType:EAvatarDamagePosition,HurtDamageType:EDamageType,HurtDamageDistance:float),DelegateWrapper:UObject)

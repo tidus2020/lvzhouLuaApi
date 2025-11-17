@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePIOverlapPerFilter
+---@field Add:fun(Callback:fun(InteractOverlapDebugInfoList:FInteractOverlapDebugInfoList),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InteractOverlapDebugInfoList:FInteractOverlapDebugInfoList),DelegateWrapper:UObject)

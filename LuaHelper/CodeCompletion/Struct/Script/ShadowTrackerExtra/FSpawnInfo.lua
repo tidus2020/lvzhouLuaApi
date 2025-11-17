@@ -1,0 +1,7 @@
+---@class FSpawnInfo
+---@field BPPath FString
+---@field Loc FVector
+---@field Rot FRotator
+---@field ID int32
+---@field Count int32
+---@field RandRot int32

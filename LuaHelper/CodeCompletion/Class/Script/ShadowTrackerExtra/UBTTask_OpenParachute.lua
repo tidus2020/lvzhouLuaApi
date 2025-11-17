@@ -1,0 +1,1 @@
+---@class UBTTask_OpenParachute:UBTTaskNode_NewParachuteJumpBase

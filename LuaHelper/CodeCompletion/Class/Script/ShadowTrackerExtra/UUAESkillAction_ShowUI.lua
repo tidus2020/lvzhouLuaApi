@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ShowUI:UUAESkillAction
+---@field UIData FSkillAction_ShowUIData
+---@field bRemoveUIWhenPhaseEnd bool
+---@field bRemoveUIWhenSkillEnd bool

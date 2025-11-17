@@ -1,0 +1,5 @@
+---@class USTCharacterMovementMonitorBase:UObject
+---@field MonitorOwner USTCharacterMovementMonitor
+---@field MovementOwner USTCharacterMovementComponent
+---@field CharacterOwner ASTExtraPlayerCharacter
+---@field ControllerOwner ASTExtraPlayerController

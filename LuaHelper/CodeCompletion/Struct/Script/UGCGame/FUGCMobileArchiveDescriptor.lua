@@ -1,0 +1,6 @@
+---@class FUGCMobileArchiveDescriptor
+---@field ArchiveType EUGCMobileArchiveType
+---@field ArchiveCategory EUGCMobileArchiveCategory
+---@field ArchiveName FString
+---@field ArchiveID int64
+---@field TimeStamp int64

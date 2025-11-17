@@ -1,0 +1,8 @@
+---@class UAndroidPromotionMatchingRules:UObject
+---@field CPUMaxFreqBase int32
+---@field CPUMaxFreqRatio int32
+---@field MemorySizeInGBBase uint8
+---@field MemorySizeInGBRatio uint8
+---@field MaxAutoCalculate uint8
+---@field bAutoCalculate uint8
+---@field PromotionProfile ULuaArrayHelper

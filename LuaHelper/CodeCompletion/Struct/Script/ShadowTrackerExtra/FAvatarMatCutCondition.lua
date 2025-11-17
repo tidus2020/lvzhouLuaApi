@@ -1,0 +1,2 @@
+---@class FAvatarMatCutCondition
+---@field MatCutConfig int32

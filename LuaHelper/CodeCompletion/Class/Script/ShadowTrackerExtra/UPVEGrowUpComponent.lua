@@ -1,0 +1,4 @@
+---@class UPVEGrowUpComponent:UActorComponent
+---@field PlayerGrowthData ULuaMapHelper
+---@field TAttrModifyComponent UAttrModifyComponent
+---@field DataTableName FString

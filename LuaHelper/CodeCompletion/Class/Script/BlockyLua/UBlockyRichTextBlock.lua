@@ -1,0 +1,8 @@
+---@class UBlockyRichTextBlock:UTextLayoutWidget
+---@field SetText:fun(InText:FText)
+---@field GetText:fun():FText
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field Font FSlateFontInfo
+---@field Color FLinearColor
+---@field Decorators ULuaArrayHelper

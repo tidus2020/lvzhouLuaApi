@@ -1,0 +1,5 @@
+---@class FAnimationSharingScalability
+---@field UseBlendTransitions bool
+---@field MaximumNumberConcurrentBlends int32
+---@field bDynamicDisableSharing bool
+---@field DisableSharingBlendTime float

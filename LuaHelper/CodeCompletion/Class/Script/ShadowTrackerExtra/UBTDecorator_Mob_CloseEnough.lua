@@ -1,0 +1,5 @@
+---@class UBTDecorator_Mob_CloseEnough:UBTDecorator_BlackboardBase
+---@field AcceptableDistance float
+---@field bCheckDistanceIn2D bool
+---@field bReachTestIncludesAgentRadius bool
+---@field bReachTestIncludesGoalRadius bool

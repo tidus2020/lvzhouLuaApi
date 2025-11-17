@@ -1,0 +1,2 @@
+---@class UBTDecorator_UGC_Mob_Probability:UBTDecorator
+---@field ExecuteProbability FCustomBlackboardProperty_Float

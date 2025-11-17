@@ -1,0 +1,8 @@
+---@class UConcertActivityInterface:UInterface
+---@field GetActivityType:fun():EConcertActivityType
+---@field ConcertSequenceStop:fun()
+---@field IsActivityEnable:fun():bool
+---@field TriggerActivityEvent:fun(IsSyncData:bool,Data:FConcertSequenceEventData)
+---@field ConcertActivityJump:fun(InSeconds:float)
+---@field ConcertActivityEnd:fun()
+---@field ConcertActivityStart:fun()

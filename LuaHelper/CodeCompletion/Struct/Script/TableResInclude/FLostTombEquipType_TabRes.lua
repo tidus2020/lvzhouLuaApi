@@ -1,0 +1,4 @@
+---@class FLostTombEquipType_TabRes
+---@field TypeID int32
+---@field ArmorTypeName FString
+---@field WeaponTypeName FString

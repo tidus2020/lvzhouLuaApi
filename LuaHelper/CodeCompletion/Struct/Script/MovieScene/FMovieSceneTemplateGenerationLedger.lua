@@ -1,0 +1,4 @@
+---@class FMovieSceneTemplateGenerationLedger
+---@field LastTrackIdentifier FMovieSceneTrackIdentifier
+---@field TrackReferenceCounts ULuaMapHelper
+---@field TrackSignatureToTrackIdentifier ULuaMapHelper

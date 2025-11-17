@@ -1,0 +1,5 @@
+---@class FSkirtModifyListData
+---@field Modify_L FSkirtBoneModifyData
+---@field Modify_FL FSkirtBoneModifyData
+---@field Modify_R FSkirtBoneModifyData
+---@field Modify_FR FSkirtBoneModifyData

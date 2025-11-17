@@ -1,0 +1,3 @@
+---@class EReuseListDiffStyle
+---@field Vertical int32
+---@field Horizontal int32

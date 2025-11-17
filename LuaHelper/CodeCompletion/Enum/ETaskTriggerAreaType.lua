@@ -1,0 +1,11 @@
+---@class ETaskTriggerAreaType
+---@field ETTAT_City_Unknown int32
+---@field ETTAT_City_P int32
+---@field ETTAT_MilitaryBase int32
+---@field ETTAT_School int32
+---@field ETTAT_StMartin int32
+---@field ETTAT_City_Ebo int32
+---@field ETTAT_City_Lion int32
+---@field ETTAT_City_River int32
+---@field ETTAT_Quarry int32
+---@field ETTAT_Shami int32

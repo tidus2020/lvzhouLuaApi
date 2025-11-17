@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSendDeathMatchBattleResult
+---@field Add:fun(Callback:fun(bAbortedGame:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bAbortedGame:bool),DelegateWrapper:UObject)

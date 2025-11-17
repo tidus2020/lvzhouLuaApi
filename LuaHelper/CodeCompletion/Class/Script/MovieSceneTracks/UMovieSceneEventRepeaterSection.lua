@@ -1,0 +1,2 @@
+---@class UMovieSceneEventRepeaterSection:UMovieSceneNewEventSectionBase
+---@field Event FMovieSceneEventWrapper

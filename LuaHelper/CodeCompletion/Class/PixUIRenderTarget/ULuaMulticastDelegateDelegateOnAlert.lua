@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnAlert
+---@field Add:fun(Callback:fun(AlertMessage:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AlertMessage:FString),DelegateWrapper:UObject)

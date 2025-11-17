@@ -1,0 +1,11 @@
+---@class UMonsterProbeComponent:UGameModeProbeComponent
+---@field InitialItemTable:fun()
+---@field TimeToSpawnPawn int32
+---@field SpawnGroupInfoList ULuaArrayHelper
+---@field PawnTableData ULuaMapHelper
+---@field SpawnByCharacterData FSpawnByCharacterLocData
+---@field GroupId int32
+---@field SpawnDisRang int32
+---@field RefreshMonsterParm_NoMeetEnemiesTime int32
+---@field RefreshMonsterParm_DistanceFromPlayers float
+---@field RefreshMonsterParm_RemainHealthRatio float

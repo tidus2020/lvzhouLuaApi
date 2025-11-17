@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOccupationIDChangeDelegate
+---@field Add:fun(Callback:fun(HeroID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HeroID:int32),DelegateWrapper:UObject)

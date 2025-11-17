@@ -1,0 +1,10 @@
+---@class ASTExtraBlackCatVehicle:ASTExtraWheeledVehicle
+---@field SendToServerClientInitOK:fun()
+---@field OnBoostJump:fun()
+---@field RspBoostJump:fun()
+---@field ReqServerBoostJump:fun()
+---@field BoostImpulse FVector
+---@field BoostCD float
+---@field BoostMinVelocity float
+---@field BoostCDTimer float
+---@field Sfx_BlackCat_BoostJump UAkAudioEvent

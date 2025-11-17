@@ -1,0 +1,4 @@
+---@class USsfSceneImportFactory:UFactory
+---@field SceneImportOptions USsfSceneImportOptions
+---@field SceneImportOptionsStaticMesh USsfSceneImportOptionsStaticMesh
+---@field StaticMeshImportData USsfStaticMeshImportData

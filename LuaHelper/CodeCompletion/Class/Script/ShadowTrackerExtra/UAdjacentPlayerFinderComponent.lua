@@ -1,0 +1,12 @@
+---@class UAdjacentPlayerFinderComponent:UActorComponent
+---@field IsTargetPlayer:fun(Player:ASTExtraBaseCharacter):bool
+---@field GetFinderCenterLoc:fun():FVector
+---@field BuildAdjacentPlayersByControllerServer:fun()
+---@field BuildAdjacentPlayersByOverlap:fun()
+---@field SetFinderRadius:fun(NewRadius:float,bUpdatePlayerCollection:bool)
+---@field GetFoundPlayers:fun():ULuaArrayHelper
+---@field FinderRadius float
+---@field bFindByControllerOnServer bool
+---@field OnPlayerEnter ULuaMulticastDelegateOnPlayerEnter
+---@field OnPlayerLeave ULuaMulticastDelegateOnPlayerLeave
+---@field OnPostHandleFoundPlayersChange ULuaMulticastDelegateOnPostHandleFoundPlayersChange

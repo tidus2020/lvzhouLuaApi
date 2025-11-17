@@ -1,0 +1,20 @@
+---@class ULobbyResidentResMgr:UObject
+---@field GetCurrentMemory:fun():ULuaArrayHelper
+---@field StaticInitResidentResMap fun()
+---@field StaticRegisterResObjByPath fun(ObjKey:FString,Path:FString)
+---@field StaticRegisterResObj fun(ObjKey:FString,InObj:UObject)
+---@field StaticClearResidentRes fun()
+---@field RegisterResObjByPath:fun(ObjKey:FString,Path:FString)
+---@field ClearResidentRes:fun()
+---@field RegisterLOD00AvatarResInner:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterAvatarResInner:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterAvatarRes:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterResInner:fun(ObjKey:FString,InObj:UObject)
+---@field RegisterLOD00SSSMatInner:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterSSSMatInner:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterSSSMat:fun(CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field RegisterResByType:fun(ResType:FName,CAC:UCharacterAvatarComponent,ObjKey:FString,InObj:UObject)
+---@field ReleaseLowestPriorityObject:fun()
+---@field InitResidentResMap:fun()
+---@field GetInstance fun():ULobbyResidentResMgr
+---@field CurResidentResMap ULuaMapHelper

@@ -1,0 +1,14 @@
+---@class FLobbyWeaponMaterialConfig
+---@field SlotName FName
+---@field Material UMaterialInterface
+---@field bEnableBaseMatReplace bool
+---@field BaseMaterial UMaterialInterface
+---@field MaterialPath FSoftObjectPath
+---@field OldMaterialPath FSoftObjectPath
+---@field BaseMaterialPath FSoftObjectPath
+---@field OldBaseMaterialInsPath FSoftObjectPath
+---@field bUseOldConfig bool
+---@field MaterialIns UMaterialInterface
+---@field OldMaterialIns UMaterialInterface
+---@field BaseMaterialIns UMaterialInterface
+---@field OldBaseMaterialIns UMaterialInterface

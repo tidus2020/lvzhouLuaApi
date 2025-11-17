@@ -1,0 +1,1 @@
+---@class UWeaponSlot_GrenadeWeapon:UWeaponSlotBase

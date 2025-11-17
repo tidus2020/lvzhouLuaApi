@@ -1,0 +1,4 @@
+---@class FHLODProxyMesh
+---@field LODActor ALODActor
+---@field StaticMesh UStaticMesh
+---@field Key FName

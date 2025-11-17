@@ -1,0 +1,5 @@
+---@class FWonderfulCutContinuousKillOutputData
+---@field BeginTimeSecs float
+---@field EndTimeSecs float
+---@field KillNum int32
+---@field FarthestKillDistance float

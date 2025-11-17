@@ -1,0 +1,2 @@
+---@class FMovieSceneTransformMask
+---@field Mask uint32

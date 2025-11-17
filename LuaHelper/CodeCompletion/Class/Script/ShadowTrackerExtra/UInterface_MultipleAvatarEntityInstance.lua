@@ -1,0 +1,7 @@
+---@class UInterface_MultipleAvatarEntityInstance:UInterface
+---@field IsCloneInstance:fun():bool
+---@field SetIsCloneInstance:fun(InIsCloneInstance:bool)
+---@field IsMainInstance:fun():bool
+---@field SetIsMainInstance:fun(InIsMainInstance:bool)
+---@field GetInstanceSlotID:fun():int32
+---@field SetInstanceSlotID:fun(InCloneSlotID:int32)

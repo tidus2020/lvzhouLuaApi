@@ -1,0 +1,4 @@
+---@class FLastLiftRepMovement
+---@field LocationOffset FVector
+---@field RelativeScale3D FVector
+---@field RotationOffset FRotator

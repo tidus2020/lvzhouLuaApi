@@ -1,0 +1,10 @@
+---@class FWeaponShootItemData
+---@field WeaponID FItemDefineID
+---@field ShootType uint8
+---@field ShootTime float
+---@field ShootTimePlayerPos FVector
+---@field ShootID uint32
+---@field PelletID int32
+---@field HitPos int32
+---@field ShootRange int32
+---@field AutoAimTarget AActor

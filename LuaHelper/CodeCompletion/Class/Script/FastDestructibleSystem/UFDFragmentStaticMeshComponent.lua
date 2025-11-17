@@ -1,0 +1,3 @@
+---@class UFDFragmentStaticMeshComponent:UStaticMeshComponent
+---@field InstanceID int32
+---@field FragmentID int32

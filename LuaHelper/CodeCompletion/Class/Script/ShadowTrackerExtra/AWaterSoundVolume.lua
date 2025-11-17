@@ -1,0 +1,2 @@
+---@class AWaterSoundVolume:AActor
+---@field VolumeAreaList ULuaArrayHelper

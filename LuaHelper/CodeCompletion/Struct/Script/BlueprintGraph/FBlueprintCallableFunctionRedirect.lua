@@ -1,0 +1,6 @@
+---@class FBlueprintCallableFunctionRedirect
+---@field ClassName FString
+---@field OldFunctionName FString
+---@field NewFunctionName FString
+---@field BlueprintParamName FString
+---@field ClassParamName FString

@@ -1,0 +1,6 @@
+---@class ERestrictedDamageType
+---@field Default int32 @ 伤害类型
+---@field ShootDamage int32 @ 伤害类型
+---@field MeleeDamage int32 @ 伤害类型
+---@field SkillDamage int32 @ 伤害类型
+---@field VehicleDamage int32 @ 伤害类型

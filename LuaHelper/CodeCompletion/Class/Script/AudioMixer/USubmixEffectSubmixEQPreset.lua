@@ -1,0 +1,3 @@
+---@class USubmixEffectSubmixEQPreset:USoundEffectSubmixPreset
+---@field SetSettings:fun(InSettings:FSubmixEffectSubmixEQSettings)
+---@field Settings FSubmixEffectSubmixEQSettings

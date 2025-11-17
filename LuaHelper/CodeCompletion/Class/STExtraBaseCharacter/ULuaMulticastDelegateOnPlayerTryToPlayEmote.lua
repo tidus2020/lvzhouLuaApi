@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerTryToPlayEmote
+---@field Add:fun(Callback:fun(EmoteId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EmoteId:int32),DelegateWrapper:UObject)

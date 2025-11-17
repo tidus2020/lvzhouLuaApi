@@ -1,0 +1,6 @@
+---@class FCustomChannelSetup
+---@field Channel ECollisionChannel
+---@field Name FName
+---@field DefaultResponse ECollisionResponse
+---@field bTraceType bool
+---@field bStaticObject bool

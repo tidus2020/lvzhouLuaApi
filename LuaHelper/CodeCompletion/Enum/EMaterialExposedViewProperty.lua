@@ -1,0 +1,9 @@
+---@class EMaterialExposedViewProperty
+---@field MEVP_BufferSize int32
+---@field MEVP_FieldOfView int32
+---@field MEVP_TanHalfFieldOfView int32
+---@field MEVP_ViewSize int32
+---@field MEVP_WorldSpaceViewPosition int32
+---@field MEVP_WorldSpaceCameraPosition int32
+---@field MEVP_ViewportOffset int32
+---@field MEVP_MAX int32

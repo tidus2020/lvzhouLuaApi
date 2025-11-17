@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerAttrChangeDelegate
+---@field Add:fun(Callback:fun(AttrName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttrName:FString),DelegateWrapper:UObject)

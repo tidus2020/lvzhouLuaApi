@@ -1,0 +1,9 @@
+---@class FGameAttributeDefinition
+---@field DefinitionEditorData FAttrDefinitionEditorData
+---@field AttributeName FString
+---@field DefaultValue float
+---@field MinValue float
+---@field MaxValue float
+---@field Comment FString
+---@field ValueType EGameAttributeValueType
+---@field bEnableReplicate bool

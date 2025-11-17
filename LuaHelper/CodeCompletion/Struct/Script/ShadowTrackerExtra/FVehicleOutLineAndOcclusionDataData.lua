@@ -1,0 +1,10 @@
+---@class FVehicleOutLineAndOcclusionDataData
+---@field fOutLineAndOcclusionThickness float
+---@field bSameCampOutLineActive bool
+---@field bSameCampOcclusionActive bool
+---@field SameCampOutLineColor FColor
+---@field SameCampOcclusionColor FColor
+---@field bDifferentCampOutLineActive bool
+---@field bDifferentCampOcclusionActive bool
+---@field DifferentCampOutLineColor FColor
+---@field DifferentCampOcclusionColor FColor

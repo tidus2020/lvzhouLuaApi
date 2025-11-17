@@ -1,0 +1,4 @@
+---@class UUTSkillAction_Lua:UUTSkillAction
+---@field LuaFile FString
+---@field Params ULuaArrayHelper
+---@field ExPropertyList ULuaArrayHelper

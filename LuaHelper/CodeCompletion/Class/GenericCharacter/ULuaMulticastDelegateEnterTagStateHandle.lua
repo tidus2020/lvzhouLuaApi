@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEnterTagStateHandle
+---@field Add:fun(Callback:fun(StateComp:TScriptInterface,State:FGameplayTag),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StateComp:TScriptInterface,State:FGameplayTag),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class ETextureSourceArtType
+---@field TSAT_Uncompressed int32
+---@field TSAT_PNGCompressed int32
+---@field TSAT_DDSFile int32
+---@field TSAT_MAX int32

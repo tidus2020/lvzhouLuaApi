@@ -1,0 +1,2 @@
+---@class FConstructionObjectManagerUnit
+---@field ConstructionObjMap ULuaMapHelper

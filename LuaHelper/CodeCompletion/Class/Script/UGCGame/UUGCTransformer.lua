@@ -1,0 +1,6 @@
+---@class UUGCTransformer:UObject
+---@field GetParentWorldTransform:fun(InSceneComponent:USceneComponent):FTransform
+---@field SetWorldTransform:fun(InSceneComponent:USceneComponent,RelativeTransform:FTransform,bMoveTarget:bool)
+---@field SetRelativeTransform:fun(InSceneComponent:USceneComponent,RelativeTransform:FTransform,MotionCenter:FTransform,bMoveTarget:bool)
+---@field GetRelativeTransform:fun(InSceneComponent:USceneComponent):FTransform
+---@field CharacterInteractiveObjectMover FCharacterInteractiveObjectMover

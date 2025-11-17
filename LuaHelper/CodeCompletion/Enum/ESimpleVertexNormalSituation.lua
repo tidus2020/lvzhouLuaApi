@@ -1,0 +1,6 @@
+---@class ESimpleVertexNormalSituation
+---@field SVNS_None int32
+---@field SVNS_UsedInFullyRough int32
+---@field SVNS_UsedInNonMetalAndFullyRough int32
+---@field SVNS_Always int32
+---@field SVNS_MAX int32

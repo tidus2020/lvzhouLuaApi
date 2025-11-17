@@ -1,0 +1,3 @@
+---@class FSimpleCameraInfo
+---@field Location FVector
+---@field Forward FVector

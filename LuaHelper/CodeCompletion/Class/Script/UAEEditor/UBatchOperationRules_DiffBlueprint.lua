@@ -1,0 +1,5 @@
+---@class UBatchOperationRules_DiffBlueprint:UBatchOperationCommandlet
+---@field FirstDatetime FDateTime
+---@field LastDatetime FDateTime
+---@field SavePath FString
+---@field SaveName FString

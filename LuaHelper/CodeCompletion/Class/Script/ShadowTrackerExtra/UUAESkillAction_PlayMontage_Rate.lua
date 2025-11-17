@@ -1,0 +1,6 @@
+---@class UUAESkillAction_PlayMontage_Rate:UUAESkillAction_PlayMontage
+---@field bUseValue bool
+---@field PlayRate float
+---@field EstimatedTimeKey FUAEBlackboardKeySelector
+---@field PlayRateDeviation float
+---@field PlayTimeDeviation float

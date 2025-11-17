@@ -1,0 +1,6 @@
+---@class ESplinePointType
+---@field Linear int32
+---@field Curve int32
+---@field Constant int32
+---@field CurveClamped int32
+---@field CurveCustomTangent int32

@@ -1,0 +1,2 @@
+---@class UGameMagnitudeCalculationBase:UObject
+---@field ResetCalculationData:fun()

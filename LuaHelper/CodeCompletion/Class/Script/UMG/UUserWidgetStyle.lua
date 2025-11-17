@@ -1,0 +1,11 @@
+---@class UUserWidgetStyle:UDataAsset
+---@field StylesInfo ULuaArrayHelper
+---@field bShouldHidenJoystick bool
+---@field bShowHidenJoystick_NoDestory bool
+---@field bShouldHidenCrosshair bool
+---@field bUseBLEBlackList bool
+---@field BLEBlackList ULuaArrayHelper
+---@field bShouldReport bool
+---@field UnloadDurationTime float
+---@field IsPCUIStyle bool
+---@field UnloadTimerHandle FTimerHandle

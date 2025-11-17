@@ -1,0 +1,5 @@
+---@class UUAECopyParamsCommandlet:UCommandlet
+---@field ClassPathConfig FName
+---@field ParentClassNameConfig FName
+---@field StructNameConfig FName
+---@field ArrayNameConfig FName

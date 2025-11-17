@@ -1,0 +1,4 @@
+---@class ULobbyAddByDeltaAction:ULobbyBaseAction
+---@field StepLength float
+---@field MinValue float
+---@field MaxValue float

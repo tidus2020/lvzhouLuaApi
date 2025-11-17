@@ -1,0 +1,3 @@
+---@class FCollectedEventDataInfo
+---@field CollectingEventDataRequiredUId uint64
+---@field CollectedEventType int32

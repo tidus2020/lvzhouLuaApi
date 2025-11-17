@@ -1,0 +1,5 @@
+---@class EPinContainerType
+---@field None int32
+---@field Array int32
+---@field Set int32
+---@field Map int32

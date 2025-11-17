@@ -1,0 +1,2 @@
+---@class UStatePC_InExPlane:UStatePC
+---@field ReloadParachutingUI:fun()

@@ -1,0 +1,3 @@
+---@class UMarkTexturesNotUsedLogic:UObject
+---@field bDisableResavingByConfig bool
+---@field TexturePathsDisabledResaving ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class USTExtraAnimFMObj_GenericCharacterAimOffset:USTExtraAnimFMObj_GenericCharacterBase
+---@field AORotOrig FRotator
+---@field AORotLerped FRotator

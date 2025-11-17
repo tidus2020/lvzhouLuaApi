@@ -1,0 +1,3 @@
+---@class UAKEventDisableInterface:UInterface
+---@field ShouldDisableAK:fun():bool
+---@field ShouldOverrideAK:fun():EAKEventDisableType

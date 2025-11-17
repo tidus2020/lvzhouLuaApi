@@ -1,0 +1,20 @@
+---@class FAKAudioStat_BP
+---@field ProjectName FString
+---@field UserID FString
+---@field Profile int32
+---@field DefaultMemorySize float
+---@field DefaultPeakRatio float
+---@field EngineMemorySize float
+---@field EnginePeakRatio float
+---@field MediaMemorySize float
+---@field MediaUsedRatio float
+---@field TotMemorySize float
+---@field TotUsedRatio float
+---@field numRegisteredObjects int32
+---@field numPlayingsIDs int32
+---@field uCommandQueueActualSize int32
+---@field fCommandQueuePercentageUsed float
+---@field fDSPUsage float
+---@field fAudioThread float
+---@field ErrorCount int32
+---@field ErrorCode ULuaArrayHelper

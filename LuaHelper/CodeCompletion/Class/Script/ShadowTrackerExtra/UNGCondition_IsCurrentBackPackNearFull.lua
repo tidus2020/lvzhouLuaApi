@@ -1,0 +1,2 @@
+---@class UNGCondition_IsCurrentBackPackNearFull:USTNewbieGuideConditionBase
+---@field WightPercent float

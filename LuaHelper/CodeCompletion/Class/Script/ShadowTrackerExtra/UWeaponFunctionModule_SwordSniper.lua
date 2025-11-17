@@ -1,0 +1,4 @@
+---@class UWeaponFunctionModule_SwordSniper:UWeaponFunctionModuleBase
+---@field ChangeCurShootModeOnServer:fun(ShootMode:ESwordSniperShootMode)
+---@field RPC_Server_ToggleShootMode:fun()
+---@field CurShootMode ESwordSniperShootMode

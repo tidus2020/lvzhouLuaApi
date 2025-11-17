@@ -1,0 +1,5 @@
+---@class EEarlyZPass
+---@field None int32
+---@field OpaqueOnly int32
+---@field OpaqueAndMasked int32
+---@field Auto int32

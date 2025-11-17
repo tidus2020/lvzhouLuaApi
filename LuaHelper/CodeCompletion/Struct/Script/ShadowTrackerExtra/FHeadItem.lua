@@ -1,0 +1,3 @@
+---@class FHeadItem
+---@field PlayerName FString
+---@field HeadItemWidget UOBModePositionWidget

@@ -1,0 +1,31 @@
+---@class UTargetPickerEffect_ScreenArea:UTargetPickerEffectBase
+---@field DrawHUD:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas)
+---@field bUseScreenCenterAsCalcCenter bool
+---@field CalcCenterViewportScale FVector2D
+---@field ScreenSize_Radius float
+---@field ScreenSize_BoxSize FVector2D
+---@field bBasedGMPUIAreaQuery bool
+---@field LeftTopScreenAreaPos FVector2D
+---@field RightBottomScreenAreaPos FVector2D
+---@field GMPUIAreaQueryInterval float
+---@field PickTargetTemplateList ULuaArrayHelper
+---@field MaxPickDistance float
+---@field bIgnoreTeammate bool
+---@field PickConditionEffectList ULuaArrayHelper
+---@field MeshLockSocketName FName
+---@field bUseObjectPositionWidgetTargetInterface bool
+---@field BlockCheckEffectWrapperList ULuaArrayHelper
+---@field TargetLockMarkTexture UTexture2D
+---@field TargetLockMarkTextureNormalizeUVStart FVector2D
+---@field TargetLockMarkTextureNormalizeUVDimension FVector2D
+---@field TargetLockMarkTextureDrawSize FVector2D
+---@field TargetLockMarkDrawColor FLinearColor
+---@field TargetLockMarkScaleDisCurve UCurveFloat
+---@field DrawHUDConditionEffectList ULuaArrayHelper
+---@field LockFrameCornerLineSize FVector2D
+---@field BoxFrameTexture UTexture2D
+---@field BoxFrameDrawColor FLinearColor
+---@field PickTargetDrawColor FLinearColor
+---@field PickTargetDrawBoxSize FVector2D
+---@field CurGMPUIAreaQueryInterval float
+---@field UpdateDeltaTime float

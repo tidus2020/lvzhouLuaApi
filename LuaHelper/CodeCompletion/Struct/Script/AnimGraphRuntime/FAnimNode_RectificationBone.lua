@@ -1,0 +1,8 @@
+---@class FAnimNode_RectificationBone
+---@field BoneToModify FBoneReference
+---@field DestinRotation FRotator
+---@field BeginOffsetRotation FRotator
+---@field EndOffsetRotation FRotator
+---@field BaseBoneCached FCachedBoneParamInfo
+---@field BoneCachedOffsetList ULuaArrayHelper
+---@field AutoSortCacheList bool

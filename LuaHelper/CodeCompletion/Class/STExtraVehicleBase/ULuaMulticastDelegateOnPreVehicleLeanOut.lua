@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreVehicleLeanOut
+---@field Add:fun(Callback:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter),DelegateWrapper:UObject)

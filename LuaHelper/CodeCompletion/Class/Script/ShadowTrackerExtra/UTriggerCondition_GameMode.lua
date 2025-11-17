@@ -1,0 +1,3 @@
+---@class UTriggerCondition_GameMode:UTriggerCondition_Task
+---@field SetGameModeType:fun(GameModeType:EGameModeType)
+---@field SpecifiedGameModeType EGameModeType

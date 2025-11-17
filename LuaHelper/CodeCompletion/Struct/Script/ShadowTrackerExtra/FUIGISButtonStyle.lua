@@ -1,0 +1,4 @@
+---@class FUIGISButtonStyle
+---@field ButtonText FText
+---@field SpritePath UObject
+---@field ButtonTemplate UClass

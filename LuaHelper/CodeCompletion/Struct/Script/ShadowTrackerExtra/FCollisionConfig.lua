@@ -1,0 +1,9 @@
+---@class FCollisionConfig
+---@field MechanicalArmType EMechanicalArmType
+---@field ShapeConfigs ULuaArrayHelper
+---@field RotationNum int32
+---@field LocOffsetNum int32
+---@field CachedShapeRotation ULuaArrayHelper
+---@field CachedShapeLocationOffset ULuaArrayHelper
+---@field CachedQueryShapeRotation ULuaArrayHelper
+---@field CachedQueryShapeLocationOffset ULuaArrayHelper

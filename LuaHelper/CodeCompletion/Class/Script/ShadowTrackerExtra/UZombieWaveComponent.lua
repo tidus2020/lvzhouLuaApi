@@ -1,0 +1,6 @@
+---@class UZombieWaveComponent:UTimerRegistComponent
+---@field ModifyZombieWaveTime:fun(Index:int32,WarningTime:float,SpawnTime:float)
+---@field SpawnZombieWave:fun(index:int32)
+---@field WarningZombieWave:fun(index:int32)
+---@field InitZombieWaveTimer:fun()
+---@field ConfigDatas ULuaArrayHelper

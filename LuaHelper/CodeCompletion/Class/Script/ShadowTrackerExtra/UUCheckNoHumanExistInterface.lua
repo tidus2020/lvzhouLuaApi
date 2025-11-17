@@ -1,0 +1,2 @@
+---@class UUCheckNoHumanExistInterface:UInterface
+---@field CustomCheckNoHumanExistSelf:fun():bool

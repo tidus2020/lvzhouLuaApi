@@ -1,0 +1,10 @@
+---@class FModifyBoneConstraint
+---@field Bone1 FBoneReference
+---@field Bone2 FBoneReference
+---@field bOverrideCompliance bool
+---@field ComplianceType EXPBDComplianceType
+---@field ModifyBoneIndex1 int32
+---@field ModifyBoneIndex2 int32
+---@field Length float
+---@field bIsDummy bool
+---@field Lambda float

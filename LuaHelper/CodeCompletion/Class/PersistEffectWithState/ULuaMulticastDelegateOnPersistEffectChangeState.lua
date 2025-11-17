@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPersistEffectChangeState
+---@field Add:fun(Callback:fun(LeaveState:FName,EnterState:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LeaveState:FName,EnterState:FName),DelegateWrapper:UObject)

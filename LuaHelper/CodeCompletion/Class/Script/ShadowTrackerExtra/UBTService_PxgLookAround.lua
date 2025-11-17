@@ -1,0 +1,5 @@
+---@class UBTService_PxgLookAround:UBTService
+---@field RotationSpeed FVector2D
+---@field RotationAngle FVector2D
+---@field WaitTimeWhenStop FVector2D
+---@field AcceptToleranceInDegree float

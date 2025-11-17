@@ -1,0 +1,114 @@
+---@class UVehicleAvatarComponent:UAvatarComponent
+---@field CheckIfEnableConvertToStaticMesh:fun(GEnableConvertStaticMeshComponent:int32):bool
+---@field IsOptimizationOpen:fun():bool
+---@field GetComponentsForRSS:fun(SkeletalMeshComponents:ULuaArrayHelper,StaticMeshComponents:ULuaArrayHelper,MasterComponent:UMeshComponent,SlotIDArray:ULuaArrayHelper,MasterSlotID:int32,bIsHeadNeedConverted:bool):ULuaArrayHelper:ULuaArrayHelper:UMeshComponent:ULuaArrayHelper:int32:bool
+---@field CheckIsFlowLightAvatar:fun():bool
+---@field AvatarSourceDownloadFinished:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field OnClientModeIDChangedForAvatarDownload:fun(ClientModeID:int32)
+---@field OnGameModeStateChangedForAvatarDownload:fun(InNewGameState:FName)
+---@field OnGameModeIDChangedForAvatarDownload:fun(GameModeID:FString)
+---@field HandleGameStateClassChangedForAvatarDownload:fun(InGameStateName:FString)
+---@field TryDownloadNotExistAvatarResponse:fun(InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback):bool
+---@field TryStopDownloadNotExistAvatar:fun()
+---@field TryDownloadNotExistAvatar:fun(InAvatarDownloadType:EAvatarDownloadSourceType,bAutoDownload:bool):bool
+---@field GetAvatarDownloadManager:fun():UAvatarDownloadManager
+---@field FindCacheParticleSystemComponent:fun(Index:int32):UParticleSystemComponent
+---@field RemoveVehicleAvatarAbilityItems:fun(InBackpackVehicleHandle:UBackpackVehicleHandle)
+---@field AddVehicleAvatarAbilityItems:fun(InBackpackVehicleHandle:UBackpackVehicleHandle)
+---@field ClientBuildAssociations:fun(InLoadedHandleList:ULuaArrayHelper)
+---@field GetAbilityIDsFromAdditionalData:fun():ULuaArrayHelper
+---@field ApplyVehicleUISkin:fun(Widget:UUAEUserWidget,Force:bool)
+---@field GetVehicleUISkinHandle:fun():UBackpackVehicleUISkinHandle
+---@field OnShowNewMeshAvatarInBigWorldTimeOut:fun()
+---@field OnShowNewMeshAvatarInBigWorld:fun(NeedClearTimer:bool)
+---@field CreateHideDefaultMeshTimer:fun()
+---@field ProcessHideDefaultMeshInBigWorld:fun()
+---@field GetEntityBP_Internal:fun(SubSlotIDList:ULuaArrayHelper):ULuaMapHelper,ULuaArrayHelper
+---@field GetEnableEntityBP:fun():bool
+---@field GetAdditionalDataBySlot:fun(InSlotID:int32):FSyncAdditionDataArray
+---@field OnRep_AvatarMeshChanged:fun()
+---@field NetSyncData:fun(slot:int32,type:ESyncOperation,handle:UBattleItemHandleBase)
+---@field GetAvatarStrategyProxy:fun(InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field GetComponetRenderAssets:fun(DesiredResList:ULuaArrayHelper)
+---@field IsVehicleMatHighDeviceQuality:fun(meshPack:FVehicleMeshCfg):bool
+---@field OnTickCurveMaterial fun(InMesh:USkeletalMeshComponent,CurveDataMap:ULuaMapHelper,MatDataMap:ULuaMapHelper,LerpIntervalTime:float)
+---@field SetDMIParamByNames fun(DataMap:ULuaMapHelper,InMesh:USkeletalMeshComponent,InValue:float,InState:EAvatarVehicleStatus,InNames:FVehicleAvatarMaterialName)
+---@field OnTickAvatarMaterial fun(InVehicle:ASTExtraWheeledVehicle,InMinRunSpeed:float,InIsRun:bool,InIsBrake:bool,NeedUpdateRun:bool,NeedUpdateBrake:bool)
+---@field InitCurveCurveData fun(OutData:FVehicleAvatarMaterialCurveData,MatData:FVehicleAvatarMaterialData,InState:EAvatarVehicleStatus)
+---@field UpdateMatDataValue fun(DataMap:ULuaMapHelper,InName:FVehicleAvatarMaterialName,InValue:float,InState:EAvatarVehicleStatus)
+---@field UpdateCurveTickData fun(DataMap:ULuaMapHelper,InName:FVehicleAvatarMaterialName,InTime:float,InCurValue:float,InSpeed:float)
+---@field AddOrUpdateCurveTickData fun(DataMap:ULuaMapHelper,InData:FVehicleAvatarMaterialData,InCurState:EAvatarVehicleStatus)
+---@field IsVaildVehicleAvatarMaterialData fun(InData:FVehicleAvatarMaterialData):bool
+---@field GetAvatarVehicleMatPingPongValue fun(CurValue:float,StartValue:float,EndValue:float,DeltaTime:float,LoopSpeed:float):float
+---@field GetAvatarVehicleMatLoopValue fun(CurValue:float,StartValue:float,EndValue:float,DeltaTime:float,LoopSpeed:float):float
+---@field GetAvatarVehicleMatLerpValue fun(StartValue:float,EndValue:float,CurTime:float,AverageLerpSpeed:float,ValueCurve:UCurveFloat):float
+---@field GetVaildAvatarVehicleStatus fun(VehicleStatus:ULuaArrayHelper,ItemHandleStatus:ULuaArrayHelper):EAvatarVehicleStatus
+---@field PrepareRenderAssets:fun(MeshPack:FVehicleMeshCfg,MaterialAssets:ULuaArrayHelper):FVehicleMeshCfg:ULuaArrayHelper
+---@field SetVehicleSkinTrigger:fun(InVehicleSkinTrigger:AActor)
+---@field IsUseDefaultAvatar:fun():bool
+---@field EnterMeshMode:fun(MeshMode:EVehicleMeshMode)
+---@field EnterScopeMode:fun()
+---@field ExitFPPMode:fun()
+---@field UpdateAvatarMaterialEffect:fun()
+---@field OnDetailMeshLoaded:fun(AssetRef:ULuaArrayHelper,AsyncLoadID:int32,MeshMode:EVehicleMeshMode)
+---@field EnterFPPMode:fun()
+---@field IsTPPMode:fun():bool
+---@field GetMeshComponentBySlotID:fun(slotID:int32):UMeshComponent
+---@field GetAdvancedMaterial:fun(MeshPack:FVehicleMeshCfg):UMaterialInstance,FVehicleMeshCfg
+---@field GetPendantMaterial:fun(PendantPack:FVehiclePendantConfig,MatList:ULuaArrayHelper):FVehiclePendantConfig:ULuaArrayHelper
+---@field GetMaterial:fun(MeshPack:FVehicleMeshCfg,MatList:ULuaArrayHelper):FVehicleMeshCfg:ULuaArrayHelper
+---@field GetSkeletalMesh:fun(MeshPack:FVehicleMeshCfg):USkeletalMesh,FVehicleMeshCfg
+---@field GetMeshResRef:fun(handle:UBattleItemHandleBase,AssetRef:FSoftObjectPath,bUseLod00:bool,bExtraConfig:bool,InIsIgnoreBodyTypeVariant:bool):bool,FSoftObjectPath
+---@field ApplyBrokenEffect:fun()
+---@field OnAsyncLoadMeshList:fun(AssetRef:ULuaArrayHelper,AsyncLoadID:int32)
+---@field LoadMeshListAsync:fun(handleList:ULuaArrayHelper,needDirectLoad:bool):bool,ULuaArrayHelper
+---@field PreFiltHandles:fun(AvatarHandle:UBattleItemHandleBase,SyncData:FMeshSynDataFlag,InMatchCounter:int32):bool,FMeshSynDataFlag
+---@field PushHandlesToPipeline:fun(HandleList:ULuaArrayHelper)
+---@field OnItemHandleListLoaded:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field ResetAttachmentParent:fun()
+---@field ApplyMaterial:fun(itemHandle:UBattleItemHandleBase,meshComp:UMeshComponent)
+---@field ApplySkeletalMeshByID:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field ClearMeshBySlot:fun(slot:int32,putDefault:bool)
+---@field ClearMeshByItemHandle:fun(itemHandle:UBattleItemHandleBase)
+---@field PutOffEquimentByResID:fun(resID:int32):bool
+---@field PutOnEquipmentByResID:fun(resID:int32):bool
+---@field IsMultipleAvatarInstanceAvatarHandle:fun(InItemHandleBase:UBattleItemHandleBase):bool
+---@field PutonEquipmentByAssignedSlotID:fun(InItemHandle:UBattleItemHandleBase,InAssignedSlotID:int32,InIsCloneEntityInstance:bool):bool
+---@field TryCloneEntityForMultipleInstanceHandle:fun(InMainEntity:UAvatarEntity,InMultipleEntityInstanceHandle:UBattleItemHandleBase):bool
+---@field PutOnEquipmentByItemHandle:fun(itemHandle:UBattleItemHandleBase,skMesh:USkeletalMesh,stMesh:UStaticMesh,InInstanceID:int32):bool
+---@field PutOnMasterComponentByItemHandleAndSetFlowLightIndex:fun(Index:int32,itemHandle:UBattleItemHandleBase,skMesh:USkeletalMesh):bool
+---@field PutOnMasterComponentByItemHandle:fun(itemHandle:UBattleItemHandleBase,skMesh:USkeletalMesh):bool
+---@field ReloadItemHandle:fun(BaseHandle:UBattleItemHandleBase):UBattleItemHandleBase
+---@field CheckSlotIsEquipped:fun(slotID:int32):bool
+---@field CheckIsAlreadyEquipped:fun(defineID:FItemDefineID):bool
+---@field DefaultAttachmentMeshID ULuaMapHelper
+---@field PutOffMeshIfLeave bool
+---@field PutOffAttachIfLeave bool
+---@field VehicleSlotNameMap ULuaMapHelper
+---@field bEnableCheckHandleLoaded bool
+---@field bApplyOriginGear bool
+---@field bForceApplyOriginVelocity bool
+---@field bApplyAllWheelRotationSpeed bool
+---@field bApplyAllRigidBodyOriginVelocity bool
+---@field WheelRotationSpeed ULuaArrayHelper
+---@field CurGearBeforeRenderEntity int32
+---@field RawEngineSpeedBeforeRenderEntity float
+---@field VehicleMeshMode EVehicleMeshMode
+---@field DefultAvatarRes FDefaultAvatarRes
+---@field DefaultAvatarID FItemDefineID
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field VehicleSkinTrigger AActor
+---@field TempMultipleInstanceCounterMap ULuaMapHelper
+---@field bEntityBPEnable bool
+---@field EntityBP ULuaMapHelper
+---@field bEnableAvatarCompBP bool
+---@field bEnableHideDefaultMeshInBigWorld bool
+---@field HideDefaultMeshMaxTime float
+---@field bOnHidenDefaultMesh bool
+---@field VehicleUISkinTag FName
+---@field VehicleUISkinHandle UBackpackVehicleUISkinHandle
+---@field AbilitiesAssociation ULuaMapHelper
+---@field SynData ULuaArrayHelper
+---@field SynDataID ULuaArrayHelper
+---@field CachedVehicleSkinAvatarList ULuaArrayHelper
+---@field CachedVehicleSkinAbilityList ULuaArrayHelper

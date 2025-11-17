@@ -1,0 +1,2 @@
+---@class FResidentResMap
+---@field CurResHandleMap ULuaMapHelper

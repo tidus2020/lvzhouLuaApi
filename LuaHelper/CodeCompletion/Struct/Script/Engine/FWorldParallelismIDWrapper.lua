@@ -1,0 +1,2 @@
+---@class FWorldParallelismIDWrapper
+---@field WorldParallelismID uint32

@@ -1,0 +1,15 @@
+---@class FAISamplingGlobalInfo
+---@field CircleIndex int32
+---@field GameElapsedTime uint32
+---@field RealAICount uint32
+---@field FakeAICount uint32
+---@field AvailableAICount uint32
+---@field MLAICount uint32
+---@field ScheduledCount uint32
+---@field BoundedCount uint32
+---@field DeliveredCount uint32
+---@field InteractedCount uint32
+---@field FailedCount uint32
+---@field ServedCount uint32
+---@field InterceptedCount uint32
+---@field DeliveryRemainingTime int32

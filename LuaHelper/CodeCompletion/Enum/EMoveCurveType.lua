@@ -1,0 +1,4 @@
+---@class EMoveCurveType
+---@field Screw int32
+---@field QuadraticJump int32
+---@field MoveDirectly int32

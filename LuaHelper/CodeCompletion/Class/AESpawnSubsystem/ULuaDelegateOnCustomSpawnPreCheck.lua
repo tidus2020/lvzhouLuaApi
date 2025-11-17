@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnCustomSpawnPreCheck
+---@field Add:fun(Callback:fun(CurAlive:int32,CurTotal:int32,RipedSpawner:ASTSpawnerBase,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurAlive:int32,CurTotal:int32,RipedSpawner:ASTSpawnerBase,ReturnValue:bool),DelegateWrapper:UObject)

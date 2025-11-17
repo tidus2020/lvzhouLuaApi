@@ -1,0 +1,5 @@
+---@class FNetArrayUnitNew
+---@field Unit FBattleItemNetNew
+---@field markDelete bool
+---@field ItemRepType EBattleItemRepType
+---@field ItemUpdateStamp uint8

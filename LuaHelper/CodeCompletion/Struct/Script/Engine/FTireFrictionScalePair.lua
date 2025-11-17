@@ -1,0 +1,3 @@
+---@class FTireFrictionScalePair
+---@field TireType UTireType
+---@field FrictionScale float

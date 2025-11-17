@@ -1,0 +1,5 @@
+---@class FAIAttachedActorState
+---@field Name FString
+---@field Position FVector
+---@field PlayerKey uint32
+---@field TeamId int32

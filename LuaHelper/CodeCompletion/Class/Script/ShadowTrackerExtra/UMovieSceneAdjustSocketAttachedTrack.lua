@@ -1,0 +1,1 @@
+---@class UMovieSceneAdjustSocketAttachedTrack:UMovieScene3DAttachTrack

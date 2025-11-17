@@ -1,0 +1,3 @@
+---@class FWorldActorFlagData
+---@field ActorNetGUID int32
+---@field PlayerKey uint32

@@ -1,0 +1,5 @@
+---@class UDataTransmissionHelper:UObject
+---@field TransmitNum fun(Key:FString,Value:float,ExtraObj:UObject)
+---@field TransmitString fun(Key:FString,Value:FString,ExtraObj:UObject)
+---@field ReleaseDataTransmission fun()
+---@field GetDataTransmission fun(Outer:UObject,DataTransmissionHelperClass:UClass):UDataTransmissionHelper

@@ -1,0 +1,6 @@
+---@class EUGCCrossHairPresetType
+---@field None int32
+---@field Rifle int32
+---@field ShotGun int32
+---@field Pistol int32
+---@field Other int32

@@ -1,0 +1,8 @@
+---@class AConstructBot:AActor
+---@field ShutdownConstructBot:fun()
+---@field RestartConstructBot:fun()
+---@field StartupAnimation UAnimationAsset
+---@field LoopAnimation UAnimationAsset
+---@field ShutdownAnimation UAnimationAsset
+---@field Mesh USkeletalMeshComponent
+---@field GFX UParticleSystemComponent

@@ -1,0 +1,6 @@
+---@class UWeaponAnimInstance_MeleeWeapon:UAnimInstanceBase
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field C_OwnerWeapon ASTExtraWeapon
+---@field CharacterSocketToBind FName
+---@field bSwitchIKFeatureOn bool
+---@field EffectorTransform FTransform

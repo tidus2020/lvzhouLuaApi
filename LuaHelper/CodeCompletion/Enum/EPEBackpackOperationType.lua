@@ -1,0 +1,6 @@
+---@class EPEBackpackOperationType
+---@field PEBackpackOperation_None int32
+---@field PEBackpackOperation_Pickup int32
+---@field PEBackpackOperation_Drop int32
+---@field PEBackpackOperation_Use int32
+---@field PEBackpackOperation_Remove int32

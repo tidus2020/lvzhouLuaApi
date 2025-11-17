@@ -1,0 +1,14 @@
+---@class FAnimNode_PoseDriver
+---@field SourcePose FPoseLink
+---@field SourceBones ULuaArrayHelper
+---@field bOnlyDriveSelectedBones bool
+---@field OnlyDriveBones ULuaArrayHelper
+---@field EvalSpaceBone FBoneReference
+---@field RBFParams FRBFParams
+---@field DriveSource EPoseDriverSource
+---@field DriveOutput EPoseDriverOutput
+---@field PoseTargets ULuaArrayHelper
+---@field SourceBone_DEPRECATED FBoneReference
+---@field TwistAxis_DEPRECATED EBoneAxis
+---@field Type_DEPRECATED EPoseDriverType
+---@field RadialScaling_DEPRECATED float

@@ -1,0 +1,17 @@
+---@class FEnemyInfo
+---@field EnemyType EEnemyType
+---@field Tag FName
+---@field MemoryTime float
+---@field RevengeValue_Sight int16
+---@field RevengeValue_Memory int16
+---@field RevengeValue_NearDeath int16
+---@field RevengeValue_PerMetre float
+---@field NeedTrace bool
+---@field bNeedVisibleWhenFirstAdd bool
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field Belonging uint8
+---@field HitProtectTime float
+---@field IsBlockTrace bool
+---@field IsCanBeChosen bool
+---@field ExtraHatredConditionList ULuaArrayHelper

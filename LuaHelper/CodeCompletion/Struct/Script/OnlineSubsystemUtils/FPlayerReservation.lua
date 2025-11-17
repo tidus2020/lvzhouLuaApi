@@ -1,0 +1,4 @@
+---@class FPlayerReservation
+---@field UniqueId FUniqueNetIdRepl
+---@field ValidationStr FString
+---@field ElapsedTime float

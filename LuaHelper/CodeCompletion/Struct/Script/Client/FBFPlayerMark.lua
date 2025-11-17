@@ -1,0 +1,4 @@
+---@class FBFPlayerMark
+---@field MarkInstanceID int32
+---@field bLastSkillVisible uint8
+---@field bLastVisualVisible uint8

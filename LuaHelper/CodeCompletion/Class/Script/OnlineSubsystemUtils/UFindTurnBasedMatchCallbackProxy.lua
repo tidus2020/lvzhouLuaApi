@@ -1,0 +1,4 @@
+---@class UFindTurnBasedMatchCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field FindTurnBasedMatch fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchActor:TScriptInterface,MinPlayers:int32,MaxPlayers:int32,PlayerGroup:int32,ShowExistingMatches:bool):UFindTurnBasedMatchCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

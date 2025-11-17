@@ -1,0 +1,2 @@
+---@class URecorderDataInputBase:URecordData
+---@field Comp UInputRecordComponent

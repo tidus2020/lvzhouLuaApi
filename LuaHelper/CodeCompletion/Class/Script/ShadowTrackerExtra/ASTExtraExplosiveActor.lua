@@ -1,0 +1,11 @@
+---@class ASTExtraExplosiveActor:AActor
+---@field Explode:fun(InstigatorPawn:APawn,DamageCauser:AActor,IgnoreActors:ULuaArrayHelper,Origin:FVector,bReplicateToClients:bool)
+---@field BaseDamage float
+---@field MinimumDamage float
+---@field DamageInnerRadius float
+---@field DamageOuterRadius float
+---@field DamageFreeRadius float
+---@field DamageFalloff float
+---@field DamageTypeClass UClass
+---@field ExplosionEffectTemplate UClass
+---@field DrawExplodeVisibleTraceDebugLine bool

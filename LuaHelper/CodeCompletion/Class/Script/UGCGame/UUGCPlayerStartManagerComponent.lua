@@ -1,0 +1,1 @@
+---@class UUGCPlayerStartManagerComponent:UPlayerStartManagerComponent

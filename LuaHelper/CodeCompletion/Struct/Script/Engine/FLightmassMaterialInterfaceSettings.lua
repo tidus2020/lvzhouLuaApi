@@ -1,0 +1,9 @@
+---@class FLightmassMaterialInterfaceSettings
+---@field bCastShadowAsMasked uint8
+---@field EmissiveBoost float
+---@field DiffuseBoost float
+---@field ExportResolutionScale float
+---@field bOverrideCastShadowAsMasked uint8
+---@field bOverrideEmissiveBoost uint8
+---@field bOverrideDiffuseBoost uint8
+---@field bOverrideExportResolutionScale uint8

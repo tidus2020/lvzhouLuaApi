@@ -1,0 +1,4 @@
+---@class FCompareAndOrConditionParam
+---@field bUseNot bool
+---@field LogicAndOr ECompareLogicAndOr
+---@field ClassList ULuaArrayHelper

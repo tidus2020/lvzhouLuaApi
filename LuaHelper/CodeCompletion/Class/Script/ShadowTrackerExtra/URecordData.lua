@@ -1,0 +1,1 @@
+---@class URecordData:UObject

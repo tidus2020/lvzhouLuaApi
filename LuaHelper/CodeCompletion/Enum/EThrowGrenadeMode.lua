@@ -1,0 +1,3 @@
+---@class EThrowGrenadeMode
+---@field HighThrowMode int32
+---@field LowThrowMode int32

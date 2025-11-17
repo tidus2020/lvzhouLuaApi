@@ -1,0 +1,4 @@
+---@class FWeaponDamageRecord
+---@field WeaponID int32
+---@field KillCount int32
+---@field Damage float

@@ -1,0 +1,3 @@
+---@class FInterpGroupActorInfo
+---@field ObjectName FName
+---@field Actors ULuaArrayHelper

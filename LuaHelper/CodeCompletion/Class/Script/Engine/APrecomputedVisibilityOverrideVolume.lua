@@ -1,0 +1,4 @@
+---@class APrecomputedVisibilityOverrideVolume:AVolume
+---@field OverrideVisibleActors ULuaArrayHelper
+---@field OverrideInvisibleActors ULuaArrayHelper
+---@field OverrideInvisibleLevels ULuaArrayHelper

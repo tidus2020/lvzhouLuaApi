@@ -1,0 +1,5 @@
+---@class FDollyZoomParam
+---@field Fov float
+---@field Scale float
+---@field Offset float
+---@field ZoomValue float

@@ -1,0 +1,2 @@
+---@class UActionEffect_PreFireWeaponCheckEnd:UActionEffect
+---@field Key_CheckEndPreFireState FUAEBlackboardKeySelector

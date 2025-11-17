@@ -1,0 +1,7 @@
+---@class UMaterialExpressionParameter:UMaterialExpression
+---@field ParameterName FName
+---@field bCanCollectedForCustomData bool
+---@field CustomDataIndex int32
+---@field ExpressionGUID FGuid
+---@field Group FName
+---@field SortPriority int32

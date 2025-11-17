@@ -1,0 +1,47 @@
+---@class UAvatarPendantAnimInstance:USkirtAnimInstanceBase
+---@field SetPendantScale:fun(scale:float)
+---@field OnVechicleUpdateDelayTimer:fun()
+---@field DelayVehicleLocalJointOffsetUpdate:fun():bool
+---@field OnCharacterDetachedFromVehicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field OnCharacterAttachedToVehcicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field StopUpdateAnimParms:fun()
+---@field StartUpdateAnimParms:fun()
+---@field UpdateAnimParms:fun()
+---@field UpdateItemModelParms:fun()
+---@field StopUpdateItemModelParms:fun()
+---@field StartUpdateItemModelParms:fun(TargetComponent:UMeshComponent,isShowAlone:bool)
+---@field UpdateChainParms:fun()
+---@field UpdateDynamicConstraintParms:fun()
+---@field SetDynamicAngularLimits:fun(InAngularLimitsMin:FVector,InAngularLimitsMax:FVector,InTargetCharacter:ASTExtraBaseCharacter)
+---@field bUseDynamicAngularLimits bool
+---@field bIgnoreRepeatSetDynamicAngularLimits bool
+---@field Dynamic_AngularLimitsMin FVector
+---@field Dynamic_AngularLimitsMax FVector
+---@field LocalJointOffset FVector
+---@field HighSpeedLocalJointOffset FVector
+---@field LowSpeedLocalJointOffset FVector
+---@field SimulatedProxyHighSpeedLocalJointOffset FVector
+---@field SimulatedProxyLowSpeedLocalJointOffset FVector
+---@field VehicleDelayLocalJointOffset FVector
+---@field HighSpeed float
+---@field SimulatedProxyHighSpeed float
+---@field CommonAngularLimits FAngularLimitsPair
+---@field ProneAngularLimits FAngularLimitsPair
+---@field CrouchAngularLimits FAngularLimitsPair
+---@field VehicleDelayStageAngularLimits FAngularLimitsPair
+---@field UpdateLocalJointOffsetTimerHandle FTimerHandle
+---@field UpdateLobbyItemModelForceHandle FTimerHandle
+---@field LocalJointOffsetUpdateInterval float
+---@field CheckIsStandPlaneInterval float
+---@field VechicleUpdateDelayTimerHandle FTimerHandle
+---@field VechicleUpdateDelay float
+---@field CharacterVehicle ASTExtraVehicleBase
+---@field AvatarCharacter ASTExtraBaseCharacter
+---@field MeshComp UMeshComponent
+---@field MoveMomentumForce FVector
+---@field LobbyRotationForce FVector
+---@field bUseAsChain bool
+---@field NonMoveRotateForce float
+---@field bShowAloneInLobby bool
+---@field AlphaValue float
+---@field PendantScale float

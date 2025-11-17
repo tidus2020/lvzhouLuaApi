@@ -1,0 +1,8 @@
+---@class FLobbyAircraftHatchCharacterConfig
+---@field Character AActor
+---@field SocketName FName
+---@field BindingGuid FGuid
+---@field CacheOriginAnimClass UClass
+---@field IdleAnimationAsset UAnimationAsset
+---@field CacheOriginTransform FTransform
+---@field IsShowCharacter bool

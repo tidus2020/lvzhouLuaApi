@@ -1,0 +1,7 @@
+---@class EPickUpGenerationReason
+---@field None int32
+---@field ItemGeneration int32
+---@field PlayerDeath int32
+---@field DroppedManually int32
+---@field DroppedFromActor int32
+---@field AirDrop int32

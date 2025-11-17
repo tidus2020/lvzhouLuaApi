@@ -1,0 +1,5 @@
+---@class ELaunchControlCharacterState
+---@field ELCPS_Driver int32
+---@field ELCPS_Passenger int32
+---@field ELCPS_PassengerLeanOut int32
+---@field ELCPS_PassengerScopeIn int32

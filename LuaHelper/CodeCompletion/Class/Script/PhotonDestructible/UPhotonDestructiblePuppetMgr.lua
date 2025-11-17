@@ -1,0 +1,2 @@
+---@class UPhotonDestructiblePuppetMgr:UActorComponent
+---@field Client_TriggerPuppetEvent:fun(PuppetGUID:FGuid,EventID:int32)

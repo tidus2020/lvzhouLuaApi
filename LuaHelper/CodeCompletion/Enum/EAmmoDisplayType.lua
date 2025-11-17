@@ -1,0 +1,4 @@
+---@class EAmmoDisplayType
+---@field Normal int32
+---@field ShowAllFromBackpack int32
+---@field HideAllIfLack int32

@@ -1,0 +1,5 @@
+---@class FAssetMappingItem
+---@field AssetPath FSoftObjectPath
+---@field MappingConditions ULuaArrayHelper
+---@field TargetPath FSoftObjectPath
+---@field bMarkRemoved bool

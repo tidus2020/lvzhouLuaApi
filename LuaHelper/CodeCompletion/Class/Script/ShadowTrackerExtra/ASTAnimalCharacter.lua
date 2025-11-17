@@ -1,0 +1,46 @@
+---@class ASTAnimalCharacter:ASTExtraSimpleCharacterBase
+---@field SetInterpVelocityLock:fun(Velocity:FVector,Duration:float)
+---@field RegisterCharacterMovementComponent:fun()
+---@field BeforeDestroyed:fun()
+---@field ShowFootPrintEffect:fun(IsEnabled:bool)
+---@field GetCurrentWeatherStatus:fun():FWeatherDetailStatus
+---@field HandleDynamicWeatherChanged:fun(WeatherMgr:ADynamicWeatherMgr,Event:FWeatherChangeEvent)
+---@field HasAnimalState:fun(state:EAnimalState):bool
+---@field SetExtendData:fun(Key:FString,Value:int32)
+---@field AnimalStateMutuals ULuaArrayHelper
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent
+---@field InterpMovement UInterpMovementComponent
+---@field AnimalInfoWidget UWidgetComponent
+---@field RelativeLocation FVector
+---@field WidgetClass UClass
+---@field bUseMediumRegionSize bool
+---@field _AnimListComponent UAnimalAnimListComponent
+---@field _AnimInstance USTAnimalAnimInstance
+---@field ProduceDropItemComponent UProduceDropItemComponent
+---@field AnimalGroupID int32
+---@field VehicleDamageSpeed int32
+---@field VehicleDamageValue int32
+---@field AnimalType EAnimalType
+---@field AnimalStateSpeeds ULuaMapHelper
+---@field HearRadius float
+---@field RandomMeshs ULuaArrayHelper
+---@field RandomMaterials ULuaArrayHelper
+---@field CustomObjectEvent ULuaMulticastDelegateCustomObjectEvent
+---@field FootPrintRes UParticleSystem
+---@field FootPrintParticleSys UParticleSystemComponent
+---@field AttachedSocket FName
+---@field bIsFlyAnimal bool
+---@field FindNavAgentLocQueryMobilityType EOverrideQueryMobilityType
+---@field FindNavAgentLocIgnoreCollisionChannels ULuaArrayHelper
+---@field FindNavAgentLocTraceChannel ECollisionChannel
+---@field FindNavAgentLocZDownOffset float
+---@field bProduceDropItemsAfterDead bool
+---@field VehicleHitSpeedLimit float
+---@field bDeadImmediatelyByVehicleHit bool
+---@field HitByVehicleSpeedCurve UCurveFloat
+---@field HitByVehicleAddZSpeed float
+---@field HitByVehicleDuration float
+---@field bPlayHitAnimWhenNoDamage bool
+---@field OnPreAttachmentReplication ULuaMulticastDelegateOnPreAttachmentReplication
+---@field OnPostAttachmentReplication ULuaMulticastDelegateOnPostAttachmentReplication
+---@field OnHitByVehicle ULuaMulticastDelegateOnHitByVehicle

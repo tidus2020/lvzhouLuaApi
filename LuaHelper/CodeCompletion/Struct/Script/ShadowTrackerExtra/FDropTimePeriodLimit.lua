@@ -1,0 +1,4 @@
+---@class FDropTimePeriodLimit
+---@field LowerTime float
+---@field UpperTime float
+---@field LimitCount int32

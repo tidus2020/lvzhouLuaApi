@@ -1,0 +1,10 @@
+---@class UK2Node_CallFunction:UK2Node
+---@field bIsPureFunc uint8
+---@field bIsConstFunc uint8
+---@field bWantsEnumToExecExpansion uint8
+---@field bIsInterfaceCall uint8
+---@field bIsFinalFunction uint8
+---@field bIsBeadFunction uint8
+---@field FunctionReference FMemberReference
+---@field CallFunctionName_DEPRECATED FName
+---@field CallFunctionClass_DEPRECATED UClass

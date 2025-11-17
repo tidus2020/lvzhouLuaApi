@@ -1,0 +1,4 @@
+---@class EPEBuffEffectTriggerConditionOptType
+---@field PEBuffEffectTriggerConditionOptType_Equal int32
+---@field PEBuffEffectTriggerConditionOptType_Greater int32
+---@field PEBuffEffectTriggerConditionOptType_Less int32

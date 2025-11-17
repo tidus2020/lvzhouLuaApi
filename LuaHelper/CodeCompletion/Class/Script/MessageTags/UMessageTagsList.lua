@@ -1,0 +1,3 @@
+---@class UMessageTagsList:UObject
+---@field ConfigFileName FString
+---@field MessageTagList ULuaArrayHelper

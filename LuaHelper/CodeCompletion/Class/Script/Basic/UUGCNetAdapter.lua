@@ -1,0 +1,2 @@
+---@class UUGCNetAdapter:UObject
+---@field UDSUtilsPtr UObject

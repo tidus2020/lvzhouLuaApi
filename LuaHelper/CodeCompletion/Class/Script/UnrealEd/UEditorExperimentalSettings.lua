@@ -1,0 +1,27 @@
+---@class UEditorExperimentalSettings:UObject
+---@field bProceduralFoliage bool
+---@field bEnableLocalizationDashboard bool
+---@field bEnableTranslationPicker bool
+---@field bEnableEditorUtilityBlueprints bool
+---@field bEnableFavoriteSystem bool
+---@field bDeviceOutputLog bool
+---@field ConsoleForGamepadLabels EConsoleForGamepadLabels
+---@field bToolbarCustomization bool
+---@field bBreakOnExceptions bool
+---@field bEnableFindAndReplaceReferences bool
+---@field bDrawMidpointArrowsInBlueprints bool
+---@field bContextMenuChunkAssignments bool
+---@field bDisableCookInEditor bool
+---@field bSharedCookedBuilds bool
+---@field MultiProcessCooking int32
+---@field bEQSEditor bool
+---@field bAllowLateJoinInPIE bool
+---@field bAllowVulkanPreview bool
+---@field bEnableMultithreadedLightmapEncoding bool
+---@field bEnableMultithreadedShadowmapEncoding bool
+---@field bUseOpenCLForConvexHullDecomp bool
+---@field bAllowPotentiallyUnsafePropertyEditing bool
+---@field bFacialAnimationImporter bool
+---@field bEnableLiveRecompilationOfAnimationBlueprints bool
+---@field bMobilePIEPreviewDeviceLaunch bool
+---@field bAssetMaterialBaking bool

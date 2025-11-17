@@ -1,0 +1,5 @@
+---@class EImageExSourceType
+---@field Auto int32
+---@field Game int32
+---@field Disk int32
+---@field Web int32

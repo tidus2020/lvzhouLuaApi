@@ -1,0 +1,5 @@
+---@class FLTHeroSkillInfo_TabRes
+---@field SkillID int32
+---@field SkillName FString
+---@field SkillPath FString
+---@field SkillType int32

@@ -1,0 +1,4 @@
+---@class EAvatarNewFPPMatSetType
+---@field None int32
+---@field Copy int32
+---@field SameAsTPP int32

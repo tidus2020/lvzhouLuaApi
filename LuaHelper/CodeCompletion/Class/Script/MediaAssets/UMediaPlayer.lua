@@ -1,0 +1,86 @@
+---@class UMediaPlayer:UObject
+---@field SupportsSeeking:fun():bool
+---@field SupportsScrubbing:fun():bool
+---@field SupportsRate:fun(Rate:float,Unthinned:bool):bool
+---@field SetViewRotation:fun(Rotation:FRotator,Absolute:bool):bool
+---@field SetViewField:fun(Horizontal:float,Vertical:float,Absolute:bool):bool
+---@field SetVideoTrackFrameRate:fun(TrackIndex:int32,FormatIndex:int32,FrameRate:float):bool
+---@field SetTrackFormat:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32,FormatIndex:int32):bool
+---@field SetNativeVolume:fun(Volume:float):bool
+---@field SetRate:fun(Rate:float):bool
+---@field SetLooping:fun(Looping:bool):bool
+---@field SetDesiredPlayerName:fun(PlayerName:FName)
+---@field SelectTrack:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32):bool
+---@field Seek:fun(Time:FTimespan):bool
+---@field Rewind:fun():bool
+---@field Reopen:fun():bool
+---@field Previous:fun():bool
+---@field Play:fun():bool
+---@field Pause:fun():bool
+---@field OpenUrl:fun(Url:FString):bool
+---@field OpenSource:fun(MediaSource:UMediaSource):bool
+---@field OpenPlaylistIndex:fun(InPlaylist:UMediaPlaylist,Index:int32):bool
+---@field OpenPlaylist:fun(InPlaylist:UMediaPlaylist):bool
+---@field OpenFile:fun(FilePath:FString):bool
+---@field Next:fun():bool
+---@field IsReady:fun():bool
+---@field IsPreparing:fun():bool
+---@field IsPlaying:fun():bool
+---@field IsPaused:fun():bool
+---@field IsLooping:fun():bool
+---@field IsConnecting:fun():bool
+---@field IsBuffering:fun():bool
+---@field HasError:fun():bool
+---@field GetViewRotation:fun():FRotator
+---@field GetVideoTrackType:fun(TrackIndex:int32,FormatIndex:int32):FString
+---@field GetVideoTrackFrameRates:fun(TrackIndex:int32,FormatIndex:int32):FFloatRange
+---@field GetVideoTrackFrameRate:fun(TrackIndex:int32,FormatIndex:int32):float
+---@field GetVideoTrackDimensions:fun(TrackIndex:int32,FormatIndex:int32):FIntPoint
+---@field GetVideoTrackAspectRatio:fun(TrackIndex:int32,FormatIndex:int32):float
+---@field GetVerticalFieldOfView:fun():float
+---@field GetUrl:fun():FString
+---@field GetTrackLanguage:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32):FString
+---@field GetTrackFormat:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32):int32
+---@field GetTrackDisplayName:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32):FText
+---@field GetTime:fun():FTimespan
+---@field GetSupportedRates:fun(OutRates:ULuaArrayHelper,Unthinned:bool):ULuaArrayHelper
+---@field GetSelectedTrack:fun(TrackType:EMediaPlayerTrack):int32
+---@field GetRate:fun():float
+---@field GetPlaylistIndex:fun():int32
+---@field GetPlaylist:fun():UMediaPlaylist
+---@field GetPlayerName:fun():FName
+---@field GetNumTrackFormats:fun(TrackType:EMediaPlayerTrack,TrackIndex:int32):int32
+---@field GetNumTracks:fun(TrackType:EMediaPlayerTrack):int32
+---@field GetMediaName:fun():FText
+---@field GetHorizontalFieldOfView:fun():float
+---@field GetDuration:fun():FTimespan
+---@field GetDesiredPlayerName:fun():FName
+---@field GetAudioTrackType:fun(TrackIndex:int32,FormatIndex:int32):FString
+---@field GetAudioTrackSampleRate:fun(TrackIndex:int32,FormatIndex:int32):int32
+---@field GetAudioTrackChannels:fun(TrackIndex:int32,FormatIndex:int32):int32
+---@field Close:fun()
+---@field CanPlayUrl:fun(Url:FString):bool
+---@field CanPlaySource:fun(MediaSource:UMediaSource):bool
+---@field CanPause:fun():bool
+---@field OnEndReached ULuaMulticastDelegateOnEndReached
+---@field OnMediaClosed ULuaMulticastDelegateOnMediaClosed
+---@field OnMediaOpened ULuaMulticastDelegateOnMediaOpened
+---@field OnMediaOpenFailed ULuaMulticastDelegateOnMediaOpenFailed
+---@field OnPlaybackResumed ULuaMulticastDelegateOnPlaybackResumed
+---@field OnPlaybackSuspended ULuaMulticastDelegateOnPlaybackSuspended
+---@field OnSeekCompleted ULuaMulticastDelegateOnSeekCompleted
+---@field OnTracksChanged ULuaMulticastDelegateOnTracksChanged
+---@field OnMediaPlayFirstFrame ULuaMulticastDelegateOnMediaPlayFirstFrame
+---@field CacheAhead FTimespan
+---@field CacheBehind FTimespan
+---@field CacheBehindGame FTimespan
+---@field NativeAudioOut bool
+---@field PlayOnOpen bool
+---@field Shuffle uint8
+---@field Loop uint8
+---@field Playlist UMediaPlaylist
+---@field PlaylistIndex int32
+---@field HorizontalFieldOfView float
+---@field VerticalFieldOfView float
+---@field ViewRotation FRotator
+---@field PlayerGuid FGuid

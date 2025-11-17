@@ -1,0 +1,6 @@
+---@class FSpineEvent
+---@field Name FString
+---@field StringValue FString
+---@field IntValue int32
+---@field FloatValue float
+---@field Time float

@@ -1,0 +1,5 @@
+---@class UMovieScenePESkillTaskTrack:UMovieSceneNameableTrack
+---@field AdditionalPriority int16
+---@field CheckType ETrackCheckNeedRunType
+---@field ActiveConditions ULuaArrayHelper
+---@field Sections ULuaArrayHelper

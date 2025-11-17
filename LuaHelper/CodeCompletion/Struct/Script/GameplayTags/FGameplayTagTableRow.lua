@@ -1,0 +1,3 @@
+---@class FGameplayTagTableRow
+---@field Tag FName
+---@field DevComment FString

@@ -1,0 +1,2 @@
+---@class APVSExtraVisibilityActor:AActor
+---@field ExtraVisibilityInfo ULuaMapHelper

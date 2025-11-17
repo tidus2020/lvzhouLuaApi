@@ -1,0 +1,12 @@
+---@class UWonderfulRecordingCut:UObject
+---@field CaptureRecordCut:fun(CaptureType:EWonderfulCutCaptureType,DamagePlayerID:int32,bAI:bool,ShootDamageType:EWonderfulCutShootDamageType,ShootDistance:float,CauserName:FString)
+---@field IsInRecording:fun():bool
+---@field StopRecord:fun(bRankFirst:bool)
+---@field StartRecord:fun()
+---@field WonderfulCutOutputDataList ULuaArrayHelper
+---@field WonderfulCutContinuousKillOutputDataList ULuaArrayHelper
+---@field bIsChickenDinner bool
+---@field ChickenDinnerTimeSecs float
+---@field bIsShowSmallCircle bool
+---@field ShowSmallCircleTimeSecs float
+---@field ShootDamageDataList ULuaArrayHelper

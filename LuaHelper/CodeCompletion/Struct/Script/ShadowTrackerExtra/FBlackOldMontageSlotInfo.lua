@@ -1,0 +1,3 @@
+---@class FBlackOldMontageSlotInfo
+---@field GroupName FName
+---@field SlotName FName

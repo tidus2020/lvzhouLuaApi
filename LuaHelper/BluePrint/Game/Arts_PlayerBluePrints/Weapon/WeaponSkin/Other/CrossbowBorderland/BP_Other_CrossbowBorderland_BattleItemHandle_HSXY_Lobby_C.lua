@@ -1,0 +1,1 @@
+---@class BP_Other_CrossbowBorderland_BattleItemHandle_HSXY_Lobby_C:UBackpackWeaponHandle

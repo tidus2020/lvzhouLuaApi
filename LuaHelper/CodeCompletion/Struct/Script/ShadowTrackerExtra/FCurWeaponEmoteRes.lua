@@ -1,0 +1,10 @@
+---@class FCurWeaponEmoteRes
+---@field CurEmoteId int32
+---@field CurHandle UBackpackLobbyEmoteWeaponHandle
+---@field CurMainRoleAnimSoftPath FSoftObjectPath
+---@field CurMainRoleAnim UAnimationAsset
+---@field CurLoadedMainRoleAnim UAnimMontage
+---@field CurSeqPath FSoftObjectPath
+---@field CurSeq ULevelSequence
+---@field CurSeqActor ALevelSequenceActor
+---@field CurSeqPlayer ULevelSequencePlayer

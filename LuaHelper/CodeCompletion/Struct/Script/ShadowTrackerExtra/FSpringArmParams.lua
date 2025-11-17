@@ -1,0 +1,16 @@
+---@class FSpringArmParams
+---@field CameraParam FCameraParams
+---@field ParentComp USceneComponent
+---@field ParentSocketName FName
+---@field TargetArmLength float
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field RelativeTransform FTransform
+---@field ProbeSize float
+---@field ProbeChannel ECollisionChannel
+---@field bDoCollisionTest bool
+---@field bUsePawnControlRotation bool
+---@field bEnableCameraLag bool
+---@field bEnableCameraRotationLag bool
+---@field CameraLagSpeed float
+---@field PerspectiveMode EPerspectiveMode

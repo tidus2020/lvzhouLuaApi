@@ -1,0 +1,4 @@
+---@class UNavRelevantComponent:UActorComponent
+---@field SetNavigationRelevancy:fun(bRelevant:bool)
+---@field bAttachToOwnersRoot uint8
+---@field CachedNavParent UObject

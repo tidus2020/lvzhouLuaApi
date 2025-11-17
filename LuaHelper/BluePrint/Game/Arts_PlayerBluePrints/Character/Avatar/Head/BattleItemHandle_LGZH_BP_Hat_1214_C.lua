@@ -1,0 +1,1 @@
+---@class BattleItemHandle_LGZH_BP_Hat_1214_C:BattleItemHandle_AvatarBP_C

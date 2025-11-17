@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEnterArea
+---@field Add:fun(Callback:fun(AreaID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AreaID:int32),DelegateWrapper:UObject)

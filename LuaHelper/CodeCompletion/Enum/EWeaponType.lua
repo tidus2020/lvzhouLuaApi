@@ -1,0 +1,11 @@
+---@class EWeaponType
+---@field AWT_None int32
+---@field AWT_Pistol int32
+---@field AWT_PistolSilencer int32
+---@field AWT_ShotGun int32
+---@field AWT_SubmachineGun int32
+---@field AWT_RPG int32
+---@field AWT_ChargeGun int32
+---@field AWT_Knife int32
+---@field AWT_EnegyCaptureWhip int32
+---@field AWT_RifleGun int32

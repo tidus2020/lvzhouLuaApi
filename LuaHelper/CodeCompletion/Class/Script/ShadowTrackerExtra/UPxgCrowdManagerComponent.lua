@@ -1,0 +1,34 @@
+---@class UPxgCrowdManagerComponent:UActorComponent
+---@field TestAgentLocationZOffset:fun(zoffset:float)
+---@field WatchNeartestAgent:fun(InLocation:FVector,InRadius:float)
+---@field SwitchIsDebugAgent:fun()
+---@field OrderAllAgentMoveTo:fun(loc:FVector,stopRadius:float):bool
+---@field TickFps int32
+---@field TimeHorizon float
+---@field bFlipSegmentNormal bool
+---@field AvoidanceLocalPlanDestMinTime float
+---@field ArriveWeight float
+---@field AvoidLocalBoundaryWeight float
+---@field PushedWeight float
+---@field SeparationWeightFactor float
+---@field SeparationWeights ULuaArrayHelper
+---@field AlignmentWeights ULuaArrayHelper
+---@field QueryNeighborIncludeFlags int32
+---@field InfMapCellSize float
+---@field InfMapExtent FVector2D
+---@field SegmentHPadLength float
+---@field SegmentVPadLength float
+---@field SegmentVRadius float
+---@field bToggleCheckReachable bool
+---@field bIsPause bool
+---@field bCanRunSingleFrame bool
+---@field bPlayPrevBoundaryHitHistoryFrame bool
+---@field bPlayNextBoundaryHitHistoryFrame bool
+---@field bDrawNextHitBoundaryFrame bool
+---@field OADefaultWeightToi float
+---@field OADefaultWeightSide float
+---@field OADefaultHorizTime float
+---@field bFindStraightPath bool
+---@field DistanceLimitForFindStraightPath float
+---@field bCheckDistanceBeforeFindPath bool
+---@field bShouldInitCrowdManager bool

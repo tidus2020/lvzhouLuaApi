@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDeathMatchPlayerKillNotifyDelegate
+---@field Add:fun(Callback:fun(KillerData:FDeathMatchPlayerStateData,VictimerData:FDeathMatchPlayerStateData,IsHeadShoot:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerData:FDeathMatchPlayerStateData,VictimerData:FDeathMatchPlayerStateData,IsHeadShoot:bool),DelegateWrapper:UObject)

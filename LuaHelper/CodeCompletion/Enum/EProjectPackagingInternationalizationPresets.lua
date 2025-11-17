@@ -1,0 +1,6 @@
+---@class EProjectPackagingInternationalizationPresets
+---@field English int32
+---@field EFIGS int32
+---@field EFIGSCJK int32
+---@field CJK int32
+---@field All int32

@@ -1,0 +1,8 @@
+---@class ALimitWeaponZoneVolume:AGlobalTriggerVolumeSafety
+---@field DefaultSlotAfterLock ESurviveWeaponPropSlot
+---@field LockTakeOutWeapon_WhitePropSlotList ULuaArrayHelper
+---@field LockTakeOutWeaponMsgID int32
+---@field bUseSwitchAnimation bool
+---@field CacheLockTakeOutWeaponMsgID int32
+---@field EnterMsgID int32
+---@field LeaveMsgID int32

@@ -1,0 +1,1 @@
+---@class UBatchOperationRules_ReNameActorsequence:UBatchOperationCommandlet

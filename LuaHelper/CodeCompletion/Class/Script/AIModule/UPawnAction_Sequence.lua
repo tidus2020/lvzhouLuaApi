@@ -1,0 +1,4 @@
+---@class UPawnAction_Sequence:UPawnAction
+---@field ActionSequence ULuaArrayHelper
+---@field ChildFailureHandlingMode EPawnActionFailHandling
+---@field RecentActionCopy UPawnAction

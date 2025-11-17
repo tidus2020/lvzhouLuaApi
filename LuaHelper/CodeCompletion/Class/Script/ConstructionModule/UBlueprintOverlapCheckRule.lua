@@ -1,0 +1,2 @@
+---@class UBlueprintOverlapCheckRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

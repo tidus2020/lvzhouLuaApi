@@ -1,0 +1,3 @@
+---@class FAnimNode_SpecialWeapon
+---@field Target FSpecialWeaponTransform
+---@field CacheBoneReference ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ShowSkillButton:UUAESkillAction
+---@field bCheckTriggerRole bool

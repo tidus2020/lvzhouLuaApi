@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGetValidString
+---@field Add:fun(Callback:fun(CheckString:FString,ReturnValue:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CheckString:FString,ReturnValue:FString),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class FRoleAndQualitySelector
+---@field RoleAndQualityConfig int32

@@ -1,0 +1,5 @@
+---@class UAutoTestInterface:UActorComponent
+---@field FRand:fun():float
+---@field StartFire:fun(x:int32,y:int32,z:int32,MilliSec:int32)
+---@field StarJumpPlane:fun()
+---@field FixedRandomStream FRandomStream

@@ -1,0 +1,3 @@
+---@class UBTTask_AdvancedWait:UBTTask_Wait
+---@field bUseDifficultyLevel bool
+---@field DifficultyTimeCfg ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class UAnimNotify_HitStop:UAnimNotify
+---@field TargetPicker UUAESkillPicker
+---@field HitStopTime float
+---@field HitPlayRate float
+---@field CacheMontage UAnimMontage

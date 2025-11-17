@@ -1,0 +1,6 @@
+---@class EFoliageScaling
+---@field Uniform int32
+---@field Free int32
+---@field LockXY int32
+---@field LockXZ int32
+---@field LockYZ int32

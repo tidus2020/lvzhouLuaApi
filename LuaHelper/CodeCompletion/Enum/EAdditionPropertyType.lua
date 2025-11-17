@@ -1,0 +1,4 @@
+---@class EAdditionPropertyType
+---@field Temporary int32
+---@field CrossLine int32
+---@field Server int32

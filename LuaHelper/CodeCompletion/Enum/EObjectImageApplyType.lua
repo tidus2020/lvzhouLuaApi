@@ -1,0 +1,4 @@
+---@class EObjectImageApplyType
+---@field ImageApplyType_None int32
+---@field ImageApplyType_Data int32
+---@field ImageApplyType_Transform int32

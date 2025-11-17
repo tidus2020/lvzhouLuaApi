@@ -1,0 +1,3 @@
+---@class FWeatherUIType
+---@field UIType WeatherUICountDownType
+---@field StatusList ULuaArrayHelper

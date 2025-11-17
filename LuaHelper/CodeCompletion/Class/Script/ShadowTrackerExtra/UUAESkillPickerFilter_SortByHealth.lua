@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_SortByHealth:UUTSkillPickerFilter
+---@field bSortWithIncreasing bool

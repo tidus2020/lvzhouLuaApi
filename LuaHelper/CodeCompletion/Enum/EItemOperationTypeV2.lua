@@ -1,0 +1,11 @@
+---@class EItemOperationTypeV2
+---@field Add int32 @ V2背包操作事件类型
+---@field Drop int32 @ V2背包操作事件类型
+---@field Remove int32 @ V2背包操作事件类型
+---@field Use int32 @ V2背包操作事件类型
+---@field Disuse int32 @ V2背包操作事件类型
+---@field Equip int32 @ V2背包操作事件类型
+---@field UnEquip int32 @ V2背包操作事件类型
+---@field SwapEquip int32 @ V2背包操作事件类型
+---@field Attach int32 @ V2背包操作事件类型
+---@field Detach int32 @ V2背包操作事件类型

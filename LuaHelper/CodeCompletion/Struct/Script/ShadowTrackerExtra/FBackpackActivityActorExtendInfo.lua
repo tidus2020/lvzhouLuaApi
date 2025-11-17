@@ -1,0 +1,3 @@
+---@class FBackpackActivityActorExtendInfo
+---@field Tag FName
+---@field SpaceCheckBounds FVector

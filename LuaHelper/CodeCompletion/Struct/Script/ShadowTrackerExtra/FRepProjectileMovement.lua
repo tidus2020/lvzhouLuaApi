@@ -1,0 +1,5 @@
+---@class FRepProjectileMovement
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator

@@ -1,0 +1,12 @@
+---@class UHomeFishTankWaterLayer:UObject
+---@field GetLayerType:fun():EAquariumLayerType
+---@field Update:fun(DeltaTime:float)
+---@field RebuildFishGroup:fun(nKindId:int32)
+---@field ClearAll:fun()
+---@field MakeFishGroup:fun(FishCount:int32,SlackGroup:UHomeFishGroup):UHomeFishGroup
+---@field CreateDefaultGroupInfo:fun(pNewFish:AHomeFishBase):UHomeFishGroupInfo
+---@field AddFishToGroup:fun(pNewFish:AHomeFishBase,Info:UHomeFishGroupInfo):bool
+---@field RemoveFish:fun(pRemoveFish:AHomeFishBase)
+---@field AddFish:fun(pNewFish:AHomeFishBase):bool
+---@field CurrentLayerType EAquariumLayerType
+---@field FishGroupMap ULuaMapHelper

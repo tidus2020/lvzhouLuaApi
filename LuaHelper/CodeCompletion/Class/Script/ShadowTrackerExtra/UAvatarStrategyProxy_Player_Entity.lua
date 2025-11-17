@@ -1,0 +1,9 @@
+---@class UAvatarStrategyProxy_Player_Entity:UAvatarStrategyProxy_Player
+---@field BP_PreprocessingEntityMeshData:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field BP_PreprocessingEntityLoadedHandle:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field PreprocessingEntityMeshData:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field PreprocessingEntityLoadedHandle:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field ReleaseStrategyProxy:fun()
+---@field InitStrategyProxy:fun()
+---@field bOverride_PreprocessingEntityLoadedHandle bool
+---@field bOverride_PreprocessingEntityMeshData bool

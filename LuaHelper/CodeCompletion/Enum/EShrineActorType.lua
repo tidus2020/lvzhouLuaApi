@@ -1,0 +1,4 @@
+---@class EShrineActorType
+---@field ST_Shrine int32
+---@field ST_Beast int32
+---@field ST_Relic int32

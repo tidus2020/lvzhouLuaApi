@@ -1,0 +1,6 @@
+---@class FTimelineVectorTrack
+---@field VectorCurve UCurveVector
+---@field InterpFunc ULuaDelegateInterpFunc
+---@field TrackName FName
+---@field VectorPropertyName FName
+---@field VectorProperty UStructProperty

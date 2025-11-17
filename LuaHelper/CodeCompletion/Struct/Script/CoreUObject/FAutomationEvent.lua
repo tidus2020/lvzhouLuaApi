@@ -1,0 +1,7 @@
+---@class FAutomationEvent
+---@field Type EAutomationEventType
+---@field Message FString
+---@field Context FString
+---@field Filename FString
+---@field LineNumber int32
+---@field Timestamp FDateTime

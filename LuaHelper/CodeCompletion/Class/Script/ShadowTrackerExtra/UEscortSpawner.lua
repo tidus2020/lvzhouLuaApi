@@ -1,0 +1,16 @@
+---@class UEscortSpawner:UObject
+---@field GetPlanes:fun(Planes:ULuaArrayHelper):ULuaArrayHelper
+---@field GetRandomSeed:fun():int32
+---@field SetRandomSeed:fun(InSeed:int32)
+---@field SpawnEscortPlane:fun(Center:FVector,Direction:FRotator)
+---@field SpawnDelay float
+---@field EscortPlaneNum int32
+---@field InnerRadius float
+---@field OuterRadius float
+---@field RandomSeed int32
+---@field EscortPlaneClass UClass
+---@field SpawnInterval float
+---@field SpawnInterval_RandomAdditive float
+---@field SpawnCenter FVector
+---@field SpawnDirection FRotator
+---@field RandomStream FRandomStream

@@ -1,0 +1,9 @@
+---@class FCorpsDetailInfo
+---@field CorpBaseInfo FCorpsBaseInfo
+---@field CorpsLiveNumber int32
+---@field CorpsTotalNumber int32
+---@field TotalKillNumber int32
+---@field OnOutGameRealTimeRank int32
+---@field MaxSurvivalTime float
+---@field TotalDamage float
+---@field bIsOutGame bool

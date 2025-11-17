@@ -1,0 +1,4 @@
+---@class FDSPlayerExitInfo
+---@field PlayerType FString
+---@field Reason FString
+---@field TryStopGame bool

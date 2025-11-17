@@ -1,0 +1,1 @@
+---@class UAnimCompress_LeastDestructive:UAnimCompress_BitwiseCompressOnly

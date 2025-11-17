@@ -1,0 +1,21 @@
+---@class UWeaponEffectComponent:UWeaponLogicBaseComponent
+---@field UpdateAKCompShootIntervalRTPC:fun(AkComp:UAkComponent)
+---@field CheckAndLoadLowDurabilityShootSound:fun()
+---@field GetEnablePCHighQualitySound:fun():bool
+---@field ActiveEffectFX:fun(FXComp:UParticleSystemComponent,bEnable:bool,bReset:bool)
+---@field GetWeaponAkComponent:fun(Target:AActor):UAkComponent
+---@field PlayWeaponSoundCommon:fun(Sound:UAkAudioEvent,bIsLocalControlled:bool,bIsInHouse:bool,DistanceToTheWeapon:float)
+---@field SoundDataMap ULuaMapHelper
+---@field PlayFromStartSoundDataList ULuaArrayHelper
+---@field ShellDropSound UAkAudioEvent
+---@field SilencerShootSound UAkAudioEvent
+---@field LowDurabilityShootSound UAkAudioEvent
+---@field LowDurabilityShootSoundRef UAkAudioEvent
+---@field EffectActiveKey FName
+---@field SoundPlayingIDDataMap ULuaMapHelper
+---@field bIsAsyncLoadingLowDurabilityShootSound bool
+---@field CurAkComponent UAkComponent
+---@field LastAction EWeaponAction
+---@field PCSoundStyle int32
+---@field CacheShootIntervalRTPC float
+---@field CacheAkComp UAkComponent

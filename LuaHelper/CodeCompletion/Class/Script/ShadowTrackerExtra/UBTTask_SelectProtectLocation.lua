@@ -1,0 +1,14 @@
+---@class UBTTask_SelectProtectLocation:UBTTaskNode
+---@field ProtectTargetKey FBlackboardKeySelector
+---@field ProtectLocationKey FBlackboardKeySelector
+---@field KeepDistance float
+---@field TraceChannel ECollisionChannel
+---@field bCheckVisible bool
+---@field StepAngle float
+---@field NavmeshRange FVector2D
+---@field NavmeshTryFrame int32
+---@field NavmeshTryMaxNum int32
+---@field bLog bool
+---@field DebugLifetime float
+---@field DebugPointRadius float
+---@field DebugRadius float

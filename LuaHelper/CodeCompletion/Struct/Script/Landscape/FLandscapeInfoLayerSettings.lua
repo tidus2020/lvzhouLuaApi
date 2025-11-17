@@ -1,0 +1,10 @@
+---@class FLandscapeInfoLayerSettings
+---@field LayerInfoObj ULandscapeLayerInfoObject
+---@field LayerInfoObj_ForPC ULandscapeLayerInfoObject
+---@field LayerName FName
+---@field ThumbnailMIC UMaterialInstanceConstant
+---@field Owner ALandscapeProxy
+---@field DebugColorChannel int32
+---@field bValid uint8
+---@field bUseForPC uint8
+---@field bUseForOrigin uint8

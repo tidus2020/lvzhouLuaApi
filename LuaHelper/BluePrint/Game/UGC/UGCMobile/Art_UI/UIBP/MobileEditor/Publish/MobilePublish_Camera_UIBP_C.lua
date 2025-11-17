@@ -1,0 +1,11 @@
+---@class MobilePublish_Camera_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Border_PhotoTips UBorder
+---@field CanvasPanel_0 UCanvasPanel
+---@field CanvasPanel_Angle UCanvasPanel
+---@field NewButton_PhotoAlbum UNewButton
+---@field NewButton_Photograph UNewButton
+---@field NewButton_Quit UNewButton
+---@field PhotoGraph_Mask UImage
+---@field Slider_Angle USlider
+---@field TextBlock_PhotoTips UTextBlock

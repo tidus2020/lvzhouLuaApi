@@ -1,0 +1,8 @@
+---@class UBlockyLuaLoopScrollBox_MultiItem:UBlockyLuaLoopScrollBase_MultiItem
+---@field BP_PreventScrollOutOfSize:fun(bScroll:bool):bool
+---@field BP_UserScrolled:fun(offset:float)
+---@field BP_GetContentSize:fun():float
+---@field ScrollToItem:fun(Index:int32)
+---@field WidgetSizeMap ULuaMapHelper
+---@field WidgetPaddingMap ULuaMapHelper
+---@field bAlignMagnetic bool

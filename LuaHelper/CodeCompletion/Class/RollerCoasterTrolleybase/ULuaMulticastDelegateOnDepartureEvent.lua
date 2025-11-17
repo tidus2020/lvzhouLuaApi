@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDepartureEvent
+---@field Add:fun(Callback:fun(Coaster:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Coaster:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FShipRouteProbability
+---@field RouteActorTag FName
+---@field Probability float
+---@field SpeedCurve UCurveFloat
+---@field RouteActor AActor

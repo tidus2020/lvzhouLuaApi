@@ -1,0 +1,10 @@
+---@class UUAESkillAction_ActorMove:UUAESkillAction
+---@field HandleOnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field DamagePicker UUAESkillPicker
+---@field Speed float
+---@field Acceleration float
+---@field MaxSpeed float
+---@field bShouldFollowTarget bool
+---@field bShouldCheckOverlap bool
+---@field MinDistanceFromTarget float
+---@field OverlapObjectTypes ULuaArrayHelper

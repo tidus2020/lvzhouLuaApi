@@ -1,0 +1,2 @@
+---@class FAddonParameterInt
+---@field ParameterValue int32

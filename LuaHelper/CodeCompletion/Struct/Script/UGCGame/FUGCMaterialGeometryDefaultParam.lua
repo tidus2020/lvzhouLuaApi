@@ -1,0 +1,4 @@
+---@class FUGCMaterialGeometryDefaultParam
+---@field DynamicInsParam FUGCMobileMaterialDynamicInstanceParam
+---@field MaterialParam FUGCMMaterialGeometryParams
+---@field ParamConfigEx FUGCMMaterialParamConfigInfo

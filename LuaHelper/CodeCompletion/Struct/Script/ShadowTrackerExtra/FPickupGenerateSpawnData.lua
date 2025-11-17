@@ -1,0 +1,11 @@
+---@class FPickupGenerateSpawnData
+---@field KeyID int32
+---@field ValueFilter FString
+---@field CategoryFilter FString
+---@field ItemPath FString
+---@field Count int32
+---@field Weight int32
+---@field ItemTogetherPath FString
+---@field StackCount int32
+---@field CountMin int32
+---@field CountMax int32

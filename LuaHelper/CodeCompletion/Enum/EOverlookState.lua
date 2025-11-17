@@ -1,0 +1,9 @@
+---@class EOverlookState
+---@field OverlookEnter int32
+---@field OverlookQuit int32
+---@field OverlookCancel int32
+---@field OverlookTransfer int32
+---@field OverlookWaiting int32
+---@field OverlookMarkHide int32
+---@field OverlookMarkPlaceable int32
+---@field OverlookMarkUnplaceable int32

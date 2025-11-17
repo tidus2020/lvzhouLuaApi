@@ -1,0 +1,2 @@
+---@class FUGCDropTraceMethodSelector
+---@field DropTrackCollisionDetection_Parabola FUGCDropTrackCollisionDetection_Parabola

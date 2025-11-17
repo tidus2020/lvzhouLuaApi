@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPercentChangeDelegate
+---@field Add:fun(Callback:fun(ChangedPercent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChangedPercent:float),DelegateWrapper:UObject)

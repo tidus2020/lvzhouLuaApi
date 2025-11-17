@@ -1,0 +1,3 @@
+---@class UBackpackVehicleBurnTireHandle:UBackpackVehicleAbilityHandle
+---@field ModifyFocusTarget:fun():bool
+---@field BurnTireIndex int32

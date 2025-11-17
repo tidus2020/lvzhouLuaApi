@@ -1,0 +1,10 @@
+---@class UGSListener_OnButtonClick:USTNewbieGuideSuccessListenerBase
+---@field OnButtonClick:fun()
+---@field TimerCallback:fun()
+---@field WidgetName ULuaArrayHelper
+---@field bIsListeningOnPressed bool
+---@field OuterName FString
+---@field bUseContains bool
+---@field LogicManger FName
+---@field DebugUploadKeyStr FString
+---@field BindedButton ULuaArrayHelper

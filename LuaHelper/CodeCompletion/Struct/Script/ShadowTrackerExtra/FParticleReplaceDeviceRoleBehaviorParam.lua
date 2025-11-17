@@ -1,0 +1,2 @@
+---@class FParticleReplaceDeviceRoleBehaviorParam
+---@field ParticleReplaceSelectorList ULuaArrayHelper

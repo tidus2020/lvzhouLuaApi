@@ -1,0 +1,5 @@
+---@class ECompositingSampleCount
+---@field One int32
+---@field Two int32
+---@field Four int32
+---@field Eight int32

@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_IsCCW:UUAESkillCondition
+---@field TargetYaw float

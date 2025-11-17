@@ -1,0 +1,3 @@
+---@class UClassViewerProjectSettings:UObject
+---@field InternalOnlyPaths ULuaArrayHelper
+---@field InternalOnlyClasses ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UPickUpTombGridItemC:UUAEUserWidget
+---@field SetItemData:fun(Info:FBattleSearchBoxSortingInfo,ParentWidgetObj:UUAEUserWidget)

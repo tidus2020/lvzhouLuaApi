@@ -1,0 +1,7 @@
+---@class UVehicleEllipseRegionComponent:UBoxComponent
+---@field IsPointInEllipse:fun(Point:FVector):int32
+---@field UpdateEllipse:fun()
+---@field DrawDebugEllipse:fun()
+---@field EllipseSegment int32
+---@field HeightSegment int32
+---@field DrawDebugInterval float

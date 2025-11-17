@@ -1,0 +1,4 @@
+---@class FCommonDropItemConfigItem
+---@field ItemDropPercent int32
+---@field DropEntityType EGenerateItemEntityType
+---@field CachedConfigItemGroup FDropRuleConfigItemGroup

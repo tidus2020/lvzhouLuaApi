@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemAttachParentChangeDelegateV2
+---@field Add:fun(Callback:fun(ItemDefineID:FItemDefineID,OldAttachItem:FItemDefineID,OldAttachSlotName:FName,NewAttachItem:FItemDefineID,NewAttachSlotName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemDefineID:FItemDefineID,OldAttachItem:FItemDefineID,OldAttachSlotName:FName,NewAttachItem:FItemDefineID,NewAttachSlotName:FName),DelegateWrapper:UObject)

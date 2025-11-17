@@ -1,0 +1,6 @@
+---@class EGIFPlayStrategy
+---@field Invalid int32
+---@field AsyncLoadAllFrames int32
+---@field CacheOnFirstPass int32
+---@field DecodeRealTime int32
+---@field Max int32

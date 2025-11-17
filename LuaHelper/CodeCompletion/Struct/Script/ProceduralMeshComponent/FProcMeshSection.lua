@@ -1,0 +1,6 @@
+---@class FProcMeshSection
+---@field ProcVertexBuffer ULuaArrayHelper
+---@field ProcIndexBuffer ULuaArrayHelper
+---@field SectionLocalBox FBox
+---@field bEnableCollision bool
+---@field bSectionVisible bool

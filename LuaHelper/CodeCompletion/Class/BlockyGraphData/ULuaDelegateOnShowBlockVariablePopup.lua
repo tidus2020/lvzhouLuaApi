@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnShowBlockVariablePopup
+---@field Add:fun(Callback:fun(pos:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(pos:FVector2D),DelegateWrapper:UObject)

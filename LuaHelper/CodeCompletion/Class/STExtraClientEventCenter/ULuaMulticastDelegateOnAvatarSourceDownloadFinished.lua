@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarSourceDownloadFinished
+---@field Add:fun(Callback:fun(AvatarComponent:UAvatarComponent,AvatarDownloadParamForCallback:FAvatarDownloadParamForCallback),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AvatarComponent:UAvatarComponent,AvatarDownloadParamForCallback:FAvatarDownloadParamForCallback),DelegateWrapper:UObject)

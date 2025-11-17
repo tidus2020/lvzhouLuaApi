@@ -1,0 +1,2 @@
+---@class UAdditionDisplayDataBase:UObject
+---@field CreateAdditionDisplayDataOfClass fun(DataClass:UClass):UAdditionDisplayDataBase

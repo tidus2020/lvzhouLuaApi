@@ -1,0 +1,2 @@
+---@class UParticleModuleParameterDynamic_Seeded:UParticleModuleParameterDynamic
+---@field RandomSeedInfo FParticleRandomSeedInfo

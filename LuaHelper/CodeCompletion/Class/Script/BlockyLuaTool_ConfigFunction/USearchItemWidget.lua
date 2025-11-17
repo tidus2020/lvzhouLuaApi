@@ -1,0 +1,5 @@
+---@class USearchItemWidget:UUserWidget
+---@field TextBlock_TypeName UTextBlock
+---@field Button_Selected UButton
+---@field Owner UUserWidget
+---@field Option FString

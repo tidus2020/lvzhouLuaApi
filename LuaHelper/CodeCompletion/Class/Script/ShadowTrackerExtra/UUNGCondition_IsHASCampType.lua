@@ -1,0 +1,2 @@
+---@class UUNGCondition_IsHASCampType:USTNewbieGuideConditionBase
+---@field CampType EHideAndSeekCampType

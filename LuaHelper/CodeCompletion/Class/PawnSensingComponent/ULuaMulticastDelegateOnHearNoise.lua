@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHearNoise
+---@field Add:fun(Callback:fun(Instigator:APawn,Location:FVector,Volume:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Instigator:APawn,Location:FVector,Volume:float),DelegateWrapper:UObject)

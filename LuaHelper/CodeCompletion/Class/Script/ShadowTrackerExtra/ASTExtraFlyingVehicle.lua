@@ -1,0 +1,7 @@
+---@class ASTExtraFlyingVehicle:ASTExtraVehicleBase
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field BasedMovement FBasedMovementInfo
+---@field FlyingVehicleMovement UFlyingVehicleMovementComponent
+---@field NetworkPredictionInterface TScriptInterface

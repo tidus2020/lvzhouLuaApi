@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClickButton
+---@field Add:fun(Callback:fun(Info:FClick_ValidInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Info:FClick_ValidInfo),DelegateWrapper:UObject)

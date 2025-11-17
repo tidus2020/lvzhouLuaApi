@@ -1,0 +1,4 @@
+---@class EMediaplayStatus
+---@field None int32
+---@field Playing int32
+---@field Stop int32

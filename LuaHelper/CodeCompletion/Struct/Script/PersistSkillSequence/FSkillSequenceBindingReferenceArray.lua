@@ -1,0 +1,2 @@
+---@class FSkillSequenceBindingReferenceArray
+---@field References ULuaArrayHelper

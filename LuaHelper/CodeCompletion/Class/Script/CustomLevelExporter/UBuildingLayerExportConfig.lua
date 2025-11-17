@@ -1,0 +1,5 @@
+---@class UBuildingLayerExportConfig:UObject
+---@field BuildingBaseClass UClass
+---@field BuildingLayerCfgs ULuaArrayHelper
+---@field CheckStep float
+---@field AreaBox FBox

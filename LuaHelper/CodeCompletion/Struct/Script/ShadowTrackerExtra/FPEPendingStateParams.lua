@@ -1,0 +1,4 @@
+---@class FPEPendingStateParams
+---@field StateName FName
+---@field EnterTime float
+---@field Pause bool

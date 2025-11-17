@@ -1,0 +1,9 @@
+---@class ASTPopkartJumpArea:ASTPopkartAreaTrigger
+---@field OnVehicleJump:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field AccelerateVehicle:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field AcceleratePercent float
+---@field UpSpeed float
+---@field MaxSpeed float
+---@field MinSpeed float
+---@field JumpDirection FVector
+---@field UseServerNotify bool

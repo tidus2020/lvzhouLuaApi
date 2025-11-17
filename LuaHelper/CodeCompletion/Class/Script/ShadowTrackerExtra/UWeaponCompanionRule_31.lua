@@ -1,0 +1,11 @@
+---@class UWeaponCompanionRule_31:UWeaponsCompanionVoiceRule
+---@field OnTakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field OnTringgerEventCpp:fun(eventType:EWeaponsCompanionVoiceEvent,eventParam:UObject)
+---@field OnRemoveCpp:fun()
+---@field OnInitCpp:fun()
+---@field TickInterval float
+---@field TickTime float
+---@field MaxDistance float
+---@field NeedDotValue float
+---@field NeedKeepTime float
+---@field KeepTime float

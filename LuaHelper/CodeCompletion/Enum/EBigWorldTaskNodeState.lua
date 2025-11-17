@@ -1,0 +1,4 @@
+---@class EBigWorldTaskNodeState
+---@field Active int32
+---@field Inactive int32
+---@field ReachStandard int32

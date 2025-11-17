@@ -1,0 +1,6 @@
+---@class EPxLogLevels
+---@field Log int32
+---@field Warning int32
+---@field Error int32
+---@field Debug int32
+---@field Count int32

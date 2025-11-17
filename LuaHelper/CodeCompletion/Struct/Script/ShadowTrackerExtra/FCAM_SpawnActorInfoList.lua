@@ -1,0 +1,2 @@
+---@class FCAM_SpawnActorInfoList
+---@field ClientSpawnList ULuaArrayHelper

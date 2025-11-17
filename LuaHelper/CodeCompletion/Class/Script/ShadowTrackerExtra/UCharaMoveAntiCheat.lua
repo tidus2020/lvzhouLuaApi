@@ -1,0 +1,8 @@
+---@class UCharaMoveAntiCheat:UActorComponent
+---@field OnPreReconnectOnServer:fun()
+---@field OnRecoverOnServer:fun()
+---@field SrvVelocityLimitor FServerVelocityLimitor
+---@field JumpControl FJumpControl
+---@field SrvMoveInspector FMovePackageStrategy
+---@field TimeInspector FMoveTimeLimit
+---@field PassWallCheck FPassWallCheck

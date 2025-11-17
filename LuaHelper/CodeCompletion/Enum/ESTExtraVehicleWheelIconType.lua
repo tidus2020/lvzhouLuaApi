@@ -1,0 +1,8 @@
+---@class ESTExtraVehicleWheelIconType
+---@field VWheelIcon_None int32
+---@field VWheelIcon4W_1 int32
+---@field VWheelIcon4W_2 int32
+---@field VWheelIcon4W_3 int32
+---@field VWheelIcon2W_1 int32
+---@field VWheelIcon3W_1 int32
+---@field VWheelIcon3W_2 int32

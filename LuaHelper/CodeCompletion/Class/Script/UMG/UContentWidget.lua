@@ -1,0 +1,4 @@
+---@class UContentWidget:UPanelWidget
+---@field GetContent:fun():UWidget
+---@field SetContent:fun(Content:UWidget):UPanelSlot
+---@field GetContentSlot:fun():UPanelSlot

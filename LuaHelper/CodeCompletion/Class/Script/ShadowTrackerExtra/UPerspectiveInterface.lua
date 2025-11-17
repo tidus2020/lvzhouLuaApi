@@ -1,0 +1,3 @@
+---@class UPerspectiveInterface:UInterface
+---@field EnterPerspective:fun()
+---@field GetPerspectiveModify:fun():FCameraOffsetData

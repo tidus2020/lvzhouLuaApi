@@ -1,0 +1,2 @@
+---@class UEMPFeedbackInterface:UExplosionFeedbackInterface
+---@field TriggerExplodedEffectFeedback:fun(EMPActor:AActor,Origin:FVector,InstigatedByController:AController)

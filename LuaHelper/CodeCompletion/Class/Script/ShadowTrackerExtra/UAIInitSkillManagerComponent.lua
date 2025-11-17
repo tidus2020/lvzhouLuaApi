@@ -1,0 +1,2 @@
+---@class UAIInitSkillManagerComponent:UAIAbilityComponent
+---@field InitSkillClassesMap ULuaMapHelper

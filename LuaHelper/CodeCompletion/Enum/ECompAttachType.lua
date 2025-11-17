@@ -1,0 +1,5 @@
+---@class ECompAttachType
+---@field ECAT_None int32
+---@field ECAT_All int32
+---@field ECAT_ServerOnly int32
+---@field ECAT_ClientOnly int32

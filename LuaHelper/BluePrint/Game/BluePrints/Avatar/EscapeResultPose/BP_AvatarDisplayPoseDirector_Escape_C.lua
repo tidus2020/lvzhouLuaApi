@@ -1,0 +1,88 @@
+---@class BP_AvatarDisplayPoseDirector_Escape_C:AUAEAvatarDisplayDirector
+---@field SaveLevelLightState:fun()
+---@field SetLevelLightWatchGame:fun()
+---@field RefreshGalaxyFace:fun(AvatarDisplayPoseComponent:UAvatarDisplayPoseComponent)
+---@field AfterUnloadWeather:fun()
+---@field GetEscapeIndexFromComponentIndex:fun(InIndex:int32):int32
+---@field GetMechaAnimation:fun(InEscapeState:int32,InWears:ULuaArrayHelper):bool,UAnimMontage,bool
+---@field GetPlayEscapeAnimState:fun(Index:int32):bool,UAnimMontage
+---@field GetVisiableState:fun(Index:int32):bool
+---@field SetLevelLight:fun()
+---@field InitOptionByString:fun(InEscapeMember:ULuaArrayHelper)
+---@field SetLightChannel:fun()
+---@field InitComponentsList:fun()
+---@field EasySetShowOption:fun()
+---@field GetPoseCompInner:fun(ChildActorComp:UChildActorComponent,PoseIdx:int32):AvatarPoseComponent_BP_C
+---@field GetPoseComponent:fun(PoseIdx:int32):AvatarPoseComponent_BP_C
+---@field PlayPlaneAnim:fun()
+---@field ClearInGameObjectsAndState:fun()
+---@field PrepareAwardScene:fun()
+---@field ShowAwradCeremony:fun()
+---@field ShutDownNet:fun()
+---@field OnNetShutDown:fun()
+---@field InitAvatarPoseInner:fun(MyName:FString,EscapeList:ULuaArrayHelper,TeamMemDatas:ULuaArrayHelper)
+---@field OnLevelTotallyComplete:fun()
+---@field Init:fun()
+---@field CalcAvatarPawnScreenPos:fun()
+---@field HideAllUI:fun()
+---@field DestroyAllPlayerPawn:fun()
+---@field ResetCameraPos:fun(PlayerNum:int32)
+---@field InitAvatarPose:fun(EscapeResult:ULuaArrayHelper,MyName:FString,IsShowCeremony:bool,TeamMemberDatas:ULuaArrayHelper,ShowOptionString:FString,LevelName:FString,InEquipments:ULuaArrayHelper,NewParam:Escape_LobbyAndBattle_Result_UIBP_C)
+---@field SpawnWeapon:fun(AvatarData:UAvatarDisplayPoseComponent,LobbyPawn:BP_PlayerLobbyPawn_C)
+---@field SpawnAvatarActor:fun()
+---@field ApplyViewTarget:fun(CameraView:ACameraActor)
+---@field InitScene:fun(ViewTarget:ACameraActor,PlayAnimActor:APlaySpecialAnims)
+---@field UserConstructionScript:fun()
+---@field BP_OnWeaponItemHandleListLoaded:fun()
+---@field AvatarDisplayPoseList_Escape14_1110_Triple UChildActorComponent
+---@field AvatarDisplayPoseList_Escape13_1100_Triple UChildActorComponent
+---@field AvatarDisplayPoseList_Escape12_0110_Triple UChildActorComponent
+---@field AvatarDisplayPoseList_Escape11_0100_Triple UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0010_Double UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0110_Double UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0011 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0111 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0110 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_1111 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_1011 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_1110 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_1010 UChildActorComponent
+---@field AvatarDisplayPoseList_Escape_0010 UChildActorComponent
+---@field Scene USceneComponent
+---@field PlayerPawnName FString
+---@field SceneDirector bool
+---@field PosToAnim ULuaArrayHelper
+---@field SecondCamPos FVector
+---@field IsEnterDisplayScene bool
+---@field PlayAnimActor APlaySpecialAnims
+---@field isNeedDelayInit bool
+---@field DelayInitTickTime float
+---@field CurrentTickTime float
+---@field TeamListData ULuaArrayHelper
+---@field MyNameEx FString
+---@field Show bool
+---@field IsShowAwardCeremony bool
+---@field TeammateCnt int32
+---@field TeamRank int32
+---@field TopXWin int32
+---@field AvatarFilterList ULuaArrayHelper
+---@field ValidNum int32
+---@field ShowOption int32
+---@field ChildComponents ULuaArrayHelper
+---@field IndexMap ULuaMapHelper
+---@field TeamMemberMap ULuaMapHelper
+---@field bAlreayNo2 bool
+---@field OptionStringValue FString
+---@field TeamMember int32
+---@field CachedLevelName FString
+---@field SadAnimation UAnimMontage
+---@field RevelAnimation UAnimMontage
+---@field HappyAnimation UAnimMontage
+---@field EscapeListData ULuaArrayHelper
+---@field Equipments ULuaArrayHelper
+---@field MechaAnimations ULuaArrayHelper
+---@field UI Escape_LobbyAndBattle_Result_UIBP_C
+---@field InName FString
+---@field InEscapeList ULuaArrayHelper
+---@field InTeamMemberDatas ULuaArrayHelper
+---@field SaveLights ULuaArrayHelper

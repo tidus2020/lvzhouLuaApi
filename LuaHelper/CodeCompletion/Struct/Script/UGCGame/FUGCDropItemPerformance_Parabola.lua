@@ -1,0 +1,6 @@
+---@class FUGCDropItemPerformance_Parabola
+---@field TrailParticleTemplate UParticleSystem
+---@field GroundParticleTemplate UParticleSystem
+---@field DropItemAnimGroupList ULuaArrayHelper
+---@field TrailParticleTemplateList ULuaMapHelper
+---@field GroundParticleTemplateList ULuaMapHelper

@@ -1,0 +1,15 @@
+---@class EMeshCameraFacingOptions
+---@field XAxisFacing_NoUp int32
+---@field XAxisFacing_ZUp int32
+---@field XAxisFacing_NegativeZUp int32
+---@field XAxisFacing_YUp int32
+---@field XAxisFacing_NegativeYUp int32
+---@field LockedAxis_ZAxisFacing int32
+---@field LockedAxis_NegativeZAxisFacing int32
+---@field LockedAxis_YAxisFacing int32
+---@field LockedAxis_NegativeYAxisFacing int32
+---@field VelocityAligned_ZAxisFacing int32
+---@field VelocityAligned_NegativeZAxisFacing int32
+---@field VelocityAligned_YAxisFacing int32
+---@field VelocityAligned_NegativeYAxisFacing int32
+---@field EMeshCameraFacingOptions_MAX int32

@@ -1,0 +1,6 @@
+---@class EUGCAnimPlayType
+---@field Anim_None int32
+---@field BaseAnim int32
+---@field BaseBlendAnim int32
+---@field BlendAnim int32
+---@field CustomAnim int32

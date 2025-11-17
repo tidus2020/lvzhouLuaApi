@@ -1,0 +1,3 @@
+---@class FTagAndValue
+---@field Tag FName
+---@field Value FString

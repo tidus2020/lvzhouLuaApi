@@ -1,0 +1,3 @@
+---@class UTextureLODSettings:UObject
+---@field TextureLODGroups ULuaArrayHelper
+---@field TextureLODGroupsFilterCache ULuaMapHelper

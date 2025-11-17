@@ -1,0 +1,5 @@
+---@class EMoveDirType
+---@field Left int32
+---@field Right int32
+---@field Forward int32
+---@field Back int32

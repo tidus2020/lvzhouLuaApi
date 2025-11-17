@@ -1,0 +1,7 @@
+---@class ENetEmoteType
+---@field None int32
+---@field Interrupt int32
+---@field PlayEmote int32
+---@field FollowEmote int32
+---@field PairEmote int32
+---@field SetEmoteRate int32

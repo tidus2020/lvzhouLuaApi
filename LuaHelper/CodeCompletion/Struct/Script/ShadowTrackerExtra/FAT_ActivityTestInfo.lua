@@ -1,0 +1,7 @@
+---@class FAT_ActivityTestInfo
+---@field ActivityClass FString
+---@field bNeedTeleport bool
+---@field TeleportOffset FVector
+---@field NeedPC int32
+---@field ActionSequence ULuaArrayHelper
+---@field AutoGenerateActionGap float

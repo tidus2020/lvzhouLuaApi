@@ -1,0 +1,20 @@
+---@class CG031_CreatorSpace_DataCenter_UIBP_C:UUAEUserWidget
+---@field Construct:fun()
+---@field CanvasPanel_Select UCanvasPanel
+---@field CanvasPanel_Summary UCanvasPanel
+---@field CanvasPanel_Tips UCanvasPanel
+---@field ComboBox_DisplayEditor ComboBox_BP_C
+---@field ComboBox_Group_BP ComboBox_Group_BP_C
+---@field DX_Chicken DX_Chicken_C
+---@field NewButton_DataSummary UNewButton
+---@field NewButton_InformationContent UNewButton
+---@field ReuseList2_Days ReuseList2_C
+---@field ReuseList2_GameData ReuseList2_C
+---@field ReuseList_WorkDisplay ReuseList2_C
+---@field Switcher_DataSummary UWidgetSwitcher
+---@field TextBlock_DataTitle UTextBlock
+---@field UGC_DataCenter_Chart UGC_DataCenter_Chart_UIBP_C
+---@field UGC_DataCenter_MapDetail UGC_DataCenter_MapDetail_UIBP_C
+---@field UTRichTextBlock_InformationTips UUTRichTextBlock
+---@field WidgetSwitcher_CreateActivity UWidgetSwitcher
+---@field WidgetSwitcher_Mode UWidgetSwitcher

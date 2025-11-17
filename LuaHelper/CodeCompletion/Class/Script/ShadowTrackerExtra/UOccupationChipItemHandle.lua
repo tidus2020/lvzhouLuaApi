@@ -1,0 +1,4 @@
+---@class UOccupationChipItemHandle:UOccupationHandleBase
+---@field FilterCardItemHandle:fun(Target:FBattleItemUseTarget,hasTarget:bool):FBattleItemUseTarget,bool
+---@field ChipAttachmentConfig FChipAttachmentConfig
+---@field OccupationSkillLevel int32

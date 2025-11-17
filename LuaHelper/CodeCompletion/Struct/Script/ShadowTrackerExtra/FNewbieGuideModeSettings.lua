@@ -1,0 +1,5 @@
+---@class FNewbieGuideModeSettings
+---@field IsNotFollow bool
+---@field SubModeIDArray ULuaArrayHelper
+---@field ModeTypeArray ULuaArrayHelper
+---@field ModeUIArray ULuaArrayHelper

@@ -1,0 +1,18 @@
+---@class EDLSSPreset
+---@field Default int32
+---@field A int32
+---@field B int32
+---@field C int32
+---@field D int32
+---@field E int32
+---@field F int32
+---@field G int32
+---@field H int32
+---@field I int32
+---@field J int32
+---@field K int32
+---@field L int32
+---@field M int32
+---@field N int32
+---@field O int32
+---@field MAX int32

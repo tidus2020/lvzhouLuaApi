@@ -1,0 +1,2 @@
+---@class UPlayFXAction:ULobbyBaseAction
+---@field ToPlayFX UParticleSystem

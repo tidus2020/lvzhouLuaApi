@@ -1,0 +1,5 @@
+---@class EMarkSyncDataType
+---@field EMSDT_Mark int32
+---@field EMSDT_Line int32
+---@field EMSDT_LineJson int32
+---@field EMSDT_Spline int32

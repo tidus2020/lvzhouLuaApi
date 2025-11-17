@@ -1,0 +1,5 @@
+---@class AVehicleRecordReader:AActor
+---@field ReadRecord:fun()
+---@field ReadResult ULuaArrayHelper
+---@field RecordFilePaths ULuaArrayHelper
+---@field SplineActors ULuaArrayHelper

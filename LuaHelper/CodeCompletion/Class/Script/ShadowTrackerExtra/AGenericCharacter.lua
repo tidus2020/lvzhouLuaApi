@@ -1,0 +1,45 @@
+---@class AGenericCharacter:ACharacter
+---@field OnRep_CurveRootMotionRepData:fun()
+---@field OnRep_GamePlayTagCustomMovementModePair:fun()
+---@field OnRep_CustomMovementSimulatorRepDataNew:fun()
+---@field EnableCustomMovement:fun(Enabled:bool)
+---@field GetPersistBaseComponent:fun():UPersistBaseComponent
+---@field GetOnHurtComponent:fun():UOnHurtComponent
+---@field OnRep_TurnAroundViewFocusData:fun()
+---@field OnRep_UGCGeneralMoveSpeedScale:fun(PrevUGCGeneralMoveSpeedScale:FGameAttributeProperty)
+---@field OnRep_HealthMax:fun(PrevHealthMax:FGameAttributeProperty)
+---@field OnRep_Health:fun(PrevHealth:FGameAttributeProperty)
+---@field OnRep_SkillCDRecoverRate:fun(PrevSkillCDRecoverRate:FGameAttributeProperty)
+---@field OnRep_UID:fun()
+---@field OnRep_CharacterName:fun()
+---@field BPOnRecycled:fun()
+---@field BPOnRespawned:fun()
+---@field bShouldCreateMeleeAttackComponent bool
+---@field MoveControlComp UMoveControlComponent
+---@field AttrModifyComp UAttrModifyComponent
+---@field TakeDamageLogicComp UTakeDamageLogicComponent
+---@field BehaviorControlComp UBehaviorControlComponent
+---@field AnimListComp USTExtraGenericCharacterAnimListComponent
+---@field AvatarComp UGenericCharacterAvatarComponent
+---@field LogicPartManagerComp ULogicPartManagerComponent
+---@field ReplicationControlComp UReplicationControlComponent
+---@field PersistBaseComponent UPersistBaseComponent
+---@field OnHurtComponent UOnHurtComponent
+---@field MeleeAttackComponent UMeleeAttackComponent
+---@field OnMoveBlockDelegate ULuaMulticastDelegateOnMoveBlockDelegate
+---@field CharacterName FString @角色名称
+---@field CharacterUID int32
+---@field PlayerKey uint32
+---@field Health FGameAttributeProperty @当前生命值
+---@field HealthMax FGameAttributeProperty @最大生命值
+---@field SkillCDRecoverRate FGameAttributeProperty @技能急速，值越大技能冷却越快结束
+---@field UGCGeneralMoveSpeedScale FGameAttributeProperty
+---@field AdditiveSpeedValueWrapper FGameAttributeProperty
+---@field TurnAroundViewFocusData FFocusTargetItem
+---@field CustomMovementSimulatorRepData FCustomMovementSimulatorRepDataNew
+---@field GamePlayTagCustomMovementModePairs FGamePlayTagCustomMovementModePairs
+---@field CurveRootMotionRepData FCurveRootMotionRepData
+---@field EnterTagStateHandle ULuaMulticastDelegateEnterTagStateHandle
+---@field ExitTagStateHandle ULuaMulticastDelegateExitTagStateHandle
+---@field InterruptTagStateHandle ULuaMulticastDelegateInterruptTagStateHandle
+---@field bInvincible bool

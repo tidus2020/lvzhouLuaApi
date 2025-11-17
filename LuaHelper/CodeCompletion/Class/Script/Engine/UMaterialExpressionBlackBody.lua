@@ -1,0 +1,2 @@
+---@class UMaterialExpressionBlackBody:UMaterialExpression
+---@field Temp FExpressionInput

@@ -1,0 +1,3 @@
+---@class FPackDelayStatus
+---@field DelayInspectInterval float
+---@field TlogReportThres int32

@@ -1,0 +1,2 @@
+---@class EDropdownSchemeTypes
+---@field DST_DeathBox int32

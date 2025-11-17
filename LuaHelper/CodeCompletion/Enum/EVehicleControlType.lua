@@ -1,0 +1,4 @@
+---@class EVehicleControlType
+---@field EVCType_Buttons int32
+---@field EVCType_SingleJoystick int32
+---@field EVCType_FullJoystick int32

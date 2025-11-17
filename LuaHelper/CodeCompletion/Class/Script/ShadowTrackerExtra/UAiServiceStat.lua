@@ -1,0 +1,5 @@
+---@class UAiServiceStat:UActorComponent
+---@field bSessionComponentValid bool
+---@field ManagerState int32
+---@field ServiceStat FAiServiceStatView
+---@field ManageredPlayers ULuaArrayHelper

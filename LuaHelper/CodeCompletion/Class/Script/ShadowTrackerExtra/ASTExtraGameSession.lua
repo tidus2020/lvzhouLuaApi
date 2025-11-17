@@ -1,0 +1,3 @@
+---@class ASTExtraGameSession:AGameSession
+---@field OnStartSessionsCompleteOuterDelegate__DelegateSignature:fun(bSuccess:bool)
+---@field OnFindSessionsCompleteOuterDelegate__DelegateSignature:fun(bSuccess:bool)

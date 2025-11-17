@@ -1,0 +1,6 @@
+---@class EPlayOnLaunchConfiguration
+---@field LaunchConfig_Default int32
+---@field LaunchConfig_Debug int32
+---@field LaunchConfig_Development int32
+---@field LaunchConfig_Test int32
+---@field LaunchConfig_Shipping int32

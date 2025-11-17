@@ -1,0 +1,3 @@
+---@class FSTExtraAnimFM_Weapon_Grenade
+---@field b_IsHoldGrenade bool
+---@field b_IsGrenadeTypeHigh bool

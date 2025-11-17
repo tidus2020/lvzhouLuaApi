@@ -1,0 +1,5 @@
+---@class QuickChatType
+---@field QuickChat int32
+---@field AvatarChat int32
+---@field CustomChat int32
+---@field SpecialMsgChat int32

@@ -1,0 +1,10 @@
+---@class FCompressedBlueprintDataInfo
+---@field Data ULuaArrayHelper
+---@field Name FString
+---@field URL FString
+---@field AuthorName FString
+---@field AuthorURL FString
+---@field Sex uint8
+---@field BlueprintType uint8
+---@field BP_Data FSyncCreateBlueprintReqAppendData
+---@field HomeBPUncompressSize int32

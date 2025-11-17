@@ -1,0 +1,9 @@
+---@class FWeaponsCompanionVoiceTask
+---@field PlayerKey uint32
+---@field VoiceID int32
+---@field VoiceIndex int32
+---@field Score int32
+---@field BaseScore int32
+---@field CreateTime float
+---@field PlayTime float
+---@field EndTime float

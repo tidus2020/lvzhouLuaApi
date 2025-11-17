@@ -1,0 +1,2 @@
+---@class UInterpTrackInstColorProp:UInterpTrackInstProperty
+---@field ResetColor FColor

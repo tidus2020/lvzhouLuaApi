@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReplayRecordNotify
+---@field Add:fun(Callback:fun(EventIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventIndex:int32),DelegateWrapper:UObject)

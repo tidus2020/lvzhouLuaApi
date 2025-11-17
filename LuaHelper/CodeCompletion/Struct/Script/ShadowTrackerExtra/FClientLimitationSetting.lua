@@ -1,0 +1,5 @@
+---@class FClientLimitationSetting
+---@field CurrentActiveCount int32
+---@field AddPriority int32
+---@field LimitCount int32
+---@field EffectTags FGameplayTagContainer

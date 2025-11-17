@@ -1,0 +1,3 @@
+---@class FCallSpecificFunctionNode
+---@field EntryNode UEdGraphNode
+---@field CallFunctionNodes ULuaArrayHelper

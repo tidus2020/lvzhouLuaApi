@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBountyBossFinishSpawnDelegate
+---@field Add:fun(Callback:fun(Character:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FCombatDroneRewardConfig
+---@field ExcellentOperationScore ULuaMapHelper
+---@field RescueBaseScore int32
+---@field RescueCircleScore ULuaMapHelper
+---@field RescueDistanceScore ULuaMapHelper
+---@field RecallGunBaseScore int32
+---@field RecallTowerBaseScore int32

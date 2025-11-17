@@ -1,0 +1,3 @@
+---@class FAnimNode_PoseByName
+---@field PoseName FName
+---@field PoseWeight float

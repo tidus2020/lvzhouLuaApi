@@ -1,0 +1,10 @@
+---@class FAnimNode_CopyBoneDelta
+---@field SourceBone FBoneReference
+---@field TargetBone FBoneReference
+---@field bCopyTranslation bool
+---@field bCopyRotation bool
+---@field bCopyScale bool
+---@field CopyMode CopyBoneDeltaMode
+---@field TranslationMultiplier float
+---@field RotationMultiplier float
+---@field ScaleMultiplier float

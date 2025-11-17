@@ -1,0 +1,16 @@
+---@class EREOperationType
+---@field None int32
+---@field Task_LOD int32
+---@field Task_HLOD int32
+---@field Task_Plant int32
+---@field CheckDownloadAndReimport int32
+---@field DownloadAndReimport int32
+---@field CheckRemoteLODTasksByNames int32
+---@field SynchronizeResult int32
+---@field CheckAndDeleteLODResult int32
+---@field UnmarkAll int32
+---@field ExportMesh int32
+---@field MakeMatConsistent int32
+---@field CleanUnusedMats int32
+---@field ClearTaskStatus int32
+---@field COUNT int32

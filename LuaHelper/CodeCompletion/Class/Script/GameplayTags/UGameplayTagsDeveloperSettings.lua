@@ -1,0 +1,2 @@
+---@class UGameplayTagsDeveloperSettings:UObject
+---@field DeveloperConfigName FString

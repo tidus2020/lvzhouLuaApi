@@ -1,0 +1,10 @@
+---@class FChildPendingActiveWidget
+---@field WidgetTreeNameToAssign FString
+---@field Anchor FAnchorData
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field ModeUIList ULuaArrayHelper
+---@field bDefaultCreate bool
+---@field bDefaultCreateOnPC bool
+---@field bCheckIfMenuOpen bool
+---@field MenuID int32

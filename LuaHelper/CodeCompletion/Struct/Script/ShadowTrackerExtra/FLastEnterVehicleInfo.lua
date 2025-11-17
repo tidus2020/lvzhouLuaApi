@@ -1,0 +1,3 @@
+---@class FLastEnterVehicleInfo
+---@field ShouldForceShowTouchInterface bool
+---@field ShouldRestFPPSwitch bool

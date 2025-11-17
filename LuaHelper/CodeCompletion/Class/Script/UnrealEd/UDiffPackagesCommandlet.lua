@@ -1,0 +1,2 @@
+---@class UDiffPackagesCommandlet:UCommandlet
+---@field Packages UPackage

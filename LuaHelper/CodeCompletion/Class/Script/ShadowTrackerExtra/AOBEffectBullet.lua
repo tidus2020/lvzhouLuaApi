@@ -1,0 +1,18 @@
+---@class AOBEffectBullet:AActor
+---@field LaunchBP:fun(ShootWeapon:ASTExtraShootWeapon)
+---@field GetLaunchStartPos:fun():FVector
+---@field MaxMovingTime float
+---@field OnOBEffectBulletMoveEnd ULuaMulticastDelegateOnOBEffectBulletMoveEnd
+---@field BulletLineEffectComp UParticleSystemComponent
+---@field BulletTrailEffectComp UParticleSystemComponent
+---@field bHasApplyedBulletTrackSkin bool
+---@field bIsMoving bool
+---@field CurBulletLineEffectTemplate UParticleSystem
+---@field CurBulletTrailEffectTemplate UParticleSystem
+---@field MoveSpeed float
+---@field MoveDir FVector
+---@field EndPos FVector
+---@field StartPos FVector
+---@field CurMovingTime float
+---@field SpeedCurve UCurveFloat
+---@field SizeScaleCurve UCurveFloat

@@ -1,0 +1,53 @@
+---@class UAirAttackCS:UTimerRegistComponent
+---@field OnRep_BombedHouseCenterArr:fun()
+---@field OnRep_BombedHousePosArr:fun()
+---@field ShowBlackAirAttackIcon:fun()
+---@field PlayBlackAirAttackWarningAudio:fun()
+---@field BlackWarningSound UAkAudioEvent
+---@field FlySound UAkAudioEvent
+---@field FlySoundDelayTime float
+---@field bShowBlackIcon bool
+---@field bAirAttackMaterialize bool
+---@field ArtilleryShellExplosionEffectTemplete UClass
+---@field bEnableLandscapeDeform bool
+---@field LandscapeDeformRadius float
+---@field LandscapeDeformMaxDepth float
+---@field LandscapeDeformAreaRadiusExtend float
+---@field WhiteList ULuaArrayHelper
+---@field ArtilleryShellFlySound UAkAudioEvent
+---@field ArtilleryShellFlySoundDelayTime float
+---@field ArtilleryShellExplosionDelayTime float
+---@field ArtilleryShellExplosionDamageDelayTime float
+---@field ArtilleryShellPath FString
+---@field bOptimizeMarkNum bool
+---@field bOptimizeMiniMarkNum bool
+---@field BlackWarningSoundRange float
+---@field BlackIconIndex int32
+---@field IconRadius float
+---@field CallBlackIconIndex int32
+---@field CallIconRadius float
+---@field BlackCenterIconIndex int32
+---@field BlackCenterIconRadius float
+---@field FilterHouseInterval float
+---@field FilterHouseRange float
+---@field MaxShownHouse int32
+---@field MinMapScale float
+---@field MaxMapScale float
+---@field CallBlackAirAttackShowIconDelayTime float
+---@field BlackAirAttackShowIconDelayTime float
+---@field ExplosionEffectTemplate UClass
+---@field BombedHousePosArr ULuaArrayHelper
+---@field BombedHouseCenterArr ULuaArrayHelper
+---@field CallBlackAirAttackTimerRegister ULuaArrayHelper
+---@field MiniMapCurrentLocalHouseInstanceCount int32
+---@field CurrentLocalHouseInstanceCount int32
+---@field CurrentLocalHouseCenterInstanceCount int32
+---@field bUsePCAirAttach bool
+---@field PCAirAttackHeight float
+---@field PCAirAttackFlySubTime float
+---@field FlySoundFlagIndex int32
+---@field PCAirAttachFlySount UAkAudioEvent
+---@field PCAirAttachStopFlySount UAkAudioEvent
+---@field PCAirAttachExplosionSount UAkAudioEvent
+---@field PCAirAttachFlySoundInfoList ULuaArrayHelper
+---@field PCAirAttachFlySoundTemplete UClass

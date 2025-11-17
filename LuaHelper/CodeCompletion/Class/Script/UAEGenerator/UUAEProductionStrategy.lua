@@ -1,0 +1,6 @@
+---@class UUAEProductionStrategy:UObject
+---@field bIsRepeatGenerate bool
+---@field TableName FString
+---@field AllGroupSpots ULuaMapHelper
+---@field AllSpots ULuaArrayHelper
+---@field DataTable UDataTable

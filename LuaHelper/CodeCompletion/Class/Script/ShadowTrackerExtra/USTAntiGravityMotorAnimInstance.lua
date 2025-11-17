@@ -1,0 +1,5 @@
+---@class USTAntiGravityMotorAnimInstance:USTVehicleAnimInstance
+---@field MaxLiftHeight float
+---@field MinLiftHeight float
+---@field LeftSpeedFactor float
+---@field CurLiftHeight float

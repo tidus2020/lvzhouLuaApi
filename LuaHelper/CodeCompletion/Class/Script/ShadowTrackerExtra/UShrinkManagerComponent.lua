@@ -1,0 +1,14 @@
+---@class UShrinkManagerComponent:UGameModeBaseComponent
+---@field TerminateShrinkCircle:fun(TerminatorTag:FString)
+---@field ShrinkCircles:fun(ShrinkSchedule:float)
+---@field ShrinkCurrentStage:fun(OverFlowTime:float)
+---@field StopShrink:fun(OverFlowTime:float)
+---@field StartShrink:fun(OverFlowTime:float)
+---@field StartShrinkFlow:fun()
+---@field UnRegistShrinkCircle:fun(DeRegShrinkCircle:AShrinkCircleActor)
+---@field RegistShrinkCircle:fun(NewShrinkCircle:AShrinkCircleActor)
+---@field CacheShrinkMetaData:fun(ShrinkMetaData:UShrinkMetaData)
+---@field ShrinkStartTime float
+---@field ShrinkCircleConfigList ULuaArrayHelper
+---@field PoisonDamageCDTime float
+---@field ShrinkCircleList ULuaArrayHelper

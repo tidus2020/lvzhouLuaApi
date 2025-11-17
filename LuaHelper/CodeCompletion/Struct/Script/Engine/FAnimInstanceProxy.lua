@@ -1,0 +1,3 @@
+---@class FAnimInstanceProxy
+---@field PendingRemoveRefSubAnimInstances ULuaArrayHelper
+---@field SubAnimInstanceNodeCacheList ULuaArrayHelper

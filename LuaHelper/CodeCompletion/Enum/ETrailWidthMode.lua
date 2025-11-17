@@ -1,0 +1,4 @@
+---@class ETrailWidthMode
+---@field ETrailWidthMode_FromCentre int32
+---@field ETrailWidthMode_FromFirst int32
+---@field ETrailWidthMode_FromSecond int32

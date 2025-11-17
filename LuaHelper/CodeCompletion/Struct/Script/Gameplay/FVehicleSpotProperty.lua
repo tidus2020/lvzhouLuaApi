@@ -1,0 +1,12 @@
+---@class FVehicleSpotProperty
+---@field SpotType ESpotType
+---@field WeightsPerCategory ULuaArrayHelper
+---@field FuelPercentMin int32
+---@field FuelPercentMax int32
+---@field bActiveByStartVolume bool
+---@field RandomType EVehicleSpotRandomType
+---@field TotalCountMultiplierWithPalyerCount float
+---@field TotalCountRangeMin int32
+---@field TotalCountRangeMax int32
+---@field ProbabilityPersent float
+---@field ProbabilityPersentWithPalyerCount float

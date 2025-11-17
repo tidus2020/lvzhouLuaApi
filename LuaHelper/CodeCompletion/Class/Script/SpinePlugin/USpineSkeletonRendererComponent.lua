@@ -1,0 +1,10 @@
+---@class USpineSkeletonRendererComponent:UProceduralMeshComponent
+---@field NormalBlendMaterial UMaterialInterface
+---@field AdditiveBlendMaterial UMaterialInterface
+---@field MultiplyBlendMaterial UMaterialInterface
+---@field ScreenBlendMaterial UMaterialInterface
+---@field DepthOffset float
+---@field TextureParameterName FName
+---@field Color FLinearColor
+---@field bCreateCollision bool
+---@field pageToMaterial ULuaMapHelper

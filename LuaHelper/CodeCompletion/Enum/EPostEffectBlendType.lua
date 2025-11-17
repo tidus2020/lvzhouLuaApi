@@ -1,0 +1,4 @@
+---@class EPostEffectBlendType
+---@field PEBT_ScanBomb int32
+---@field PEBT_DeadGray int32
+---@field PEBT_PropOutline int32

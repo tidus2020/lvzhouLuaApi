@@ -1,0 +1,2 @@
+---@class UPriorityChooseTargetConfig_Vehicle:UPriorityChooseTargetConfig
+---@field VehicleTypePriorityMap ULuaMapHelper

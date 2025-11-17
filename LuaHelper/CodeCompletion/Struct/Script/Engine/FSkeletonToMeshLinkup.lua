@@ -1,0 +1,3 @@
+---@class FSkeletonToMeshLinkup
+---@field SkeletonToMeshTable ULuaArrayHelper
+---@field MeshToSkeletonTable ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FModeAvatarFeatureNetMetaData
+---@field bFeatureActivated bool
+---@field bFeatureActivated_Client bool
+---@field FeatureItemID int32
+---@field FeatureType EModeAvatarFeatureType
+---@field TargetFeatureHandle UBackpackAvatarHandle

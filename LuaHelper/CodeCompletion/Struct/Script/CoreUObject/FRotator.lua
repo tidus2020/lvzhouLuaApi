@@ -1,0 +1,4 @@
+---@class FRotator
+---@field Pitch float
+---@field Yaw float
+---@field Roll float

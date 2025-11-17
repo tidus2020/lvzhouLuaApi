@@ -1,0 +1,5 @@
+---@class FDynaAutoLoadInfo
+---@field WinReleaseAutoLoad bool
+---@field MobileAutoLoad bool
+---@field LoadType EDynaCanvasPanelAutoLoadType
+---@field VisibilityAfterAutoLoad ESlateVisibility

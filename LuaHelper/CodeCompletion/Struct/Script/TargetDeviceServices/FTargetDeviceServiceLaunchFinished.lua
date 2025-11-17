@@ -1,0 +1,4 @@
+---@class FTargetDeviceServiceLaunchFinished
+---@field AppID FString
+---@field ProcessId int32
+---@field Succeeded bool

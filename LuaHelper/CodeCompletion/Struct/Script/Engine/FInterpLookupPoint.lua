@@ -1,0 +1,3 @@
+---@class FInterpLookupPoint
+---@field GroupName FName
+---@field Time float

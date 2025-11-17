@@ -1,0 +1,5 @@
+---@class UListView:UTableViewBase
+---@field ItemHeight float
+---@field Items ULuaArrayHelper
+---@field SelectionMode ESelectionMode
+---@field OnGenerateRowEvent ULuaDelegateOnGenerateRowEvent

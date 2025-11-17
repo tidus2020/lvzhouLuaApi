@@ -1,0 +1,6 @@
+---@class FPoseSnapshot
+---@field LocalTransforms ULuaArrayHelper
+---@field BoneNames ULuaArrayHelper
+---@field SkeletalMeshName FName
+---@field SnapshotName FName
+---@field bIsValid bool

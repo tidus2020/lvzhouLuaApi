@@ -1,0 +1,4 @@
+---@class FCustomSinglePlayerColor
+---@field SingleColor FColor
+---@field LockedSingleColor FColor
+---@field EnableSinglePlayerColor bool

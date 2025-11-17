@@ -1,0 +1,19 @@
+---@class UGCItemHandle_ConsumeBase_C:UUGCBattleItemHandleBase
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field CastFailedTips:fun()
+---@field UGC_GetItemSubType:fun():int32
+---@field UGC_GetItemType:fun():int32
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field GetSkillData:fun(ItemID:int32):Struct_ConsumeData
+---@field ConsumeInterface:fun()
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field UsingTime float
+---@field RecoveryItem ULuaArrayHelper
+---@field SlowSpeedValue float
+---@field ConditionList ULuaArrayHelper
+---@field ConsecutiveUse bool
+---@field MontageWithPose FGameplayTask_SkillPoseMontageData
+---@field AttachActor UClass
+---@field CastFailTips FText
+---@field PostBuffList ULuaArrayHelper
+---@field CacheSkillData SkillTemplate_Consume_C

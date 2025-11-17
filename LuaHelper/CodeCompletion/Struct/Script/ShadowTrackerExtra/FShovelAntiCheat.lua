@@ -1,0 +1,7 @@
+---@class FShovelAntiCheat
+---@field DataSendInterval float
+---@field DataSampleInterval float
+---@field SampleMoveVelocityTorelate float
+---@field CheatLockTime float
+---@field MaxServerClientDeltaCount int32
+---@field OwnerMoveAntiCheat UMoveAntiCheatComponent

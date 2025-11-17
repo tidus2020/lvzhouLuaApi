@@ -1,0 +1,2 @@
+---@class FSkillSinglePhaseData
+---@field DataList ULuaArrayHelper

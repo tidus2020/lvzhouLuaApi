@@ -1,0 +1,8 @@
+---@class UUGCMobileMonitorComponent:UActorComponent
+---@field SendTLog_Server:fun(ID:int32,Value1:FString,Value2:FString)
+---@field SendApmPost:fun(Category:FString,ValueName:FString,Value:int32)
+---@field SendTLog:fun(ID:int32,Value1:FString,Value2:FString)
+---@field GetTCHARSize:fun():int32
+---@field GetMapMaxDataReportLimit:fun():int32
+---@field GetChunkedRPCTakeTimeReportLimit:fun():int32
+---@field GetEnableStatisticsItemNum:fun():int32

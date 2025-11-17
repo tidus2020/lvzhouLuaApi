@@ -1,0 +1,12 @@
+---@class FMeleeAttackMontageSampleData
+---@field MontageAsset UAnimMontage
+---@field SocketName FName
+---@field SocketNames ULuaArrayHelper
+---@field bManualSetExtractName bool
+---@field ExtractAssetName FString
+---@field EditorSampleRate float
+---@field RuntimeSampleRate float
+---@field SlotIndex int32
+---@field DamageSampleRate float
+---@field CachedOriginRelativeFrames ULuaArrayHelper
+---@field DataDescription FString

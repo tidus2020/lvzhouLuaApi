@@ -1,0 +1,4 @@
+---@class FScalarParameterNameAndCurve
+---@field ParameterName FName
+---@field Index int32
+---@field ParameterCurve FRichCurve

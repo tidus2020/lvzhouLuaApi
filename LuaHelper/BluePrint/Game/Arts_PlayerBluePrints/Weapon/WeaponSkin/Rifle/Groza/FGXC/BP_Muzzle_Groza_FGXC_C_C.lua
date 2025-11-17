@@ -1,0 +1,1 @@
+---@class BP_Muzzle_Groza_FGXC_C_C:BP_Muzzle_Groza_C

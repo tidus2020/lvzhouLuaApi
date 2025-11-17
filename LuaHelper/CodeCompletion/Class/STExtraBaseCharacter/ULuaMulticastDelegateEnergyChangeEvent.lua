@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEnergyChangeEvent
+---@field Add:fun(Callback:fun(CurEngery:float,PrevValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurEngery:float,PrevValue:float),DelegateWrapper:UObject)

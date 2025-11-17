@@ -1,0 +1,3 @@
+---@class FMoveSpeedCurve
+---@field DistanceThreshold float
+---@field LaunchSpeedCurve UCurveFloat

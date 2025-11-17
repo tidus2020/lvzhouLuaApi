@@ -1,0 +1,3 @@
+---@class UMaterialExpressionTexcoordAddressing:UMaterialExpression
+---@field Coordinates FExpressionInput
+---@field ConstCoordinate uint32

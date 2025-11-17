@@ -1,0 +1,7 @@
+---@class KilledReason
+---@field None int32
+---@field KillBySun int32
+---@field KillByLeave int32
+---@field KillBySleep int32
+---@field KillByFightingState int32
+---@field Suicide int32

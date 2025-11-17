@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEscapeRandomEventDelegate
+---@field Add:fun(Callback:fun(EventID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventID:int32),DelegateWrapper:UObject)

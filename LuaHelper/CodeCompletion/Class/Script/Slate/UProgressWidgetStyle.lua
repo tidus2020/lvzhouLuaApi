@@ -1,0 +1,2 @@
+---@class UProgressWidgetStyle:USlateWidgetStyleContainerBase
+---@field ProgressBarStyle FProgressBarStyle

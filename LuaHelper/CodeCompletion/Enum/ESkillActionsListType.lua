@@ -1,0 +1,4 @@
+---@class ESkillActionsListType
+---@field None int32
+---@field SkillPhaseAction int32
+---@field SkillPhaseHurtApp int32

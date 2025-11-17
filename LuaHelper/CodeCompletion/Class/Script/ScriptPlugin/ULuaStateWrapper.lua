@@ -1,0 +1,13 @@
+---@class ULuaStateWrapper:UObject
+---@field ClearDelegateInEnv:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field PrintLuaLoadStatistics:fun()
+---@field StatEnd:fun(TagName:FString)
+---@field StatBegin:fun(TagName:FString)
+---@field GetLuaTableValueWithStrKey fun(InTableName:FString,InKey:FString,InStruct:UScriptStruct,OutRow:FTableRowBase):bool,FTableRowBase
+---@field GetLuaTableValueWithIntKey fun(InTableName:FString,InKey:int32,InStruct:UScriptStruct,OutRow:FTableRowBase):bool,FTableRowBase
+---@field GetTableStrKeys fun(InTableName:FString):ULuaArrayHelper
+---@field GetTableKeys fun(InTableName:FString):ULuaArrayHelper
+---@field GetTestingValue fun(InTableName:FString,InKey:int32):ULuaArrayHelper
+---@field GetAvatarTestingValue fun(InKey:int32):ULuaArrayHelper
+---@field GetAvatarTestingKeys fun():ULuaArrayHelper
+---@field CachedLuaStr FString

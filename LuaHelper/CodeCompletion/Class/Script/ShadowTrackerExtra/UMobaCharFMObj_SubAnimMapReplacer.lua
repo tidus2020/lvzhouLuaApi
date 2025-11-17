@@ -1,0 +1,2 @@
+---@class UMobaCharFMObj_SubAnimMapReplacer:UAnimFunctionModule_ObjInstance
+---@field CurrentWeaponAnimUID FWeaponAnimTypeConfig

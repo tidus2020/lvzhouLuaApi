@@ -1,0 +1,2 @@
+---@class UPreciseInteractionAdapter:UObject
+---@field IsCompatible:fun(Interactor:UObject):bool

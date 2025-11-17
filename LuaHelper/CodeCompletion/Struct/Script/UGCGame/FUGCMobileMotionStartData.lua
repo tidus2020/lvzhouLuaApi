@@ -1,0 +1,3 @@
+---@class FUGCMobileMotionStartData
+---@field SyncID int32
+---@field WaitHandleEvent FUGCMobileMotionWaitHandleEvent

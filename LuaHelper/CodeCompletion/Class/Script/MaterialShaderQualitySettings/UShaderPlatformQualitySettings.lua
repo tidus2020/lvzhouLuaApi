@@ -1,0 +1,2 @@
+---@class UShaderPlatformQualitySettings:UObject
+---@field QualityOverrides FMaterialQualityOverrides

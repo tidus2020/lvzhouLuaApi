@@ -1,0 +1,2 @@
+---@class FAnimationActiveTransitionEntry
+---@field BlendProfile UBlendProfile

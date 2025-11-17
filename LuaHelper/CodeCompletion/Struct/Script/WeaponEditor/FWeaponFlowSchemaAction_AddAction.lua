@@ -1,0 +1,2 @@
+---@class FWeaponFlowSchemaAction_AddAction
+---@field AddWeaponActionType EAddWeaponActionType

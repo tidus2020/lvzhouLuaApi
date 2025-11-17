@@ -1,0 +1,3 @@
+---@class FMc3IndexInfo
+---@field SrvIndex uint8
+---@field SrvInf uint16

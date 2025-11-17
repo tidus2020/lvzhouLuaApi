@@ -1,0 +1,5 @@
+---@class FAIStatBulletHoleState
+---@field HoleLoc FVector
+---@field HoleSrcLoc FVector
+---@field PlayerKey uint32
+---@field PlayerType int32

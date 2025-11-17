@@ -1,0 +1,7 @@
+---@class FCharacterAvatarChangeTwinsBlackList
+---@field DisablePawnStates ULuaArrayHelper
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field DisableSkills ULuaArrayHelper
+---@field DisableBuffs ULuaArrayHelper
+---@field BlackChildrenActors ULuaArrayHelper
+---@field DisableTipID int32

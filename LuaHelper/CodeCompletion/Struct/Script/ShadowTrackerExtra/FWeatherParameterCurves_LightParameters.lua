@@ -1,0 +1,4 @@
+---@class FWeatherParameterCurves_LightParameters
+---@field Coloring UCurveFloat
+---@field SkyColoring UCurveFloat
+---@field CloudColoring UCurveFloat

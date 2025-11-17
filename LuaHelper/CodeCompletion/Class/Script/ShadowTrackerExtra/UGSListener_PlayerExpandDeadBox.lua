@@ -1,0 +1,1 @@
+---@class UGSListener_PlayerExpandDeadBox:USTNewbieGuideSuccessListenerBase

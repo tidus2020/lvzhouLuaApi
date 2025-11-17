@@ -1,0 +1,21 @@
+---@class FAnimNode_RigidBody_UE5
+---@field OverridePhysicsAsset UPhysicsAsset
+---@field OverrideWorldGravity FVector
+---@field ExternalForce FVector
+---@field ComponentLinearAccScale FVector
+---@field ComponentLinearVelScale FVector
+---@field ComponentAppliedLinearAccClamp FVector
+---@field SimSpaceSettings FSimSpaceSettings
+---@field CachedBoundsScale float
+---@field BaseBoneRef FBoneReference
+---@field OverlapChannel ECollisionChannel
+---@field SimulationSpace ESimulationSpace_UE5
+---@field bForceDisableCollisionBetweenConstraintBodies bool
+---@field bEnableWorldGeometry uint8
+---@field bOverrideWorldGravity uint8
+---@field bTransferBoneVelocities uint8
+---@field bFreezeIncomingPoseOnStart uint8
+---@field bClampLinearTranslationLimitToRefPose uint8
+---@field WorldSpaceMinimumScale float
+---@field EvaluationResetTime float
+---@field bComponentSpaceSimulation_DEPRECATED bool

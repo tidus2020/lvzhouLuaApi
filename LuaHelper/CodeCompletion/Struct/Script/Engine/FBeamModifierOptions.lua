@@ -1,0 +1,4 @@
+---@class FBeamModifierOptions
+---@field bModify uint8
+---@field bScale uint8
+---@field bLock uint8

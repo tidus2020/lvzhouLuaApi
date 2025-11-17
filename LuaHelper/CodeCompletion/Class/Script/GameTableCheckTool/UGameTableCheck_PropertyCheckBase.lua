@@ -1,0 +1,3 @@
+---@class UGameTableCheck_PropertyCheckBase:UObject
+---@field bLogValue bool
+---@field PropertyName FString

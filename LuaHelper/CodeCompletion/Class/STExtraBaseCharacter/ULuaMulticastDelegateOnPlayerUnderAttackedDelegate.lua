@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerUnderAttackedDelegate
+---@field Add:fun(Callback:fun(Pawn:ASTExtraBaseCharacter,bNewAttacked:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Pawn:ASTExtraBaseCharacter,bNewAttacked:bool),DelegateWrapper:UObject)

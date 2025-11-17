@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentEndOverlap
+---@field Add:fun(Callback:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32),DelegateWrapper:UObject)

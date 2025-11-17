@@ -1,0 +1,8 @@
+---@class FPackageHandle
+---@field m_fFailureTime float
+---@field m_nSequenceId int32
+---@field nTransferSequenceId int32
+---@field m_nHomeId int64
+---@field m_nPlayerId int64
+---@field m_eTarget ECNP_Target_Type
+---@field m_eOperationType ECNP_Operation_Type

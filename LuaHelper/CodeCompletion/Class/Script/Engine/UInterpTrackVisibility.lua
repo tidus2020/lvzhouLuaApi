@@ -1,0 +1,5 @@
+---@class UInterpTrackVisibility:UInterpTrack
+---@field VisibilityTrack ULuaArrayHelper
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8
+---@field bFireEventsWhenJumpingForwards uint8

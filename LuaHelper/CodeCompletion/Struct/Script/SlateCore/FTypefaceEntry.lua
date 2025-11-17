@@ -1,0 +1,3 @@
+---@class FTypefaceEntry
+---@field Name FName
+---@field Font FFontData

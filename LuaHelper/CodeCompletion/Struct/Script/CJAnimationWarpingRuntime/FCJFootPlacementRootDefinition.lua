@@ -1,0 +1,3 @@
+---@class FCJFootPlacementRootDefinition
+---@field PelvisBone FBoneReference
+---@field IKRootBone FBoneReference

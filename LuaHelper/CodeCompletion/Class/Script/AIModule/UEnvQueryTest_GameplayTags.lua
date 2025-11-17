@@ -1,0 +1,5 @@
+---@class UEnvQueryTest_GameplayTags:UEnvQueryTest
+---@field TagQueryToMatch FGameplayTagQuery
+---@field bUpdatedToUseQuery bool
+---@field TagsToMatch EGameplayContainerMatchType
+---@field GameplayTags FGameplayTagContainer

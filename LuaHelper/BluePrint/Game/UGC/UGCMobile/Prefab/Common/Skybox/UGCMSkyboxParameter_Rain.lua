@@ -1,0 +1,6 @@
+---@class UGCMSkyboxParameter_Rain
+---@field RainColor FLinearColor
+---@field RainIntensity float
+---@field RainSizeX FVector2D
+---@field RainSizeY FVector2D
+---@field RainSpeed FVector2D

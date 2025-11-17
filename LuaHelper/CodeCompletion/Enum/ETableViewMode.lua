@@ -1,0 +1,4 @@
+---@class ETableViewMode
+---@field List int32
+---@field Tile int32
+---@field Tree int32

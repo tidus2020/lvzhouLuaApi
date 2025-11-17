@@ -1,0 +1,3 @@
+---@class UWTCommandlet:UCommandlet
+---@field TestItemObj UTestItemAsset
+---@field TestTargetObj UWTBpCollector

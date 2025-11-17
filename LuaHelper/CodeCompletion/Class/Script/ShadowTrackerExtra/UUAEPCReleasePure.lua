@@ -1,0 +1,25 @@
+---@class UUAEPCReleasePure:UBasicPCReleasePure
+---@field GetDragTriggerDistance:fun(UserWidget:UUAEUserWidget):float
+---@field OnUserWidgetStyleUnLoaded:fun(UIStyle:UUserWidgetStyle)
+---@field OnUserWidgetStyleLoaded:fun(UIStyle:UUserWidgetStyle)
+---@field OnUUAECustomizePanelRebuild:fun(UAECustomPanel:UUAECustomizePanel)
+---@field OnUAEUserWidgetIngameReceiveHide:fun(UserWidget:UUAEUserWidget)
+---@field OnUAEUserWdigetNativeConstruct:fun(UserWidget:UUAEUserWidget)
+---@field UnLoadRefWidgetStyle:fun(RefStyle:UUserRefStyle,CurrentApplyStyle:ULuaArrayHelper)
+---@field LoadRefWidgetStyle:fun(RefStyle:UUserRefStyle,CurrentApplyStyle:ULuaArrayHelper)
+---@field ApplySkinStyle:fun(bApply:bool,ModeStyleSkin:FString,TypePosKey:FWidgetTypePosKey,IsGlobalOB:bool)
+---@field Reset_BP:fun()
+---@field IsPCReleasePureNative:fun():bool
+---@field Init_BP:fun()
+---@field WidgetSkinStyleManager UWidgetSkinStyleManager
+---@field DefaultSkinStyleNew UUAEWidgetSkinStyle
+---@field ModeSkinStyleNew UUAEWidgetSkinStyle
+---@field GameStyleSkinStyle ULuaMapHelper
+---@field GlobalOBSkinStyle UUAEWidgetSkinStyle
+---@field DefaultResourceMapping UUserResourceMapping
+---@field PCReleaseCondition UAEPCReleaseCondition
+---@field ConditionOK bool
+---@field PCTipsManager UUAEPCTipsManager
+---@field UAEPCSkillSlotManager UUAEPCSkillSlotManager
+---@field UAEPCUIStyle UUAEPCUIStyleManager
+---@field UIMappingManager UUAEPCUIMappingManager

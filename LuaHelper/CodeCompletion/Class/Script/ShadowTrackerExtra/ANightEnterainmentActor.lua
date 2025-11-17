@@ -1,0 +1,3 @@
+---@class ANightEnterainmentActor:ABigAirShipActor
+---@field OnRep_RepTag:fun()
+---@field RepTag ULuaArrayHelper

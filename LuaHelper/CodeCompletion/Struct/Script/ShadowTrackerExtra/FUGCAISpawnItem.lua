@@ -1,0 +1,3 @@
+---@class FUGCAISpawnItem
+---@field ItemHandleName FString
+---@field Count int32

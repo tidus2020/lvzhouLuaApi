@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateClientNotifyChangeDelegate
+---@field Add:fun(Callback:fun(UpKeys:ULuaArrayHelper,ClearKeys:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UpKeys:ULuaArrayHelper,ClearKeys:ULuaArrayHelper),DelegateWrapper:UObject)

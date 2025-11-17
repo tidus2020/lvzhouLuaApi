@@ -1,0 +1,1 @@
+---@class UStatePC_Dead:UStatePC

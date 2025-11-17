@@ -1,0 +1,6 @@
+---@class UNavigationFilterConfigComponentFortress:UNavigationFilterConfigComponent
+---@field bEnableNavigationConfig bool
+---@field DistanceLimitForRestartBehaviorTree float
+---@field FortressNavMeshPathes ULuaArrayHelper
+---@field FortressNavLinkPathes ULuaArrayHelper
+---@field FortressFilters ULuaArrayHelper

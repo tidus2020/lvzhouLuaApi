@@ -1,0 +1,10 @@
+---@class EAIStatObstacleType
+---@field AIRDROP int32
+---@field VEHICLE int32
+---@field AMMODEPOT int32
+---@field ESSUPPLYBOX int32
+---@field CHAMPIONBOX int32
+---@field ESKEYDOOR int32
+---@field SUPER_PEOPLE_CARGO_SHIP int32
+---@field KARAKIN_MINER int32
+---@field BIG_DRILLING_RIG int32

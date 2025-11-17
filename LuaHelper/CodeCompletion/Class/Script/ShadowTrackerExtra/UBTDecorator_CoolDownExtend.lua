@@ -1,0 +1,2 @@
+---@class UBTDecorator_CoolDownExtend:UBTDecorator_Cooldown
+---@field bNotCoolDownWhenSubNodeFailed bool

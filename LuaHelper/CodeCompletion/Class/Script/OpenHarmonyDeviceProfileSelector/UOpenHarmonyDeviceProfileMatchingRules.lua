@@ -1,0 +1,2 @@
+---@class UOpenHarmonyDeviceProfileMatchingRules:UObject
+---@field MatchProfile ULuaArrayHelper

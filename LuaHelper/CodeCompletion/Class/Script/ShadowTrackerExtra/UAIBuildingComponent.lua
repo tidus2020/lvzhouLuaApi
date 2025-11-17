@@ -1,0 +1,4 @@
+---@class UAIBuildingComponent:UAIAbilityComponent
+---@field CanBuildActorNums ULuaMapHelper
+---@field TotalCD float
+---@field SoloCD float

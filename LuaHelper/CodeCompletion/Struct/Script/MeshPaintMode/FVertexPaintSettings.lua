@@ -1,0 +1,13 @@
+---@class FVertexPaintSettings
+---@field MeshPaintMode EMeshPaintMode
+---@field PaintColor FLinearColor
+---@field EraseColor FLinearColor
+---@field bWriteRed bool
+---@field bWriteGreen bool
+---@field bWriteBlue bool
+---@field bWriteAlpha bool
+---@field TextureWeightType ETextureWeightTypes
+---@field PaintTextureWeightIndex ETexturePaintIndex
+---@field EraseTextureWeightIndex ETexturePaintIndex
+---@field bPaintOnSpecificLOD bool
+---@field LODIndex int32

@@ -1,0 +1,7 @@
+---@class UPreciseInteractionGisAdapter:UPreciseInteractionAdapter
+---@field GetGISComponentInstance:fun(InteractorActor:AActor):UActorComponent
+---@field GetGISComponentInstanceID:fun(GISComponent:UActorComponent):int32
+---@field GetGISActorInstanceID:fun(InteractorActor:AActor):int32
+---@field GetLuaModule:fun():FString
+---@field SpecialUIInfoMap ULuaMapHelper
+---@field bUseVisibilityDetection bool

@@ -1,0 +1,6 @@
+---@class UGSListener_OnPawnStateChange:UGSListenerBase
+---@field OnPawnStateInterrupted:fun(State:EPawnState,InterruptedBy:EPawnState)
+---@field OnPawnStateLeave:fun(state:EPawnState)
+---@field OnPawnStateEnter:fun(state:EPawnState)
+---@field EnterState EPawnState
+---@field LeaveState EPawnState

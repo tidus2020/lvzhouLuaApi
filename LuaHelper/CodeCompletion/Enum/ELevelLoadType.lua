@@ -1,0 +1,6 @@
+---@class ELevelLoadType
+---@field ELevelLoadType_LoadByDistance int32
+---@field ELevelLoadType_ClientNotLoad int32
+---@field ELevelLoadType_ClientAlwaysLoad int32
+---@field ELevelLoadType_WorldStreaming int32
+---@field ELevelLoadType_Auto int32

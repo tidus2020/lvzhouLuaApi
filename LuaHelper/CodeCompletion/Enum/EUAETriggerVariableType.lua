@@ -1,0 +1,10 @@
+---@class EUAETriggerVariableType
+---@field TriggerVariableType_Actor int32
+---@field TriggerVariableType_Int32 int32
+---@field TriggerVariableType_UInt32 int32
+---@field TriggerVariableType_Int64 int32
+---@field TriggerVariableType_Float int32
+---@field TriggerVariableType_Boolean int32
+---@field TriggerVariableType_String int32
+---@field TriggerVariableType_Vector int32
+---@field TriggerVariableType_Rotator int32

@@ -1,0 +1,2 @@
+---@class UMaterialInstanceConstantFactoryNew:UFactory
+---@field InitialParent UMaterialInterface

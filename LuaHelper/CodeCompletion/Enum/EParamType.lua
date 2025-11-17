@@ -1,0 +1,4 @@
+---@class EParamType
+---@field GameModeParam int32
+---@field CharacterType int32
+---@field GameStateParam int32

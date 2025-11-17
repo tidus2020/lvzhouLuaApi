@@ -1,0 +1,15 @@
+---@class AInteractiveFoliageActor:AStaticMeshActor
+---@field CapsuleComponent UCapsuleComponent
+---@field TouchingActorEntryPosition FVector
+---@field FoliageVelocity FVector
+---@field FoliageForce FVector
+---@field FoliagePosition FVector
+---@field FoliageDamageImpulseScale float
+---@field FoliageTouchImpulseScale float
+---@field FoliageStiffness float
+---@field FoliageStiffnessQuadratic float
+---@field FoliageDamping float
+---@field MaxDamageImpulse float
+---@field MaxTouchImpulse float
+---@field MaxForce float
+---@field Mass float

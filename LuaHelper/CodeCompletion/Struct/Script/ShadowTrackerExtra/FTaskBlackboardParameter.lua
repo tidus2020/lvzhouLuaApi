@@ -1,0 +1,3 @@
+---@class FTaskBlackboardParameter
+---@field Name FName
+---@field Type ETaskParamType

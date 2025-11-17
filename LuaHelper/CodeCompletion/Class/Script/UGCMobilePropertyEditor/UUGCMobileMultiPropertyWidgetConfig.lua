@@ -1,0 +1,2 @@
+---@class UUGCMobileMultiPropertyWidgetConfig:UUGCMobilePropertyWidgetConfig
+---@field PropertyWidgetConfigs ULuaArrayHelper

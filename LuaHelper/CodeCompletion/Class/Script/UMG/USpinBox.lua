@@ -1,0 +1,43 @@
+---@class USpinBox:UWidget
+---@field SetForegroundColor:fun(InForegroundColor:FSlateColor)
+---@field ClearMaxSliderValue:fun()
+---@field SetMaxSliderValue:fun(NewValue:float)
+---@field GetMaxSliderValue:fun():float
+---@field ClearMinSliderValue:fun()
+---@field SetMinSliderValue:fun(NewValue:float)
+---@field GetMinSliderValue:fun():float
+---@field ClearMaxValue:fun()
+---@field SetMaxValue:fun(NewValue:float)
+---@field GetMaxValue:fun():float
+---@field ClearMinValue:fun()
+---@field SetMinValue:fun(NewValue:float)
+---@field GetMinValue:fun():float
+---@field SetValue:fun(NewValue:float)
+---@field GetValue:fun():float
+---@field OnSpinBoxBeginSliderMovement__DelegateSignature:fun()
+---@field OnSpinBoxValueCommittedEvent__DelegateSignature:fun(InValue:float,CommitMethod:ETextCommit)
+---@field OnSpinBoxValueChangedEvent__DelegateSignature:fun(InValue:float)
+---@field Value float
+---@field ValueDelegate ULuaDelegateValueDelegate
+---@field WidgetStyle FSpinBoxStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field Delta float
+---@field SliderExponent float
+---@field Font FSlateFontInfo
+---@field Justification ETextJustify
+---@field MinDesiredWidth float
+---@field ClearKeyboardFocusOnCommit bool
+---@field SelectAllTextOnCommit bool
+---@field ForegroundColor FSlateColor
+---@field OnValueChanged ULuaMulticastDelegateOnValueChanged
+---@field OnValueCommitted ULuaMulticastDelegateOnValueCommitted
+---@field OnBeginSliderMovement ULuaMulticastDelegateOnBeginSliderMovement
+---@field OnEndSliderMovement ULuaMulticastDelegateOnEndSliderMovement
+---@field bOverride_MinValue uint8
+---@field bOverride_MaxValue uint8
+---@field bOverride_MinSliderValue uint8
+---@field bOverride_MaxSliderValue uint8
+---@field MinValue float
+---@field MaxValue float
+---@field MinSliderValue float
+---@field MaxSliderValue float

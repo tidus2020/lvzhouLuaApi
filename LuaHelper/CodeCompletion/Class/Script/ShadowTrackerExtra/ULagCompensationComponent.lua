@@ -1,0 +1,4 @@
+---@class ULagCompensationComponent:ULagCompensationComponentBase
+---@field OnRecoveredOnServer:fun()
+---@field OnReconnectedOnServer:fun()
+---@field OnCharacterHpGoZero:fun(Instigator:AController,Victim:ASTExtraBaseCharacter)

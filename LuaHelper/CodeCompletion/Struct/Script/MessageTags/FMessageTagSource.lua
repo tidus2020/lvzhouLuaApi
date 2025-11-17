@@ -1,0 +1,5 @@
+---@class FMessageTagSource
+---@field SourceName FName
+---@field SourceType EMessageTagSourceType
+---@field SourceTagList UMessageTagsList
+---@field SourceRestrictedTagList URestrictedMessageTagsList

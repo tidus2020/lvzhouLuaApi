@@ -1,0 +1,15 @@
+---@class EOHCompareType
+---@field OHCMP_Equal int32
+---@field OHCMP_Less int32
+---@field OHCMP_LessEqual int32
+---@field OHCMP_Greater int32
+---@field OHCMP_GreaterEqual int32
+---@field OHCMP_NotEqual int32
+---@field OHCMP_Regex int32
+---@field OHCMP_EqualIgnore int32
+---@field OHCMP_LessIgnore int32
+---@field OHCMP_LessEqualIgnore int32
+---@field OHCMP_GreaterIgnore int32
+---@field OHCMP_GreaterEqualIgnore int32
+---@field OHCMP_NotEqualIgnore int32
+---@field OHCMP_MAX int32

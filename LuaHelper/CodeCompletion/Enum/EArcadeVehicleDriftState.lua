@@ -1,0 +1,5 @@
+---@class EArcadeVehicleDriftState
+---@field Normal int32
+---@field Drift int32
+---@field DragDrift int32
+---@field DriftToNormal int32

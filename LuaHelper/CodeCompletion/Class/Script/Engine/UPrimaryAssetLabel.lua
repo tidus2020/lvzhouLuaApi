@@ -1,0 +1,16 @@
+---@class UPrimaryAssetLabel:UPrimaryDataAsset
+---@field Rules FPrimaryAssetRules
+---@field LogicChunkName FString
+---@field FinalChunkName FString
+---@field ChunkOutputPath FString
+---@field bLabelAssetsInMyDirectory uint8
+---@field AssignedDirectories ULuaArrayHelper
+---@field ExcludeDirectories ULuaArrayHelper
+---@field ExcludeAssets ULuaArrayHelper
+---@field bIsRuntimeLabel uint8
+---@field ExplicitAssets ULuaArrayHelper
+---@field ExplicitBlueprints ULuaArrayHelper
+---@field AssetCollection FCollectionReference
+---@field Key FString
+---@field IV FString
+---@field DataTableAsExplicitAssets UDataTable

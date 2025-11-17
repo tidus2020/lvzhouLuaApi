@@ -1,0 +1,9 @@
+---@class UCustomMovementInterface:UInterface
+---@field DropOnceGamePlayTagCustomMovementModePairs:fun()
+---@field DropOnceCustomMovementCurveRootMotionRepData:fun()
+---@field DropOnceCustomMovementOwnerRepData:fun()
+---@field DropOnceCustomMovementSimulatorRepData:fun()
+---@field GetGamePlayTagCustomMovementModePairs:fun():FGamePlayTagCustomMovementModePairs
+---@field GetCustomMovementCurveRootMotionRepData:fun():FCurveRootMotionRepData
+---@field GetCustomMovementOwnerRepData:fun():FCustomMovementOwnerRepDataNew
+---@field GetCustomMovementSimulatorRepData:fun():FCustomMovementSimulatorRepDataNew

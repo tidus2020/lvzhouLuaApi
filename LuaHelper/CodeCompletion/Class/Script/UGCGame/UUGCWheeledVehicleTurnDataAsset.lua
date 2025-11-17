@@ -1,0 +1,2 @@
+---@class UUGCWheeledVehicleTurnDataAsset:UDataAsset
+---@field TurnData FUGCWheeledVehicleTurnData

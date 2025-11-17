@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWaitRevivalPlayersNumChanged
+---@field Add:fun(Callback:fun(WaitRevivalPlayersNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WaitRevivalPlayersNum:int32),DelegateWrapper:UObject)

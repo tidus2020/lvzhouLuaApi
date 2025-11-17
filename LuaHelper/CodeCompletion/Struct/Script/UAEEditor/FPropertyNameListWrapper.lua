@@ -1,0 +1,2 @@
+---@class FPropertyNameListWrapper
+---@field PropNameList ULuaArrayHelper

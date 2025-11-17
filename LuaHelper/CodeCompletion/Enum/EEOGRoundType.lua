@@ -1,0 +1,3 @@
+---@class EEOGRoundType
+---@field EveryFrame int32
+---@field TimeDuration int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRescueDelegate
+---@field Add:fun(Callback:fun(RescuerKey:int64,WoundedKey:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RescuerKey:int64,WoundedKey:int64),DelegateWrapper:UObject)

@@ -1,0 +1,29 @@
+---@class UClickActorComponentBase:UActorComponent
+---@field ManualUpdate:fun()
+---@field OnEndOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnBeginOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field ClientOverrideUIClass:fun(index:int32,UIClass:UClass)
+---@field HandleDisable:fun() @生效范围：S; 停止组件功能
+---@field HandleEnable:fun() @生效范围：S; 激活组件功能
+---@field SetButtonGlobalCD:fun(IndexID:int32,GlobalCD:float)
+---@field RemoveExtraPC:fun(PC:ASTExtraPlayerController)
+---@field AddExtraPC:fun(PC:ASTExtraPlayerController)
+---@field CheckType EClickOverlapCheckType
+---@field bStatic bool
+---@field ClickButtonInfo ULuaArrayHelper
+---@field OverlapCompoent FShapeComponentSelector
+---@field TracePrimitiveComps ULuaArrayHelper
+---@field bCheckInteractionPrimitive bool
+---@field CustomInteractionUIClassPath FString
+---@field bForceClient bool
+---@field PC_ClickInterval float
+---@field OnPlayerOutDelegate ULuaMulticastDelegateOnPlayerOutDelegate
+---@field OnPlayerOutDSDelegate ULuaMulticastDelegateOnPlayerOutDSDelegate
+---@field VaildPC ULuaArrayHelper
+---@field Compoent UShapeComponent
+---@field TraceCompoents ULuaArrayHelper
+---@field LocalValidInfo ULuaArrayHelper
+---@field Widgets ULuaArrayHelper
+---@field DelayMountWidgets ULuaArrayHelper
+---@field ExtraConsiderPC ULuaArrayHelper
+---@field ButtonCreateTime float

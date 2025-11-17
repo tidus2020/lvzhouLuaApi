@@ -1,0 +1,2 @@
+---@class UUAECharBirthAnimListComponent:UUAECharacterAnimListComponent
+---@field BirthAnim UAnimMontage

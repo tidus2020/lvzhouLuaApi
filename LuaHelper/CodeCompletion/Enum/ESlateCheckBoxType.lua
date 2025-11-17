@@ -1,0 +1,3 @@
+---@class ESlateCheckBoxType
+---@field CheckBox int32
+---@field ToggleButton int32

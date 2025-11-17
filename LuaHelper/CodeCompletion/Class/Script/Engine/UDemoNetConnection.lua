@@ -1,0 +1,3 @@
+---@class UDemoNetConnection:UNetConnection
+---@field MinRegionActorTickDelta float
+---@field MaxRegionActorTickDelta float

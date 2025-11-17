@@ -1,0 +1,2 @@
+---@class UFeatureSetWorldSubsystem:UWorldSubsystem
+---@field Impl UFeatureSetWorldSubsystemImpl

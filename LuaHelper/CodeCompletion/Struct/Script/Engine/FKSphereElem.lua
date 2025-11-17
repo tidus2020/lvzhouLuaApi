@@ -1,0 +1,4 @@
+---@class FKSphereElem
+---@field TM_DEPRECATED FMatrix
+---@field Center FVector
+---@field Radius float

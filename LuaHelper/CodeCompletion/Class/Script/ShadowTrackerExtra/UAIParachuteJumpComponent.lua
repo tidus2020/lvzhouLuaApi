@@ -1,0 +1,3 @@
+---@class UAIParachuteJumpComponent:UAIAbilityComponent
+---@field ParachuteJump:fun()
+---@field DelayClearParachuteTime float

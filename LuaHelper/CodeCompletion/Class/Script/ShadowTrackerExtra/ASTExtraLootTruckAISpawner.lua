@@ -1,0 +1,12 @@
+---@class ASTExtraLootTruckAISpawner:ASTExtraVehicleAISpawner
+---@field PostSpawnAI:fun(SpawnedVehicle:APawn)
+---@field OnSpawnAI:fun(SpawnedVehicle:APawn)
+---@field DoorSkeletalMesh USkeletalMeshComponent
+---@field DoorStaticMesh UStaticMeshComponent
+---@field DoorFrameStaticMesh UStaticMeshComponent
+---@field GarageStaticMesh UStaticMeshComponent
+---@field DoorSlideAudio UAkComponent
+---@field DoorSlideAudioEvent UAkAudioEvent
+---@field DoorOpeningTime float
+---@field bOpened bool
+---@field bGarageOpening bool

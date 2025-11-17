@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnZombieTimerTipsReceive
+---@field Add:fun(Callback:fun(TipsID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TipsID:FString),DelegateWrapper:UObject)

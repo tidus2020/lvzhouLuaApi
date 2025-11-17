@@ -1,0 +1,5 @@
+---@class UUAESkillAction_DelayExecuteAction:UUAESkillActionBP
+---@field ExecuteActionsReset:fun(InstanceNodeContainer:UObject)
+---@field ExecuteActionsUnDoAction:fun(InstanceNodeContainer:UObject)
+---@field ExecuteActionsDoAction:fun(InstanceNodeContainer:UObject)
+---@field Actions ULuaArrayHelper

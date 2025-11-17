@@ -1,0 +1,3 @@
+---@class FBillboardData
+---@field Position FVector
+---@field UVs ULuaArrayHelper

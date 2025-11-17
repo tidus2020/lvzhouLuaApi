@@ -1,0 +1,6 @@
+---@class ENetRelevantType
+---@field ENetRelevantType_All int32
+---@field ENetRelevantType_Teammates int32
+---@field ENetRelevantType_OwnerOnly int32
+---@field ENetRelevantType_None int32
+---@field ENetRelevantType_Max int32

@@ -1,0 +1,6 @@
+---@class EParachuteQuadAnimSeatType
+---@field EParachuteQuadAnimSeat_A int32
+---@field EParachuteQuadAnimSeat_B int32
+---@field EParachuteQuadAnimSeat_C int32
+---@field EParachuteQuadAnimSeat_D int32
+---@field EParachuteQuadAnimSeat_Max int32

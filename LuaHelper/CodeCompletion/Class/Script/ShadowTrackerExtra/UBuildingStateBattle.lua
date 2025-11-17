@@ -1,0 +1,5 @@
+---@class UBuildingStateBattle:UBuildingStateBase
+---@field LeaveState:fun()
+---@field UpdateState:fun(DeltaTime:float)
+---@field EnterState:fun():bool
+---@field CurrentFireInterval float

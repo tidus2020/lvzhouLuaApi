@@ -1,0 +1,5 @@
+---@class FBattleItemAdditionalData
+---@field Name FName
+---@field FloatData float
+---@field StringData FString
+---@field IntData int32

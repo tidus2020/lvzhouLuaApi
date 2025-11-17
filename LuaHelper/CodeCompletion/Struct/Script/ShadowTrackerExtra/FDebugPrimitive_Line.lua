@@ -1,0 +1,5 @@
+---@class FDebugPrimitive_Line
+---@field Start FVector
+---@field End FVector
+---@field Color FColor
+---@field Width float

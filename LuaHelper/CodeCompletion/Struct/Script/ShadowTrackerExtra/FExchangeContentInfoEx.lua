@@ -1,0 +1,3 @@
+---@class FExchangeContentInfoEx
+---@field FinishTime int32
+---@field ContentText FString

@@ -1,0 +1,3 @@
+---@class FActorHealthSegment
+---@field MinRatio float
+---@field MaxRatio float

@@ -1,0 +1,6 @@
+---@class UPESkillDirectionPicker_Rectangle:UPESkillDirectionPickerBase
+---@field SetProgress:fun(InProgress:float)
+---@field Offset FVector
+---@field Width FFloatGetter
+---@field Length FFloatGetter
+---@field RectangleEffct FPESkillRectangleEffect

@@ -1,0 +1,5 @@
+---@class FBTZombieModeLevelZombiePlan
+---@field ID int32
+---@field PlanID int32
+---@field MonsterCount int32
+---@field MonsterID int32

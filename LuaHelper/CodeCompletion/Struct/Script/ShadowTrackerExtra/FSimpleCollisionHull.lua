@@ -1,0 +1,2 @@
+---@class FSimpleCollisionHull
+---@field Origin FVector

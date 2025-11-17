@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateReceiveMoveCompleted
+---@field Add:fun(Callback:fun(RequestID:FAIRequestID,Result:EPathFollowingResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RequestID:FAIRequestID,Result:EPathFollowingResult),DelegateWrapper:UObject)

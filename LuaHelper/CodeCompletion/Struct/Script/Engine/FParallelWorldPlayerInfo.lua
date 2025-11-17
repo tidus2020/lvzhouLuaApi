@@ -1,0 +1,4 @@
+---@class FParallelWorldPlayerInfo
+---@field WorldParallelismID uint32
+---@field PlayerName FString
+---@field PlayerController APlayerController

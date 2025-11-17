@@ -1,0 +1,5 @@
+---@class FDropItemPositionGenerator_FixedSetting
+---@field StartOffset FVector
+---@field CenterOffset FVector
+---@field DynamicCenterOffset FVector
+---@field FixedPoint ULuaArrayHelper

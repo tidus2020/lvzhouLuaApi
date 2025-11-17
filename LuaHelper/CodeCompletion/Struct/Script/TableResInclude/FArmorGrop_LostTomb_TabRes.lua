@@ -1,0 +1,6 @@
+---@class FArmorGrop_LostTomb_TabRes
+---@field ItemID int32
+---@field Name FString
+---@field FightCapacity int32
+---@field ModiferIDs_a ULuaArrayHelper
+---@field EquipNum int32

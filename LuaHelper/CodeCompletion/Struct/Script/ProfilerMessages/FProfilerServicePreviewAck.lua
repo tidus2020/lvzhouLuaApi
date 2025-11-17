@@ -1,0 +1,2 @@
+---@class FProfilerServicePreviewAck
+---@field InstanceId FGuid

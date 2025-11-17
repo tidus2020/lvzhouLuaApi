@@ -1,0 +1,7 @@
+---@class FAutomationPointTableRow
+---@field PointName FName
+---@field PointTransform FTransform
+---@field MeshTotalMemory float
+---@field TextureTotalMemory float
+---@field Drawcall int32
+---@field Triangles int32

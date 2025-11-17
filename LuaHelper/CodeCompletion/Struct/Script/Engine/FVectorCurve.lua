@@ -1,0 +1,2 @@
+---@class FVectorCurve
+---@field FloatCurves FRichCurve

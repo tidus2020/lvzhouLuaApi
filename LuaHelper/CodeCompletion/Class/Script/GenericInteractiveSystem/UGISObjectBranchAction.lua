@@ -1,0 +1,4 @@
+---@class UGISObjectBranchAction:UGISObjectBaseAction
+---@field bPersistCondition bool
+---@field FalseActions ULuaArrayHelper
+---@field Conditions ULuaArrayHelper

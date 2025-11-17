@@ -1,0 +1,4 @@
+---@class ECurveEditorTangentVisibility
+---@field AllTangents int32
+---@field SelectedKeys int32
+---@field NoTangents int32

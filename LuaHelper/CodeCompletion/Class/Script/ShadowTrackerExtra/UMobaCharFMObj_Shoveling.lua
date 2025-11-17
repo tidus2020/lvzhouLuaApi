@@ -1,0 +1,4 @@
+---@class UMobaCharFMObj_Shoveling:UAnimFunctionModule_ObjInstance
+---@field ShovelEnterAnim UAnimSequence
+---@field ShovelLoopAnim UAnimSequence
+---@field ShovelLeaveAnim UAnimSequence

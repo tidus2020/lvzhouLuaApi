@@ -1,0 +1,3 @@
+---@class FBornPlayerStartData
+---@field BornPointID int32
+---@field PlayerStarts ULuaArrayHelper

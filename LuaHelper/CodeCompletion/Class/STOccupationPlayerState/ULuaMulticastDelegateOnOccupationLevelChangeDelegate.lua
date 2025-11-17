@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOccupationLevelChangeDelegate
+---@field Add:fun(Callback:fun(PreHeroLevel:int32,HeroLevel:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PreHeroLevel:int32,HeroLevel:int32),DelegateWrapper:UObject)

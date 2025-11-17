@@ -1,0 +1,8 @@
+---@class UPESkillTargetPicker_Fan:UPESkillTargetPickerBase
+---@field SetProgress:fun(InProgress:float)
+---@field IsAngleCheckSuc:fun(TestActor:AActor):bool
+---@field FanActorClass FSoftClassPath
+---@field FanActor AEmitter
+---@field Radius FFloatGetter
+---@field Angle FFloatGetter
+---@field Height FFloatGetter

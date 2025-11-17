@@ -1,0 +1,2 @@
+---@class UInputActionDelegateBinding:UInputDelegateBinding
+---@field InputActionDelegateBindings ULuaArrayHelper

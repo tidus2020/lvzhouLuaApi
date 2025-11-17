@@ -1,0 +1,2 @@
+---@class UClothPaintTool_SmoothSettings:UObject
+---@field Strength float

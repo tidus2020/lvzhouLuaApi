@@ -1,0 +1,6 @@
+---@class FAnimNode_MultiWayBlend
+---@field Poses ULuaArrayHelper
+---@field DesiredAlphas ULuaArrayHelper
+---@field bAdditiveNode bool
+---@field bNormalizeAlpha bool
+---@field AlphaScaleBias FInputScaleBias

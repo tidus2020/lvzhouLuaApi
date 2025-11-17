@@ -1,0 +1,7 @@
+---@class UBTTask_RotateToTarget:UBTTaskNode
+---@field InRotationTarget FBlackboardKeySelector
+---@field bFindFirstPathNode bool
+---@field TimeCurve UCurveFloat
+---@field DefaultWaitTime float
+---@field FinishWaitTime float
+---@field bShowLog bool

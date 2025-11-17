@@ -1,0 +1,2 @@
+---@class UUMDNetDriver:UIpNetDriver
+---@field ServerConnections ULuaArrayHelper

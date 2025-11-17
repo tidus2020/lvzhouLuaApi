@@ -1,0 +1,11 @@
+---@class FCrowdAvoidanceConfig
+---@field VelocityBias float
+---@field DesiredVelocityWeight float
+---@field CurrentVelocityWeight float
+---@field SideBiasWeight float
+---@field ImpactTimeWeight float
+---@field ImpactTimeRange float
+---@field CustomPatternIdx uint8
+---@field AdaptiveDivisions uint8
+---@field AdaptiveRings uint8
+---@field AdaptiveDepth uint8

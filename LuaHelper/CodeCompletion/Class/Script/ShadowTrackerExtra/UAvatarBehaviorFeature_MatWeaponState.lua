@@ -1,0 +1,3 @@
+---@class UAvatarBehaviorFeature_MatWeaponState:UAvatarBehaviorFeature_UtilFuncLayer
+---@field MatWeaponStateBehavior FMatWeaponStateBehaviorParam
+---@field TickCounter int32

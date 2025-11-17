@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_UsingItem:UEventDataCollectionKeys
+---@field GetPredictLine fun(ReturnValue:FString)
+---@field GetItemLeftCount fun(ReturnValue:FString)
+---@field GetStatus fun(ReturnValue:FString)
+---@field GetItemInstanceId fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class FItemUsefulType
+---@field PickUsefulCount int32
+---@field bColor bool

@@ -1,0 +1,14 @@
+---@class FDuoActionPerformanceBattleConfigCopy
+---@field bMM bool
+---@field bMF bool
+---@field bFF bool
+---@field bFM bool
+---@field DuoActionPerformanceLocation int32
+---@field bIgnoreHandCollision bool
+---@field bIgnoreFootCollision bool
+---@field CheckRadius float
+---@field CheckHeight float
+---@field CheckPoints int32
+---@field CircleCount int32
+---@field TerrainRoughnessThreshold float
+---@field MaxInviteDistance float

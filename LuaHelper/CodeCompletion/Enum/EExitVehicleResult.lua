@@ -1,0 +1,12 @@
+---@class EExitVehicleResult
+---@field Success int32
+---@field MustExitSuccess int32
+---@field CheckError int32
+---@field DoMoreThanOneTimeInOneFrame int32
+---@field HasExitVehicle int32
+---@field VirtualSeatExitVehicle int32
+---@field HighVelocityExitVehicle int32
+---@field CantFindProperLeaveLocation int32
+---@field VelocityDiff int32
+---@field InWall int32
+---@field OnEnterVehicleOccurExitVehicle int32

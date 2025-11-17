@@ -1,0 +1,8 @@
+---@class FAntiCheatMoveData
+---@field ClientSysRelativeTime float
+---@field ClientVelocity FVector
+---@field MaxMoveSpeed float
+---@field ServerMoveID uint16
+---@field ClientTimeStamp float
+---@field ClientLoc FVector
+---@field DsDeltaTimeStart float

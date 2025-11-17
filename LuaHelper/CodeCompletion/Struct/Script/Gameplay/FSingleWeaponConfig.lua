@@ -1,0 +1,3 @@
+---@class FSingleWeaponConfig
+---@field WeaponID int32
+---@field AttachmentIDList ULuaArrayHelper

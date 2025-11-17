@@ -1,0 +1,5 @@
+---@class ELandscapeGizmoType
+---@field LGT_None int32
+---@field LGT_Height int32
+---@field LGT_Weight int32
+---@field LGT_MAX int32

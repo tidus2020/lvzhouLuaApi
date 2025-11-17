@@ -1,0 +1,2 @@
+---@class EGT_TestPersistEffectEvent
+---@field TestOver int32

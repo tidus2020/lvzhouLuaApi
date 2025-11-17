@@ -1,0 +1,7 @@
+---@class FColorParameterNameAndCurves
+---@field ParameterName FName
+---@field Index int32
+---@field RedCurve FRichCurve
+---@field GreenCurve FRichCurve
+---@field BlueCurve FRichCurve
+---@field AlphaCurve FRichCurve

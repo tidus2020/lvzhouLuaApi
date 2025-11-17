@@ -1,0 +1,3 @@
+---@class ENetworkLagState
+---@field NotLagging int32
+---@field Lagging int32

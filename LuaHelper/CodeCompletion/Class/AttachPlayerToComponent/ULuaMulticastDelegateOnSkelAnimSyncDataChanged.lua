@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkelAnimSyncDataChanged
+---@field Add:fun(Callback:fun(InSkeletalAnimationSyncData:FAPTCSkeletalAnimationSyncData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InSkeletalAnimationSyncData:FAPTCSkeletalAnimationSyncData),DelegateWrapper:UObject)

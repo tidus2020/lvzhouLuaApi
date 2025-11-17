@@ -1,0 +1,17 @@
+---@class UBTDecorator_MountedPolice_CheckDashTarget:UBTDecorator
+---@field MinDistance float
+---@field MaxDistance float
+---@field AngleLimit float
+---@field bControlVehicle bool
+---@field bFindNewTarget bool
+---@field TargetTag FName
+---@field bCanFindBackTarget bool
+---@field bLocationOffset bool
+---@field bForceDirectMove bool
+---@field LocationOffset float
+---@field AngleStep float
+---@field OutIsDirectMoveBBK FBlackboardKeySelector
+---@field OutViaLocBBK FBlackboardKeySelector
+---@field bShowDebug bool
+---@field DebugLineWidth float
+---@field DebugDuration float

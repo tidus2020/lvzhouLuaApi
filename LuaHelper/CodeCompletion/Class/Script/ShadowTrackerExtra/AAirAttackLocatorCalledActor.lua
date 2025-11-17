@@ -1,0 +1,9 @@
+---@class AAirAttackLocatorCalledActor:AActor
+---@field GetOwnerComponent:fun():UAirAttackLocatorComponent
+---@field GetOwnerController:fun():AController
+---@field DispatchAssignedMarkData:fun(Character:ASTExtraBaseCharacter)
+---@field DestoryTime float
+---@field AirAttackDelayTime float
+---@field IconID int32
+---@field AttackAreaRadius float
+---@field bMarkDispatchRange_All bool

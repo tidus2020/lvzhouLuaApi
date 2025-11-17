@@ -1,0 +1,10 @@
+---@class FArtInsightTestConfig
+---@field GameModeID int32
+---@field WeatherPackageName FString
+---@field bIgnoreActiveTime bool
+---@field ActiveStartTime FDateTime
+---@field ActiveEndTime FDateTime
+---@field CellSize FVector
+---@field TestPointRange FVector
+---@field DisplayPointNum int32
+---@field RuntimeSetting FRuntimeSetting

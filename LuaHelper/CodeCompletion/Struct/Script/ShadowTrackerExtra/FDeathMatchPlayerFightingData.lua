@@ -1,0 +1,4 @@
+---@class FDeathMatchPlayerFightingData
+---@field Kills int32
+---@field Assists int32
+---@field Deaths int32

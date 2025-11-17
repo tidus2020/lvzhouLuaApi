@@ -1,0 +1,4 @@
+---@class FGameplayTagSource
+---@field SourceName FName
+---@field SourceType EGameplayTagSourceType
+---@field SourceTagList UGameplayTagsList

@@ -1,0 +1,14 @@
+---@class FVaultRepData
+---@field bCancelVault bool
+---@field ForwardBlockDist float
+---@field BlockHeight float
+---@field VaultDist float
+---@field VaultKey FString
+---@field PlayerStartLoc FVector_NetQuantize10
+---@field CheckActor AActor
+---@field CurJumpLandingHeight float
+---@field CurJumpLandingDist float
+---@field ForwardHitPoint FVector_NetQuantize10
+---@field ForwardBlockDir FVector_NetQuantize100
+---@field DirtyBit uint8
+---@field bReset bool

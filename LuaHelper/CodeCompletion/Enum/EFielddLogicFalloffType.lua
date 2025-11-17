@@ -1,0 +1,7 @@
+---@class EFielddLogicFalloffType
+---@field Field_FallOff_None int32
+---@field Field_Falloff_Linear int32
+---@field Field_Falloff_Inverse int32
+---@field Field_Falloff_Squared int32
+---@field Field_Falloff_Logarithmic int32
+---@field Field_Falloff_Max int32

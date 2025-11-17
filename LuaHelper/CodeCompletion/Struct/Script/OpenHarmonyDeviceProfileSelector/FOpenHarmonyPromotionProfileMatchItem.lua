@@ -1,0 +1,3 @@
+---@class FOpenHarmonyPromotionProfileMatchItem
+---@field ProfileName FString
+---@field Match ULuaArrayHelper

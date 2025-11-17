@@ -1,0 +1,6 @@
+---@class FGuideInfo
+---@field widget UWidget
+---@field guildUI int32
+---@field offset FVector2D
+---@field size FVector2D
+---@field childData int32

@@ -1,0 +1,2 @@
+---@class USTCharacterMovementMonitorSingleFaceWall:USTCharacterMovementMonitorBase
+---@field OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)

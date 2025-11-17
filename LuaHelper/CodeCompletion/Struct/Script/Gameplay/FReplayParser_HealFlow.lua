@@ -1,0 +1,7 @@
+---@class FReplayParser_HealFlow
+---@field EventTime float
+---@field UID int64
+---@field TID int64
+---@field SrcLocation FVector
+---@field DstLocation FVector
+---@field Step int32

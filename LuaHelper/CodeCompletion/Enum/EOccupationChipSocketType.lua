@@ -1,0 +1,5 @@
+---@class EOccupationChipSocketType
+---@field None int32
+---@field Chip1 int32
+---@field Chip2 int32
+---@field Chip3 int32

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_RigidBody_UE5:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_RigidBody_UE5

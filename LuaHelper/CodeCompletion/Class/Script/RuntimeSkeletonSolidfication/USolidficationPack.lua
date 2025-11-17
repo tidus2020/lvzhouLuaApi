@@ -1,0 +1,9 @@
+---@class USolidficationPack:UObject
+---@field OnPostAnimationEvaluationCompeted:fun()
+---@field InActor ASolidficationActor
+---@field MasterBoneComponent UMeshComponent
+---@field MasterBoneMesh UStaticMesh
+---@field OutStaticMeshes ULuaArrayHelper
+---@field InSkeletalMeshComponents ULuaArrayHelper
+---@field InStaticMeshComponents ULuaArrayHelper
+---@field ExtraMasterPoseComponentArray ULuaArrayHelper

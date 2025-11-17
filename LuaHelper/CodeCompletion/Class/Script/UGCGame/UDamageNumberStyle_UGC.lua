@@ -1,0 +1,2 @@
+---@class UDamageNumberStyle_UGC:UDamageNumberStyle
+---@field SpeedCurveLength float

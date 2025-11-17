@@ -1,0 +1,5 @@
+---@class UGCMCombinationItemSerializer:UObject
+---@field ExtractActorTypes:fun(JsonInput:FString):ULuaArrayHelper
+---@field SerializeToJson:fun(CombinationActor:AActor,JsonOutput:FString):bool,FString
+---@field CreateFromJson:fun(InWorld:UWorld,Location:FVector,JsonInput:FString,OutActor:AActor):bool,AActor
+---@field CreateFromJsonForPreview:fun(InWorld:UWorld,Location:FVector,JsonInput:FString,OutActor:AActor):bool,AActor

@@ -1,0 +1,3 @@
+---@class UBTTask_SpawnItem:UBTTask_BlackboardBase
+---@field CheckNoPlayerRadiusSquare float
+---@field SpawnEquipDataBase ULuaArrayHelper

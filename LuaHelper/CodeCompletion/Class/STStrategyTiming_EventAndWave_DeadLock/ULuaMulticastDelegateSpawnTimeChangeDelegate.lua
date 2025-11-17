@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSpawnTimeChangeDelegate
+---@field Add:fun(Callback:fun(NextSpawnTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NextSpawnTime:float),DelegateWrapper:UObject)

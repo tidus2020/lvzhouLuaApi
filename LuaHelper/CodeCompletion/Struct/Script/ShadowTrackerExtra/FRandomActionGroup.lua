@@ -1,0 +1,2 @@
+---@class FRandomActionGroup
+---@field Actions ULuaArrayHelper

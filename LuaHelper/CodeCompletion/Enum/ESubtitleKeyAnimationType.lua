@@ -1,0 +1,3 @@
+---@class ESubtitleKeyAnimationType
+---@field Roll int32
+---@field Fade int32

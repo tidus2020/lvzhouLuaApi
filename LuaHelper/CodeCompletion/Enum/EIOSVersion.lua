@@ -1,0 +1,8 @@
+---@class EIOSVersion
+---@field IOS_61 int32
+---@field IOS_7 int32
+---@field IOS_8 int32
+---@field IOS_9 int32
+---@field IOS_10 int32
+---@field IOS_11 int32
+---@field IOS_12 int32

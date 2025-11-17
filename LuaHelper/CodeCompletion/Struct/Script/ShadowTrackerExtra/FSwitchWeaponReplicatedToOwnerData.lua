@@ -1,0 +1,3 @@
+---@class FSwitchWeaponReplicatedToOwnerData
+---@field Slot ESurviveWeaponPropSlot
+---@field OperationIndex int32

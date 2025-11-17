@@ -1,0 +1,3 @@
+---@class FGroundDustFXSurfaceData
+---@field ShootGroundDustFXData ULuaMapHelper
+---@field PawnPoseSwitchGroundDustFXData ULuaMapHelper

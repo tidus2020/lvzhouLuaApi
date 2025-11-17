@@ -1,0 +1,3 @@
+---@class ULandscapeAOTextureDataAsset:UDataAsset
+---@field DataSize uint32
+---@field LandscapeAOPlatformData ULuaArrayHelper

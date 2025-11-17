@@ -1,0 +1,14 @@
+---@class ATestRepFirstActor:AActor
+---@field SceneCom USceneComponent
+---@field TestRepFloat float
+---@field TestRepInt int32
+---@field TestRepBool bool
+---@field TestRepStr FString
+---@field TestRepUint uint32
+---@field TestRepFloat1 float
+---@field TestRepInt1 int32
+---@field TestRepBool1 bool
+---@field TestRepStr1 FString
+---@field TestRepUint1 uint32
+---@field TestFrequency float
+---@field TestTickInterval float

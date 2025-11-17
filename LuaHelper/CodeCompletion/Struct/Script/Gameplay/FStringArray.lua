@@ -1,0 +1,2 @@
+---@class FStringArray
+---@field StringArray ULuaArrayHelper

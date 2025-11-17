@@ -1,0 +1,2 @@
+---@class FPrimaryAssetType
+---@field Name FName

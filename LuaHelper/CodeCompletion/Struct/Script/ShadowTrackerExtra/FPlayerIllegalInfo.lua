@@ -1,0 +1,2 @@
+---@class FPlayerIllegalInfo
+---@field IllegalInfo ULuaArrayHelper

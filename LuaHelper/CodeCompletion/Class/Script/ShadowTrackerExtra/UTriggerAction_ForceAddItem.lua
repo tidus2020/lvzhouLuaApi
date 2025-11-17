@@ -1,0 +1,6 @@
+---@class UTriggerAction_ForceAddItem:UTriggerAction
+---@field ForceAddItemID ULuaArrayHelper
+---@field ForceAddItemCount int32
+---@field IsAddToTotalPlayers bool
+---@field PawnActor AActor
+---@field PawnLocation FVector

@@ -1,0 +1,3 @@
+---@class FHealthControlRecoverSetting
+---@field RecoverDelayWhenLeaveFightState float
+---@field HealthRecoverBuffName FName

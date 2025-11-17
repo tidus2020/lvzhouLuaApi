@@ -1,0 +1,4 @@
+---@class UMaterialBillboardComponent:UPrimitiveComponent
+---@field AddElement:fun(Material:UMaterialInterface,DistanceToOpacityCurve:UCurveFloat,bSizeIsInScreenSpace:bool,BaseSizeX:float,BaseSizeY:float,DistanceToSizeCurve:UCurveFloat)
+---@field SetElements:fun(NewElements:ULuaArrayHelper)
+---@field Elements ULuaArrayHelper

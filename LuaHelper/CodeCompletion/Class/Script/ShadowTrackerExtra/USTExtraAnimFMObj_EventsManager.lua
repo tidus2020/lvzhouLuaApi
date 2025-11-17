@@ -1,0 +1,9 @@
+---@class USTExtraAnimFMObj_EventsManager:UAnimFunctionModule_ObjInstance
+---@field HandleGameStateEnableShoveling:fun(bNewEnableShoveling:bool)
+---@field HandleCharacterEnableShoveling:fun(NewShovelEnabledFlag:EShovelEnabledFlags)
+---@field OnAsyncLoadingShovelAnimFinished:fun()
+---@field HandleCharacterHealthStatusChange:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus)
+---@field HandleCharacterMovementModeChange:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field bEnableShovelSubAnimOpt bool
+---@field ShovelSubAnimSlotName FName
+---@field C_OwnerCharacter ASTExtraBaseCharacter

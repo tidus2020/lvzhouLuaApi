@@ -1,0 +1,3 @@
+---@class FMovieScene3DScaleKeyStruct
+---@field Scale FVector
+---@field Time float

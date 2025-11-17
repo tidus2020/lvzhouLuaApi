@@ -1,0 +1,6 @@
+---@class AGameplayDebuggerCategoryReplicator:AActor
+---@field OwnerPC APlayerController
+---@field bIsEnabled bool
+---@field ReplicatedData FGameplayDebuggerNetPack
+---@field DebugActor FGameplayDebuggerDebugActor
+---@field RenderingComp UGameplayDebuggerRenderingComponent

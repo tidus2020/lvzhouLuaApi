@@ -1,0 +1,4 @@
+---@class FCommonEntityTypeConfig
+---@field EntityTypeName FGameplayTag
+---@field ActorClasses ULuaArrayHelper
+---@field CollisionChannels ULuaArrayHelper

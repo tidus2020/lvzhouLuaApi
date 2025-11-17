@@ -1,0 +1,4 @@
+---@class UParticleModuleCameraOffset:UParticleModuleCameraBase
+---@field CameraOffset FRawDistributionFloat
+---@field bSpawnTimeOnly uint8
+---@field UpdateMethod EParticleCameraOffsetUpdateMethod

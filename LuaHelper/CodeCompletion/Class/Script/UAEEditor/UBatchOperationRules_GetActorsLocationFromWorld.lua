@@ -1,0 +1,13 @@
+---@class UBatchOperationRules_GetActorsLocationFromWorld:UBatchOperationCommandlet
+---@field SavePath FString
+---@field SaveName FString
+---@field TypesArray ULuaArrayHelper
+---@field FilterSet ULuaSetHelper
+---@field MinCullDistance float
+---@field MaxCullDistance float
+---@field IsFilterCullDistance bool
+---@field IsUseUniqueSet bool
+---@field IsPrintDebugName bool
+---@field bDeselect bool
+---@field bSearchActorOrComponent bool
+---@field UseDefaultData bool

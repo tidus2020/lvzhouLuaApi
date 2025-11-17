@@ -1,0 +1,3 @@
+---@class UAutoSwitchDSFilter:UObject
+---@field GameMode AUAEGameMode
+---@field Quota int32

@@ -1,0 +1,4 @@
+---@class EFieldLogicApplyType
+---@field Field_None int32
+---@field Field_LinearVelocity int32
+---@field Field_PhysicsType_Max int32

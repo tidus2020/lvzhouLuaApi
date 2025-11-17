@@ -1,0 +1,2 @@
+---@class FHomelandSingleTileData
+---@field Data ULuaArrayHelper

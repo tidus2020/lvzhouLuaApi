@@ -1,0 +1,5 @@
+---@class FEnvDirection
+---@field LineFrom UClass
+---@field LineTo UClass
+---@field Rotation UClass
+---@field DirMode EEnvDirection

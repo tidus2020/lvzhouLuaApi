@@ -1,0 +1,3 @@
+---@class USTStrategySpecies_SpotConfig:USTStrategySpecies
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field bForceSpawnToCount bool

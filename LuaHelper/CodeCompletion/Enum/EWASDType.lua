@@ -1,0 +1,5 @@
+---@class EWASDType
+---@field WASD_Always int32
+---@field WASD_RMBOnly int32
+---@field WASD_Never int32
+---@field WASD_MAX int32

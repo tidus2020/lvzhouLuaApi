@@ -1,0 +1,1 @@
+---@class UAT_ExampleNodeBase:UGameplayTask

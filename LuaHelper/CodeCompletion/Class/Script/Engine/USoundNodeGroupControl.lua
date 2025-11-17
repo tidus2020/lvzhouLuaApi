@@ -1,0 +1,2 @@
+---@class USoundNodeGroupControl:USoundNode
+---@field GroupSizes ULuaArrayHelper

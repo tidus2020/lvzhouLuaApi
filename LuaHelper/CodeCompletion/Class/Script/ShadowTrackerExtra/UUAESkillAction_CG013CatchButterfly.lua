@@ -1,0 +1,2 @@
+---@class UUAESkillAction_CG013CatchButterfly:UUAESkillAction
+---@field DamagePicker UUAESkillPicker

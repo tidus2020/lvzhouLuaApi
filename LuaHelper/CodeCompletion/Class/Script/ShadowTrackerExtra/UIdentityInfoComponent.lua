@@ -1,0 +1,7 @@
+---@class UIdentityInfoComponent:UActorComponent
+---@field OnRep_PlayerName:fun()
+---@field PlayerName FString
+---@field PlayerKey uint32
+---@field PlayerUID FString
+---@field UID uint64
+---@field bIsAI bool

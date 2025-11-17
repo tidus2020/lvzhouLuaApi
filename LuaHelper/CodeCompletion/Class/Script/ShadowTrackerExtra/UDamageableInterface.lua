@@ -1,0 +1,9 @@
+---@class UDamageableInterface:UDamageableInterfaceByBullet
+---@field GetBeVehicleDamagedCoefficient:fun():int32
+---@field GetBeVehicleDamageSpeed:fun():int32
+---@field CalcFinalMomentum:fun(DamageTypeClass:UClass,BaseMomentun:float):float
+---@field GetDamageableGameObjectType:fun():ULuaArrayHelper
+---@field GetDamageRateByTarget:fun(Target:AActor):float
+---@field GetAdditionaAbsoluteDamageFromDamageEvent:fun(DamageEvent:FDamageEvent):float
+---@field GetDamageRateFromDamageEvent:fun(DamageEvent:FDamageEvent):float
+---@field CalcFinalDamageRate:fun(DamageEvent:FDamageEvent,Attacker:AActor):float

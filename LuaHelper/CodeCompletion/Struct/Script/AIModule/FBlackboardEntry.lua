@@ -1,0 +1,6 @@
+---@class FBlackboardEntry
+---@field EntryName FName
+---@field EntryDescription FString
+---@field IsExposureToDetail bool
+---@field KeyType UBlackboardKeyType
+---@field bInstanceSynced uint8

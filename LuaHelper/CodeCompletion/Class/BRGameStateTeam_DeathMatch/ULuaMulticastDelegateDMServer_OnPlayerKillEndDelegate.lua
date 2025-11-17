@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDMServer_OnPlayerKillEndDelegate
+---@field Add:fun(Callback:fun(KiilerKey:uint32,VictimKey:uint32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KiilerKey:uint32,VictimKey:uint32),DelegateWrapper:UObject)

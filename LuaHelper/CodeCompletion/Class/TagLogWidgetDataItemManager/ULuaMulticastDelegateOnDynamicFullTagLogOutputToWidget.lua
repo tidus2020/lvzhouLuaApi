@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDynamicFullTagLogOutputToWidget
+---@field Add:fun(Callback:fun(Category:FName,Verbosity:uint8,Content:FString,TimeStamp:FDateTime),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Category:FName,Verbosity:uint8,Content:FString,TimeStamp:FDateTime),DelegateWrapper:UObject)

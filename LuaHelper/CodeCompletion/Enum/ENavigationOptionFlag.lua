@@ -1,0 +1,5 @@
+---@class ENavigationOptionFlag
+---@field Default int32
+---@field Enable int32
+---@field Disable int32
+---@field MAX int32

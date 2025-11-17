@@ -1,0 +1,2 @@
+---@class FMemoryDataArray
+---@field MemoryDataArray ULuaArrayHelper

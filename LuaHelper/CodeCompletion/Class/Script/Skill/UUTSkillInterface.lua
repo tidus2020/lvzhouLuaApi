@@ -1,0 +1,4 @@
+---@class UUTSkillInterface:UInterface
+---@field HandleSkillEnd:fun(SkillID:int32,Reason:UTSkillStopReason)
+---@field HandleSkillStart:fun(SkillID:int32)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType)

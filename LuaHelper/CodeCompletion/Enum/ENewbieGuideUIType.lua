@@ -1,0 +1,3 @@
+---@class ENewbieGuideUIType
+---@field Custom int32
+---@field PopUp int32

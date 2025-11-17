@@ -1,0 +1,2 @@
+---@class FItemEntityGeneratorBase
+---@field bNeedPerformance bool

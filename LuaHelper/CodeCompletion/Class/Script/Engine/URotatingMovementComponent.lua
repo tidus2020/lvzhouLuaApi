@@ -1,0 +1,8 @@
+---@class URotatingMovementComponent:UMovementComponent
+---@field RotationRate FRotator
+---@field PivotTranslation FVector
+---@field bRotationInLocalSpace uint8
+---@field bCirculatingRotation bool
+---@field RotationAngle FRotator
+---@field OriginRotator FRotator
+---@field bCircleFlag bool

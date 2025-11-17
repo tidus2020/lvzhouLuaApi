@@ -1,0 +1,5 @@
+---@class FDeathMatchPlayerDieData
+---@field KillerCauserRecords ULuaArrayHelper
+---@field KillerStateData FDeathMatchPlayerStateData
+---@field AssisterStateDatas ULuaArrayHelper
+---@field VictimDamageRecords ULuaArrayHelper

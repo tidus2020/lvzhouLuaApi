@@ -1,0 +1,2 @@
+---@class FCGameTechArtWeaponAccessoryExtendConfigs
+---@field AccessoryExtendConfigs ULuaMapHelper

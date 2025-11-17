@@ -1,0 +1,4 @@
+---@class FASTNodeType
+---@field None int32
+---@field TreeNode int32
+---@field StringNode int32

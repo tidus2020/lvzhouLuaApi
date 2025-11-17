@@ -1,0 +1,3 @@
+---@class UAsyncActionLoadPrimaryAssetClass:UAsyncActionLoadPrimaryAssetBase
+---@field AsyncLoadPrimaryAssetClass fun(PrimaryAsset:FPrimaryAssetId,LoadBundles:ULuaArrayHelper):UAsyncActionLoadPrimaryAssetClass
+---@field Completed ULuaMulticastDelegateCompleted

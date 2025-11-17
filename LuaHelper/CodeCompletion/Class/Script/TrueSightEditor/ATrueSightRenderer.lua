@@ -1,0 +1,9 @@
+---@class ATrueSightRenderer:AActor
+---@field TrueSightRendererComp UGridVisibilityCaptureComponent
+---@field TestInstancesCount int32
+---@field TestCameraLocationsNum int32
+---@field TestCameraDirectionsNum int32
+---@field bLogVisibilityResult uint8
+---@field bTestSingleAgentVisibility uint8
+---@field OppoAgentLocations ULuaArrayHelper
+---@field BaseAgentLocations ULuaArrayHelper

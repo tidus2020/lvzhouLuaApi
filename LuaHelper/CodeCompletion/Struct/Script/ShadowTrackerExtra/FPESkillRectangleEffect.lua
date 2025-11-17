@@ -1,0 +1,3 @@
+---@class FPESkillRectangleEffect
+---@field RectangleActorClass FSoftClassPath
+---@field RectangleActor AEmitter

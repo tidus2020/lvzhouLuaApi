@@ -1,0 +1,4 @@
+---@class UK2Node_AddComponent:UK2Node_CallFunction
+---@field bHasExposedVariable uint8
+---@field TemplateBlueprint FString
+---@field TemplateType UClass

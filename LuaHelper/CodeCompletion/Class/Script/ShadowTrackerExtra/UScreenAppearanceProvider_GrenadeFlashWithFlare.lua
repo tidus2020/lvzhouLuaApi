@@ -1,0 +1,10 @@
+---@class UScreenAppearanceProvider_GrenadeFlashWithFlare:UScreenAppearanceProvider_Plane
+---@field CaculateFlarePosition:fun(InCauser:AActor)
+---@field InitProvider_BP:fun(OwnerPawn:AActor,InCauser:AActor)
+---@field ParameterName_FlareLocationX FName
+---@field ParameterName_FlareLocationY FName
+---@field LocOffset FVector
+---@field Limit FVector4
+---@field FlareOffset FVector2D
+---@field FlarePosition FVector2D
+---@field FlareScale float

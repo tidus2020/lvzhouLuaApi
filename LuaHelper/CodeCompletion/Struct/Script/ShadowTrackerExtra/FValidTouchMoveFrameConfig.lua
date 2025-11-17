@@ -1,0 +1,5 @@
+---@class FValidTouchMoveFrameConfig
+---@field DeviceName FString
+---@field Enable int32
+---@field Frame int32
+---@field IsInit bool

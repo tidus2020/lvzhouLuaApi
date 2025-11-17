@@ -1,0 +1,11 @@
+---@class UBlockyLuaItemWidget:UUserWidget
+---@field Init:fun(InFunctionDesc:UFunctionDesc,MainWidget:UMainWidget,CategoryItem:UCategoryItemWidget)
+---@field Button_Seleted UButton
+---@field Border_SeletedBG UBorder
+---@field TextBlock_ItemName UTextBlock
+---@field Button_Del UButton
+---@field FunctionDesc UFunctionDesc
+---@field PresetDesc UPresetDesc
+---@field PresetDescs ULuaArrayHelper
+---@field Main UMainWidget
+---@field Category UCategoryItemWidget

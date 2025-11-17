@@ -1,0 +1,3 @@
+---@class FParachuteAnimAssetData
+---@field AnimAssetCache ULuaMapHelper
+---@field IsAnimCached bool

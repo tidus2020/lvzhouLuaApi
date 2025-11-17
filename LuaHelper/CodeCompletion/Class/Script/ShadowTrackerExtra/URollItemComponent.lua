@@ -1,0 +1,71 @@
+---@class URollItemComponent:UActorComponent
+---@field IsRoller:fun(InPc:ASTExtraPlayerController):bool
+---@field ServerNotifyClientShowRollTips:fun()
+---@field OnServerEnterInToStage:fun(ToStage:ERollState)
+---@field OnServerCounterStageChanged:fun(PreStage:int32,CurStage:int32,StageFlag:int32,StartCounter:int32):bool
+---@field OnServerCounterUpdate:fun(InCounter:int32)
+---@field ServerClearStageTimer:fun()
+---@field ServerRegStageTimer:fun(InStageTimer:UStageTimerComponent)
+---@field ServerUpdateRollCounter2PlayerState:fun(InPs:ASTExtraPlayerState,FuncName:FName)
+---@field RemoveRoller:fun(Player:ASTExtraPlayerController)
+---@field ServerGetAllWinnerInfo:fun()
+---@field ServerGetAllRstForMe:fun(Player:ASTExtraPlayerController,InCollector:FPerTombBoxItemRstForMe):FPerTombBoxItemRstForMe
+---@field ServerclearResults:fun()
+---@field ServerNotifyClientFinalResults:fun()
+---@field ServerCaclRollResults:fun()
+---@field ServerInitAllRollItemFakeNumber:fun()
+---@field ServerInitAllRollItem:fun()
+---@field ServerCheckPlayerFinishedRollStage:fun(InPc:ASTExtraPlayerController):bool
+---@field ForceEndRollStage:fun()
+---@field ServerCheckAllRollerGiveUp:fun():bool
+---@field ServerCheckCanEndRollStage:fun():bool
+---@field ServerEndRoll:fun(InPc:ASTExtraPlayerController)
+---@field ServerRollAllItem:fun(InPc:ASTExtraPlayerController)
+---@field ServerEndRollThisItem:fun(Player:ASTExtraPlayerController,InItemId:FItemDefineID)
+---@field ServerRollThisItem:fun(Player:ASTExtraPlayerController,InItemId:FItemDefineID)
+---@field ServerCheckCanRollItem:fun(ItemId:FItemDefineID,Player:ASTExtraPlayerController):bool
+---@field IsCauserTeammate:fun(InPc:ASTExtraPlayerController):bool
+---@field RollCountDown:fun()
+---@field ServerNotfyClientSkipRoll:fun(TarPlayer:ASTExtraPlayerController)
+---@field ServerStartRollStage:fun()
+---@field ServerCollectRollPlayers:fun()
+---@field ClearData:fun()
+---@field IsItemBeLocking:fun(InId:FItemDefineID):bool
+---@field GetTipsBackgroundByRareLevel:fun(Rarelevel:int32,outMain:FTopTipImageWidgetConfig,outSec:FTopTipImageWidgetConfig):bool,FTopTipImageWidgetConfig,FTopTipImageWidgetConfig
+---@field CheckItemIsPickUpByForbitComp:fun(DefineID:FItemDefineID):bool
+---@field OnRep_FilteredPickupWrapperList:fun()
+---@field ServerGenerateFilteredWrapperList:fun(DataList:ULuaArrayHelper)
+---@field IsAdvancePickup:fun(InPickup:FPickUpItemData):bool
+---@field ServerSendRollNumberToChatList:fun(InPc:ASTExtraPlayerController,RollNumber:int32,InItemId:FItemDefineID)
+---@field FilterWrappers:fun(InList:APickUpListWrapperActor)
+---@field SetUpTomBox:fun(StageTimer:UStageTimerComponent)
+---@field BpOnRespawned:fun()
+---@field BpOnRecycled:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field GetLuaModule:fun():FString
+---@field CachedWrapperList APickUpListWrapperActor
+---@field FilteredWrapperList ULuaArrayHelper
+---@field bExpensiveItemIsLocking bool
+---@field PersistRolleState EPersistRollState
+---@field TipsGXHDRuntimeBackground ULuaMapHelper
+---@field OwnerTombBox APlayerTombBox
+---@field CachedTombBoxPlayer FTombPickupPlayer
+---@field SkipRollMsgId int32
+---@field ListWrapperTemplate UClass
+---@field CustomPickUpRadius float
+---@field CustomPickUpZLimit float
+---@field bOverrideListWrapperNetCullDistance bool
+---@field LuaModule FString
+---@field RollTime int32
+---@field RollTipsTime int32
+---@field RollRstTime int32
+---@field RollPickItemTime int32
+---@field RollcheckDis float
+---@field RollStageCounter FItemRollStageAndCounter
+---@field AdvancePickUpRollRst ULuaMapHelper
+---@field MaxRollNumber int32
+---@field AllRoller ULuaArrayHelper
+---@field CauserTeamId int32
+---@field CachedStageTimer UStageTimerComponent
+---@field ChatMsgId int32

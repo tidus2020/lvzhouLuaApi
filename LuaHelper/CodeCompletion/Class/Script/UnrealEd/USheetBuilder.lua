@@ -1,0 +1,7 @@
+---@class USheetBuilder:UEditorBrushBuilder
+---@field X int32
+---@field Y int32
+---@field XSegments int32
+---@field YSegments int32
+---@field Axis ESheetAxis
+---@field GroupName FName

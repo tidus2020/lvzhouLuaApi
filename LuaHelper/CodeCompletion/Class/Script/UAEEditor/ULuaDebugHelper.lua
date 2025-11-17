@@ -1,0 +1,10 @@
+---@class ULuaDebugHelper:UObject
+---@field OnLuaFileHotUpdate fun(FileName:FString)
+---@field GetLuaPropertyList fun(GameFrontendHUD:UGameFrontendHUD,BpName:FString):ULuaArrayHelper
+---@field GetWatchNameList fun():ULuaArrayHelper
+---@field UpdateStackVarNodeChildren fun(NodeArr:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateStackVars fun(NodeArr:ULuaArrayHelper):ULuaArrayHelper
+---@field GetBreakPoint fun():ULuaArrayHelper
+---@field SetStackData fun(Content:ULuaArrayHelper,Lines:ULuaArrayHelper,FilePaths:ULuaArrayHelper,StackIndex:ULuaArrayHelper)
+---@field GetLuaSourceDir fun():FString
+---@field EnterDebug fun(FilePath:FString,Line:int32)

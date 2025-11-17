@@ -1,0 +1,5 @@
+---@class EDecoratorLogicMode
+---@field Sink int32
+---@field And int32
+---@field Or int32
+---@field Not int32

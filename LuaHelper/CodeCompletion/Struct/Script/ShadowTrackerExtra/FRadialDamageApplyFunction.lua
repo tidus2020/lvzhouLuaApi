@@ -1,0 +1,5 @@
+---@class FRadialDamageApplyFunction
+---@field DamageCurve UCurveFloat
+---@field DamageCurveVertical UCurveFloat
+---@field BaseMomentum float
+---@field ImpulseFalloff ERadialImpulseFalloff

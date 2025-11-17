@@ -1,0 +1,4 @@
+---@class FStructureTransform
+---@field Location FVector
+---@field Rotation FVector
+---@field Scale FVector

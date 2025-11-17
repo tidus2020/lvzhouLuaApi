@@ -1,0 +1,7 @@
+---@class EWeaponPendantSocketType
+---@field First int32
+---@field Third int32
+---@field Lobby int32
+---@field ArmamentBank int32
+---@field Store int32
+---@field Max_Auto int32

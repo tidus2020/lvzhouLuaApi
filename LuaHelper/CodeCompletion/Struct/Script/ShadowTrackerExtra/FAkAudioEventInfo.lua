@@ -1,0 +1,3 @@
+---@class FAkAudioEventInfo
+---@field AudioEvent UAkAudioEvent
+---@field TotalPlayTime float

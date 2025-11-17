@@ -1,0 +1,7 @@
+---@class UUAELuaImporter:UObject
+---@field UMGLuaFilePath FString
+---@field CSVLuaFilePath FString
+---@field LuaClassName FString
+---@field LuaBPFilePath FString
+---@field ScriptFactory UScriptFactory
+---@field BPClass UClass

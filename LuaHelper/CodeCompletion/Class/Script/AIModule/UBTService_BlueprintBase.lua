@@ -1,0 +1,5 @@
+---@class UBTService_BlueprintBase:UBTService
+---@field AIOwner AAIController
+---@field ActorOwner AActor
+---@field bShowPropertyDetails uint8
+---@field bShowEventDetails uint8

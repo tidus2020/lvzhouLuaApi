@@ -1,0 +1,3 @@
+---@class UMaterialExpressionArctangent2:UMaterialExpression
+---@field Y FExpressionInput
+---@field X FExpressionInput

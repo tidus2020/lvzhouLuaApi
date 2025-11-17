@@ -1,0 +1,9 @@
+---@class FDropItemModifyConfig
+---@field ItemID int32
+---@field Limit int32
+---@field Probability int32
+---@field bCheckGlobal bool
+---@field LimitTag FString
+---@field ProducerID int32
+---@field bCheckPeriodLimit bool
+---@field PeriodLimts ULuaArrayHelper

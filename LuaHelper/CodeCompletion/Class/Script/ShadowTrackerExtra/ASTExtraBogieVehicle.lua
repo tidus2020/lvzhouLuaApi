@@ -1,0 +1,4 @@
+---@class ASTExtraBogieVehicle:ASTExtraVehicleBase
+---@field SetSpline:fun(SplineComponent:USplineComponent)
+---@field GetSplineMovement:fun():USTExtraVehicleSplineMovement
+---@field SplineMovement USTExtraVehicleSplineMovement

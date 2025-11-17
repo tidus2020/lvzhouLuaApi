@@ -1,0 +1,3 @@
+---@class UBTService_Mob_CheckLocation:UBTService
+---@field MaxAllowedDistanceFromSpawnPointSq float
+---@field bCheckInLivingRange bool

@@ -1,0 +1,2 @@
+---@class FInteractBehaviorWrapper
+---@field BehaviorListPackage ULuaArrayHelper

@@ -1,0 +1,33 @@
+---@class ULobbyPlayEmoteWeaponComponent:ULobbyPlayEmoteBaseComponent
+---@field ReceiveEmoteAnimFinishedSuccessfully:fun()
+---@field EmoteAnimFinishedSuccessfully:fun():bool
+---@field DoesEmoteStop:fun():bool
+---@field CheckAnimStatus:fun(DeltaTime:float)
+---@field ForceStopAnimMontage:fun()
+---@field StopPlaySeq:fun()
+---@field ReceiveStopPlayEmote:fun()
+---@field StopPlayEmote:fun()
+---@field OnLevelSequencePlayFinish:fun()
+---@field ShowOwner:fun()
+---@field DoPlaySeq:fun()
+---@field DoPlayMainRoleAnim:fun()
+---@field ReceiveStartPlayEmote:fun()
+---@field StartPlayEmote:fun()
+---@field GetSeqAsset:fun():ULevelSequence
+---@field ReceiveOnAsyncLoadAllAnimRes:fun(index:int32)
+---@field OnAsyncLoadAllAnimRes:fun(index:int32)
+---@field ReceiveFillSeqAnimPath:fun(softPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field FillSeqAnimPath:fun(softPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field ReceiveFillMainAnimPath:fun(softPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field FillMainAnimPath:fun(softPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field LoadCurHandleRes:fun(EmoteId:int32,handle:UBackpackLobbyEmoteWeaponHandle):UAnimationAsset
+---@field OnPlayEmote:fun(EmoteId:int32,isLoop:bool):bool
+---@field GetEmoteWeaponHandle:fun(ItemID:int32):UBackpackLobbyEmoteWeaponHandle
+---@field OwnerActor AWeaponShowActor
+---@field CurSTExtraWeapon ASTExtraWeapon
+---@field CurStExtraWeaponSkeletalMeshComponent USkeletalMeshComponent
+---@field curHandle UBackpackLobbyEmoteWeaponHandle
+---@field lastHandle UBackpackLobbyEmoteWeaponHandle
+---@field CurEmoteRes FCurWeaponEmoteRes
+---@field EmoteAnimLastTime float
+---@field DefaultBoundScale float

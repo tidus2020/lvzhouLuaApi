@@ -1,0 +1,6 @@
+---@class UAIOrder_GuardArea:UAIOrder
+---@field Center FVector
+---@field Radius float
+---@field RandomMoveInterval float
+---@field bChase bool
+---@field Time float

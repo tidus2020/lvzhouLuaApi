@@ -1,0 +1,2 @@
+---@class FSlotSocket
+---@field SlotSocketName FName

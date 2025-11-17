@@ -1,0 +1,8 @@
+---@class BP_InfecttionTDM_InfectedManBase_4_Invisible_Test_C:BP_InfecttionTDM_BasePawn_MonsterBase_C
+---@field GetLuaModule:fun():FString
+---@field PlayBirthParticle:fun()
+---@field UserConstructionScript:fun()
+---@field BPOnRespawned:fun()
+---@field BulletHitBuff UBulletHitBuffComponent
+---@field Ak UAkComponent
+---@field ParticleSystem UParticleSystemComponent

@@ -1,0 +1,5 @@
+---@class UParticleModuleLocationPrimitiveTriangle:UParticleModuleLocationBase
+---@field StartOffset FRawDistributionVector
+---@field Height FRawDistributionFloat
+---@field Angle FRawDistributionFloat
+---@field Thickness FRawDistributionFloat

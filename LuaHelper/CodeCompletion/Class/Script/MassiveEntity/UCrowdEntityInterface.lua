@@ -1,0 +1,1 @@
+---@class UCrowdEntityInterface:UInterface

@@ -1,0 +1,51 @@
+---@class USTExtraAnimInstanceBase:USubAnimInstance_Event
+---@field Util_GetAnimMontageSlotName fun(Montage:UAnimMontage,index:int32):FName
+---@field OnPawnDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field GetRole:fun():ENetRole
+---@field HandleAnimPlaySlotAnimDelegate:fun(AnimSequence:UAnimSequenceBase,bWantsPlay:bool,SlotName:FName,PlayRate:float,BlendTime:float)
+---@field HandlePlayerAnimMontageJumpSectionDelegate:fun(StartSection:FName,MontageToPlay:UAnimMontage)
+---@field HandlePlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName,MontagePlayType:EMainCharMontagePlayType,StartPosition:float,PlayDirectly:bool)
+---@field HandlePlayerEnterCallingForRevivalState:fun(bBeginCalling:bool)
+---@field HandlePlayerEnterBeRescueingStatus:fun(bIsBeingRescued:bool)
+---@field HandlePlayerEnterRescueState:fun(bIsRescuing:bool,bIsRescuingSelf:bool)
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field HandlePlayerPickUp:fun(SelfRef:ASTExtraBaseCharacter)
+---@field HandlePlayerPoseChange:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field ClearFMCachedNeedUpdateWhenNotUpdate:fun()
+---@field OnRespawned_BP:fun()
+---@field OnRecycled_BP:fun()
+---@field bEnableUpdateMontageWhenNotUpdate bool
+---@field bClearedFMCachedUpdateWhenNotUpdate bool
+---@field AutonomousProxy bool
+---@field DeadAnimLongDist float
+---@field C_MontageRescue UAnimMontage
+---@field LoopFireMontage UAnimMontage
+---@field AnimInstanceType EAnimBPType
+---@field NewAnimInstanceType EAnimBPType
+---@field LastPoseTypeCache ECharacterPoseType
+---@field e_LastWeaponState EFreshWeaponStateType
+---@field MontagePlayQueue ULuaArrayHelper
+---@field SubAnimReplacer_Weapon FSTExtraAnimFM_SubAnimMapReplacer_Weapon
+---@field CharacterParam FSTExtraAnimFM_Character
+---@field MoveParam FSTExtraAnimFM_Move
+---@field MovementParam FSTExtraAnimFM_Character_Movement
+---@field SwimParam FSTExtraAnimFM_Character_Swim
+---@field WeaponParam FSTExtraAnimFM_Weapon
+---@field AimParam FSTExtraAnimFM_Weapon_Aim
+---@field GunOperationParam FSTExtraAnimFM_Weapon_GunOperation
+---@field GrenadeParam FSTExtraAnimFM_Weapon_Grenade
+---@field IKParam FSTExtraAnimFM_IK
+---@field ForegripParam FSTExtraAnimFM_Foregrip
+---@field ADSParam FSTExtraAnimFM_ADS
+---@field ParachuteParam FSTExtraAnimFM_Parachute
+---@field HurtParam FSTExtraAnimFM_Character_Hurt
+---@field DeathParam FSTExtraAnimFM_Character_Death
+---@field EyeWatchParam FSTExtraAnimFM_Character_EyeWatch
+---@field HairParam FSTExtraAnimFM_Character_Hair
+---@field MeleeUpBlendPelvisParam FSTExtraAnimFM_MeleeUpBlendPelvis
+---@field ShovelingParam FSTExtraAnimFM_Shoveling
+---@field WeaponDropParam FSTExtraAnimFM_WeaponDrop
+---@field LODParam FSTExtraAnimFM_LOD
+---@field C_MontageImpactDead_Fly UAnimMontage
+---@field StopDeathAnimSpeedThreshold float
+---@field StopDeathAnimCheckDelay float

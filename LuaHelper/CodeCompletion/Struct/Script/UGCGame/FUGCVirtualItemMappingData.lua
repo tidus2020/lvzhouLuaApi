@@ -1,0 +1,3 @@
+---@class FUGCVirtualItemMappingData
+---@field VirtualItemID int32
+---@field ClassicItemID int32

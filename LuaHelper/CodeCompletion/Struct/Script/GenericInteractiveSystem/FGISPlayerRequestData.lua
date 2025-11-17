@@ -1,0 +1,4 @@
+---@class FGISPlayerRequestData
+---@field GISActorInstanceID int32
+---@field TypeID int32
+---@field ShouldWaitForSignal bool

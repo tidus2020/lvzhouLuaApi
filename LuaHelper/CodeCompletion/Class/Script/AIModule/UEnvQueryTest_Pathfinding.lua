@@ -1,0 +1,6 @@
+---@class UEnvQueryTest_Pathfinding:UEnvQueryTest
+---@field TestMode EEnvTestPathfinding
+---@field Context UClass
+---@field PathFromContext FAIDataProviderBoolValue
+---@field SkipUnreachable FAIDataProviderBoolValue
+---@field FilterClass UClass

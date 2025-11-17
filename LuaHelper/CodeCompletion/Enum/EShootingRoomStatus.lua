@@ -1,0 +1,5 @@
+---@class EShootingRoomStatus
+---@field Normal int32
+---@field Training int32
+---@field PreTraining int32
+---@field WaitReset int32

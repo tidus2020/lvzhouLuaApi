@@ -1,0 +1,2 @@
+---@class UMaterialFilter:UObject
+---@field BlackListMaterials ULuaArrayHelper

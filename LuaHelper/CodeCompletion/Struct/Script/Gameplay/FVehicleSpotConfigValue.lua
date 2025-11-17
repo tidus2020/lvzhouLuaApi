@@ -1,0 +1,6 @@
+---@class FVehicleSpotConfigValue
+---@field UseFuelPercent bool
+---@field FuelPercentMin int32
+---@field FuelPercentMax int32
+---@field UseActiveByStartVolume bool
+---@field UseInHouse bool

@@ -1,0 +1,4 @@
+---@class ACityMarkerActor:AActor
+---@field GetDistanceStr:fun(PlaneStart:FVector,PlaneEnd:FVector):FString
+---@field Tag FString
+---@field BoxComponent UBoxComponent

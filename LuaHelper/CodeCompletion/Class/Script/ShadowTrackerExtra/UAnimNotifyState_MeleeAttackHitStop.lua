@@ -1,0 +1,3 @@
+---@class UAnimNotifyState_MeleeAttackHitStop:UAnimNotifyState
+---@field HitStopTime float
+---@field HitStopPlayRate float

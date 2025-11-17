@@ -1,0 +1,2 @@
+---@class UMoveStrategy_CrowdAgent:UMoveStrategyBase
+---@field GoalActorLocationTetherDistance float

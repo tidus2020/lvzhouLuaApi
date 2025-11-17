@@ -1,0 +1,4 @@
+---@class FTutorialProgress
+---@field Tutorial FSoftClassPath
+---@field CurrentStage int32
+---@field bUserDismissed bool

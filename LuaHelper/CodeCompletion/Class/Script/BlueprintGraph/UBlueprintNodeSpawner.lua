@@ -1,0 +1,2 @@
+---@class UBlueprintNodeSpawner:UObject
+---@field NodeClass UClass

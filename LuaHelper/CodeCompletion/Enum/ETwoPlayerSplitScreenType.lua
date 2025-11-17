@@ -1,0 +1,3 @@
+---@class ETwoPlayerSplitScreenType
+---@field Horizontal int32
+---@field Vertical int32

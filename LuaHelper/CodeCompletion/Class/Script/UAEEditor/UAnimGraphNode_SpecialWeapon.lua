@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_SpecialWeapon:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_SpecialWeapon

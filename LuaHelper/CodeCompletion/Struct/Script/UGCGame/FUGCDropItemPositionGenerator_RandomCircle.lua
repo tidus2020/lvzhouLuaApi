@@ -1,0 +1,8 @@
+---@class FUGCDropItemPositionGenerator_RandomCircle
+---@field StartOffset FVector
+---@field CenterOffset FVector
+---@field DynamicCenterOffset FVector
+---@field InnerCircleRadius float
+---@field OuterCircleRadius float
+---@field SelectType EUGCDropItemPositionDirection
+---@field DefaultAngleRange FVector2D

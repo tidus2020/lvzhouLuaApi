@@ -1,0 +1,114 @@
+---@class UUGCMobile_RTEManager:UActorComponent
+---@field RegistInterface:fun(IFName:FString,weakPtr:UObject)
+---@field GetActorPreviewer fun(InWorldContent:UObject):AUGCMobilePreviewer
+---@field GetShowSelectedOutline:fun():bool
+---@field SetShowSelectedOutline:fun(bShow:bool)
+---@field InitRedirect:fun()
+---@field GetGuidUseBoxSide:fun():bool
+---@field GetOnlyClickActor:fun():bool
+---@field SetOnlyClickActor:fun(InOnlyClickActor:bool)
+---@field GetOutlineThickness:fun():float
+---@field GetVisibilityCollisionColor:fun(OutColor:FLinearColor):FLinearColor
+---@field GetSelectColor:fun(InMaterialType:ERTEActorSelectMaterialType,OutOutlineColor:FLinearColor,OutOcclusionColor:FLinearColor,OutSelectedColor:FLinearColor,OutBlendAlpha:float):FLinearColor:FLinearColor:FLinearColor:float
+---@field GetSelectColorActive:fun(InMaterialType:ERTEActorSelectMaterialType,OutOutlineActive:bool,OutOcclusionActive:bool):bool:bool
+---@field SetViewTargetDestinDir:fun(InXAxis:FVector,InZAxis:FVector)
+---@field RefreshGizmosCameraLocationAndRotation:fun(NewRotation:FRotator,InIsRunningRotator:bool)
+---@field GetGizmosWidget:fun():UPanelWidget
+---@field SetGizmosWidget:fun(InGizmosWidget:UPanelWidget)
+---@field GetGridIntervalList:fun():ULuaArrayHelper
+---@field FixedActorToGridLocation:fun(InMoveDirect:FVector,InSideDirect:FVector,OutLocation:FVector,OutDistance:float,InActor:AActor,InAbsorb:bool,InCenter:bool):bool,FVector,float
+---@field NotifyPropertyChange:fun(InActorList:ULuaArrayHelper,ImageType:EObjectImageType,IsUndo:bool)
+---@field NotifyPrePropertyChange:fun(InActorList:ULuaArrayHelper,ImageType:EObjectImageType,IsUndo:bool)
+---@field K2_GetRTEObject:fun(InClass:UClass):UUGCMobile_RTEObject
+---@field GetIsRuntimeEditor:fun():bool
+---@field StopTestSingleMotion:fun(InMotionID:int32)
+---@field StartTestSingleMotion:fun(InMotionID:int32)
+---@field StopTestMotion:fun()
+---@field StartTestMotion:fun()
+---@field ActorUpdateSelectNum:fun(InActor:AActor)
+---@field ActorIsSelected:fun(InActor:AActor):bool
+---@field FindSelectedIndex:fun(InActor:AActor):int32
+---@field UpdateActorBoundState:fun(InActor:AActor,InCheckChild:bool,InChangeChildState:bool)
+---@field GetMoveCopySelectActor:fun():bool
+---@field GetPauseCreateImage:fun():bool
+---@field SetPauseCreateImage:fun(InPause:bool)
+---@field AddCameraDistance:fun(AddDelta:float)
+---@field AddJoystickRate:fun(AddDelta:FVector2D)
+---@field AddViewTargetLocation:fun(AddDelta:FVector)
+---@field GetScreenPoint:fun(InFingerIndex:ETouchIndex,OutPoint:FVector):bool,FVector
+---@field ClampLocationByEditRange:fun(OutLocation:FVector):bool,FVector
+---@field GetViewTargetTransformWithClampEdit:fun(OutLocation:FVector,OutRotation:FRotator):bool,FVector,FRotator
+---@field GetViewTargetTransform:fun(OutLocation:FVector,OutRotation:FRotator):bool,FVector,FRotator
+---@field GetActorBottomCenterLocation:fun(InActorList:ULuaArrayHelper):FVector
+---@field GetActorCenterLocation:fun(InActorList:ULuaArrayHelper):FVector
+---@field GetLinkAllActors:fun(InTargetActor:AActor,OutActorList:ULuaArrayHelper,InCludeLinkActor:bool):ULuaArrayHelper
+---@field CopyTargetActor:fun(InTemplate:AActor):AActor
+---@field RelifeActor:fun(InInstanceID:int32,InItemID:int32,InActor:AActor,InActorEnable:bool):bool
+---@field HandlePlayerCharacterHidden:fun(bHidden:bool,bToggleInvincible:bool,bToggleMovement:bool)
+---@field HandleGameModeActorOperatorStatusChange:fun()
+---@field Event_HandleInitializeScene:fun(InCenterActor:AActor)
+---@field HandleInitializeScene:fun(InCenterActor:AActor)
+---@field LeaveRuntimeEditor:fun()
+---@field EnterRuntimeEditor:fun()
+---@field GetCustomFuncByIns:fun(InClass:UClass):UUGCM_RTEFunctionBase
+---@field GetCustomFunc fun(InClass:UClass,InWorldContent:UObject):UUGCM_RTEFunctionBase
+---@field GetFuncMap fun(InWorldContent:UObject):UUGCM_RTEFunc_Map
+---@field GetFuncInput fun(InWorldContent:UObject):UUGCM_RTEFunc_Input
+---@field GetFuncActor fun(InWorldContent:UObject):UUGCM_RTEFunc_Actor
+---@field GetRTEGizmosObj fun(InWorldContent:UObject):UUGCMobile_RTEGizmosObject
+---@field GetRTEFingerObj fun(InWorldContent:UObject):UUGCMobile_RTEFingerObject
+---@field GetRTEActorCache fun(InWorldContent:UObject):UUGCMobile_RTEActorCache
+---@field InitFunctions:fun()
+---@field FunctionsClassList ULuaArrayHelper
+---@field Functions ULuaMapHelper
+---@field MotionTestChangeDelegate ULuaMulticastDelegateMotionTestChangeDelegate
+---@field MotionTestSingleDelegate ULuaMulticastDelegateMotionTestSingleDelegate
+---@field OwnerController ASTExtraPlayerController
+---@field RTEObjectList ULuaArrayHelper
+---@field RTEObjectClassList ULuaArrayHelper
+---@field CachedGridObject UUGCMobile_RTEGridObject
+---@field CachedGizmosObject UUGCMobile_RTEGizmosObject
+---@field CacheRTEFingerObject UUGCMobile_RTEFingerObject
+---@field CacheRTEActorCache UUGCMobile_RTEActorCache
+---@field CacheRTEActorImage UUGCMobile_RTEActorImage
+---@field CacheRTEUIActorImage UUGCMobile_RTEActorImage
+---@field CacheRTEStackingAbsorb UUGCMobile_RTEStackingAbsorbObject
+---@field EnterRTEDelegate ULuaMulticastDelegateEnterRTEDelegate
+---@field SpawnActorDelegate ULuaMulticastDelegateSpawnActorDelegate
+---@field RemoveActorDelegate ULuaMulticastDelegateRemoveActorDelegate
+---@field ActorStateChangedDelegate ULuaMulticastDelegateActorStateChangedDelegate
+---@field InputTouchBeginDelegate ULuaMulticastDelegateInputTouchBeginDelegate
+---@field InputTouchEndDelegate ULuaMulticastDelegateInputTouchEndDelegate
+---@field OutlineColor FLinearColor
+---@field OutlineColorYellow FLinearColor
+---@field OutlineColorGreen FLinearColor
+---@field SelectedColorRed FLinearColor
+---@field OcclusionColor FLinearColor
+---@field SelectedColor FLinearColor
+---@field SelectedGrey FLinearColor
+---@field OutBoundColor FLinearColor
+---@field VisibilityCollisionColor FLinearColor
+---@field OutlineThickness float
+---@field BlendAlpha float
+---@field BlendAlphaLock float
+---@field bShowSelectedOutline bool
+---@field TraceGizmoActorDelegate ULuaMulticastDelegateTraceGizmoActorDelegate
+---@field SelectActorDelegate ULuaMulticastDelegateSelectActorDelegate
+---@field SelectChildActorDelegate ULuaMulticastDelegateSelectChildActorDelegate
+---@field ActorDataChangeDelegate ULuaMulticastDelegateActorDataChangeDelegate
+---@field ObjectImagePositionChangedDelegate ULuaMulticastDelegateObjectImagePositionChangedDelegate
+---@field TransitionRestoreDelegate ULuaMulticastDelegateTransitionRestoreDelegate
+---@field ResetBeforeOperateNewDelegate ULuaMulticastDelegateResetBeforeOperateNewDelegate
+---@field GizmoDomainChanged ULuaMulticastDelegateGizmoDomainChanged
+---@field TrySelectPreviewActorDelegate ULuaMulticastDelegateTrySelectPreviewActorDelegate
+---@field SelectPreviewActorDelegate ULuaMulticastDelegateSelectPreviewActorDelegate
+---@field CombinationBoundChangeDelegate ULuaMulticastDelegateCombinationBoundChangeDelegate
+---@field BindItemDelegate ULuaMulticastDelegateBindItemDelegate
+---@field UnbindItemDelegate ULuaMulticastDelegateUnbindItemDelegate
+---@field SplinePointLinkedDelegate ULuaMulticastDelegateSplinePointLinkedDelegate
+---@field SplinePointUnlinkedDelegate ULuaMulticastDelegateSplinePointUnlinkedDelegate
+---@field SplineRefreshDelegate ULuaMulticastDelegateSplineRefreshDelegate
+---@field ActorPreviewerClass UClass
+---@field ActorPreviewer AUGCMobilePreviewer
+---@field BindComponentClass UClass
+---@field ItemID2ScaleLimits ULuaMapHelper

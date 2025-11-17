@@ -1,0 +1,4 @@
+---@class ERadialImpulseFalloff
+---@field RIF_Constant int32
+---@field RIF_Linear int32
+---@field RIF_MAX int32

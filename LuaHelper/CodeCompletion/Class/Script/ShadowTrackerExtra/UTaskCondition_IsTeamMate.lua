@@ -1,0 +1,3 @@
+---@class UTaskCondition_IsTeamMate:UTaskCondition_Base
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field CheckIsTeammate bool

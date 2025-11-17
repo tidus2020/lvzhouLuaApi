@@ -1,0 +1,5 @@
+---@class USTChristmasDeerAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field CurClimbLandDeltaValue float
+---@field MaxClimbLandSlopeValue float
+---@field bSledRunning bool
+---@field SledVelocity float

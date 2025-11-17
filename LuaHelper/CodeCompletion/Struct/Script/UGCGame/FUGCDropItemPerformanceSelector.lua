@@ -1,0 +1,2 @@
+---@class FUGCDropItemPerformanceSelector
+---@field DropItemPerformance_Parabola FUGCDropItemPerformance_Parabola

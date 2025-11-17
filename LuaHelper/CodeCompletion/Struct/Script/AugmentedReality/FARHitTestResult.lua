@@ -1,0 +1,3 @@
+---@class FARHitTestResult
+---@field Distance float
+---@field Transform FTransform

@@ -1,0 +1,6 @@
+---@class UDialogScript:UUniversalTask
+---@field RunFlowNativeEvent:fun()
+---@field RunFlow:fun()
+---@field ReceiveCustomEvent:fun(NodeID:int32,CustomState:int32)
+---@field Title FString
+---@field BWProgressID int32

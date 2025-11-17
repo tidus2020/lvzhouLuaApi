@@ -1,0 +1,7 @@
+---@class AAmbientSound:AActor
+---@field Stop:fun()
+---@field Play:fun(StartTime:float)
+---@field AdjustVolume:fun(AdjustVolumeDuration:float,AdjustVolumeLevel:float)
+---@field FadeOut:fun(FadeOutDuration:float,FadeVolumeLevel:float)
+---@field FadeIn:fun(FadeInDuration:float,FadeVolumeLevel:float)
+---@field AudioComponent UAudioComponent

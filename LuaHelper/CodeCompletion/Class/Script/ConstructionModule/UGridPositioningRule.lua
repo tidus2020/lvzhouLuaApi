@@ -1,0 +1,2 @@
+---@class UGridPositioningRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

@@ -1,0 +1,3 @@
+---@class UInterpTrackInstMove:UInterpTrackInst
+---@field ResetLocation FVector
+---@field ResetRotation FRotator

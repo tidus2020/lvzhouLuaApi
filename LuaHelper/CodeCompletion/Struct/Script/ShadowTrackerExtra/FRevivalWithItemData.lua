@@ -1,0 +1,3 @@
+---@class FRevivalWithItemData
+---@field ItemTypeID int32
+---@field Count int32

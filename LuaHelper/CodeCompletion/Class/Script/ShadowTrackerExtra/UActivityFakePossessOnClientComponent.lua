@@ -1,0 +1,22 @@
+---@class UActivityFakePossessOnClientComponent:UActorComponent
+---@field SetCurrentPossessCharacter:fun(Character:ASTExtraBaseCharacter)
+---@field GetCurrentPossessCharacter:fun():ASTExtraBaseCharacter
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field FakeUnPossessWithDettach:fun(Reason:EUnPossessReason)
+---@field FakePossessWithAttach:fun(PC:ASTExtraPlayerController,AttachScene:USceneComponent,SocketName:FName,bMulticastToClient:bool):bool
+---@field FakeUnPossess:fun(Reason:EUnPossessReason)
+---@field FakePossess:fun(PC:ASTExtraPlayerController):bool
+---@field OnPossess ULuaMulticastDelegateOnPossess
+---@field OnUnPossess ULuaMulticastDelegateOnUnPossess
+---@field OnUnPossessWithReason ULuaMulticastDelegateOnUnPossessWithReason
+---@field CurrentPossessCharacter ASTExtraBaseCharacter
+---@field DisablePawnState ULuaArrayHelper
+---@field RejectPawnState ULuaArrayHelper
+---@field ClearPawnState ULuaArrayHelper
+---@field CantPossessState ULuaArrayHelper
+---@field CantPossessDynamicState FGameplayTagContainer
+---@field RejectDynamicState FGameplayTagContainer
+---@field DetachSpareOffsetZ float
+---@field bDettachSetMovementMode bool
+---@field bOnDettachedRecoverMovement bool
+---@field OldSencen USceneComponent

@@ -1,0 +1,4 @@
+---@class UUAEBPCheckRunner:UObject
+---@field GCMinInterval int32
+---@field MinAvailablePhysicalMemInMB int32
+---@field MaxPossessedPhysicalMemInMB int32

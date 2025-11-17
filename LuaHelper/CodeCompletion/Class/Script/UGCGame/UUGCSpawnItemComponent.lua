@@ -1,0 +1,4 @@
+---@class UUGCSpawnItemComponent:UCommonProduceDropItemComponent
+---@field IsValidItemID:fun(ItemID:int32):bool
+---@field GetConfigItemList:fun(InItemGroupList:ULuaArrayHelper):ULuaArrayHelper
+---@field InitProduceItemParam:fun(InItemGroupList:ULuaArrayHelper,InWrapperLifeSpan:float)

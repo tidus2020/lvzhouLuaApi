@@ -1,0 +1,8 @@
+---@class URefScanInfoCacher:UObject
+---@field InPackageNamesFile FString
+---@field OutPackageInfosFile FString
+---@field RecursiveDepth int32
+---@field DependencyTypeStr FString
+---@field bCheckNativeClass bool
+---@field bCheckSoftForExtra bool
+---@field ScanProgressStep float

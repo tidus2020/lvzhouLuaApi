@@ -1,0 +1,27 @@
+---@class ASTAnimal_Rabbit:ASTAnimalCharacter
+---@field OnRep_CreateLoveEffect:fun()
+---@field OnRep_OwnerIsPlayingEmote:fun()
+---@field OnRep_OwnerHideRabbit:fun()
+---@field OnRep_IsMoveToCoast:fun()
+---@field OnRep_IsBackToHouse:fun()
+---@field OnRep_IsCatched:fun()
+---@field IsCatched bool
+---@field IsBackToHouse bool
+---@field UpdateSpeedDeltaTime float
+---@field NearOwnerRadius float
+---@field NearOwnerRadius_2 float
+---@field FarAwayOwnerRadius float
+---@field FarAwayOwnerRadius_2 float
+---@field DefaultSprintSpeed float
+---@field IsMoveToCoast bool
+---@field MoveStart FVector
+---@field MoveDest FVector
+---@field MoveDir FVector
+---@field JumpCurve UCurveFloat
+---@field Highest float
+---@field TotalDistance float
+---@field TotalMoveTime float
+---@field OwnerHideRabbit bool
+---@field OwnerIsPlayingEmote bool
+---@field CreateLoveEffect bool
+---@field RabbitHouse FVector

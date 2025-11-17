@@ -1,0 +1,3 @@
+---@class EPlayerPerspectiveType
+---@field TPS int32
+---@field SideScroller int32

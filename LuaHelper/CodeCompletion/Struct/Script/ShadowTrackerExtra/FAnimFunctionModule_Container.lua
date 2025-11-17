@@ -1,0 +1,4 @@
+---@class FAnimFunctionModule_Container
+---@field AnimFMObjInstance UAnimFunctionModule_ObjInstance
+---@field CacheObjProperty UObjectProperty
+---@field CacheObjClass UClass

@@ -1,0 +1,4 @@
+---@class FCACRule_ScreenMoveTouchInfo
+---@field FingerTouchDPILoc FVector2D_Int16
+---@field TouchTicksecond float
+---@field ControlRotation FRotator_NoRoll

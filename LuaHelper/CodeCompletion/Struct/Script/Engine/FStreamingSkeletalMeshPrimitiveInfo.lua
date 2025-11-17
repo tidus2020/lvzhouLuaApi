@@ -1,0 +1,3 @@
+---@class FStreamingSkeletalMeshPrimitiveInfo
+---@field SkeletalMesh USkeletalMesh
+---@field Bounds FBoxSphereBounds

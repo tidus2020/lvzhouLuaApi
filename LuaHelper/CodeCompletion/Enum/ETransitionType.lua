@@ -1,0 +1,9 @@
+---@class ETransitionType
+---@field TT_None int32
+---@field TT_Paused int32
+---@field TT_Loading int32
+---@field TT_Saving int32
+---@field TT_Connecting int32
+---@field TT_Precaching int32
+---@field TT_WaitingToConnect int32
+---@field TT_MAX int32

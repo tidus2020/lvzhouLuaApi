@@ -1,0 +1,3 @@
+---@class FInstancedBoxInstanceData
+---@field Transform FMatrix
+---@field BoxExtent FVector

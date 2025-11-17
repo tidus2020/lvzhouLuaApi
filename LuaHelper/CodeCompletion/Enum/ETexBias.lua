@@ -1,0 +1,3 @@
+---@class ETexBias
+---@field Include int32
+---@field Exclude int32

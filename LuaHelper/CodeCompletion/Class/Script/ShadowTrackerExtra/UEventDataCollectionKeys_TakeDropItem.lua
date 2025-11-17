@@ -1,0 +1,12 @@
+---@class UEventDataCollectionKeys_TakeDropItem:UEventDataCollectionKeys
+---@field GetPickupSource fun(ReturnValue:FString)
+---@field GetBulletCount fun(ReturnValue:FString)
+---@field GetBackpackAvatarItemDurability fun(ReturnValue:FString)
+---@field GetReason fun(ReturnValue:FString)
+---@field GetItemInstanceId fun(ReturnValue:FString)
+---@field GetHoldingCount fun(ReturnValue:FString)
+---@field GetItemCount fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

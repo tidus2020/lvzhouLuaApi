@@ -1,0 +1,3 @@
+---@class ULuaDelegateSupplySpawnSpeciesDelegate
+---@field Add:fun(Callback:fun(Spawner:ASTSpawnerBase,ReferencedCount:int32,SpotSpecies:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Spawner:ASTSpawnerBase,ReferencedCount:int32,SpotSpecies:ULuaArrayHelper),DelegateWrapper:UObject)

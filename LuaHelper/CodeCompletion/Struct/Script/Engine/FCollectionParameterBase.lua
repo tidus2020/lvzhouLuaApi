@@ -1,0 +1,3 @@
+---@class FCollectionParameterBase
+---@field ParameterName FName
+---@field Id FGuid

@@ -1,0 +1,1 @@
+---@class BP_MZJ_3X_Ninja_C:BP_MZJ_3X_C

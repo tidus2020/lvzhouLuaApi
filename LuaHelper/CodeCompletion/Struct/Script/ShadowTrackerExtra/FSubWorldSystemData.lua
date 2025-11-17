@@ -1,0 +1,8 @@
+---@class FSubWorldSystemData
+---@field SubWorldActorClass UClass
+---@field SubWorldLocationList ULuaArrayHelper
+---@field SubWorldHeight int32
+---@field SubWorldPermitHeight int32
+---@field SubWorldExtent int32
+---@field ExtraExtent int32
+---@field CurIndex int32

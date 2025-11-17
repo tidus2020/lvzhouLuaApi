@@ -1,0 +1,3 @@
+---@class FActivityEventStartState
+---@field StateMachineName FName
+---@field StartStateName FName

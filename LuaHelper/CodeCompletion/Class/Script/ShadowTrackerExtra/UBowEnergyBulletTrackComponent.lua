@@ -1,0 +1,5 @@
+---@class UBowEnergyBulletTrackComponent:UBulletTrackComponent
+---@field GetCurDeviation:fun():float
+---@field BowEnergyCurve UCurveFloat
+---@field EnergyAccComp UBowEnergyAccumulateComponent
+---@field EnergyAccStateComp UBowAccumulateEnergyState

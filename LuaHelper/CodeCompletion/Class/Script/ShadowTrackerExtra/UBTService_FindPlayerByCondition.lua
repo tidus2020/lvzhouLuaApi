@@ -1,0 +1,4 @@
+---@class UBTService_FindPlayerByCondition:UBTService
+---@field ConditionInfoList ULuaArrayHelper
+---@field Range float
+---@field bOnlyInsideFortress bool

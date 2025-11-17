@@ -1,0 +1,3 @@
+---@class FAITouchEvent
+---@field TouchReceiver AActor
+---@field OtherActor AActor

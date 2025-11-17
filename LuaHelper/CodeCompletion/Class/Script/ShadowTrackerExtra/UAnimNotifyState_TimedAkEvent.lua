@@ -1,0 +1,8 @@
+---@class UAnimNotifyState_TimedAkEvent:UAnimNotifyState
+---@field AkAudioEvent UAkAudioEvent
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field ComponentTag FName
+---@field PreviousAkAudioEvents ULuaArrayHelper
+---@field PreviousSocketNames ULuaArrayHelper
+---@field PreviousComponentTags ULuaArrayHelper

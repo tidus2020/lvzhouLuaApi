@@ -1,0 +1,10 @@
+---@class UAvatarDisplayDataBase:UObject
+---@field GetAdditionData fun(avatar:UAvatarDisplayDataBase,DataType:EAddiontionDisplayDataType):UAdditionDisplayDataBase
+---@field SetAdditionData fun(avatar:UAvatarDisplayDataBase,DataType:EAddiontionDisplayDataType,Data:UAdditionDisplayDataBase)
+---@field SetAvatarDisplayDataBase fun(avatar:UAvatarDisplayDataBase,_PostIndex:int32,_Gender:int32,_PlayerName:FString,_WearItem:ULuaArrayHelper)
+---@field CreateDisplayDataOfClass fun(DataClass:UClass):UAvatarDisplayDataBase
+---@field PostIndex int32
+---@field Gender int32
+---@field PlayerName FString
+---@field WearItem ULuaArrayHelper
+---@field AdditionData ULuaMapHelper

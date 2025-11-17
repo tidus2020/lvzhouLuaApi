@@ -1,0 +1,5 @@
+---@class FGameplayTask_SkillPoseMontageData
+---@field AnimMontage_Stand UAnimMontage
+---@field AnimMontage_Crouch UAnimMontage
+---@field AnimMontage_Prone UAnimMontage
+---@field AnimMontage_Vehicle UAnimMontage

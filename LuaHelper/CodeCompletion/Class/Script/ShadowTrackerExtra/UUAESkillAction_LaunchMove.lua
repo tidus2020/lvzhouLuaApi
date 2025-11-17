@@ -1,0 +1,41 @@
+---@class UUAESkillAction_LaunchMove:UUAESkillAction
+---@field BP_StopLaunch:fun(bReachRange:bool)
+---@field BP_PreUpdateLaunchVelocity:fun(finalVelocity:FVector,DeltaTime:float):bool
+---@field bUseNewLaunchFunc bool
+---@field TargetPicker UUAESkillPicker
+---@field DestLocationPicker UUTSkillLocationPicker
+---@field bIsNotMoveable bool
+---@field bUseCustomDestLocation bool
+---@field CustomDestDir FVector
+---@field CustomDestDistance float
+---@field bUseGravity bool
+---@field GravityScale float
+---@field bNotUseCurveSpeed bool
+---@field LaunchSpeed float
+---@field LaunchSpeedCurves ULuaArrayHelper
+---@field AcceptableRadius float
+---@field bReachTargetStop bool
+---@field bReachRangeStop bool
+---@field bTickUpdateTargetLocation bool
+---@field bCalTargetDisContainZ bool
+---@field OverrideZOrder bool
+---@field OverrideZOrderRecoveredMovementMode EMovementMode
+---@field bAddGroundMoveProtection bool
+---@field GroundMaxInclination float
+---@field bSlowDownWhenStopLaunch bool
+---@field SlowDownSpeed float
+---@field bDrawDebugLine bool
+---@field bAlongCharacterDir bool
+---@field ZSpeedCurve UCurveFloat
+---@field AlongLaunchSpeedCurve UCurveFloat
+---@field bUseBlackboardSpeedCurve bool
+---@field bUndoForceSetMovementToFalling bool
+---@field bTriggerStringEventWhenStopLaunch bool
+---@field StringEventWhenStopLaunch FString
+---@field NotEnterMoveFlyingWhenLaunch bool
+---@field EstimatedTimeKey FUAEBlackboardKeySelector
+---@field TargetLocationKey FUAEBlackboardKeySelector
+---@field LaunchMoveDistanceKey FUAEBlackboardKeySelector
+---@field SpeedCurveKey FUAEBlackboardKeySelector
+---@field SpeedZCurveKey FUAEBlackboardKeySelector
+---@field CustomMoveDirKey FUAEBlackboardKeySelector

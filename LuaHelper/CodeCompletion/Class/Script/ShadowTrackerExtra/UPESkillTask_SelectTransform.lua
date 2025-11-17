@@ -1,0 +1,3 @@
+---@class UPESkillTask_SelectTransform:UPESkillTaskPeriod
+---@field Picker UPESkillTransformPickerBase
+---@field IndicatorTask UGameplayTask_Indicator

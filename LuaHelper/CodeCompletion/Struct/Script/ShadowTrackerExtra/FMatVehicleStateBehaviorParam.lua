@@ -1,0 +1,4 @@
+---@class FMatVehicleStateBehaviorParam
+---@field TickInterval int32
+---@field NormalMatSelectorList ULuaArrayHelper
+---@field VehicleStateMatSelectorList ULuaArrayHelper

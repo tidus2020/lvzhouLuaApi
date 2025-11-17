@@ -1,0 +1,6 @@
+---@class FProtocolWaitingInfo
+---@field Protocol FString
+---@field Params FString
+---@field TimePassed float
+---@field Timeout float
+---@field TimeoutHandlingMethod EProtocolTimeoutHandlingMethod

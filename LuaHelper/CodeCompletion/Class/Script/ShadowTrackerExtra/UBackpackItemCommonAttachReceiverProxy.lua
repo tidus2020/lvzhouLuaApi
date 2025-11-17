@@ -1,0 +1,8 @@
+---@class UBackpackItemCommonAttachReceiverProxy:UBackpackItemCommonAttachProxy
+---@field UnEquipAllAttachmentHandle:fun()
+---@field UnEquipTargetSocketAttachmentHandle:fun(TargetSocket:EBackpackItemCommonSocketTypeGlobal):bool
+---@field UnEquipTargetAttachmentHandle:fun(ProviderProxy:UBackpackItemCommonAttachProviderProxy):bool
+---@field EquipTargetAttachmentHandle:fun(ProviderProxy:UBackpackItemCommonAttachProviderProxy,SpecificSocket:EBackpackItemCommonSocketTypeGlobal):bool
+---@field CheckSpecificSocketSupportTargetAttachmentHandle:fun(ProviderProxy:UBackpackItemCommonAttachProviderProxy,SpecificSocket:EBackpackItemCommonSocketTypeGlobal,bConsiderSocketOccupy:bool):bool
+---@field GetSocketSupportTargetAttachmentHandle:fun(ProviderProxy:UBackpackItemCommonAttachProviderProxy,bConsiderSocketOccupy:bool):EBackpackItemCommonSocketTypeGlobal
+---@field SocketOccupyDataMap ULuaMapHelper

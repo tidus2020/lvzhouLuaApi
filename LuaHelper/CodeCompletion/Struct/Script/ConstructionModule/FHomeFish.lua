@@ -1,0 +1,3 @@
+---@class FHomeFish
+---@field FishInfo FHomeFishInfo
+---@field RandomFishArray ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UBackpackWeaponProjectileSmokeAbilityHandle_Trail:UBackpackWeaponProjectileAbilityHandle
+---@field TrailParticle UParticleSystem

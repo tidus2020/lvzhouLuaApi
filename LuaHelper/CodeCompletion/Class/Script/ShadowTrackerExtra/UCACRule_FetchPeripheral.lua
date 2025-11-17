@@ -1,0 +1,23 @@
+---@class UCACRule_FetchPeripheral:UCheckAimCheatRule
+---@field UpLoadMultBtnsData:fun(UploadData:FUCACRule_UploadMultBtnsRecordData)
+---@field UploadFireReachButtomRecord:fun(UploadData:FUCACRule_UploadFireReachBottomRecordData)
+---@field UploadFetchVirtualDeviceRecord:fun(UploadData:FUCACRule_UploadFetchPeripheralRecordData)
+---@field OnBulletLaunch:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field InputTouchRepeat:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field OnRepPawn:fun(newPawn:APawn)
+---@field OnStopFire:fun()
+---@field OnStartFire:fun()
+---@field UploadCheckUseInputDeviceDataTime float
+---@field UploadFireDataDataTime float
+---@field SudJumpMaxTime float
+---@field SudJumpMaxDistance float
+---@field ScreenYMaxDeviation float
+---@field VirtualDeviceDefaultName FString
+---@field DeviceDefaultProductID FString
+---@field SameFrameThreshold int32
+---@field UploadMultBtnsDataDataTime float
+---@field MultBtnCombineType ULuaArrayHelper
+---@field OwnerCharacter ASTExtraBaseCharacter

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponDrawHUDDelegate
+---@field Add:fun(Callback:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas),DelegateWrapper:UObject)

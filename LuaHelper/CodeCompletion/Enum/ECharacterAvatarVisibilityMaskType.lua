@@ -1,0 +1,9 @@
+---@class ECharacterAvatarVisibilityMaskType
+---@field MaskType_Default int32
+---@field MaskType_Carrying int32
+---@field MaskType_Skill int32
+---@field MaskType_StaticFunction int32
+---@field MaskType_ADS int32
+---@field MaskType_Avatar int32
+---@field MaskType_SpringArm int32
+---@field MaskType_OnVehicle int32

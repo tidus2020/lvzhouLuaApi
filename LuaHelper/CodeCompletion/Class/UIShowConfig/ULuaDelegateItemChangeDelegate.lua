@@ -1,0 +1,3 @@
+---@class ULuaDelegateItemChangeDelegate
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,Count:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,Count:int32),DelegateWrapper:UObject)

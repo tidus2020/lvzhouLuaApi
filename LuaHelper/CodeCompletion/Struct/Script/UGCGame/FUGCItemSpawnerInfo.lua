@@ -1,0 +1,5 @@
+---@class FUGCItemSpawnerInfo
+---@field Spawner AUGCItemSpawner @使用的刷新点
+---@field bOverrideItemConfig bool @是否覆盖该刷新点上的物资配置，开启则刷新点上的配置无效，使用这里的配置
+---@field ItemConfig FUGCItemSpawnerItemConfig @配置刷新点上的物资配置
+---@field Items ULuaArrayHelper

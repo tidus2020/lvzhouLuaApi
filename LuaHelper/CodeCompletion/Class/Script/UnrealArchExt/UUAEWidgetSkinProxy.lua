@@ -1,0 +1,5 @@
+---@class UUAEWidgetSkinProxy:UWidgetSkinProxy
+---@field ContainsSkin:fun(InSkin:UUserWidgetSkin):bool
+---@field GetRevertableSkin:fun():UUserWidgetSkin
+---@field GetActiveSkins:fun():ULuaArrayHelper
+---@field RevertRevertableSkin:fun():bool

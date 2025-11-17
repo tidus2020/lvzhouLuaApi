@@ -1,0 +1,6 @@
+---@class UUAECharDyingWeaponAnimListComponent:UUAECharAnimListCompBase
+---@field InitDefaultDataForRuntimeCreate:fun()
+---@field InitDefaultData:fun()
+---@field CharacterDyingWeaponAnimEditList ULuaArrayHelper
+---@field AnimListEditMap ULuaMapHelper
+---@field CurrentIsTPP bool

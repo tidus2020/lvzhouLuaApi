@@ -1,0 +1,4 @@
+---@class FCategoryFilter
+---@field CategoryName FString
+---@field LogVerbosity int32
+---@field Enabled uint8

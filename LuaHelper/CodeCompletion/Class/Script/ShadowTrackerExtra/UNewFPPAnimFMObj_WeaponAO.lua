@@ -1,0 +1,16 @@
+---@class UNewFPPAnimFMObj_WeaponAO:UAnimFunctionModule_ObjInstance
+---@field AOParams FAimOffsetParams
+---@field OutAOValueX float
+---@field OutAOValueY float
+---@field OutAOBlendSpace UAimOffsetBlendSpace
+---@field OutAOScopeBlendSpace UAimOffsetBlendSpace
+---@field bIsScoping bool
+---@field ScopeAlpha float
+---@field AOAlpha float
+---@field ScopeAOAlpha float
+---@field bIsMoving bool
+---@field bIsAssetDirty bool
+---@field LastViewRotation FRotator
+---@field TargetAOValueX float
+---@field TargetAOValueY float
+---@field VelocityX float

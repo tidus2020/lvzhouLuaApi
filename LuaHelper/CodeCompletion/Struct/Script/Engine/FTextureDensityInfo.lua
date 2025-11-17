@@ -1,0 +1,7 @@
+---@class FTextureDensityInfo
+---@field TextureName FString
+---@field bSetMaxInPC bool
+---@field TextureWidth int32
+---@field TextureHeight int32
+---@field TexelDensity float
+---@field bIsWithinRange bool

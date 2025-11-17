@@ -1,0 +1,6 @@
+---@class EJumpType
+---@field None int32
+---@field HighSpeedBigJump int32
+---@field HighSpeedSmallJump int32
+---@field LowSpeedBigJump int32
+---@field ObstacleJump int32

@@ -1,0 +1,3 @@
+---@class ULuaDelegateCollectReportedEventDataCallback
+---@field Add:fun(Callback:fun(UAEGameMode:AUAEGameMode,UAEPlayerController:AUAEPlayerController,EventId:uint8,ReturnValue:FCollectedEventData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UAEGameMode:AUAEGameMode,UAEPlayerController:AUAEPlayerController,EventId:uint8,ReturnValue:FCollectedEventData),DelegateWrapper:UObject)

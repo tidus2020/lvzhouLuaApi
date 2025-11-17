@@ -1,0 +1,19 @@
+---@class UScaleBox:UContentWidget
+---@field SetPcParamController fun(InValue:int32)
+---@field SetUserSpecifiedScaleBias:fun(InUserSpecifiedScaleBias:float)
+---@field SetIgnoreInheritedScale:fun(bInIgnoreInheritedScale:bool)
+---@field SetUserSpecifiedScale:fun(InUserSpecifiedScale:float)
+---@field SetStretchDirection:fun(InStretchDirection:EStretchDirection)
+---@field SetStretch:fun(InStretch:EStretch)
+---@field Stretch EStretch
+---@field StretchDirection EStretchDirection
+---@field UserSpecifiedScale float
+---@field UserSpecifiedScaleBias float
+---@field IgnoreInheritedScale bool
+---@field UsePcParams bool
+---@field StretchPc EStretch
+---@field StretchDirectionPc EStretchDirection
+---@field UserSpecifiedScalePc float
+---@field UserSpecifiedScaleBiasPc float
+---@field IgnoreInheritedScalePc bool
+---@field bSingleLayoutPass bool

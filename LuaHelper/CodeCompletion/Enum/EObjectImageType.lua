@@ -1,0 +1,9 @@
+---@class EObjectImageType
+---@field ImageType_None int32
+---@field ImageType_Data int32
+---@field ImageType_Transform int32
+---@field ImageType_SpawnActor int32
+---@field ImageType_DestroyActor int32
+---@field ImageType_ActorRemoveList int32
+---@field ImageType_ActorAddToList int32
+---@field ImageType_ActorInfo int32

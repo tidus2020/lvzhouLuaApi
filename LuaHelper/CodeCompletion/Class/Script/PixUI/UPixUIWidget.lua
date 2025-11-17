@@ -1,0 +1,59 @@
+---@class UPixUIWidget:UCanvasPanel
+---@field GetScriptGlobalBoolean:fun(name:FString,key:FString):bool
+---@field GetScriptGlobalString:fun(name:FString,key:FString):FString
+---@field GetScriptGlobalNumber:fun(name:FString,key:FString):float
+---@field SetScriptGlobalBoolean:fun(name:FString,key:FString,v:bool)
+---@field SetScriptGlobalString:fun(name:FString,key:FString,str:FString)
+---@field SetScriptGlobalNumber:fun(name:FString,key:FString,num:float)
+---@field CreateScriptGlobal:fun(name:FString)
+---@field ShowAllDrawItem:fun()
+---@field ShowNextDrawItem:fun()
+---@field ShowAllDrawBatch:fun()
+---@field ShowNextDrawBatch:fun()
+---@field SetBackgroundBlur:fun(fBlurStrength:float)
+---@field OnExternalTextInput:fun(fstrNewInput:FString,beEndInput:bool,beLostFocus:bool,beReplace:bool)
+---@field OnExternalKeyBoardEvent:fun(keyEvent:FKeyEvent,eEventType:EPxKeyEventType)
+---@field OnExternalTouchEvent:fun(v2dPosTouch:FVector2D,nPointerIndex:int32,eTouchType:EPxTouchType)
+---@field OnExternalMouseEvent:fun(v2dPosMouse:FVector2D,v2dOffsetWheel:FVector2D,eMouseType:EPxMouseType,uEvent:EPxKeyEventType)
+---@field GetCtrlWidget:fun():UWidget
+---@field GetSlotObjectByTagId:fun(fstrSlotTagId:FString):UObject
+---@field GetPxWinId:fun():int32
+---@field SetAutoTransform:fun(bAutoTransform:bool)
+---@field HistoryGo:fun(nStep:int32)
+---@field DestroyPage:fun()
+---@field ClosePage:fun()
+---@field PostPxMessage:fun(fstrMessage:FString):int32
+---@field SendPxMessage:fun(fstrMessage:FString):FString
+---@field OpenPageFromGameAssetPath:fun(fstrAssetPath:FString):int32
+---@field OpenPageFromData:fun(arrayData:ULuaArrayHelper,fstrBasePath:FString):int32
+---@field OpenPageFromUrl:fun(fstrUrl:FString):int32
+---@field LoadPageFromGameAssetPath:fun(fstrAssetPath:FString):int32
+---@field LoadPageFromData:fun(arrayData:ULuaArrayHelper,fstrBasePath:FString):int32
+---@field LoadPageFromUrl:fun(fstrUrl:FString):int32
+---@field DelegateOnCreate ULuaMulticastDelegateDelegateOnCreate
+---@field DelegateOnClose ULuaMulticastDelegateDelegateOnClose
+---@field DelegateOnDestroy ULuaMulticastDelegateDelegateOnDestroy
+---@field DelegateOnLoaded ULuaMulticastDelegateDelegateOnLoaded
+---@field DelegateOnScriptStateInit ULuaMulticastDelegateDelegateOnScriptStateInit
+---@field DelegateOnScriptStateDone ULuaMulticastDelegateDelegateOnScriptStateDone
+---@field DelegateOnInternalError ULuaMulticastDelegateDelegateOnInternalError
+---@field DelegateOnExternalOpen ULuaDelegateDelegateOnExternalOpen
+---@field DelegateOnExternalClose ULuaMulticastDelegateDelegateOnExternalClose
+---@field DelegateOnMessage ULuaMulticastDelegateDelegateOnMessage
+---@field DelegateOnAlert ULuaMulticastDelegateDelegateOnAlert
+---@field DelegateOnConfirm ULuaDelegateDelegateOnConfirm
+---@field DelegateOnPrompt ULuaDelegateDelegateOnPrompt
+---@field DelegateOnTransform ULuaMulticastDelegateDelegateOnTransform
+---@field DelegateOnAppForeground ULuaMulticastDelegateDelegateOnAppForeground
+---@field DelegateOnAppBackground ULuaMulticastDelegateDelegateOnAppBackground
+---@field DelegateHookKeyEvent ULuaDelegateDelegateHookKeyEvent
+---@field bIsAsync bool
+---@field bIsForcePaint bool
+---@field bIsLazyReleaseMode bool
+---@field BatchType EPxWidgetBatchType
+---@field TextDefaultUrl FText
+---@field bIsStateNodeMode bool
+---@field bIsRHIRender bool
+---@field bIsRHIRenderAntiAliasing bool
+---@field bPxSlotTopHit bool
+---@field bIsRetainMode bool

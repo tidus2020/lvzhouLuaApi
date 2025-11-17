@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAirAttack
+---@field Add:fun(Callback:fun(airattacktype:EAirAttackInfo,waveindex:int32,AirAttackMode:EAirAttackMode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(airattacktype:EAirAttackInfo,waveindex:int32,AirAttackMode:EAirAttackMode),DelegateWrapper:UObject)

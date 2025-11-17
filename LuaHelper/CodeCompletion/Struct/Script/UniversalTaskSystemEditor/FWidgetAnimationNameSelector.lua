@@ -1,0 +1,2 @@
+---@class FWidgetAnimationNameSelector
+---@field SelectedKeyName FName

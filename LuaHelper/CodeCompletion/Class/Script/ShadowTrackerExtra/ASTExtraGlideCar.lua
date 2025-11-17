@@ -1,0 +1,37 @@
+---@class ASTExtraGlideCar:ASTExtraVehicleBase
+---@field GetCurrentStateTimer:fun():float
+---@field GetRepCurrentStateTimer:fun():float
+---@field GetCurrentState:fun():ESTExtraGlideCarGlideState
+---@field SetCurrentState:fun(InState:ESTExtraGlideCarGlideState)
+---@field ReqChangeState:fun(InState:ESTExtraGlideCarGlideState)
+---@field RefreshGlideTimer:fun()
+---@field GetRotationInputDir:fun():FVector
+---@field IsMotorglider:fun():bool
+---@field HandleOnMeshHit:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)
+---@field HoverMovement UHoverVehicleMovementComponent
+---@field MotorgliderMovement UMotorgliderFlyComponent
+---@field AccelerationExpected float
+---@field AccelerationTime float
+---@field AccelerationMaxSpeed float
+---@field AccelerateCDTime float
+---@field AccelerateCDReturnTime float
+---@field GlideTime float
+---@field MaxGlideTakeOffTime float
+---@field AccelerationFuelConsumeFactor float
+---@field CanAccelerateInAir bool
+---@field AccelerationFuelConsumeTime float
+---@field GlideSmartCameraRotation FRotator
+---@field GlideSmartCameraBlendTime float
+---@field LandSmartCameraRotation FRotator
+---@field LandSmartCameraBlendTime float
+---@field ServerAuthorizeSpeed_Land float
+---@field ServerAuthorizeSpeed_Glide float
+---@field ServerAuthorizeHeight_Land float
+---@field ServerAuthorizeHeight_Glide float
+---@field StartDropTime_Glide float
+---@field CurrentState FSTExtraGlideCarState
+---@field CurrentStateTimer float
+---@field BeSuccesGlide bool
+---@field LastVehicleZ float
+---@field CurVehicleZ float
+---@field AccelerateCDTimer float

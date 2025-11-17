@@ -1,0 +1,6 @@
+---@class EAppleARKitHitTestResultType
+---@field None int32
+---@field FeaturePoint int32
+---@field EstimatedHorizontalPlane int32
+---@field ExistingPlane int32
+---@field ExistingPlaneUsingExtent int32

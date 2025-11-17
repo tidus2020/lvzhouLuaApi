@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEquipAttachmentDelegate
+---@field Add:fun(Callback:fun(AttachmentID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttachmentID:int32),DelegateWrapper:UObject)

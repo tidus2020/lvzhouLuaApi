@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_EnteringLeavingTeam_Action:UEventDataCollectionValues
+---@field GetLeaving fun(ReturnValue:FString)
+---@field GetEntering fun(ReturnValue:FString)

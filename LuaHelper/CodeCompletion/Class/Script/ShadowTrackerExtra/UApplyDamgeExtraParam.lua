@@ -1,0 +1,2 @@
+---@class UApplyDamgeExtraParam:UObject
+---@field targetClassTypes ULuaArrayHelper

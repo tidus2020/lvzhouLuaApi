@@ -1,0 +1,18 @@
+---@class UAIDelaySpawnLocationComponent:UActorComponent
+---@field GetSpawnRandomLocation:fun(Circle:FVector,OutSuccess:bool):FVector,bool
+---@field bOpenAIDelaySpawnLocation bool
+---@field WorldCenter FVector2D
+---@field WorldSize FVector2D
+---@field GridSize float
+---@field PlayerCoverGridRadius int32
+---@field RefreshCoverGridInterval float
+---@field TryFindSpawnLocTimes int32
+---@field DebugDrawHeight float
+---@field DebugDrawLineWidth float
+---@field DebugDrawCircleSize float
+---@field DebugDrawInterval float
+---@field DebugCircle FVector
+---@field bDebugDraw bool
+---@field SavedGameMode ABattleRoyaleGameModeBase
+---@field AIActingComp UAIActingComponent
+---@field CircleMgrComp UCircleMgrComponent

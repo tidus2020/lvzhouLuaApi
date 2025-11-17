@@ -1,0 +1,11 @@
+---@class USignalUIWidget:UUAEUserWidget
+---@field StartRedbarAnimation:fun(NewActualPercentage:float)
+---@field RedBarActualPercentage float
+---@field RedBarDisplayPercentage float
+---@field DelayTimeBeforeLerp float
+---@field RedBarDisplayLerpSpeed float
+---@field DisplayPercentageChanged ULuaMulticastDelegateDisplayPercentageChanged
+---@field OnRedCompleted ULuaMulticastDelegateOnRedCompleted
+---@field MoFoTickRate float
+---@field AnimStartTimer FTimerHandle
+---@field MaunalTickHandle FTimerHandle

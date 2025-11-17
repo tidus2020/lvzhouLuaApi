@@ -1,0 +1,4 @@
+---@class FDeferredExitGameInfo
+---@field bHasFindGameTerminator bool
+---@field GameTerminatorLoc FVector
+---@field GameTerminatorTeam int32

@@ -1,0 +1,3 @@
+---@class FShrineActor
+---@field ShrineState EShrineState
+---@field Shrine AActor

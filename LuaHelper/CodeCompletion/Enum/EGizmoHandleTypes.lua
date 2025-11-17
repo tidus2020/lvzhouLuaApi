@@ -1,0 +1,5 @@
+---@class EGizmoHandleTypes
+---@field All int32
+---@field Translate int32
+---@field Rotate int32
+---@field Scale int32

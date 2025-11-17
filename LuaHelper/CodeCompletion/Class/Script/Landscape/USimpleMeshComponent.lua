@@ -1,0 +1,3 @@
+---@class USimpleMeshComponent:UMeshComponent
+---@field MeshSections ULuaArrayHelper
+---@field LocalBounds FBoxSphereBounds

@@ -1,0 +1,7 @@
+---@class FBountyBuyingItemLimit
+---@field MaxBuyCount int32
+---@field CostBounty int32
+---@field ItemDefineID int32
+---@field ItemUnitCount int32
+---@field bEnableItemBuyLimit bool
+---@field bValidItemLimit bool

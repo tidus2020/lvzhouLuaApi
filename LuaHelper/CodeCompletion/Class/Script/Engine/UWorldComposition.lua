@@ -1,0 +1,20 @@
+---@class UWorldComposition:UObject
+---@field Package2WorldTileExtraInfo ULuaMapHelper
+---@field LODStealConfigs ULuaArrayHelper
+---@field TilesStreaming ULuaArrayHelper
+---@field TilesStreamingTimeThreshold double
+---@field bLoadAllTilesDuringCinematic bool
+---@field bRebaseOriginIn3DSpace bool
+---@field bLockTilesLocation bool
+---@field RebaseOriginDistance float
+---@field TileBoundsVerifyScale float
+---@field bFlushPool bool
+---@field ServerExcludedLevels ULuaArrayHelper
+---@field ClientExcludedLevels ULuaArrayHelper
+---@field UGCPIEMapBlackList ULuaArrayHelper
+---@field UGCWhiteListSubLevelPaths ULuaArrayHelper
+---@field DeviceExcludedLevels ULuaArrayHelper
+---@field DynamicSubLevelPaths ULuaArrayHelper
+---@field BlackLevelPaths ULuaArrayHelper
+---@field SpecifiedBuildingLevels ULuaArrayHelper
+---@field ClientLoadRadiusFactor float

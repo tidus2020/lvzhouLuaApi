@@ -1,0 +1,12 @@
+---@class UEventDataCollectionValues_InFieldOfView_FieldOfView:UEventDataCollectionValues
+---@field GetFlareBullet fun(ReturnValue:FString)
+---@field GetTombBox fun(ReturnValue:FString)
+---@field GetCake fun(ReturnValue:FString)
+---@field GetFireWorks fun(ReturnValue:FString)
+---@field GetTeammateVehicle fun(ReturnValue:FString)
+---@field GetEnemyVehicle fun(ReturnValue:FString)
+---@field GetSmog fun(ReturnValue:FString)
+---@field GetAirDroping fun(ReturnValue:FString)
+---@field GetBombing fun(ReturnValue:FString)
+---@field GetTeammate fun(ReturnValue:FString)
+---@field GetEnemy fun(ReturnValue:FString)

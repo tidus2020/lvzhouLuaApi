@@ -1,0 +1,1 @@
+---@class UEnvironmentQueryGraphNode_Option:UEnvironmentQueryGraphNode

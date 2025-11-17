@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDecelerateMoveUpdate
+---@field Add:fun(Callback:fun(Speed:FVector,Deceleration:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Speed:FVector,Deceleration:FVector),DelegateWrapper:UObject)

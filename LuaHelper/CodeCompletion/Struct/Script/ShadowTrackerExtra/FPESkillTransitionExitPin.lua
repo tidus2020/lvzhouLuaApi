@@ -1,0 +1,3 @@
+---@class FPESkillTransitionExitPin
+---@field PinStateName FName
+---@field bSkillExit bool

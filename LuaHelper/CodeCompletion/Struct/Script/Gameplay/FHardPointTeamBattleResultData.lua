@@ -1,0 +1,3 @@
+---@class FHardPointTeamBattleResultData
+---@field TeamID int32
+---@field TeamPlayerResultDatas ULuaArrayHelper

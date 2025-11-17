@@ -1,0 +1,1 @@
+---@class FSTExtraAnimFM_WeaponPeek_FlareGun

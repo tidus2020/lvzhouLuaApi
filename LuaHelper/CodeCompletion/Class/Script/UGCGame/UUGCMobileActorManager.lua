@@ -1,0 +1,16 @@
+---@class UUGCMobileActorManager:UObject
+---@field SuggestEditableName:fun(Category:EUGCMobileActorCategory,DefaultName:FString):FString
+---@field RemoveMergeCombinationActors:fun(InCombinationActor:AActor,OutBackActors:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field AddMergeCombinationActors:fun(InCombinationActor:AActor,InMergedChildActors:ULuaArrayHelper)
+---@field RemoveActor:fun(Category:EUGCMobileActorCategory,InActor:AActor):bool
+---@field AddActor:fun(Category:EUGCMobileActorCategory,InActor:AActor):bool
+---@field GetActorWithUUID:fun(Category:EUGCMobileActorCategory,UUID:int32):AActor
+---@field GetEnableBatchActors:fun(Category:EUGCMobileActorCategory,OutActors:ULuaArrayHelper,bApplyTypeFilter:bool):bool,ULuaArrayHelper
+---@field GetActors:fun(Category:EUGCMobileActorCategory,OutActors:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RTEActorAddedDelegate ULuaMulticastDelegateRTEActorAddedDelegate
+---@field RTEActorRemovedDelegate ULuaMulticastDelegateRTEActorRemovedDelegate
+---@field ActorRemovedDelegate ULuaMulticastDelegateActorRemovedDelegate
+---@field RTEActorRefreshEvtAndActionsDelegate ULuaMulticastDelegateRTEActorRefreshEvtAndActionsDelegate
+---@field ActorContainerMap ULuaMapHelper
+---@field RTEMergedActors ULuaMapHelper
+---@field UUIDCounter int32

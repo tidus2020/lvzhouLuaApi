@@ -1,0 +1,5 @@
+---@class USTDumpTruckVehicleAnimInstance:USTVehicleAnimInstance
+---@field CurrentRaiseAngle float
+---@field LeftDoorAnimating bool
+---@field RightDoorAnimating bool
+---@field DumpTruckVehicle ASTExtraDumpTruckVehicle

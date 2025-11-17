@@ -1,0 +1,2 @@
+---@class UK2Node_StructOperation:UK2Node_Variable
+---@field StructType UScriptStruct

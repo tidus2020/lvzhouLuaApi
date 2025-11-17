@@ -1,0 +1,3 @@
+---@class UBTService_DebugInfo:UBTService
+---@field Info FString
+---@field bShowControllerName bool

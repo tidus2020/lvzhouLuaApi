@@ -1,0 +1,4 @@
+---@class EConsumeItemCategory
+---@field EConsumeItemCategory_None int32
+---@field EConsumeItemCategory_RecoverHealth int32
+---@field EConsumeItemCategory_RecoverEnegy int32

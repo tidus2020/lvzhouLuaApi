@@ -1,0 +1,5 @@
+---@class FLaunchCharacterSyncData
+---@field CurrVel FVector
+---@field bIsLaunchging bool
+---@field NewMovementMode EMovementMode
+---@field Duration float

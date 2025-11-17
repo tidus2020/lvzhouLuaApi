@@ -1,0 +1,3 @@
+---@class UUAESkillAction_JumpPhase:UUAESkillAction
+---@field NewPhaseID int32
+---@field JumpCondtion UUAESkillCondition

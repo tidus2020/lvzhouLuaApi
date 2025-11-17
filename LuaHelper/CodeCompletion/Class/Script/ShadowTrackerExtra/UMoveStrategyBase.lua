@@ -1,0 +1,2 @@
+---@class UMoveStrategyBase:UObject
+---@field MoveGoalActor AMoveTarget

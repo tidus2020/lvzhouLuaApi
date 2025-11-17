@@ -1,0 +1,7 @@
+---@class FMontageSocketAnimCurveProxy_PESkillMeleeAttack
+---@field RefMontage UAnimMontage
+---@field SocketList ULuaArrayHelper
+---@field DebugSocketAnimCurveState FSocketAnimCurveState
+---@field RefSocketCurve UMontageSocketAnimCurveDataAsset
+---@field StartTime float
+---@field EndTime float

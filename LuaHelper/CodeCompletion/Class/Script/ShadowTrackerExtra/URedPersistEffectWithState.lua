@@ -1,0 +1,3 @@
+---@class URedPersistEffectWithState:UPersistEffectWithState
+---@field GetAnimMontage:fun():UAnimationAsset
+---@field MontageLength float

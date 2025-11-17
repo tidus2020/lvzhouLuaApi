@@ -1,0 +1,13 @@
+---@class FExcavatorBone
+---@field ParentBoneIndex int32
+---@field ChildBoneIndices ULuaArrayHelper
+---@field BoneName FName
+---@field OriginRelativeTransformToParent FTransform
+---@field CurRelativeTransformToRoot FTransform
+---@field InputRotConfig ULuaArrayHelper
+---@field InputLocConfig ULuaArrayHelper
+---@field ShapesAttachToThisBone ULuaArrayHelper
+---@field CurRelativeTransformToParent FTransform
+---@field LastInputTransform FTransform
+---@field LastParentBoneTransformToRoot FTransform
+---@field BoneTransformDirty bool

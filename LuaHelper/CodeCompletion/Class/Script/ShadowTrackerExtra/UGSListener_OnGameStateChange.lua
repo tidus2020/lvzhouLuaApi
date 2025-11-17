@@ -1,0 +1,3 @@
+---@class UGSListener_OnGameStateChange:USTNewbieGuideSuccessListenerBase
+---@field OnGameStateChange:fun(CurrentGameState:FName)
+---@field TargetGameState FName

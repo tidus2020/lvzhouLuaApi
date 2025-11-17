@@ -1,0 +1,7 @@
+---@class AMuseumGridFactory:AActivityBaseActor
+---@field SpawnAllGrid:fun()
+---@field SpawnMuseumGrid:fun(pos:FVector,index:int32,bSolid:bool)
+---@field SpawnNextRowGrid:fun(index:int32)
+---@field TriggerSpawn:fun()
+---@field BornPosArr ULuaArrayHelper
+---@field bBornStep bool

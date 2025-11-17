@@ -1,0 +1,6 @@
+---@class FHealthPredictShowData
+---@field ShowDataKey FString
+---@field ShowType EHealthPredictShowType
+---@field Value float
+---@field LimitValue float
+---@field bPercent bool

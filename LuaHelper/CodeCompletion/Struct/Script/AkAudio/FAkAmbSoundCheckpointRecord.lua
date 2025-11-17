@@ -1,0 +1,2 @@
+---@class FAkAmbSoundCheckpointRecord
+---@field bCurrentlyPlaying bool

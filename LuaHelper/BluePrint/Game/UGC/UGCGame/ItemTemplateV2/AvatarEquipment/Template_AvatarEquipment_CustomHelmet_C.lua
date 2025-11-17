@@ -1,0 +1,1 @@
+---@class Template_AvatarEquipment_CustomHelmet_C:UGCBackpackAvatarHandle_BP_C

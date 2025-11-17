@@ -1,0 +1,23 @@
+---@class UHitEffectComponent:UActorComponent
+---@field SetRTPCValue:fun(RTPC:FString,Value:float,InterpolationTimeMs:int32)
+---@field SetOutputBusVolume:fun(Volume:float)
+---@field UpdateSpecialHitEffectDataAssetSetting:fun()
+---@field RegisterSpecialHitEffectDataAssetSetting:fun(TargetEffectDataAsset:UHitEffectDataAsset)
+---@field HitEffectShouldHideCheckInterval float
+---@field RTPCParamInfo FRTPCParamData
+---@field AutonomousHitEffectCacheLimit int32
+---@field SimulatedHitEffectCacheLimit int32
+---@field DefaultHitEffect UHitEffectDataAsset
+---@field DefaultHitEffect_PC UHitEffectDataAsset
+---@field ExtraHitEffects ULuaMapHelper
+---@field AutonomousHitEffectList ULuaArrayHelper
+---@field SimulatedHitEffectList ULuaArrayHelper
+---@field CachedImpactFXMap ULuaMapHelper
+---@field RegisteredSpecialHitEffectDataAssetList ULuaArrayHelper
+---@field SoundVolume float
+---@field bIsAsyncLoadingAsset bool
+---@field HitEffectCachedList ULuaArrayHelper
+---@field HitEffectDataAsset UHitEffectDataAsset
+---@field HitEffectDataAsset_PC UHitEffectDataAsset
+---@field UserSetting_Type int32
+---@field UserSetting_Color int32

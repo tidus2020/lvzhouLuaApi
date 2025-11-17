@@ -1,0 +1,1 @@
+---@class BP_MZJ_SideRMR_YSZJ_C:BattleItemHandle_WeapAttachment_C

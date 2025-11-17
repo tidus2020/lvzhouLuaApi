@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(DeltaTime:float,Duration:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeltaTime:float,Duration:float),DelegateWrapper:UObject)

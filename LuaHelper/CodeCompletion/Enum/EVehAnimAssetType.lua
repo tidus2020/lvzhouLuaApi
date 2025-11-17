@@ -1,0 +1,4 @@
+---@class EVehAnimAssetType
+---@field EVehAssetType_Sequence int32
+---@field EVehAssetType_BlendSpace int32
+---@field EVehAssetType_Max int32

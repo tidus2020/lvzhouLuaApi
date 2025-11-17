@@ -1,0 +1,4 @@
+---@class EWeaponSingleHandHoldType
+---@field EWSHHT_Right int32
+---@field EWSHHT_Left int32
+---@field EWSHHT_Each int32

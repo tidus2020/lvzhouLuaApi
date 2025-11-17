@@ -1,0 +1,5 @@
+---@class UDisplayerWidget:UUserWidget
+---@field OnCheckBoxOpenDisplayerChanged:fun(bIsChecked:bool)
+---@field WBP_DisplayerGraph UBlockyBlockDisplayWidget_Config
+---@field CheckBox_OpenDisplayer UCheckBox
+---@field Main UMainWidget

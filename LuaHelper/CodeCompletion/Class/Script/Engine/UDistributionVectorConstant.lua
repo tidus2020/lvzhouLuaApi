@@ -1,0 +1,4 @@
+---@class UDistributionVectorConstant:UDistributionVector
+---@field Constant FVector
+---@field bLockAxes uint8
+---@field LockedAxes EDistributionVectorLockFlags

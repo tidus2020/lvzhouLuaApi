@@ -1,0 +1,8 @@
+---@class EAvatarModule
+---@field BatchModule int32
+---@field SkeletalStaticModule int32
+---@field AsyncLoadModule int32
+---@field DualWeapon int32
+---@field NetModule int32
+---@field PostProcessModule int32
+---@field Max int32

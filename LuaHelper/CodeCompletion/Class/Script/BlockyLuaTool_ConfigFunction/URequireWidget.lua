@@ -1,0 +1,6 @@
+---@class URequireWidget:UUserWidget
+---@field TextBlock_Index UTextBlock
+---@field Button_Del UButton
+---@field EditableTextBox_VariableName UEditableTextBox
+---@field EditableTextBox_ModuleName UEditableTextBox
+---@field Main UMainWidget

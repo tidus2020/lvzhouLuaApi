@@ -1,0 +1,3 @@
+---@class FNotifyBoundedAICStat
+---@field AIC AFakePlayerAIController
+---@field AIType uint8

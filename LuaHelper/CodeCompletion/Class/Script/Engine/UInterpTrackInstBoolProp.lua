@@ -1,0 +1,3 @@
+---@class UInterpTrackInstBoolProp:UInterpTrackInstProperty
+---@field BoolProperty UBoolProperty
+---@field ResetBool bool

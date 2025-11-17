@@ -1,0 +1,4 @@
+---@class ETrackSideType
+---@field ETrackSide_Invalid int32
+---@field ETrackSide_Left int32
+---@field ETrackSide_Right int32

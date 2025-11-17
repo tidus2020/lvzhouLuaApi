@@ -1,0 +1,4 @@
+---@class EWeaponFireMode
+---@field WeaponFireMode_Single int32
+---@field WeaponFireMode_Burst int32
+---@field WeaponFireMode_Auto int32

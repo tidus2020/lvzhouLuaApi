@@ -1,0 +1,11 @@
+---@class USpiralStairBuilder:UEditorBrushBuilder
+---@field InnerRadius int32
+---@field StepWidth int32
+---@field StepHeight int32
+---@field StepThickness int32
+---@field NumStepsPer360 int32
+---@field NumSteps int32
+---@field GroupName FName
+---@field SlopedCeiling uint8
+---@field SlopedFloor uint8
+---@field CounterClockwise uint8

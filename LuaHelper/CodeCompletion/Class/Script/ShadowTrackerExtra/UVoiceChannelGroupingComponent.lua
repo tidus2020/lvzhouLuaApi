@@ -1,0 +1,7 @@
+---@class UVoiceChannelGroupingComponent:UActorComponent
+---@field GetChannelID:fun():int32
+---@field GetChannelManager:fun():UVoiceChannelManager
+---@field RemovePlayerFromGroup:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field AddPlayerToGroup:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field Manager UVoiceChannelManager
+---@field ID int32

@@ -1,0 +1,3 @@
+---@class FBattleWeaponItemDisplayData
+---@field ItemName FString
+---@field WhiteIconPath FString

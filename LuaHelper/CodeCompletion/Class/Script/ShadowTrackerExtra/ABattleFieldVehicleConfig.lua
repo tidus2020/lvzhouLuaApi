@@ -1,0 +1,1 @@
+---@class ABattleFieldVehicleConfig:AActor

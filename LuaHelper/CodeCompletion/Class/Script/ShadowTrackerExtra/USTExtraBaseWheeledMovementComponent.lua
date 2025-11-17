@@ -1,0 +1,44 @@
+---@class USTExtraBaseWheeledMovementComponent:UWheeledVehicleMovementComponent4W
+---@field SetSteeringCurve:fun(InSteeringCurve:FRuntimeFloatCurve):FRuntimeFloatCurve
+---@field GetSteeringCurve:fun(OutSteeringCurve:FRuntimeFloatCurve):FRuntimeFloatCurve
+---@field TickCheckSlipTime:fun(DeltaTime:float)
+---@field GetSlipOutOfControlAngularImpulse:fun(AngularImpulseInDegreesMin:float,AngularImpulseInDegreesMax:float,OutOfControlOriginAngularZSpeedInDegreeThreshold:float,OutOfControlSpeedThreshold:float):FVector
+---@field SetSlipWithAllParams:fun(InSlipState:bool,InSlipAngularImpulse:FVector,InWheelsSlipConfig:ULuaArrayHelper,Time:float)
+---@field SetSlip:fun(InVehicleSlipConfigWrapper:FVehicleSlipConfigWrapper,Time:float)
+---@field GetSlipState:fun():bool
+---@field OnRep_VehicleSlipConfigWrapper:fun()
+---@field BPModifySpecialShapePhysMaterial:fun()
+---@field DisableWheelSimulation:fun()
+---@field BPFixShapeFilterAndFlag:fun()
+---@field EnableWheelStateOuter:fun(WheelIndex:int32,bEnable:bool)
+---@field ClearOverrideCOM:fun()
+---@field SetOverrideCOM:fun(NewCOM:FVector)
+---@field SetWheelRadius:fun(WheelIndex:int32,Radius:float)
+---@field SetWheelToeAngle:fun(WheelIndex:int32,Angle:float)
+---@field SetWheelCentreOffset:fun(WheelIndex:int32,Offset:FVector)
+---@field CheckWheelInAir:fun(index:int32):bool
+---@field SetSteeringInputRate:fun(InSteeringInputRate:FVehicleInputRate)
+---@field GetSteeringInputRate:fun(OutSteeringInputRate:FVehicleInputRate):FVehicleInputRate
+---@field SetHandbrakeInputRate:fun(InHandbrakeInputRate:FVehicleInputRate)
+---@field GetHandbrakeInputRate:fun(OutHandbrakeInputRate:FVehicleInputRate):FVehicleInputRate
+---@field SetBrakeInputRate:fun(InBrakeInputRate:FVehicleInputRate)
+---@field GetBrakeInputRate:fun(OutBrakeInputRate:FVehicleInputRate):FVehicleInputRate
+---@field SetThrottleInputRate:fun(InThrottleInputRate:FVehicleInputRate)
+---@field GetThrottleInputRate:fun(OutThrottleInputRate:FVehicleInputRate):FVehicleInputRate
+---@field GetHandBrakeInput:fun():float
+---@field GetBrakeInput:fun():float
+---@field GetFinalThrottleInput:fun():float
+---@field GetRawThrottleInput:fun():float
+---@field GetRawSteeringInput:fun():float
+---@field GetFinalSteeringInput:fun():float
+---@field WheeledMovementType ESTExtraWheeledMovementType
+---@field BaseWheeledVehicleOwner ASTExtraBaseWheeledVehicle
+---@field bAllowCollisionWeld bool
+---@field bFixShapeOnUpdatePhysicsFilterData bool
+---@field SpecialModifyCollisionList ULuaArrayHelper
+---@field SpecialModifyShapeIndexList ULuaArrayHelper
+---@field RootBodyName FName
+---@field ExtraSpecialCollisionDataList ULuaArrayHelper
+---@field CanInSlipState bool
+---@field VehicleSlipConfigWrapper FVehicleSlipConfigWrapper
+---@field SlipTimer float

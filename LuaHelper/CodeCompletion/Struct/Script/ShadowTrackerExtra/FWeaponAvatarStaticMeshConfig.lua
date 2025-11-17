@@ -1,0 +1,2 @@
+---@class FWeaponAvatarStaticMeshConfig
+---@field StaticMeshRef UStaticMesh

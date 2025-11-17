@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_CircleChange:UEventDataCollectionKeys
+---@field GetNewCircleRadius fun(ReturnValue:FString)
+---@field GetNewCircleCenter fun(ReturnValue:FString)
+---@field GetOldCircleRadius fun(ReturnValue:FString)
+---@field GetOldCircleCenter fun(ReturnValue:FString)
+---@field GetIndex fun(ReturnValue:FString)

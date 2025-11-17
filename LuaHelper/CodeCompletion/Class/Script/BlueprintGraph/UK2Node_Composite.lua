@@ -1,0 +1,2 @@
+---@class UK2Node_Composite:UK2Node_Tunnel
+---@field BoundGraph UEdGraph

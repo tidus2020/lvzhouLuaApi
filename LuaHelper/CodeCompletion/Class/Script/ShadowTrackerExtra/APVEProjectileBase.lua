@@ -1,0 +1,72 @@
+---@class APVEProjectileBase:AActor
+---@field CleanMoveComponentFlags:fun()
+---@field UGC_ImpactEvent:fun(ImpactResult:FHitResult)
+---@field GetLastUpdateCompBeforeStop:fun():USceneComponent
+---@field GetPMComp:fun():UPVEProjectileMovementComponent
+---@field GetDestroyAfterHit:fun():bool
+---@field SetDestroyAfterHit:fun(bNewDestroyAfterHit:bool)
+---@field GetInterpolatedComponent:fun():USceneComponent
+---@field UpdateTargetLocation:fun()
+---@field DelayUpdateTargetLocation:fun()
+---@field OnRep_AttachSocketName:fun()
+---@field AttachToSocketLoc:fun()
+---@field StopFly:fun(StopLoc:FVector,ImpactResult:FHitResult)
+---@field SyncStartFlyPos:fun(StartLoc:FVector)
+---@field StartFlyBP:fun(Velocity:FVector,GravityScale:float,StartLoc:FVector)
+---@field StartFly:fun(Velocity:FVector,GravityScale:float,StartLoc:FVector)
+---@field CauseDamageToActor:fun(ImpactActor:AActor)
+---@field OnStartFlyClient:fun()
+---@field OnStartFly:fun()
+---@field OnImpactBP:fun(ImpactResult:FHitResult)
+---@field OnProjectileDestroy_BP:fun()
+---@field OnProjectileDestroy:fun()
+---@field OnImpact:fun(_ImpactResult:FHitResult)
+---@field RegionSize ERegionSizeIndex
+---@field PMComp UPVEProjectileMovementComponent
+---@field bDestroyAfterHit bool
+---@field bUpdateLaunchLocationWhenStartFly bool
+---@field bUpdateTargetPosWhenStartFly bool
+---@field bIgnoreOwner bool
+---@field bIgnoreCollisionInClient bool
+---@field OwnerSkill AUTSkill
+---@field ActorImpactTimes ULuaMapHelper
+---@field TargetActorLocation FVector
+---@field TargetActorOffset FVector
+---@field InitLocation FVector
+---@field LastLocation FVector
+---@field TraceGroundDepth float
+---@field bUseHighArc bool
+---@field bIsRay bool
+---@field bIsHorizontal bool
+---@field bNeedCheckMaxDistance bool
+---@field DelayFlyTime float
+---@field bDelayTimeHide bool
+---@field DelayUpdateTargetLocationTime float
+---@field bStartFlyByAutonomous bool
+---@field bAttachToTargetActorCenter bool
+---@field AttachSocketName FName
+---@field AttachSocketOffset FVector
+---@field bIsHoming bool
+---@field HomingAccelerationMagnitude float
+---@field AttachSocketRotator FRotator
+---@field Speed float
+---@field MaxDistance float
+---@field ProjectileGravityScale float
+---@field TargetActor AActor
+---@field HitDamage float
+---@field bHasBeenThrowedOut bool
+---@field bUseHitLocation bool
+---@field HighArcGravityScales ULuaArrayHelper
+---@field VerifyStartDistance float
+---@field VerifyStartForwardDot float
+---@field bDebugPoint bool
+---@field DebugPointTime float
+---@field DebugPointTimeCounter float
+---@field bIsOnGround bool
+---@field bNeedHideMeshChild bool
+---@field bNeedAdjustSocketTransform bool
+---@field AdjustSocketTransform FTransform
+---@field EnableClientTranslationSmooth bool
+---@field EnableAutoTranslationSmooth bool
+---@field bUseRelativeSelfOffset bool
+---@field mesh UPrimitiveComponent

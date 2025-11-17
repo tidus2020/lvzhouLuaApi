@@ -1,0 +1,8 @@
+---@class USaveToBlueprintComponent:UActorComponent
+---@field DuplicateToNewBlueprint:fun()
+---@field SaveToBlueprint:fun()
+---@field PostPropertyPathsDelegate__DelegateSignature:fun(Sender:USaveToBlueprintComponent,BlueprintDefaultObject:UObject)
+---@field PrePropertyPathsDelegate__DelegateSignature:fun(Sender:USaveToBlueprintComponent,BlueprintDefaultObject:UObject)
+---@field PropertyPathsToSave ULuaArrayHelper
+---@field PrePropertyPathsDelegate ULuaDelegatePrePropertyPathsDelegate
+---@field PostPropertyPathsDelegate ULuaDelegatePostPropertyPathsDelegate

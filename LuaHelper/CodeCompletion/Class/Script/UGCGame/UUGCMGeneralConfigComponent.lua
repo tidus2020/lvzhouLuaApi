@@ -1,0 +1,3 @@
+---@class UUGCMGeneralConfigComponent:UActorComponent
+---@field PlayerHealthBarConfig FUGCMHealthBarConfig
+---@field GenericCharacterHealthBarConfig FUGCMHealthBarConfig

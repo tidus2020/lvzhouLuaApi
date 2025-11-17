@@ -1,0 +1,5 @@
+---@class EPatrolCarEventState
+---@field FirstStage int32
+---@field SecondStage int32
+---@field ThirdStage int32
+---@field LastStage int32

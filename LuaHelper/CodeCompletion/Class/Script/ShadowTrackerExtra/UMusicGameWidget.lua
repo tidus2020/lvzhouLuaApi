@@ -1,0 +1,15 @@
+---@class UMusicGameWidget:UUAEUserWidget
+---@field Click:fun(track:int32,combo:bool):int32,bool
+---@field AddTrack:fun(Top:UWidget,Down:UWidget,EndBox:UWidget)
+---@field StartMoveNote:fun(index:int32,costedTime:float)
+---@field ItemPool UUIDuplicatedItemPool
+---@field trackNoteList ULuaArrayHelper
+---@field panel UCanvasPanel
+---@field topScale float
+---@field downScale float
+---@field curve UCurveFloat
+---@field LiveTime float
+---@field XTolerent_in float
+---@field YTolerent_in float
+---@field XTolerent_out float
+---@field YTolerent_out float

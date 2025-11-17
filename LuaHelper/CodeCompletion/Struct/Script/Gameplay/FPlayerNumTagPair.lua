@@ -1,0 +1,3 @@
+---@class FPlayerNumTagPair
+---@field Tag FString
+---@field PlayerNum int32

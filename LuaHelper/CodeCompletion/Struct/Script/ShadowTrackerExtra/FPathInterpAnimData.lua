@@ -1,0 +1,3 @@
+---@class FPathInterpAnimData
+---@field PlayerAnimSoftPtr UAnimMontage
+---@field ZombieAnimSoftPtr UAnimMontage

@@ -1,0 +1,8 @@
+---@class FCJFootPlacementTraceSettings
+---@field StartOffset float
+---@field EndOffset float
+---@field SweepRadius float
+---@field bDisableComplexTrace bool
+---@field SimpleTraceChannel ETraceTypeQuery
+---@field ComplexTraceChannel ETraceTypeQuery
+---@field MaxGroundPenetration float

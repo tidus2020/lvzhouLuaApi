@@ -1,0 +1,2 @@
+---@class FSkillSequenceBindingReferences
+---@field BindingIDToReference ULuaMapHelper

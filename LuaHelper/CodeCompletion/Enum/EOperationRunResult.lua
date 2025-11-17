@@ -1,0 +1,6 @@
+---@class EOperationRunResult
+---@field OpRunning int32
+---@field OpSuccess int32
+---@field OpAutoFinish int32
+---@field OpFail int32
+---@field OpNotStarted int32

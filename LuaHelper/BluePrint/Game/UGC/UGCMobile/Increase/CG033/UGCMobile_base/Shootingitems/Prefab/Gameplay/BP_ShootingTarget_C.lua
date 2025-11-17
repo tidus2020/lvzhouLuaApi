@@ -1,0 +1,21 @@
+---@class BP_ShootingTarget_C:BP_UGCMobileBaseActor_C
+---@field GetActorBox:fun():FBox
+---@field GetLuaModule:fun():FString
+---@field InitShootingTargetByType:fun()
+---@field InitShootingTarget:fun(ShootingTargetClass:UClass)
+---@field ReceiveDisable:fun()
+---@field ReceiveEnable:fun()
+---@field UserConstructionScript:fun()
+---@field ReceivePreDestroy:fun()
+---@field EditorCollision UBoxComponent
+---@field Action_Enable FUGCMobileObjectAction
+---@field Action_Disable FUGCMobileObjectAction
+---@field Event_HPZero FUGCMobileObjectEvent
+---@field Event_Destroyed FUGCMobileObjectEvent
+---@field HP int32
+---@field ShowShootingUI bool
+---@field ShowDamageNumber bool
+---@field bDestroyOnHPZero bool
+---@field SpawnOnRoundFight bool
+---@field ShootingTarget BP_ShootingTargetActorBase_C
+---@field ShootingTargetType EUGCShootingTargetType

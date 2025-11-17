@@ -1,0 +1,7 @@
+---@class USTExtreGISActionBase:UGISObjectBaseAction
+---@field GetGISPlayerComponent:fun():UGISPlayerComponentBase
+---@field GetGISComponent:fun():UGISActorComponentBase
+---@field GetOwnerGISTypeID:fun():int32
+---@field GetOwnerGISActorInstanceID:fun():int32
+---@field InstanceIDParameterName FUAEBlackboardKeySelector
+---@field TypeIDParameterName FUAEBlackboardKeySelector

@@ -1,0 +1,2 @@
+---@class UParticleModuleEventGenerator:UParticleModuleEventBase
+---@field Events ULuaArrayHelper

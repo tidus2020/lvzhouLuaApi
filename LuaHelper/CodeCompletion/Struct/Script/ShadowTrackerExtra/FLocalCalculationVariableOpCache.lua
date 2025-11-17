@@ -1,0 +1,2 @@
+---@class FLocalCalculationVariableOpCache
+---@field CacheAttrComp UAttrModifyComponent

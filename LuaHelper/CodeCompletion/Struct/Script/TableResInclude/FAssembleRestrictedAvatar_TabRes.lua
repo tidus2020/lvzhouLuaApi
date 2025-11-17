@@ -1,0 +1,3 @@
+---@class FAssembleRestrictedAvatar_TabRes
+---@field AvatarId int32
+---@field MasterAvatarID int32

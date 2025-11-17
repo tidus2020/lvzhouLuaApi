@@ -1,0 +1,4 @@
+---@class FSystemDeferredCompoent
+---@field ActorClass UClass
+---@field DeferredComponent UClass
+---@field DeferredFlag uint8

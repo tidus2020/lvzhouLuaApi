@@ -1,0 +1,4 @@
+---@class ESpawnSpotType
+---@field Ground int32
+---@field Wall int32
+---@field Air int32

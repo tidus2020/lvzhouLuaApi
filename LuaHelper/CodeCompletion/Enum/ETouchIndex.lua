@@ -1,0 +1,14 @@
+---@class ETouchIndex
+---@field Touch1 int32
+---@field Touch2 int32
+---@field Touch3 int32
+---@field Touch4 int32
+---@field Touch5 int32
+---@field Touch6 int32
+---@field Touch7 int32
+---@field Touch8 int32
+---@field Touch9 int32
+---@field Touch10 int32
+---@field TouchNONE int32
+---@field CursorPointerIndex int32
+---@field MAX_TOUCHES int32

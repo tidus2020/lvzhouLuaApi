@@ -1,0 +1,5 @@
+---@class UEditorTutorialSettings:UObject
+---@field bDisableAllTutorialAlerts bool
+---@field Categories ULuaArrayHelper
+---@field StartupTutorial FSoftClassPath
+---@field TutorialContexts ULuaArrayHelper

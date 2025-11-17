@@ -1,0 +1,14 @@
+---@class FBuffInstancedItem
+---@field BuffName FName
+---@field BuffID int32
+---@field Buff USTBaseBuff
+---@field LayerCount int32
+---@field CauserPawnController AController
+---@field CauserActor AActor
+---@field PendingRemove bool
+---@field Expiry float
+---@field Target AActor
+---@field BuffApplier AActor
+---@field BuffInstanceID int32
+---@field AttachCounter uint8
+---@field UAEBlackboard UUAEBlackboard

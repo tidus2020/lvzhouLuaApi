@@ -1,0 +1,3 @@
+---@class ESTExtraTankControlMode
+---@field TCM_JOYSTICK int32
+---@field TCM_LOCK_BOOST int32

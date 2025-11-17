@@ -1,0 +1,7 @@
+---@class Lobby_Common_Sub_GXTQ_UIBP_C:UUAEUserWidget
+---@field GXTQ_HoverBtn_State UCanvasPanel
+---@field Image_GXTQ UCanvasPanel
+---@field Image_Icon UImage
+---@field NewButton_GXTQ UNewButton
+---@field ReuseList2 ReuseList2_C
+---@field TextBlock_Name UTextBlock

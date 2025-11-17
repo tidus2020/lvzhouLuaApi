@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueprintCreationSuccess
+---@field Add:fun(Callback:fun(Code:FString,Result:FString,BlueprintType:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Code:FString,Result:FString,BlueprintType:uint8),DelegateWrapper:UObject)

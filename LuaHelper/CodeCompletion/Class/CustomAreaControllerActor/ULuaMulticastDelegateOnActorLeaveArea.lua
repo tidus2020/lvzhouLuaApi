@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorLeaveArea
+---@field Add:fun(Callback:fun(LeavingActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaTags:FGameplayTagContainer),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LeavingActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaTags:FGameplayTagContainer),DelegateWrapper:UObject)

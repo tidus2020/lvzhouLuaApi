@@ -1,0 +1,5 @@
+---@class ECharacterParachuteQuadAnimType
+---@field ECharParachuteQuadAnim_FreeFalling int32
+---@field ECharParachuteQuadAnim_FreeFallingTurn int32
+---@field ECharParachuteQuadAnim_FreeFallingStart int32
+---@field ECharParachuteQuadAnim_Max int32

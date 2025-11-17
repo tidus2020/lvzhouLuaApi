@@ -1,0 +1,4 @@
+---@class UCharacterAvatarActionEffects_ChangeTwins:UCharacterAvatarActionEffects
+---@field PlaySound:fun()
+---@field PlayEffect:fun(InSocket:FName)
+---@field StopEffect:fun()

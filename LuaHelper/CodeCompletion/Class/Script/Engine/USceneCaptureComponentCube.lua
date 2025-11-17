@@ -1,0 +1,3 @@
+---@class USceneCaptureComponentCube:USceneCaptureComponent
+---@field CaptureScene:fun()
+---@field TextureTarget UTextureRenderTargetCube

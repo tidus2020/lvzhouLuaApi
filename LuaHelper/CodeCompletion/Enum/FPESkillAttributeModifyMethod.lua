@@ -1,0 +1,4 @@
+---@class FPESkillAttributeModifyMethod
+---@field FPESkillAttributeModifyMethod_Temporarily int32
+---@field FPESkillAttributeModifyMethod_Forever int32
+---@field FPESkillAttributeModifyMethod_Continuous int32

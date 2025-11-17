@@ -1,0 +1,5 @@
+---@class FSpineParallax
+---@field OffsetTranslation FVector2D
+---@field OffsetAngle float
+---@field OffsetAngleXorY bool
+---@field OffsetShear FVector2D

@@ -1,0 +1,15 @@
+---@class FUGCMobileMotionStartStopFixedData
+---@field StartEventID uint32
+---@field PauseEventID uint32
+---@field ResetEventID uint32
+---@field Delay float
+---@field bAutoStart bool
+---@field bCycling bool
+---@field bCyclingBack bool
+---@field CyclingPeriod float
+---@field CyclingPause float
+---@field CyclingBackPause float
+---@field bBackWhenPause bool
+---@field Duration float
+---@field SplineReposEventAction FUGCMobileMotionAction
+---@field SplinePointData ULuaArrayHelper

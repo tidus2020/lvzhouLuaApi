@@ -1,0 +1,31 @@
+---@class UMapUIMarkBaseWidget:UUAEUserWidget
+---@field GetOutScreen:fun():bool
+---@field SetCurUIPos:fun(InPos0:FVector2D,InPos1:FVector2D)
+---@field GetWidgetCurWorldRot:fun():FRotator
+---@field GetWidgetCurWorldPosEx:fun():FVector
+---@field GetWidgetCurWorldPos:fun():FVector
+---@field SetWidgetCurRotation:fun(WorldRot3D:FRotator)
+---@field SetWidgetCurPostion:fun(WorldPos3D:FVector)
+---@field SetUIBPVisibility:fun(pMarkManager:UMapUIMarkManager)
+---@field UpdateMarkRotation:fun(Angle:float)
+---@field OnUpdateOutScreenDistance:fun(InOutScreen:bool,Dist:FVector2D)
+---@field OnUpdateOutScreen:fun(InOutScreen:bool)
+---@field OnEnterEntireMap:fun()
+---@field UpdateMarkSize:fun(inScale:float,inMapScale:float,MapScaleInUI:float)
+---@field UpdateMarkPosition:fun(NewMapPos:FVector2D,MapAdjustOffset:FVector2D,Angle:float,MapWindowHalfExtent:float)
+---@field OnUIBPDestroy:fun()
+---@field OnUIBPShow:fun(InState:FCustomMarkEventData)
+---@field OnUIBPCreate:fun(InState:FCustomMarkEventData,ParentState:EMarkParentWidget,inRealLevelToMapScale:float,inMapScale:float)
+---@field UpdateUIBPState:fun(InState:FCustomMarkEventData)
+---@field MapScaleCreated float
+---@field bIsConsiderMapMarkSwitch bool
+---@field MapMarkSwitchConfig FMapMarkSwitchConfig
+---@field bLimitedInMinimap bool
+---@field bLimitedWithMapCenter bool
+---@field bDynamicPos bool
+---@field isUpdateScale bool
+---@field bDoCallFunctionWhenEnterEntireMap bool
+---@field bDoUsSelfZOrder bool
+---@field LimitedSize FVector2D
+---@field bRotateWidgetToAngle bool
+---@field bNeedCalculateWorldPosEx bool

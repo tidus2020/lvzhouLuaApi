@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUIMarkCompositeItemCreated
+---@field Add:fun(Callback:fun(CategoryID:int32,MarkSwitchConfig:FMapMarkSwitchConfig),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CategoryID:int32,MarkSwitchConfig:FMapMarkSwitchConfig),DelegateWrapper:UObject)

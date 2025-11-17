@@ -1,0 +1,6 @@
+---@class ECollisionTraceFlag
+---@field CTF_UseDefault int32
+---@field CTF_UseSimpleAndComplex int32
+---@field CTF_UseSimpleAsComplex int32
+---@field CTF_UseComplexAsSimple int32
+---@field CTF_MAX int32

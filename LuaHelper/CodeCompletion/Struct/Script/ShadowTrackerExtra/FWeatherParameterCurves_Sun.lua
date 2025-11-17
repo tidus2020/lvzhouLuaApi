@@ -1,0 +1,7 @@
+---@class FWeatherParameterCurves_Sun
+---@field SunColor UCurveLinearColor
+---@field SunHaloColor UCurveLinearColor
+---@field SunHaloSmooth UCurveFloat
+---@field SunRadius_Halo UCurveFloat
+---@field SunRimLightIntensity UCurveFloat
+---@field SunSize UCurveFloat

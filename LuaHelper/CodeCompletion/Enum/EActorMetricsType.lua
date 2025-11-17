@@ -1,0 +1,5 @@
+---@class EActorMetricsType
+---@field METRICS_VERTS int32
+---@field METRICS_TRIS int32
+---@field METRICS_SECTIONS int32
+---@field METRICS_MAX int32

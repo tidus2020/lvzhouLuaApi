@@ -1,0 +1,4 @@
+---@class EReflectionFilterBits
+---@field Wall int32
+---@field Ceiling int32
+---@field Floor int32

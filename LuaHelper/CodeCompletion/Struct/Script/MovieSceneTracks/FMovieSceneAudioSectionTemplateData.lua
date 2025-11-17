@@ -1,0 +1,12 @@
+---@class FMovieSceneAudioSectionTemplateData
+---@field Sound USoundBase
+---@field AudioStartOffset float
+---@field AudioRange FFloatRange
+---@field AudioPitchMultiplierCurve FRichCurve
+---@field AudioVolumeCurve FRichCurve
+---@field RowIndex int32
+---@field bOverrideAttenuation bool
+---@field AttenuationSettings USoundAttenuation
+---@field OnQueueSubtitles ULuaDelegateOnQueueSubtitles
+---@field OnAudioFinished ULuaMulticastDelegateOnAudioFinished
+---@field OnAudioPlaybackPercent ULuaMulticastDelegateOnAudioPlaybackPercent

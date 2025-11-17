@@ -1,0 +1,4 @@
+---@class FAcrobaticsMovementComponentPlusMovementTransform
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale FVector

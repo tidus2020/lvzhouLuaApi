@@ -1,0 +1,2 @@
+---@class UVehicleConfigActorComponent:UActorComponent
+---@field LoadActorClass:fun(path:FString):UClass

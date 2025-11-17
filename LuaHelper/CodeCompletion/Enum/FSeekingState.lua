@@ -1,0 +1,4 @@
+---@class FSeekingState
+---@field None int32
+---@field FreeFall int32
+---@field Seeking int32

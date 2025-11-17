@@ -1,0 +1,14 @@
+---@class UAddonObjectItemHandle:UObject
+---@field ProcessControllerEvent:fun(FunctionName:FName,DelegateName:FName)
+---@field ProcessPawnEvent:fun(FunctionName:FName,DelegateName:FName)
+---@field GetSubObjects:fun():ULuaArrayHelper
+---@field GetOwnerRole:fun():ENetRole
+---@field HasAuthority:fun():bool
+---@field SetAddonTickInterval:fun(NewInterval:float)
+---@field SetAddonTickEnabled:fun(bNewEnabled:bool)
+---@field bReplicates bool
+---@field ReplicatedSubObjectClasses ULuaArrayHelper
+---@field AddonTickFunction FTickFunction
+---@field AddonID int32
+---@field ReplicatedSubObjects ULuaArrayHelper
+---@field DebugSubObjects ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class EClientRequestType
+---@field NonePending int32
+---@field ExistingSessionReservation int32
+---@field ReservationUpdate int32
+---@field EmptyServerReservation int32
+---@field Reconnect int32
+---@field Abandon int32

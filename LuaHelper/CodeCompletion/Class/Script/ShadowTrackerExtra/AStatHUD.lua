@@ -1,0 +1,2 @@
+---@class AStatHUD:AHUD
+---@field ToggleSlateStat:fun()

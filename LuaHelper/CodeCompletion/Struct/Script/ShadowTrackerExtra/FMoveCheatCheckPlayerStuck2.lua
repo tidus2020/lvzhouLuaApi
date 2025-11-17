@@ -1,0 +1,3 @@
+---@class FMoveCheatCheckPlayerStuck2
+---@field MaxServerMoveCount int32
+---@field MaxStuckDistance float

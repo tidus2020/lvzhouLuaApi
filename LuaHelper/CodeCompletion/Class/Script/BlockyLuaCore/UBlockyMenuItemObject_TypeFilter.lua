@@ -1,0 +1,1 @@
+---@class UBlockyMenuItemObject_TypeFilter:UBlockyMenuItemObject

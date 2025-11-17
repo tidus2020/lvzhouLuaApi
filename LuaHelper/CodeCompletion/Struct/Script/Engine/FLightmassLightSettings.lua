@@ -1,0 +1,4 @@
+---@class FLightmassLightSettings
+---@field IndirectLightingSaturation float
+---@field ShadowExponent float
+---@field bUseAreaShadowsForStationaryLight bool

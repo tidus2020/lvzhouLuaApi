@@ -1,0 +1,12 @@
+---@class FUTSkillPickerCreateData
+---@field PickerType UTSkillPickerType
+---@field PickerOriginBlackboardKey FUAEBlackboardKeySelector
+---@field PickerTargetType UTPickerTargetType
+---@field PickerMaxCount int32
+---@field bIncludeOwner bool
+---@field bOnlyHero bool
+---@field bEnableTrace bool
+---@field bIsUsingViewRotation bool
+---@field bUseNewOffset bool
+---@field bIgnoreOwnerVehicleWhenTracePlayer bool
+---@field bIgnoreTargetVehicleWhenTracePlayer bool

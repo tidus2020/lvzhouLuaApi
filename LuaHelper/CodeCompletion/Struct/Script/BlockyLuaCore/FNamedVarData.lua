@@ -1,0 +1,5 @@
+---@class FNamedVarData
+---@field Access EBlockyAccessType
+---@field Definer UVarDefiner
+---@field bIsArray bool
+---@field InitValueString FString

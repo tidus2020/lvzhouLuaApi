@@ -1,0 +1,4 @@
+---@class FGameEngineTickStat
+---@field Duration float
+---@field AvgTickDelta float
+---@field bIsRecordingReplay bool

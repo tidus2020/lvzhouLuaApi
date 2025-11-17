@@ -1,0 +1,1 @@
+---@class USkillBlueprint:UBlueprint

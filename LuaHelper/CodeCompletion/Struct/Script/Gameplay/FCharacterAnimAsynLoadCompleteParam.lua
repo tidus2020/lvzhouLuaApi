@@ -1,0 +1,5 @@
+---@class FCharacterAnimAsynLoadCompleteParam
+---@field AnimTypeAsynLoaded ECharacterAnimTypeAsynLoaded
+---@field AnimsCatorgeryName FString
+---@field CharacterViewType ECharacterViewType
+---@field SoftPtrAnimation UAnimationAsset

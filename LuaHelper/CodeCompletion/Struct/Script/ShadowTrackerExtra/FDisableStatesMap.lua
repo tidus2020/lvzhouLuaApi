@@ -1,0 +1,3 @@
+---@class FDisableStatesMap
+---@field AvatarActionEffectsKey FAvatarActionEffectsKey
+---@field DisableStates ULuaArrayHelper

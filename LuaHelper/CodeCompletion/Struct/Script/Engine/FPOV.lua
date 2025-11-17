@@ -1,0 +1,4 @@
+---@class FPOV
+---@field Location FVector
+---@field Rotation FRotator
+---@field FOV float

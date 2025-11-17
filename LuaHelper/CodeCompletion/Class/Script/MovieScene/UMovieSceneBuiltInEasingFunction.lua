@@ -1,0 +1,2 @@
+---@class UMovieSceneBuiltInEasingFunction:UObject
+---@field Type EMovieSceneBuiltInEasing

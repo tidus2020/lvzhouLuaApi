@@ -1,0 +1,33 @@
+---@class UWidgetInteractionComponent:USceneComponent
+---@field SetCustomHitResult:fun(HitResult:FHitResult)
+---@field Get2DHitLocation:fun():FVector2D
+---@field GetLastHitResult:fun(ReturnValue:FHitResult)
+---@field IsOverHitTestVisibleWidget:fun():bool
+---@field IsOverFocusableWidget:fun():bool
+---@field IsOverInteractableWidget:fun():bool
+---@field GetHoveredWidgetComponent:fun():UWidgetComponent
+---@field ScrollWheel:fun(ScrollDelta:float)
+---@field SendKeyChar:fun(Characters:FString,bRepeat:bool):bool
+---@field PressAndReleaseKey:fun(Key:FKey):bool
+---@field ReleaseKey:fun(Key:FKey):bool
+---@field PressKey:fun(Key:FKey,bRepeat:bool):bool
+---@field ReleasePointerKey:fun(Key:FKey)
+---@field PressPointerKey:fun(Key:FKey)
+---@field OnHoveredWidgetChanged ULuaMulticastDelegateOnHoveredWidgetChanged
+---@field VirtualUserIndex int32
+---@field PointerIndex float
+---@field TraceChannel ECollisionChannel
+---@field InteractionDistance float
+---@field InteractionSource EWidgetInteractionSource
+---@field bEnableHitTesting bool
+---@field bShowDebug bool
+---@field DebugColor FLinearColor
+---@field CustomHitResult FHitResult
+---@field LocalHitLocation FVector2D
+---@field LastLocalHitLocation FVector2D
+---@field HoveredWidgetComponent UWidgetComponent
+---@field LastHitResult FHitResult
+---@field bIsHoveredWidgetInteractable bool
+---@field bIsHoveredWidgetFocusable bool
+---@field bIsHoveredWidgetHitTestVisible bool
+---@field ArrowComponent UArrowComponent

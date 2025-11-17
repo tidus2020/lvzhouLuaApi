@@ -1,0 +1,3 @@
+---@class ESRAudioEngine
+---@field UNREAL int32
+---@field WWISE int32

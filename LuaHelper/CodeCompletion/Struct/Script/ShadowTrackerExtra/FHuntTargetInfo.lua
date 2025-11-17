@@ -1,0 +1,5 @@
+---@class FHuntTargetInfo
+---@field TargetState ASTExtraPlayerState
+---@field MarkCircleCenter FVector
+---@field MarkCircleRadius float
+---@field bValid bool

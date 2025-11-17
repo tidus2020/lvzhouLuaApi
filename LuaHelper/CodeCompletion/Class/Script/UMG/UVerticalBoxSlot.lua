@@ -1,0 +1,9 @@
+---@class UVerticalBoxSlot:UPanelSlot
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetSize:fun(InSize:FSlateChildSize)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field Size FSlateChildSize
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment

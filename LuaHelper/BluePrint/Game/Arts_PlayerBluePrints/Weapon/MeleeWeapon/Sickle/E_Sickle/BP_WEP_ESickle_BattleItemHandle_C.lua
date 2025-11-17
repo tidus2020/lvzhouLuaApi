@@ -1,0 +1,1 @@
+---@class BP_WEP_ESickle_BattleItemHandle_C:BattleItemHandle_MeleeWeapon_C

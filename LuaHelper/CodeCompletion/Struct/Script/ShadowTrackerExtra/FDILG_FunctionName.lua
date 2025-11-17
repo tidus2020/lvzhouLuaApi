@@ -1,0 +1,2 @@
+---@class FDILG_FunctionName
+---@field CustomFunctionName FName

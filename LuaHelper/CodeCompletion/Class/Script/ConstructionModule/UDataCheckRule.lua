@@ -1,0 +1,7 @@
+---@class UDataCheckRule:UConstructionModuleRuleBase
+---@field CheckReport:fun(InOutConstructData:FConstructData,ErrorCode:EHLErrorCode):bool
+---@field ReportAndPrintErrorMsg:fun(ConstructDatas:ULuaArrayHelper,ErrorCode:EHLErrorCode):ULuaArrayHelper
+---@field IsBatchedDecorationParentIllegal:fun(ConstructDatas:ULuaArrayHelper):bool
+---@field CheckStrucAndChilds:fun(ConstructDatas:ULuaArrayHelper):bool
+---@field ApplyBlendedStrucAndDecoRule:fun(ConstructDatas:ULuaArrayHelper):EHLErrorCode,ULuaArrayHelper
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

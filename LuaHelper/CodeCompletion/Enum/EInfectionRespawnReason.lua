@@ -1,0 +1,10 @@
+---@class EInfectionRespawnReason
+---@field InvalidReason int32
+---@field PlayerInit int32
+---@field RoundReset int32
+---@field InfectSelect int32
+---@field Infect int32
+---@field Death int32
+---@field Evolution int32
+---@field AdvancedConflict int32
+---@field Transfiguration int32

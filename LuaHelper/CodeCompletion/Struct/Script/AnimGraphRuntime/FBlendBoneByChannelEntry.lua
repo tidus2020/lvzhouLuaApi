@@ -1,0 +1,6 @@
+---@class FBlendBoneByChannelEntry
+---@field SourceBone FBoneReference
+---@field TargetBone FBoneReference
+---@field bBlendTranslation bool
+---@field bBlendRotation bool
+---@field bBlendScale bool

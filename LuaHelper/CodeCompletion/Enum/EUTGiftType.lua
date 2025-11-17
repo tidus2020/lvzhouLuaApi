@@ -1,0 +1,8 @@
+---@class EUTGiftType
+---@field Type_Flower int32
+---@field Type_Lamb int32
+---@field Type_LoveFruit int32
+---@field Type_BestWish int32
+---@field Type_BestWishSingle int32
+---@field Type_FromBP int32
+---@field Type_Max int32

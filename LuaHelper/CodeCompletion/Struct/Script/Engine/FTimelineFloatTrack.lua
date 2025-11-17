@@ -1,0 +1,6 @@
+---@class FTimelineFloatTrack
+---@field FloatCurve UCurveFloat
+---@field InterpFunc ULuaDelegateInterpFunc
+---@field TrackName FName
+---@field FloatPropertyName FName
+---@field FloatProperty UFloatProperty

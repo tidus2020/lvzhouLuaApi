@@ -1,0 +1,4 @@
+---@class EWindowMode
+---@field Fullscreen int32
+---@field WindowedFullscreen int32
+---@field Windowed int32

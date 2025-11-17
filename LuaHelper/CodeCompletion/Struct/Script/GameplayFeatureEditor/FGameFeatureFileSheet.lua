@@ -1,0 +1,3 @@
+---@class FGameFeatureFileSheet
+---@field SheetName FString
+---@field FeatureFileCells ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class UUTSkillEffect:UUTSkillBaseWidget
+---@field UpdateAction:fun(InstanceNodeContainer:UObject,DeltaSeconds:float)
+---@field UndoAction:fun(InstanceNodeContainer:UObject)
+---@field DoAction:fun(InstanceNodeContainer:UObject):bool
+---@field DoHurtAppearance:fun(SkillManagerComponent:UUTSkillManagerComponent,Victim:AActor)
+---@field PreCloseSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field PostActiveSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field PostInitSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)

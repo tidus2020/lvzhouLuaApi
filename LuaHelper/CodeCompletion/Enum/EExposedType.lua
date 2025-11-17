@@ -1,0 +1,9 @@
+---@class EExposedType
+---@field None int32
+---@field Bool int32
+---@field Float int32
+---@field Byte int32
+---@field Enum int32
+---@field Int int32
+---@field Int64 int32
+---@field Uint64 int32

@@ -1,0 +1,4 @@
+---@class FAnimNotifyTimedActorLodInfo
+---@field LowLevel_ActorTemplate UClass
+---@field MidLevel_ActorTemplate UClass
+---@field HighLevel_ActorTemplate UClass

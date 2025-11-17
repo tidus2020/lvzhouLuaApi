@@ -1,0 +1,6 @@
+---@class EDropItemListGeneratorType
+---@field DropItemListGeneratorType_ItemTable int32
+---@field DropItemListGeneratorType_BluePrint int32
+---@field DropItemListGeneratorType_Escape_ItemTable int32
+---@field DropItemListGeneratorType_CustomFunction int32
+---@field DropItemListGeneratorType_None int32

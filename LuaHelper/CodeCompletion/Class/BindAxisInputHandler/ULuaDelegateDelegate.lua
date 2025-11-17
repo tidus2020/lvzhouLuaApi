@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(AxisValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AxisValue:float),DelegateWrapper:UObject)

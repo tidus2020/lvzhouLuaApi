@@ -1,0 +1,11 @@
+---@class URocketBoyFlyAnimInstance:USubAnimInstance_Event
+---@field OnUpdateAnimTransition:fun(DeltaSeconds:float)
+---@field BPCalcAttenuationData:fun(DeltaSeconds:float,Index:int32,OutVelocityBlend:float,OutAnimAlpha:float):float:float
+---@field C_ParentExtraAnimInstanceBase USTExtraAnimInstanceBase
+---@field bEnableVelocityBlend bool
+---@field BlendSpeedToMax float
+---@field SaveDirFrameCnt int32
+---@field CurrentVelocityBlend ULuaArrayHelper
+---@field AnimMaxVelocityBlend ULuaArrayHelper
+---@field AnimCenterVelocityBlend ULuaArrayHelper
+---@field RecentFlyDirTrend FRecentFlyDirTrend

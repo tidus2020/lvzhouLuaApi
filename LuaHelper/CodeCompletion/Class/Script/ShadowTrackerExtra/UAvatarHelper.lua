@@ -1,0 +1,20 @@
+---@class UAvatarHelper:UObject
+---@field BatchAvatar fun(SkMeshComp:USkeletalMeshComponent,LODIndex:int32,IsBatch:bool)
+---@field SetOutlineOcclusionHighlightByCharacter fun(BaseChar:ASTExtraBaseCharacter,IncludingMaster:bool,bEnable:bool,OutlineColor:FLinearColor)
+---@field IsSuperLowQuality fun():bool
+---@field GetReservedAvatarResIDIfPakNotReady fun(ReservedIDs:FString):int32
+---@field GetAvatarPakSize fun(ResID:int32):int64
+---@field IsAvatarPakExist fun(ResID:int32):bool
+---@field GetAvatarPakName fun(ResID:int32):FString
+---@field IsAvatarSplitIntoPak fun(ResID:int32):bool
+---@field CreateHandleByPathForOBReplay fun(handlePath:FString):UBattleItemHandleBase
+---@field CheckPakValidationForOBReplay fun(ResID:int32):bool
+---@field GetBattlePakDownloadCache fun():ULuaMapHelper
+---@field ClearBattlePakDownloadCache fun()
+---@field UpdateBattlePakDownloadCache fun(ResID:int32,InbDownload:bool)
+---@field IsPakDownloaded fun(ResID:int32):bool
+---@field GetFileMD5Hash fun(InFilePath:FString):FString
+---@field IsFileExists fun(InFilePath:FString):bool
+---@field GetResPakFilePathByName fun(PakName:FString):FString
+---@field GetResPakFilePath fun(ResID:int32):FString
+---@field IsPakFileExists fun(ResID:int32):bool

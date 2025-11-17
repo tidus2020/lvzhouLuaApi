@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMapMarkChangeDelegate
+---@field Add:fun(Callback:fun(TeamMateSerialNumber:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TeamMateSerialNumber:int32),DelegateWrapper:UObject)

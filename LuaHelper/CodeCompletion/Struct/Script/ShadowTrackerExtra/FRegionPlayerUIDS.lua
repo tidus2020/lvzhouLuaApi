@@ -1,0 +1,4 @@
+---@class FRegionPlayerUIDS
+---@field PlayerUIDS ULuaArrayHelper
+---@field MaxNum int32
+---@field ArrSize uint64

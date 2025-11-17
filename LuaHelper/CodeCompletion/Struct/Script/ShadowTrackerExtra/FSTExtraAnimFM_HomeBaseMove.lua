@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_HomeBaseMove
+---@field DisableYawRotateInSprint bool

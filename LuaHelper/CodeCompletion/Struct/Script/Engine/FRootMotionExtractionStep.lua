@@ -1,0 +1,4 @@
+---@class FRootMotionExtractionStep
+---@field AnimSequence UAnimSequence
+---@field StartPosition float
+---@field EndPosition float

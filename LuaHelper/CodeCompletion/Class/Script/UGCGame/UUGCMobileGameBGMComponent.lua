@@ -1,0 +1,3 @@
+---@class UUGCMobileGameBGMComponent:UActorComponent
+---@field GetReplaySeconds:fun():int64
+---@field OnReplayEndPlayDelegate ULuaMulticastDelegateOnReplayEndPlayDelegate

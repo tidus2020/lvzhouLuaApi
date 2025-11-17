@@ -1,0 +1,3 @@
+---@class FRegionModePair
+---@field RegionID FString
+---@field ModeIDList ULuaArrayHelper

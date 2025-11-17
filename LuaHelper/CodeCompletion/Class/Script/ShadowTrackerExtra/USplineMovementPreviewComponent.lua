@@ -1,0 +1,11 @@
+---@class USplineMovementPreviewComponent:UActorComponent
+---@field TargetSplineSelector FPrimitiveComponentSelector
+---@field PreviewMovementActorClass UClass
+---@field IgnoreActorClass ULuaArrayHelper
+---@field SpawnLocationOffset FVector
+---@field CheckDistance float
+---@field CheckOffset FVector
+---@field CheckHalfSize FVector
+---@field MoveSpeed float
+---@field MoveStartIndex int32
+---@field MoveEndIndex int32

@@ -1,0 +1,4 @@
+---@class UBTTaskNode_FindPosByTarget:UBTTask_BlackboardBase
+---@field SearchRadius float
+---@field LineTraceOffsetZ float
+---@field bUseNav bool

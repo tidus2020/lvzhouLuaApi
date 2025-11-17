@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemTakenDelegate
+---@field Add:fun(Callback:fun(BackpackComponent:UBackpackComponent,ItemHandle:UBattleItemHandleBase,DefineID:FItemDefineID,TakenCount:int32,bCallHandleDrop:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BackpackComponent:UBackpackComponent,ItemHandle:UBattleItemHandleBase,DefineID:FItemDefineID,TakenCount:int32,bCallHandleDrop:bool),DelegateWrapper:UObject)

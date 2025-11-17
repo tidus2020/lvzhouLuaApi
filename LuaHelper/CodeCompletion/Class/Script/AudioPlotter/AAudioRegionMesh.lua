@@ -1,0 +1,3 @@
+---@class AAudioRegionMesh:AStaticMeshActor
+---@field MeshAsset UStaticMesh
+---@field MeshMaterial UMaterialInterface

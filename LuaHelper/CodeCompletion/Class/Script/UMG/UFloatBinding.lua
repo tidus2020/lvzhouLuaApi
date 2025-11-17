@@ -1,0 +1,2 @@
+---@class UFloatBinding:UPropertyBinding
+---@field GetValue:fun():float

@@ -1,0 +1,5 @@
+---@class UGameplayTask_ReportActivityEvent:UUAEGameplayTask
+---@field RegistReportActivityEvent fun(TaskOwner:UObject,Events:ULuaArrayHelper):UGameplayTask_ReportActivityEvent
+---@field RegistReportActivityDelegate__DelegateSignature:fun(PC:ASTExtraPlayerController,ErrorId:int32)
+---@field OnResponse ULuaMulticastDelegateOnResponse
+---@field Events ULuaArrayHelper

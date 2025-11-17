@@ -1,0 +1,23 @@
+---@class UPointLightComponent:ULightComponent
+---@field SetRectLightSourceHeight:fun(NewValue:float)
+---@field SetRectLightSourceWidth:fun(NewValue:float)
+---@field SetSimulatePortalLight:fun(newValue:bool)
+---@field SetSimulateRectLight:fun(newValue:bool)
+---@field SetSourceLength:fun(NewValue:float)
+---@field SetSoftSourceRadius:fun(bNewValue:float)
+---@field SetSourceRadius:fun(bNewValue:float)
+---@field SetLightFalloffExponent:fun(NewLightFalloffExponent:float)
+---@field SetAttenuationRadius:fun(NewRadius:float)
+---@field Radius_DEPRECATED float
+---@field AttenuationRadius float
+---@field bUseInverseSquaredFalloff uint8
+---@field LightFalloffExponent float
+---@field SourceRadius float
+---@field SoftSourceRadius float
+---@field SourceLength float
+---@field bSimulateRectLight uint8
+---@field bSimulatePortalLight uint8
+---@field RectLightSourceWidth float
+---@field RectLightSourceHeight float
+---@field bEnableForVertexPointLight uint8
+---@field LightmassSettings FLightmassPointLightSettings

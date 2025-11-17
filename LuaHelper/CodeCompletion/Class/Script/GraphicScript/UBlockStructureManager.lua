@@ -1,0 +1,19 @@
+---@class UBlockStructureManager:UObject
+---@field GetLuaModule:fun():FString
+---@field BPInitBlockStructure:fun()
+---@field InitAllBlockStructure:fun()
+---@field GetBlankBlockByPrototypeName:fun(PrototypeName:FString):UBlock
+---@field GetBlankBlock:fun():UBlock
+---@field RegisterBlock:fun(InBlock:UBlock)
+---@field RegisterBlockClass:fun(BlockClass:UClass)
+---@field RegisterTypeClass:fun(ObjType:EBlockObjType,ObjTypeName:FString,ObjClass:UClass)
+---@field GetBlockByPrototypeName:fun(WorkSpace:UWorkSpace,PrototypeName:FString):UBlock
+---@field DestroyInstance:fun()
+---@field GetBlockObjByOption:fun(Outer:UBlock,Options:FBlockObjOption):UObject
+---@field TypeMap ULuaMapHelper
+---@field BlockTypeClassMap ULuaMapHelper
+---@field BlockTypeMap ULuaMapHelper
+---@field DefaultBlocks ULuaArrayHelper
+---@field CustomBlocks ULuaArrayHelper
+---@field BlocklyTypeDefine ULuaArrayHelper
+---@field IsInitialized bool

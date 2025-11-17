@@ -1,0 +1,14 @@
+---@class WatchGame_EscapeChickenPopup_UIBP_C:UUAEUserWidget
+---@field OnUpdateItem:fun(Widget:UUserWidget,Idx:int32)
+---@field CheckOBTransformRecover:fun()
+---@field SendFinishGuide:fun(bNewbieMsg:bool)
+---@field Construct:fun()
+---@field Destruct:fun()
+---@field Button_close UNewButton
+---@field NewButton_Next UNewButton
+---@field NewButton_Previous UNewButton
+---@field ReuseList2_Page ReuseList2_C
+---@field ScaleBox_IPX UScaleBox
+---@field WidgetSwitcher_Guide UWidgetSwitcher
+---@field NewbieMsgID int32
+---@field bFinished bool

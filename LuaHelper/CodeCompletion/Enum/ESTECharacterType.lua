@@ -1,0 +1,4 @@
+---@class ESTECharacterType
+---@field Player int32
+---@field Zombie int32
+---@field Quadruped int32

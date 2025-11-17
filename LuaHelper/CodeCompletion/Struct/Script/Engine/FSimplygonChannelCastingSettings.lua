@@ -1,0 +1,11 @@
+---@class FSimplygonChannelCastingSettings
+---@field MaterialChannel ESimplygonMaterialChannel
+---@field Caster ESimplygonCasterType
+---@field bActive bool
+---@field ColorChannels ESimplygonColorChannels
+---@field BitsPerChannel int32
+---@field bUseSRGB bool
+---@field bBakeVertexColors bool
+---@field bFlipBackfacingNormals bool
+---@field bUseTangentSpaceNormals bool
+---@field bFlipGreenChannel bool

@@ -1,0 +1,3 @@
+---@class FPropertyDiffInfo
+---@field ParamName FString
+---@field ParamVal FString

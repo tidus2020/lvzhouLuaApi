@@ -1,0 +1,6 @@
+---@class UCommentStatement:UStatementBase
+---@field SetNewLine fun(ptr:FBlockyLuaHandle,newLine:bool)
+---@field SetCommentString fun(ptr:FBlockyLuaHandle,commentString:FString)
+---@field GetNewLine fun(ptr:FBlockyLuaHandle):bool
+---@field GetCommentString fun(ptr:FBlockyLuaHandle):FString
+---@field CreateCommentStatement fun():FBlockyLuaHandle

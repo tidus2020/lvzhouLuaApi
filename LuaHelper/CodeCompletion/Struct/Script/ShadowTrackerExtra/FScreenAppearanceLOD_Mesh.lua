@@ -1,0 +1,3 @@
+---@class FScreenAppearanceLOD_Mesh
+---@field MeshTemplate UStaticMesh
+---@field Material UMaterialInterface

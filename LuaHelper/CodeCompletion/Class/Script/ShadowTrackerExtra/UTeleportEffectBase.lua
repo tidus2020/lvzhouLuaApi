@@ -1,0 +1,6 @@
+---@class UTeleportEffectBase:UPersistEffectBase
+---@field Teleport_BP:fun(DelayTimeUnApply:float)
+---@field AfterApplyData_BP:fun()
+---@field TeleportConfig FGT_TeleportConfig
+---@field TeleportCharacters ULuaArrayHelper
+---@field SelfCharacter FGT_TeleportCharacter

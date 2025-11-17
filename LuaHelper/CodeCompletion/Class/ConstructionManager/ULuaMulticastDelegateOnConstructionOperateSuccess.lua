@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstructionOperateSuccess
+---@field Add:fun(Callback:fun(ConstructData:FConstructData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConstructData:FConstructData),DelegateWrapper:UObject)

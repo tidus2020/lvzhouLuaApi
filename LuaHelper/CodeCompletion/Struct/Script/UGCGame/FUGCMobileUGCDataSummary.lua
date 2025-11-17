@@ -1,0 +1,4 @@
+---@class FUGCMobileUGCDataSummary
+---@field NumBlocks int32
+---@field CheckSum uint32
+---@field Params FUGCMobileUGCDataOperationParams

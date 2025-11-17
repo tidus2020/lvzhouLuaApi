@@ -1,0 +1,3 @@
+---@class FSyncPersionalOPInfo
+---@field UniqueIndex int32
+---@field OPType EPersonalOperateType

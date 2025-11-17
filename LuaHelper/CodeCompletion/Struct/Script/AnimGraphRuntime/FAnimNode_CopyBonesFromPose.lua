@@ -1,0 +1,4 @@
+---@class FAnimNode_CopyBonesFromPose
+---@field ToPose FComponentSpacePoseLink
+---@field FromPose FComponentSpacePoseLink
+---@field CopeBones ULuaArrayHelper

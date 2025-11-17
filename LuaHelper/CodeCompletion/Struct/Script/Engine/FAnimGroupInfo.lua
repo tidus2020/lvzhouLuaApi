@@ -1,0 +1,3 @@
+---@class FAnimGroupInfo
+---@field Name FName
+---@field Color FLinearColor

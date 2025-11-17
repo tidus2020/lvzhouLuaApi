@@ -1,0 +1,7 @@
+---@class UGameplayTask_SetMovable:UUAEGameplayTask
+---@field GameplayTask_SetMovable fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,_SetIsMoveable:bool,_TimeLimit:float):UGameplayTask_SetMovable
+---@field SetIsMoveable bool
+---@field TimeLimit float
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ExtraPlayerController ASTExtraPlayerController
+---@field BasicAIC ABasicAIController

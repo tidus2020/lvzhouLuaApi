@@ -1,0 +1,35 @@
+---@class UDynamicVideoPlayerComponent:UActorComponent
+---@field GetHasLoaded:fun():bool
+---@field InitPlaybackWithParam:fun(InData:FDYPCInitData)
+---@field OnEventEndReached:fun()
+---@field OnEventMediaLoadedEnd:fun(OpenedUrl:FString)
+---@field OnEventMediaLoaded:fun(OpenedUrl:FString)
+---@field OnEndReached:fun()
+---@field OnMediaHasLoaded:fun(OpenedUrl:FString)
+---@field Seek:fun(InTime:FTimespan):bool
+---@field RequestPath:fun()
+---@field StartPlayBack:fun()
+---@field StopPlayBack:fun()
+---@field OnPathArrived:fun(InPath:FString,IsPathValid:bool)
+---@field InitPlayback:fun()
+---@field RunPlaybackLogics:fun()
+---@field CanPlayVideo:fun():bool
+---@field MediaTextureBase UMediaTexture
+---@field StandByMaterials ULuaArrayHelper
+---@field MediaTexture UMediaTexture
+---@field MediaPlayerTemplate UMediaPlayer
+---@field MediaPlayer UMediaPlayer
+---@field ActivateType EDVPCActivateType
+---@field ActivateDistance float
+---@field MovieSound UAkAudioEvent
+---@field MoviePath FString
+---@field LoopMedia bool
+---@field AutoPlayback bool
+---@field MeshComponentTag FName
+---@field MIDTexName FName
+---@field MovieDuration float
+---@field StaticImageMaterials ULuaArrayHelper
+---@field bUseVideoSoundPlayback bool
+---@field CanPlayVideoForOverride bool
+---@field CachedMeshComponents ULuaArrayHelper
+---@field OriginalOverrideMaterials ULuaMapHelper

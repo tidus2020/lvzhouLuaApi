@@ -1,0 +1,4 @@
+---@class UTargetCrouchOperation:UTargetKeyOperation
+---@field IsValidate:fun():bool
+---@field Update:fun(deltaTime:float):EOperationRunResult
+---@field Start:fun():EOperationRunResult

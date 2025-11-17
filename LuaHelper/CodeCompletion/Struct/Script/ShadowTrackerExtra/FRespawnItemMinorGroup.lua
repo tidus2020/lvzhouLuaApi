@@ -1,0 +1,3 @@
+---@class FRespawnItemMinorGroup
+---@field RandomWeight int32
+---@field ItemList ULuaArrayHelper

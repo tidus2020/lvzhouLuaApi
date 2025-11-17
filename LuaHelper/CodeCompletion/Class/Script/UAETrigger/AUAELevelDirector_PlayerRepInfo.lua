@@ -1,0 +1,5 @@
+---@class AUAELevelDirector_PlayerRepInfo:AInfo
+---@field ClientExecuteAction:fun(InActionRepData:FTriggerActionRepData)
+---@field ActionRepDatas ULuaArrayHelper
+---@field UniqueID uint32
+---@field RelevantLevelDirector AUAELevelDirector

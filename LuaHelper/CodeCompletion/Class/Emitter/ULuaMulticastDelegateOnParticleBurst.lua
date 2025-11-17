@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnParticleBurst
+---@field Add:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleCount:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleCount:int32),DelegateWrapper:UObject)

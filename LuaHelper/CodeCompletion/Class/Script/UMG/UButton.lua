@@ -1,0 +1,48 @@
+---@class UButton:UContentWidget
+---@field ClearInvalidForListenActions fun()
+---@field GetButtonsFromAction fun(OutButtons:ULuaArrayHelper,InAction:FName):bool,ULuaArrayHelper
+---@field RespondEscape:fun()
+---@field GetCacheLayerId:fun():int32
+---@field ClearListenActions:fun()
+---@field RemoveListenAction:fun(InActionName:FName)
+---@field AddListenAction:fun(InActionName:FName)
+---@field SetShowHover:fun(InShowHover:bool)
+---@field GetListenEscMethod:fun():EListenEscMethod
+---@field SetListenEscMethod:fun(InListenEscMethod:EListenEscMethod)
+---@field GetReleasedReason:fun():uint8
+---@field SetTouchMethod:fun(InTouchMethod:EButtonTouchMethod)
+---@field SetClickMethod:fun(InClickMethod:EButtonClickMethod)
+---@field Release:fun()
+---@field IsPressed:fun():bool
+---@field SetBackgroundColor:fun(InBackgroundColor:FLinearColor)
+---@field SetColorAndOpacity:fun(InColorAndOpacity:FLinearColor)
+---@field SetStyle:fun(InStyle:FButtonStyle)
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field WidgetStyle FButtonStyle
+---@field ColorAndOpacity FLinearColor
+---@field BackgroundColor FLinearColor
+---@field ClickMethod EButtonClickMethod
+---@field TouchMethod EButtonTouchMethod
+---@field ListenEscMethod EListenEscMethod
+---@field ListenActions ULuaArrayHelper
+---@field IsFocusable bool
+---@field IsPassMouseEvent bool
+---@field IsImgAlphaBtn bool
+---@field bUseCustomSettings bool
+---@field CustomHitAreaTexture UTexture2D
+---@field CustomHitAreaAlpha int32
+---@field bIsShowHover bool
+---@field OnClicked ULuaMulticastDelegateOnClicked
+---@field OnPressed ULuaMulticastDelegateOnPressed
+---@field OnReleased ULuaMulticastDelegateOnReleased
+---@field OnHovered ULuaMulticastDelegateOnHovered
+---@field OnUnhovered ULuaMulticastDelegateOnUnhovered
+---@field OnPressedParam ULuaMulticastDelegateOnPressedParam
+---@field OnReleasedParam ULuaMulticastDelegateOnReleasedParam
+---@field OnReplayRecordNotify ULuaMulticastDelegateOnReplayRecordNotify
+---@field OnMouseButtonDownEvent ULuaDelegateOnMouseButtonDownEvent
+---@field OnMouseButtonUpEvent ULuaDelegateOnMouseButtonUpEvent
+---@field OnMouseMoveEvent ULuaDelegateOnMouseMoveEvent
+---@field InputActionBindings FButtonInputActionBindingsStruct
+---@field EscRespondSetting FEscRespondSetting
+---@field IsThisFrameClicked bool

@@ -1,0 +1,9 @@
+---@class AAquariumTankVolume:AVolume
+---@field TankBPPath FString
+---@field m_TopBornPoint AActor
+---@field m_MidBornPoint AActor
+---@field m_BottomBornPoint AActor
+---@field LayerPointObj AActor
+---@field MakeWaypointCoordinates AActor
+---@field MatrixParam FVector
+---@field WaypointParam FVector

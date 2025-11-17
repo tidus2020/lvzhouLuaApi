@@ -1,0 +1,2 @@
+---@class UAIOrder:UObject
+---@field OrderType EAIOrderType

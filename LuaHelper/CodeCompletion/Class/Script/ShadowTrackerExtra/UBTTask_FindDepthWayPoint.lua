@@ -1,0 +1,8 @@
+---@class UBTTask_FindDepthWayPoint:UBTTaskNode
+---@field InTargetDepthKey FBlackboardKeySelector
+---@field OutAlmostAtTargetKey FBlackboardKeySelector
+---@field OutMoveLocationKey FBlackboardKeySelector
+---@field InPointRadius float
+---@field MaxRandIterTimes uint8
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

@@ -1,0 +1,5 @@
+---@class EAvatarHandleLODMatCheckPathType
+---@field All int32
+---@field Cloth int32
+---@field Pants int32
+---@field Shoes int32

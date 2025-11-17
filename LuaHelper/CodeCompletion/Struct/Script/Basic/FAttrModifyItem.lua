@@ -1,0 +1,21 @@
+---@class FAttrModifyItem
+---@field AffectTargetsCachInfo ULuaArrayHelper
+---@field AttrModifyUniqueID int32
+---@field AttrModifyItemName FString
+---@field AttrName FString
+---@field bReplicated bool
+---@field ComponentClassName FString
+---@field ComponentTag FName
+---@field ModifierOp EAttrOperator
+---@field bIsResource bool
+---@field bIsBool bool
+---@field ModifierValue float
+---@field IntConvertType EAttrIntConvertType
+---@field LifetimeCondition ELifetimeCondition
+---@field InMinValue float
+---@field InMaxValue float
+---@field ModifierResValue FSoftObjectPath
+---@field ModifierBoolValue bool
+---@field ModifierResValueClientModeOverride FAttrModifyItemResourceClientData
+---@field ClientSimulate bool
+---@field IsEnable bool

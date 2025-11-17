@@ -1,0 +1,5 @@
+---@class EWalkType
+---@field None int32
+---@field Walk int32
+---@field Canter int32
+---@field Run int32

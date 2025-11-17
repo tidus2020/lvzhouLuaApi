@@ -1,0 +1,3 @@
+---@class ECameraCurveAnimType
+---@field CameraCurveAnim_TargetOffset int32
+---@field CameraCurveAnim_SocketOffset int32

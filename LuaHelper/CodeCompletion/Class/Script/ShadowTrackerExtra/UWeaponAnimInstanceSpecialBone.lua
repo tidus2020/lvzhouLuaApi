@@ -1,0 +1,3 @@
+---@class UWeaponAnimInstanceSpecialBone:UWeaponAnimInstanceBase
+---@field SpecialWeaponTransform FSpecialWeaponTransform
+---@field bIncludeDefaultAttachment bool

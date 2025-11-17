@@ -1,0 +1,2 @@
+---@class FAssetEditorRequestOpenAsset
+---@field AssetName FString

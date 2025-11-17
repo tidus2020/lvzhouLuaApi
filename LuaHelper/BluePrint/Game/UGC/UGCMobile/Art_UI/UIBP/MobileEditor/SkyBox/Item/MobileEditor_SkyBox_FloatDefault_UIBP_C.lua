@@ -1,0 +1,8 @@
+---@class MobileEditor_SkyBox_FloatDefault_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field BindTextBlockToPropertyEx:fun(TextBlock:UTextBlock,Scaling:float)
+---@field Button_Edit UNewButton
+---@field MobileEditor_AdvHelp MobileEditor_AdvHelp_UIBP_C
+---@field TextBlock UTextBlock
+---@field TextBlock_Title UUTRichTextBlock
+---@field UGCMobilePropertyBindableWidget_0 UUGCMobilePropertyBindableWidget

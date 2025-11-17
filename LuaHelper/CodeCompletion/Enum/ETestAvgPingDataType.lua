@@ -1,0 +1,5 @@
+---@class ETestAvgPingDataType
+---@field NotValid int32
+---@field Replicated int32
+---@field ReliableRPC int32
+---@field UnReliableRPC int32

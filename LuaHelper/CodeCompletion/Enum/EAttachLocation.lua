@@ -1,0 +1,5 @@
+---@class EAttachLocation
+---@field KeepRelativeOffset int32
+---@field KeepWorldPosition int32
+---@field SnapToTarget int32
+---@field SnapToTargetIncludingScale int32

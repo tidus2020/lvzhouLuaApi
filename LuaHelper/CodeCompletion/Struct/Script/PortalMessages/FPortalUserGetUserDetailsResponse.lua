@@ -1,0 +1,2 @@
+---@class FPortalUserGetUserDetailsResponse
+---@field Result FPortalUserDetails

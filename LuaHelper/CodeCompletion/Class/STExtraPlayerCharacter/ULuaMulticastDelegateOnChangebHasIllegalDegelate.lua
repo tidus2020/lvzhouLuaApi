@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangebHasIllegalDegelate
+---@field Add:fun(Callback:fun(bHasIllegal:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bHasIllegal:bool),DelegateWrapper:UObject)

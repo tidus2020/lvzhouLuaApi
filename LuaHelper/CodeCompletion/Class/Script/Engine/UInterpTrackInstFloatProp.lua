@@ -1,0 +1,2 @@
+---@class UInterpTrackInstFloatProp:UInterpTrackInstProperty
+---@field ResetFloat float

@@ -1,0 +1,5 @@
+---@class EMoveBaseSpeedType
+---@field MBST_Normal int32
+---@field MBST_Dynamic int32
+---@field MBST_Fast int32
+---@field MBST_Fly int32

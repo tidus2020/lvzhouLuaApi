@@ -1,0 +1,2 @@
+---@class FSubAnimInstanceStruct
+---@field SeatAnimInsSlotName FName

@@ -1,0 +1,31 @@
+---@class AExplosionProjectileBullet:AProjectileBulletBase
+---@field GetTimeBeforeExplosion:fun():float
+---@field BP_HandleBulletOutOfRange:fun()
+---@field ForceTriggerExplosionOnServer:fun()
+---@field OnBulletExplosionTimeOutDelegate__DelegateSignature:fun(Location:FVector)
+---@field OnBulletExplosionDelegate__DelegateSignature:fun()
+---@field ExplosionParticle UParticleSystem
+---@field ExplosionSound UAkAudioEvent
+---@field bAdjustExplosionParticleScale bool
+---@field ExplosionParticleScale FVector
+---@field EffectMap ULuaMapHelper
+---@field bUseFlyDirAsImpactEffectDir bool
+---@field RadialDamageParams FApplyRadialDamageParams
+---@field TimeBeforeExplosion float
+---@field VoiceCheckShowTime float
+---@field VoiceCheckDis float
+---@field ExplosionCenterOffset float
+---@field bNeedCheckOwnerPlayerStateOnServerAfterLaunch bool
+---@field bNeedCheckOwnerPlayerState_HasWeapon bool
+---@field bNeedCheckOwnerPlayerState_HasPlayer bool
+---@field bNeedCheckOwnerPlayerState_IsAlive bool
+---@field bEnableExplosionByInactive bool
+---@field ExplosionFinder UExplosionFinder
+---@field SpesificExplosionDir FVector
+---@field bUseSpesificExplosionDir bool
+---@field bHasExploded bool
+---@field bHasExplodedRep bool
+---@field OnBulletExplosionDelegate ULuaMulticastDelegateOnBulletExplosionDelegate
+---@field bUseModifyDamage bool
+---@field bUseCustomImpactEffect bool
+---@field OnBulletExplosionTimeOutDelegate ULuaMulticastDelegateOnBulletExplosionTimeOutDelegate

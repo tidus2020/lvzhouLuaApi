@@ -1,0 +1,3 @@
+---@class EFontCacheType
+---@field Offline int32
+---@field Runtime int32

@@ -1,0 +1,6 @@
+---@class EWaveState
+---@field None int32
+---@field WaveSpawning int32
+---@field WaveSpawned int32
+---@field WaveCD int32
+---@field WaveReadyForNext int32

@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenEditBlackboardPanel
+---@field Add:fun(Callback:fun(PresetDesc:UPresetDesc),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PresetDesc:UPresetDesc),DelegateWrapper:UObject)

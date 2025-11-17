@@ -1,0 +1,1 @@
+---@class UAISenseConfig_Team:UAISenseConfig

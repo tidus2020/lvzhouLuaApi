@@ -1,0 +1,26 @@
+---@class UCookerSettings:UDeveloperSettings
+---@field bEnableCookOnTheSide bool
+---@field bEnableBuildDDCInBackground bool
+---@field bIterativeCookingForLaunchOn bool
+---@field bIterativeCookingForFileCookContent bool
+---@field CookProgressDisplayMode ECookProgressDisplayMode
+---@field bIgnoreIniSettingsOutOfDateForIteration bool
+---@field bIgnoreScriptPackagesOutOfDateForIteration bool
+---@field bCompileBlueprintsInDevelopmentMode bool
+---@field bCookBlueprintComponentTemplateData bool
+---@field ClassesExcludedOnDedicatedServer ULuaArrayHelper
+---@field ModulesExcludedOnDedicatedServer ULuaArrayHelper
+---@field ClassesExcludedOnDedicatedClient ULuaArrayHelper
+---@field ModulesExcludedOnDedicatedClient ULuaArrayHelper
+---@field DefaultPVRTCQuality int32
+---@field DefaultASTCQualityBySpeed int32
+---@field DefaultASTCQualityBySize int32
+---@field DefaultASTCNormalQualityBySize int32
+---@field bEnableCookPackageModifiers bool
+---@field ServerCookPackageModifierNames ULuaArrayHelper
+---@field ServerCookPackageModifierInstances ULuaArrayHelper
+---@field TextureCrunchCompressionGroups ULuaArrayHelper
+---@field DefaultCrunchCompressionAmount float
+---@field TextureBasisCompressionGroups ULuaArrayHelper
+---@field DefaultBasisCompressionAmount float
+---@field DisabledTextureBasisCompressionGroups ULuaArrayHelper

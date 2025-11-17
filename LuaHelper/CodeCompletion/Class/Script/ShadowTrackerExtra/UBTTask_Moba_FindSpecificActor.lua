@@ -1,0 +1,9 @@
+---@class UBTTask_Moba_FindSpecificActor:UBTTaskNode
+---@field ActorType EMobaSpecificActorType
+---@field UseCamp bool
+---@field Camp ULuaArrayHelper
+---@field UseActorTag bool
+---@field ActorTags ULuaArrayHelper
+---@field Distance int32
+---@field SelectStrategy EMobaFindStrategy
+---@field OutSelectedActor FBlackboardKeySelector

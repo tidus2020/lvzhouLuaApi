@@ -1,0 +1,2 @@
+---@class UEdGraphSchema_K2:UEdGraphSchema
+---@field EditoronlyBPFunctionRedirects ULuaArrayHelper

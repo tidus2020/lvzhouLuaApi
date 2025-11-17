@@ -1,0 +1,2 @@
+---@class UWaypointParam_Jump:UWaypointParamBase
+---@field SkillIndex int32

@@ -1,0 +1,1 @@
+---@class USkillFlowGraphNode_Event:USkillFlowGraphNode_State

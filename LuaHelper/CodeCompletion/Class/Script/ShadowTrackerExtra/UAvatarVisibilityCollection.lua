@@ -1,0 +1,21 @@
+---@class UAvatarVisibilityCollection:UBlueprintFunctionLibrary
+---@field ClearDynamicWeaponSlotVisible fun(WorldContextObj:UObject)
+---@field DynamicSetWeaponSlotVisible fun(WorldContextObj:UObject,InSlotType:int32,InIsVisible:bool,InMask:uint8)
+---@field IsWeaponAttachmentSlotVisible fun(WorldContextObj:UObject,InSlotType:int32,InIsSelf:bool,InIsTeammate:bool,InIsInVehicle:bool,InIsSkin:bool):bool
+---@field IsWeaponAttachmentSlotVisibleForChar fun(InCheckChar:ASTExtraBaseCharacter,InSlotType:int32,InIsSkin:bool):bool
+---@field IsWeaponSlotVisible fun(WorldContextObj:UObject,InSlotType:int32,InIsSelf:bool,InIsTeammate:bool,InIsInVehicle:bool,InIsSkin:bool):bool
+---@field IsWeaponSlotVisibleForChar fun(InCheckChar:ASTExtraBaseCharacter,InSlotType:int32,InIsSkin:bool):bool
+---@field IsAvatarSlotVisible fun(WorldContextObj:UObject,InSlotType:int32,InIsSelf:bool,InIsTeammate:bool,InIsInVehicle:bool,InIsSkin:bool):bool
+---@field IsAvatarSlotVisibleForChar fun(InCheckChar:ASTExtraBaseCharacter,InSlotType:int32,InIsSkin:bool):bool
+---@field ResetCurBattleConfig fun(WorldContextObj:UObject)
+---@field IsGMViewAlwaysVisibile fun(WorldContextObj:UObject):bool
+---@field IsOBViewAlwaysVisibile fun(WorldContextObj:UObject):bool
+---@field MarkDelayedRefreshForChar fun(InCheckChar:ASTExtraBaseCharacter):bool
+---@field IsSelfViewForChar fun(InCheckChar:ASTExtraBaseCharacter):bool
+---@field IsFeatureEnable fun(WorldContextObj:UObject):bool
+---@field bUseAvatarVisibilityFeature bool
+---@field bEditorDebugIsRoomMode bool
+---@field NormalBattleSlotVisibilityConfigItemList ULuaArrayHelper
+---@field RoomModeSlotVisibilityConfigItemList ULuaArrayHelper
+---@field CurGameModeSlotVisibilityConfig FSlotVisiblityConfigItem
+---@field DelayedRefreshCharList ULuaArrayHelper

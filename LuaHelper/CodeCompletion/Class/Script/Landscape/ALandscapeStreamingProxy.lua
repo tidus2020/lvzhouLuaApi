@@ -1,0 +1,3 @@
+---@class ALandscapeStreamingProxy:ALandscapeProxy
+---@field LandscapeActor ALandscape
+---@field LandscapeAOTexture UTexture2D

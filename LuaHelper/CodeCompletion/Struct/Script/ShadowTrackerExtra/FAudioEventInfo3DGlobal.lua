@@ -1,0 +1,3 @@
+---@class FAudioEventInfo3DGlobal
+---@field RandomBegin float
+---@field RandomEnd float

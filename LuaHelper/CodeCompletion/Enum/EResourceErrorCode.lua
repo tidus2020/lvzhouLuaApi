@@ -1,0 +1,6 @@
+---@class EResourceErrorCode
+---@field None int32
+---@field DownloadError int32
+---@field UnzipError int32
+---@field CheckError int32
+---@field MergeError int32

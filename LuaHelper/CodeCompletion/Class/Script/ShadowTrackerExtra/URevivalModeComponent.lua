@@ -1,0 +1,10 @@
+---@class URevivalModeComponent:UGameModeBaseComponent
+---@field IsAllTeamWithoutRevivalState:fun(TeamID:int32):bool
+---@field IsAllTeamWithoutRevivalSign:fun(TeamID:int32):bool
+---@field IsAllTeamInRevival:fun(TeamID:int32):bool
+---@field RemoveDynamicRank:fun(PlayerKey:uint32)
+---@field AddDynamicRankWinner:fun(PlayerKey:uint32)
+---@field AddDynamicRank:fun(PlayerKey:uint32)
+---@field GetDynamicBattleRankInfoList:fun():ULuaArrayHelper
+---@field OnPlayerEscape:fun(PlayerState:ASTExtraPlayerState,bIsPlayerAlive:bool)
+---@field DynamicBattleRank ULuaMapHelper

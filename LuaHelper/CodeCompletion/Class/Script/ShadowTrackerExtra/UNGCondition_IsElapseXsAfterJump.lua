@@ -1,0 +1,2 @@
+---@class UNGCondition_IsElapseXsAfterJump:USTNewbieGuideConditionBase
+---@field ActiveTime float

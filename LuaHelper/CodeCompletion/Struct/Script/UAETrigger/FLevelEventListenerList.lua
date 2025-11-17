@@ -1,0 +1,2 @@
+---@class FLevelEventListenerList
+---@field Listeners ULuaSetHelper

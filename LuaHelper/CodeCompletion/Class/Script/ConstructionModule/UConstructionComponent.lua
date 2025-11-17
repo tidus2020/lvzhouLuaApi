@@ -1,0 +1,330 @@
+---@class UConstructionComponent:UActorComponent
+---@field DisableTickForAMoment:fun(Seconds:float)
+---@field SetHomeCrossHairType:fun(InHomeCrossHairType:EHomeCrossHair)
+---@field RefreshCopyGroupBaseInstanceID:fun(ToBeDeleteBuildingID:int32,ToBeDeleteLocation:FVector,ToBeDeleteRotator:FRotator)
+---@field DeleteCopyGroupItems:fun(DeleteItems:ULuaMapHelper):ULuaMapHelper
+---@field EliminateConstructDataByBuildingID:fun(ToBeDeletedItems:ULuaMapHelper,RealDeleteItems:ULuaMapHelper):ULuaMapHelper
+---@field IsInGroupCopyState:fun():bool
+---@field SetLastCopyInstanceIDList:fun(InConstructDatas:ULuaArrayHelper)
+---@field IsGroupCopyOperation:fun(InOutConstructData:ULuaArrayHelper):bool
+---@field CopyGroupConstructions:fun():bool
+---@field SwitchToMoveGroupConstruction:fun()
+---@field SetInBatchOperation:fun(bIsInBatchOperation:bool)
+---@field IsConstructionsOnSamePlane:fun(BaseConstructionActor:AActor,OtherConstructionActor:AActor):bool
+---@field UpdateGroupPositioningActorsState:fun(InOutConstructDatas:ULuaArrayHelper,bAllValid:bool):ULuaArrayHelper
+---@field RotateGroupConstruction:fun(bClockwise:bool)
+---@field EditNumLimitCheck:fun(InActor:AActor):bool
+---@field AddGroupNumLimitCheck:fun(AddInstancID:int32):bool
+---@field AddGroupCheck:fun(AddInstancID:int32):bool
+---@field RemoveGroupWallpaper:fun(WallpaperMap:ULuaMapHelper):bool,ULuaMapHelper
+---@field DeleteGroupConstruction:fun(DelInstanceIDList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field StartGroupEdit:fun(InstanceIDList:ULuaArrayHelper):ULuaArrayHelper
+---@field SimulateGroupConstructDatas:fun(InOutConstructData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ValidateGroupConstructDatas:fun(InOutConstructData:ULuaArrayHelper,bIsPreview:bool,bIsConfirmCheck:bool):bool,ULuaArrayHelper
+---@field ApplyGroupPositioningRules:fun(InOutConstructData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GroupBuildTick:fun():bool
+---@field InitGroupBuildRelatedActors:fun(InOutConstructData:ULuaArrayHelper):ULuaArrayHelper
+---@field InitGroupBuildOffSet:fun(InOutConstructData:ULuaArrayHelper):ULuaArrayHelper
+---@field InitStructureRelatedConstructData:fun(InstanceID:int32,PostOperationType:EPostOperationType,bSpawnPositioningActor:bool):bool
+---@field InitDecoGroupConstructData:fun(GroupInstanceIDList:ULuaArrayHelper,PostOperationType:EPostOperationType,bSpawnPositioningActor:bool):bool,ULuaArrayHelper
+---@field BroadcastConstructCountChanged:fun(InConstructDatas:ULuaArrayHelper)
+---@field BroadcastConstructionHighLight:fun(ConstructionActor:AActor,bIsHighLight:bool)
+---@field BroadcastConstructionEdit:fun(ConstructionActor:AActor,bIsEditing:bool)
+---@field GetSpringArmLength:fun():float
+---@field SetSpringArmLength:fun(Length:float)
+---@field CheckBlueprintPlaceCD:fun():bool
+---@field BeforeDSPlaceConstructBlueprintCheck:fun():bool
+---@field ClearPendingConstructions:fun()
+---@field ResetCurrentBlueprintData:fun()
+---@field SetCurrentBlueprintData:fun(InData:FBlueprintConstructDataStruct):FBlueprintConstructDataStruct
+---@field OnHomelandBlueprintFinishPlacement:fun(bSuccessful:bool,HomeID:int64)
+---@field OnHomelandEmptyConstruct:fun(nSeqId:int32)
+---@field OnHomelandDataFinishPostInit:fun(InHomelandData:UHomelandData)
+---@field CreateTransferMonitorPackage:fun(eOperationType:ECNP_Operation_Type,nSeqId:int32):int32
+---@field GetTransferPackageSeqId:fun(nSeqId:int32):int32
+---@field RPC_CallClientDisposePackage:fun(nSeqId:int32)
+---@field DisposePackage:fun(nSeqId:int32)
+---@field SetConstructValid:fun(InIsValidConstruct:bool)
+---@field GetConstructionBuildingID:fun(Construction:AActor):int32
+---@field ConstructionFocusChanged:fun(Construction:AActor,bIsLostFocus:bool)
+---@field PickConstructActor:fun():AActor
+---@field CheckSimilarReplace:fun(ConstructData:FConstructData):bool,FConstructData
+---@field SetSimilarSelection:fun(bNewIsSimilarConstruct:bool)
+---@field AddConstructionAction:fun(ActionData:ULuaArrayHelper)
+---@field BatchSelectConstructions:fun()
+---@field RecreateBatchData:fun()
+---@field UpdateCurrenSelectedConstruction:fun(dt:float):FTransform
+---@field GetPlayerOperatorHomeID:fun():uint64
+---@field GetPlayerUID:fun():uint64
+---@field GetConstructionManager:fun():UConstructionManager
+---@field GetHomelandManager:fun():UHomelandDataManager
+---@field ApplyReplacement:fun(InConstructData:FConstructData):FConstructData
+---@field ApplyModification:fun(InConstructData:FConstructData)
+---@field UnDeleteInstance:fun(InConstructData:FConstructData)
+---@field ProcessReceivedRPCRequest_Success:fun(ConstructData:FConstructData,PendingBuildingID:int32):FConstructData
+---@field ProcessReceivedRPCRequest_Fail:fun(ConstructData:FConstructData):FConstructData
+---@field ProcessReceivedRPCRequest:fun(ConstructData:FConstructData,PendingBuildingID:int32):FConstructData
+---@field SetupPendingDataWithReceivedData:fun(ReceivedConstructData:FConstructData,PendingConstructData:FConstructData,InHomeID:int64):FConstructData:FConstructData
+---@field HandleEditComplete:fun(InOutConstructData:FConstructData):FConstructData
+---@field ServerHandleEditComplete:fun(InOutConstructData:FConstructData):FConstructData
+---@field GetPlayerControllerSafe:fun():APlayerController
+---@field SetCurrentConstructDataPositionAndRotation:fun(InPosition:FVector,Yaw:float)
+---@field UpdatePositioningActorState:fun(InOutConstructData:FConstructData):FConstructData
+---@field UpdatePositioningActor:fun(InOutConstructData:FConstructData):FConstructData
+---@field CleanupConstructData:fun(InOutConstructData:FConstructData):FConstructData
+---@field CleanupCurrentConstructData:fun()
+---@field InitEditDataByConstruction:fun(InConstruction:AActor,InOutConstructData:FConstructData,bForceInitYawOffset:bool):bool,FConstructData
+---@field InitSelectedData:fun(InActor:AActor,InOutConstructData:FConstructData):FConstructData
+---@field InitEditData:fun(InOutConstructData:FConstructData,InType:EPostOperationType):FConstructData
+---@field InitPositioningActor:fun(InOutConstructData:FConstructData):FConstructData
+---@field InitConstructActors:fun(InOutConstructData:FConstructData):FConstructData
+---@field ApplyPositioningRules:fun(InOutConstructData:FConstructData):FConstructData
+---@field ValidateConstrutcionList:fun(ConstructDatas:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ValidateBlueprintConstrutcion:fun(ConstructData:FConstructData):bool,FConstructData
+---@field ValidateConstrutcion:fun(ConstructData:FConstructData):bool,FConstructData
+---@field GetReplaceInheritWallpapers:fun(ReplacedActor:AActor,ReplaceBuildingID:int32):ULuaArrayHelper
+---@field UpdateSimilarReplace:fun(InOutConstructData:FConstructData):FConstructData
+---@field InitReplaceInheritWallpapers:fun(InOutConstructData:FConstructData):FConstructData
+---@field InitMaterialConstructData:fun(InActor:AActor,InOutConstructData:FConstructData):FConstructData
+---@field InitConstructData:fun(InOutConstructData:FConstructData):FConstructData
+---@field GetPlayerPawn:fun():APawn
+---@field EnableEnterFlying:fun():bool
+---@field CharacterStayInPlace:fun(InConstructData:FConstructData,ConstructionActor:AActor)
+---@field PlaceBPDSReportException:fun(ErrorMsg:FString,ReportInfo:FString)
+---@field ValidateCanBatchDeletion:fun(BatchedData:ULuaArrayHelper):bool
+---@field IsBatchOperationConnectionPermitted:fun():bool
+---@field GetHomeType:fun():EHomeInstanceType
+---@field GetCompressedConstructData:fun(HomeID:int64,CompressedData:ULuaArrayHelper,OutUncompressSize:int32):bool,ULuaArrayHelper,int32
+---@field SaveConstructDataInLocal:fun(HomeID:int64,FileName:FString):FString
+---@field RPC_SaveConstructDataInLocal:fun(HomeID:uint64,GameId:uint64)
+---@field RPC_SaveClientConstructDataInDS:fun(FileName:FString,OutUncompressSize:int32,CompressedData:ULuaArrayHelper)
+---@field GetConstructionMaxHeight:fun():float
+---@field GetConstructionArea:fun(AreaMin:FVector2D,AreaMax:FVector2D):FVector2D:FVector2D
+---@field SetSkipValidation:fun(InSkipValidation:bool)
+---@field GMHomeLineTracePos:fun(StartLocation:FVector,EndLocation:FVector):FVector
+---@field HomeModifyConstruction:fun(InstanceID:int32,TargetLocation:FVector)
+---@field HomeDelConstruction:fun(InstanceID:int32)
+---@field HomeAddMultiConstruction:fun(AddNum:int32,BuildingID:int32,Tolerate:float,BuildRotation:FRotator):bool
+---@field HomeAddConstruction:fun(BuildingID:int32,BuildLocation:FVector,BuildRotation:FRotator,ParentID:int32,WallPapers:ULuaArrayHelper):bool
+---@field RPC_ClientOutputConstructionLog:fun(nHomeId:int64,eInstanceType:EHomeInstanceType,eBuildingType:EConstructBuildingType)
+---@field RPC_RequestEmptyConstructionData:fun(nSeqId:int32)
+---@field DoRequestEmptyConstructionData:fun()
+---@field RPC_RequesImportLifeModeData:fun()
+---@field GetSlotWallpaperInfo:fun(ConstructionActor:AActor):ULuaMapHelper
+---@field ClearConstructState:fun()
+---@field GetCurWallPaperID:fun():int32
+---@field GetCurrentBuildingID:fun():int32
+---@field GetFocusConstrutionInstanceId:fun():int32
+---@field GetAllPositioningActor:fun():ULuaArrayHelper
+---@field GetFocusConstrution:fun():AActor
+---@field GetPositioningActor:fun():AActor
+---@field BlueprintManagerTick:fun()
+---@field GetBlueprintPositioningManager:fun():UHomelandBlueprintPreviewManager
+---@field GetBlueprintPreviewManager:fun():UHomelandBlueprintPreviewManager
+---@field CheckAndCorrectBlueprintDecorationParentID:fun(ConstructData:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateBlueprintDecorationParentID:fun(ConstructData:ULuaArrayHelper,TempInstanceID2RealMap:ULuaMapHelper):bool,ULuaArrayHelper
+---@field RetrieveBlueprintData:fun(BlueprintCode:FString,CompressData:ULuaArrayHelper,UncompressSize:int32):bool,ULuaArrayHelper
+---@field RPC_ReqCheckHomeDataValid:fun(nHomeId:int64,eInstanceType:EHomeInstanceType,eBuildingType:EConstructBuildingType,nHashCode:int32)
+---@field RPC_GenerateBlueprintNotifyClient:fun(Code:FString,Result:FString,BlueprintType:uint8)
+---@field RPC_GenerateCopyBlueprint:fun(HomeId:int64,build_id:FString)
+---@field GenerateCopyBlueprint:fun(HomeId:int64,build_id:FString)
+---@field RPC_GenerateBlueprint:fun(BlueprintName:FString,ImageUrl:FString,AuthorName:FString,AuthorURL:FString,Sex:uint8,BlueprintFlag:EHomeBlueprintType,BP_Data:FSyncCreateBlueprintReqAppendData)
+---@field GenerateBlueprint:fun(BlueprintName:FString,ImageUrl:FString,AuthorName:FString,AuthorURL:FString,Sex:uint8,BlueprintFlag:EHomeBlueprintType,BP_Data:FSyncCreateBlueprintReqAppendData)
+---@field SetConnectedBuildingsHidden:fun(Index:int32,bIsHidden:bool)
+---@field ResetConnectedBuildings:fun()
+---@field GetConnectedBuildings:fun():ULuaArrayHelper
+---@field EnterEditBlueprintSatate:fun(bIsEnter:bool,PawnLocation:FVector)
+---@field RPC_EnterConstructCaseState:fun(bIsEnter:bool,BlueprintBornLocation:FVector)
+---@field RPC_SetVisitPermission:fun(VisitType:int32)
+---@field SetVisitPermission:fun(VisitType:int32)
+---@field RPC_SetBuildPermission:fun(Another:uint64,OpType:int32,ValidType:int32)
+---@field SetBuildPermission:fun(Another:FString,OpType:int32,ValidType:int32)
+---@field ShowOperatorErrorTips:fun(ErrorCode:EHLErrorCode,ExtraInfo:FString,ExtraInfo2:FString)
+---@field ClearConstrutionActions:fun()
+---@field UndoConstructionAction:fun():bool
+---@field HasConstructionAction:fun():bool
+---@field GetCurConstructionNeedItems:fun():ULuaArrayHelper
+---@field GetConstructActorData fun(InActor:AActor,OutData:FConstructActorData):bool,FConstructActorData
+---@field GetMaterialOperator:fun():UConstructMaterialOperator
+---@field RemoveWallPaper:fun()
+---@field HasWallPaper:fun(Construction:AActor):bool
+---@field GetMaterialCanOperate:fun():bool
+---@field SetMaterialConfirm:fun():bool
+---@field SetMaterialOperatorEnabled:fun(WallPaperID:int32)
+---@field ShowMaterialErrorTips:fun()
+---@field ConfirmMaterialOperate:fun(MaterialConstructDatas:ULuaArrayHelper)
+---@field ConfirmEditBackup:fun(InOutConstructData:FConstructData):FConstructData
+---@field ConfirmBatchEdit:fun(InType:EPostOperationType):bool
+---@field ConfirmEdit:fun(InType:EPostOperationType):bool
+---@field SetReplacedBuildingID:fun(InBuildingID:int32)
+---@field GetReplacedBuildingID:fun():int32
+---@field HasPendingData:fun():bool
+---@field SetResponseDelay:fun(NewDelayTime:float)
+---@field SetResponseDenied:fun(bDenied:bool)
+---@field PinSelectedBatchBuild:fun()
+---@field PinSelected:fun(bUnPin:bool,bDelOp:bool)
+---@field HasPinned:fun():bool
+---@field CheckComplementary:fun(InConstructDatas:ULuaArrayHelper):bool
+---@field IsBatchMode:fun():bool
+---@field IsInConstuctMode:fun():bool
+---@field HandleHomelandOperationResponseLocally:fun(HomeID:uint64,OperationList:ULuaArrayHelper):ULuaArrayHelper
+---@field HandleHomelandOperationResponse:fun(HomeID:int64,bOperator:bool,result:uint8,OperationList:ULuaArrayHelper,bBlueprintConstruct:bool,nSeqId:int32)
+---@field ClientBlueprintOperationResponse:fun(result:uint8,OperationList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field LogHomeDataWithClientData:fun(nOutUncompressSize:int32,CompressedData:ULuaArrayHelper)
+---@field RPC_ConfirmBatchEdit:fun(ConstructionDatas:ULuaArrayHelper,nSeqId:int32)
+---@field DoConfirmBatchEdit:fun(ConstructionDatas:ULuaArrayHelper)
+---@field RPC_ConfirmEdit:fun(ConstructionData:FConstructDataSimplify,nSeqId:int32)
+---@field DoConfirmEdit:fun(ConstructionData:FConstructData)
+---@field RPC_PlaceConstructBlueprint:fun(BlueprintCode:FString,BlueprintConstructData:FBlueprintConstructDataStruct,nSeqId:int32)
+---@field DoPlaceConstructBlueprint:fun(BlueprintCode:FString,BlueprintConstructData:FBlueprintConstructDataStruct)
+---@field RPC_StartConstructBlueprint:fun(BlueprintCode:FString,nSeqId:int32)
+---@field DoStartConstructBlueprint:fun(BlueprintCode:FString)
+---@field RPC_PlaceConstruction:fun(ConstructionData:ULuaArrayHelper,nSeqId:int32)
+---@field DoPlaceConstruction:fun(ConstructionData:ULuaArrayHelper)
+---@field ReplaceSimilar:fun():bool
+---@field ReplacePinned:fun(NewBuildingID:int32):bool
+---@field IsReplaceBuildState:fun():bool
+---@field SetReplaceBuildState:fun(IsReplaceBuildState:bool)
+---@field DeleteConstruction:fun(ConstructionActor:AActor):bool
+---@field DeletePinned:fun():bool
+---@field IsShowEaves:fun():bool
+---@field ToggleEaves:fun()
+---@field ToggleMirror:fun()
+---@field ResetCachedYaw:fun()
+---@field CheckGroupCanRotate:fun():bool
+---@field RotateConstruction:fun(bClockwise:bool)
+---@field StartBatchSelect:fun()
+---@field FallbackValidation:fun()
+---@field GetAllChildNames:fun(InstanceId:int32):ULuaArrayHelper
+---@field OnStopConstructionEvent:fun()
+---@field PinnedGroupBuildingAll:fun(bUnpinned:bool)
+---@field HighLightGroupBuildingAll:fun(bHighlight:bool,BaseColor:FLinearColor)
+---@field HighLightGroupBuildingOne:fun(bHighlight:bool,BaseColor:FLinearColor,InstanceId:int32)
+---@field GetGroupBuildingDataList:fun():ULuaArrayHelper
+---@field OnGroupBuildingReelectLastAllSelected:fun()
+---@field OnGroupBuildingUndoLastPlace:fun()
+---@field ClearGroupConfirmedState:fun()
+---@field OnGroupBuildingConfirmPlace:fun():bool
+---@field OnGroupBuildingRotate:fun()
+---@field OnGroupBuildingEmptyAllSelected:fun()
+---@field OnGroupBuildingCancelAllSelected:fun()
+---@field OnGroupBuildingConfirmEdit:fun()
+---@field OnGroupBuildingDeleteOne:fun(DeleteGroupBuildInstanceId:int32)
+---@field GetCurGroupBuildingChooseOneId:fun():int32
+---@field OnGroupBuildingChooseOne:fun(ChooseGroupBuildInstanceId:int32)
+---@field OnGroupBuildingConfirmAddFocusActor:fun()
+---@field UpdateGroupBuildingFocus:fun(dt:float)
+---@field ExitGroupBuildMode:fun()
+---@field EnterGroupBuildMode:fun()
+---@field CancelMarkAllUnusableStructure:fun()
+---@field MarkAllUnusableStructure:fun(BuildingIdList:ULuaArrayHelper):ULuaArrayHelper
+---@field DeleteAllUnusableWallpaper:fun(BuildingIdList:ULuaArrayHelper):ULuaArrayHelper
+---@field DeleteAllUnusableDecoration:fun(BuildingIdList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCurWallpaperIdList:fun():ULuaMapHelper
+---@field GetCurStructureIdList:fun():ULuaMapHelper
+---@field GetCurDecorationIdList:fun():ULuaMapHelper
+---@field IsEnableAccurateRotateConstruction:fun():bool
+---@field IsCurConstructionHasChild:fun():FString
+---@field IsInAccuratePlaceConstruction:fun():bool
+---@field AccurateRotateConstruction:fun(Dir:int32):bool
+---@field AccurateMoveConstruction:fun(Dir:int32):bool
+---@field ShowPlayerWeapon:fun()
+---@field HidePlayerWeapon:fun()
+---@field ExitAccuratePlaceConstruction:fun()
+---@field EnterAccuratePlaceConstruction:fun()
+---@field OnHomelandSpaceTypeSwitched:fun(bSuccessful:bool)
+---@field OnHomelandHomeTypeChange:fun(InHomeType:EHomeInstanceType)
+---@field BindPlayerStateDelegate:fun(PlayerState:AHomeBasePlayerState)
+---@field OnUnrealNetworkRecovered:fun(controller:AUAEPlayerController)
+---@field PlaceConstructBlueprint:fun():EPlaceBlueprintErrorCode
+---@field PlaceConstruction:fun():bool
+---@field GetCurrentConstructDataNum:fun():int32
+---@field IsConstructionCanSpray:fun(Construction:AActor):bool
+---@field IsConstructionActorValid:fun(Construction:AActor):bool
+---@field IsCurrentOperationValid:fun():bool
+---@field CanPlaceConstruction:fun():bool
+---@field StopConstruction:fun()
+---@field StopBatchConstruction:fun()
+---@field StartBatchConstruction:fun(InMode:EBatchModeType)
+---@field StartConstructBlueprint:fun(BlueprintCode:FString,DoesContainDecoraion:bool,DoesContainWallpaper:bool,ExcludeBuildingId:ULuaArrayHelper)
+---@field StartConstruction:fun(InBuildingID:int32,InType:EPostOperationType)
+---@field OnGroupBuildingFocusUpdate ULuaMulticastDelegateOnGroupBuildingFocusUpdate
+---@field OnGroupBuildingDataListUpdate ULuaMulticastDelegateOnGroupBuildingDataListUpdate
+---@field OnGroupCopySuccess ULuaMulticastDelegateOnGroupCopySuccess
+---@field OnGroupCopyFail ULuaMulticastDelegateOnGroupCopyFail
+---@field OnBlueprintCreationSuccess ULuaMulticastDelegateOnBlueprintCreationSuccess
+---@field AddGroupDeviation float
+---@field GroupStepRotation float
+---@field HomeCrossHairType EHomeCrossHair
+---@field PrevSelectedConstruction AActor
+---@field bInUndoAction bool
+---@field PendingConstructions ULuaArrayHelper
+---@field ConstructionActions ULuaArrayHelper
+---@field BatchEndData FConstructData
+---@field CurrentConstructData ULuaArrayHelper
+---@field CurrentBlueprintData FBlueprintConstructDataStruct
+---@field CachedPrevYaw float
+---@field bSelectionPinned bool
+---@field ReplacementBuildingID int32
+---@field bIsSimilarSelection bool
+---@field CurrentBlueprintCode FString
+---@field bIsValidConstruct bool
+---@field BatchModeType EBatchModeType
+---@field bIsInBatchMode bool
+---@field LastBatchLocation FVector
+---@field pConstructMaterialOperator UConstructMaterialOperator
+---@field UndoStepNum int32
+---@field bDebugDraw bool
+---@field bDebugGroupBuildDraw bool
+---@field bSkipValidation bool
+---@field bContinueAfterPlace bool
+---@field DebugDrawTime float
+---@field ConstructMaterialOperatorClass UClass
+---@field HomelandSelectorDepth float
+---@field TraceHalfSize float
+---@field TraceBoxSize FVector
+---@field SelectableActorClasses ULuaArrayHelper
+---@field ErrorTipsMap ULuaMapHelper
+---@field MovementBaseCheckZ float
+---@field DisabledRules ULuaArrayHelper
+---@field BatchBuildGridSize int32
+---@field GroupBuildTraceBoxSize FVector
+---@field GroupBuildTraceDistance float
+---@field OnConstructionValidationComplete ULuaMulticastDelegateOnConstructionValidationComplete
+---@field OnBlueprintConstructionValidationComplete ULuaMulticastDelegateOnBlueprintConstructionValidationComplete
+---@field OnSelectionChanged ULuaMulticastDelegateOnSelectionChanged
+---@field OnSimilarSelectionChange ULuaMulticastDelegateOnSimilarSelectionChange
+---@field OnWallPaperStateChange ULuaMulticastDelegateOnWallPaperStateChange
+---@field OnConstructionValidChange ULuaMulticastDelegateOnConstructionValidChange
+---@field OnHomeCrossHairChange ULuaMulticastDelegateOnHomeCrossHairChange
+---@field OnUndoActionChange ULuaMulticastDelegateOnUndoActionChange
+---@field ConstructionManager UConstructionManager
+---@field PreviewManagerClass UClass
+---@field BlueprintPreviewManager UHomelandBlueprintPreviewManager
+---@field BlueprintPositioningManager UHomelandBlueprintPreviewManager
+---@field ConstructionNetPackageMonitor UConstructionNetPackageMonitor
+---@field BatchModeLastData FConstructData
+---@field PlayerUID uint64
+---@field bResponseDenied bool
+---@field DelayResponseTime float
+---@field BlueprintPlaceCD double
+---@field LastBlueprintPlaceTime double
+---@field bDisableTick bool
+---@field LastDisableTickTime double
+---@field DisablePeriod float
+---@field AccurateConstructCollisionList ULuaArrayHelper
+---@field MarkUnusableInstanceIdList ULuaArrayHelper
+---@field bHasMarkUnusable bool
+---@field bGroupBuildingMode bool
+---@field bInGroupBuildingModeModify bool
+---@field bIsCopyGroupBuilding bool
+---@field CurGroupBuildingFocusActor AActor
+---@field CurGroupBuildingDataList ULuaArrayHelper
+---@field LastPlacedGroupBuildingDataList ULuaArrayHelper
+---@field GroupBuildingBaseActorInstanceId int32
+---@field GroupBuildingCurChooseActorInstanceId int32
+---@field HightlightColor_Default FLinearColor
+---@field HightlightColor_Chosen FLinearColor
+---@field HightlightColor_Valid FLinearColor
+---@field HightlightColor_Invalid FLinearColor
+---@field BuildPadID int32

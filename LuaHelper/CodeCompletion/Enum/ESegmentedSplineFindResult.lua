@@ -1,0 +1,4 @@
+---@class ESegmentedSplineFindResult
+---@field Invalid int32
+---@field ValidButNotRestrited int32
+---@field Valid int32

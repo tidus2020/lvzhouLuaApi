@@ -1,0 +1,14 @@
+---@class EBlockyCurrentGraphBlockyNumberType
+---@field BCGBN_Total int32
+---@field BCGBN_TotalEvent int32
+---@field BCGBN_TotalAction int32
+---@field BCGBN_TotalLogic int32
+---@field BCGBN_TotalValue int32
+---@field BCGBN_TotalVariable int32
+---@field BCGBN_TotalCustomEvent int32
+---@field BCGBN_TotalCustomAction int32
+---@field BCGBN_TotalCustomValue int32
+---@field BCGBN_MaxActionBlocksNumInEvent int32
+---@field BCGBN_MaxBlocksNumInCustomEvent int32
+---@field BCGBN_MaxBlocksNumInCustomAction int32
+---@field BCGBN_MaxBlocksNumInCustomValue int32

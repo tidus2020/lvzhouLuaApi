@@ -1,0 +1,6 @@
+---@class UAnimNofityState_HideCharAvatar:UAnimNotifyState
+---@field bIgnoreWhenModeAvatarFeatureDisplay bool
+---@field bIgnoreWhenModeAvatarFeatureDisplayStrictly bool
+---@field bHideWholeActor bool
+---@field SkipSlotInLobby ULuaArrayHelper
+---@field bNotifyEndForceSetOuterVisibility bool

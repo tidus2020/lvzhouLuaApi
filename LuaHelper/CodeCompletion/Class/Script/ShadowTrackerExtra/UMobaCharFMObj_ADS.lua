@@ -1,0 +1,27 @@
+---@class UMobaCharFMObj_ADS:UAnimFunctionModule_ObjInstance
+---@field FirstAimSpine_StandAndCrouch FVector
+---@field v_ScopeAimRollRangeIN FVector2D
+---@field v_ScopeAimRollRangeOut FVector2D
+---@field r_ScopeAimOffsetStand FRotator
+---@field b_C_MoveVelocityLengthSquard_Bigger_0 bool
+---@field r_ScopeAimRotation FRotator
+---@field v_ScopeAimTransform FVector
+---@field r_C_OffsetRotation_half FRotator
+---@field C_OffsetLocation FVector
+---@field v_FirstAimSpine FVector
+---@field bSightAutoAimCenterConsiderOne bool
+---@field bSightAutoAimCenterConsiderTwo bool
+---@field WeaponHandleName FName
+---@field CacheBoneFlagName FName
+---@field CachePreAimOffsetFlagName FName
+---@field CachePostAimOffsetFlagName FName
+---@field WeaponDestinRotation FRotator
+---@field f_AutoAimCenterRotatorLerpSpeed float
+---@field b_C_AutoAimCenterRotator bool
+---@field b_C_EnableAutoAimCenterRotator bool
+---@field b_C_AutoAimCenterUseAnimNode bool
+---@field r_AutoAimCenterRotator FRotator
+---@field r_AutoAimCenterDestinRotator FRotator
+---@field r_AutoAimCenterBeginOffsetRotator FRotator
+---@field r_AutoAimCenterEndOffsetRotator FRotator
+---@field pCharacterMovementComponent USTCharacterMovementComponent

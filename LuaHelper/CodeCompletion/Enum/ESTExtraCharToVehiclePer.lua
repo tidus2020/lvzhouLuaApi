@@ -1,0 +1,5 @@
+---@class ESTExtraCharToVehiclePer
+---@field ECharacter_DirverAndPassenger int32
+---@field ECharacter_OnlyPassenger int32
+---@field ECharacter_CannotGetIn int32
+---@field ECharacter_Error int32

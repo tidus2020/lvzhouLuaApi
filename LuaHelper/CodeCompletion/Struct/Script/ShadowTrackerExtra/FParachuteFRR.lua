@@ -1,0 +1,10 @@
+---@class FParachuteFRR
+---@field ThrottleInput float
+---@field SteerInput float
+---@field bReplicatedIsStartParachute uint8
+---@field ParachuteState uint8
+---@field bCanOpenParachute uint8
+---@field ControlRotation FRotator
+---@field moveState FParachuteReplicatedMoveState
+---@field SerializeMask uint16
+---@field bHasSerializedWrite bool

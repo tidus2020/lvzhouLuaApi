@@ -1,0 +1,2 @@
+---@class FPackedRGB10A2N
+---@field Packed int32

@@ -1,0 +1,3 @@
+---@class FSpawnManagerData
+---@field IntData ULuaMapHelper
+---@field DataItem ULuaArrayHelper

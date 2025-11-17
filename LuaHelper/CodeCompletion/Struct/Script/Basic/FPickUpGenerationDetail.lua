@@ -1,0 +1,6 @@
+---@class FPickUpGenerationDetail
+---@field Reason EPickUpGenerationReason
+---@field TimeStamp int64
+---@field InitiatorName FName
+---@field StackMessage FString
+---@field ExtraMessage FString

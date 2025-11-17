@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTemperatureChangeDelegate
+---@field Add:fun(Callback:fun(Severity:ETemperatureSeverityType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Severity:ETemperatureSeverityType),DelegateWrapper:UObject)

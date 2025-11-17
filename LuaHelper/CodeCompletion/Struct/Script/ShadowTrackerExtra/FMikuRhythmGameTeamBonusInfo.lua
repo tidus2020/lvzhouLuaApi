@@ -1,0 +1,5 @@
+---@class FMikuRhythmGameTeamBonusInfo
+---@field Bonus int32
+---@field FirstRequestTime float
+---@field PlayerList ULuaArrayHelper
+---@field bInvalidated bool

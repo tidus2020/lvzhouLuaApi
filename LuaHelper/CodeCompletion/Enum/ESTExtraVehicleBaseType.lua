@@ -1,0 +1,9 @@
+---@class ESTExtraVehicleBaseType
+---@field VBT_WheeledVehicle int32 @ 载具基础类型
+---@field VBT_Motorbike int32 @ 载具基础类型
+---@field VBT_Amphibious int32 @ 载具基础类型
+---@field VBT_Helicopter int32 @ 载具基础类型
+---@field VBT_FloatingVehicle int32 @ 载具基础类型
+---@field VBT_Horse int32 @ 载具基础类型
+---@field VBT_Aircraft int32 @ 载具基础类型
+---@field VBT_Other int32 @ 载具基础类型

@@ -1,0 +1,4 @@
+---@class FSpawnedProjectile
+---@field NewProjectile AEliteProjectile
+---@field BaseProjectile AActor
+---@field bDropped bool

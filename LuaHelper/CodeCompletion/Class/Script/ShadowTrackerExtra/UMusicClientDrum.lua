@@ -1,0 +1,29 @@
+---@class UMusicClientDrum:UMusicClientCompBase
+---@field ServerOnFinishMusicGame:fun(_perfectTime:uint32,_bestTime:uint32,_goodTime:uint32,_missTime:uint32)
+---@field OnLoadFinished:fun()
+---@field GetVehicle:fun():ASTExtraDragonBoatVehicle
+---@field SetDrumEffectGuidePositionBP:fun()
+---@field RefreshBoostGasValue:fun()
+---@field PlayDrumEffect:fun(PS:UParticleSystem,socketName:FName)
+---@field OnRep_MusicGamePlayInfo:fun()
+---@field OnRep_isOnVehicle:fun()
+---@field OnRep_VehicleHasPlayer:fun()
+---@field OnRep_isMusicPlayer:fun()
+---@field OnRep_MusicType:fun()
+---@field SwitchSeat:fun(isDrum:bool)
+---@field ClientTriggerSkillEvent:fun()
+---@field ServerStartDBoost:fun()
+---@field ServerHitSucc:fun(HitSuccIndex:int32)
+---@field ServerChangeSeat:fun(toMusicPlayer:bool)
+---@field CanStartMusic:fun():bool
+---@field isMusicPlayer bool
+---@field VehicleHasPlayer bool
+---@field isOnVehicle bool
+---@field PS_HitTips UParticleSystem
+---@field PS_Beats ULuaArrayHelper
+---@field DrumSocket ULuaArrayHelper
+---@field DrumBeatSocket ULuaArrayHelper
+---@field simulateSkillID int32
+---@field AnimMontage ULuaArrayHelper
+---@field HitEventName ULuaArrayHelper
+---@field DelaySendGasTime float

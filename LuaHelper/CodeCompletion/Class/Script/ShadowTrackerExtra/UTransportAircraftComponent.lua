@@ -1,0 +1,9 @@
+---@class UTransportAircraftComponent:UTimerRegistComponent
+---@field ChangeProperty:fun(NewStringPath:FString,NewDropLoc:FVector)
+---@field ExecuteFlightPlan:fun()
+---@field FlightPlanGenerator UFlightPlanGenerator
+---@field FlightPlanGeneratorTemplate UClass
+---@field InStringPath FString
+---@field DropLoc FVector
+---@field InSoftObjectPath UFlightPlanGenerator
+---@field bSyncLoad bool

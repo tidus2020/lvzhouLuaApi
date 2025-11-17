@@ -1,0 +1,6 @@
+---@class FLandscapeColorMaskLayer
+---@field ColorMaskName FString
+---@field LayerName FString
+---@field bVisibility bool
+---@field LayerIndex int32
+---@field bLockStatus bool

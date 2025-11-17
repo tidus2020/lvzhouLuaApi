@@ -1,0 +1,4 @@
+---@class EBoneRotationSource
+---@field BRS_KeepComponentSpaceRotation int32
+---@field BRS_KeepLocalSpaceRotation int32
+---@field BRS_CopyFromTarget int32

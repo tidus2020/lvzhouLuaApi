@@ -1,0 +1,4 @@
+---@class FHLWallpaper
+---@field AssetID int32
+---@field SectionID uint8
+---@field BackPackInstanceID uint64

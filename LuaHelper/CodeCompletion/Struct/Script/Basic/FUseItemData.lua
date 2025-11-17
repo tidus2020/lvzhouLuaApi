@@ -1,0 +1,2 @@
+---@class FUseItemData
+---@field Owner AActor

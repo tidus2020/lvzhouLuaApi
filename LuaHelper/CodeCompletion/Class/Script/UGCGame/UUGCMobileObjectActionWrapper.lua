@@ -1,0 +1,2 @@
+---@class UUGCMobileObjectActionWrapper:UUGCMobileActionWrapper
+---@field GetFunctionName:fun():FString

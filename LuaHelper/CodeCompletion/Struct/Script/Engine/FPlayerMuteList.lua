@@ -1,0 +1,3 @@
+---@class FPlayerMuteList
+---@field bHasVoiceHandshakeCompleted bool
+---@field VoiceChannelIdx int32

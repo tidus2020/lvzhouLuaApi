@@ -1,0 +1,3 @@
+---@class FFormationInfo
+---@field Fixed ULuaArrayHelper
+---@field Pattern ULuaArrayHelper

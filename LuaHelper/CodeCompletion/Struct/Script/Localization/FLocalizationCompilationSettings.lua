@@ -1,0 +1,2 @@
+---@class FLocalizationCompilationSettings
+---@field SkipSourceCheck bool

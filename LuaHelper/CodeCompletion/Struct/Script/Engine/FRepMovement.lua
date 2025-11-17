@@ -1,0 +1,11 @@
+---@class FRepMovement
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field bSimulatedPhysicSleep uint8
+---@field bRepPhysics uint8
+---@field bPredictionLocation uint8
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

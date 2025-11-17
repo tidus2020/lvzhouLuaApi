@@ -1,0 +1,7 @@
+---@class EPossessClearState
+---@field SwitchWeaponNone int32
+---@field SwitchPoseStand int32
+---@field SwitchFpp int32
+---@field SwitchTpp int32
+---@field StopSkill int32
+---@field SwitchWeaponNoneWithAnimation int32

@@ -1,0 +1,84 @@
+---@class AEliteProjectile:AActor
+---@field IsStopped:fun():bool
+---@field IsFoor:fun():bool
+---@field IsInWater:fun():bool
+---@field IsExploded:fun():bool
+---@field GetInstanceID:fun():int32
+---@field GetServerInstanceID:fun():int32
+---@field GetClientInstanceID:fun():int32
+---@field SetVelocity:fun(InVelocity:FVector)
+---@field IsBroken:fun():bool
+---@field GetPSCTrail:fun():UParticleSystemComponent
+---@field GetRootCollision:fun():UCapsuleComponent
+---@field GetProjectileMovement:fun():UEliteProjectileMovementComponent
+---@field GetProjectileMesh:fun():UStaticMeshComponent
+---@field GetNearestProjectile fun(WorldContextObject:UObject,Loc:FVector,ProjectileTags:ULuaArrayHelper):AEliteProjectile
+---@field GetAllProjectilesInRangeByTags fun(WorldContextObject:UObject,Loc:FVector,Radius:float,ProjectileTags:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllProjectilesInRange fun(WorldContextObject:UObject,Loc:FVector,Radius:float):ULuaArrayHelper
+---@field GetAllProjectiles fun(WorldContextObject:UObject):ULuaArrayHelper
+---@field RemoveOnProjectileDestroyedHandler fun(InDelegate:ULuaDelegateInDelegate) @生效范围SC; 移除销毁事件
+---@field AddOnProjectileDestroyedHandler fun(InDelegate:ULuaDelegateInDelegate) @生效范围SC; 添加销毁事件
+---@field RemoveOnProjectileSpawnedHandle fun(InDelegate:ULuaDelegateInDelegate)
+---@field AddOnProjectileSpawnedHandle fun(InDelegate:ULuaDelegateInDelegate)
+---@field RemoveOnProjectileExplodedHandler fun(InDelegate:ULuaDelegateInDelegate)
+---@field AddOnProjectileExplodedHandler fun(InDelegate:ULuaDelegateInDelegate)
+---@field FlyTo fun(WorldContextObject:UObject,ProjectileClass:UClass,SpawnTransform:FTransform,To:FVector,LaunchSpeed:float,ProjectileOwner:AActor,ProjectileInstigator:AController):AEliteProjectile
+---@field Launch fun(WorldContextObject:UObject,ProjectileClass:UClass,SpawnTransform:FTransform,ProjectileOwner:AActor,ProjectileInstigator:AController,InitialVelocity:FVector):AEliteProjectile
+---@field GetRemainingTimeBeforeExplosion:fun():float
+---@field IsTimerExplosionProjectile:fun():bool
+---@field GetItemID:fun():int32
+---@field SetAvatarVisible:fun(bNewVisible:bool)
+---@field ReceiveDisableEvent:fun()
+---@field StopProjectile:fun()
+---@field ReceiveProjectileRestarted:fun(InitialVelocity:FVector)
+---@field RestartProjectile:fun(InitialVelocity:FVector)
+---@field Disable:fun()
+---@field Invalidate:fun()
+---@field GetExplosionTime:fun():float
+---@field GetExplodeTimer:fun():float
+---@field SetExplodeTimer:fun(Timer:float)
+---@field GetOwnerCampID:fun():int32
+---@field GetOwnerTeamID:fun():int32
+---@field UnStickyFromComp:fun(StickyComponent:UPrimitiveComponent)
+---@field UnStickyFromActor:fun(StickyActor:AActor)
+---@field RootCollision UCapsuleComponent
+---@field ProjectileMovement UEliteProjectileMovementComponent
+---@field ProjectileMesh UStaticMeshComponent
+---@field RotatingMovement URotatingMovementComponent
+---@field MovementTrailFX UParticleSystemComponent
+---@field HealthSetting FProjectileHealthSetting
+---@field TLOGId int32
+---@field ReplicatedProjectileEvent FProjectileEvent
+---@field ProjectileReplicatedMovement FProjectileRepMovement
+---@field ImpactEffects UEliteProjectileBounceDataAsset
+---@field ImpactEffectsInstance UEliteProjectileBounceDataAsset
+---@field MovementTrailFXMat UMaterialInstance
+---@field MovementTrailFXMatNoOccld UMaterialInstance
+---@field DestroyedFX UParticleSystem
+---@field bCustomizeCountdownUIDisplayTime float
+---@field ItemID int32
+---@field ExplosionDelay float
+---@field ImpactExplosionDelay float
+---@field StoppedExplosionDelay float
+---@field LifeSpanAfterExploded float
+---@field ImpactEffectsInterval float
+---@field bOpenStickyMode bool
+---@field bChangeVehicleAttachBone bool
+---@field DenyStickyTargetsClass ULuaArrayHelper
+---@field bNeedAddToAIWorldCell bool
+---@field MaxAttractTargetNum int32
+---@field UserInterfaceData FProjectileUserInterfaceData
+---@field ExplodeAfterStopped FConditionAndRestriction
+---@field ExplodeOnBroken FConditionAndRestriction
+---@field ExplodeOnImpact FConditionAndRestriction
+---@field ExplodeOnTimer FConditionAndRestriction
+---@field ExplodeOnRemoteControl FConditionAndRestriction
+---@field bNetUseDistanceRelevancy uint8
+---@field bNormalAlignment uint8
+---@field bExploded uint8
+---@field bValid uint8
+---@field SpawnTime float
+---@field ExplosionTime float
+---@field InstigatorController AController
+---@field WeaponExtraParam FName
+---@field AvatarData FProjectileAvatarData

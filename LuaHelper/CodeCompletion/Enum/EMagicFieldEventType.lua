@@ -1,0 +1,6 @@
+---@class EMagicFieldEventType
+---@field OnEnter int32
+---@field OnExit int32
+---@field OnInterval int32
+---@field OnStart int32
+---@field OnEnd int32

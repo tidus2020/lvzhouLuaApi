@@ -1,0 +1,4 @@
+---@class FAIFollowRangeConfig
+---@field FollowRange int32
+---@field FollowRangeScale float
+---@field ChaseSpeedConfig ULuaMapHelper

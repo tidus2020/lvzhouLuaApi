@@ -1,0 +1,4 @@
+---@class EFishHiddenReason
+---@field Culling int32
+---@field FishtankVisiblity int32
+---@field FishtankQuality int32

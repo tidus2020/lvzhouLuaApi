@@ -1,0 +1,2 @@
+---@class ULuaInterface:UInterface
+---@field GetLuaModule:fun():FString

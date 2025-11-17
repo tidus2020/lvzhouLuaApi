@@ -1,0 +1,2 @@
+---@class Buff_Furious_C:UGCMobileBaseBuff_C
+---@field GetLuaModule:fun():FString

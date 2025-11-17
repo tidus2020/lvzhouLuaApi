@@ -1,0 +1,9 @@
+---@class FUserWidgetStyleInfo
+---@field ClassName FName
+---@field RefWidget ULuaArrayHelper
+---@field RefObject ULuaArrayHelper
+---@field BuffSize int32
+---@field WidgetTree UWidgetTree
+---@field bHaveInit bool
+---@field bHaveSaveedOld bool
+---@field TrainsRecoverInfo ULuaArrayHelper

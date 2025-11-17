@@ -1,0 +1,7 @@
+---@class USTExtraVehicleWheel:UVehicleWheel
+---@field GetContactPrimitiveComponent:fun():UPrimitiveComponent
+---@field SuspensionTravelDir FVector
+---@field TireForceOffset FVector
+---@field QueryChannel ECollisionChannel
+---@field LongSlipEffectThreshold float
+---@field LatSlipEffectThreshold float

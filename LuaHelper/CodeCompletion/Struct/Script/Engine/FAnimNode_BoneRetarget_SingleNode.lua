@@ -1,0 +1,4 @@
+---@class FAnimNode_BoneRetarget_SingleNode
+---@field bUseRetargetFeature bool
+---@field bConsiderMasterPoseRetarget bool
+---@field bForceUseBaseSkeletonAsRetargetSource bool

@@ -1,0 +1,7 @@
+---@class EModifyBlackboardDataValueType
+---@field Int int32
+---@field Float int32
+---@field Bool int32
+---@field String int32
+---@field Object int32
+---@field Vector3 int32

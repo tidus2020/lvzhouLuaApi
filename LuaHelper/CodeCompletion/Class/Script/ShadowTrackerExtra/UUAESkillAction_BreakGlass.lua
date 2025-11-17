@@ -1,0 +1,2 @@
+---@class UUAESkillAction_BreakGlass:UUAESkillAction
+---@field DamagePicker UUAESkillPicker

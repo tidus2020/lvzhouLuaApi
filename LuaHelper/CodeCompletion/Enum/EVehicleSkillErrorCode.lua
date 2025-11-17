@@ -1,0 +1,10 @@
+---@class EVehicleSkillErrorCode
+---@field None int32
+---@field Success int32
+---@field CoolDownTimeError int32
+---@field NoUse int32
+---@field SystemError int32
+---@field HaveBlock int32
+---@field NoFuelOrHP int32
+---@field InWater int32
+---@field Fail int32

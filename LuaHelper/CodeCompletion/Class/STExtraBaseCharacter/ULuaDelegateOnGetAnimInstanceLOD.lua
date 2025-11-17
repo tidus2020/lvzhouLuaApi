@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGetAnimInstanceLOD
+---@field Add:fun(Callback:fun(Character:ASTExtraBaseCharacter,ReturnValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraBaseCharacter,ReturnValue:int32),DelegateWrapper:UObject)

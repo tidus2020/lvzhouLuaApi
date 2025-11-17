@@ -1,0 +1,3 @@
+---@class UNavMeshRegionReplaceBuildSpawnActor:UNavMeshRegionReplaceBuildPreProcess
+---@field SpawnActorConfig ULuaArrayHelper
+---@field SpawnedActors ULuaArrayHelper

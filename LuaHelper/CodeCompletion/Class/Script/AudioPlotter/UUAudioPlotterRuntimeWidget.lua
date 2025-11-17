@@ -1,0 +1,11 @@
+---@class UUAudioPlotterRuntimeWidget:UUserWidget
+---@field RegionValueText UTextBlock
+---@field RegionStateText UTextBlock
+---@field CreateButton UButton
+---@field RecordButton UButton
+---@field PauseButton UButton
+---@field DeleteButton UButton
+---@field ShowButton UButton
+---@field RegionValueInput UEditableText
+---@field LoadComboBox UComboBoxString
+---@field RecordTimeRateInput USpinBox

@@ -1,0 +1,8 @@
+---@class UAnimNotifyState_CameraParticle:UAnimNotifyState
+---@field ClearAndStopParticle:fun()
+---@field bHasCameraAnim bool
+---@field ParticleAsset UParticleSystem
+---@field Offset FTransform
+---@field SocketName FName
+---@field ParticleComponent UParticleSystemComponent
+---@field CurrentCameraActor ACameraActor

@@ -1,0 +1,3 @@
+---@class FSTExtraDoorMachineHitBoneDamgeInfo
+---@field BoneStr FString
+---@field DamgeScale float

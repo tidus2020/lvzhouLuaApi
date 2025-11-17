@@ -1,0 +1,5 @@
+---@class EHasCustomNavigableGeometry
+---@field No int32
+---@field Yes int32
+---@field EvenIfNotCollidable int32
+---@field DontExport int32

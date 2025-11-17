@@ -1,0 +1,5 @@
+---@class UBTTask_TeleportToPlayer:UBTTaskNode
+---@field InCheckPlayerRadius float
+---@field InTraceHeightOffset float
+---@field bOnlyTeleportToLand bool
+---@field InMaxTryTimes int32

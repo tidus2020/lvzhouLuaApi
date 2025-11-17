@@ -1,0 +1,26 @@
+---@class ASTExtraFireBalloon:AActor
+---@field SetMoveUpValue:fun(InMoveUpValue:float)
+---@field CanBeDriver:fun(InPawn:APawn):bool
+---@field SetParachuteServerAuthorized:fun(InPawn:APawn)
+---@field GetDriver:fun():APawn
+---@field SetDriver:fun(InPawn:APawn)
+---@field RootCollision UBoxComponent
+---@field AreaBox UBoxComponent
+---@field BalloonMesh UStaticMeshComponent
+---@field Movement UFireBalloonMovementComponent
+---@field MapMarkTypeID int32
+---@field MapMarkFlag EAddMarkFlag
+---@field bIsMapMarkRotation bool
+---@field Driver APawn
+---@field MoveUpValue float
+---@field MovementSmoothMode ELerpInterpolationMode
+---@field MovementSmoothAlpha float
+---@field MoveUpScale float
+---@field bAutoFallOff bool
+---@field AutoFallOffSpeed float
+---@field MoveState EMoveState
+---@field ControlInputVector FVector
+---@field LastControlInputVector FVector
+---@field TickInterval float
+---@field InitialLocation FVector
+---@field CheckOverlapInterval float

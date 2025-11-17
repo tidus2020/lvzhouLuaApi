@@ -1,0 +1,6 @@
+---@class AEliteProjectile_Thermite:AEliteProjectile
+---@field SimulateHit:fun(InHitData:FBulletHitInfoUploadData):bool
+---@field ProactiveDetectDelay float
+---@field ProactiveDetectObjects ULuaArrayHelper
+---@field ProactiveDetectCollisionShapeBP FCollisionShapeBP
+---@field DetectOneTargetSpeed float

@@ -1,0 +1,5 @@
+---@class EAttenuationShape
+---@field Sphere int32
+---@field Capsule int32
+---@field Box int32
+---@field Cone int32

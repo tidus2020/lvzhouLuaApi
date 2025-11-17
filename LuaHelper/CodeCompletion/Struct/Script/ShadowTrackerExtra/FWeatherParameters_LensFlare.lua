@@ -1,0 +1,3 @@
+---@class FWeatherParameters_LensFlare
+---@field bUseLensFlare bool
+---@field HaloMaterial UMaterialInterface

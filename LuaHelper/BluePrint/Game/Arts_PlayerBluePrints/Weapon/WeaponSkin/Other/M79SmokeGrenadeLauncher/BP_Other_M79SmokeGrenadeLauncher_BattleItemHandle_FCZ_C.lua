@@ -1,0 +1,1 @@
+---@class BP_Other_M79SmokeGrenadeLauncher_BattleItemHandle_FCZ_C:BP_Other_M79SmokeGrenadeLauncher_BattleItemHandle_C

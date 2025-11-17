@@ -1,0 +1,4 @@
+---@class UAIOrder_GuardTarget:UAIOrder
+---@field TargetPawn AActor
+---@field Radius float
+---@field Time float

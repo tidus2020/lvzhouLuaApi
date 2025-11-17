@@ -1,0 +1,7 @@
+---@class EStarTypeID
+---@field HYL int32
+---@field WF int32
+---@field CommingHome int32
+---@field Moonlight int32
+---@field TMXH int32
+---@field YLDisco int32

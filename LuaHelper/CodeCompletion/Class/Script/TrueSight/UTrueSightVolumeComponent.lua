@@ -1,0 +1,4 @@
+---@class UTrueSightVolumeComponent:UBoxComponent
+---@field bEnabled bool
+---@field DataTypes ULuaArrayHelper
+---@field OverrideConfig ULuaArrayHelper

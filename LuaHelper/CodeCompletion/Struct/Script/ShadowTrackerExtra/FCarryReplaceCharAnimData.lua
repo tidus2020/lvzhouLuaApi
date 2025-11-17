@@ -1,0 +1,4 @@
+---@class FCarryReplaceCharAnimData
+---@field CharacterAnimType ECharacterAnimType
+---@field PoseAnimList ULuaArrayHelper
+---@field FPPPoseAnimList ULuaArrayHelper

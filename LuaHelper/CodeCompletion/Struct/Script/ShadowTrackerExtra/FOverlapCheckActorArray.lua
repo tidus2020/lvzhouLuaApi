@@ -1,0 +1,4 @@
+---@class FOverlapCheckActorArray
+---@field InActorList ULuaArrayHelper
+---@field OutActorList ULuaArrayHelper
+---@field Comp UOverlapCheckAreaComponent

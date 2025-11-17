@@ -1,0 +1,47 @@
+---@class UVehicleJumpSkillComponent:UVehicleSkillBaseComponent
+---@field UpdateJumpEffect:fun(DeltaTime:float)
+---@field UpdateAttachmentEffectFunc:fun(Active:bool)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field OnClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field SetBindHandle:fun(Handle:UBattleItemHandleBase)
+---@field OnRep_CanUseJump:fun()
+---@field OnBoostJump:fun()
+---@field BoostJumpMulticast:fun()
+---@field CheckCanUseItem:fun():bool
+---@field CheckCanJump:fun():bool
+---@field BoostJumpInternal:fun()
+---@field DoRspUseJump:fun(Code:EVehicleSkillErrorCode)
+---@field RspUseJump:fun(Code:EVehicleSkillErrorCode)
+---@field ReqUseJump:fun(ClientSyncData:FVehicleClientSyncData)
+---@field TryJump:fun()
+---@field UpdateAttachment:fun()
+---@field UpdateCanUseJump:fun(bEnable:bool)
+---@field SetJumpCDTimer:fun(NewValue:float)
+---@field JumpImpulse FVector
+---@field JumpCD float
+---@field JumpMinVelocity float
+---@field JumpCDTimer float
+---@field Sfx_BoostJump UAkAudioEvent
+---@field bVehicleCanUse bool
+---@field bCanUseJump bool
+---@field SkillUIPath FString
+---@field MaxJumpEnableTime float
+---@field CurJumpEnableTimeLift float
+---@field bEnableJumpAttchment bool
+---@field AttchmentActorPath FString
+---@field AttachSocket FName
+---@field AttachTransform FTransform
+---@field AttchmentActor AActor
+---@field LeaveVehicleDisuseItem bool
+---@field ChangeSeatDisuseItem bool
+---@field bClampZVelocity bool
+---@field bAddVelocity bool
+---@field BindingHandle UBattleItemHandleBase
+---@field CanTickJumpEffect bool
+---@field JumpEffectTimer float
+---@field JumpEffectName FName

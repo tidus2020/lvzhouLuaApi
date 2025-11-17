@@ -1,0 +1,2 @@
+---@class ERegionStatsObjectSets
+---@field RegionStatsObjectSets_RunTimeClient int32

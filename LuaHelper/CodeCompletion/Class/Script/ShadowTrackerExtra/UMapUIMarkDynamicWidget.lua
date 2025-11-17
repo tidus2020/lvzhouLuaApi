@@ -1,0 +1,22 @@
+---@class UMapUIMarkDynamicWidget:UMapUIMarkBaseWidget
+---@field Event_ViewTargetChange:fun()
+---@field Event_FindCharacter:fun()
+---@field Event_UpdateUIBPState:fun()
+---@field Event_UIBPDestroy:fun()
+---@field Event_UIBPCreate:fun(ParentState:EMarkParentWidget)
+---@field OnPlayerControllerRespawn:fun(InController:AUAEPlayerController)
+---@field OnViewTargetChange:fun()
+---@field SetVisable:fun(InVisable:bool)
+---@field IsSelf bool
+---@field ArrowPanel UWidget
+---@field NeedUpdateRotator bool
+---@field bAutoSizeContent bool
+---@field bFindCharacterInTick bool
+---@field FindCharacterInterval float
+---@field bAlwaysVisible bool
+---@field WidgetZOrider uint32
+---@field LuaPath FString
+---@field CachedPlayerKey uint32
+---@field UsePlayerState bool
+---@field TargetCharacter ASTExtraCharacter
+---@field TargetPlayerState ASTExtraPlayerState

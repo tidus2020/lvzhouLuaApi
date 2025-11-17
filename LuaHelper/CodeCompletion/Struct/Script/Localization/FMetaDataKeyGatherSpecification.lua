@@ -1,0 +1,4 @@
+---@class FMetaDataKeyGatherSpecification
+---@field MetaDataKey FMetaDataKeyName
+---@field TextNamespace FString
+---@field TextKeyPattern FMetaDataTextKeyPattern

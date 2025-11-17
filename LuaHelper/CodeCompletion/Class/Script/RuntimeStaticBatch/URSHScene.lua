@@ -1,0 +1,4 @@
+---@class URSHScene:UObject
+---@field CellMap ULuaMapHelper
+---@field ObjectToCellMap ULuaMapHelper
+---@field Handler URSHHandler

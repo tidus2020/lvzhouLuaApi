@@ -1,0 +1,2 @@
+---@class UBTTaskNode_FindNearestElevator:UBTTaskNode
+---@field NearestElevator FBlackboardKeySelector

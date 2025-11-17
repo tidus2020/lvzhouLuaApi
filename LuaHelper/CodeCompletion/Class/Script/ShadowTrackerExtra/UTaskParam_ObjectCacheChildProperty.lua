@@ -1,0 +1,6 @@
+---@class UTaskParam_ObjectCacheChildProperty:UTaskParamBase
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field TaskObjectCacheType ETaskObjectCacheType
+---@field ObjectCacheClassSelector FTaskPropertySelector
+---@field ObjectCacheChildPropertyType ETaskParamType
+---@field ObjectCachePropertySelector FTaskPropertySelector

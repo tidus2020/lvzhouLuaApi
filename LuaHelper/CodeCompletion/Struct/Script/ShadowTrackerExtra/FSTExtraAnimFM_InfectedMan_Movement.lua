@@ -1,0 +1,27 @@
+---@class FSTExtraAnimFM_InfectedMan_Movement
+---@field bs_BSUseForSprintStop UBlendSpace
+---@field as_SprintStopAnim_Right UAnimSequence
+---@field as_SprintStopAnim_Left UAnimSequence
+---@field f_SprintSpeedToTriggerStop float
+---@field f_SprintStopAnimTime_BlendOut float
+---@field b_UseInputInterruptSprintStop bool
+---@field b_AnimListChangeInterruptSprintStop bool
+---@field b_UseMontageInterruptSprintStop bool
+---@field b_UseSprintStopMontageWhiteList bool
+---@field SprintStopMontageWhiteList ULuaArrayHelper
+---@field b_UseSprintStopInterruptCD bool
+---@field f_SprintStopInterruptCD float
+---@field v_MoveVelocityInWorldSpace FVector
+---@field v_LastMoveVelocityInWorldSpace FVector
+---@field b_IsSprintStop_PlayAnim bool
+---@field b_IsSprintStop_PlayAnimDelay bool
+---@field as_SprintStopAnim UAnimSequence
+---@field f_SprintStop_PlayTime float
+---@field b_MovingOnGround bool
+---@field b_MovingOnGroundAndMovable bool
+---@field b_IsSprinting bool
+---@field b_IsLastSprint bool
+---@field b_IsLeftFoot bool
+---@field b_IsLeftFootStop bool
+---@field f_SprintStopAnimTime_Left float
+---@field f_SprintStopAnimTime_Right float

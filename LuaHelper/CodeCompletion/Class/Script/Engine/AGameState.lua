@@ -1,0 +1,9 @@
+---@class AGameState:AGameStateBase
+---@field GetGameModeGeneralDataAsset:fun():UGameModeGeneralDataAsset
+---@field GetGeneralCampRelation:fun(CampAID:int32,CampBID:int32):ECampRelation
+---@field GetGeneralCampNameByCampID:fun(CampID:int32):FString
+---@field OnRep_ElapsedTime:fun()
+---@field OnRep_MatchState:fun()
+---@field MatchState FName
+---@field PreviousMatchState FName
+---@field ElapsedTime int32

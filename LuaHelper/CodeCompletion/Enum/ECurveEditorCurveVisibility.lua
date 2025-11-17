@@ -1,0 +1,4 @@
+---@class ECurveEditorCurveVisibility
+---@field AllCurves int32
+---@field SelectedCurves int32
+---@field AnimatedCurves int32

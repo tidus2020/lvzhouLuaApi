@@ -1,0 +1,2 @@
+---@class UHeroModeComponent:UGameModeBaseComponent
+---@field SendHeroEquipFlow:fun(PlayerKey:uint32,HeroEquipFlowInfo:FHeroEquipFlowInfo)

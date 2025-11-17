@@ -1,0 +1,16 @@
+---@class USwitchDSProxy:UGameModeBaseComponent
+---@field LuaReceiveMultiDSSwitchPlayerRsp:fun(ConnectionID:int32,InstanceID:uint64,UID:uint64,PlayerKey:uint32,GuidMapping:FString)
+---@field LuaReceiveGetMultiDSDataRsp:fun(ConnectionID:int32,UID:uint64,Sequence:int32,Result:FString,DSData:FString)
+---@field MultiDSSwitchInPlayer:fun(ConnectionID:int32,UID:uint64,InMaxSequence:int32)
+---@field MultiDSSwitchOutPlayer:fun(ConnectionID:int32,UID:uint64)
+---@field LuaReceiveGetMultiDSDataReq:fun(ConnectionID:int32,UID:uint64,Sequence:int32)
+---@field OnChannelError:fun(Channel:USwitchDSChannel,ErrMsg:FString)
+---@field OnChannelFinishSwitchIn:fun(Channel:USwitchDSChannel)
+---@field OnChannelFinishSwitchOut:fun(Channel:USwitchDSChannel)
+---@field get_ds_data_rsp:fun(UID:uint64,Sequence:int32,Result:FString,DSData:FString)
+---@field save_ds_data_rsp:fun(UID:uint64,Sequence:int32,Result:FString)
+---@field switch_ds_req:fun(UID:uint64)
+---@field OnPlayerRealExit:fun(PC:AUAEPlayerController)
+---@field SwitchInPlayer:fun(UID:uint64,InMaxSequence:int32)
+---@field SwitchOutPlayer:fun(UID:uint64)
+---@field OpenChannels ULuaArrayHelper

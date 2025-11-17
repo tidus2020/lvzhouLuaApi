@@ -1,0 +1,1 @@
+---@class UEventDataCollectionKeys_PlaneCarrying:UEventDataCollectionKeys_PlaneSegment

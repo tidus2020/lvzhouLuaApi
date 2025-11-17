@@ -1,0 +1,4 @@
+---@class FGameModeWeaponModuleSchemeConfig
+---@field GameModeNameList ULuaArrayHelper
+---@field SchemeTypeAndNameMap ULuaMapHelper
+---@field DefaultSchemeType EGameModeWeaponModuleSchemeType

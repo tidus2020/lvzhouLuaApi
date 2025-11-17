@@ -1,0 +1,3 @@
+---@class ESmartPhotographerMode
+---@field Photo int32
+---@field Video int32

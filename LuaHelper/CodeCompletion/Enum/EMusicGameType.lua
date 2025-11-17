@@ -1,0 +1,4 @@
+---@class EMusicGameType
+---@field NoneMusic int32
+---@field DrumMusic int32
+---@field ElectricMusic int32

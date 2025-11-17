@@ -1,0 +1,4 @@
+---@class EPEBuffDurationType
+---@field PEBuffDurationType_Normal int32
+---@field PEBuffDurationType_ReduceStackAndRefresh int32
+---@field PEBuffDurationType_IndependentCount int32

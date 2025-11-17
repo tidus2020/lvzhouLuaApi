@@ -1,0 +1,52 @@
+---@class USurfBoardComp:UActorComponent
+---@field MulticastEnableUprightConstraint:fun(bEnable:bool)
+---@field HandleOnUpdateEffects:fun(DeltaTime:float)
+---@field HandleOnVehicleEnterServer:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnRep_SurfBoardState:fun()
+---@field ClientSetSurfBoardState:fun(InState:ESurfBoardState)
+---@field ServerSetSurfBoardState:fun(InState:ESurfBoardState)
+---@field Prone:fun()
+---@field VehicleJump:fun()
+---@field ShouldCheckAntiCheat bool
+---@field SpeedThresholds float
+---@field JumpImpulse float
+---@field JumpImpulseBig float
+---@field MaxStateTime_Jump float
+---@field RealStateTime_Jump float
+---@field FloorInWaterLow float
+---@field HalfInWaterLow float
+---@field RealInWaterLow float
+---@field MaxHalfInWaterLowTime float
+---@field JumpCeilingHeight float
+---@field HalfJumpHeight float
+---@field RealJumpHeight float
+---@field MaxInHalfJumpHeightTime float
+---@field MaxSpeed float
+---@field RealMaxSpeed float
+---@field InWaterTolerance float
+---@field LeaveFlyPointNum int32
+---@field FlyingStateMinTime float
+---@field bShouldDoAutoExitCheck bool
+---@field PersistanceLeaveWaterTimeThreshold float
+---@field AutoExitHeightThreshold float
+---@field HitTestToSeaLevelBias float
+---@field MaxProneTime float
+---@field CanProne bool
+---@field SurfBoardState ESurfBoardState
+---@field bNoSkeletonUpdate bool
+---@field JumpDelayTime float
+---@field bSurfboardFlying bool
+---@field SurfboardFlyingCurve UCurveFloat
+---@field bSurfboardRoll bool
+---@field SurfboardRollSpeedThreshold float
+---@field SurfboardRollCurve_WithThrottle UCurveFloat
+---@field SurfboardRollCurve_WithoutThrottle UCurveFloat
+---@field SurfboardRollSpeed float
+---@field SurfboardTargetRoll float
+---@field SurfboardCurrentRoll float
+---@field bDisableSurfboardSteeringInAir bool
+---@field InWaterPointsNum_DisableSteering int32
+---@field bEnableBreakUprightConstraintOnLand bool
+---@field bEnableFallingAnim bool
+---@field FallingAnimLeaveWaterTime float
+---@field FallingAnimLeaveWaterHeight float

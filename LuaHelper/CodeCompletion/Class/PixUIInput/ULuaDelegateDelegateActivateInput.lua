@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegateActivateInput
+---@field Add:fun(Callback:fun(keyboardType:EPxKeyboardTypes,defaultText:FString,hintText:FString,selectionStart:int32,selectionEnd:int32,box2dTextBound:FBox2D,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(keyboardType:EPxKeyboardTypes,defaultText:FString,hintText:FString,selectionStart:int32,selectionEnd:int32,box2dTextBound:FBox2D,ReturnValue:bool),DelegateWrapper:UObject)

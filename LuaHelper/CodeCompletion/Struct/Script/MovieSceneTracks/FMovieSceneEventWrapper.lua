@@ -1,0 +1,2 @@
+---@class FMovieSceneEventWrapper
+---@field SceneEvent FMovieSceneEvent

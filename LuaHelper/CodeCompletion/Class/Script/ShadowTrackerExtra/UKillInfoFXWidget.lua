@@ -1,0 +1,3 @@
+---@class UKillInfoFXWidget:UUAEUserWidget
+---@field PlayFXAnimation:fun()
+---@field SpaceIndex int32

@@ -1,0 +1,5 @@
+---@class UCookerStats:UObject
+---@field Assets ULuaArrayHelper
+---@field SizeBefore float
+---@field SizeAfter float
+---@field Path FString

@@ -1,0 +1,3 @@
+---@class UUAESkillAction_ActionWithSwitch:USTExtraBuffAction
+---@field Switch UClass
+---@field Actions ULuaArrayHelper

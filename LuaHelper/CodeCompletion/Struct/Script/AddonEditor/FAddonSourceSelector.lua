@@ -1,0 +1,4 @@
+---@class FAddonSourceSelector
+---@field Source UClass
+---@field SourceObjectReference UObject
+---@field SourceObjectReferenceGuid FGuid

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInterp2ToStopDelegate
+---@field Add:fun(Callback:fun(Sender:UInterpToMovementComponent2,ImpactResult:FHitResult,Time:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UInterpToMovementComponent2,ImpactResult:FHitResult,Time:float),DelegateWrapper:UObject)

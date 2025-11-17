@@ -1,0 +1,6 @@
+---@class FLevelSequenceTrackSettings
+---@field MatchingActorClass FSoftClassPath
+---@field DefaultTracks ULuaArrayHelper
+---@field ExcludeDefaultTracks ULuaArrayHelper
+---@field DefaultPropertyTracks ULuaArrayHelper
+---@field ExcludeDefaultPropertyTracks ULuaArrayHelper

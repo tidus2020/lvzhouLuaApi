@@ -1,0 +1,4 @@
+---@class ERenderDynamicStyle
+---@field Default int32
+---@field GuidedMissile int32
+---@field SceneToGrayOnDeath int32

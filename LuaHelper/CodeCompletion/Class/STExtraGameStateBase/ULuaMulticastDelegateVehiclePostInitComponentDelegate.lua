@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehiclePostInitComponentDelegate
+---@field Add:fun(Callback:fun(Vehicle:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Vehicle:AActor),DelegateWrapper:UObject)

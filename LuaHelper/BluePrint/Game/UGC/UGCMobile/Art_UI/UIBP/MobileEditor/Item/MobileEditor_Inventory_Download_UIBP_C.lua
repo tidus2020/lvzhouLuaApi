@@ -1,0 +1,9 @@
+---@class MobileEditor_Inventory_Download_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field HorizontalBox_0 UHorizontalBox
+---@field Image_No UImage
+---@field NewButton_Download UNewButton
+---@field TextBlock_Branching UTextBlock
+---@field TextBlock_PackageSize UTextBlock
+---@field TextBlock_Progress UTextBlock
+---@field WidgetSwitcher_Download UWidgetSwitcher

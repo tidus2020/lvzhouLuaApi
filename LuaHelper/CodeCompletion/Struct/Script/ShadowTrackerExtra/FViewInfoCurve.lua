@@ -1,0 +1,4 @@
+---@class FViewInfoCurve
+---@field DistanceThreshold float
+---@field AdditiveCameraViewInfo FMinimalViewInfo
+---@field FOVCurve UCurveFloat

@@ -1,0 +1,1 @@
+---@class UNativeGameAttributeGroup_Character:UGameAttributeGroup

@@ -1,0 +1,4 @@
+---@class UBehaviorTreeGraphNode:UAIGraphNode
+---@field Decorators ULuaArrayHelper
+---@field Services ULuaArrayHelper
+---@field bInjectedNode uint8

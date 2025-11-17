@@ -1,0 +1,13 @@
+---@class FFolkCustomsPlayerConfig
+---@field AnimSubSlotName FName
+---@field PlayerAnim UClass
+---@field EnablePlayerAnimFollowDriver bool
+---@field bAttachToMesh bool
+---@field RelativeTransform FTransform
+---@field PlayerAttachSocket FName
+---@field LeftHandAttachSocket FName
+---@field RightHandAttachSocket FName
+---@field PlayerHideBoneName FName
+---@field SyncAnimMontageList ULuaArrayHelper
+---@field DefaultPose UAnimationAsset
+---@field AdditionalPoses ULuaArrayHelper

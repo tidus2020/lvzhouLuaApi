@@ -1,0 +1,134 @@
+---@class ASTExtraSplicedTrain:ASTExtraVehicleBase
+---@field OnRep_SyncTrainInitTransform:fun()
+---@field UpdateCabinShapeTrans:fun(Cabin:ASTExtraSplicedTrain)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field TickDynamicDamping:fun(DeltaTime:float)
+---@field GetTrainCharacterController:fun():ASTExtraPlayerController
+---@field GetErrorCodeTipsID:fun(ErrorCode:ESplicedTrainLinkErrorCode):int32
+---@field OnTickReqConnect:fun(MasterVehicle:ASTExtraSplicedTrain,DeltaTime:float)
+---@field CanUseSeat:fun(SeatType:ESTExtraVehicleSeatType,InSeatIndex:int32):bool
+---@field SpliceTrainPostTickEvent:fun(DeltaTime:float)
+---@field SpliceTrainTickEvent:fun(DeltaTime:float)
+---@field GetRotationInputDir:fun():FVector
+---@field OnVehicleTakeDamage:fun(Damage:float)
+---@field OnServerExitVehicleEvent:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field CheckInWater:fun():bool
+---@field CanUseReplicatedYaw:fun(Cabin:ASTExtraSplicedTrain):bool
+---@field GetServerReplicatedTransform:fun():FTransform
+---@field ProcessReConnectEvent:fun()
+---@field ProcessSingleCabinYaw:fun(ParentYaw:float,SplicedTrain:ASTExtraSplicedTrain,DeltaTime:float):float
+---@field ProcessCabin:fun(DeltaTime:float)
+---@field TestSplicedTrain:fun(Veh:ASTExtraSplicedTrain,Result:FHitResult):FHitResult
+---@field SetLeftConnectCDTime:fun(LeftTime:float,bForceUpdate:bool)
+---@field OnTrainStateChangeOnClient:fun(LastState:ESplicedTrain)
+---@field OnRep_TrainState:fun(LastState:ESplicedTrain)
+---@field SetTrainState:fun(NewState:ESplicedTrain)
+---@field OnRep_MasterTrain:fun()
+---@field GetLastTrain:fun():ASTExtraSplicedTrain
+---@field GetMasterTrain:fun():ASTExtraSplicedTrain
+---@field CanConnected:fun():bool
+---@field SetMasterTrain:fun(NewValue:ASTExtraSplicedTrain)
+---@field OnRep_TrainList:fun()
+---@field TrainListUpdateEvent:fun()
+---@field NetUpdateTrainList:fun()
+---@field BeforeProcessTrainList:fun()
+---@field OnRep_ConnectTargetVehicleUID:fun()
+---@field SetConnectTargetVehicleUID:fun(UID:int32)
+---@field OpenSunRoofInDS:fun(IsLeanOut:bool)
+---@field EnableSunRoofCollision:fun(bEnable:bool)
+---@field OnRep_SunRoofOpen:fun()
+---@field SetSunRoofState:fun(bOpen:bool)
+---@field ClearShapeOnOtherTrain:fun()
+---@field ClearAllTrainShape:fun()
+---@field RemoveTrainShapeOnly:fun(ReqCabinTrain:ASTExtraSplicedTrain)
+---@field RemoveTrainShape:fun(ReqCabinTrain:ASTExtraSplicedTrain,bNeedRemoveKey:bool)
+---@field AddTrainShape:fun(ReqCabinTrain:ASTExtraSplicedTrain)
+---@field UpdateTrainLastTransform:fun()
+---@field CanLinkTrain:fun(ReqMasterTrain:ASTExtraSplicedTrain):ESplicedTrainLinkErrorCode
+---@field TestFinalLocValid:fun(TargetLastTrain:ASTExtraSplicedTrain,ReqTrain:ASTExtraSplicedTrain):bool
+---@field TickReqConnect:fun(DeltaTime:float):ESplicedTrainLinkErrorCode
+---@field OnBreakTrainEvent:fun()
+---@field DoBreakTrain:fun(ReqMasterTrain:ASTExtraSplicedTrain,ReqCabinTrain:ASTExtraSplicedTrain,ForceBreak:bool):ESplicedTrainLinkErrorCode
+---@field OnConnectTrainEvent:fun()
+---@field DoConnectTrain:fun(ReqMasterTrain:ASTExtraSplicedTrain,ReqCabinTrain:ASTExtraSplicedTrain):ESplicedTrainLinkErrorCode
+---@field ReqConnectEvent:fun(ReqMasterTrain:ASTExtraSplicedTrain)
+---@field GetTargetTrain:fun():ASTExtraSplicedTrain
+---@field CanShowConnectBtn:fun():bool
+---@field ServerAuthorizeEvent:fun():bool
+---@field SendToServerClientInitOK:fun()
+---@field AntiGravityMovement UAntiGravityVehicleMovementComponent
+---@field AttachSocket FName
+---@field ChildYawLimit float
+---@field CabinTrainPhysxShapes ULuaMapHelper
+---@field LastFrameCabinTransform ULuaMapHelper
+---@field CabinRelativeTransArray ULuaArrayHelper
+---@field TrainSunRoofLocalLocation FVector
+---@field TrainSunOffsetTolerance float
+---@field bSunRoofOpen bool
+---@field MaxConnectTrainNum int32
+---@field TrainCabinActorSocketName ULuaArrayHelper
+---@field TrainCabinShapeSocketName ULuaArrayHelper
+---@field ForwardLinkLocationToCenterDist float
+---@field BackwardSocket FName
+---@field BackwardSocketOffset FVector
+---@field LinkedPhyiscsType ECollisionEnabled
+---@field ConnectTargetVehicleUID int32
+---@field TrainList ULuaArrayHelper
+---@field HPBeforeConnect float
+---@field DefaultMaxHP float
+---@field DamageFactorArray ULuaArrayHelper
+---@field TestOverlapExtent FVector
+---@field TestOverlapOffset FVector
+---@field SweepTestDistance float
+---@field CurMasterTrain ASTExtraSplicedTrain
+---@field LastSpliedTrainTrans FTransform
+---@field bLastCabinOverLap bool
+---@field bCabinOverLapWithVehicle bool
+---@field bKeepCabinPhysxShapeUpdateShape bool
+---@field TrainState ESplicedTrain
+---@field MaxYawDiff float
+---@field YawInterpSpeed float
+---@field YawInterpCurveBySpeed UCurveFloat
+---@field MaxPitchDiff float
+---@field bClampPitch bool
+---@field CanConnectTrainAngel float
+---@field CanConnectTrainDistance float
+---@field ConnectTrainFinishDistance float
+---@field ProbeChannel ECollisionChannel
+---@field ProbeSize float
+---@field DistanceReasonCantConnectTips int32
+---@field BlockReasonCantConnectTips int32
+---@field ConnectStateAdditionVelocity float
+---@field ConnectStateYawInterpSpeed float
+---@field ConnectStateYawThreshold float
+---@field CabinTrainProfileName FName
+---@field CabinCollisionChannel ECollisionChannel
+---@field NormalTrainProfileName FName
+---@field NormalCollisionChannel ECollisionChannel
+---@field OverLapTestChannel ECollisionChannel
+---@field LastConnectTime float
+---@field ConnectTrainCDTime float
+---@field LeftConnectCDTime float
+---@field bUseServerYaw bool
+---@field UseServerYawDistanceThreshold float
+---@field UseServerYawVelocityThreshold float
+---@field UserServerYawInterpSpeed float
+---@field bEnableProcessConnectEvent bool
+---@field bWeldShape bool
+---@field bUseAttach bool
+---@field bDisableCollision bool
+---@field bDisableCameraChannel bool
+---@field bIgnorePostNetReceiveLocationAndRotation bool
+---@field bImmediateConnect bool
+---@field bAddDynamicCollison bool
+---@field bOpenTestOverlap bool
+---@field bOpenTestOverlapContinueCalcPitch bool
+---@field bUpdateLastTransInPostTick bool
+---@field TestPointNumInWater int32
+---@field MaxDSControlTime float
+---@field CurDSControlTimeLeft float
+---@field ServerPreventPenetratingCorrect bool
+---@field ClearVelocityWhenPrevent bool
+---@field SyncTrainInitTransform ULuaArrayHelper
+---@field bNeedUseInitTransform bool
+---@field InitCabinDiffThreshold int32

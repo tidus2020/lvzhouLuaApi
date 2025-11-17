@@ -1,0 +1,7 @@
+---@class FUGCItemSpawnerItemConfig
+---@field ConfigMode EUGCItemSpawnerConfigMode @刷出物资的配置方式
+---@field ItemID int32 @使用物资ID模式时，物资的ID
+---@field ItemCount int32 @使用物资ID模式时，物资的数量
+---@field DropID int32 @使用掉落表模式时，掉落表的ID
+---@field DropGroupID int32 @使用掉落组表模式时，掉落组表的ID
+---@field CustomParam ULuaMapHelper @使用自定义模式时，用于自定义的ID

@@ -1,0 +1,16 @@
+---@class UBTReuseListNew:UUAEUserWidget
+---@field RefreshList:fun(force:bool)
+---@field BindScrollEvent:fun(ScrollBox:UCustomScrollBox)
+---@field ModifyLogicPanel:fun(LogicCount:int32)
+---@field ModifyFakeItemToPanel:fun(LogicPanel:UPanelWidget,LogicID:int32,LogicItemNum:int32)
+---@field itemUpdateDelegate ULuaMulticastDelegateitemUpdateDelegate
+---@field ListC UCustomScrollBox
+---@field customItemPool FTReuseCustomItemPool
+---@field fakeItemPool FTReuseFakeItemPool
+---@field ActivedFakeItemList ULuaArrayHelper
+---@field customItemClass UClass
+---@field customLogicClass UClass
+---@field maxCustomItemNum int32
+---@field maxCustomLogicNum int32
+---@field createCustomItemSpan float
+---@field defaultCustomItemSize FVector2D

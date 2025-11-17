@@ -1,0 +1,3 @@
+---@class EShowBindConfigData_BindingType
+---@field Character int32
+---@field Mesh int32

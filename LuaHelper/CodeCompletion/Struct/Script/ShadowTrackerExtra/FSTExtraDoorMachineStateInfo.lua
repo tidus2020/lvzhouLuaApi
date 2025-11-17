@@ -1,0 +1,4 @@
+---@class FSTExtraDoorMachineStateInfo
+---@field State ESTExtraDoorMachineState
+---@field Time float
+---@field OwnerCharacter ASTExtraPlayerCharacter

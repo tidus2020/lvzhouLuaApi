@@ -1,0 +1,15 @@
+---@class ASceneRenderActorBase:AActor
+---@field GetCharacterInfoWidgetComponent:fun():UWidgetComponent
+---@field GetCurrentCharacterCaptureComponent:fun():USceneCaptureComponent2D
+---@field GetCurrentCharacterAvatarComponent:fun():UAvatarComponent
+---@field OnDestroyRenderActor:fun()
+---@field OnRefreshCountDownValue:fun(CountDown:int32,TotalCountDown:int32)
+---@field OnRefreshAvatarInfoBlueprint:fun(Gender:int32,ItemList:ULuaArrayHelper)
+---@field CurrentRenderCharacter ASTExtraLobbyCharacter
+---@field ActorType ESceneRenderActorType
+---@field ActorTag FString
+---@field Order int32
+---@field RTMaterialInstance UObject
+---@field CurrentCharacterAvatarComponent UAvatarComponent
+---@field CurrentCharacterCaptureComponent USceneCaptureComponent2D
+---@field CharacterInfoWidgetCompoent UWidgetComponent

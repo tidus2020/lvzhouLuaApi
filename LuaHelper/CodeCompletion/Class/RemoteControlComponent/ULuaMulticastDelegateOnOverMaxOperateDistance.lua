@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOverMaxOperateDistance
+---@field Add:fun(Callback:fun(Dis:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Dis:float),DelegateWrapper:UObject)

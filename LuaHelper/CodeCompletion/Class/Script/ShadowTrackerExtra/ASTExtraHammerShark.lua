@@ -1,0 +1,66 @@
+---@class ASTExtraHammerShark:ASTExtraAircraftVehicleBase
+---@field UpdatePassengerLeanOutState:fun()
+---@field RefreshAboveWaterParticleTrans:fun(DeltaTime:float)
+---@field TickUpdateWaterEffect:fun(DeltaTime:float)
+---@field UpdateCockpitCollision:fun()
+---@field BPCheckCanRepair:fun(NewRepair:bool):bool
+---@field CheckCanRepair:fun(NewRepair:bool,ShowTips:bool):ESTExtraHammerSharkRepairCheckResult
+---@field ReqHammerSharkRepair:fun(NewRepair:bool)
+---@field BPOnRep_RepairState:fun()
+---@field SetRepairing:fun(NewRepair:ESTExtraHammerSharkRepairState)
+---@field OnRep_RepairState:fun()
+---@field HandleLocalInWaterChange:fun()
+---@field IsSharkTotalInWater:fun():bool
+---@field SetLocalHammerSharkInWater:fun(NewInWater:ESTExtraHammerSharkInWaterState)
+---@field BPOnRep_HammerSharkInWater:fun()
+---@field SetHammerSharkInWater:fun(NewInWater:ESTExtraHammerSharkInWaterState)
+---@field OnRep_HammerSharkInWater:fun()
+---@field OnRep_IDIPRepairCD:fun()
+---@field SetIDIPRepairCD:fun(NewIDIPRepairCD:float)
+---@field OnRep_IDIPMaxDistanceToLand:fun()
+---@field SetIDIPMaxDistanceToLand:fun(NewIDIPMaxDistanceToLand:float)
+---@field GetRealForwardSpeed:fun():float
+---@field GetHammerSharkMovementComp:fun():USTExtraHammerSharkMovementComp
+---@field OnEntirelyUnderWaterChanged:fun(IsUnderWater:bool)
+---@field IsEnableInputs:fun():bool
+---@field OnEngineStart:fun()
+---@field IDIPMaxDistanceToLand float
+---@field IDIPRepairCD float
+---@field HammerSharkInWater ESTExtraHammerSharkInWaterState
+---@field LocalHammerSharkInWater ESTExtraHammerSharkInWaterState
+---@field RepairState ESTExtraHammerSharkRepairState
+---@field RepairCD float
+---@field CurRepairCD float
+---@field StartRepairTime float
+---@field RepairTime float
+---@field EndRepairTime float
+---@field CurRepairStateTime float
+---@field LastRecoverTime float
+---@field RecoverInterval float
+---@field RecoverHPPercentOnce float
+---@field RepairSpeedThreshold float
+---@field EnableWaterEngineSfx bool
+---@field Sfx_EngineLoop_Team_InWater UAkAudioEvent
+---@field Sfx_EngineLoop_InWater UAkAudioEvent
+---@field Sfx_EngineStart_InWater UAkAudioEvent
+---@field Sfx_EngineStop_InWater UAkAudioEvent
+---@field LinearDamping_Air float
+---@field LinearDamping_Touch float
+---@field LinearDamping_Water float
+---@field AngularDamping_Air float
+---@field AngularDamping_Touch float
+---@field AngularDamping_Water float
+---@field CockpitShapeIndex_Air ULuaArrayHelper
+---@field CockpitShapeIndex_Water ULuaArrayHelper
+---@field AboveWaterParticleXOffsetCurve UCurveFloat
+---@field AboveWaterParticleZOffset float
+---@field AboveWaterParticleLerpSpeed float
+---@field LastFrameAboveWaterParticleRelativeLoc FVector
+---@field OutWaterPassengerAnimCompTag FName
+---@field InWaterPassengerAnimCompTag FName
+---@field ShouldDynamicChangeWeaponHoldTypeByWater bool
+---@field OutWaterWeaponHoldType EVHSeatWeaponHoldType
+---@field InWaterWeaponHoldType EVHSeatWeaponHoldType
+---@field ServerAuthorizeSpeed_Land FVector2D
+---@field ServerAuthorizeSpeed_WaterSurface FVector2D
+---@field ServerAuthorizeSpeed_Water FVector2D

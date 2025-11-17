@@ -1,0 +1,4 @@
+---@class UAppleARKitPlaneAnchor:UAppleARKitAnchor
+---@field GetTransformToCenter:fun():FTransform
+---@field GetExtent:fun():FVector
+---@field GetCenter:fun():FVector

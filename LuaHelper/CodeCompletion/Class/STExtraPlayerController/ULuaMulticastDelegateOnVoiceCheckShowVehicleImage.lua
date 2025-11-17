@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVoiceCheckShowVehicleImage
+---@field Add:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,Alpha:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,Alpha:float),DelegateWrapper:UObject)

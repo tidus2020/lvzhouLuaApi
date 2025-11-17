@@ -1,0 +1,137 @@
+---@class UVehicleControlPanelUI:UUAEUserWidget
+---@field IsExtraInterfaceUI:fun(Widget:UUserWidget):bool
+---@field CreateVehicleExtraUIAsync:fun(InPathName:FString,InContextObject:UObject,InCreatedDelegate:ULuaDelegateInCreatedDelegate)
+---@field UnLoadVehicleUIStyle:fun()
+---@field LoadVehicleUIStyle:fun()
+---@field LuaTick:fun(DeltaTime:float)
+---@field ReceiveInitLua:fun()
+---@field UpdateCruiseControlUI:fun()
+---@field RemoveExtraCustomUIWidget:fun(UIPath:FString)
+---@field ShowExtraCustomUIWidget:fun(UIPath:FString,bDriver:bool)
+---@field GetActivateTouchInterface:fun(DefaultTouchInterface:UTouchInterface):UTouchInterface
+---@field ResetVehicleUISkin:fun(Force:bool)
+---@field ApplyVehicleUISkinJoyStick:fun(NewVehicleUISkin:UVehicleUISkin)
+---@field ApplyPCVerVehicleUISkin:fun(PCVerNewVehicleUISkinPath:FSoftObjectPath,Force:bool)
+---@field ApplyVehicleUISkin:fun(NewVehicleUISkin:UVehicleUISkin,Force:bool)
+---@field ApplyCustomWidgetVehicleUISkin:fun(UIWidget:UUAEUserWidget)
+---@field ApplyAllCustomWidgetVehicleUISkin:fun()
+---@field MannualRegisterCustomWidget:fun(Parent:UUAEUserWidget,CustomWidget:UWidget)
+---@field AutoRegisterCustomWidget:fun(Parent:UUAEUserWidget,WidgetName:FString):FString
+---@field ApplySingleCustomWidgetVehicleUISkin:fun(CustomWidget:UWidget):bool
+---@field ApplySingleImageVehicleUISkin:fun(Image:UImage):bool
+---@field ApplySingleBtnVehicleUISkin:fun(Btn:UButton):bool
+---@field ApplyImageVehicleUISkin:fun(ImageMap:ULuaMapHelper,NewImageBrushList:ULuaArrayHelper):ULuaArrayHelper
+---@field ApplyButtonVehicleUISkin:fun(ButtonMap:ULuaMapHelper,NewButtonStyleList:ULuaArrayHelper):ULuaArrayHelper
+---@field ApplySteerWheelVehicleUISkin:fun(SkinConfig:UVehicleUISkin)
+---@field ApplyJoyStickModeVehicleUISkin:fun(SkinConfig:UVehicleUISkin)
+---@field ApplyButtonModeVehicleUISkin:fun(SkinConfig:UVehicleUISkin)
+---@field InitVehicleUISkinWidgetMap:fun(DefaultSkinConfig:UVehicleUISkin)
+---@field ShouldShowDynamicPendantUI:fun():bool
+---@field ShouldShowSwappingSiblingAvatarUI:fun():bool
+---@field ShouldShowHolographicEffectUI:fun():bool
+---@field ShouldShowTankTurnUI:fun():bool
+---@field ShouldShowConvertibleUI:fun():bool
+---@field ShouldShowEnjoyVoicePanel:fun():bool
+---@field PrintVehicleUILog:fun(InString:FString)
+---@field InitNameToWidget:fun()
+---@field UpdateUITextureConfig:fun()
+---@field GetCanvasPanel_Mode2_Right_Speedup:fun():UWidget
+---@field ResetAllPanelNativeEvent:fun(DriverLastWeaponPanel:UUAEUserWidget)
+---@field UpdateGUISeatsInternal:fun(TargetSeatList:ULuaArrayHelper,TargetSeatTagList:ULuaArrayHelper,Vehicle:ASTExtraVehicleBase):ULuaArrayHelper:ULuaArrayHelper
+---@field GetCurVehicle:fun():ASTExtraVehicleBase
+---@field GetVehicleUserComp:fun():UVehicleUserComponent
+---@field NowIsVehicleTypes:fun(TargetArray:ULuaArrayHelper):bool
+---@field NowIsVehicleType:fun(TargetVehicleType:ESTExtraVehicleType):bool
+---@field UpdateGUISeatsNativeEvent:fun(Seats:ULuaArrayHelper,SeatTags:ULuaArrayHelper,HelicopterSeats:ULuaArrayHelper,HelicopterSeatTags:ULuaArrayHelper)
+---@field ClearRuntimeSeatTags:fun()
+---@field UpdateGUIHpNativeEvent:fun(Hp:float,HpMax:float,HpWarningValue:float,MaintenanceVehicleShow:bool)
+---@field UpdateGUIFuelNativeEvent:fun(Fuel:float,FuelMax:float,FuelWarningValue:float,FuelShow:bool)
+---@field GetFuelItemListNativeEvent:fun(FuelItemList:ULuaArrayHelper,FuelItemDefID1:FItemDefineID,FuelItemDefID2:FItemDefineID)
+---@field UpdateFuelItemNumNativeEvent:fun(FuelItemList:ULuaArrayHelper,FuelItemDefID1:FItemDefineID,FuelItemDefID2:FItemDefineID)
+---@field UpdateGUIVehicleStatePanelNativeEvent:fun(bShowSkillPrompt:bool,MaintenanceVehicleItemDefID:FItemDefineID,MaintenanceVehicleItemNum:int32,FuelItemList:ULuaArrayHelper,FuelItemDefID1:FItemDefineID,FuelItemDefID2:FItemDefineID,MaintenanceVehicle_Show:bool,Fuel_Show:bool)
+---@field RefreshWheelsInfoNativeEvent:fun()
+---@field InitWheelsInfoNativeEvent:fun()
+---@field GetButton_Mode2_BrakePanel:fun():UWidget
+---@field ProcessUpDownGUINativeEvent:fun(Flag:bool)
+---@field InitSeatNativeEvent:fun()
+---@field CanvasPanel_SmallSeatList UCanvasPanel
+---@field CanvasPanel_HelicopterUI UCanvasPanel
+---@field CanvasPanel_BigSeatList UCanvasPanel
+---@field Button_BigSeatList_Close UButton
+---@field BtnChangeSeat UButton
+---@field CanvasPanel_helicopterUpButton UCanvasPanel
+---@field CanvasPanel_helicopterDownButton UCanvasPanel
+---@field WidgetSwitcher_Mode UWidgetSwitcher
+---@field WheelPanel1VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel2VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel3VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel4VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel5VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel6VehicleTypeArray ULuaArrayHelper
+---@field WheelPanel7VehicleTypeArray ULuaArrayHelper
+---@field Image_Mode1_L1 UImage
+---@field Image_Mode1_R1 UImage
+---@field Image_Mode1_R2 UImage
+---@field Image_Mode1_L2 UImage
+---@field Image_Mode2_L1 UImage
+---@field Image_Mode2_R1 UImage
+---@field Image_Mode2_R2 UImage
+---@field Image_Mode2_L2 UImage
+---@field Image_Mode3_L1 UImage
+---@field Image_Mode3_R1 UImage
+---@field Image_Mode3_R2 UImage
+---@field Image_Mode3_L2 UImage
+---@field Image_FrontWheel UImage
+---@field Image_RearWheel UImage
+---@field Image_ThreeWheel_01 UImage
+---@field Image_ThreeWheel_02 UImage
+---@field Image_ThreeWheel_03 UImage
+---@field Image_ThreeWheel2_01 UImage
+---@field Image_ThreeWheel2_03 UImage
+---@field Image_ThreeWheel2_04 UImage
+---@field Image_SixWheel_L1 UImage
+---@field Image_SixWheel_R1 UImage
+---@field Image_SixWheel_L2 UImage
+---@field Image_SixWheel_R2 UImage
+---@field Image_SixWheel_L3 UImage
+---@field Image_SixWheel_R3 UImage
+---@field MaintenanceVehicle_Box_Num UTextBlock
+---@field Shoot_Oil_UIBP UCanvasPanel
+---@field MaintenanceVehicle_Panel UCanvasPanel
+---@field Shoot_Oil_Panel UCanvasPanel
+---@field Shoot_Oil_Number UTextBlock
+---@field ProgressBar_FuelBar UProgressBar
+---@field FuelPointerImage UImage
+---@field VehicleHP UProgressBar
+---@field UseHelicopterGUISeatVehicleType ULuaArrayHelper
+---@field NoSeatColor FLinearColor
+---@field EmptySeatColor FLinearColor
+---@field OtherSeatColor FLinearColor
+---@field SelfSeatColor FLinearColor
+---@field RuntimeSeatTags ULuaArrayHelper
+---@field InvalidationBox_2 UInvalidationBox
+---@field PanelVehicleCommonGUI2 UCanvasPanel
+---@field Panel_JoystickMode UBorder
+---@field LastUITextureVehicleType ESTExtraVehicleType
+---@field UITextureConfigAsset UVehicleUITextureConfigAsset
+---@field UITextureConfig ULuaMapHelper
+---@field NameToWidget ULuaMapHelper
+---@field ButtonMode_AllButtonMap ULuaMapHelper
+---@field JoyStickMode_AllButtonMap ULuaMapHelper
+---@field SteerWheelMode_AllButtonMap ULuaMapHelper
+---@field SteerWheelMode_AllImageMap ULuaMapHelper
+---@field CommonImageMap ULuaMapHelper
+---@field CommonButonMap ULuaMapHelper
+---@field CustomWidgetList ULuaArrayHelper
+---@field CurVehicleUISkin UVehicleUISkin
+---@field CurVehicleSkinID int32
+---@field ApplyCurVehicleUISkinConfig ULuaArrayHelper
+---@field DefaultVehicleUISkin UVehicleUISkin
+---@field CurrentPCVerVehicleUISkinPath FSoftObjectPath
+---@field OnVehicleApplyUISkin ULuaMulticastDelegateOnVehicleApplyUISkin
+---@field CurVehicleUIStyle ULuaArrayHelper
+---@field ChildPanels ULuaArrayHelper
+---@field VehicleCommonStyle UUserWidgetStyle
+---@field ExtraUIMap ULuaMapHelper
+---@field AsyncLoadingUIList ULuaArrayHelper
+---@field ExtraUIInterfaceClass UClass

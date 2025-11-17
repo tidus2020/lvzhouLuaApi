@@ -1,0 +1,14 @@
+---@class UICreateWrapper:UObject
+---@field GetErrorText fun(ErrorCode:EICreateErrorCode):FText
+---@field IsInitialized:fun():bool
+---@field SendGameEvents:fun(EventText:FString):EICreateErrorCode
+---@field QuerySettings:fun(Timeout:uint32):EICreateErrorCode
+---@field OpenPage:fun(PageUrl:FString):EICreateErrorCode
+---@field CreateChannel:fun():bool
+---@field Initialize:fun(BusinessID:int32,GameName:FString,ServerID:int32,ClientType:EICreateBizClientType,ClientVersion:FString,UserID:FString,LoginType:EICreateUserLoginType,ClientLanguage:FString,ExtraData:FString):bool
+---@field IsSDKAvailable fun():bool
+---@field OnChannelConnected ULuaMulticastDelegateOnChannelConnected
+---@field OnChannelClosed ULuaMulticastDelegateOnChannelClosed
+---@field OnSettingsChanged ULuaMulticastDelegateOnSettingsChanged
+---@field OnHighlightGenerated ULuaMulticastDelegateOnHighlightGenerated
+---@field OnQuerySettingsDone ULuaMulticastDelegateOnQuerySettingsDone

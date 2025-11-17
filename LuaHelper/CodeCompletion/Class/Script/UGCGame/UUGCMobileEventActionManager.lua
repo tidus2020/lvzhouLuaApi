@@ -1,0 +1,8 @@
+---@class UUGCMobileEventActionManager:UObject
+---@field EventMap ULuaMapHelper
+---@field ActionMap ULuaMapHelper
+---@field Relations ULuaMapHelper
+---@field NewAssignedUUID ULuaSetHelper
+---@field UUIDUpperBound uint32
+---@field bRunning bool
+---@field bInitializingMap bool

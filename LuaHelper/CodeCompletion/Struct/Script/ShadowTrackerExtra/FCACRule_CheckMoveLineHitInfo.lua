@@ -1,0 +1,7 @@
+---@class FCACRule_CheckMoveLineHitInfo
+---@field HitStartGameTime float
+---@field HitEndGameTime float
+---@field HitStartFrameIndex int32
+---@field HitEndFrameIndex int32
+---@field HitStartRealTime FDateTime
+---@field HitEndRealTime FDateTime

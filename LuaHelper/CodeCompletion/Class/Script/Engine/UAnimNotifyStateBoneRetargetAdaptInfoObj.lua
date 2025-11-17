@@ -1,0 +1,2 @@
+---@class UAnimNotifyStateBoneRetargetAdaptInfoObj:UObject
+---@field AnimNotifyStateBoneRetargetAdaptInfoMap ULuaMapHelper

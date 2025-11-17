@@ -1,0 +1,5 @@
+---@class EFrictionCombineMode
+---@field Average int32
+---@field Min int32
+---@field Multiply int32
+---@field Max int32

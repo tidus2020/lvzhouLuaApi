@@ -1,0 +1,1 @@
+---@class FUAESkillAction_AddAvatarParticle_Data

@@ -1,0 +1,6 @@
+---@class FUGCPlayerInfo
+---@field MatchRank int32
+---@field VIPLevel int32
+---@field SeasonRankInfo FUGCSeasonRankInfo
+---@field AchievementInfoList ULuaMapHelper
+---@field CustomInfoList ULuaArrayHelper

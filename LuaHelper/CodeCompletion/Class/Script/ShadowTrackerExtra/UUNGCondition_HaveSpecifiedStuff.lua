@@ -1,0 +1,3 @@
+---@class UUNGCondition_HaveSpecifiedStuff:USTNewbieGuideConditionBase
+---@field CheckTypeArray ULuaArrayHelper
+---@field StuffList ULuaArrayHelper

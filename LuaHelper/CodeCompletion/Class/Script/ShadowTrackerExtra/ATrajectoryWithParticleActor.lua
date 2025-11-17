@@ -1,0 +1,28 @@
+---@class ATrajectoryWithParticleActor:AActor
+---@field GetNextTarPlayer:fun():ASTExtraPlayerCharacter
+---@field IsInStayInitState:fun():bool
+---@field IsInStayTarState:fun():bool
+---@field IsNeedBack:fun():bool
+---@field IsNeedDestory:fun():bool
+---@field HandleSwitchMoveState:fun(NextState:ETrajectoryMoveState)
+---@field SetTarjectorInitData:fun(InPlayerCharacter:ASTExtraPlayerCharacter)
+---@field InitPlayerCharacter ASTExtraPlayerCharacter
+---@field TarPlayerCharacter ASTExtraPlayerCharacter
+---@field CurInitPos FVector
+---@field CurLifeTimer float
+---@field CurStayTimer float
+---@field CurMoveState ETrajectoryMoveState
+---@field bShowStatus bool
+---@field DestoryPawnState ULuaArrayHelper
+---@field TempHiddenPawnState ULuaArrayHelper
+---@field BackPawnState ULuaArrayHelper
+---@field InitMaxStayTime float
+---@field TarMaxStayTime float
+---@field InStayRange float
+---@field LifeTotalTime float
+---@field MaxEffectDistance int32
+---@field MoveSpeed float
+---@field MovementSmoothSpeed float
+---@field MovementSmoothAlpha float
+---@field bOpenBufferMove bool
+---@field LastRepLoc FVector

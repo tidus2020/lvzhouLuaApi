@@ -1,0 +1,1 @@
+---@class UWidgetGraphSchema:UEdGraphSchema_K2

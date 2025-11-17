@@ -1,0 +1,4 @@
+---@class UGameplayTask_SetupUIStyle:UUAEGameplayTask
+---@field GameplayTask_SetupUIStyle fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,UIStyle:UUserWidgetStyle):UGameplayTask_SetupUIStyle
+---@field UIStyle UUserWidgetStyle
+---@field OwnerCharacter ASTExtraBaseCharacter

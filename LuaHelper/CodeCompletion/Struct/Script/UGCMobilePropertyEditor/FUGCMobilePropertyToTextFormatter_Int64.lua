@@ -1,0 +1,4 @@
+---@class FUGCMobilePropertyToTextFormatter_Int64
+---@field bUseGrouping bool
+---@field MinimumIntegralDigits int32
+---@field MaximumIntegralDigits int32

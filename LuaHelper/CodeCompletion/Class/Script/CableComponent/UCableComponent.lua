@@ -1,0 +1,23 @@
+---@class UCableComponent:UMeshComponent
+---@field GetCableParticleLocations:fun(Locations:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAttachedComponent:fun():USceneComponent
+---@field GetAttachedActor:fun():AActor
+---@field SetAttachEndTo:fun(Actor:AActor,ComponentProperty:FName,SocketName:FName)
+---@field bAttachStart bool
+---@field bAttachEnd bool
+---@field AttachEndTo FComponentReference
+---@field AttachEndToSocketName FName
+---@field EndLocation FVector
+---@field CableLength float
+---@field CableLengthFactor float
+---@field NumSegments int32
+---@field SubstepTime float
+---@field SolverIterations int32
+---@field bEnableStiffness bool
+---@field bEnableCollision bool
+---@field CollisionFriction float
+---@field CableForce FVector
+---@field CableGravityScale float
+---@field CableWidth float
+---@field NumSides int32
+---@field TileMaterial float

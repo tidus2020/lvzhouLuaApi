@@ -1,0 +1,3 @@
+---@class FModeAvatarFeatureInverseBoneRetargetAdaptInfo
+---@field bIgnoreAdapt bool
+---@field bIgnoreAssignedRefPose bool

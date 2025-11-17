@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnForceFeedbackFinished
+---@field Add:fun(Callback:fun(ForceFeedbackComponent:UForceFeedbackComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ForceFeedbackComponent:UForceFeedbackComponent),DelegateWrapper:UObject)

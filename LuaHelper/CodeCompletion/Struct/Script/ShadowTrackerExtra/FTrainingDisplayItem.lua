@@ -1,0 +1,3 @@
+---@class FTrainingDisplayItem
+---@field ItemID int32
+---@field ItemValue float

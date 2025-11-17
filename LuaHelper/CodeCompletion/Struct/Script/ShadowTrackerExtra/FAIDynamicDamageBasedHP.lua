@@ -1,0 +1,5 @@
+---@class FAIDynamicDamageBasedHP
+---@field HealthPercentLeft float
+---@field HealthPercentRight float
+---@field FireHitRate float
+---@field DamageScale float

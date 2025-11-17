@@ -1,0 +1,41 @@
+---@class ASTExtraLostMobileVehicle:ASTExtraVehicleBase
+---@field UpdateAccelerateEffect:fun()
+---@field InitDriver:fun()
+---@field SetAvatarMID:fun(MatDMI:UMaterialInterface)
+---@field OnSetTailLightValue:fun(LightValue:float)
+---@field OnRep_SimulateTargetViewRot:fun()
+---@field SyncTargetViewRot:fun(CurViewRot:FRotator)
+---@field UpdateViewRot:fun(DeltaTime:float)
+---@field HasPower:fun():bool
+---@field GetForwardSpeedCustom:fun():float
+---@field CheckSimulateViewFreeCamera:fun():bool
+---@field GetSimulateViewRot:fun():FRotator
+---@field VehicleMovementComponent UHoverVehicleMovementComponent
+---@field SteeringWheelRate float
+---@field SteeringRightInput float
+---@field WaterDontHavePowerPercent float
+---@field BackLightName FName
+---@field FrontLightNameConfig FName
+---@field bCanForceSyncRot bool
+---@field bForceSyncRotThreshold float
+---@field LeaveFreeCameraCD float
+---@field LeaveFreeCameraCounter float
+---@field SimulateTargetViewRot FRotator
+---@field bEnableSyncTargetViewRot bool
+---@field bHasInitDriver bool
+---@field SeqForceUpdateAnimation bool
+---@field AccelerateEffectName FName
+---@field AccelerateEffectIndex int32
+---@field AccelerateEffectVelocityRange FVector2D
+---@field AccelerateEffectParamName FName
+---@field AccelerateEffectUpdateInterval float
+---@field bIsAccelerateEffectShow bool
+---@field AccelerateEffectCache UParticleSystemComponent
+---@field RTPC_Throttle_InterpSpeed_Up float
+---@field RTPC_Throttle_InterpSpeed_Down float
+---@field RTPC_VelocityToRPMScale float
+---@field RTPC_MaxRPM float
+---@field ServerForceUpdateWheelTransformTimer float
+---@field ServerForceUpdateWheelTransformTime float
+---@field ExtraSpecialCollisionDataList ULuaArrayHelper
+---@field SpecialModifyCollisionList ULuaArrayHelper

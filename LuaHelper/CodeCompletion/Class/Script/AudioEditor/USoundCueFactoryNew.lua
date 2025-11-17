@@ -1,0 +1,3 @@
+---@class USoundCueFactoryNew:UFactory
+---@field InitialSoundWave USoundWave
+---@field InitialDialogueWave UDialogueWave

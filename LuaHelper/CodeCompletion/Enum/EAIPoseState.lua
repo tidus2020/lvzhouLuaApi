@@ -1,0 +1,8 @@
+---@class EAIPoseState
+---@field Stand int32
+---@field Crouch int32
+---@field Prone int32
+---@field Jump int32
+---@field LeftPeek int32
+---@field RightPeek int32
+---@field StopPeek int32

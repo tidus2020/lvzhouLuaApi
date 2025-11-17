@@ -1,0 +1,13 @@
+---@class USelectTypeWidget:UUserWidget
+---@field Button_Add UButton
+---@field Button_Cancel UButton
+---@field VerticalBox_VariableTypes UVerticalBox
+---@field VerticalBox_PresetTypes UVerticalBox
+---@field CheckBox_IsAllType UCheckBox
+---@field VerticalBox_Type UVerticalBox
+---@field SizeBox_BLIT_Executeable USizeBox
+---@field CheckBox_BLIT_Executeable UCheckBox
+---@field Main UMainWidget
+---@field Owner UUserWidget
+---@field PresetTypes ULuaArrayHelper
+---@field VariableTypes ULuaArrayHelper

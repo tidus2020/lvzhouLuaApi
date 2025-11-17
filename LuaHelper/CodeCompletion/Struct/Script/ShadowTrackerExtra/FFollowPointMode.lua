@@ -1,0 +1,2 @@
+---@class FFollowPointMode
+---@field bUseMoveableFollowMode bool

@@ -1,0 +1,5 @@
+---@class UCrowdEntityManagerInterface:UInterface
+---@field GetRandomPointInRadius:fun(InOrigin:FVector,InRadius:float,OutLocation:FVector):bool,FVector
+---@field RaycastOnNavmesh:fun(InStart:FVector,InEnd:FVector,InProjectExtent:FVector,OutHitLocation:FVector):bool,FVector
+---@field OrderEntityStopMove:fun(InEntityId:int32):bool
+---@field OrderEntityMoveTo:fun(InEntityId:int32,InLocation:FVector,InStopMoveRadius:float):bool

@@ -1,0 +1,13 @@
+---@class UAvatarSyncDataFuncObj:UObject
+---@field CopySyncData fun(InSyncDataList:ULuaArrayHelper,InSyncData:FMeshSynData,InDataIndex:int32,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetSyncData fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InDefineID:FItemDefineID,InGender:int32,InSyncOpType:ESyncOperation,InAdditionalData:FSyncAdditionDataArray,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field RemoveAdditionalDataByName fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InAdditionalDataName:FName,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetAdditionalData fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InAdditionalData:FSyncAdditionDataArray,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetBaseData fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InDefineID:FItemDefineID,InGender:int32,InSyncOpType:ESyncOperation,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetSyncOpType fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InSyncOpType:ESyncOperation,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetGender fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InGender:int32,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field SetDefineID fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,InDefineID:FItemDefineID,AvatarComponent:UAvatarComponent):bool,ULuaArrayHelper
+---@field Empty fun(InSyncDataList:ULuaArrayHelper,AvatarComponent:UAvatarComponent,InSlack:int32):ULuaArrayHelper
+---@field AddZeroed fun(InSyncDataList:ULuaArrayHelper,InZeroedCound:int32,AvatarComponent:UAvatarComponent):ULuaArrayHelper
+---@field MarkDirtyByIndex fun(InSyncDataList:ULuaArrayHelper,InDataIndex:int32,AvatarComponent:UAvatarComponent):ULuaArrayHelper
+---@field MarkDirty fun(InSyncData:FMeshSynData,AvatarComponent:UAvatarComponent):FMeshSynData

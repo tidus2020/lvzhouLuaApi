@@ -1,0 +1,5 @@
+---@class FHomeFishCullDistance
+---@field HugeFishCullingDistance ULuaArrayHelper
+---@field BigFishCullingDistance ULuaArrayHelper
+---@field MiddleFishCullingDistance ULuaArrayHelper
+---@field SmallFishCullingDistance ULuaArrayHelper

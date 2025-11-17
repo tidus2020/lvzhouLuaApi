@@ -1,0 +1,8 @@
+---@class UAnimNotify_DynamicAkEvent:UAnimNotify
+---@field RemoveAnimNotifyGetAudioEventHandler fun(InDelegate:ULuaDelegateInDelegate)
+---@field AddAnimNotifyGetAudioEventHandler fun(InDelegate:ULuaDelegateInDelegate)
+---@field AnimNotifyGetAudioEventDelegate__DelegateSignature:fun(MeshComponent:USkeletalMeshComponent,Animation:UAnimSequenceBase):UAkAudioEvent
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field bAttached uint8
+---@field SocketName FName

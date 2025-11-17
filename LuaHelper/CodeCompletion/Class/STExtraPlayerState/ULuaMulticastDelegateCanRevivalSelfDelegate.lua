@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCanRevivalSelfDelegate
+---@field Add:fun(Callback:fun(bCanRevivalSelf:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bCanRevivalSelf:bool),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class UInterpTrackAnimControl:UInterpTrackFloatBase
+---@field SlotName FName
+---@field AnimSeqs ULuaArrayHelper
+---@field bSkipAnimNotifiers uint8

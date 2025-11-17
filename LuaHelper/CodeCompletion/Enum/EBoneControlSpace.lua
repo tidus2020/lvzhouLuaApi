@@ -1,0 +1,6 @@
+---@class EBoneControlSpace
+---@field BCS_WorldSpace int32
+---@field BCS_ComponentSpace int32
+---@field BCS_ParentBoneSpace int32
+---@field BCS_BoneSpace int32
+---@field BCS_MAX int32

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_RotationOffsetBlendSpace:UAnimGraphNode_BlendSpaceBase
+---@field Node FAnimNode_RotationOffsetBlendSpace

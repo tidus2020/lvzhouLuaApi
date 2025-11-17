@@ -1,0 +1,5 @@
+---@class FFilebasedPlaybackRevivalEventReadInfo
+---@field RevivedPlayer FString
+---@field RevivedPlayerUID FString
+---@field RevivalTime int32
+---@field RevivalTimeStampGameTime int32

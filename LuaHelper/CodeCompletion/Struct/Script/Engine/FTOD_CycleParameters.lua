@@ -1,0 +1,3 @@
+---@class FTOD_CycleParameters
+---@field Latitude float
+---@field Longitude float

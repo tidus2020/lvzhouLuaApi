@@ -1,0 +1,7 @@
+---@class UAutomationPointStats:UObject
+---@field RegionID FName
+---@field PointTransform FTransform
+---@field MeshTotalMemory float
+---@field TextureTotalMemory float
+---@field DrawCallCheck FCheckProblemInt
+---@field TrianglesCheck FCheckProblemInt

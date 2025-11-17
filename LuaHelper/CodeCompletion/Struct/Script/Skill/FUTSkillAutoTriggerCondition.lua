@@ -1,0 +1,11 @@
+---@class FUTSkillAutoTriggerCondition
+---@field Condition ESkillConditionType
+---@field Param_W int32
+---@field Param_X int32
+---@field Param_Y int32
+---@field Param_Z int32
+---@field EndCondition ESkillEndConditionType
+---@field Param_A int32
+---@field Param_B int32
+---@field Param_C int32
+---@field Param_D int32

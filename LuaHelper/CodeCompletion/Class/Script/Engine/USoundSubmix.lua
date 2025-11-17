@@ -1,0 +1,4 @@
+---@class USoundSubmix:UObject
+---@field ChildSubmixes ULuaArrayHelper
+---@field ParentSubmix USoundSubmix
+---@field SubmixEffectChain ULuaArrayHelper

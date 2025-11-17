@@ -1,0 +1,4 @@
+---@class FOnHurtEffect_Fresnel
+---@field Color FLinearColor
+---@field Speed float
+---@field Duration float

@@ -1,0 +1,16 @@
+---@class UPEScreenParticle:UPEBuffEffectBase
+---@field PlayScreenParticleWithType:fun()
+---@field ParticleConfig FPEBuffScreenParticleConfig
+---@field NetOwnerActor AActor
+---@field CurrentWorld UWorld
+---@field ParticleName FName
+---@field ScreenParticleProviderPathMap ULuaMapHelper
+---@field LinearFadeDefaultMainTex FSoftObjectPath
+---@field BreathFadeDefaultMainTex FSoftObjectPath
+---@field BreathRotationDefaultMainTex FSoftObjectPath
+---@field VerticalFlowDefaultMainTex FSoftObjectPath
+---@field LinearFadeProviderPath FSoftClassPath
+---@field BreathFadeProviderPath FSoftClassPath
+---@field BreathRotationProviderPath FSoftClassPath
+---@field CustomProviderPath FSoftClassPath
+---@field VerticalFlowProviderPath FSoftClassPath

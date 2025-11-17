@@ -1,0 +1,6 @@
+---@class FFbxTestPlanExpectedResult
+---@field ExpectedPresetsType EFBXExpectedResultPreset
+---@field ExpectedPresetsDataInteger ULuaArrayHelper
+---@field ExpectedPresetsDataFloat ULuaArrayHelper
+---@field ExpectedPresetsDataDouble ULuaArrayHelper
+---@field ExpectedPresetsDataString ULuaArrayHelper

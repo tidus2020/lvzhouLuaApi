@@ -1,0 +1,7 @@
+---@class USTExtraAnimFM_AimOffset:UAnimFunctionModule_ObjInstanceBP
+---@field HasValidAOTarget:fun(AnimInstance:UAnimInstanceBase):bool
+---@field GetAOTargetLocationWS:fun(AnimInstance:UAnimInstanceBase):FVector
+---@field AORotInterpSpeed float
+---@field AOStartLocation FVector
+---@field AORotOrig FRotator
+---@field AORotLerped FRotator

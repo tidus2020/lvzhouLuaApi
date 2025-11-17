@@ -1,0 +1,11 @@
+---@class FAnimNotifyForceIKStateParam
+---@field bLeftHandIK bool
+---@field bRightHandIK bool
+---@field bLeftFootIK bool
+---@field bRightFootIK bool
+---@field ExcludeAvatarIDList ULuaArrayHelper
+---@field bLobbyLeftHandIK bool
+---@field bLobbyRightHandIK bool
+---@field bLobbyLeftFootIK bool
+---@field bLobbyRightFootIK bool
+---@field LobbyExcludeAvatarIDList ULuaArrayHelper

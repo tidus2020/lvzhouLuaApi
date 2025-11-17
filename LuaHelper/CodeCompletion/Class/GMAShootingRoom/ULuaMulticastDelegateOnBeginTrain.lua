@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBeginTrain
+---@field Add:fun(Callback:fun(CurRoomSubRange:AShootingRoomSubRange),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurRoomSubRange:AShootingRoomSubRange),DelegateWrapper:UObject)

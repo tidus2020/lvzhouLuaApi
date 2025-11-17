@@ -1,0 +1,5 @@
+---@class FConvertedAssetRecord
+---@field AssetType UClass
+---@field TargetObjPath FString
+---@field GeneratedHeaderPath FString
+---@field GeneratedCppPath FString

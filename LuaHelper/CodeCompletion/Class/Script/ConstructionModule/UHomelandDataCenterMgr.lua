@@ -1,0 +1,14 @@
+---@class UHomelandDataCenterMgr:UObject
+---@field CleanUpHomelandDataCenterActor:fun(HomeIndex:int64)
+---@field DeleteGameplayData:fun(HomeIndex:int64,UID:int64)
+---@field DeleteHomelandBaseInfo:fun(HomeIndex:int64,UID:int64)
+---@field RequestHomelandBaseInfo:fun(HomeIndex:int64,UID:int64)
+---@field ClientCheckDataCenterActorIsReady:fun()
+---@field ClientInitHomelandDataCenter:fun(HomeIndex:int64,DataCenterActor:AHomelandDataCenterActor)
+---@field GetHomeDisplayPlatformDataCenterActor:fun(HomeIndex:int64):AHomeDisplayPlatformDataCenterActor
+---@field GetHomeGameplayDataCenterActor:fun(HomeIndex:int64):AHomeGameplayDataCenterActor
+---@field GetHomelandDataCenterActorByPlayerState:fun(PlayerState:AHomelandPlayerState):AHomelandDataCenterActor
+---@field GetHomelandDataCenterActor:fun(HomeIndex:int64):AHomelandDataCenterActor
+---@field CreateHomelandCenterActor:fun(HomeIndex:int64):AHomelandDataCenterActor
+---@field InitHomelandDataCenterMgr:fun()
+---@field DataCenterActorMap ULuaMapHelper

@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_IsDeviceProfileNameMatched:UUAESkillCondition
+---@field DeviceProfileName FName
+---@field bInclusiveBase bool
+---@field bActiveOrOrigial bool

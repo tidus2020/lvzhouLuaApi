@@ -1,0 +1,7 @@
+---@class URichTextBlock:UTextLayoutWidget
+---@field GetLocalText:fun():FText
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field Font FSlateFontInfo
+---@field Color FLinearColor
+---@field Decorators ULuaArrayHelper

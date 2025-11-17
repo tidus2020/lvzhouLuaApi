@@ -1,0 +1,15 @@
+---@class AGundamBaseActor:AActor
+---@field NotifyClientForbidGundamCollision:fun()
+---@field NotifyClientPlayBGM:fun()
+---@field NotifyClientPlayLaunchingAnimation:fun()
+---@field BPLaunchingBGM:fun()
+---@field BPForbidGundamCollision:fun()
+---@field BPLaunchingAnimation:fun()
+---@field OnRep_GundamModelStatusType:fun()
+---@field Status EGundamModelStatus
+---@field DelayPlayBGM int32
+---@field DelayLaunching int32
+---@field DelayForbidGundamCollision float
+---@field DelayDestroy int32
+---@field TickFreq float
+---@field HasForbidGundamCollision bool

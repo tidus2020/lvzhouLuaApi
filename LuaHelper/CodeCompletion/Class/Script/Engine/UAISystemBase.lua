@@ -1,0 +1,4 @@
+---@class UAISystemBase:UObject
+---@field AISystemClassName FSoftClassPath
+---@field AISystemModuleName FName
+---@field bInstantiateAISystemOnClient bool

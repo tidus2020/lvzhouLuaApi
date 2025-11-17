@@ -1,0 +1,10 @@
+---@class UCameraAnim:UObject
+---@field CameraInterpGroup UInterpGroup
+---@field PreviewInterpGroup UInterpGroup
+---@field AnimLength float
+---@field BoundingBox FBox
+---@field bRelativeToInitialTransform uint8
+---@field bRelativeToInitialFOV uint8
+---@field BaseFOV float
+---@field BasePostProcessSettings FPostProcessSettings
+---@field BasePostProcessBlendWeight float

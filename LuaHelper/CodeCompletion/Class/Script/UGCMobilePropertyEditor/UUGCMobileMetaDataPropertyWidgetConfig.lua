@@ -1,0 +1,3 @@
+---@class UUGCMobileMetaDataPropertyWidgetConfig:UUGCMobilePropertyWidgetConfig
+---@field MetaDataKey FName
+---@field MetaDataValueToPropertyWidgetSoftClasses ULuaMapHelper

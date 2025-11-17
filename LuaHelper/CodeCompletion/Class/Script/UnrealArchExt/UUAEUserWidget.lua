@@ -1,0 +1,155 @@
+---@class UUAEUserWidget:UUserWidget
+---@field GetAssociatedObject:fun():UObject
+---@field SetAssociatedObject:fun(AssociatedObj:UObject)
+---@field OnSetAssociatedObject:fun()
+---@field GetOwnerModuleName:fun(ReturnValue:FName)
+---@field CustomTickWidget:fun(InDeltaTime:float)
+---@field UnInitCustomWidget:fun()
+---@field InitCustomWidgetBP:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field InitCustomWidget:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field BindCustomUserEvent:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field UnRegistTouchEvent:fun()
+---@field RegistTouchEvent:fun()
+---@field UnRegistFromGameFrontendHUD:fun()
+---@field RegistToGameFrontendHUD:fun()
+---@field GetSkinParentWidget:fun():UUAEUserWidget
+---@field GetWidgetSkinModeID:fun():int32
+---@field OnGetGameModeID:fun(ModeID:int32)
+---@field ContainsSkinClass:fun(InSkinClass:UClass):bool
+---@field ContainsSkin:fun(InSkin:UUserWidgetSkin):bool
+---@field GetRevertableSkin:fun():UUserWidgetSkin
+---@field GetActiveSkins:fun():ULuaArrayHelper
+---@field RevertRevertableSkinData:fun():bool
+---@field RevertSkinDataByStringPath:fun(Path:FString)
+---@field ApplySkinDataByStringPath:fun(Path:FString)
+---@field ApplyDefaultSkinData:fun()
+---@field ClearAdaptation fun()
+---@field GetAdaptationWidgets fun(Type:int32):ULuaSetHelper
+---@field RemoveAdaptation fun(Type:int32,Widget:UWidget)
+---@field RecordAdaptation fun(Type:int32,Widget:UWidget)
+---@field SetAdapation:fun(left:float,top:float,right:float,bottom:float)
+---@field GetPawnStateVis:fun():bool
+---@field SetLogicVis:fun(bVis:bool)
+---@field GetLogicVis:fun():bool
+---@field GetCustomDPIScaleIndex:fun():int32
+---@field ClearAllPCCustomMouseEvent:fun()
+---@field OnApplyDestroyStrategy:fun()
+---@field OnDoubleClicked:fun(TempScreenPos:FVector2D)
+---@field OnRightClicked:fun(TempScreenPos:FVector2D)
+---@field OnClicked:fun(TempScreenPos:FVector2D)
+---@field RemoveAllHintUIs:fun()
+---@field AddHintUI:fun(HintUI:UWidget)
+---@field GetWidgetOutlineName:fun():FString
+---@field Visible:fun():bool
+---@field Hide:fun()
+---@field Show:fun()
+---@field GetChildWidgetByEqualPolitics:fun(ChildName:FString,EqualPolitics:EUserWidgetNameEqualPolitics,RecursiveDepth:int32):UUserWidget
+---@field GetChildWidget:fun(WName:FString):UUserWidget
+---@field AddAllUIFunctionToParent:fun(child:UWidget)
+---@field AddUIFunctionToParent:fun(UIMessage:FString,child:UWidget)
+---@field HandleUIMessageBattle:fun(UIMessage:FString)
+---@field HandleUIMessage:fun(UIMessage:FString)
+---@field ClearFunctionCacheByMsgName:fun(InUIMsg:FString)
+---@field ClearFunctionCache:fun()
+---@field ClearUsrWidgetOpenFrequency fun()
+---@field GetUsrWidgetOpenFrequency fun(ReturnValue:ULuaMapHelper)
+---@field InvalidateAllWidgets fun()
+---@field GetUIAdaptation:fun():FMargin
+---@field GetParentWidget:fun():UUAEUserWidget
+---@field GetOwningLogicManager:fun():ULogicManagerBase
+---@field GetOwningFrontendHUD:fun():UFrontendHUD
+---@field ReceivePreDestroy:fun()
+---@field BP_DestroyWidget:fun()
+---@field SetParentWidgetRecursive:fun(InParentWidget:UUAEUserWidget)
+---@field SetParentWidget:fun(InParentWidget:UUAEUserWidget)
+---@field Register:fun(LogicManager:ULogicManagerBase,bAddToViewport:bool)
+---@field PostLocalMainCharInitialized:fun(InPlayerController:APlayerController)
+---@field ReceivedNetObjEvent:fun(NetObj:FString)
+---@field OnApplyWidgetLayout:fun(SourceWidget:UUAEUserWidget)
+---@field PreDestroy:fun()
+---@field PreCreate:fun()
+---@field UnRegisterIngameEvents:fun()
+---@field PostInitWidget:fun()
+---@field RespawnInitWidget:fun()
+---@field ReceivedInitWidget:fun()
+---@field GetWidgetsByName:fun(WidgetName:FString,OuterName:FString,bUseContains:bool,bUseStartWith:bool):UWidget
+---@field GetAllWidgetsByName:fun(WidgetName:FString,OuterName:FString,bUseContains:bool,bUseStartWith:bool):FCustomWidget
+---@field GetAllWidgets:fun(widgets:ULuaArrayHelper,Recursive:bool):ULuaArrayHelper
+---@field InitWidget:fun(Recursive:bool,DynamicCreation:bool,TopWidget:bool)
+---@field OnFastFarwardReady:fun(World:UWorld)
+---@field SynchronizeBlueprintProperties:fun()
+---@field OwningFrontendHUD UFrontendHUD
+---@field OwningLogicManager ULogicManagerBase
+---@field OwningWidgetContainer UUAEWidgetContainer
+---@field ParentWidget UUAEUserWidget
+---@field Params ULuaArrayHelper
+---@field IndexName FName
+---@field DefaultUserWidgetState FUserWidgetState
+---@field ForceDynamicInit bool
+---@field PCWidgetIndex int32
+---@field UAEWidgetVisibilityChanged ULuaMulticastDelegateUAEWidgetVisibilityChanged
+---@field UAEWidgetDestructDelegate ULuaMulticastDelegateUAEWidgetDestructDelegate
+---@field bBlockInputOnShow bool
+---@field InputWhiteListWhenBlocked ULuaSetHelper
+---@field PCWidgetConfigs ULuaArrayHelper
+---@field MountedHintUIs ULuaArrayHelper
+---@field LuaMessengerFloat float
+---@field CurrentUserWidgetState FUserWidgetState
+---@field bLimitTickRate bool
+---@field TickRate float
+---@field bReceiveOnClickedEvent bool
+---@field bReceiveOnRightClickedEvent bool
+---@field bReceiveOnDoubleClickedEvent bool
+---@field bAutoSetScreenPosOnMouseEnter bool
+---@field bConsiderPawnStateChange bool
+---@field needCache bool
+---@field ScreenPos FVector2D
+---@field LastMouseEventScreenPos FVector2D
+---@field OnMouseButtonDownHandler ULuaDelegateOnMouseButtonDownHandler
+---@field OnMouseButtonUpHandler ULuaDelegateOnMouseButtonUpHandler
+---@field WidgetTlogName FString
+---@field bEnableDestroyStrategy bool
+---@field bApplyDestroyStrategyLowDeviceOnly bool
+---@field CheckDestroyTime float
+---@field bNeedDestroyWhenDestruct bool
+---@field bNeedsShowMouseCursor bool
+---@field PCCustomMouseEventLayer int32
+---@field PCCustom_OnMouseButtonDownEvent ULuaDelegatePCCustom_OnMouseButtonDownEvent
+---@field PCCustom_OnMouseButtonUpEvent ULuaDelegatePCCustom_OnMouseButtonUpEvent
+---@field PCCustom_OnTouchStartedEvent ULuaDelegatePCCustom_OnTouchStartedEvent
+---@field PCCustom_OnTouchMovedEvent ULuaDelegatePCCustom_OnTouchMovedEvent
+---@field PCCustom_OnTouchEndedEvent ULuaDelegatePCCustom_OnTouchEndedEvent
+---@field PCCustom_OnMouseEnterEvent ULuaDelegatePCCustom_OnMouseEnterEvent
+---@field PCCustom_OnMouseLeaveEvent ULuaDelegatePCCustom_OnMouseLeaveEvent
+---@field PCCustom_OnDragEnterEvent ULuaDelegatePCCustom_OnDragEnterEvent
+---@field PCCustom_OnDragLeaveEvent ULuaDelegatePCCustom_OnDragLeaveEvent
+---@field PCCustom_OnDropEvent ULuaDelegatePCCustom_OnDropEvent
+---@field IgnoreKeys_PCCustom_OnTouchStarted ULuaSetHelper
+---@field bUseCustomDPIScaleCurve bool
+---@field FixedCustomDPICurveIndex int32
+---@field bApplyCustomDPIScaleCurve bool
+---@field LastFixedDPICurveIndex int32
+---@field FadingStatus EUserWidgetFadingStatus
+---@field CurrentOpacity float
+---@field FadingInTime float
+---@field FadingOutTime float
+---@field bNoFadeIn bool
+---@field bNoFadeOut bool
+---@field bShouldCollapse bool
+---@field StandWidth int32
+---@field StandHeight int32
+---@field bReceiveOnTouchBeganEvent bool
+---@field bReceiveOnTouchEndedEvent bool
+---@field bLogicVis bool
+---@field bPawnStateVis bool
+---@field PreviewSkinRef UUserWidgetSkin
+---@field ChildSkinMatchingKey int32
+---@field DefaultSkin UClass
+---@field bFlushLoadSkin bool
+---@field bHideBeforeLoadSkin bool
+---@field ModeSkinConfig ULuaMapHelper
+---@field ForceSkipRevertSkins ULuaSetHelper
+---@field OnApplyWidgetSkinFinished ULuaMulticastDelegateOnApplyWidgetSkinFinished
+---@field OnRevertWidgetSkinFinished ULuaMulticastDelegateOnRevertWidgetSkinFinished
+---@field ActiveSkins ULuaArrayHelper
+---@field AssociatedDataObject UObject

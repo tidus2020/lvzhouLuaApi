@@ -1,0 +1,3 @@
+---@class FMovieSceneOrderedEvaluationKey
+---@field Key FMovieSceneEvaluationKey
+---@field EvaluationIndex uint32

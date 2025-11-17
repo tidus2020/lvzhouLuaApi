@@ -1,0 +1,11 @@
+---@class UAnimNotify_SpawnEmoteItem:UAnimNotify
+---@field AlignActorMontage:fun(InActor:AActor,MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase)
+---@field SetActorMontagePosition:fun(InActor:AActor,InPosition:float)
+---@field SpawnedActor AActor
+---@field ActorTemplate UClass
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field bDisableCollison bool
+---@field LifeSpan float
+---@field bNeedAlign bool
+---@field SpawnActorMap ULuaMapHelper

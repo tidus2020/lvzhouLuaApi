@@ -1,0 +1,7 @@
+---@class FPopKartPointIconChangeFactor
+---@field MinDis int32
+---@field MaxDis int32
+---@field MinScaleFactorFactor float
+---@field MaxScaleFactorFactor float
+---@field MinTransparencyFactor float
+---@field MaxTransparencyFactor float

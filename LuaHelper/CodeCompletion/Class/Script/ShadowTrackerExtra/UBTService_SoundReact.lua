@@ -1,0 +1,12 @@
+---@class UBTService_SoundReact:UBTService
+---@field OutSoundMakerKey FBlackboardKeySelector
+---@field OutSoundPosKey FBlackboardKeySelector
+---@field OutSoundTypeKey FBlackboardKeySelector
+---@field OutSoundAgeKey FBlackboardKeySelector
+---@field GunMaxScore float
+---@field FootstepMaxScore float
+---@field BoomMaxScore float
+---@field DecayRatePerMeter float
+---@field DecayRatePerSecond float
+---@field MaxScoreProtectTime float
+---@field SoundTimeout float

@@ -1,0 +1,30 @@
+---@class ASTSpawnManagerActor:AActor
+---@field DebugSpawnManagerInfo:fun()
+---@field NotifySpawnSpecialData:fun(EventName:FString)
+---@field UpdateSpecialSpawnerParams:fun()
+---@field GetSpawnConfig:fun(Items:ULuaArrayHelper,id:int32):ULuaArrayHelper
+---@field GetSpawnID:fun(Items:ULuaArrayHelper):ULuaArrayHelper
+---@field IsTimeToSpawnAI:fun(DeltaTime:float):bool
+---@field GetAliveAINum:fun():int32
+---@field BP_NotifyClientPreformance:fun(SpawnKey:int32,RoundNum:int32)
+---@field NotifyClientPreformance:fun(SpawnKey:int32,RoundNum:int32)
+---@field NotifySpawnerRoundChange:fun(RoundNum:int32)
+---@field NotifyRoundChange:fun(RoundNum:int32)
+---@field LoadData:fun()
+---@field SpawnManagerStrategyArr ULuaArrayHelper
+---@field TickInterval float
+---@field SpawnMap ULuaMapHelper
+---@field SpawnMonsterMap ULuaMapHelper
+---@field Difficulty int32
+---@field MaxAiveAINum int32
+---@field SpawnManagerDatas ULuaArrayHelper
+---@field CurRoundLoopSpawnDatas ULuaArrayHelper
+---@field CurRoundSpawnManagerDatas ULuaArrayHelper
+---@field CurRoundDataIndex int32
+---@field CurRoundNum int32
+---@field CurLevelTickTime float
+---@field CurTickInterval float
+---@field bStartLoop bool
+---@field bStartSpecial bool
+---@field SpecialData ULuaArrayHelper
+---@field MapKeyArr ULuaArrayHelper

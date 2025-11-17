@@ -1,0 +1,3 @@
+---@class FMVPAvatarDisplayParam
+---@field AnimPlaySubLevel FString
+---@field SpecifyCameraAnim FCameraAnimParam

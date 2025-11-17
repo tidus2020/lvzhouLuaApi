@@ -1,0 +1,3 @@
+---@class ESsfNormalGenerationMethod
+---@field BuiltIn int32
+---@field MikkTSpace int32

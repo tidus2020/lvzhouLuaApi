@@ -1,0 +1,14 @@
+---@class UBillboardComponent:UPrimitiveComponent
+---@field SetSpriteAndUV:fun(NewSprite:UTexture2D,NewU:int32,NewUL:int32,NewV:int32,NewVL:int32)
+---@field SetUV:fun(NewU:int32,NewUL:int32,NewV:int32,NewVL:int32)
+---@field SetSprite:fun(NewSprite:UTexture2D)
+---@field Sprite UTexture2D
+---@field bIsScreenSizeScaled uint8
+---@field ScreenSize float
+---@field U float
+---@field UL float
+---@field V float
+---@field VL float
+---@field SpriteCategoryName_DEPRECATED FName
+---@field SpriteInfo FSpriteCategoryInfo
+---@field bUseInEditorScaling bool

@@ -1,0 +1,2 @@
+---@class UBattleFieldThreatSoure_Vehicle:UBattleFieldThreatSoure
+---@field VehicleTypePriorityMap ULuaMapHelper

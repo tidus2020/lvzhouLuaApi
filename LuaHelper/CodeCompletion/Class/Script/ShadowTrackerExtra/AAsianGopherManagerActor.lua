@@ -1,0 +1,2 @@
+---@class AAsianGopherManagerActor:AActor
+---@field SortCountryGopherInfoList:fun(CountryGopherInfoList:ULuaArrayHelper):ULuaArrayHelper

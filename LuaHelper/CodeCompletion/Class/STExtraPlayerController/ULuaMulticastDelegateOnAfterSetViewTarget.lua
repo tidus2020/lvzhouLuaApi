@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAfterSetViewTarget
+---@field Add:fun(Callback:fun(nowCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FRCRBoxFaceData
+---@field RelativeMin FVector
+---@field MaxDistance float
+---@field MaxBoxLoc FVector

@@ -1,0 +1,3 @@
+---@class UBackpackWeaponDSEnableAbilityHandle:UBackpackWeaponAbilityHandle
+---@field PlayerController ASTExtraPlayerController
+---@field PlayerCharacter ASTExtraBaseCharacter

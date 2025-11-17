@@ -1,0 +1,10 @@
+---@class FAnimNode_StateMachine
+---@field StateMachineIndexInClass int32
+---@field MaxTransitionsPerFrame int32
+---@field bSkipFirstUpdateTransition bool
+---@field bReinitializeOnBecomingRelevant bool
+---@field bAllowConduitEntryState bool
+---@field bReinitializeOnTickRecoverOverTime bool
+---@field NoTickOverTimeThreshold float
+---@field CurrentState int32
+---@field ElapsedTime float

@@ -1,0 +1,3 @@
+---@class FClusterLeafInst
+---@field Mesh UMeshComponent
+---@field Msg ULuaArrayHelper

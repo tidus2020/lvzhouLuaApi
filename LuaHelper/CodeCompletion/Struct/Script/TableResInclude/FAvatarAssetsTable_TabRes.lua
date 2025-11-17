@@ -1,0 +1,16 @@
+---@class FAvatarAssetsTable_TabRes
+---@field ParticleOnGrenade FString
+---@field ItemID int32
+---@field MainMesh FString
+---@field MainMeshLod00 FString
+---@field MainMeshMaterial FString
+---@field MainMeshLod00Material FString
+---@field LobbyExplosionFX FString
+---@field LobbyExplosionSound FString
+---@field LobbyExplosionDuration FString
+---@field LobbyTailingFX FString
+---@field LobbyTailingSound FString
+---@field LobbyHandleFX FString
+---@field LobbyHandleSound FString
+---@field ExplosionFX FString
+---@field ExplosionSound FString

@@ -1,0 +1,6 @@
+---@class EWeaponSubSlotType
+---@field None int32
+---@field UpperLarge int32
+---@field UpperSmall int32
+---@field UpperDefault int32
+---@field Laser int32

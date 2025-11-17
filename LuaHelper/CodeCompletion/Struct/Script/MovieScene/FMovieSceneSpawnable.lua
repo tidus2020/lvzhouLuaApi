@@ -1,0 +1,7 @@
+---@class FMovieSceneSpawnable
+---@field Guid FGuid
+---@field Name FString
+---@field ObjectTemplate UObject
+---@field ChildPossessables ULuaArrayHelper
+---@field Ownership ESpawnOwnership
+---@field GeneratedClass_DEPRECATED UClass

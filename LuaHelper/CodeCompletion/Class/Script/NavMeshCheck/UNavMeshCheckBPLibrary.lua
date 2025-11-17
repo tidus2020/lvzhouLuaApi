@@ -1,0 +1,8 @@
+---@class UNavMeshCheckBPLibrary:UBlueprintFunctionLibrary
+---@field CenterOfVertices fun(vertices:ULuaArrayHelper):FVector
+---@field GetTriangleAngleByP1 fun(P1:FVector,P2:FVector,P3:FVector):float
+---@field FindIsolatedNVAreasBP fun(pNavMesh:ARecastNavMesh,param:FNavMeshCheckParams)
+---@field FindIsolatedNVAreasByWorld fun(WorldContextObject:UObject,param:FNavMeshCheckParams)
+---@field NavMeshCheckSampleFunction fun(param:float):float
+---@field NavMeshPath ULuaArrayHelper
+---@field param FNavMeshCheckParams

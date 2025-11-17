@@ -1,0 +1,7 @@
+---@class UBTTask_FindDynamicDepthWayPoint:UBTTaskNode
+---@field InTargetCharacter FBlackboardKeySelector
+---@field InAISearchRadius float
+---@field InPlayerSearchRadius float
+---@field InNearPointThreshold float
+---@field InSameFloorThreshold float
+---@field OutMoveLocationKey FBlackboardKeySelector

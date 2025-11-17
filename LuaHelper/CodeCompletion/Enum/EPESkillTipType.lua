@@ -1,0 +1,3 @@
+---@class EPESkillTipType
+---@field TipType_ID int32
+---@field TipType_String int32

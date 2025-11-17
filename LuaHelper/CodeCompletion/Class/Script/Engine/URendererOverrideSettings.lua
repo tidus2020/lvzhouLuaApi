@@ -1,0 +1,3 @@
+---@class URendererOverrideSettings:UDeveloperSettings
+---@field bSupportAllShaderPermutations uint8
+---@field bForceRecomputeTangents uint8

@@ -1,0 +1,4 @@
+---@class UCheatCommand_AirAttack:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FAirAttackParams
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InAirAttackLocation:FVector,InAirAttackRadius:float,InAirAttackDelay:float):FCheatCommandInfo
+---@field DelayCallList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FTargetDeviceServiceRunExecutable
+---@field Variant FName
+---@field ExecutablePath FString
+---@field Params FString

@@ -1,0 +1,2 @@
+---@class FGameModePlayerFlowResultData
+---@field TLog_PropEquipUnequipFlowData ULuaArrayHelper

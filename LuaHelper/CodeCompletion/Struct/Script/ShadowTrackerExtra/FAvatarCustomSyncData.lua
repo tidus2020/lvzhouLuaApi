@@ -1,0 +1,2 @@
+---@class FAvatarCustomSyncData
+---@field CurrentRingBodyPlayingParticleSystemID int32

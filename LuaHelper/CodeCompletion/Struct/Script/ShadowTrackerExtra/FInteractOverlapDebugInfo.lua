@@ -1,0 +1,3 @@
+---@class FInteractOverlapDebugInfo
+---@field Interactor UObject
+---@field InteractorPrimitive UPrimitiveComponent

@@ -1,0 +1,3 @@
+---@class FMovieSceneEventSectionData
+---@field KeyTimes ULuaArrayHelper
+---@field KeyValues ULuaArrayHelper

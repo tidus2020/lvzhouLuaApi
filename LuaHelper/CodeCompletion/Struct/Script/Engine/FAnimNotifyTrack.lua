@@ -1,0 +1,3 @@
+---@class FAnimNotifyTrack
+---@field TrackName FName
+---@field TrackColor FLinearColor

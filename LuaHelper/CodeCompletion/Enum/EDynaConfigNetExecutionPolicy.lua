@@ -1,0 +1,4 @@
+---@class EDynaConfigNetExecutionPolicy
+---@field Both int32
+---@field ServerOnly int32
+---@field ClientOnly int32

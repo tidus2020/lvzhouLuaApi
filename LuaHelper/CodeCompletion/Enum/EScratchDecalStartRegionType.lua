@@ -1,0 +1,6 @@
+---@class EScratchDecalStartRegionType
+---@field None int32
+---@field RightUp int32
+---@field LeftUp int32
+---@field LeftDown int32
+---@field RightDown int32

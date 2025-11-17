@@ -1,0 +1,6 @@
+---@class ABattleRoyaleActivityGameMode:ABattleRoyaleGameModeTeam
+---@field FinishGame:fun()
+---@field GetActivityResultData:fun(ConcertActivityData:FConcertActivityData):FConcertActivityData
+---@field OnPlayerRealExitDelegate ULuaMulticastDelegateOnPlayerRealExitDelegate
+---@field OnGameModeStateChangeDelegate ULuaMulticastDelegateOnGameModeStateChangeDelegate
+---@field SpecialCollectItemList ULuaArrayHelper

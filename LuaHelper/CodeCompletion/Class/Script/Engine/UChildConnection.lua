@@ -1,0 +1,2 @@
+---@class UChildConnection:UNetConnection
+---@field Parent UNetConnection

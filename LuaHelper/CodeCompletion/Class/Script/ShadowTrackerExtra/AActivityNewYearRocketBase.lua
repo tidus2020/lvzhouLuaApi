@@ -1,0 +1,30 @@
+---@class AActivityNewYearRocketBase:AActivityBaseActor
+---@field GetOutPoint:fun():ULuaArrayHelper
+---@field SetShouldDumpCallstackWhenMovingfast:fun(Actor:AActor,bSet:bool)
+---@field ResetCountdown:fun()
+---@field StopCountdown:fun(bResetTime:bool)
+---@field GetCurrentCountdown:fun():float
+---@field StartCountdown:fun()
+---@field OnRep_bStartCountdown:fun()
+---@field OnRep_SyncCountdown:fun()
+---@field StopRocket:fun()
+---@field LaunchRocket:fun()
+---@field GetFlyRocketInBP:fun():ALiftActor
+---@field GetFlyRocket:fun():ALiftActor
+---@field OnRocketLaunch ULuaMulticastDelegateOnRocketLaunch
+---@field OnRocketStop ULuaMulticastDelegateOnRocketStop
+---@field OnCountdownStateChange ULuaMulticastDelegateOnCountdownStateChange
+---@field OnCountdownOver ULuaMulticastDelegateOnCountdownOver
+---@field bLaunchingRocket bool
+---@field bUseTheFlyRocket bool
+---@field LaunchingDir FVector
+---@field FlyRocket ALiftActor
+---@field SyncCountdown float
+---@field bStartCountdown bool
+---@field LaunchCountdown float
+---@field CountdownSyncInterval float
+---@field bRepCountdown bool
+---@field HeightOfOutRocket float
+---@field BlueCircleRadiusPercent float
+---@field PlayerOffset float
+---@field CacheCharacters ULuaArrayHelper

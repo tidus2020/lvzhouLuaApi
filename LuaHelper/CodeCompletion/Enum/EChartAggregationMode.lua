@@ -1,0 +1,5 @@
+---@class EChartAggregationMode
+---@field TextureSize int32
+---@field SurfaceArea int32
+---@field PixelDensity int32
+---@field UVSize int32

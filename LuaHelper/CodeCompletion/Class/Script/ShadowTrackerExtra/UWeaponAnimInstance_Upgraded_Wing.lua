@@ -1,0 +1,9 @@
+---@class UWeaponAnimInstance_Upgraded_Wing:UWeaponAnimInstance_Upgraded
+---@field RefreshWeaponWingState:fun(InTargetState:EPawnState,InInterruptState:EPawnState,InIsInterrupted:bool)
+---@field bEnterUpgradedState_C bool
+---@field bLeaveUpgradedState_C bool
+---@field bUseMontageControl_C bool
+---@field WingOpenAnim UAnimationAsset
+---@field WingCloseAnim UAnimationAsset
+---@field TriggerWingStateList ULuaArrayHelper
+---@field ForbiddenWingStateList ULuaArrayHelper

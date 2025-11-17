@@ -1,0 +1,5 @@
+---@class UHoleUpPointSceneComponent:USceneComponent
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field IsCanHoleUpSnowfall bool

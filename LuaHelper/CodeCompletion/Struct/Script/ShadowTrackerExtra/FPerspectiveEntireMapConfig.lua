@@ -1,0 +1,6 @@
+---@class FPerspectiveEntireMapConfig
+---@field CameraFOVAngle float
+---@field CameraTransform FTransform
+---@field MapResource FString
+---@field MinScaleValue float
+---@field MaxScaleValue float

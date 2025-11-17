@@ -1,0 +1,6 @@
+---@class EPostOperationType
+---@field EPOT_INVALID int32
+---@field EPOT_Create int32
+---@field EPOT_Recycle int32
+---@field EPOT_Modify int32
+---@field EPOT_Replace int32

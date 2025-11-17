@@ -1,0 +1,5 @@
+---@class EOverlapObjectCheckType
+---@field NotValid int32
+---@field Point int32
+---@field Box int32
+---@field Sphere int32

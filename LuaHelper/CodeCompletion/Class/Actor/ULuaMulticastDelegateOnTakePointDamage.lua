@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTakePointDamage
+---@field Add:fun(Callback:fun(DamagedActor:AActor,Damage:float,InstigatedBy:AController,HitLocation:FVector,FHitComponent:UPrimitiveComponent,BoneName:FName,ShotFromDirection:FVector,DamageType:UDamageType,DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamagedActor:AActor,Damage:float,InstigatedBy:AController,HitLocation:FVector,FHitComponent:UPrimitiveComponent,BoneName:FName,ShotFromDirection:FVector,DamageType:UDamageType,DamageCauser:AActor),DelegateWrapper:UObject)

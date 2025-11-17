@@ -1,0 +1,9 @@
+---@class EAnimToTextureAnimState
+---@field Idle int32
+---@field Walk int32
+---@field Run int32
+---@field Attack01 int32
+---@field Attack02 int32
+---@field Hit01 int32
+---@field Hit02 int32
+---@field Dead int32

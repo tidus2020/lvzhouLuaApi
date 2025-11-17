@@ -1,0 +1,8 @@
+---@class UActorFactory:UObject
+---@field DisplayName FText
+---@field MenuPriority int32
+---@field NewActorClassName FString
+---@field NewActorClass UClass
+---@field bShowInEditorQuickMenu uint8
+---@field bUseSurfaceOrientation uint8
+---@field SpawnPositionOffset FVector

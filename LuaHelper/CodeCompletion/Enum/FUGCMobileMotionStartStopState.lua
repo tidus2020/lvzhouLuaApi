@@ -1,0 +1,9 @@
+---@class FUGCMobileMotionStartStopState
+---@field MotionWaitDelay int32
+---@field MotionNormalForward int32
+---@field MotionNormalBack int32
+---@field MotionCycleForward int32
+---@field MotionCycleForwardPause int32
+---@field MotionCycleBack int32
+---@field MotionCycleBackPause int32
+---@field MotionTimeout int32

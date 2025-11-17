@@ -1,0 +1,3 @@
+---@class FEdGraphSchemaAction_K2NewNode
+---@field NodeTemplate UK2Node
+---@field bGotoNode bool

@@ -1,0 +1,4 @@
+---@class UShrinkMetaData:UObject
+---@field ShrinkCircleList ULuaArrayHelper
+---@field ShrinkRadius float
+---@field bShowShrinkCircles bool

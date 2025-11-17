@@ -1,0 +1,8 @@
+---@class FAIStatWeaponState
+---@field SlotID int32
+---@field Category int32
+---@field Type int32
+---@field Bullet int32
+---@field RemainReloading float
+---@field Name FString
+---@field Attachments ULuaArrayHelper

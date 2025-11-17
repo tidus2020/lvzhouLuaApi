@@ -1,0 +1,2 @@
+---@class USGLuaPerfTestClassLua:USGLuaPerfTestClass
+---@field GetLuaModule:fun():FString

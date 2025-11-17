@@ -1,0 +1,7 @@
+---@class UGameplayTask_CheckItemTimeOut:UUAEGameplayTask
+---@field CheckItemTimeOut fun(TaskOwner:UObject,Character:ASTExtraCharacter,ItemID:int32):UGameplayTask_CheckItemTimeOut
+---@field Resume:fun()
+---@field Pause:fun()
+---@field ItemTimeOutDelegate__DelegateSignature:fun()
+---@field OnItemTimeOut ULuaMulticastDelegateOnItemTimeOut
+---@field CurCharacter ASTExtraCharacter

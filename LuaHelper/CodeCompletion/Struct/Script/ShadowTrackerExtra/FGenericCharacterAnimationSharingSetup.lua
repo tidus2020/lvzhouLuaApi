@@ -1,0 +1,13 @@
+---@class FGenericCharacterAnimationSharingSetup
+---@field StateAnimBlueprint UClass
+---@field AdditiveAnimBlueprint UClass
+---@field BlendAnimBlueprint UClass
+---@field StateProcessorClass UClass
+---@field UseBlendTransitions bool
+---@field MaximumNumberConcurrentBlends int32
+---@field bDynamicDisableSharing bool
+---@field DisableSharingBlendTime float
+---@field bOverrideAnimUpdateRateParameters bool
+---@field BaseNonRenderedUpdateRate int32
+---@field BaseVisibleDistanceFactorThesholds ULuaArrayHelper
+---@field AnimationStates ULuaArrayHelper

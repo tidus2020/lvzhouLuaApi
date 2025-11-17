@@ -1,0 +1,3 @@
+---@class UActorFilter_ActorClass:UActorFilter
+---@field bExplicitClass uint8
+---@field IncludedActorClasses ULuaArrayHelper

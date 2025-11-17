@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_ReloadingBullet_State:UEventDataCollectionValues
+---@field GetReloaded fun(ReturnValue:FString)
+---@field GetReloading fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBeforeUpdateWorldTransform
+---@field Add:fun(Callback:fun(skeleton:USpineSkeletonComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(skeleton:USpineSkeletonComponent),DelegateWrapper:UObject)

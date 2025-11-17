@@ -1,0 +1,5 @@
+---@class USeekAndLockProjectileComponent:UNormalProjectileComponent
+---@field ShootDirectFlyTime float
+---@field TurnDirectionRadSpeed float
+---@field FollowTargetTimeByStageMap ULuaMapHelper
+---@field SeekAndLockRPGBulletUploadData FSeekAndLockRPGBulletUploadData

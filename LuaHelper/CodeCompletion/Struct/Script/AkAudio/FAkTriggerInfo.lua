@@ -1,0 +1,7 @@
+---@class FAkTriggerInfo
+---@field OperationName FString
+---@field GameObjectName FString
+---@field Isplaying bool
+---@field AKComponent UAkComponent
+---@field RTPCMap ULuaMapHelper
+---@field SwitchMap ULuaMapHelper

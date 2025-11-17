@@ -1,0 +1,5 @@
+---@class EOceanTestPointState
+---@field EOceanTestPoint_UnTested int32
+---@field EOceanTestPoint_NoAssociation int32
+---@field EOceanTestPoint_AboveOcean int32
+---@field EOceanTestPoint_TouchingOcean int32

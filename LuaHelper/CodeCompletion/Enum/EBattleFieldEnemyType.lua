@@ -1,0 +1,3 @@
+---@class EBattleFieldEnemyType
+---@field BFET_Player int32
+---@field BFET_Vehicle int32

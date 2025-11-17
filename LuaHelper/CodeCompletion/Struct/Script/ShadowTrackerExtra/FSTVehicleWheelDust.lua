@@ -1,0 +1,6 @@
+---@class FSTVehicleWheelDust
+---@field ContactSurface EPhysicalSurface
+---@field MoveFx UParticleSystem
+---@field SlipFx UParticleSystem
+---@field HubFx UParticleSystem
+---@field MinSpeed float

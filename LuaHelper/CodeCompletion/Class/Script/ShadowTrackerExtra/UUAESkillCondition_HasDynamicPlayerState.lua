@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_HasDynamicPlayerState:UUAESkillCondition
+---@field bExact bool
+---@field DynamicState FGameplayTag

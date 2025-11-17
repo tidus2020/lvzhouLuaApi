@@ -1,0 +1,6 @@
+---@class UCompareHasChildActorCondition:UCompareBaseCondition
+---@field ComponentGetChildActor:fun(InScene:USceneComponent,OwnerActor:AActor,InClass:UClass,InRecursion:bool):AActor
+---@field bRecursion bool
+---@field ActorClass UClass
+---@field ActorWeakPtr AActor
+---@field ParamList ULuaArrayHelper

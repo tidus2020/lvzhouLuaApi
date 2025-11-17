@@ -1,0 +1,5 @@
+---@class UPESkillTask_AttachActor:UPESkillTaskPeriod
+---@field ActorClass UClass
+---@field AttachPos FMeshSocketSelector
+---@field DestroyOnTaskEnd bool
+---@field SpawnedActors ULuaArrayHelper

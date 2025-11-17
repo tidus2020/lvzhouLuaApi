@@ -1,0 +1,14 @@
+---@class UKismetNodeHelperLibrary:UBlueprintFunctionLibrary
+---@field GetEnumeratorValueFromIndex fun(Enum:UEnum,EnumeratorIndex:uint8):uint8
+---@field GetValidValue fun(Enum:UEnum,EnumeratorValue:uint8):uint8
+---@field GetEnumeratorUserFriendlyName fun(Enum:UEnum,EnumeratorValue:uint8):FString
+---@field GetEnumeratorName fun(Enum:UEnum,EnumeratorValue:uint8):FName
+---@field GetFirstUnmarkedBit fun(Data:int32,StartIdx:int32,NumBits:int32):int32
+---@field GetRandomUnmarkedBit fun(Data:int32,StartIdx:int32,NumBits:int32):int32
+---@field GetUnmarkedBit fun(Data:int32,StartIdx:int32,NumBits:int32,bRandom:bool):int32
+---@field HasMarkedBit fun(Data:int32,NumBits:int32):bool
+---@field HasUnmarkedBit fun(Data:int32,NumBits:int32):bool
+---@field ClearAllBits fun(Data:int32):int32
+---@field ClearBit fun(Data:int32,Index:int32):int32
+---@field MarkBit fun(Data:int32,Index:int32):int32
+---@field BitIsMarked fun(Data:int32,Index:int32):bool

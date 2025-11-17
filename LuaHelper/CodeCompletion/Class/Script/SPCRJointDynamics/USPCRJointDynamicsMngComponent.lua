@@ -1,0 +1,3 @@
+---@class USPCRJointDynamicsMngComponent:UActorComponent
+---@field OnReset:fun()
+---@field SetActors:fun()

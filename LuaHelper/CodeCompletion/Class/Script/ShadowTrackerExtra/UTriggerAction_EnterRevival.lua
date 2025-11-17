@@ -1,0 +1,2 @@
+---@class UTriggerAction_EnterRevival:UTriggerAction
+---@field GameModeTeam ABattleRoyaleGameModeTeam

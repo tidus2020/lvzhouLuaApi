@@ -1,0 +1,4 @@
+---@class UFreeCombinationVoiceComponent:UActorComponent
+---@field PlayVoice:fun(VoiceID:int32,Priority:int32)
+---@field VoiceCustomizeClass UClass
+---@field VoiceCustomize UFreeCombinationVoiceCustomize

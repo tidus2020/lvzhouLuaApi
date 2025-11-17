@@ -1,0 +1,3 @@
+---@class FNetRepVirtualItemData
+---@field ItemData FVirtualItemData
+---@field ItemRepType EVirtualItemRepType

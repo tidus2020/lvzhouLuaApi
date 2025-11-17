@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomelandDepotReceiveNewDelegate
+---@field Add:fun(Callback:fun(HomeID:int64,InstIdList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:int64,InstIdList:ULuaArrayHelper),DelegateWrapper:UObject)

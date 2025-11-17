@@ -1,0 +1,4 @@
+---@class UBlockyBlockDisplayWidget:UUAEUserWidget
+---@field BlockyGraphData UBlockyGraphData
+---@field BlockSize FVector2D
+---@field Movable bool

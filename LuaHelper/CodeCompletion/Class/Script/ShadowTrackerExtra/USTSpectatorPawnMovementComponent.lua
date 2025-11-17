@@ -1,0 +1,2 @@
+---@class USTSpectatorPawnMovementComponent:USpectatorPawnMovement
+---@field WorldBounds FBox

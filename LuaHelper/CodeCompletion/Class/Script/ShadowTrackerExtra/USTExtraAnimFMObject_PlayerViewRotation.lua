@@ -1,0 +1,6 @@
+---@class USTExtraAnimFMObject_PlayerViewRotation:UAnimFunctionModule_ObjInstance
+---@field r_ViewRotation FRotator
+---@field PLAYER_TURN_RESET_TIME float
+---@field ViewRotationInterSpeed float
+---@field ViewRotationInterSpeed_Simulate float
+---@field OwnerCharacter ASTExtraBaseCharacter

@@ -1,0 +1,12 @@
+---@class UUAESkillAction_MeleeAttackLaunch:UUAESkillAction
+---@field LaunchTag FName
+---@field LaunchMoveCurve_Stand UCurveFloat
+---@field LaunchMoveCurve_Crouch UCurveFloat
+---@field MoveSpeedScale float
+---@field bUseSpecificDir bool
+---@field DestBlackboardKeyName FName
+---@field MaximumMoveDist float
+---@field StopVelocityRate float
+---@field bEnableAbsorb bool
+---@field AbsorbDataID int32
+---@field AbsorbMinVerticalSpeed float

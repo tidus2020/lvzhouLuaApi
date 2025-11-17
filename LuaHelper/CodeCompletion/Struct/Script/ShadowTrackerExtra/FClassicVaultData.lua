@@ -1,0 +1,25 @@
+---@class FClassicVaultData
+---@field MontageName FString
+---@field UpwardCurve UCurveFloat
+---@field FowardCurve UCurveFloat
+---@field ForwardBlockDist float
+---@field BlockHeight float
+---@field VaultThickThreshold float
+---@field bIsJumping bool
+---@field bForceStartSync bool
+---@field bForceZPostionStartSync bool
+---@field VaultTime float
+---@field PlaySpeedRatio float
+---@field SpeedChangeTime float
+---@field ChangeSpeedRatio float
+---@field bAllowStandState bool
+---@field bAllowMoveState bool
+---@field bAllowSprintState bool
+---@field bPutUpGun bool
+---@field BreakWindowDelayTime float
+---@field bIsCancelable bool
+---@field MinCancelTime float
+---@field MaxCancelTime float
+---@field bIsFallingVault bool
+---@field FallingVaultMinHeight float
+---@field FallCrossMinHeight float

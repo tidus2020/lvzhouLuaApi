@@ -1,0 +1,4 @@
+---@class EInSafetyCircleType
+---@field EInSafetyCircleType_None int32
+---@field EInSafetyCircleType_BlueCircle int32
+---@field EInSafetyCircleType_WhiteCircle int32

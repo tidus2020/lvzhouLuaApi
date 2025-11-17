@@ -1,0 +1,1 @@
+---@class USkeletonExporter:UObjectExporterT3D

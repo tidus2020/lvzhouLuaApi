@@ -1,0 +1,2 @@
+---@class FGatherTextFileExtension
+---@field Pattern FString

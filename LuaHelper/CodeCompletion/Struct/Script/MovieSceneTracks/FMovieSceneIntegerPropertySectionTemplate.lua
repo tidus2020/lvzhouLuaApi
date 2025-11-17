@@ -1,0 +1,3 @@
+---@class FMovieSceneIntegerPropertySectionTemplate
+---@field IntegerCurve FIntegralCurve
+---@field BlendType EMovieSceneBlendType

@@ -1,0 +1,3 @@
+---@class FPriorityChooseTargetSortItem
+---@field TargetActor AActor
+---@field PCTConfig UPriorityChooseTargetConfig

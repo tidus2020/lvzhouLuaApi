@@ -1,0 +1,9 @@
+---@class FAvatarActionEffectsDataEffectItem
+---@field PlayerCameraMode EPlayerCameraMode
+---@field EffectAttachSlotType EAvatarSlotType
+---@field ParticleSystemItem UParticleSystem
+---@field EffectTransform FTransform
+---@field EffectTransformInVehicle ULuaMapHelper
+---@field SocketName FName
+---@field DurableTime float
+---@field ParticleSystemObject UParticleSystem

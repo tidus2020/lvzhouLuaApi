@@ -1,0 +1,3 @@
+---@class FMappedData
+---@field InputMap FVector2D
+---@field OutputMap FVector2D

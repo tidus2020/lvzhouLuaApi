@@ -1,0 +1,6 @@
+---@class FUGCMallItemSubType_TabRes
+---@field ID int32
+---@field Name FString
+---@field Type int32
+---@field SubType int32
+---@field IconPath FString

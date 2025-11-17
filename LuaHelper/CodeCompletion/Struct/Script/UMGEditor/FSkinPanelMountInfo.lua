@@ -1,0 +1,10 @@
+---@class FSkinPanelMountInfo
+---@field MountWidget UClass
+---@field OffsetLeft float
+---@field OffsetTop float
+---@field OffsetRight float
+---@field OffsetBottom float
+---@field AnchorMinimum FVector2D
+---@field AnchorMaximum FVector2D
+---@field Alignment FVector2D
+---@field ZOrder int32

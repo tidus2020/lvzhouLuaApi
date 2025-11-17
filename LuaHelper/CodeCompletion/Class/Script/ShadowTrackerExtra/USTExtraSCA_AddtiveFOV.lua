@@ -1,0 +1,8 @@
+---@class USTExtraSCA_AddtiveFOV:USightActionNode
+---@field OnLeaveAccumulateEnergyState:fun()
+---@field OnEnterAccumulateEnergyState:fun()
+---@field SetAddtiveFOVState:fun(InState:EAddtiveFOVState)
+---@field DestinAddtiveFOV float
+---@field InSpeed float
+---@field InCurve UCurveFloat
+---@field OutSpeed float

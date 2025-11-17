@@ -1,0 +1,8 @@
+---@class UFeatureCustomModule:UObject
+---@field bEnableKeepInherit bool
+---@field Tags ULuaArrayHelper
+---@field bEnableTick bool
+---@field bEnableClientTick bool
+---@field bEnableServerTick bool
+---@field TickDeltaTime float
+---@field OwnerActor AActor

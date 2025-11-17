@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyPlayerSettleDelegate
+---@field Add:fun(Callback:fun(PlayerController:ASTExtraPlayerController,Reason:EESPlayerSettleReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:ASTExtraPlayerController,Reason:EESPlayerSettleReason),DelegateWrapper:UObject)

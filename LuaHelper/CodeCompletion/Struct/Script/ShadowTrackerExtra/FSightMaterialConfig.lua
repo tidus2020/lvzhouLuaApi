@@ -1,0 +1,3 @@
+---@class FSightMaterialConfig
+---@field color int32
+---@field type int32

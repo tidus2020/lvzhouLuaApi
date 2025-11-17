@@ -1,0 +1,5 @@
+---@class FCrossMeshManager
+---@field Prototype UStaticMesh
+---@field Owner AActor
+---@field SideMesh UStaticMeshComponent
+---@field SocketIndex int32

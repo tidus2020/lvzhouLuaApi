@@ -1,0 +1,5 @@
+---@class EFireResetType
+---@field EFireResetType_None int32
+---@field EFireResetType_Single int32
+---@field EFireResetType_Loop int32
+---@field EFireResetType_SingleAndLoop int32

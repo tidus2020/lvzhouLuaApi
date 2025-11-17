@@ -1,0 +1,23 @@
+---@class ALaserAimingActor:AUAERegionActor
+---@field OnRep_AimData:fun()
+---@field InitLaserActor:fun(initData:FLaserAimingActorInitData)
+---@field DestroyLaserActor:fun()
+---@field MulticastInitLaserActor:fun(initData:FLaserAimingActorInitData)
+---@field ParticleParameterName FName
+---@field LaserLength float
+---@field AimWithoutTarget bool
+---@field bUsePercentLength bool
+---@field ParticleColorParameterName FName
+---@field LaserColor FVector
+---@field ParticleSystemComponent UParticleSystemComponent
+---@field bDebugLines bool
+---@field bStaticTrace bool
+---@field MaxLaserTraceDistance float
+---@field AimingOffsetData ULuaArrayHelper
+---@field IgnoredObjects ULuaArrayHelper
+---@field rep_AimData FLaserAimingActorInitData
+---@field bInit bool
+---@field aimData FLaserAimingActorInitData
+---@field EndLocation FVector
+---@field lookAtVector FRotator
+---@field targetMeshComponent UMeshComponent

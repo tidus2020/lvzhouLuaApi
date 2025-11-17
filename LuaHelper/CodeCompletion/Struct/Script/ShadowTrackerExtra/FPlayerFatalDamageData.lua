@@ -1,0 +1,16 @@
+---@class FPlayerFatalDamageData
+---@field CauserKey_int64 int64
+---@field VictimKey_int64 int64
+---@field CauserPlayerState APlayerState
+---@field VictimPlayerState APlayerState
+---@field DamageType int32
+---@field AdditionalParam int32
+---@field IsHeadShot bool
+---@field ResultHealthStatus int32
+---@field PreviousHealthStatus int32
+---@field KillerKillCount int32
+---@field bIsVictimMonster bool
+---@field DamageTypeClass UClass
+---@field bDeadToFinished bool
+---@field KnockDownPlayerKey int64
+---@field DamageCauserOrigin AActor

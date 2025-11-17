@@ -1,0 +1,5 @@
+---@class FTraceQueryTestResultsInner
+---@field LineResults FTraceQueryTestResultsInnerMost
+---@field SphereResults FTraceQueryTestResultsInnerMost
+---@field CapsuleResults FTraceQueryTestResultsInnerMost
+---@field BoxResults FTraceQueryTestResultsInnerMost

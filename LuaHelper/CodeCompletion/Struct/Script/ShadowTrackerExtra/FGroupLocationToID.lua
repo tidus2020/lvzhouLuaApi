@@ -1,0 +1,3 @@
+---@class FGroupLocationToID
+---@field GroupLocation FVector
+---@field ID int32

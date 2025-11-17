@@ -1,0 +1,18 @@
+---@class BP_Other_StunGun_C:BP_ShootWeaponProjectileBase_C
+---@field OnWeaponMagDropDown:fun():bool
+---@field CheckShootEnviroment:fun():bool
+---@field OnArrowShooted:fun()
+---@field UserConstructionScript:fun()
+---@field BP_DyingUsingComponent BP_DyingUsingComponent_C
+---@field BP_WeaponWithShield BP_WeaponWithShield_C
+---@field AdditionWeaponAnimList_PistolWithShield AdditionWeaponAnimList_PistolWithShield_C
+---@field WeaponAnimList_Other_StunGun WeaponAnimList_Other_StunGun_C
+---@field BP_WeaponDynamicAnimListManager BP_WeaponDynamicAnimListManager_C
+---@field BP_WeaponInspectComponent BP_WeaponInspectComponent_C
+---@field ST_Mag UStaticMeshComponent
+---@field ST_PlayerMag UStaticMeshComponent
+---@field bUseIdleAnim_0 bool
+---@field DisableShootBuffList ULuaArrayHelper
+---@field DisableShootTipsID int32
+---@field MagOutHideDelay float
+---@field MagInShowDelay float

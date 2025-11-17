@@ -1,0 +1,3 @@
+---@class FPhysicalSurfaceName
+---@field Type EPhysicalSurface
+---@field Name FName

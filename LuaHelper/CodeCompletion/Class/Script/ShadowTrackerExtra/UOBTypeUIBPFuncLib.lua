@@ -1,0 +1,2 @@
+---@class UOBTypeUIBPFuncLib:UBlueprintFunctionLibrary
+---@field GetOBTypeUISource fun(inWidget:UUAEUserWidget):UOBTypeUISource

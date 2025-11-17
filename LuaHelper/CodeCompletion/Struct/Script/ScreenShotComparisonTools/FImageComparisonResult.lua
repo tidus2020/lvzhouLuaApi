@@ -1,0 +1,11 @@
+---@class FImageComparisonResult
+---@field ApprovedFile FString
+---@field IncomingFile FString
+---@field ComparisonFile FString
+---@field ReportApprovedFile FString
+---@field ReportIncomingFile FString
+---@field ReportComparisonFile FString
+---@field MaxLocalDifference double
+---@field GlobalDifference double
+---@field ErrorMessage FText
+---@field Tolerance FImageTolerance

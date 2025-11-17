@@ -1,0 +1,4 @@
+---@class FEquipBasicAttr_LostTomb_TabRes
+---@field ItemID int32
+---@field Name FString
+---@field AttrName FString

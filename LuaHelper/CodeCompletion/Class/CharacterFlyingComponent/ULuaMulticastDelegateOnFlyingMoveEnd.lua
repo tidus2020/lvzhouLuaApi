@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFlyingMoveEnd
+---@field Add:fun(Callback:fun(bFinish:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bFinish:bool),DelegateWrapper:UObject)

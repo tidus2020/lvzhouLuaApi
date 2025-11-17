@@ -1,0 +1,7 @@
+---@class FScopeInteractionInfo
+---@field TargetActor AActor
+---@field BehaviorWrapper FInteractBehaviorWrapper
+---@field Distance float
+---@field bIsPrecise bool
+---@field bIsRelevantToPickUpList bool
+---@field CompInstance UPreciseInteractionComponent

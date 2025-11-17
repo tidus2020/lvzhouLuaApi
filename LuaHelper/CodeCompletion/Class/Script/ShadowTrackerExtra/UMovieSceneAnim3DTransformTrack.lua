@@ -1,0 +1,1 @@
+---@class UMovieSceneAnim3DTransformTrack:UMovieScene3DTransformTrack

@@ -1,0 +1,1 @@
+---@class ULogicBlock_Boolean:UBlock

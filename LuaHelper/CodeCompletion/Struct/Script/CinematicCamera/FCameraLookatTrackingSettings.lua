@@ -1,0 +1,7 @@
+---@class FCameraLookatTrackingSettings
+---@field bEnableLookAtTracking uint8
+---@field bDrawDebugLookAtTrackingPosition uint8
+---@field LookAtTrackingInterpSpeed float
+---@field ActorToTrack AActor
+---@field RelativeOffset FVector
+---@field bAllowRoll uint8

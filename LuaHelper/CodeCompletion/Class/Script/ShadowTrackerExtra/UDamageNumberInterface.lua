@@ -1,0 +1,2 @@
+---@class UDamageNumberInterface:UInterface
+---@field HandleShowDamageNumber:fun(Damage:float,DamageFlags:uint8,DamageType:uint8,InstigatorController:AController,DamageTypeTags:ULuaArrayHelper,DamageInstigatorPawn:APawn)

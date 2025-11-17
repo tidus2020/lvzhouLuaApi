@@ -1,0 +1,5 @@
+---@class UBTTask_ApplyPersistEffect:UBTTaskNode
+---@field PersistEffectClass UClass
+---@field OverrideApplyTime float
+---@field bWaitPersistEffectFinished bool
+---@field PersistEffectTimeOut float

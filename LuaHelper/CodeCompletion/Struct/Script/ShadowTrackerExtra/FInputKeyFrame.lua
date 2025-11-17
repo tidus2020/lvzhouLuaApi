@@ -1,0 +1,7 @@
+---@class FInputKeyFrame
+---@field MoveInput FVector
+---@field MoveInputState FVector
+---@field ControlRotation FRotator
+---@field CurrentFrameIndex int32
+---@field CurrentDelta double
+---@field bSprint bool

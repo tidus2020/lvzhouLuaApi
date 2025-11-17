@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlaneClassDetermined
+---@field Add:fun(Callback:fun(PlaneClass:UClass),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlaneClass:UClass),DelegateWrapper:UObject)

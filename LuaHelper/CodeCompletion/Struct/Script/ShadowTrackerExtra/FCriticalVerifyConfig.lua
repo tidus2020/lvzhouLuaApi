@@ -1,0 +1,7 @@
+---@class FCriticalVerifyConfig
+---@field PlayerStandChestZOffset float
+---@field PlayerCrouchChestZOffset float
+---@field PlayerProneChestZOffset float
+---@field MuzzleToPlayerChestVerifyThreshold float
+---@field ControlRotToCameraRotPitchRowVerifyThreshold FVector2D
+---@field ClientShootRotVerifyThreshold float

@@ -1,0 +1,12 @@
+---@class UPhysicsSpringComponent:USceneComponent
+---@field GetSpringDirection:fun():FVector
+---@field GetSpringCurrentEndPoint:fun():FVector
+---@field GetSpringRestingPoint:fun():FVector
+---@field GetNormalizedCompressionScalar:fun():float
+---@field SpringStiffness float
+---@field SpringDamping float
+---@field SpringLengthAtRest float
+---@field SpringRadius float
+---@field SpringChannel ECollisionChannel
+---@field bIgnoreSelf bool
+---@field SpringCompression float

@@ -1,0 +1,7 @@
+---@class UAnimNotifyState_AvatarSlotAnimOperation:UAnimNotifyState
+---@field bOperatorCharacterAvatar bool
+---@field CharacaterAvatarAnimOperations ULuaArrayHelper
+---@field bOperatorWeaponAvatar bool
+---@field WeaponAvatarAnimOperations ULuaArrayHelper
+---@field bOnlyOperateByMatchedClothIDs bool
+---@field MatchedClothIDs ULuaArrayHelper

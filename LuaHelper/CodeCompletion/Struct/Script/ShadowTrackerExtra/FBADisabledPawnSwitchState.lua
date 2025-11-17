@@ -1,0 +1,2 @@
+---@class FBADisabledPawnSwitchState
+---@field DisabledPawnState ULuaArrayHelper

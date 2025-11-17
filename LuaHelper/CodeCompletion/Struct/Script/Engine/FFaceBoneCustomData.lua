@@ -1,0 +1,3 @@
+---@class FFaceBoneCustomData
+---@field SymBoneCustomDataList ULuaArrayHelper
+---@field UnsymBoneCustomDataList ULuaArrayHelper

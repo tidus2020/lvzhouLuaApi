@@ -1,0 +1,3 @@
+---@class FEntryAnnouncementData
+---@field OtherClothID int32
+---@field TipID int32

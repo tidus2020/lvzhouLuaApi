@@ -1,0 +1,5 @@
+---@class FExProperty
+---@field PropStr FString
+---@field PropMem ULuaArrayHelper
+---@field PropName FString
+---@field PropType FString

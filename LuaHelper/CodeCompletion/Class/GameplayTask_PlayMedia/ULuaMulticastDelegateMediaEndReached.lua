@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMediaEndReached
+---@field Add:fun(Callback:fun(mat:UMaterialInstanceDynamic),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(mat:UMaterialInstanceDynamic),DelegateWrapper:UObject)

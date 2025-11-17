@@ -1,0 +1,4 @@
+---@class EEditorScriptingStringMatchType
+---@field Contains int32
+---@field MatchesWildcard int32
+---@field ExactMatch int32

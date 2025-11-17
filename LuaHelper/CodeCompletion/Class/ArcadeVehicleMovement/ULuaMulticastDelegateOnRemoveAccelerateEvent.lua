@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRemoveAccelerateEvent
+---@field Add:fun(Callback:fun(AccelerateData:FArcadeVehicleAdditionAccelerateData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AccelerateData:FArcadeVehicleAdditionAccelerateData),DelegateWrapper:UObject)

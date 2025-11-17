@@ -1,0 +1,9 @@
+---@class UUAIWayPointPathSelectorType_CircleBestPath:UAIWayPointPathSelectorTypeBase
+---@field Reset:fun()
+---@field bUsingPathOutlineToSelectBestPath bool
+---@field CircleWeight float
+---@field GravitationCoefficient float
+---@field Paths ULuaArrayHelper
+---@field bPreLoadLevelsOfAllPaths bool
+---@field CircleMgr UCircleMgrComponent
+---@field CurrentBestFirstWayPoint AAIWayPointActor

@@ -1,0 +1,3 @@
+---@class FCustomCndWrappperIns
+---@field Wrapper UCustomCndWrapper
+---@field CndWrapperId int32

@@ -1,0 +1,1 @@
+---@class UK2Node_GenericCreateObject:UK2Node_ConstructObjectFromClass

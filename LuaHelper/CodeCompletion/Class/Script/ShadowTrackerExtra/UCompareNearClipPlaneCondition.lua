@@ -1,0 +1,3 @@
+---@class UCompareNearClipPlaneCondition:UCompareBaseCondition
+---@field DestinNearClipPlaneValue int32
+---@field ParamList ULuaArrayHelper

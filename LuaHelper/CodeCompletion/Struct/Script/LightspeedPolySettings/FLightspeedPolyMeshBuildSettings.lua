@@ -1,0 +1,6 @@
+---@class FLightspeedPolyMeshBuildSettings
+---@field bUseMikkTSpace bool
+---@field bRecomputeNormals bool
+---@field bRecomputeTangents bool
+---@field bComputeWeightedNormals bool
+---@field bRemoveDegenerates bool

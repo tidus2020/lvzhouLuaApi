@@ -1,0 +1,3 @@
+---@class UEnumPropertyWidget:UUserWidget
+---@field EditableTextBox_TypeName UEditableTextBox
+---@field Main UMainWidget

@@ -1,0 +1,2 @@
+---@class UParticleModuleRotation_Seeded:UParticleModuleRotation
+---@field RandomSeedInfo FParticleRandomSeedInfo

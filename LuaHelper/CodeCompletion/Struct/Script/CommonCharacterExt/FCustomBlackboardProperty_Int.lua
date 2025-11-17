@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_Int
+---@field Value int32

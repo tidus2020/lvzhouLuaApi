@@ -1,0 +1,11 @@
+---@class UAutoLockAimAssistComponent:UWeaponLogicBaseComponent
+---@field DoChangeShootLockTarget:fun(Target:AActor)
+---@field PickerEffect UTargetPickerEffect_ScreenArea
+---@field LockInterval float
+---@field MeshLockSocketName FName
+---@field LockSound UAkAudioEvent
+---@field CurShootLockTarget AActor
+---@field CurShootLockLocation FVector
+---@field CacheLockNum int32
+---@field CurLockTargetList ULuaArrayHelper
+---@field CurLockInterval float

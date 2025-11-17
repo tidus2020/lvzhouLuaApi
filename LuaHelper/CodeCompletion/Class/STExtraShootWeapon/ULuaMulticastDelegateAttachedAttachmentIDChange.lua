@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAttachedAttachmentIDChange
+---@field Add:fun(Callback:fun(IDListLast:ULuaArrayHelper,IDListNew:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IDListLast:ULuaArrayHelper,IDListNew:ULuaArrayHelper),DelegateWrapper:UObject)

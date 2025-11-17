@@ -1,0 +1,3 @@
+---@class AUGCSpawnItemSpot:AUGCSpawnItemBaseActor
+---@field WrapperLifeSpan float
+---@field ProduceDropItemComp UCommonProduceDropItemComponent

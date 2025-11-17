@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateInstigatedDamageToCharacterWithFlagAndTag
+---@field Add:fun(Callback:fun(Damage:float,DamageType:UDamageType,EventInstigator:AController,DamagedActor:AActor,DamageCauser:AActor,DamageFlags:EDamageEventFlags,DamageTypeTag:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Damage:float,DamageType:UDamageType,EventInstigator:AController,DamagedActor:AActor,DamageCauser:AActor,DamageFlags:EDamageEventFlags,DamageTypeTag:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class FSkillFlowSchemaAction_NewNode
+---@field AddSkillActionType EAddSkillActionType
+---@field TargetObject UObject
+---@field TargetClass UClass
+---@field GeneratedClassPackage FString
+---@field AssetName FString

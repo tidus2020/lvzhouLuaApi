@@ -1,0 +1,6 @@
+---@class UActorChannel:UChannel
+---@field Actor AActor
+---@field bPausedUntilSubObjectReliableACK bool
+---@field ServerScondsSinceWhenPauseReplicateForSubObjectAddOrRemove float
+---@field ServerScondsFirstReplicateSinceWhenPauseReplicateForSubObjectAddOrRemove float
+---@field LastWarningTimeForPauseTooLong_SinceWhenPauseReplicateForSubObjectAddOrRemove float

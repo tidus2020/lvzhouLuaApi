@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGetLocaleString
+---@field Add:fun(Callback:fun(KeyString:FString,ReturnValue:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KeyString:FString,ReturnValue:FString),DelegateWrapper:UObject)

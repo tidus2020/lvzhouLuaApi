@@ -1,0 +1,2 @@
+---@class UCompressionHolder:UObject
+---@field Compression UAnimCompress

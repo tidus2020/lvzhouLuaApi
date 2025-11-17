@@ -1,0 +1,54 @@
+---@class AHardPointActor:AUAERegionActor
+---@field RefreshVertexsInfo:fun()
+---@field ShowAIConifgInfo:fun()
+---@field GetPointCampType:fun():int32
+---@field GetCampID:fun():int32
+---@field GetChooseHardPointProbability:fun():int32
+---@field GetTeamScoreByTeamID:fun(TeamID:int32):int32
+---@field GetActivatedTime:fun():float
+---@field GetActivateTime:fun():float
+---@field GetEnterOccupiedStateMaxTime:fun():float
+---@field GetScoringIntervalTime:fun():float
+---@field GetCurrentOccupyState:fun():EHardPointOccupyState
+---@field IsActivate:fun():bool
+---@field GetHardPointName:fun():FString
+---@field GetHardPointID:fun():int32
+---@field IsInBoxCollision:fun(InVector:FVector):bool
+---@field OnPlayerLeaveBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnterBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerLeave:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnter:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field CloseHardPoint:fun()
+---@field ActivateHardPoint:fun(InActivateTime:float,InWinScore:int32)
+---@field OnHardPointTeamScoreDatasChangeDelegate ULuaMulticastDelegateOnHardPointTeamScoreDatasChangeDelegate
+---@field AddScoreDelegate ULuaMulticastDelegateAddScoreDelegate
+---@field OnHardPointActivateStateChangeDelegate ULuaMulticastDelegateOnHardPointActivateStateChangeDelegate
+---@field OnOccupyStateChangeDelegate ULuaMulticastDelegateOnOccupyStateChangeDelegate
+---@field OnCurrentOwnedTeamIDChangeDelegate ULuaMulticastDelegateOnCurrentOwnedTeamIDChangeDelegate
+---@field OnHardPointRemainActivateTimeChangeDelegate ULuaMulticastDelegateOnHardPointRemainActivateTimeChangeDelegate
+---@field OverlapMesh UStaticMeshComponent
+---@field BoxCollision UBoxComponent
+---@field HardPointID int32
+---@field HardPointName FString
+---@field ScoringIntervalTime float
+---@field ScoreValue int32
+---@field UseBronPointID int32
+---@field ChooseHardPointProbability int32
+---@field IconType int32
+---@field MarkInWhichMap EAddMarkFlag
+---@field WinScore int32
+---@field WinTeamID int32
+---@field CurrentOccupyState EHardPointOccupyState
+---@field RemainActivateTime int32
+---@field CurrentOwnedTeamID int32
+---@field HardPointTeamScoreDataList ULuaArrayHelper
+---@field MaxAINum int32
+---@field bIsActivate bool
+---@field StartActivateTime float
+---@field ActivateTime float
+---@field ActivatedTime float
+---@field InHardPointPlayers ULuaArrayHelper
+---@field InBoxCollisionPlayers ULuaArrayHelper
+---@field Vertexs ULuaArrayHelper
+---@field TargetPoints ULuaArrayHelper
+---@field AIWayPointDepth int32

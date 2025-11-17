@@ -1,0 +1,5 @@
+---@class UAnimToTextureBPLibrary:UBlueprintFunctionLibrary
+---@field SetStaticMeshBoundsExtensions fun(StaticMesh:UStaticMesh,PositiveBoundsExtension:FVector,NegativeBoundsExtension:FVector)
+---@field UpdateMaterialInstanceFromDataAsset fun(DataAsset:UAnimToTextureDataAsset,MaterialInstance:UMaterialInstanceConstant)
+---@field ConvertSkeletalMeshToStaticMesh fun(SkeletalMesh:USkeletalMesh,PackageName:FString,LODIndex:int32):UStaticMesh
+---@field AnimationToTexture fun(DataAsset:UAnimToTextureDataAsset,RootTransform:FTransform)

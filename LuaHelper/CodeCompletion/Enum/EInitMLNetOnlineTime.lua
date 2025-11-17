@@ -1,0 +1,3 @@
+---@class EInitMLNetOnlineTime
+---@field BeginPlay int32
+---@field EnterFight int32

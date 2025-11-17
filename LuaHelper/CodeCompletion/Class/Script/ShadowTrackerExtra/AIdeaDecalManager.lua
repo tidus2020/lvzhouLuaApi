@@ -1,0 +1,2 @@
+---@class AIdeaDecalManager:AIdeaDecalManagerBase
+---@field Decal URuntimeMeshComponent

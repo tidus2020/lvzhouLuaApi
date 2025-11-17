@@ -1,0 +1,26 @@
+---@class UBTService_CJChooseEnemy:UBTService
+---@field bUpdateItemOptimize bool
+---@field UpdateItemIntervalList ULuaArrayHelper
+---@field MaxTracesPerTick int32
+---@field bShouldAutomaticallySeeTarget bool
+---@field AutoSuccessRangeFromLastSeenLocation int32
+---@field OutTargetEnemyActor FBlackboardKeySelector
+---@field OutIsCanNotSeeTarget FBlackboardKeySelector
+---@field MaxRememberLastAttackedMeTimeInSeconds float
+---@field bForceAddAttackedMeActorToEnemyList bool
+---@field MaxTraceLastAttackedMeDistance int32
+---@field bSenseNearDeathTarget bool
+---@field EnemyInfoList ULuaArrayHelper
+---@field MinTimeLockTarget float
+---@field MinTimeWhenCannotSeeTarget float
+---@field SensedRadius int32
+---@field EquipWeaponSensedRadius int32
+---@field bUseFanChoose bool
+---@field FanInfoList ULuaArrayHelper
+---@field bFindNearestEnemyPawn bool
+---@field OutNearestEnemyPawnVisible FBlackboardKeySelector
+---@field OutNearestEnemyPawnInVisible FBlackboardKeySelector
+---@field NearestEnemyVisibleMemoryTime float
+---@field SensedNearestEnemyVisibleRadius int32
+---@field SensedNearestEnemyInVisibleRadius int32
+---@field bEnableSenseLimitVolume bool

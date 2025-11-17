@@ -1,0 +1,8 @@
+---@class FCharacterJumpAnimData
+---@field JumpType ECharacterJumpType
+---@field JumpTypeName FName
+---@field JumpPhase_PreJump FChararacterJumpPhaseData
+---@field JumpPhase_FallLoop0 FChararacterJumpPhaseData
+---@field JumpPhase_FallLoop1 FChararacterJumpPhaseData
+---@field JumpPhase_Land0 FChararacterJumpPhaseData
+---@field JumpPhase_Land1 FChararacterJumpPhaseData

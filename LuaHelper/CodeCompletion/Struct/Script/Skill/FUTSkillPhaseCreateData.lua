@@ -1,0 +1,15 @@
+---@class FUTSkillPhaseCreateData
+---@field PhaseDuration float
+---@field AltPhaseDuration float
+---@field CacheMouseInputTime float
+---@field bMustHasTarget bool
+---@field bCoolDownStart bool
+---@field coolDownIndex int32
+---@field PhaseConditions ULuaArrayHelper
+---@field PhaseConditionFailAction UUTSkillEffect
+---@field Picker UUTSkillPicker
+---@field Actions ULuaArrayHelper
+---@field HurtAppearances ULuaArrayHelper
+---@field PhaseType UTSkillPhaseType
+---@field EnterPhaseTipString FString
+---@field EditorEventEffectMap ULuaArrayHelper

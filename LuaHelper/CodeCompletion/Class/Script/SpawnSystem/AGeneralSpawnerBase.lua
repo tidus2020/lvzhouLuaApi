@@ -1,0 +1,11 @@
+---@class AGeneralSpawnerBase:AActor
+---@field GetSpawnDescByName:fun(Name:FString):FGeneralSpawnerDesc
+---@field GetActorClassById:fun(SpawnID:int32):UClass
+---@field PostActorDestroyed:fun(DestroyedActor:AActor)
+---@field PostActorSpawned:fun(Name:FString,SpawnedActor:AActor)
+---@field SpawnByIndex:fun(Index:int32)
+---@field SpawnByName:fun(Name:FString)
+---@field SpawnAll:fun()
+---@field GetSpawnPointComponent:fun():UGeneralSpawnPointComponent
+---@field SpawnedActors ULuaMapHelper
+---@field SpawnPointComponent UGeneralSpawnPointComponent

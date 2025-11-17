@@ -1,0 +1,6 @@
+---@class FNetVirtualItemArray
+---@field ItemList ULuaArrayHelper
+---@field ArrayIndex ULuaMapHelper
+---@field UnUsePool ULuaArrayHelper
+---@field DirtyPool ULuaMapHelper
+---@field RepItems ULuaArrayHelper

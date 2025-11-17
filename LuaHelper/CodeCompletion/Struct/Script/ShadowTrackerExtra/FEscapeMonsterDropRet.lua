@@ -1,0 +1,3 @@
+---@class FEscapeMonsterDropRet
+---@field ItemNum int32
+---@field DropType EGenerateItemEntityType

@@ -1,0 +1,2 @@
+---@class UK2Node_FormatText:UK2Node
+---@field PinNames ULuaArrayHelper

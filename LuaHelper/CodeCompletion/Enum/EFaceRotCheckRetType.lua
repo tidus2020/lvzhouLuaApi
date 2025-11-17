@@ -1,0 +1,4 @@
+---@class EFaceRotCheckRetType
+---@field FaceRotCheckRet_DisableSeparation int32
+---@field FaceRotCheckRet_EnableSeparation int32
+---@field FaceRotCheckRet_NeedBlend int32

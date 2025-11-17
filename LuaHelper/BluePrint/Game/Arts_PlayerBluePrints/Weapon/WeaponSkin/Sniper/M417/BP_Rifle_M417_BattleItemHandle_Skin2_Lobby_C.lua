@@ -1,0 +1,1 @@
+---@class BP_Rifle_M417_BattleItemHandle_Skin2_Lobby_C:UBackpackWeaponHandle

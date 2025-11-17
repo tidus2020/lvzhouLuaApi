@@ -1,0 +1,1 @@
+---@class BP_Rifle_QBZ_BattleItemHandle_Skin20_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,5 @@
+---@class FSpawnedShipData
+---@field ShipActor AActor
+---@field RouteSplineActor AActor
+---@field RouteSpline USplineComponent
+---@field SpeedCurve UCurveFloat

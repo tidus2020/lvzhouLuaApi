@@ -1,0 +1,4 @@
+---@class EUGCMobileDependencyPropertyHandleUpdateStrategy
+---@field None int32
+---@field UpdateTargetOnGetAddress int32
+---@field UpdateTargetOnGetAddressAndSourceOnPostChanged int32

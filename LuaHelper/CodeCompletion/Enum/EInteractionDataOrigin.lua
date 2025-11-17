@@ -1,0 +1,4 @@
+---@class EInteractionDataOrigin
+---@field Precise int32
+---@field Scope int32
+---@field Extra int32

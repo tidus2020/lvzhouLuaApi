@@ -1,0 +1,4 @@
+---@class USnippetExpression:UExpressionBase
+---@field GetParameters fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetSnippetString fun(ptr:FBlockyLuaHandle):FString
+---@field CreateDefaultValueExpression fun():FBlockyLuaHandle

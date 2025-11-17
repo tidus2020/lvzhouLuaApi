@@ -1,0 +1,5 @@
+---@class ETouchFireType
+---@field NotFire int32
+---@field ButtonFire int32
+---@field TouchForceFire int32
+---@field DoubleClickFire int32

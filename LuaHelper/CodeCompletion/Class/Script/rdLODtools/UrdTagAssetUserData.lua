@@ -1,0 +1,3 @@
+---@class UrdTagAssetUserData:UAssetUserData
+---@field name FString
+---@field tags ULuaMapHelper

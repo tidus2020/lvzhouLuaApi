@@ -1,0 +1,2 @@
+---@class FEditorScalarParameterValue
+---@field ParameterValue float

@@ -1,0 +1,30 @@
+---@class ARainbowSwingActor:AActivityBaseActor
+---@field SetSignTransform:fun(Transform:FTransform)
+---@field OnRep_CurrentSignTransform:fun()
+---@field SetSwingHiddenType:fun(Type:ERainbowSwingMeshHiddenType)
+---@field OnRep_CurrentHiddenType:fun()
+---@field GetCurrentShootCount:fun():int32
+---@field ClearSignTransform:fun()
+---@field ResetSignTransform:fun()
+---@field ResetCurrentHiddenType:fun(NewHiddenType:ERainbowSwingMeshHiddenType,bIsHidden:bool)
+---@field IsNeedFollowState:fun():bool
+---@field ClearSwingRelationship:fun(type:ERainbowSwingBuildType):bool
+---@field SetSwingRelationship:fun(type:ERainbowSwingBuildType,ALeftSwing:ARainbowSwingActor,ARightSwing:ARainbowSwingActor):bool
+---@field NotifyOtherSwingToFollow:fun(bEnter:bool)
+---@field EnterFollowState:fun(bEnter:bool)
+---@field EnterShootState:fun(bEnter:bool)
+---@field CheckCanEnterFollow:fun():bool
+---@field CheckCanEnterShoot:fun():bool
+---@field HandleDeleteSwing:fun()
+---@field HandleAddSwing:fun(CurrnetActor:AActor,OtherSideActor:AActor,BuildingType:ERainbowSwingBuildType)
+---@field CheckCanDelete:fun():bool
+---@field DeleteSwing:fun()
+---@field ResetSwing:fun()
+---@field LeftSwing ARainbowSwingActor
+---@field RightSwing ARainbowSwingActor
+---@field RelationCount int32
+---@field bCanShowFollowButton bool
+---@field bIsShootingSwing bool
+---@field CurrentHiddenType ERainbowSwingMeshHiddenType
+---@field CurrentSignTransform FTransform
+---@field StateNameMap ULuaMapHelper

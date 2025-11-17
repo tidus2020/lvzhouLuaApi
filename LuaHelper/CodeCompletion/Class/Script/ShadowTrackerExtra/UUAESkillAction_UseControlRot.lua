@@ -1,0 +1,7 @@
+---@class UUAESkillAction_UseControlRot:UUAESkillAction
+---@field IsUseControllerRotationPitch bool
+---@field IsUseControllerRotationYaw bool
+---@field IsUseControllerRotationRoll bool
+---@field bStopAtTheEndOfThePhase bool
+---@field bWaistFollowingController bool
+---@field MaxDeltaYawBetweenControlAndActor float

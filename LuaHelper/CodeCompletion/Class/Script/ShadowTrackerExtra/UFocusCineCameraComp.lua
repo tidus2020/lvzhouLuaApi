@@ -1,0 +1,13 @@
+---@class UFocusCineCameraComp:UCineCameraComponent
+---@field SetFocusProvider:fun(NewProvider:TScriptInterface)
+---@field OnTouchMove:fun(Pitch:float,Yaw:float,Loc:FVector2D)
+---@field OnTouchEnd:fun()
+---@field OnTouchBegin:fun(Pos:FVector2D)
+---@field SetEnableInput:fun(bEnable:bool)
+---@field UpdateCameraAddedRotation:fun(DeltaTime:float)
+---@field bEnableInput bool
+---@field AddedPitchMin float
+---@field AddedPitchMax float
+---@field AddedYawMin float
+---@field AddedYawMax float
+---@field CameraRecoverSpeed float

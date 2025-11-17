@@ -1,0 +1,3 @@
+---@class FFlyBoardBehaviorParam
+---@field ParticlesMap ULuaMapHelper
+---@field TickInterval float

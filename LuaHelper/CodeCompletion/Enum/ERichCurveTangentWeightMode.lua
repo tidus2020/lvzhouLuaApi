@@ -1,0 +1,5 @@
+---@class ERichCurveTangentWeightMode
+---@field RCTWM_WeightedNone int32
+---@field RCTWM_WeightedArrive int32
+---@field RCTWM_WeightedLeave int32
+---@field RCTWM_WeightedBoth int32

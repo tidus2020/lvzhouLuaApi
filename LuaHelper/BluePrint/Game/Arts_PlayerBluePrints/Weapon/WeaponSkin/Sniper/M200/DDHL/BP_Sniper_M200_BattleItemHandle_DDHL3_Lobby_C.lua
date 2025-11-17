@@ -1,0 +1,1 @@
+---@class BP_Sniper_M200_BattleItemHandle_DDHL3_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,32 @@
+---@class AAreaTagManagerActor:AActor
+---@field OutPutSpotDetailByTagToCSV_BySpotDetailByTag:fun(SpotDataMap:ULuaMapHelper,SpotNameSet:ULuaSetHelper)
+---@field DoSpotStructDataToCSV:fun(InSpotDetailByTag:ULuaMapHelper)
+---@field DoSpotTagCSV:fun()
+---@field OutPutWorldSpotDetailToCSV_BySpotDetail:fun(Details:ULuaArrayHelper)
+---@field OutPutWorldSpotDetailToCSV:fun()
+---@field GetWorldSpotDetail:fun()
+---@field GetCompInVolume:fun(AllComp:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllCompByFindStruct:fun(FindStruct:FAreaTagFindStruct):ULuaArrayHelper
+---@field GetFindStructCompInVolume:fun(FindStruct:FAreaTagFindStruct):ULuaArrayHelper
+---@field CheckAndAddVolumeMustHaveTag:fun()
+---@field BP_ReplaceVolumeAreaTag:fun()
+---@field ReplaceVolumeAreaTag:fun()
+---@field BP_RemoveVolumeAreaTag:fun()
+---@field RemoveVolumeAreaTag:fun()
+---@field BP_AddVolumeAreaTag:fun()
+---@field AddVolumeAreaTag:fun()
+---@field BP_GetVolumeAreaTagDetail:fun()
+---@field GetVolumeAreaTagDetail:fun()
+---@field FindVolumes ULuaArrayHelper
+---@field FindStructArray ULuaArrayHelper
+---@field Active_StructArray ULuaArrayHelper
+---@field AreaTagPossessSelector FAreaTagPossessSelector
+---@field SpotWorldDetailTable UUAEDataTable
+---@field AllSpotDetailByTag ULuaMapHelper
+---@field WorldSpotDetail ULuaArrayHelper
+---@field MustHaveTag FName
+---@field FindTag ULuaArrayHelper
+---@field AddTags ULuaArrayHelper
+---@field RemoveTags ULuaArrayHelper
+---@field ReplaceTags ULuaArrayHelper
+---@field CSV_AllSpotDetailByTag ULuaMapHelper

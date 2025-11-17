@@ -1,0 +1,22 @@
+---@class UBTTask_Mob_FindAReachablePos:UBTTaskNode
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field IsNeedTraceableActor bool
+---@field TraceType ETraceType
+---@field TraceableActorBlackBoardKey FBlackboardKeySelector
+---@field TraceableActorTraceChannel ECollisionChannel
+---@field TraceHighPosZOffset int32
+---@field TraceVisibilityLocOffset FVector
+---@field TraceHighPosZOffset_TraceableActor float
+---@field BrokenLineAngle ULuaArrayHelper
+---@field BrokenLineLength ULuaArrayHelper
+---@field SearchDistance float
+---@field SearchDistanceMin float
+---@field IsNeedHeightDifference bool
+---@field HeightDifference float
+---@field MaxSearchTime float
+---@field FindFloorTraceOffsetZ float
+---@field FindFloorTraceChannel ECollisionChannel
+---@field FindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field bDrawDebugLine bool
+---@field DrawDebugLineDuration float
+---@field DrawDebugLineThickness float

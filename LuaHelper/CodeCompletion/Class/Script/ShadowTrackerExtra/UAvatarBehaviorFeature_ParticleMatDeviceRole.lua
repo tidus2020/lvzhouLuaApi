@@ -1,0 +1,2 @@
+---@class UAvatarBehaviorFeature_ParticleMatDeviceRole:UAvatarBehaviorFeature
+---@field ParticleMatDeviceRoleBehavior FParticleMatDeviceRoleBehaviorParam

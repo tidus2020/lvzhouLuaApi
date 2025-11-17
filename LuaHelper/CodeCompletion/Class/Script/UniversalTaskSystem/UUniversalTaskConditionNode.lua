@@ -1,0 +1,3 @@
+---@class UUniversalTaskConditionNode:UUniversalTaskNode
+---@field IsConditionSatisfy:fun():bool
+---@field NodeShowName FString

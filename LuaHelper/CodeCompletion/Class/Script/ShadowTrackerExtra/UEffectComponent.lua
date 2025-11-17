@@ -1,0 +1,3 @@
+---@class UEffectComponent:UActorComponent
+---@field S2A_EndEffectGraph:fun(uid:int32)
+---@field S2Sim_CallRemoteEffect:fun(graphTid:int32,graphUid:int32,effectTid:int32,source:AActor,target:AActor,data:ULuaArrayHelper)

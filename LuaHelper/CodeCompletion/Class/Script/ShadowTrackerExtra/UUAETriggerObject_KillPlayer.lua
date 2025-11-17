@@ -1,0 +1,1 @@
+---@class UUAETriggerObject_KillPlayer:UUAETriggerObject_Task

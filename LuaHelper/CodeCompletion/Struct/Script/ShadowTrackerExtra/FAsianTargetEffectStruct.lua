@@ -1,0 +1,10 @@
+---@class FAsianTargetEffectStruct
+---@field EffectType TargetEffectType
+---@field AcceleratePercent float
+---@field AccelerateTime float
+---@field EngineBoostFactor float
+---@field Mul_AcceleratePercent_IsBoosting float
+---@field Mul_AccelerateTime_IsBoosting float
+---@field Mul_EngineBoostFactor_IsBoosting float
+---@field AddOilNum float
+---@field BulletNum int32

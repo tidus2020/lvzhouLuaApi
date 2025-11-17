@@ -1,0 +1,2 @@
+---@class FVisibilityData
+---@field VisibilityData ULuaArrayHelper

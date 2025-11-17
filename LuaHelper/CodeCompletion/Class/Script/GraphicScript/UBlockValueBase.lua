@@ -1,0 +1,5 @@
+---@class UBlockValueBase:UBlock
+---@field ValueName FString
+---@field BlockDisplay FString
+---@field BlockOutputType ULuaArrayHelper
+---@field ParamContexts ULuaArrayHelper

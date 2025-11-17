@@ -1,0 +1,3 @@
+---@class UBTDecorator_SatisfyAttkDist:UBTDecorator
+---@field AttackDist float
+---@field bIsInversed bool

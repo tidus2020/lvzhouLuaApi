@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSetBorderPlayerView
+---@field Add:fun(Callback:fun(PC:ASTExtraPlayerController,ReviveTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:ASTExtraPlayerController,ReviveTime:float),DelegateWrapper:UObject)

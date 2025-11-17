@@ -1,0 +1,4 @@
+---@class ENotifyTriggerMode
+---@field AllAnimations int32
+---@field HighestWeightedAnimation int32
+---@field None int32

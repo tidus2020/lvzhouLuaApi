@@ -1,0 +1,3 @@
+---@class ULuaDelegateEventDelegate
+---@field Add:fun(Callback:fun(ParamID:FName,bCreated:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ParamID:FName,bCreated:bool),DelegateWrapper:UObject)

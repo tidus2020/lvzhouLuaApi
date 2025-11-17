@@ -1,0 +1,5 @@
+---@class UUserDefinedStructEditorData:UObject
+---@field UniqueNameId uint32
+---@field VariablesDescriptions ULuaArrayHelper
+---@field ToolTip FString
+---@field NativeBase UScriptStruct

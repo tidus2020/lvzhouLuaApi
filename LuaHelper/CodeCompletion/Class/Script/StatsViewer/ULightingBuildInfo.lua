@@ -1,0 +1,7 @@
+---@class ULightingBuildInfo:UObject
+---@field Object UObject
+---@field LightingTime float
+---@field UnmappedTexelsPercentage float
+---@field UnmappedTexelsMemory float
+---@field TotalTexelMemory float
+---@field LevelName FString

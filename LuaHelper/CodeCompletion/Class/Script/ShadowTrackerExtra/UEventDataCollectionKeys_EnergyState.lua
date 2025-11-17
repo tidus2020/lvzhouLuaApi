@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_EnergyState:UEventDataCollectionKeys
+---@field GetEnergy fun(ReturnValue:FString)

@@ -1,0 +1,6 @@
+---@class ASTExtraAdvancedFloatingVehicle:ASTExtraFloatingVehicle
+---@field PlaySfxUnderWater_Out:fun()
+---@field PlaySfxUnderWater_In:fun()
+---@field LogicControllerType UClass
+---@field bUseOldLogic bool
+---@field FloatLogicControl UFloatLogic

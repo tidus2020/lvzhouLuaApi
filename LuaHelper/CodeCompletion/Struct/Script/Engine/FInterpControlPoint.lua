@@ -1,0 +1,3 @@
+---@class FInterpControlPoint
+---@field PositionControlPoint FVector
+---@field bPositionIsRelative bool

@@ -1,0 +1,3 @@
+---@class FPickUpSpecialItemFlow
+---@field ItemSpesificID int32
+---@field PickCount int32

@@ -1,0 +1,6 @@
+---@class UBatchOperation_UAEAnimListPropertyApply:UBatchOperationCommandlet
+---@field CopyFrom UClass
+---@field CopyEnum ULuaArrayHelper
+---@field CopyListType ULuaArrayHelper
+---@field IncludeC_Deafult bool
+---@field IncludeSCNode bool

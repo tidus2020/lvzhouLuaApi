@@ -1,0 +1,4 @@
+---@class E_AnimNotifyState_AdaptType
+---@field E_ANS_AdaptType_BeginAndEnd int32
+---@field E_ANS_AdaptType_NotifyBegin int32
+---@field E_ANS_AdaptType_NotifyEnd int32

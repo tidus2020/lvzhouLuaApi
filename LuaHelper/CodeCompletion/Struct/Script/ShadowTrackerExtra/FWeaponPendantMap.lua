@@ -1,0 +1,3 @@
+---@class FWeaponPendantMap
+---@field WeaponID int32
+---@field PendantInfoList ULuaArrayHelper

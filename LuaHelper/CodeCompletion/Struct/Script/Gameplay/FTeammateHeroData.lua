@@ -1,0 +1,3 @@
+---@class FTeammateHeroData
+---@field FinalHeroId int32
+---@field FinalHeroLevel int32

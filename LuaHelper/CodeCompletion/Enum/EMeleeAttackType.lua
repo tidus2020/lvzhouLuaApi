@@ -1,0 +1,4 @@
+---@class EMeleeAttackType
+---@field MeleeType_Ground int32
+---@field MeleeType_Air int32
+---@field MeleeType_Bash int32

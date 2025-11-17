@@ -1,0 +1,1 @@
+---@class UTypeString:UBlockBase

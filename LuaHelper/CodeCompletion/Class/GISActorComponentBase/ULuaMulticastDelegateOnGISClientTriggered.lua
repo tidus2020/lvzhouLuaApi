@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGISClientTriggered
+---@field Add:fun(Callback:fun(Instigator:APlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Instigator:APlayerController),DelegateWrapper:UObject)

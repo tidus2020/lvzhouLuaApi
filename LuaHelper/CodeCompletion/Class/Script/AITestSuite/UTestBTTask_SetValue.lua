@@ -1,0 +1,4 @@
+---@class UTestBTTask_SetValue:UBTTaskNode
+---@field KeyName FName
+---@field Value int32
+---@field TaskResult EBTNodeResult

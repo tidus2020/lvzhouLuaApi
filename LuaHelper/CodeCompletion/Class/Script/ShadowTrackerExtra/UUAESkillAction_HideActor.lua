@@ -1,0 +1,7 @@
+---@class UUAESkillAction_HideActor:USTExtraBuffAction
+---@field IsTurnOn bool
+---@field IsRevertCollisionForReset bool
+---@field IsRevertCollisionForUndo bool
+---@field IsApplyToClient bool
+---@field IsApplyToAttachActor bool
+---@field IgnoreTag FString

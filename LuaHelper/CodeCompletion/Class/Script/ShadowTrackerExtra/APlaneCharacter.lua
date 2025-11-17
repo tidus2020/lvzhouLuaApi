@@ -1,0 +1,67 @@
+---@class APlaneCharacter:APlaneBase
+---@field OnRep_HiddenCharacterInPlane:fun()
+---@field SetHiddenCharacterInPlane:fun(bHide:bool)
+---@field GetHiddenCharacterInPlane:fun():bool
+---@field PlayCameraShake:fun()
+---@field OnPlaneClassDetermined:fun(World:UWorld)
+---@field CheckForceJump:fun():bool
+---@field ModifyPlaneData:fun(PlaneData:FPlaneData):bool,FPlaneData
+---@field OnAllPlayerForceJumpOffPlane:fun()
+---@field OnPlayerForceJumpOffPlane:fun(InController:APlayerController)
+---@field GetBannerTexture:fun():UTexture2D
+---@field ShouldReplaceBanner:fun():bool
+---@field OnPlaneLeaveVolcanoZone:fun()
+---@field OnPlaneEnterVolcanoZone:fun()
+---@field ResetPlaneHitted:fun()
+---@field OnAllPlayerLeavePlane:fun()
+---@field OnPlaneHitted:fun()
+---@field ReceiveFlyToJumpPoint:fun()
+---@field FlyToJumpPoint:fun()
+---@field PlayPlaneSound:fun()
+---@field GetSpringArm:fun():USpringArmComponent
+---@field GetPlaneCamera:fun():UCameraComponent
+---@field OnPlaneRequestImgSuccess__DelegateSignature:fun(Plane:APlaneCharacter,Texture:UTexture2D)
+---@field OnPlaneBannerInfoReplicated__DelegateSignature:fun(Plane:APlaneCharacter)
+---@field DistanceToStartPoint float
+---@field SimulatedDurationSinceAirLineStart float
+---@field TimeLineRate float
+---@field CameraSlowlyMoving FVector2D
+---@field CameraSlowlyPutDown FVector2D
+---@field SpringMoveSpeedScalePath FSoftObjectPath
+---@field SpringMoveSpeedScale UCurveFloat
+---@field FixedRandomSeed int32
+---@field SpringArmLength_Escort float
+---@field SpringArmLength_NoEscort float
+---@field SpringArmLocationOffset FVector
+---@field SpringArmLocationOffset_NoEscort FVector
+---@field SpringArmRotation_Escort FRotator
+---@field SpringArmRotation_NoEscort FRotator
+---@field CameraRotation_Escort FRotator
+---@field CameraRotation_NoEscort FRotator
+---@field bHasEscortPlanes uint8
+---@field bFlyToJumpPoint uint8
+---@field FrontendHud UFrontendHUD
+---@field bUseCustomActorMove bool
+---@field BannerMesh USkeletalMesh
+---@field BannerAnim UAnimationAsset
+---@field BannerAttachSocket FName
+---@field BannerComp USkeletalMeshComponent
+---@field DynamicMaterial UMaterialInstanceDynamic
+---@field PlaneBannerInfo FPlaneBannerInfo
+---@field bIsInVolcanoZone bool
+---@field bHitted bool
+---@field CameraAnim_Bouncing UCameraAnim
+---@field CameraAnim_Hitted UCameraAnim
+---@field PS_Hitted UParticleSystem
+---@field OnPlaneRequestImgSuccess ULuaMulticastDelegateOnPlaneRequestImgSuccess
+---@field OnPlaneBannerInfoReplicated ULuaMulticastDelegateOnPlaneBannerInfoReplicated
+---@field RandomProbability float
+---@field AirForceEscortClass UClass
+---@field AirForceEscortClassPath FSoftClassPath
+---@field AirForceEscortRelativeTransform FTransform
+---@field ShakeModifierClass UClass
+---@field ShakeModifierClassPath FSoftClassPath
+---@field EscortSpawnerClass UClass
+---@field EscortSpawnerClassPath FSoftClassPath
+---@field EscortSpawner UEscortSpawner
+---@field bHiddenCharacterInPlane bool

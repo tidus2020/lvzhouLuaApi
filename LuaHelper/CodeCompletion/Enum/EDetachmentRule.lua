@@ -1,0 +1,3 @@
+---@class EDetachmentRule
+---@field KeepRelative int32
+---@field KeepWorld int32

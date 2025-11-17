@@ -1,0 +1,12 @@
+---@class ECharLikeMonsterAnimType
+---@field ECharLikeMonsterAnim_Birth int32
+---@field ECharLikeMonsterAnim_Move int32
+---@field ECharLikeMonsterAnim_IdleAction int32
+---@field ECharLikeMonsterAnim_MovementAction int32
+---@field ECharLikeMonsterAnim_IdleToBattle int32
+---@field ECharLikeMonsterAnim_BattleToIdle int32
+---@field ECharLikeMonsterAnim_Death_HeadShot int32
+---@field ECharLikeMonsterAnim_Death_Normal int32
+---@field ECharLikeMonsterAnim_Hit_HeadShot int32
+---@field ECharLikeMonsterAnim_HoldGunPose int32
+---@field ECharLikeMonsterAnim_Max int32

@@ -1,0 +1,4 @@
+---@class EUGCCommodityCommandType
+---@field None int32
+---@field Buy int32
+---@field Use int32

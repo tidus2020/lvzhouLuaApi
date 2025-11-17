@@ -1,0 +1,12 @@
+---@class FMarkSyncData
+---@field Status EMarkStatus
+---@field TypeID int32
+---@field WidgetClassPath FString
+---@field Location FVector
+---@field Rotation FRotator
+---@field InstanceID int32
+---@field CustomMarkEvent FCustomMarkEventData
+---@field MapAdded EAddMarkFlag
+---@field SyncDataType EMarkSyncDataType
+---@field bLocalData bool
+---@field DeltaProperties ULuaArrayHelper

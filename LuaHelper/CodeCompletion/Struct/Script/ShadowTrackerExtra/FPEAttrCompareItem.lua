@@ -1,0 +1,5 @@
+---@class FPEAttrCompareItem
+---@field GameAttribute FGameAttributeContainer
+---@field CompareOperation ECompareOperation
+---@field CompareValueWrapper FGameMagnitudeWrapper
+---@field bComparedByPercent bool

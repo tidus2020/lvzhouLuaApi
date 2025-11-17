@@ -1,0 +1,24 @@
+---@class UUGCTaskBase:UObject
+---@field ClearDelegateListener:fun()
+---@field OnUpdateTaskState:fun(TaskState:EUGCTaskState)
+---@field OnUpdateTaskProgress:fun(Progress:int32)
+---@field GetTaskTemplatePath:fun():FString
+---@field ResetTask:fun()
+---@field GetTaskController:fun():UUGCTaskTemplateController
+---@field SetTaskController:fun(TaskController:UUGCTaskTemplateController)
+---@field GetTaskState:fun():EUGCTaskState
+---@field SetTaskState:fun(TaskState:EUGCTaskState)
+---@field GetTaskCurrentProgress:fun():int32
+---@field SetTaskCurrentProgress:fun(progress:int32)
+---@field GetTaskTargetProcess:fun():int32
+---@field GetTaskType:fun():EUGCTaskType
+---@field EndPlay:fun()
+---@field BeginPlay:fun()
+---@field TaskID int32
+---@field CurrentProgress int32
+---@field CurrentTaskState EUGCTaskState
+---@field Owner UUGCTaskTemplateController
+---@field UniversalTask UUniversalTask
+---@field TaskProgressChangeDelegate ULuaMulticastDelegateTaskProgressChangeDelegate
+---@field TaskStateChangeDelegate ULuaMulticastDelegateTaskStateChangeDelegate
+---@field TaskIndex FUGCTaskIndex

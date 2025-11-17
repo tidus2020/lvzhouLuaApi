@@ -1,0 +1,3 @@
+---@class UMovieSceneEventSection:UMovieSceneSection
+---@field Events_DEPRECATED FNameCurve
+---@field EventData FMovieSceneEventSectionData

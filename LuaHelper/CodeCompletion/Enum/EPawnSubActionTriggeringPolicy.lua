@@ -1,0 +1,3 @@
+---@class EPawnSubActionTriggeringPolicy
+---@field CopyBeforeTriggering int32
+---@field ReuseInstances int32

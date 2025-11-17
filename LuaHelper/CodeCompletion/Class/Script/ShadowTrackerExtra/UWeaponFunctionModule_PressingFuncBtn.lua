@@ -1,0 +1,5 @@
+---@class UWeaponFunctionModule_PressingFuncBtn:UWeaponFunctionModuleBase
+---@field CheckAndProcess:fun()
+---@field Update:fun(DeltaTime:float)
+---@field UpdateInterval float
+---@field CurUpdateInterval float

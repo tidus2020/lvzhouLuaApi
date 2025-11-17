@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentFracture
+---@field Add:fun(Callback:fun(HitPoint:FVector,HitDirection:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitPoint:FVector,HitDirection:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FClothCollisionData
+---@field Spheres ULuaArrayHelper
+---@field SphereConnections ULuaArrayHelper
+---@field Convexes ULuaArrayHelper

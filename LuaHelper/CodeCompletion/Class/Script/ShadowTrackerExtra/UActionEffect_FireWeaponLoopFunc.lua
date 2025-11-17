@@ -1,0 +1,1 @@
+---@class UActionEffect_FireWeaponLoopFunc:UActionEffect

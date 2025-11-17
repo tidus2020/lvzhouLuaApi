@@ -1,0 +1,57 @@
+---@class AAsianGamesGameMode:ABattleRoyaleGameModeTeam
+---@field AddUniqueResult:fun(result:FString,teamID:int32):bool
+---@field CheckIfMatchGameSettlementCondition:fun():bool
+---@field GoToNextState:fun()
+---@field TlogStatisticsTargetResult:fun(PlayerStateList:ULuaArrayHelper,TargetType:int32):ULuaArrayHelper
+---@field GetPlayerSpecificWeaponShootNum:fun(PlayerKey:uint32,WeaponID:int32):int32
+---@field GetPlayerTotalShootNum:fun(PlayerKey:uint32):int32
+---@field ChangeVehicleAvatar:fun(Vehicle:ASTExtraVehicleBase,VehicleAvatarID:int32)
+---@field UpdateTeamCurrentStageState:fun()
+---@field UpdateTeamRank:fun()
+---@field InitTeamStage:fun()
+---@field InitCheckPoints:fun()
+---@field GameSettlement:fun()
+---@field TeamSettlement:fun(TeamID:int32,bSuccess:bool)
+---@field PersonSettlement:fun(PlayerKey:int64,bSuccess:bool)
+---@field GetTeamInfoByTeamID:fun(TeamID:int32,TeamInfo:FAsianTeamInfo):bool,FAsianTeamInfo
+---@field IsTeamMatchOver:fun(TeamID:int32):bool
+---@field IsPersonMatchOver:fun(PlayerKey:int64):bool
+---@field GetTeamStage:fun(TeamID:int32):uint8
+---@field GetSinglePenaltyScore:fun(TeamID:int32):int32
+---@field GetTeamTotalPoints:fun(TeamID:int32):int32
+---@field GetTeamCurrentPoints:fun(TeamID:int32):int32
+---@field TeamChangeStage:fun(TeamID:int32)
+---@field TeamMatchOver:fun(TeamID:int32)
+---@field PersonMatchOver:fun(PlayerKey:int64)
+---@field MinusPoints:fun(InstigatorPlayerState:AAsianGamesPlayerState)
+---@field ReceiveLogout:fun(Exiting:AController)
+---@field ReceivePostLogin:fun(NewPlayer:APlayerController)
+---@field TestSpawnTargetDelegate__DelegateSignature:fun(OldStage:uint8,NewStage:uint8)
+---@field OnTeamChangeStageDelegate__DelegateSignature:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field GameStartPlayerNum int32
+---@field DistSquaredDeviation float
+---@field AsianGameTrackManager AAsianGameTrackManager
+---@field CheckPointList ULuaArrayHelper
+---@field CheckScorePointList ULuaArrayHelper
+---@field PlayerTrackInfos ULuaMapHelper
+---@field PlayerRankInfos ULuaArrayHelper
+---@field OnTeamChangeStageDelegate ULuaMulticastDelegateOnTeamChangeStageDelegate
+---@field TestSpawnTargetDelegate ULuaMulticastDelegateTestSpawnTargetDelegate
+---@field TeamLastStageCompletedTime ULuaMapHelper
+---@field SuccessTeam ULuaArrayHelper
+---@field FailTeam ULuaArrayHelper
+---@field ExitTeam ULuaArrayHelper
+---@field bUseHighExitRestrictions bool
+---@field AsianGameTrackPathID int32
+---@field bEnableBlockNonTeammates bool
+---@field JumpPoints ULuaMapHelper
+---@field FlyDistance float
+---@field PlaneHeight float
+---@field PlaneSpeed float
+---@field CanOpenParachuteHeight float
+---@field NetServerMaxTickRate int32
+---@field VehicleRepRate int32
+---@field PawnRepRate int32
+---@field ServerDesiredSocketReceiveBufferBytes int32
+---@field OpenNewFilter int32
+---@field Stream FRandomStream

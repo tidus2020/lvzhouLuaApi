@@ -1,0 +1,2 @@
+---@class UUNGCondition_IsInKillZoneLastXs:USTNewbieGuideConditionBase
+---@field ActiveTime float

@@ -1,0 +1,3 @@
+---@class FDropItemHistory
+---@field DropItemCategoryLimit ULuaMapHelper
+---@field DropItemHistory ULuaMapHelper

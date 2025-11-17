@@ -1,0 +1,12 @@
+---@class UAnimNotifyState_ModifyAllMaterialParam:UAnimNotifyState
+---@field CheckParamValid:fun():bool
+---@field bHasAnyChildActors bool
+---@field bNeedRevertParam bool
+---@field bNeedSkipTick bool
+---@field bSetCustomOriginalValue bool
+---@field bFilterSameActor bool
+---@field ActorName FString
+---@field TargetActor AActor
+---@field ParamInput ULuaArrayHelper
+---@field ParamInputMap ULuaMapHelper
+---@field TargetMeshComponentArray ULuaArrayHelper

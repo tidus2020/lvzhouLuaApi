@@ -1,0 +1,9 @@
+---@class UMaterialsCheck:UObject
+---@field Material UMaterialInterface
+---@field MasterMaterial UMaterialInterface
+---@field Actors ULuaArrayHelper
+---@field ExistenceTime FString
+---@field BlendModeStr FCheckProblemString
+---@field MasterPath FCheckProblemString
+---@field ErrorRefPaths ULuaArrayHelper
+---@field Path FString

@@ -1,0 +1,124 @@
+---@class AFakePlayerAIController:ABaseAIController
+---@field GetCacheDeadTombBox:fun():APlayerTombBox
+---@field GetMyObserverList:fun():ULuaArrayHelper
+---@field GetMyObservers:fun():ULuaArrayHelper
+---@field GetInt64UID:fun():int64
+---@field TryRequestDepositMLAI:fun(Type:EDepositMLAIType)
+---@field FakePlayerAIControllerPossess__DelegateSignature:fun(PossessedPawn:APawn)
+---@field ScriptInitWithPlayerParams:fun(Params:FGameModeAIPlayerParams)
+---@field CanAIPlayerDisguise:fun(ItemID:int32):bool
+---@field IsDisguisedPlayer:fun():bool
+---@field PreyedByPlayer:fun(PreyController:AController)
+---@field SetAIPlayerName:fun(InPlayerName:FString)
+---@field SetCanUseVehicleAsNavAgent:fun(bEnable:bool)
+---@field IsCarRacingReplayAI:fun():bool
+---@field GetCharacterClass:fun():UClass
+---@field IsInFightingPhase:fun():bool
+---@field IsMLAIKiller:fun(VictimController:AController):bool
+---@field GetMLAIStatisticKnockDownInfo:fun():ULuaArrayHelper
+---@field GetSameInitMidMLAIFlowIDTeammates:fun():ULuaArrayHelper
+---@field GetPlayerTeammates:fun():ULuaArrayHelper
+---@field IsAddEquipmentSafety:fun():bool
+---@field GetInt64PlayerKey:fun():int64
+---@field GetRecordSecSincePlane:fun():float
+---@field GetPlayerCharacterSafety:fun():ASTExtraBaseCharacter
+---@field GetMLAISurvivalTime:fun():int64
+---@field IsDriver:fun():bool
+---@field GetQuickSignComponent:fun():UQuickSignComponent
+---@field GetChatComponent:fun():UChatComponent
+---@field GetVehicleUserComp:fun():UVehicleUserComponent
+---@field GetAIActionExecuteComponent:fun():UAIActionExecuteComponent
+---@field GetAIStateInfoComponent:fun():UAIStateInfoComponent
+---@field StopPartnerAI:fun()
+---@field IsPartnerAI:fun():bool
+---@field IsMachineLearningAI:fun():bool
+---@field RefreshMLAIWeaponEquip:fun(bDestroyOld:bool)
+---@field SetMLTeamBehaviorGather:fun(bGather:bool)
+---@field ChangeToMiddleDropMLAI:fun(InAILevel:int32,DepositDistance:float,InTargetUID:uint64,InFlowID:int32)
+---@field SetAIDeployOperatorType:fun(InDeployOperatorType:int32)
+---@field UpdateAIAggressiveness:fun(InAggressiveness:float)
+---@field UpdateAIStyle:fun(InAIStyle:int32)
+---@field UpdateAILevel:fun(InAILevel:int32)
+---@field ExpectToMachineLearningAI:fun(bInMLAI:bool)
+---@field ChangeToMachineLearningAI:fun(bInMLAI:bool):bool
+---@field ParachuteJump:fun()
+---@field GetParachuteTeamLeader:fun():ASTExtraPlayerCharacter
+---@field SetParachuteTeamLeader:fun(Leader:ASTExtraPlayerCharacter)
+---@field GetTeamLeader:fun():ASTExtraBaseCharacter
+---@field TryExitVehicle:fun()
+---@field TryEnterVehicle:fun(vehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType)
+---@field DisuseItem:fun(Id:int32)
+---@field UseItem:fun(Id:int32)
+---@field AddItem:fun(Id:int32,Count:int32)
+---@field OpenParachute:fun()
+---@field GetInitRandomEquipGroup:fun():FAIEquipSpawnGroup
+---@field PickupInitialItemListForRobustness:fun()
+---@field SetPreDeliverTarget:fun(PreDeliverTargetPlayer:ASTExtraPlayerCharacter)
+---@field SetDeliverTarget:fun(DeliverTargetPlayer:ASTExtraPlayerCharacter)
+---@field BPSetControlRotation:fun(NewRotation:FRotator)
+---@field HandleMessage:fun(Phase:AI_Phase)
+---@field bFilterSoundType bool
+---@field SoundTypes ULuaArrayHelper
+---@field CharacterClass UClass
+---@field OnEnterJumping ULuaMulticastDelegateOnEnterJumping
+---@field OnCharacterDeadDelegate ULuaMulticastDelegateOnCharacterDeadDelegate
+---@field DeliveryTarget ASTExtraPlayerCharacter
+---@field PreDeliveryTarget ASTExtraPlayerCharacter
+---@field newFollowingComponent UNewPathFollowingComponent
+---@field TickControlComp UTickControlComponent
+---@field LastKillerKey uint32
+---@field PlayerTeamId int32
+---@field TeamID int32
+---@field PlayerKey uint32
+---@field PlayerUID uint64
+---@field PlayerName FString
+---@field AIType uint8
+---@field AIStyle int32
+---@field AICategory uint8
+---@field AIIntent int32
+---@field Aggressiveness float
+---@field DeployOperatorType int32
+---@field bSuperTeamAI bool
+---@field bMLAI bool
+---@field bMidDropMLAI bool
+---@field bInitMidDropMLAI bool
+---@field MidDropMLAIDepositDistance float
+---@field MidDropMLAIFlowID int32
+---@field InitMidMLAIFlowID int32
+---@field bMidDropMLAITeleported bool
+---@field bMLTeamBehaviorGather bool
+---@field bMLAIWeaponEquipRefreshed bool
+---@field PreyedPlayerKey uint32
+---@field TaskControllerComponent UTaskControllerComponent
+---@field bUseDynamicNAV bool
+---@field bEnterFightingWhenTakingPlaneForMLAI bool
+---@field TeamLeaderBlackboardKey FName
+---@field BehaviorTreeIndexRunWhenFighting int32
+---@field DeliverTargetMaxSpeedLimit float
+---@field CarRacingReplayAILevel int32
+---@field InitRandomSpawnEquipGroupSet ULuaArrayHelper
+---@field bGetEquipmentFromXls bool
+---@field MLAIAutoDepositPhase AI_Phase
+---@field MLAIAutoUnDepositPhase AI_Phase
+---@field MLAIContinuousHitsRandomRange FVector2D
+---@field bUseDefaultDamageScale bool
+---@field DefaultDamageScale float
+---@field bPartnerAI bool
+---@field bCanUseVehicleAsNavAgent bool
+---@field AIStateInfoComp UAIStateInfoComponent
+---@field AIActionExecuteComp UAIActionExecuteComponent
+---@field VehicleUserComp UVehicleUserComponent
+---@field ChatComponent UChatComponent
+---@field QuickSignComponent UQuickSignComponent
+---@field AIParachuteJumpComp UAIParachuteJumpComponent
+---@field FakePlayerAIControllerPossess ULuaMulticastDelegateFakePlayerAIControllerPossess
+---@field bUseAIDynamicDamageBasedAILevelConfig bool
+---@field DefaultDamageReduction float
+---@field bUseAIMobaHeroBasedAILevelConfig bool
+---@field FakePlayerType EFakePlayerType
+---@field ControlledCharacter ASTExtraBaseCharacter
+---@field ModelStatNew FAiModelStatGen
+---@field AIAvatarContainer UDummyAvatarContainer
+---@field DeliverySucceedDistance2DSquared float
+---@field DeliverySucceedCheckInterval float
+---@field DeliveryExpireTime float

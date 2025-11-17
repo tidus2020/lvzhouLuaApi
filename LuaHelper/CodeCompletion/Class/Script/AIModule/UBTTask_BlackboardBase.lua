@@ -1,0 +1,2 @@
+---@class UBTTask_BlackboardBase:UBTTaskNode
+---@field BlackboardKey FBlackboardKeySelector

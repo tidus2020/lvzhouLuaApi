@@ -1,0 +1,3 @@
+---@class FPESkillSpawnTransformParams
+---@field ParentActor AActor
+---@field Transform FTransform

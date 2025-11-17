@@ -1,0 +1,52 @@
+---@class UThrowComponent:UActorComponent
+---@field GetOwnerController:fun():AController
+---@field GetOwnerPawn:fun():APawn
+---@field OnAckClientInstanceID:fun(PrevID:int32)
+---@field OnRep_ClientInstanceID:fun(PrevID:int32)
+---@field OnRep_ThrowObjectData:fun(PrevData:FThrowObjectData)
+---@field OnRep_ThrowState:fun(PrevState:EThrowState)
+---@field GetRemainingCooldownTime:fun():float
+---@field GetThrowLocation:fun():FVector
+---@field GetAimDirection:fun():FVector
+---@field ShouldDrawTrajectory:fun():bool
+---@field InitializePredictLine:fun(OutParams:FPredictProjectilePathParams):FPredictProjectilePathParams
+---@field GetThrowMode:fun():EThrowGrenadeMode
+---@field CalculateFinalThrowVelocity:fun(AimDirection:FVector):FVector
+---@field IsThrowing:fun():bool
+---@field GetIsThrowing:fun():bool
+---@field CancelThrow:fun(bForce:bool)
+---@field FinishThrow:fun()
+---@field BeginThrow:fun()
+---@field GetThrowState:fun():EThrowState
+---@field CanChangeThrowMode:fun():bool
+---@field GetAllowThrowMode:fun():EAllowThrowMode
+---@field HasAuthority:fun():bool
+---@field CanCancel:fun():bool
+---@field CanSpawnProjectile:fun():bool
+---@field HasThrown:fun():bool
+---@field CanDrop:fun():bool
+---@field CanThrow:fun():bool
+---@field CanAim:fun():bool
+---@field SimpleThrowDelegate__DelegateSignature:fun(ThrowComponent:UThrowComponent)
+---@field ThrowCanceledDelegate__DelegateSignature:fun(ThrowComponent:UThrowComponent)
+---@field GetThrowLocationDelegate__DelegateSignature:fun():FVector
+---@field CanThrowDelegate__DelegateSignature:fun():bool
+---@field ThrowStateChangedDelegate__DelegateSignature:fun(CurrentState:EThrowState,PrevState:EThrowState)
+---@field ThrowableConfig FThrowableConfig
+---@field AllowThrowMode EAllowThrowMode
+---@field ThrowStateChangedDelegate ULuaMulticastDelegateThrowStateChangedDelegate
+---@field CanThrowDelegate ULuaDelegateCanThrowDelegate
+---@field ThrowState EThrowState
+---@field SpawnedProjectile FSpawnedProjectile
+---@field ThrowObjectData FThrowObjectData
+---@field GetThrowLocationDelegate ULuaDelegateGetThrowLocationDelegate
+---@field ThrowCanceledDelegate ULuaMulticastDelegateThrowCanceledDelegate
+---@field ThrowPrepareDelegate ULuaMulticastDelegateThrowPrepareDelegate
+---@field ThrowAimDelegate ULuaMulticastDelegateThrowAimDelegate
+---@field ThrowReleaseDelegate ULuaMulticastDelegateThrowReleaseDelegate
+---@field ThrowDropDelegate ULuaMulticastDelegateThrowDropDelegate
+---@field ThrowResetDelegate ULuaMulticastDelegateThrowResetDelegate
+---@field ClientInstanceID int32
+---@field ServerInstanceID int32
+---@field CachedPawnOwner APawn
+---@field ProjectileInstancesData ULuaMapHelper

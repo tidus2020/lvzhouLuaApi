@@ -1,0 +1,2 @@
+---@class ULobbyModelAircraftShowEntity:ULobbyModelShowEntity
+---@field ExtraMeshComponent UMeshComponent

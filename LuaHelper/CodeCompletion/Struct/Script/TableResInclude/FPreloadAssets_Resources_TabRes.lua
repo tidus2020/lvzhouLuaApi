@@ -1,0 +1,13 @@
+---@class FPreloadAssets_Resources_TabRes
+---@field AssetID int32
+---@field AssetPath FString
+---@field MinDeviceLevel int32
+---@field PreloadLevel int32
+---@field DisabledGameModeIDList FString
+---@field DisabledGameModeKeyWordsList FString
+---@field GameModeIDList FString
+---@field GameModeKeyWordsList FString
+---@field GameModeSubSystemTypeList FString
+---@field GameModeTypeList FString
+---@field IsNoGC bool
+---@field Platform int32

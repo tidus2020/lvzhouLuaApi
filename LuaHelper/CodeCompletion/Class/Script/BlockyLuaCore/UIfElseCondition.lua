@@ -1,0 +1,2 @@
+---@class UIfElseCondition:UExeSequencerBase
+---@field ParentIfElse UIfElse

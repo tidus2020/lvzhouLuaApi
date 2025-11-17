@@ -1,0 +1,2 @@
+---@class FSocketReference
+---@field SocketName FName

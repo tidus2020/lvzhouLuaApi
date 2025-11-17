@@ -1,0 +1,3 @@
+---@class FEditorScriptingMeshReductionOptions
+---@field bAutoComputeLODScreenSize bool
+---@field ReductionSettings ULuaArrayHelper

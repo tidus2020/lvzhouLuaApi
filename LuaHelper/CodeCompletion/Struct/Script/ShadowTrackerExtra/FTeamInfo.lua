@@ -1,0 +1,5 @@
+---@class FTeamInfo
+---@field TeamId int32
+---@field TeamMembers ULuaArrayHelper
+---@field TotalKills int32
+---@field UIRandomTeamID int32

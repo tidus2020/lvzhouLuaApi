@@ -1,0 +1,5 @@
+---@class UGrayPushCommand:UObject
+---@field GetPushCommands:fun(MapShortName:FString,GameModeName:FString,ProfileName:FString,deviceinfo:FDeviceInfo,PushComands:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field InitConfigFile:fun():bool
+---@field ModeOpenID FString
+---@field MatchProfile ULuaArrayHelper

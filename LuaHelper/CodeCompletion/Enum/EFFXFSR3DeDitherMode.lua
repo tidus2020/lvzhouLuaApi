@@ -1,0 +1,4 @@
+---@class EFFXFSR3DeDitherMode
+---@field Off int32
+---@field Full int32
+---@field HairOnly int32

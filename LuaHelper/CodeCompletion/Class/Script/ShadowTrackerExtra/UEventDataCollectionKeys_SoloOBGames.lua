@@ -1,0 +1,9 @@
+---@class UEventDataCollectionKeys_SoloOBGames:UEventDataCollectionKeys
+---@field GetBlueScoreName fun(ReturnValue:FString)
+---@field GetRedScoreName fun(ReturnValue:FString)
+---@field GetRoundTypeName fun(ReturnValue:FString)
+---@field GetRoundName fun(ReturnValue:FString)
+---@field GetBlueTeamName fun(ReturnValue:FString)
+---@field GetRedTeamName fun(ReturnValue:FString)
+---@field GetTotalRound fun(ReturnValue:FString)
+---@field GetBattleZoneName fun(ReturnValue:FString)

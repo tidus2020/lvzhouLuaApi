@@ -1,0 +1,7 @@
+---@class FVehicleMotorbikeConfigOverride
+---@field DriverSpineBoneName FName
+---@field bOverrideDriverSpineOffset bool
+---@field DriverSpineOffset FVector
+---@field DriverSpineOffsetAddictiveLeftHand FVector
+---@field DriverSpineOffsetAddictiveRightHand FVector
+---@field DriverSpineSafeArea FBox

@@ -1,0 +1,3 @@
+---@class EPhotonDestructibleSurfaceHitType
+---@field PDSurfaceHit_Circle int32
+---@field PDSurfaceHit_Texture int32

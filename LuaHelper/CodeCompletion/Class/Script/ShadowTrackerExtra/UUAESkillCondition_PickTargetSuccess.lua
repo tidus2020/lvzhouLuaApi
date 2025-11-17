@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_PickTargetSuccess:UUAESkillCondition
+---@field TargetPicker UUAESkillPicker

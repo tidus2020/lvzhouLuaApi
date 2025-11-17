@@ -1,0 +1,24 @@
+---@class FMeshReductionSettings
+---@field BaseLODModel int32
+---@field MetricToUse EOptimizationMetric
+---@field PercentTriangles float
+---@field ScreenSize float
+---@field MaxDeviation float
+---@field PixelError float
+---@field WeldingThreshold float
+---@field SilhouetteImportance EMeshFeatureImportance
+---@field TextureImportance EMeshFeatureImportance
+---@field ShadingImportance EMeshFeatureImportance
+---@field VertexColorImportance EMeshFeatureImportance
+---@field bRecalculateNormals bool
+---@field HardAngleThreshold float
+---@field bActive_DEPRECATED bool
+---@field bGenerateUniqueLightmapUVs bool
+---@field bKeepSymmetry bool
+---@field bVisibilityAided bool
+---@field bCullOccluded bool
+---@field VisibilityAggressiveness EMeshFeatureImportance
+---@field bUseVertexWeights bool
+---@field bSimplifyMaterials bool
+---@field MaterialLODSettings_DEPRECATED FSimplygonMaterialLODSettings
+---@field MaterialProxySettings FMaterialProxySettings

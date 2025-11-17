@@ -1,0 +1,1 @@
+---@class BattleItemHandle_JSBJ_BP_Eyes_238_C:BattleItemHandle_AvatarBP_C

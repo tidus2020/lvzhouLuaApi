@@ -1,0 +1,43 @@
+---@class ARevivalPointActor:AActor
+---@field GetId:fun():int32
+---@field GetRevivalCDTime:fun():float
+---@field GetRevivalCDTimeCurPercent:fun():float
+---@field GetRevivalCDTimeCur:fun():float
+---@field OnRep_RevivalCDTimeCur:fun()
+---@field OnRep_RevivalPointState:fun(LastPreState:ERevivalPointState)
+---@field DistanceChangedEvent:fun(scale:float)
+---@field OnRep_CurrentRevivingPlayers:fun()
+---@field RecheckCurrentRevivingPlayers:fun():bool
+---@field IsPlayerRevivedCurrently:fun(PlayerKey:uint32):bool
+---@field StartRevival:fun()
+---@field GiveUpRevivalPlayers:fun(InPC:ASTExtraPlayerController):bool
+---@field RevivalPlayers:fun(InPC:ASTExtraPlayerController):bool
+---@field DefaultRoot USceneComponent
+---@field SmokeStartScaleDistance float
+---@field SmokeEndScaleDistance float
+---@field SmokeStartScaleValue float
+---@field SmokeEndScaleValue float
+---@field UseRevivalCD bool
+---@field RevivalCDTime float
+---@field UseRevivalCount bool
+---@field RevivalCount int32
+---@field Id int32
+---@field CurState ERevivalPointState
+---@field PreState ERevivalPointState
+---@field RevivalTime int32
+---@field CurRevivalTime int32
+---@field CanBeShowSmoking bool
+---@field OperationalDistance int32
+---@field RevivalPointPS ULuaMapHelper
+---@field PTowEleTransform FTransform
+---@field PTowEleMap ULuaMapHelper
+---@field ExParticleComponentTag FString
+---@field RevivalPointSounds ULuaMapHelper
+---@field RevivalInterruptSound UAkAudioEvent
+---@field SmokingdisappearTime int32
+---@field UseShowMiniMapIcon bool
+---@field IconID int32
+---@field CurrentRevivingPlayers ULuaArrayHelper
+---@field CurRevivalPC ASTExtraPlayerController
+---@field RevivalCDTimeCur float
+---@field DestoryStatePSCom UParticleSystemComponent

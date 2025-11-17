@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_IsActorInRange:UUAESkillCondition
+---@field ActorTemplate UClass
+---@field Dist float

@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegateOnPrompt
+---@field Add:fun(Callback:fun(Tip:FString,DefaultContent:FString,ReturnValue:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Tip:FString,DefaultContent:FString,ReturnValue:FString),DelegateWrapper:UObject)

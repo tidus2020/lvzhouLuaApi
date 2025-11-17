@@ -1,0 +1,5 @@
+---@class FParaglidingAnimData
+---@field NameTag FName
+---@field Anim UAnimationAsset
+---@field AttachToSocket FName
+---@field SkMesh USkeletalMesh

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerStandByIdleAnimChangeState
+---@field Add:fun(Callback:fun(bIsPlay:bool,CurDynamicLoadingState:EDynamicLoadingAnimType,CurCharacterPoseType:ECharacterPoseType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsPlay:bool,CurDynamicLoadingState:EDynamicLoadingAnimType,CurCharacterPoseType:ECharacterPoseType),DelegateWrapper:UObject)

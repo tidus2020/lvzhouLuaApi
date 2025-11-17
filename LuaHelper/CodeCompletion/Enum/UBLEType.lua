@@ -1,0 +1,4 @@
+---@class UBLEType
+---@field BLEType_NotBLE int32
+---@field BLEType_Keyboard int32
+---@field BLEType_Joystick int32

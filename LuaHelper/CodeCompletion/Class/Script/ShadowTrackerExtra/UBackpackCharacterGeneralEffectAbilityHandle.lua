@@ -1,0 +1,14 @@
+---@class UBackpackCharacterGeneralEffectAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field GetVisibleCondition:fun(InCharacter:ASTExtraPlayerCharacter):int32
+---@field CheckVisibleCondition:fun(InCharacter:ASTExtraPlayerCharacter):bool
+---@field BP_RegisterAbilityResources:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field BP_GetParticleSystemConfig:fun(InCharacter:ASTExtraPlayerCharacter):FCharacterGeneralEffectConfig
+---@field IsCharacterGeneralEffectManagerValid:fun(InCharacter:ASTExtraPlayerCharacter):bool
+---@field CollectResources:fun(InCharacter:ASTExtraPlayerCharacter):ULuaArrayHelper
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ServerModifyFocusTarget:fun()
+---@field RegisterAbilityResources:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field GetParticleSystemConfig:fun(InCharacter:ASTExtraPlayerCharacter):FCharacterGeneralEffectConfig
+---@field CharacterGeneralEffectConfigList ULuaArrayHelper
+---@field bOverride_GetParticleSystemConfig bool
+---@field bOverride_RegisterAbilityResources bool

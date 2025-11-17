@@ -1,0 +1,13 @@
+---@class FCheckVehicleStatus_TabRes
+---@field AvatarItemID_VoicePakageID FString
+---@field CheckVehicleStatus_VoiceID1 int32
+---@field CheckVehicleStatus_VoiceID2 int32
+---@field CheckVehicleStatus_VoiceID3 int32
+---@field CheckVehicleStatus_VoiceID4 int32
+---@field CheckVehicleStatus_VoiceID5 int32
+---@field CheckVehicleStatus_VoiceID6 int32
+---@field CheckVehicleStatus_VoiceID7 int32
+---@field CheckVehicleStatus_VoiceID8 int32
+---@field CheckVehicleStatus_FuelMark int32
+---@field CheckVehicleStatus_HealthMark int32
+---@field CheckVehicleStatus_DamagedWheelMark int32

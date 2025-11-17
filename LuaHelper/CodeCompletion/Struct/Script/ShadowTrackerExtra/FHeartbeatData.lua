@@ -1,0 +1,5 @@
+---@class FHeartbeatData
+---@field TssSdkAntiData ULuaArrayHelper
+---@field TssSdkAntiDataLen int32
+---@field RetCode int8
+---@field NetworkStatus int32

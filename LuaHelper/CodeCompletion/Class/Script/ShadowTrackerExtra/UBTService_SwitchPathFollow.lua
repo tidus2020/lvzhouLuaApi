@@ -1,0 +1,2 @@
+---@class UBTService_SwitchPathFollow:UBTService
+---@field SwitchPathFollowType EAISwitchPathFollowType

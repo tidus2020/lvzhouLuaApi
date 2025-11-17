@@ -1,0 +1,3 @@
+---@class ESphericalLimitType_UE5
+---@field Inner int32
+---@field Outer int32

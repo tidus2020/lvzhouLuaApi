@@ -1,0 +1,4 @@
+---@class ECurveBlendOption
+---@field MaxWeight int32
+---@field NormalizeByWeight int32
+---@field BlendByWeight int32

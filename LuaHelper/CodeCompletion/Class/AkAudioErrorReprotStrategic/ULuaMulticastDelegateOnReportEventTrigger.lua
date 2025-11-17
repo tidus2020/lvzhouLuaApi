@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReportEventTrigger
+---@field Add:fun(Callback:fun(name:FString,ObjName:FString,AkComponent:UAkComponent,status:int32,isplaying:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(name:FString,ObjName:FString,AkComponent:UAkComponent,status:int32,isplaying:bool),DelegateWrapper:UObject)

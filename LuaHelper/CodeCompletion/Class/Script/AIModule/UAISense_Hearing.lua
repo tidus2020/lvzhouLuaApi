@@ -1,0 +1,4 @@
+---@class UAISense_Hearing:UAISense
+---@field ReportNoiseEvent fun(WorldContextObject:UObject,NoiseLocation:FVector,Loudness:float,Instigator:AActor,MaxRange:float,Tag:FName)
+---@field NoiseEvents ULuaArrayHelper
+---@field SpeedOfSoundSq float

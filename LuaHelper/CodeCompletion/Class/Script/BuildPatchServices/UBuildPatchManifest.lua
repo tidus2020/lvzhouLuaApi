@@ -1,0 +1,15 @@
+---@class UBuildPatchManifest:UObject
+---@field ManifestFileVersion uint8
+---@field bIsFileData bool
+---@field AppID uint32
+---@field AppName FString
+---@field BuildVersion FString
+---@field LaunchExe FString
+---@field LaunchCommand FString
+---@field PrereqIds ULuaSetHelper
+---@field PrereqName FString
+---@field PrereqPath FString
+---@field PrereqArgs FString
+---@field FileManifestList ULuaArrayHelper
+---@field ChunkList ULuaArrayHelper
+---@field CustomFields ULuaArrayHelper

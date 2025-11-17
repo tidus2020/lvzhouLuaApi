@@ -1,0 +1,4 @@
+---@class FExchangeConfigGroupEx
+---@field GroupIndex int32
+---@field ContentInfo FExchangeContentInfoEx
+---@field ExchangeConfigDataList ULuaArrayHelper

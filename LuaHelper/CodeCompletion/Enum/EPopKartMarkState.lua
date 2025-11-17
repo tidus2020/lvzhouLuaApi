@@ -1,0 +1,4 @@
+---@class EPopKartMarkState
+---@field UnFinish int32
+---@field Finish int32
+---@field PassDoor int32

@@ -1,0 +1,7 @@
+---@class UTSkill_SoundCue_ListenType
+---@field Listen_SelfOnly int32
+---@field Listen_Teammate int32
+---@field Listen_Target int32
+---@field Listen_AllTarget int32
+---@field Listen_All int32
+---@field Listen_ExcludeSelf int32

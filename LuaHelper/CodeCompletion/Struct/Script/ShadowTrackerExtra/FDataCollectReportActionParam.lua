@@ -1,0 +1,3 @@
+---@class FDataCollectReportActionParam
+---@field ReporterType EDataReporterType
+---@field ReportSubKey FString

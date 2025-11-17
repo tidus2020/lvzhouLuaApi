@@ -1,0 +1,3 @@
+---@class FSlateChildSize
+---@field Value float
+---@field SizeRule ESlateSizeRule

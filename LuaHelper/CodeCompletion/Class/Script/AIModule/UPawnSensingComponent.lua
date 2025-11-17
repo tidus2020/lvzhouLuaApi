@@ -1,0 +1,21 @@
+---@class UPawnSensingComponent:UActorComponent
+---@field GetPeripheralVisionCosine:fun():float
+---@field GetPeripheralVisionAngle:fun():float
+---@field SetPeripheralVisionAngle:fun(NewPeripheralVisionAngle:float)
+---@field SetSensingUpdatesEnabled:fun(bEnabled:bool)
+---@field SetSensingInterval:fun(NewSensingInterval:float)
+---@field HearNoiseDelegate__DelegateSignature:fun(Instigator:APawn,Location:FVector,Volume:float)
+---@field SeePawnDelegate__DelegateSignature:fun(Pawn:APawn)
+---@field HearingThreshold float
+---@field LOSHearingThreshold float
+---@field SightRadius float
+---@field SensingInterval float
+---@field HearingMaxSoundAge float
+---@field bEnableSensingUpdates uint8
+---@field bOnlySensePlayers uint8
+---@field bSeePawns uint8
+---@field bHearNoises uint8
+---@field OnSeePawn ULuaMulticastDelegateOnSeePawn
+---@field OnHearNoise ULuaMulticastDelegateOnHearNoise
+---@field PeripheralVisionAngle float
+---@field PeripheralVisionCosine float

@@ -1,0 +1,1 @@
+---@class FUTSkillAppearance_MeleeParticle

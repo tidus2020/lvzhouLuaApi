@@ -1,0 +1,2 @@
+---@class UDeviceProfileManager:UObject
+---@field Profiles ULuaArrayHelper

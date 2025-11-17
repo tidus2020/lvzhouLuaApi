@@ -1,0 +1,5 @@
+---@class EWeaponsCompanionRuleVoiceType
+---@field Play int32
+---@field GiveUp int32
+---@field DelayPlay int32
+---@field PlayAndDelay int32

@@ -1,0 +1,5 @@
+---@class USkillFlowActionNode:USkillFlowNode
+---@field OnExecute:fun():bool
+---@field NodeOutPinNumber int32
+---@field OutPinDescArray ULuaArrayHelper
+---@field NodeShowName FString

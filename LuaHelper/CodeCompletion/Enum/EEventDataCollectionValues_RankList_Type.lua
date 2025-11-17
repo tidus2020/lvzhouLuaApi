@@ -1,0 +1,4 @@
+---@class EEventDataCollectionValues_RankList_Type
+---@field None int32
+---@field Hot int32
+---@field Lucky int32

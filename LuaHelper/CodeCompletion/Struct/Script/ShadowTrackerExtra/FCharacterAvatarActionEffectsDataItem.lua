@@ -1,0 +1,3 @@
+---@class FCharacterAvatarActionEffectsDataItem
+---@field InterruptOtherStates ULuaArrayHelper
+---@field DisableStates ULuaArrayHelper

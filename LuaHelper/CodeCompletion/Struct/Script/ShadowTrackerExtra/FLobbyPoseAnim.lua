@@ -1,0 +1,3 @@
+---@class FLobbyPoseAnim
+---@field Pose FName
+---@field AnimAsset UAnimationAsset

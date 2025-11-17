@@ -1,0 +1,3 @@
+---@class IteratorType
+---@field Detect_StaticMesh int32
+---@field Detect_Actor int32

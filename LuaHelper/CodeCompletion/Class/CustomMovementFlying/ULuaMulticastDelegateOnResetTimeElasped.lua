@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnResetTimeElasped
+---@field Add:fun(Callback:fun(OldTimeElasped:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldTimeElasped:float),DelegateWrapper:UObject)

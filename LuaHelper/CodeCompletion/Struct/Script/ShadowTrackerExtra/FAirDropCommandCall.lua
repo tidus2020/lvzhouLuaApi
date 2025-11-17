@@ -1,0 +1,2 @@
+---@class FAirDropCommandCall
+---@field AirDropParams FAirDropParams

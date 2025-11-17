@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOperateBackpackItem
+---@field Add:fun(Callback:fun(BattleItemData:FBattleItemData,OperateMsgType:EBackpackItemOperateMsgType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BattleItemData:FBattleItemData,OperateMsgType:EBackpackItemOperateMsgType),DelegateWrapper:UObject)

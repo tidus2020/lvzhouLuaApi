@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEmoteMontageBeginEvent
+---@field Add:fun(Callback:fun(EmoteIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EmoteIndex:int32),DelegateWrapper:UObject)

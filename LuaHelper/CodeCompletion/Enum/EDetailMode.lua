@@ -1,0 +1,5 @@
+---@class EDetailMode
+---@field DM_Low int32
+---@field DM_Medium int32
+---@field DM_High int32
+---@field DM_MAX int32

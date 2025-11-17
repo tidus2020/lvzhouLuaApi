@@ -1,0 +1,2 @@
+---@class APxgNavLink:ANavLinkProxy
+---@field CustomLink UPxgNavLinkCustomComponent

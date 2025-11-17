@@ -1,0 +1,22 @@
+---@class UDropItemCurveAnimComponent:UActorComponent
+---@field AddItemClient:fun(Group:int32,InStartPos:FVector,InEndPos:FVector,Target:AActor)
+---@field AddDropActorServer:fun(PickUpWrapper:AActor,InStartPos:FVector,UserAddr:int32)
+---@field RangeHigh FVector2D
+---@field CustomStartOffset FVector
+---@field bUsePickUpSelfEffect bool
+---@field UseTrailParticle bool
+---@field ClientDropOneByOne bool
+---@field ClientDropOneByOneInterval float
+---@field CustomGravity float
+---@field TrailParticleDelayTime float
+---@field LandDirectlyAfterTheReplicatedTime float
+---@field ParticleScale float
+---@field DropTailsParticle UParticleSystem
+---@field DropTailsParticleSystem UParticleSystem
+---@field bUseDropGroundParticle bool
+---@field DropGroundParticleLifeTime float
+---@field DropGroundParticle UParticleSystem
+---@field DropGroundParticleSystem UParticleSystem
+---@field ItemGroupList ULuaArrayHelper
+---@field AnimCurve UCurveFloat
+---@field bUseAnimCurve bool

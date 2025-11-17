@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerVoiceCheckDelegate
+---@field Add:fun(Callback:fun(nowActor:AActor,checkDis:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowActor:AActor,checkDis:float),DelegateWrapper:UObject)

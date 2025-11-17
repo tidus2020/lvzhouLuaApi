@@ -1,0 +1,5 @@
+---@class ECheckTagretResult
+---@field None int32
+---@field Success int32
+---@field OutOfTraceRange int32
+---@field TargetNotTracable int32

@@ -1,0 +1,5 @@
+---@class ESpecificFunctionType
+---@field WESF_None int32
+---@field WIsConditionSatisfy int32
+---@field WDoAction int32
+---@field WUnDoAction int32

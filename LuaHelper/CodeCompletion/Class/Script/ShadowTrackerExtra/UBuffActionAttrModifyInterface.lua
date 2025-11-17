@@ -1,0 +1,2 @@
+---@class UBuffActionAttrModifyInterface:UInterface
+---@field GetAttrModifyItemListByBuffLayerCount:fun(LayerCount:int32,OutAttrModifyItemList:ULuaArrayHelper,BuffAction:USTExtraBuffAction):ULuaArrayHelper

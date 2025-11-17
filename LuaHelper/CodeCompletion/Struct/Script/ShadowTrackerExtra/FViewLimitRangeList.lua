@@ -1,0 +1,2 @@
+---@class FViewLimitRangeList
+---@field LimitList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FPEBuffEffectTemplate
+---@field OwnerBuff UPersistEffectBuff

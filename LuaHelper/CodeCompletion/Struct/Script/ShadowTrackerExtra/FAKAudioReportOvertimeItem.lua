@@ -1,0 +1,7 @@
+---@class FAKAudioReportOvertimeItem
+---@field AkComponentName FString
+---@field ReportTime float
+---@field EventName FString
+---@field PlayingID int32
+---@field EndTime float
+---@field StartTime float

@@ -1,0 +1,3 @@
+---@class UUGCMobileCameraShake:UCameraShake
+---@field BPPostPlayShake:fun(Camera:APlayerCameraManager,Scale:float,InPlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator)
+---@field BPPrePlayShake:fun(Camera:APlayerCameraManager,Scale:float,InPlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator)

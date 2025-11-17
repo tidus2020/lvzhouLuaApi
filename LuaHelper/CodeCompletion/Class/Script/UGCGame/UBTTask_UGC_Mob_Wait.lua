@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_Mob_Wait:UBTTask_Wait
+---@field TrueWaitTime FCustomBlackboardProperty_Float
+---@field RandomWaitTime FCustomBlackboardProperty_Float

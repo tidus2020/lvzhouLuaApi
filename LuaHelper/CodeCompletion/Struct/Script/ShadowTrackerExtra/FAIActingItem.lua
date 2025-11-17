@@ -1,0 +1,7 @@
+---@class FAIActingItem
+---@field StartSeconds float
+---@field EndSeconds float
+---@field DeadPercent float
+---@field PlayerNumScale int32
+---@field IsFinished bool
+---@field WeaponIdList ULuaArrayHelper

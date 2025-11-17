@@ -1,0 +1,12 @@
+---@class UCommonRevivalCardHandle:UBattleItemHandleBase
+---@field ChangeTimeEnd:fun(inTimeEnd:float)
+---@field HandleRevivalCardUsefulTime:fun(revivalComponent:UCommonRevivalComponent,PickupInfo:FBattleItemPickupInfo)
+---@field ResetInner:fun(bSpawnWrapper:bool):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field SpawnWrapperOnGround:fun(PickPlayerCharacter:ASTExtraPlayerCharacter):APickUpWrapperActor
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field pBackpackComp UBackpackComponent
+---@field WrapperClass UClass
+---@field RevivalComponentClass UClass
+---@field bUseLocalTimeSetting bool

@@ -1,0 +1,11 @@
+---@class UMaterialInstanceDynamic:UMaterialInstance
+---@field CopyParameterOverrides:fun(MaterialInstance:UMaterialInstance)
+---@field CopyInterpParameters:fun(Source:UMaterialInstance)
+---@field K2_CopyMaterialInstanceParameters:fun(Source:UMaterialInterface)
+---@field K2_InterpolateMaterialInstanceParams:fun(SourceA:UMaterialInstance,SourceB:UMaterialInstance,Alpha:float)
+---@field K2_GetVectorParameterValue:fun(ParameterName:FName):FLinearColor
+---@field SetVectorParameterValue:fun(ParameterName:FName,Value:FLinearColor)
+---@field K2_GetTextureParameterValue:fun(ParameterName:FName):UTexture
+---@field SetTextureParameterValue:fun(ParameterName:FName,Value:UTexture)
+---@field K2_GetScalarParameterValue:fun(ParameterName:FName):float
+---@field SetScalarParameterValue:fun(ParameterName:FName,Value:float)

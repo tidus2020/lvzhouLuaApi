@@ -1,0 +1,2 @@
+---@class UPersonaPreviewSceneRefPoseController:UPersonaPreviewSceneController
+---@field bResetBoneTransforms bool

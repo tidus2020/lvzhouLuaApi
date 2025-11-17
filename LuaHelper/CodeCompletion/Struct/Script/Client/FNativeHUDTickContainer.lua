@@ -1,0 +1,3 @@
+---@class FNativeHUDTickContainer
+---@field WidgetIndex int32
+---@field PWidget UUAEUserWidget

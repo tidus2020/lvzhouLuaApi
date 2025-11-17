@@ -1,0 +1,3 @@
+---@class ESelectorConditionNetRole
+---@field Autonomous int32
+---@field Simulated int32

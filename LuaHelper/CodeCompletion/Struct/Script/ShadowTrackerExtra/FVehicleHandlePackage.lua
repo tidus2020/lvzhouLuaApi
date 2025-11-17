@@ -1,0 +1,2 @@
+---@class FVehicleHandlePackage
+---@field handle UBattleItemHandleBase

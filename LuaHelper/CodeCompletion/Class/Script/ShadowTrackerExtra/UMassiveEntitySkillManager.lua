@@ -1,0 +1,5 @@
+---@class UMassiveEntitySkillManager:UActorComponent
+---@field Reset:fun()
+---@field Init:fun(Pawn:APawn)
+---@field SkillActions ULuaArrayHelper
+---@field SkillCD float

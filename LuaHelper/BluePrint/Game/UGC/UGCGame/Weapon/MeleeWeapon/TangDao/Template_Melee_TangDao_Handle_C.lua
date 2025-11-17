@@ -1,0 +1,2 @@
+---@class Template_Melee_TangDao_Handle_C:BP_UGC_BattleItemHandle_MeleeWeapon_C
+---@field UGC_TemplateSaveItemID:fun():int32

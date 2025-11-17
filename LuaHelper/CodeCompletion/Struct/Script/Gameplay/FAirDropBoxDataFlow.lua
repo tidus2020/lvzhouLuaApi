@@ -1,0 +1,3 @@
+---@class FAirDropBoxDataFlow
+---@field AirDropBoxDataList ULuaArrayHelper
+---@field BattleId FString

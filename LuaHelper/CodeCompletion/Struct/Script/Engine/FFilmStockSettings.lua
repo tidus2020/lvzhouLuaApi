@@ -1,0 +1,6 @@
+---@class FFilmStockSettings
+---@field Slope float
+---@field Toe float
+---@field Shoulder float
+---@field BlackClip float
+---@field WhiteClip float

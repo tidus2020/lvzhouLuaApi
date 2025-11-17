@@ -1,0 +1,2 @@
+---@class FTargetDeviceServiceReboot
+---@field Operator FString

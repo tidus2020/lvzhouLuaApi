@@ -1,0 +1,39 @@
+---@class UActivitySpringArmComponent:USpringArmComponent
+---@field UpdateSimulateViewData:fun(ClientRotation:FRotator)
+---@field OnRep_AutoReturnEnabled:fun()
+---@field OnRep_SimulateViewData:fun()
+---@field OnTouchMove:fun(Pitch:float,Yaw:float,Loc:FVector2D)
+---@field OnTouchEnd:fun()
+---@field OnTouchBegin:fun(Pos:FVector2D)
+---@field ResetSmartCamera:fun()
+---@field SetSmartCameraAutoReturn:fun(bEnabled:bool)
+---@field UpdateSmartCamera:fun(DeltaTime:float)
+---@field ForceUpdateDesiredArmLocation:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field RemoveIgonreComponent:fun(Compoent:UPrimitiveComponent)
+---@field AddIgonreComponent:fun(Compoent:UPrimitiveComponent)
+---@field RemoveIgonreActor:fun(Actor:AActor)
+---@field AddIgonreActor:fun(Actor:AActor)
+---@field GetTargetRotation:fun():FRotator
+---@field SetDefaultsView:fun(NewView:FRotator)
+---@field SetComponentTickEnabled:fun(bEnabled:bool)
+---@field bDefaultsView bool
+---@field DefaultViewRotation FRotator
+---@field VerticalScreenMode bool
+---@field bViewTargetIsAnActor bool
+---@field UseRotationLimit bool
+---@field bRotationLimitIsRelativeOwnerComp bool
+---@field bUseParentRotator bool
+---@field YawMin float
+---@field YawMax float
+---@field PitchMin float
+---@field PitchMax float
+---@field CachedPC APlayerController
+---@field OnControlRotationChangedDelegate ULuaMulticastDelegateOnControlRotationChangedDelegate
+---@field bShouldBackRotation bool
+---@field SmartCameraRotSpeed float
+---@field DefaultCameraStayTimer float
+---@field SimulateViewData FVehicleSimViewData
+---@field bSmartCamAutoReturnEnabled bool
+---@field CachedRotation FRotator
+---@field CachedIgonreActor ULuaArrayHelper
+---@field CachedIgonrePrimitiveComponent ULuaArrayHelper

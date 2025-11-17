@@ -1,0 +1,6 @@
+---@class FAvatarDownloadPakInfo
+---@field BlueprintID FName
+---@field ResSize int32
+---@field RelatedAvatars ULuaArrayHelper
+---@field SubDownloadAvatars ULuaArrayHelper
+---@field AvatarDownloadPriority uint8

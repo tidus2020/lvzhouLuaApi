@@ -1,0 +1,4 @@
+---@class FMapMarkLoacationRotation
+---@field Location FVector
+---@field Rotation FRotator
+---@field bChangeAfterInit bool

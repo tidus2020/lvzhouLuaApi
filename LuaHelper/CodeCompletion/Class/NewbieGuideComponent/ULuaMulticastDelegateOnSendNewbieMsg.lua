@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSendNewbieMsg
+---@field Add:fun(Callback:fun(TipsID:int32,IsStart:bool,CurTipsItemIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TipsID:int32,IsStart:bool,CurTipsItemIndex:int32),DelegateWrapper:UObject)

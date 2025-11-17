@@ -1,0 +1,1 @@
+---@class FPackedInt32NetSerializerConfig

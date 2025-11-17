@@ -1,0 +1,5 @@
+---@class FViewportConfigOptions
+---@field ViewModeIndex EViewModeIndex
+---@field ViewFOV float
+---@field CameraFollowMode EAnimationViewportCameraFollowMode
+---@field CameraFollowBoneName FName

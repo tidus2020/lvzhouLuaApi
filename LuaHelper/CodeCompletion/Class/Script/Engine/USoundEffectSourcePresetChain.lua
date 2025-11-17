@@ -1,0 +1,3 @@
+---@class USoundEffectSourcePresetChain:UObject
+---@field Chain ULuaArrayHelper
+---@field bPlayEffectChainTails uint8

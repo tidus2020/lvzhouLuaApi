@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPickUpWrapperRecycled
+---@field Add:fun(Callback:fun(RecycleActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RecycleActor:AActor),DelegateWrapper:UObject)

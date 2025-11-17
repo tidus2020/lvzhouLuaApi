@@ -1,0 +1,3 @@
+---@class ESkillEventDamageEventSelectType
+---@field ESkillEventDamageEventSelectType_Victim int32
+---@field ESkillEventDamageEventSelectType_Causer int32

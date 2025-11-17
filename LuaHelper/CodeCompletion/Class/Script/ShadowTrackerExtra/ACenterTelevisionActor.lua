@@ -1,0 +1,33 @@
+---@class ACenterTelevisionActor:AActivityBaseActor
+---@field SetDropLocation:fun(bUseCurve:bool,GroupID:int32,StartLoc:FVector,EndLoc:FVector)
+---@field IsFoor:fun():bool
+---@field IsInWater:fun():bool
+---@field SpawnLootBox:fun():bool
+---@field OnProjectileStopSim:fun(ImpactResult:FHitResult)
+---@field OnImpact:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field OnRep_ProjectileReplicatedMovement:fun()
+---@field ProjectileReplicatedMovement FCenterTelevisionBoxRepMovement
+---@field ProjectileMovement UProjectileMovementComponent
+---@field CollisionComp USphereComponent
+---@field ParticleComp UParticleSystemComponent
+---@field MeshComp UStaticMeshComponent
+---@field InterpolationTargetComp USphereComponent
+---@field ConstraintComp UPhysicsConstraintComponent
+---@field ImpactSound UAkAudioEvent
+---@field bIsSimulateStop bool
+---@field IgnoreImpactActorClasses ULuaArrayHelper
+---@field bNetUseDistanceRelevancy uint8
+---@field ProjectileLife float
+---@field DestroyAtExplosion uint8
+---@field PostExplodeLifetime float
+---@field MeshInitialRotationRate FVector
+---@field bGenerateStartingVelocity bool
+---@field MinStartingVelocity FVector
+---@field MaxStartingVelocity FVector
+---@field MinImpactVelocityForSound float
+---@field TimeBetweenImpactSound float
+---@field bUseDropActorCurveInterface bool
+---@field bUseDropCurve bool
+---@field DropGroupID int32
+---@field DropStartLocation FVector
+---@field bUseDamageableInterface bool

@@ -1,0 +1,29 @@
+---@class UGameInstance:UObject
+---@field InitPakResState:fun()
+---@field IsPlatformSplitPakRes:fun(InPakID:ESpecialPakID):EPakSplitState
+---@field GetPakResState:fun(InPakID:ESpecialPakID):EPakResState
+---@field SetPakResState:fun(InPakID:ESpecialPakID,InPakState:EPakResState)
+---@field ResetConsoleVariable:fun(CVarType:ECVarType)
+---@field ClearConsoleVariableBunch:fun(CVarType:ECVarType)
+---@field EnableConsoleVariableBunch:fun(CVarType:ECVarType,bMapIsBigWorld:bool)
+---@field ReceiveConsoleVariableBunch_Permanent:fun(InConsoleVariablesBunch:ULuaArrayHelper)
+---@field ReceiveConsoleVariableBunch_BigWorld:fun(InConsoleVariablesBunch:ULuaArrayHelper)
+---@field SendConsoleVariableBunch:fun(CVarType:ECVarType,Connection:UNetConnection)
+---@field ResetDynaConfig:fun()
+---@field ResetDynaConfigAndDynaCVar:fun()
+---@field DebugRemovePlayer:fun(ControllerId:int32)
+---@field DebugCreatePlayer:fun(ControllerId:int32)
+---@field HandleTravelError:fun(FailureType:ETravelFailure)
+---@field HandleNetworkError:fun(FailureType:ENetworkFailure,bIsServer:bool)
+---@field ReceiveShutdown:fun()
+---@field ReceiveInit:fun()
+---@field OnPakResStateChanged__DelegateSignature:fun(InPakID:ESpecialPakID,InPakOldState:EPakResState,InPakNewState:EPakResState)
+---@field EncryptedLocalPlayers ULuaArrayHelper
+---@field LocalPlayers ULuaArrayHelper
+---@field OnlineSession UOnlineSession
+---@field bUseEncryptLocalPlayerPtr bool
+---@field DSHUD UObject
+---@field CachedConsoleVariableBunch_BigWorld ULuaArrayHelper
+---@field CachedConsoleVariableBunch_Permanent ULuaArrayHelper
+---@field OnPakResStateChanged ULuaMulticastDelegateOnPakResStateChanged
+---@field SpecialPakResStates ULuaMapHelper

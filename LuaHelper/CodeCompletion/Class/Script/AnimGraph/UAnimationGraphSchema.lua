@@ -1,0 +1,9 @@
+---@class UAnimationGraphSchema:UEdGraphSchema_K2
+---@field PN_SequenceName FString
+---@field NAME_NeverAsPin FName
+---@field NAME_PinHiddenByDefault FName
+---@field NAME_PinShownByDefault FName
+---@field NAME_AlwaysAsPin FName
+---@field NAME_CustomizeProperty FName
+---@field NAME_OnEvaluate FName
+---@field DefaultEvaluationHandlerName FName

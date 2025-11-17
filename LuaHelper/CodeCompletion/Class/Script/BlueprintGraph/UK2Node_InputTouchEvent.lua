@@ -1,0 +1,5 @@
+---@class UK2Node_InputTouchEvent:UK2Node_Event
+---@field InputKeyEvent EInputEvent
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8
+---@field bOverrideParentBinding uint8

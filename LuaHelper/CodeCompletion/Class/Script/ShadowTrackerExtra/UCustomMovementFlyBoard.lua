@@ -1,0 +1,13 @@
+---@class UCustomMovementFlyBoard:UCustomMovementFlying
+---@field ShouldLand:fun():bool
+---@field IsSprint:fun():bool
+---@field SetFlyingMoveFlag:fun(MoveFlag:ECustomFlyingMoveFlag,ResetFlagEnterTime:bool):bool
+---@field SetEnergy:fun(NewEnergy:float)
+---@field ConsumeEnergy:fun(DeltaTime:float)
+---@field Energy float
+---@field MaxEnergy float
+---@field EnergyRecoverRate float
+---@field EnergyConsumeRate float
+---@field EnergyConsumeRateSprint float
+---@field OnWaterHeight float
+---@field bIsOnWater bool

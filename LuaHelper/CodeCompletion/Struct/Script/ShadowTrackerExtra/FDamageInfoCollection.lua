@@ -1,0 +1,8 @@
+---@class FDamageInfoCollection
+---@field DamageTypeClass UClass
+---@field DamageType int32
+---@field CauserItemID int32
+---@field Damage float
+---@field Hit FHitResult
+---@field DamageCauser AActor
+---@field Instigator AController

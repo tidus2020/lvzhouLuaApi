@@ -1,0 +1,16 @@
+---@class UUAEChaParachuteAnimListComponent:UUAECharAnimListCompBase
+---@field GetCharacterParachuteQuadAnim:fun(SeatType:EParachuteQuadAnimSeatType,AnimType:ECharacterParachuteQuadAnimType,OwnerGender:int32):UAnimationAsset
+---@field GetGenderCharacterParachuteMultiAnimType:fun(InAnimType:ECharacterParachuteMultiAnimType,OwnerGender:int32):ECharacterParachuteMultiAnimType
+---@field GetGenderCharacterParachuteAnimType:fun(InAnimType:ECharacterParachuteAnimType,OwnerGender:int32):ECharacterParachuteAnimType
+---@field GetCharacterParachuteMultiAnim:fun(AnimType:ECharacterParachuteMultiAnimType,OwnerGender:int32):UAnimationAsset
+---@field GetCharacterParachuteAnim:fun(AnimType:ECharacterParachuteAnimType,OwnerGender:int32):UAnimationAsset
+---@field IsAnimAsyncLoading:fun():bool
+---@field HasAnimAsyncLoadingFinished:fun():bool
+---@field OnParachuteAnimAsyncLoadingFinished:fun(AnimLoaded:FString)
+---@field HandleAsyncLoadingFinishedEvent:fun()
+---@field OnAnimListAsyncLoadingFinished:fun()
+---@field GetOwnerName:fun():FString
+---@field ReleaseParachuteAnimAssets:fun()
+---@field CharParachuteAnimDataList ULuaArrayHelper
+---@field CharParachuteMultiAnimDataList ULuaArrayHelper
+---@field CharParachuteQuadAnimDataList ULuaArrayHelper

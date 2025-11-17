@@ -1,0 +1,7 @@
+---@class FTargetDeviceVariant
+---@field DeviceID FString
+---@field VariantName FName
+---@field TargetPlatformName FString
+---@field TargetPlatformId FName
+---@field VanillaPlatformId FName
+---@field PlatformDisplayName FString

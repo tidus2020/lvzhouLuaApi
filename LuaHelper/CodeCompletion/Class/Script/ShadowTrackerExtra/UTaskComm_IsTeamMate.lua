@@ -1,0 +1,4 @@
+---@class UTaskComm_IsTeamMate:UUniversalTaskConditionNode
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field bCompareWithCache bool
+---@field PlayerStateKS FTaskBlackboardKeySelector

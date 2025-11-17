@@ -1,0 +1,3 @@
+---@class ULuaDelegateOverrideShootWeaponActionSoundDelegate
+---@field Add:fun(Callback:fun(WeaponAction:EWeaponAction,ReturnValue:UAkAudioEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponAction:EWeaponAction,ReturnValue:UAkAudioEvent),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWidgetSlateVisibilityChanged
+---@field Add:fun(Callback:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget),DelegateWrapper:UObject)

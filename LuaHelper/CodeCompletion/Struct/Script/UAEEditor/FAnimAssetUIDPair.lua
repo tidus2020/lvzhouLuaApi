@@ -1,0 +1,4 @@
+---@class FAnimAssetUIDPair
+---@field AnimAssetUID int32
+---@field AnimAssetPath FString
+---@field AnimAssetPathSoftPtr FSoftObjectPath

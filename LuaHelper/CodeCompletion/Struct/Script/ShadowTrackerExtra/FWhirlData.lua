@@ -1,0 +1,8 @@
+---@class FWhirlData
+---@field R float
+---@field EndDegree float
+---@field Speed float
+---@field BeginSpeed float
+---@field CurMoveDegree float
+---@field ClientCurMoveDegree float
+---@field BeginDir int32

@@ -1,0 +1,13 @@
+---@class UEventDataCollectionKeys_ItemAttach:UEventDataCollectionKeys
+---@field GetChild fun(ReturnValue:FString)
+---@field GetInstanceId fun(ReturnValue:FString)
+---@field GetParent fun(ReturnValue:FString)
+---@field GetPosition fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetTeamId fun(ReturnValue:FString)
+---@field GetState fun(ReturnValue:FString)
+---@field GetAttachmentSpecificId fun(ReturnValue:FString)
+---@field GetAttachmentId fun(ReturnValue:FString)
+---@field GetItemSpecificId fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

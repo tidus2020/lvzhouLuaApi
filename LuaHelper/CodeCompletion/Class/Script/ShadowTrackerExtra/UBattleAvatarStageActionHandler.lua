@@ -1,0 +1,2 @@
+---@class UBattleAvatarStageActionHandler:UObject
+---@field TargetDisplayDirector ABattleSceneAvatarDisplayDirector

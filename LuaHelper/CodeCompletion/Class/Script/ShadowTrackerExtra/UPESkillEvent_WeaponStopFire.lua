@@ -1,0 +1,1 @@
+---@class UPESkillEvent_WeaponStopFire:UPESkillEvent_WeaponBase

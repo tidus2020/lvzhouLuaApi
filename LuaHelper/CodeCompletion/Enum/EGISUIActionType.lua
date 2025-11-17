@@ -1,0 +1,6 @@
+---@class EGISUIActionType
+---@field EGISA_SelectAll int32
+---@field EGISA_Delete int32
+---@field EGISA_Copy int32
+---@field EGISA_Cut int32
+---@field EGISA_Duplicate int32

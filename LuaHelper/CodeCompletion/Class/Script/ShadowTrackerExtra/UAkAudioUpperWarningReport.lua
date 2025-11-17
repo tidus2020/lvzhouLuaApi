@@ -1,0 +1,10 @@
+---@class UAkAudioUpperWarningReport:UAkAudioErrorReportBase
+---@field MemoryPoolThreshold float
+---@field ChannelNumberThreshold int32
+---@field APICallThreshold int32
+---@field PerfThreshold float
+---@field TickInterval float
+---@field CheckInterval float
+---@field PoolIDs ULuaArrayHelper
+---@field PerfIDs ULuaArrayHelper
+---@field ReportTimes int32

@@ -1,0 +1,20 @@
+---@class AEscapeMechaEvt:AEscapeSpecialEvt
+---@field OnRep_IsInMecha:fun()
+---@field ClientClearMechaUIStyle:fun()
+---@field OnLoadCb:fun()
+---@field ResetRespawnComponnetHack:fun(RespawnCmp:UPlayerRespawnComponent)
+---@field HackRespawnComponnet:fun(RespawnCmp:UPlayerRespawnComponent,ToMecha:bool)
+---@field TransToDefaultPawn:fun(PlayerController:ASTExtraPlayerController)
+---@field TransToMecha:fun(PlayerController:ASTExtraPlayerController)
+---@field ClientUpdateMechaCountDown:fun()
+---@field OnRep_MechaTimeCountDown:fun()
+---@field MechaLeftTime FMechaLeftTime
+---@field MechaPawnClass UClass
+---@field IsInMecha bool
+---@field MechaPlayerKey uint32
+---@field AnsyCachedObjPaths ULuaArrayHelper
+---@field CachedObjs ULuaArrayHelper
+---@field CachedPawnClass UClass
+---@field MechaInitHealth float
+---@field CachedHealth float
+---@field CachedHealthMax float

@@ -1,0 +1,3 @@
+---@class UGameplayTagsManager:UObject
+---@field TagSources ULuaArrayHelper
+---@field GameplayTagTables ULuaArrayHelper

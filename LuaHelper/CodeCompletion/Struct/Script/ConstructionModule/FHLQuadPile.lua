@@ -1,0 +1,2 @@
+---@class FHLQuadPile
+---@field Quads ULuaArrayHelper

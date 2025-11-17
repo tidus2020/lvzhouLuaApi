@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAvatarMasterMeshIBLChanged
+---@field Add:fun(Callback:fun(bMasterMeshIBL:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bMasterMeshIBL:bool),DelegateWrapper:UObject)

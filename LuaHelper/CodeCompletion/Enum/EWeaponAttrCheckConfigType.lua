@@ -1,0 +1,4 @@
+---@class EWeaponAttrCheckConfigType
+---@field Attr_Int int32
+---@field Attr_Float int32
+---@field Attr_None int32

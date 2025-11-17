@@ -1,0 +1,4 @@
+---@class FUseWeaponReplicatedToOwnerData
+---@field LogicSocket FName
+---@field bNeedWaitHandleSpawnFinishedOnClient bool
+---@field OperationIndex int32

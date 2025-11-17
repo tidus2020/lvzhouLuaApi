@@ -1,0 +1,16 @@
+---@class UGCM_ArchiveMain_Popups_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field DX_Chicken_C_0 DX_Chicken_C
+---@field NewButton_Close UNewButton
+---@field NewButton_CreateArchive UNewButton
+---@field ReuseList2_Archive ReuseList2_C
+---@field ReuseList2_ArchiveTab ReuseList2_C
+---@field Shadow UImage
+---@field SizeBox USizeBox
+---@field Text_CreateArchive UTextBlock
+---@field TextBlock_EmptyTips UTextBlock
+---@field TextBlock_LimitTips UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field UGCM_Common_PopupBG_UIBP UGCM_Common_PopupBG_UIBP_C
+---@field WidgetSwitcher_ManualSave UWidgetSwitcher
+---@field WidgetSwitcher_Type UWidgetSwitcher

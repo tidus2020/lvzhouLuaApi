@@ -1,0 +1,8 @@
+---@class UTopTipWidget:UUAEUserWidget
+---@field Reset:fun()
+---@field BPDoActionsWhenNewTipEnd:fun()
+---@field BPDoActionsWhenNewPopUpWindowBegin:fun(data:FPopUpWindowConfig)
+---@field BPDoActionsWhenNewTipBegin:fun(data:FAdvancedTipConfig)
+---@field BPInitWhenSpawned:fun()
+---@field bDoUseSingleInstance bool
+---@field WidgetAnimations ULuaArrayHelper

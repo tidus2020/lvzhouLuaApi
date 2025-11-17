@@ -1,0 +1,6 @@
+---@class ECookProgressDisplayMode
+---@field Nothing int32
+---@field RemainingPackages int32
+---@field PackageNames int32
+---@field NamesAndRemainingPackages int32
+---@field Max int32

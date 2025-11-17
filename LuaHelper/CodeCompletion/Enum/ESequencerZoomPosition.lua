@@ -1,0 +1,3 @@
+---@class ESequencerZoomPosition
+---@field SZP_CurrentTime int32
+---@field SZP_MousePosition int32

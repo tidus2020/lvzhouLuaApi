@@ -1,0 +1,2 @@
+---@class UTriggerAction_PrintMsg:UTriggerAction
+---@field DelayTime float

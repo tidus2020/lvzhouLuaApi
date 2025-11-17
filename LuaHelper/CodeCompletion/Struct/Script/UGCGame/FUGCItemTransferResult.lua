@@ -1,0 +1,4 @@
+---@class FUGCItemTransferResult
+---@field CanTransfer bool @转移是否成功
+---@field TransferErrorReason ULuaArrayHelper @如果转移失败，失败原因来自于转移者
+---@field ItemErrorReason ULuaMapHelper @如果转移失败，失败原因来自于物品

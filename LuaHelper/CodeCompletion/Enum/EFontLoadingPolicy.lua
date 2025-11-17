@@ -1,0 +1,4 @@
+---@class EFontLoadingPolicy
+---@field LazyLoad int32
+---@field Stream int32
+---@field Inline int32

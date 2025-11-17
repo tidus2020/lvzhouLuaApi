@@ -1,0 +1,8 @@
+---@class EDOFMode
+---@field Default int32
+---@field SixDOF int32
+---@field YZPlane int32
+---@field XZPlane int32
+---@field XYPlane int32
+---@field CustomPlane int32
+---@field None int32

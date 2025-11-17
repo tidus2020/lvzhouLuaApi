@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_ItemAttach_State:UEventDataCollectionValues
+---@field GetDetaching fun(ReturnValue:FString)
+---@field GetAttaching fun(ReturnValue:FString)

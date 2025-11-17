@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPercentChanged
+---@field Add:fun(Callback:fun(Idx:int32,InPercent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Idx:int32,InPercent:float),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FChooserActorInfo
+---@field ChooseActor AActor
+---@field ChooseDistance int32

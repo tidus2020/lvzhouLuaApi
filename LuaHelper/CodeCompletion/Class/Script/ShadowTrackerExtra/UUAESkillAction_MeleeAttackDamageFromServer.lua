@@ -1,0 +1,7 @@
+---@class UUAESkillAction_MeleeAttackDamageFromServer:UUAESkillAction
+---@field MeleeAttackCurveData UMeleeAttackSocketAnimCurveData
+---@field DamageAmount float
+---@field SpecificItemID int32
+---@field ItemType int32
+---@field SubDamageType EMeleeDamageSubType
+---@field DamageTypeClass UClass

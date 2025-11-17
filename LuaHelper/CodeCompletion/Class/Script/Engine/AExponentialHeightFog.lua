@@ -1,0 +1,4 @@
+---@class AExponentialHeightFog:AInfo
+---@field OnRep_bEnabled:fun()
+---@field Component UExponentialHeightFogComponent
+---@field bEnabled uint8

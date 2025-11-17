@@ -1,0 +1,5 @@
+---@class EFontImportCharacterSet
+---@field FontICS_Default int32
+---@field FontICS_Ansi int32
+---@field FontICS_Symbol int32
+---@field FontICS_MAX int32

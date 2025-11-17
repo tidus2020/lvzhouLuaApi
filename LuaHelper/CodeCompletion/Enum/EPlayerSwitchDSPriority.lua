@@ -1,0 +1,5 @@
+---@class EPlayerSwitchDSPriority
+---@field CannotSwitch int32
+---@field Low int32
+---@field Mid int32
+---@field High int32

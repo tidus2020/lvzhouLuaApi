@@ -1,0 +1,8 @@
+---@class USpotVelocityFieldLogicNode:UFieldLogicNodeVector
+---@field SetSpotVelocityFieldLogicNode:fun(Magnitude:float,Spot:USceneComponent,Plane:USceneComponent,PlaneNormal:FVector):USpotVelocityFieldLogicNode
+---@field Magnitude float
+---@field SpotSelector FActorComponentSelector
+---@field Spot USceneComponent
+---@field PlaneSelector FActorComponentSelector
+---@field Plane USceneComponent
+---@field PlaneNormal FVector

@@ -1,0 +1,18 @@
+---@class UGroundFlagWidget:UUAEUserWidget
+---@field HideItem:fun()
+---@field ShowItem:fun()
+---@field GetTargetDistance:fun():int32
+---@field SetWorldPos:fun(Loc:FVector)
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field flagDuration ULuaArrayHelper
+---@field rightPlus int32
+---@field opacityFactor float
+---@field CanvasPanel UCanvasPanelSlot
+---@field TeammateDistText UTextBlock
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field maxAlpha ULuaArrayHelper
+---@field minAlpha ULuaArrayHelper
+---@field flagType int32
+---@field showItemRadius float
+---@field bShowItem bool

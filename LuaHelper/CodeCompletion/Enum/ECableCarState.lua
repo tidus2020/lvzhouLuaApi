@@ -1,0 +1,8 @@
+---@class ECableCarState
+---@field CableCarSpawned int32
+---@field CableCarDescending int32
+---@field CableCarWaitForRunning int32
+---@field CableCarRunning int32
+---@field CableCarArrived int32
+---@field CableCarAscending int32
+---@field CableCarDestroyed int32

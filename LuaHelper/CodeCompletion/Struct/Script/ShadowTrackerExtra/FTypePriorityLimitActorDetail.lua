@@ -1,0 +1,6 @@
+---@class FTypePriorityLimitActorDetail
+---@field TargetActor AActor
+---@field OwnerKey FString
+---@field Order int32
+---@field TimeStamp int32
+---@field bHasProcessed bool

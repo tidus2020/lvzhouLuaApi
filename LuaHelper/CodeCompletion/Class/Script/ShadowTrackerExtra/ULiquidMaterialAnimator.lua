@@ -1,0 +1,3 @@
+---@class ULiquidMaterialAnimator:UObject
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field TargetComponent UMeshComponent

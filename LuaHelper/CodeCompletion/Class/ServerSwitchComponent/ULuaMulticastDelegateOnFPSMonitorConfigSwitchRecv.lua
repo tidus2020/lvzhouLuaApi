@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFPSMonitorConfigSwitchRecv
+---@field Add:fun(Callback:fun(configswitch:FFPSMonitorConfigSwitch),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(configswitch:FFPSMonitorConfigSwitch),DelegateWrapper:UObject)

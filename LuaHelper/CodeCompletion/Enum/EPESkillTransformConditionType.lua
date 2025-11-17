@@ -1,0 +1,3 @@
+---@class EPESkillTransformConditionType
+---@field EPESkillTransformConditionType_Valid int32
+---@field EPESkillTransformConditionType_Invalid int32

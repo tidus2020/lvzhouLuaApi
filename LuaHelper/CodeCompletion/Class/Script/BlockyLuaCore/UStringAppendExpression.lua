@@ -1,0 +1,8 @@
+---@class UStringAppendExpression:UExpressionBase
+---@field SetExtras fun(ptr:FBlockyLuaHandle,value:ULuaArrayHelper)
+---@field SetRight fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetLeft fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field GetExtras fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetRight fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetLeft fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateStringAppendExpression fun():FBlockyLuaHandle

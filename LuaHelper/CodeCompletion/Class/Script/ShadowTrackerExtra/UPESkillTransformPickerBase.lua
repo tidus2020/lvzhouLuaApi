@@ -1,0 +1,3 @@
+---@class UPESkillTransformPickerBase:UPESkillPickerBase
+---@field PickedTransform FTransform
+---@field PickedTransforms ULuaArrayHelper

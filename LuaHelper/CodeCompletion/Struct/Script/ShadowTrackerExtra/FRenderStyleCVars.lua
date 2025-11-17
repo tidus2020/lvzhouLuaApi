@@ -1,0 +1,3 @@
+---@class FRenderStyleCVars
+---@field RenderStyle ERenderStyle
+---@field Switches ULuaArrayHelper

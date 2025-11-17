@@ -1,0 +1,11 @@
+---@class FWeaponAnimTypeConfig
+---@field Layer int32
+---@field UID_Runtime int32
+---@field bEnableReplaceWeaponSubAnimType bool
+---@field WeaponSubAnimType_Peek FSubAnimTypeConfig
+---@field WeaponSubAnimType_Fire FSubAnimTypeConfig
+---@field bEnableReplaceCustomList bool
+---@field SubAnimCustomList ULuaArrayHelper
+---@field SubAnimCustomList_FPP ULuaArrayHelper
+---@field SubAnimCustomList_NewFPP ULuaArrayHelper
+---@field SubAnimCustomList_WEP_NewFPP ULuaArrayHelper

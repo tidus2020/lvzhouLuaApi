@@ -1,0 +1,2 @@
+---@class UComponentSelectorStatics:UBlueprintFunctionLibrary
+---@field GetComponentBySelector fun(OwnerActor:AActor,ComponentSelector:FActorComponentSelector,OutComponent:UActorComponent):UActorComponent

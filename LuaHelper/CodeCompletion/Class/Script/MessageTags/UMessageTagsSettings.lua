@@ -1,0 +1,13 @@
+---@class UMessageTagsSettings:UMessageTagsList
+---@field ImportTagsFromConfig bool
+---@field WarnOnInvalidTags bool
+---@field FastReplication bool
+---@field InvalidTagCharacters FString
+---@field CategoryRemapping ULuaArrayHelper
+---@field MessageTagTableList ULuaArrayHelper
+---@field MessageTagRedirects ULuaArrayHelper
+---@field CommonlyReplicatedTags ULuaArrayHelper
+---@field NumBitsForContainerSize int32
+---@field NetIndexFirstBitSegment int32
+---@field RestrictedConfigFiles ULuaArrayHelper
+---@field RestrictedTagList FString

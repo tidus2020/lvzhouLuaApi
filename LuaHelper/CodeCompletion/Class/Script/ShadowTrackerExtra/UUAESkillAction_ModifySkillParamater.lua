@@ -1,0 +1,6 @@
+---@class UUAESkillAction_ModifySkillParamater:USTExtraBuffAction
+---@field ResetOnBuffRemoveLayer:fun()
+---@field bOnlyOnAuthor bool
+---@field SkillParamterModifier FSkillParamaterModifier
+---@field bDoReset bool
+---@field bUndo bool

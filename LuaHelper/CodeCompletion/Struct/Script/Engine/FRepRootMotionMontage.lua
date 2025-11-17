@@ -1,0 +1,13 @@
+---@class FRepRootMotionMontage
+---@field bIsActive bool
+---@field AnimMontage UAnimMontage
+---@field Position float
+---@field Location FVector_NetQuantize100
+---@field Rotation FRotator
+---@field MovementBase UPrimitiveComponent
+---@field MovementBaseBoneName FName
+---@field bRelativePosition bool
+---@field bRelativeRotation bool
+---@field AuthoritativeRootMotion FRootMotionSourceGroup
+---@field Acceleration FVector_NetQuantize10
+---@field LinearVelocity FVector_NetQuantize10

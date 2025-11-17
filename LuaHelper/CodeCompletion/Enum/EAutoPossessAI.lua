@@ -1,0 +1,5 @@
+---@class EAutoPossessAI
+---@field Disabled int32
+---@field PlacedInWorld int32
+---@field Spawned int32
+---@field PlacedInWorldOrSpawned int32

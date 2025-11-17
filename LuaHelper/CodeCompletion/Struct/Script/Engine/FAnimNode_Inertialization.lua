@@ -1,0 +1,2 @@
+---@class FAnimNode_Inertialization
+---@field Source FPoseLink

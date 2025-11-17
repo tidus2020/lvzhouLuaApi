@@ -1,0 +1,3 @@
+---@class ELobbyCarPlateType
+---@field VehiclePlate int32
+---@field MotoPlate int32

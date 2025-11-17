@@ -1,0 +1,10 @@
+---@class FScrollBarStyle
+---@field HorizontalBackgroundImage FSlateBrush
+---@field VerticalBackgroundImage FSlateBrush
+---@field VerticalTopSlotImage FSlateBrush
+---@field HorizontalTopSlotImage FSlateBrush
+---@field VerticalBottomSlotImage FSlateBrush
+---@field HorizontalBottomSlotImage FSlateBrush
+---@field NormalThumbImage FSlateBrush
+---@field HoveredThumbImage FSlateBrush
+---@field DraggedThumbImage FSlateBrush

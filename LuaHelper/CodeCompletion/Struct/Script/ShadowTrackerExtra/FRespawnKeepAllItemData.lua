@@ -1,0 +1,3 @@
+---@class FRespawnKeepAllItemData
+---@field ItemDatas ULuaArrayHelper
+---@field WeaponDatas ULuaArrayHelper

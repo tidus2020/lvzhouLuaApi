@@ -1,0 +1,9 @@
+---@class EVehiclePartDirection
+---@field Default int32
+---@field Front int32
+---@field Back int32
+---@field Side int32
+---@field Up int32
+---@field Bottom int32
+---@field Custom int32
+---@field EVehiclePartDirectionMax int32

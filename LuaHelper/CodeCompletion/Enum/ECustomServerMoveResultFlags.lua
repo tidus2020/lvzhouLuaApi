@@ -1,0 +1,4 @@
+---@class ECustomServerMoveResultFlags
+---@field NoDispose int32
+---@field Succeed int32
+---@field Failed int32

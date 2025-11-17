@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateExitVehicleAnimEventDelegate
+---@field Add:fun(Callback:fun(InVehicle:ASTExtraVehicleBase,Player:ASTExtraPlayerCharacter,LeavePos:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InVehicle:ASTExtraVehicleBase,Player:ASTExtraPlayerCharacter,LeavePos:FVector),DelegateWrapper:UObject)

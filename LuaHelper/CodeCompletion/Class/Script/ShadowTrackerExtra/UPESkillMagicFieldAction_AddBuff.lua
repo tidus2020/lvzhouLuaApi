@@ -1,0 +1,2 @@
+---@class UPESkillMagicFieldAction_AddBuff:UPESkillMagicFieldActionBase
+---@field BuffAddConfig FPEBuffAddConfig

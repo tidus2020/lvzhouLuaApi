@@ -1,0 +1,3 @@
+---@class EDropItmeLimitType
+---@field NoLimit int32
+---@field PeriodLimit int32

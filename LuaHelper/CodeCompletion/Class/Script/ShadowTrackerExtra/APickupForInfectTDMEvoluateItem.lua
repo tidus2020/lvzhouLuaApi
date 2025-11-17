@@ -1,0 +1,4 @@
+---@class APickupForInfectTDMEvoluateItem:APickupForUpgradeItem
+---@field ForceFlushNetRelevancy:fun(PlayerController:ASTExtraPlayerController)
+---@field bOverrideCampNetRelevant bool
+---@field CampType EInfectionCampType

@@ -1,0 +1,18 @@
+---@class UMaterialEditorInstanceConstant:UObject
+---@field MeshLogicType int32
+---@field PhysMaterial UPhysicalMaterial
+---@field Parent UMaterialInterface
+---@field ParameterGroups ULuaArrayHelper
+---@field RefractionDepthBias float
+---@field SubsurfaceProfile USubsurfaceProfile
+---@field bOverrideSubsurfaceProfile uint8
+---@field bOverrideBaseProperties_DEPRECATED uint8
+---@field BasePropertyOverrides FMaterialInstanceBasePropertyOverrides
+---@field SourceInstance UMaterialInstanceConstant
+---@field VisibleExpressions ULuaArrayHelper
+---@field LightmassSettings FLightmassParameterizedMaterialSettings
+---@field DynamicInstancingParameters ULuaMapHelper
+---@field DynamicInstancingParameters_EditColor ULuaMapHelper
+---@field bUseOldStyleMICEditorGroups uint8
+---@field bOverride_IncludeShaderCode uint8
+---@field bIncludeShaderCode uint8

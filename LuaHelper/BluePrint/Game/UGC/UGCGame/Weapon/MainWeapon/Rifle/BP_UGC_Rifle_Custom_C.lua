@@ -1,0 +1,4 @@
+---@class BP_UGC_Rifle_Custom_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_AKM WeaponAnimList_Rifle_AKM_C
+---@field bUseIdleAnim_0_0 bool

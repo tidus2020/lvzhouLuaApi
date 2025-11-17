@@ -1,0 +1,24 @@
+---@class ULobbyAvatarLogic_RandomIdle:UObject
+---@field GetBaseIdleNodeIndex:fun():int32
+---@field UpdateCurrentSeqLength:fun()
+---@field GenRandomIdleConfig:fun(bUseCurrentRandomIndex:bool):FAvatarRandomIdleWeightAnimConfig
+---@field UpdateAnimInsIdleAnim:fun(InAnimIns:UAnimInstance,InSeq:UAnimSequence,SlotId:int32,bClear:bool,bExtraPart:bool)
+---@field UpdateAllIdleAnim:fun(bUseCurrentRandomIndex:bool)
+---@field LoadAllIdleAnim:fun(InConfig:ULuaArrayHelper):ULuaArrayHelper
+---@field NormalizeIdleWeights:fun(InConfig:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateAvatarRandomIdleConfig:fun(bUpdateAllAnim:bool)
+---@field TickFunc:fun(DeltaTime:float)
+---@field Restart:fun()
+---@field Release:fun(bClearOwnerCharacter:bool)
+---@field Init:fun(InOwnerCharacter:ASTExtraLobbyCharacter)
+---@field MainBaseIdleTag FName
+---@field BaseIdleNodeIndex int32
+---@field OwnerCharacter ASTExtraLobbyCharacter
+---@field CacheIdleWeightAnimConfig ULuaArrayHelper
+---@field CurrentSeqLength float
+---@field CurrentTime float
+---@field LastSeqTime float
+---@field CurrentConfigIndex int32
+---@field RandomAnimResult ULuaMapHelper
+---@field NormalWingIdleRef UAnimSequence
+---@field RandomWingAnimResult ULuaMapHelper

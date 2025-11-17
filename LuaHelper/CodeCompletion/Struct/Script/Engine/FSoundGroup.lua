@@ -1,0 +1,5 @@
+---@class FSoundGroup
+---@field SoundGroup ESoundGroup
+---@field DisplayName FString
+---@field bAlwaysDecompressOnLoad uint8
+---@field DecompressedDuration float

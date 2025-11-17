@@ -1,0 +1,4 @@
+---@class FGameTableCheckInitKey
+---@field TableName FString
+---@field FieldName FString
+---@field Value FString

@@ -1,0 +1,21 @@
+---@class UEscapeItemLimitComponent:UGameModeBaseComponent
+---@field RequestMonsterGuaranteeDropItemList:fun(MonsterID:int32):ULuaMapHelper
+---@field GetItemLimitCount:fun():int32
+---@field IsMonsterCanDrop:fun(MonsterID:int32):bool
+---@field GetItemListArray:fun():ULuaArrayHelper
+---@field RequestMonsterSpeDropItemList:fun(MonsterID:int32):ULuaMapHelper
+---@field PrintEscapeMonsterItemPowerMap:fun()
+---@field PrintCurItemLimitMap:fun()
+---@field PrintItemLimitMap:fun()
+---@field IsLimitItemsAvailable:fun(ItemID:int32,Num:int32):bool
+---@field RequestLimitItems:fun(ItemID:int32,Num:int32):bool
+---@field InitLimitItemDropTable:fun()
+---@field InitItemLimitMap:fun(LimitDropMap:ULuaMapHelper)
+---@field LimitItemDropTablePath UUAEDataTable
+---@field LimitItemDropTable UUAEDataTable
+---@field GameMode AEscapeGameMode
+---@field ItemLimitMap ULuaMapHelper
+---@field CurItemLimitMap ULuaMapHelper
+---@field ItemAllWeight ULuaMapHelper
+---@field EscapeMonsterItemPowerMap ULuaMapHelper
+---@field ItemLimitCount int32

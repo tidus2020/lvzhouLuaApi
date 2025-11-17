@@ -1,0 +1,5 @@
+---@class ENavigationQueryResult
+---@field Invalid int32
+---@field Error int32
+---@field Fail int32
+---@field Success int32

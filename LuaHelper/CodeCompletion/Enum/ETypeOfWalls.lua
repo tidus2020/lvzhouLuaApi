@@ -1,0 +1,5 @@
+---@class ETypeOfWalls
+---@field Left int32
+---@field Right int32
+---@field Standard int32
+---@field Nothing int32

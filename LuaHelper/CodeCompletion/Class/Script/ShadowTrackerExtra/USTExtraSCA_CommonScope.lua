@@ -1,0 +1,25 @@
+---@class USTExtraSCA_CommonScope:USightActionLerpNode
+---@field SetAvatarVisibility_Override:fun(CharacterAvatar:UCharacterAvatarComponent,slotType:EAvatarSlotType,visible:bool,isForce:bool,MaskValue:uint8)
+---@field UpdateOpenDepthOfView:fun(InForce:bool)
+---@field HandleSightIDChange:fun()
+---@field HandleSightTypeChange:fun(TypeLast:ESightType,TypeNew:ESightType)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnHandFoldChange:fun(InResult:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field ScopeArmEnableCameraLag bool
+---@field ScopeArmEnableCameraRotationLag bool
+---@field IgnoreHandleInFold bool
+---@field SpectatingCloseSpringArmLag bool
+---@field IsSetSpectatingCloseSpringArmLag bool
+---@field ScopeTargetCameraMode EPlayerCameraMode
+---@field LerpScopeAngleTime float
+---@field LerpScopeAngleSpeed float
+---@field fSetScopeAnimToDestinAlpha float
+---@field HiddenCloseSightTypeList ULuaArrayHelper
+---@field AngleLerpCurve UCurveFloat
+---@field bIsFirstViewScope bool
+---@field fFirstViewScopeAnimAlpha float
+---@field fFirstViewScopeAnimLoopAlpha float
+---@field fScopeDepthOfViewScale float
+---@field fScopeDepthOfViewStartAlpha float
+---@field bIsOpenDepthOfView bool

@@ -1,0 +1,2 @@
+---@class UBackpackBaseItem:UObject
+---@field OwnerBackpackWeakPtr UBaseBackpackComponent

@@ -1,0 +1,3 @@
+---@class FTypePriorityLimitTypeActorUnion
+---@field ActorClassName FString
+---@field CounterActorList ULuaArrayHelper

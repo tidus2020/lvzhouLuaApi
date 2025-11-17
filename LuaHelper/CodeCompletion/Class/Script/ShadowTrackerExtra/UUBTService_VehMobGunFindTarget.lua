@@ -1,0 +1,2 @@
+---@class UUBTService_VehMobGunFindTarget:UBTService
+---@field OutTargetEnemyActor FBlackboardKeySelector

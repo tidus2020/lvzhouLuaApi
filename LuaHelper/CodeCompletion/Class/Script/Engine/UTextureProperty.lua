@@ -1,0 +1,2 @@
+---@class UTextureProperty:UObject
+---@field Propertys ULuaArrayHelper

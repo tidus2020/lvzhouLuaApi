@@ -1,0 +1,10 @@
+---@class USignalGunGameComponent:UTimerRegistComponent
+---@field bTestSkipFilter bool
+---@field StartDelayTime int32
+---@field SmokeTime int32
+---@field TipsTimes ULuaArrayHelper
+---@field SupplyBoxTime int32
+---@field SmokeContinueTime int32
+---@field PointsArray ULuaArrayHelper
+---@field DelayHideBoxUITimeSecond float
+---@field BoxIconID int32

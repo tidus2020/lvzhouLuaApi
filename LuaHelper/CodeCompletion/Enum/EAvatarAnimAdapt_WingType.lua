@@ -1,0 +1,6 @@
+---@class EAvatarAnimAdapt_WingType
+---@field None int32
+---@field Close_Idle int32
+---@field Close_Idle_Emote int32
+---@field Close_Idle_Lobby int32
+---@field Close_Idle_Emote_Lobby int32

@@ -1,0 +1,17 @@
+---@class ABattleRoyalTrainingGameMode:ABattleRoyaleGameModeTeam
+---@field DelayFinishGame:fun(DelayTime:float,InParam:FString)
+---@field GetActivityResultData:fun(ConcertActivityData:FConcertActivityData):FConcertActivityData
+---@field ExitRacingRange:fun(PlayerController:APlayerController)
+---@field EnterRacingRange:fun(PlayerController:APlayerController)
+---@field ExitDuelingArena:fun(DuelingArenaID:int32,PlayerKey:uint32)
+---@field JoinDuelingArena:fun(DuelingArenaID:int32,PlayerKey:uint32)
+---@field RemoveDuelingArena:fun(DuelingArenaID:int32)
+---@field CreateDuelingArena:fun(PlayerKeys:ULuaArrayHelper,DuelingArenaType:EDuelingArenaType,bIsAllowedDeath:bool):int32
+---@field PlayerToStartMap ULuaMapHelper
+---@field OnPlayerRealExitDelegate ULuaMulticastDelegateOnPlayerRealExitDelegate
+---@field OnPlayerLoseDelegate ULuaMulticastDelegateOnPlayerLoseDelegate
+---@field SpecialCollectItemList ULuaArrayHelper
+---@field NeedSetTrainingMode bool
+---@field bInfiniteBullets bool
+---@field DuelDamageTypeBlacklist ULuaArrayHelper
+---@field EditorCanDamage bool

@@ -1,0 +1,5 @@
+---@class UASyncLoadFileLoader:UObject
+---@field LoadFileAsync:fun(FilePath:FString)
+---@field ReadBufferData ULuaArrayHelper
+---@field CacheFilePath FString
+---@field ReadBufferString FString

@@ -1,0 +1,5 @@
+---@class FPESkillCounterConfig
+---@field GMPEventTypes ULuaArrayHelper
+---@field StepValue float
+---@field TargetValue float
+---@field bResetOnTrigger bool

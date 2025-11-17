@@ -1,0 +1,10 @@
+---@class FRichCurveKey
+---@field InterpMode ERichCurveInterpMode
+---@field TangentMode ERichCurveTangentMode
+---@field TangentWeightMode ERichCurveTangentWeightMode
+---@field Time float
+---@field Value float
+---@field ArriveTangent float
+---@field ArriveTangentWeight float
+---@field LeaveTangent float
+---@field LeaveTangentWeight float

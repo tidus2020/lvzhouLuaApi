@@ -1,0 +1,6 @@
+---@class EDropItemPositionType
+---@field DropItemPositionType_NineGrid int32
+---@field DropItemPositionType_RandomCircle int32
+---@field DropItemPositionType_FixedSetting int32
+---@field DropItemPositionType_CustomFunction int32
+---@field DropItemPositionType_None int32

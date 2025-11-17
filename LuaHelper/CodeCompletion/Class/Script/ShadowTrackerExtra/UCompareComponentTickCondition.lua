@@ -1,0 +1,3 @@
+---@class UCompareComponentTickCondition:UCompareBaseCondition
+---@field CheckActorList ULuaArrayHelper
+---@field ParamList ULuaArrayHelper

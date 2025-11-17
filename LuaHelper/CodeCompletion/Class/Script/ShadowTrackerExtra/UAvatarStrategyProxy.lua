@@ -1,0 +1,9 @@
+---@class UAvatarStrategyProxy:UObject
+---@field GetAvatarStrategy:fun(InStrategyType:EAvatarStrategyType):UAvatarStrategy
+---@field ReleaseStrategyProxy:fun()
+---@field InitStrategyProxy:fun()
+---@field bOverride_InitStrategyProxy bool
+---@field bOverride_ReleaseStrategyProxy bool
+---@field bOverride_GetAvatarStrategy bool
+---@field ConfigStrategyMap ULuaMapHelper
+---@field RuntimeStrategyMap ULuaMapHelper

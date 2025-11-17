@@ -1,0 +1,7 @@
+---@class UBTDecorator_DoesAttributeSatisfy:UBTDecorator
+---@field TestType EAIAttributeTestType
+---@field TestOperation EArithmeticKeyOperation
+---@field TickInterval float
+---@field TestValue int32
+---@field TestInfectTypeValue EInfectionPlayerInfectType
+---@field TestDurabilityPosition EAvatarDamagePosition

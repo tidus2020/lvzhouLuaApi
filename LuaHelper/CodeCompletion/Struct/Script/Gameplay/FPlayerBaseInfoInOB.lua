@@ -1,0 +1,19 @@
+---@class FPlayerBaseInfoInOB
+---@field PosX int32
+---@field PosY int32
+---@field PosZ int32
+---@field Health int32
+---@field HealthMax int32
+---@field LiveState int32
+---@field KillNum int32
+---@field Yaw int32
+---@field Pitch int32
+---@field SignalHP float
+---@field PlayerKey uint32
+---@field KillByCauserKey uint32
+---@field GruopID int32
+---@field bSnapsPos bool
+---@field CommonState uint32
+---@field BeRevivedNum int32
+---@field DamageAmount float
+---@field Assists int32

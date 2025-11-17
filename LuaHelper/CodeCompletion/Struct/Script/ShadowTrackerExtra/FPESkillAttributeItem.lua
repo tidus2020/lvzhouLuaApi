@@ -1,0 +1,10 @@
+---@class FPESkillAttributeItem
+---@field Method FPESkillAttributeModifyMethod @修改方式
+---@field GameAttribute FGameAttributeContainer @要修改的属性名
+---@field ModifierOp EAttrOperator @属性修改操作类型
+---@field ModifierOp_DoChange EAttrOperator_DoChange @属性修改操作类型
+---@field ModifierValueWrapper FGameMagnitudeWrapper @操作数值
+---@field ModifierValueAttrSource EPEMagnitudeWrapperAttrSourceType
+---@field bModifyForever bool @是否为永久修改（属性修改结束时不还原属性） deprecated from GC033 ！！！
+---@field DataVersion int32
+---@field bRepAttrModify bool

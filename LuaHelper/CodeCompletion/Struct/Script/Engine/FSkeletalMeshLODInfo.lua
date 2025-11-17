@@ -1,0 +1,16 @@
+---@class FSkeletalMeshLODInfo
+---@field ScreenSize float
+---@field LODHysteresis float
+---@field LODMaterialMap ULuaArrayHelper
+---@field UVOffsets ULuaArrayHelper
+---@field bEnableShadowCasting_DEPRECATED ULuaArrayHelper
+---@field TriangleSortSettings ULuaArrayHelper
+---@field bHasBeenSimplified uint8
+---@field ReductionSettings FSkeletalMeshOptimizationSettings
+---@field RemeshingSettings_DEPRECATED FSimplygonRemeshingSettings
+---@field OptimizationSettings FGroupedSkeletalOptimizationSettings
+---@field RemovedBones_DEPRECATED ULuaArrayHelper
+---@field BonesToRemove ULuaArrayHelper
+---@field BakePose UAnimSequence
+---@field SourceImportFilename FString
+---@field bHasPerLODVertexColors uint8

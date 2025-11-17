@@ -1,0 +1,7 @@
+---@class ULivePlayback:UCompletePlayback
+---@field OnFinishOptimizeGotoTime:fun()
+---@field PlayReplay:fun():bool
+---@field OnGameOver:fun(GameStatus:FName)
+---@field PlayDemoWithFilename:fun(DemoName:FString,Time:float):bool
+---@field SetSpectatorName:fun(SpectatorName:FString,bGm:bool,isChangeViewTarget:bool,isAutoSetName:bool)
+---@field GetInstance fun(WorldContextObj:UObject):ULivePlayback

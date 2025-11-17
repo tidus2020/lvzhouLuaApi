@@ -1,0 +1,2 @@
+---@class FIDIPMapValue
+---@field InfoList ULuaArrayHelper

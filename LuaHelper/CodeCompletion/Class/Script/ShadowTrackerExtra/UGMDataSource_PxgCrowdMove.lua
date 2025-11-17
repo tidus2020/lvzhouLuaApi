@@ -1,0 +1,2 @@
+---@class UGMDataSource_PxgCrowdMove:UGMDataSource
+---@field bCheckDistanceBeforeFindPath bool

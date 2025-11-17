@@ -1,0 +1,3 @@
+---@class FCommonEmoteRepData
+---@field EmoteID int32
+---@field StartTime float

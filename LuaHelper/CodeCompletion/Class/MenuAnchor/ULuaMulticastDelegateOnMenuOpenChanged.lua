@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMenuOpenChanged
+---@field Add:fun(Callback:fun(bIsOpen:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsOpen:bool),DelegateWrapper:UObject)

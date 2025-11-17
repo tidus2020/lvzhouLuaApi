@@ -1,0 +1,2 @@
+---@class AWinTeamStageDisplayAvatar:AActivityBaseActor
+---@field ServerDisplayAvatarByPC:fun(InPlayerController:APlayerController,CopySlots:ULuaArrayHelper,Gender:int32)

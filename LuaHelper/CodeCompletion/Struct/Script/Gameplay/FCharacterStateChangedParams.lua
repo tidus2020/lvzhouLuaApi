@@ -1,0 +1,3 @@
+---@class FCharacterStateChangedParams
+---@field PlayerID FPlayerID
+---@field CharacterState FName

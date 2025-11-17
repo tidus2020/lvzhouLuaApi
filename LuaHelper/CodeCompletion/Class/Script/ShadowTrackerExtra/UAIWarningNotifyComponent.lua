@@ -1,0 +1,3 @@
+---@class UAIWarningNotifyComponent:UAIAbilityComponent
+---@field ReceivedDamageWarningConfig ULuaArrayHelper
+---@field SenseEnemyWarningConfig ULuaArrayHelper

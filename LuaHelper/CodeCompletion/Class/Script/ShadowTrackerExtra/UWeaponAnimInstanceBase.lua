@@ -1,0 +1,43 @@
+---@class UWeaponAnimInstanceBase:UAnimInstance
+---@field UpdateAmmoDisplay:fun(DisplayType:EAmmoDisplayType)
+---@field SetNeedHideAllIfLack:fun(bHide:bool)
+---@field SetNeedResetClip:fun(bReset:bool)
+---@field HandleWeaponEndReload:fun()
+---@field HandleBulletNumChanged:fun()
+---@field PlayPostReloadWeaponAnimation:fun(RemainBulletNumToReload:int32)
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field C_OwnerWeapon ASTExtraShootWeapon
+---@field C_Charge bool
+---@field C_Tactical bool
+---@field bReloadType1 bool
+---@field C_WeaponState EFreshWeaponStateType
+---@field e_LastWeaponState EFreshWeaponStateType
+---@field C_ReloadAnimRate float
+---@field C_CustomScopping bool
+---@field C_WeaponState_Reload bool
+---@field C_State_Reload bool
+---@field C_State_Charge bool
+---@field C_AlphaForHolder float
+---@field TacticalReloadMontage UAnimMontage
+---@field ChargeReloadMontage UAnimMontage
+---@field ReloadType1Montage UAnimMontage
+---@field BoltMontage UAnimMontage
+---@field FireMontage UAnimMontage
+---@field WeaponDropMontage UAnimMontage
+---@field bEnableCalReloadRateWithWeaponAnim bool
+---@field IdleAnimSequence_Override UAnimSequenceBase
+---@field IdleMontage_Override UAnimMontage
+---@field bShouldPlayFireMontage bool
+---@field DisableBoneSolver bool
+---@field bIsClipEmpty bool
+---@field bEnableUpdateAmmos bool
+---@field AmmoPrefix FString
+---@field bEnableUpdateChain bool
+---@field BulletNumInBarrel int32
+---@field AmmoHideAllThreshold int32
+---@field bNeedResetClip bool
+---@field bNeedHideAllIfLack bool
+---@field TotalChainOffset float
+---@field NotifyCheckType EWeaponBaseNotifyCheckType
+---@field bNotifyCheckIsShootWeapon bool

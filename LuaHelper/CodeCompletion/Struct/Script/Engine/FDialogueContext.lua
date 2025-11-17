@@ -1,0 +1,3 @@
+---@class FDialogueContext
+---@field Speaker UDialogueVoice
+---@field Targets ULuaArrayHelper

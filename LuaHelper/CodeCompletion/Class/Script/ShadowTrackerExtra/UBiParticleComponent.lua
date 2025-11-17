@@ -1,0 +1,6 @@
+---@class UBiParticleComponent:UParticleSystemComponent
+---@field LowTemplate UParticleSystem
+---@field HighTemplate UParticleSystem
+---@field OnTemplateLoadedDelegate ULuaMulticastDelegateOnTemplateLoadedDelegate
+---@field ForceSyncLoad uint8
+---@field HighEffectGrade uint8

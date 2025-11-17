@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUserMsaaSettingChanged
+---@field Add:fun(Callback:fun(UserMsaaSetting:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UserMsaaSetting:bool),DelegateWrapper:UObject)

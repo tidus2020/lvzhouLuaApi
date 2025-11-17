@@ -1,0 +1,6 @@
+---@class EHLDecorationOperation
+---@field Invalid int32
+---@field Add int32
+---@field Recycle int32
+---@field Modify int32
+---@field Replace int32

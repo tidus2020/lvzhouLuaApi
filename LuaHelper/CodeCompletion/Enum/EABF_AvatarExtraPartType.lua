@@ -1,0 +1,4 @@
+---@class EABF_AvatarExtraPartType
+---@field Default int32
+---@field Cloth_Wing int32
+---@field Elf int32

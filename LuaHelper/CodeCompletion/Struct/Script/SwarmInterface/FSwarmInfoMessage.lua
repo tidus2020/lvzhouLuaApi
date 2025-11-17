@@ -1,0 +1,2 @@
+---@class FSwarmInfoMessage
+---@field TextMessage FString

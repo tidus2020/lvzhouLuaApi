@@ -1,0 +1,35 @@
+---@class UGunMasterComponent:UGameModeBaseComponent
+---@field ReportGunMasterFlow:fun(PlayerKey:uint32,EventID:EGunMasterEventID,Num:int32,AdditionalInfo:FString)
+---@field NotifyHelicopterEnter:fun()
+---@field TriggerPlayerPickUpItem:fun(InTargetController:ASTExtraPlayerController,InItemID:int32,ItemCount:int32)
+---@field GetPlayerEscapeType:fun(PlayerKey:uint32):int32
+---@field GetGunMaterialIDs:fun():ULuaArrayHelper
+---@field ChangeEscapeCircleImmediately:fun()
+---@field FinishEscapeCircle:fun()
+---@field StartEscapeCircle:fun()
+---@field HasPlayerEscaped:fun(PlayerKey:uint32):bool
+---@field HasTeamEscaped:fun(TeamId:int32):bool
+---@field NotifyClientsShowPlayerEscape:fun(EscapePlayerController:ASTExtraPlayerController)
+---@field HandlePlayerEscape:fun(PlayerKey:uint32,EscapeType:EEscapeType)
+---@field HandlePlayerEnterTaxi:fun(PlayerKey:uint32)
+---@field HandlePlayerEnterBunker:fun(PlayerKey:uint32)
+---@field HandlePlayerEnterHelicopter:fun(PlayerKey:uint32)
+---@field SetAnyoneEscapedSuccessfully:fun(InValue:bool)
+---@field GetAnyoneEscapedSuccessfully:fun():bool
+---@field IsInEscapeCircle:fun():bool
+---@field CallGunMasterHelicopters:fun(InEvacuationPointList:ULuaArrayHelper)
+---@field OnPlayerKilled:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field OnCircleStateChanged:fun(CircleIndex:int32,MaxCircleIndex:int32,CircleStatus:uint8)
+---@field EvacuateGunMasterHelicopters:fun()
+---@field BoardingGunMasterHelicopter:fun(InBoardingChar:ASTExtraBaseCharacter,InTargetHelicopter:AActor)
+---@field EscapeCircleIndex int32
+---@field EscapeRangeRadius float
+---@field MaxEscapePointNum int32
+---@field TestHelicopterBox FVector
+---@field GunMaterialIDs ULuaArrayHelper
+---@field FlyHeight float
+---@field HoverHeight float
+---@field ValidLocationActorTag FName
+---@field MaxTryNum int32
+---@field HelicopterEnterNotifyDelay float
+---@field HelicopterEnterNotifyDelayTimerHandle FTimerHandle

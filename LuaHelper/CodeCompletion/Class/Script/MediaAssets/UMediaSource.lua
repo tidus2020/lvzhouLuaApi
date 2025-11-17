@@ -1,0 +1,3 @@
+---@class UMediaSource:UObject
+---@field Validate:fun():bool
+---@field GetUrl:fun():FString

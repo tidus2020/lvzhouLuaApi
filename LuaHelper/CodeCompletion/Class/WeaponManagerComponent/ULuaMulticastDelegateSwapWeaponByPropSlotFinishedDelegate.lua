@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSwapWeaponByPropSlotFinishedDelegate
+---@field Add:fun(Callback:fun(Slot1:ESurviveWeaponPropSlot,Slot2:ESurviveWeaponPropSlot),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Slot1:ESurviveWeaponPropSlot,Slot2:ESurviveWeaponPropSlot),DelegateWrapper:UObject)

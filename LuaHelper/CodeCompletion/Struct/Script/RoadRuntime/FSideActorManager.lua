@@ -1,0 +1,4 @@
+---@class FSideActorManager
+---@field Prototype UClass
+---@field SideActors ULuaArrayHelper
+---@field SocketIndex int32

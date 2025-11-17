@@ -1,0 +1,2 @@
+---@class FGISComponentConfigGroupArratWrapper
+---@field Array ULuaArrayHelper

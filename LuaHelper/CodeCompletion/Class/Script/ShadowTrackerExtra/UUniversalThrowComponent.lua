@@ -1,0 +1,13 @@
+---@class UUniversalThrowComponent:UCharacterThrowComponent
+---@field Multicast_EnableDrawTrajectory:fun(bEnable:bool)
+---@field Multicast_SetEnableExplosionDelayOverride:fun(bEnable:bool)
+---@field Multicast_ModifyExplosionDelayOverride:fun(InExplosionDelayOverride:float)
+---@field Muticast_ModifyProjectilePrepareSound:fun(InProjectilePrepareSound:UAkAudioEvent)
+---@field GetActiveUniversalProjectile:fun():AUniversalProjectileBase
+---@field OnRep_ThrowObjectData:fun(PrevData:FThrowObjectData)
+---@field OnProjectileDestroyed:fun(DestroyedActor:AActor)
+---@field OnRep_SpawnedProjectile:fun()
+---@field UniversalProjectileClass UClass
+---@field LaunchParams FProjectileParams
+---@field bEnableExplosionDelayTime bool
+---@field bDrawTrajectory bool

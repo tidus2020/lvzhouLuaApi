@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeathBoxSpawned
+---@field Add:fun(Callback:fun(SpawnTransform:FTransform),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnTransform:FTransform),DelegateWrapper:UObject)

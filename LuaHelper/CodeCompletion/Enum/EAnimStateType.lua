@@ -1,0 +1,3 @@
+---@class EAnimStateType
+---@field AST_SingleAnimation int32
+---@field AST_BlendGraph int32

@@ -1,0 +1,2 @@
+---@class FSuperPeopleCareerModule
+---@field CareerEquipment ULuaArrayHelper

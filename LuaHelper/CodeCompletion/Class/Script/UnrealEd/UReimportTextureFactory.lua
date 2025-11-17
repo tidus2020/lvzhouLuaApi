@@ -1,0 +1,2 @@
+---@class UReimportTextureFactory:UTextureFactory
+---@field pOriginalTex UTexture

@@ -1,0 +1,2 @@
+---@class FEditorPropertyPath
+---@field Segments ULuaArrayHelper

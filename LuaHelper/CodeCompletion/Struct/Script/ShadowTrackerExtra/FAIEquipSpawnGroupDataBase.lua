@@ -1,0 +1,3 @@
+---@class FAIEquipSpawnGroupDataBase
+---@field RightTime float
+---@field AIEquipSpawnGroupList ULuaArrayHelper

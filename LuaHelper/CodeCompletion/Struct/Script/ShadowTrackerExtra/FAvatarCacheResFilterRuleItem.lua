@@ -1,0 +1,3 @@
+---@class FAvatarCacheResFilterRuleItem
+---@field bFilterRuleOnlyValidOnSimulated bool
+---@field IgnoreSlotIdList ULuaArrayHelper

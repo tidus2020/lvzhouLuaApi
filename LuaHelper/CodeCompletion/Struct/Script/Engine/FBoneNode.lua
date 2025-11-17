@@ -1,0 +1,5 @@
+---@class FBoneNode
+---@field Name_DEPRECATED FName
+---@field ParentIndex_DEPRECATED int32
+---@field TranslationRetargetingMode EBoneTranslationRetargetingMode
+---@field PerBoneOverrideRetargetingModeConfig ULuaMapHelper

@@ -1,0 +1,9 @@
+---@class EVehicleMoveCompType
+---@field EVM_None int32
+---@field EVM_4W int32
+---@field EVM_Tank int32
+---@field EVM_TankFloat int32
+---@field EVM_Float int32
+---@field EVM_Air int32
+---@field EVM_MoonCakeAir int32
+---@field EVM_MoonCakeFloat int32

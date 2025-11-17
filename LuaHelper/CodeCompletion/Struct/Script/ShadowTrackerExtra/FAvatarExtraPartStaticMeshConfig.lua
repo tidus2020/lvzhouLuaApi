@@ -1,0 +1,10 @@
+---@class FAvatarExtraPartStaticMeshConfig
+---@field StaticMeshRef UStaticMesh
+---@field bUseCustomAttachParams bool
+---@field CustomAttachSocket FName
+---@field CustomRelativeTransform FTransform
+---@field PlayerStateMatSelector FMatSelector_PlayerStateMatch
+---@field bHideParticleInTranslucentArea bool
+---@field ParticleUnitList ULuaArrayHelper
+---@field ParticleUnitList_Lobby ULuaArrayHelper
+---@field bSelected bool

@@ -1,0 +1,10 @@
+---@class FModifyMaterialParam
+---@field bIsValid bool
+---@field MaterialInstanceDynamic UMaterialInstanceDynamic
+---@field MatParamName FName
+---@field ValueFloatCurve UCurveFloat
+---@field MaxTime float
+---@field CurTime float
+---@field Direction int32
+---@field bEnableLooping bool
+---@field bEnablePingPong bool

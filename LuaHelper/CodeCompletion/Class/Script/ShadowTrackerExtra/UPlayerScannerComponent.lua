@@ -1,0 +1,22 @@
+---@class UPlayerScannerComponent:USceneComponent
+---@field TlogStatistics:fun(PlayerPawn:ASTExtraPlayerCharacter)
+---@field StopScan:fun()
+---@field DoScan:fun()
+---@field StartScan:fun()
+---@field OnPlayerScanned:fun(PlayerPawns:ULuaArrayHelper)
+---@field OnStartScan:fun(CenterLocation:FVector,Rad:float)
+---@field OnDebugDataEvent:fun(Data:FPSCDebugEvent)
+---@field GetPlayerState:fun():ASTExtraPlayerState
+---@field TotalLifeTime float
+---@field PerScanCDTime float
+---@field ScanAtStart bool
+---@field bAutoStart bool
+---@field InitialScanRad float
+---@field ScanRad float
+---@field MapTypeID int32
+---@field MapTypeIDDuration float
+---@field PlayerTypeID int32
+---@field PlayerTypeIDDuration float
+---@field PlayerState ASTExtraPlayerState
+---@field OnDebugEvent ULuaMulticastDelegateOnDebugEvent
+---@field TlogStatisticsID int32

@@ -1,0 +1,30 @@
+---@class UPlayerRevivalComponent:UActorComponent
+---@field FindNearestPointPos:fun(InPos:FVector,OutPos:FVector):bool,FVector
+---@field OnPlayerEscapeWhenGameEnd:fun(bIsPlayerAlive:bool)
+---@field IsInWaittingRevivalState:fun():bool
+---@field OnPlayerQuitSpectating:fun(PlayerKey:uint32)
+---@field OnPlayerGotoSpectating:fun(PlayerKey:uint32)
+---@field OnPlayerExitGame:fun()
+---@field GetRevivalCountDownTime:fun():int32
+---@field FindPlayerUIDFromKey:fun(PlayerKey:uint32):int64
+---@field BePickupRevivalCard:fun(InPickupData:FRevivalCardItemPickData)
+---@field CaptureIDCard:fun(InPickupData:FRevivalCardItemPickData)
+---@field OnPlayerRevived:fun(SaviorPC:ASTExtraPlayerController)
+---@field GetRemainingRevivalTime:fun():int32
+---@field SetRemainingRevivalTime:fun(InValue:int32)
+---@field GetCaptureIDCardStatus:fun():bool
+---@field SetCaptureIDCardStatus:fun(InValue:bool)
+---@field TickRevival:fun(DeltaSeconds:float)
+---@field AILeaveRevivalState:fun(SaviorKey:uint32)
+---@field LeaveRevivalState:fun(SaviorKey:uint32)
+---@field AIEnterRevivalState:fun()
+---@field EnterRevivalState:fun()
+---@field RevivalCountDownTime int32
+---@field GotoSpectatingTime int32
+---@field RevivalGotoSpectatingTips FString
+---@field StartObserverTime int64
+---@field FinishRevivalTime int64
+---@field OwningPC ASTExtraPlayerController
+---@field OwningAIC AFakePlayerAIController
+---@field CurServerRevivalPoint ARevivalPointActor
+---@field BePickupTime FDateTime

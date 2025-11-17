@@ -1,0 +1,8 @@
+---@class FWeatherParameterCurves_CloudPBRParameters
+---@field CloudCover UCurveFloat
+---@field Brightness UCurveFloat
+---@field Cloud_DarkColor UCurveLinearColor
+---@field CloudContrast UCurveFloat
+---@field CloudIntensityNightBasic UCurveFloat
+---@field CloudSmoothStepMax UCurveFloat
+---@field NightSkyColorBlend UCurveFloat

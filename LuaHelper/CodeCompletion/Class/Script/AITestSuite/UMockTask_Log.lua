@@ -1,0 +1,1 @@
+---@class UMockTask_Log:UGameplayTask

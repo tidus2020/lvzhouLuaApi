@@ -1,0 +1,4 @@
+---@class FCommTypeItemInfo
+---@field MapCenterToTarget FVector
+---@field TargetRadius float
+---@field TargetTranslation FVector2D

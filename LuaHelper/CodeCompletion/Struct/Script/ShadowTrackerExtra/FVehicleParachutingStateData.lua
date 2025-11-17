@@ -1,0 +1,6 @@
+---@class FVehicleParachutingStateData
+---@field StateDuration float
+---@field bUseSpeedCurve bool
+---@field SpeedCurve UCurveFloat
+---@field ConstantSpeed float
+---@field ToNextStateHeight float

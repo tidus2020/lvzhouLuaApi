@@ -1,0 +1,7 @@
+---@class UBackpackCharacterAvatarCustomSkyAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field BP_ServerRestoreFocusTarget:fun()
+---@field BP_ServerModifyFocusTarget:fun()
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()

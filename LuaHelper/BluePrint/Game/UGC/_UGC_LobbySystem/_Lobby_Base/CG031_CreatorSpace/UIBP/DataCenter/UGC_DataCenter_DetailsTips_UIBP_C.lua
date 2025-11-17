@@ -1,0 +1,6 @@
+---@class UGC_DataCenter_DetailsTips_UIBP_C:UUAEUserWidget
+---@field NewButton_Close UNewButton
+---@field Text_GameTitle UTextBlock
+---@field TextBlock_Details UTextBlock
+---@field TextBlock_GameNum UTextBlock
+---@field TextBlock_Time UTextBlock

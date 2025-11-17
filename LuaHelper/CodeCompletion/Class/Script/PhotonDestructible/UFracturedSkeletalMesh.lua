@@ -1,0 +1,4 @@
+---@class UFracturedSkeletalMesh:USkeletalMesh
+---@field FracturedMesh UFracturedMesh
+---@field GenerateNormalSimplifiedLOD uint8
+---@field NormalConvexElemForCollision ULuaArrayHelper

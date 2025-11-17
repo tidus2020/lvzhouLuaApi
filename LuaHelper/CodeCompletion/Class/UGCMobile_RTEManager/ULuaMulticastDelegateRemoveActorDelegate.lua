@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateRemoveActorDelegate
+---@field Add:fun(Callback:fun(InActor:AActor,InstanceID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,InstanceID:int32),DelegateWrapper:UObject)

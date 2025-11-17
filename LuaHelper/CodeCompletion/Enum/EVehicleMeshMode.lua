@@ -1,0 +1,4 @@
+---@class EVehicleMeshMode
+---@field TPP int32
+---@field FPP int32
+---@field Scope int32

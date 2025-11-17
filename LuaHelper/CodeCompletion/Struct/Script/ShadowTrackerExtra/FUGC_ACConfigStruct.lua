@@ -1,0 +1,5 @@
+---@class FUGC_ACConfigStruct
+---@field ACCharacterType FUGC_ACCharacterEnum
+---@field AnimInstance UClass
+---@field CharacterAnimTypes ULuaArrayHelper
+---@field MonsterAnimTypes ULuaArrayHelper

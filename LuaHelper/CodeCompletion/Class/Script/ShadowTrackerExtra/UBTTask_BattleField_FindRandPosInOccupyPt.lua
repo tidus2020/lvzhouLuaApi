@@ -1,0 +1,7 @@
+---@class UBTTask_BattleField_FindRandPosInOccupyPt:UBTTaskNode
+---@field OutOccupyPointActor FBlackboardKeySelector
+---@field OutOccupyPos FBlackboardKeySelector
+---@field MaxTryFindTime int32
+---@field IngorePhysicVolumeBoxZ bool
+---@field FindFloorUpOffset float
+---@field FindFloorDownOffset float

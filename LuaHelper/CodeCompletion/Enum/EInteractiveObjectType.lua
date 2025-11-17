@@ -1,0 +1,4 @@
+---@class EInteractiveObjectType
+---@field Normal int32
+---@field BrainMachine int32
+---@field __MAX int32

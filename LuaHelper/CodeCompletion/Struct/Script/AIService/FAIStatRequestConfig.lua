@@ -1,0 +1,4 @@
+---@class FAIStatRequestConfig
+---@field MLAIModeId int32
+---@field AILevel int32
+---@field AIStyle int32

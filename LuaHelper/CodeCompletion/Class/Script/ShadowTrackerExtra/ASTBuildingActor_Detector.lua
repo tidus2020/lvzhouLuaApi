@@ -1,0 +1,17 @@
+---@class ASTBuildingActor_Detector:ASTBuildingActorBase
+---@field UpdateNearbyPlayerState:fun(rad:float)
+---@field SetDebugRun:fun(bDebug:bool)
+---@field EventDetectedActor:fun(Other:AActor)
+---@field OnActorOverlapBegin:fun(OverlappedActor:AActor,Other:AActor)
+---@field SphereCollision UCustomSphereCollisionComponent
+---@field WhiteList ULuaArrayHelper
+---@field iconID int32
+---@field detectRad float
+---@field AlertCDTime float
+---@field AlertDuration float
+---@field OnDetectedActor ULuaMulticastDelegateOnDetectedActor
+---@field PlayerStateWeakArray ULuaArrayHelper
+---@field AlertID int32
+---@field AlertDelayHandle FTimerHandle
+---@field OwnerPlayerState ASTExtraPlayerState
+---@field AlertManager UMarkDispatchManager

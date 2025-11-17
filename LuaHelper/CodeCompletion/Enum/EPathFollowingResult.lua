@@ -1,0 +1,7 @@
+---@class EPathFollowingResult
+---@field Success int32
+---@field Blocked int32
+---@field OffPath int32
+---@field Aborted int32
+---@field Skipped_DEPRECATED int32
+---@field Invalid int32

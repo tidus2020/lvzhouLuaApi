@@ -1,0 +1,7 @@
+---@class ATriggerItem_Task:ATriggerSphere
+---@field OnTriggerExit:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field OwningTeamID int32
+---@field TriggerItemType ETaskTriggerItemType
+---@field TriggerVisualEffect UParticleSystem
+---@field LifeSpan int32

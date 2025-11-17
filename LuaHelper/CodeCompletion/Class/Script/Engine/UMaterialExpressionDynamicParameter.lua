@@ -1,0 +1,3 @@
+---@class UMaterialExpressionDynamicParameter:UMaterialExpression
+---@field ParamNames ULuaArrayHelper
+---@field DefaultValue FLinearColor

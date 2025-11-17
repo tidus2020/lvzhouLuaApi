@@ -1,0 +1,4 @@
+---@class EMobaSpecificActorType
+---@field MobaSpecificActorType_AccelerationPad int32
+---@field MobaSpecificActorType_ShieldingWall int32
+---@field MobaSpecificActorType_Tower int32

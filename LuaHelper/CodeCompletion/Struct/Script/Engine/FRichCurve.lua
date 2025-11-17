@@ -1,0 +1,5 @@
+---@class FRichCurve
+---@field PreInfinityExtrap ERichCurveExtrapolation
+---@field PostInfinityExtrap ERichCurveExtrapolation
+---@field DefaultValue float
+---@field Keys ULuaArrayHelper

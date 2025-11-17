@@ -1,0 +1,4 @@
+---@class UReplicationControlComponent:UActorComponent
+---@field SetTargetEnemy:fun(NewTarget:AActor)
+---@field OnRep_TargetEnemy:fun(OldTarget:AActor)
+---@field TargetEnemy AActor

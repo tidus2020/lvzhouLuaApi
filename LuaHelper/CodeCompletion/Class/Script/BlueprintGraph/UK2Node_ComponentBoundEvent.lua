@@ -1,0 +1,5 @@
+---@class UK2Node_ComponentBoundEvent:UK2Node_Event
+---@field DelegatePropertyName FName
+---@field DelegateOwnerClass UClass
+---@field ComponentPropertyName FName
+---@field DelegatePropertyDisplayName FText

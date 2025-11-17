@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpeedReachJumpDelegate
+---@field Add:fun(Callback:fun(bSpeedReachJump:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSpeedReachJump:bool),DelegateWrapper:UObject)

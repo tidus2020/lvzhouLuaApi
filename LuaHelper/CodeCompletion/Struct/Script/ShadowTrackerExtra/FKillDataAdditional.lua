@@ -1,0 +1,8 @@
+---@class FKillDataAdditional
+---@field DamageType int32
+---@field AdditionalParam int32
+---@field IsHeadShot bool
+---@field ResultHealthStatus int32
+---@field KillerKillCount int32
+---@field finalDamage float
+---@field IsKillEnemy bool

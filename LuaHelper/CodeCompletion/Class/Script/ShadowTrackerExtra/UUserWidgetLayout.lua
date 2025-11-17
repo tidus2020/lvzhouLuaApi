@@ -1,0 +1,5 @@
+---@class UUserWidgetLayout:UUserWidgetUI
+---@field GetCustomUserWidgetByName:fun(Name:FName):UUserWidget
+---@field CustomUserWidgetLayoutList ULuaArrayHelper
+---@field CustomUserWidgetLayout ULuaMapHelper
+---@field CustomUserWidgetList ULuaMapHelper

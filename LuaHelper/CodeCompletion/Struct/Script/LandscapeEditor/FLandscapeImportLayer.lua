@@ -1,0 +1,4 @@
+---@class FLandscapeImportLayer
+---@field ThumbnailMIC ULandscapeMaterialInstanceConstant
+---@field ImportResult ELandscapeImportResult
+---@field ErrorMessage FText

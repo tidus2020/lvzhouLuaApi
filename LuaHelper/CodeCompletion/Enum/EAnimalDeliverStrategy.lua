@@ -1,0 +1,3 @@
+---@class EAnimalDeliverStrategy
+---@field EAnimalDeliverStrategy_Team int32
+---@field EAnimalDeliverStrategy_Individual int32

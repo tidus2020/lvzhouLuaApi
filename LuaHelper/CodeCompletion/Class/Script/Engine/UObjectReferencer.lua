@@ -1,0 +1,2 @@
+---@class UObjectReferencer:UObject
+---@field ReferencedObjects ULuaArrayHelper

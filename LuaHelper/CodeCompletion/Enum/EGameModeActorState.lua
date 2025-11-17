@@ -1,0 +1,6 @@
+---@class EGameModeActorState
+---@field Invalid int32
+---@field Active int32
+---@field Ready int32
+---@field Fighting int32
+---@field Finished int32

@@ -1,0 +1,5 @@
+---@class BP_WFM_ReplacePCWeaponParamByTable_C:UWeaponFunctionModuleBase
+---@field HandleLoadDataTableFinished:fun(LoadObject:UObject)
+---@field Init:fun(InOwnerWeapon:ASTExtraWeapon)
+---@field ReplaceSoundSoftDataTable UObject
+---@field PropToCompNameMap ULuaMapHelper

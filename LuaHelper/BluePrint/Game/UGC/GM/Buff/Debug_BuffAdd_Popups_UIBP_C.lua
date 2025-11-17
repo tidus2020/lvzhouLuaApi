@@ -1,0 +1,22 @@
+---@class Debug_BuffAdd_Popups_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field Button_Class UButton
+---@field Button_Source UButton
+---@field DynaCanvasPanel_Buff UDynaCanvasPanel
+---@field EditableTextBox_layer UEditableTextBox
+---@field EditableTextBox_Time UEditableTextBox
+---@field Image_10 UImage
+---@field Image_14 UImage
+---@field NewButton_Cancel UButton
+---@field NewButton_Close UButton
+---@field NewButton_Sure UButton
+---@field NewCheckBox_Forcibly UNewCheckBox
+---@field Text_BuffTitle UTextBlock
+---@field TextBlock_ClassTitle UTextBlock
+---@field TextBlock_SourceTitle UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UGCM_Message_PopupsBG1_UIBP UGCM_Message_PopupsBG1_UIBP_C
+---@field WidgetSwitcher_Class UWidgetSwitcher
+---@field WidgetSwitcher_Source UWidgetSwitcher

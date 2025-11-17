@@ -1,0 +1,1 @@
+---@class ABP_AccelerateFall_C:USubExtraAnimInstanceBase

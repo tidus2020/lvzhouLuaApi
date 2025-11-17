@@ -1,0 +1,5 @@
+---@class FLandscapePatternBrushWorldSpaceSettings
+---@field Origin FVector2D
+---@field Rotation float
+---@field bCenterTextureOnOrigin bool
+---@field RepeatSize float

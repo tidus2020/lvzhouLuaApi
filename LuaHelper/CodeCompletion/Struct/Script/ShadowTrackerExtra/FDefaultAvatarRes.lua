@@ -1,0 +1,5 @@
+---@class FDefaultAvatarRes
+---@field FPPMesh USkeletalMesh
+---@field TPPMesh USkeletalMesh
+---@field FPPMat UMaterialInstance
+---@field TPPMat UMaterialInstance

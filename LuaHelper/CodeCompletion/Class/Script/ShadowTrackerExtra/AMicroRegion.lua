@@ -1,0 +1,3 @@
+---@class AMicroRegion:AActor
+---@field ScreenAppearanceCfg FScreenAppearanceCfg
+---@field radius float

@@ -1,0 +1,4 @@
+---@class MobileEditor_Return_EventManage_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field NewButton_Return_EventManage UNewButton
+---@field TextBlock_TitleEvent UTextBlock

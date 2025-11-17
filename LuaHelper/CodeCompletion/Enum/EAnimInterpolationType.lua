@@ -1,0 +1,3 @@
+---@class EAnimInterpolationType
+---@field Linear int32
+---@field Step int32

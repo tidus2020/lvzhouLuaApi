@@ -1,0 +1,5 @@
+---@class UActorCountWatcherComponent:UActorComponent
+---@field GetActorClassNum:fun(Class:UClass):int32
+---@field GetFirstActorSpawned:fun(Class:UClass):AActor
+---@field RemoveActor:fun(NewActor:AActor)
+---@field AddNewActor:fun(NewActor:AActor)

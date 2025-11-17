@@ -1,0 +1,11 @@
+---@class UWeaponLaserEntity:UWeaponAvatarEntity
+---@field OnOwnerWeaponPostInit:fun()
+---@field UpdateParticlesNew:fun(DeltaSeconds:float)
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field UpdateParticleAttribute:fun(LineComp:UParticleSystemComponent,EndComp:UParticleSystemComponent)
+---@field TickEntity:fun(DeltaTime:float)
+---@field RemoveParticleEffect:fun()
+---@field ApplyParticleEffect:fun()
+---@field ClearEntity:fun(ForceClear:bool)
+---@field RenderEntity:fun(AssetRef:FSoftObjectPath):FSoftObjectPath
+---@field CacheIgnoreActorList ULuaArrayHelper

@@ -1,0 +1,1 @@
+---@class UUAEDataModel_PlayerState:UUAEDataModel_BindObject

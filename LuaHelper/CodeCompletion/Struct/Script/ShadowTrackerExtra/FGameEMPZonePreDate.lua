@@ -1,0 +1,3 @@
+---@class FGameEMPZonePreDate
+---@field PreLocation FVector
+---@field Index int32

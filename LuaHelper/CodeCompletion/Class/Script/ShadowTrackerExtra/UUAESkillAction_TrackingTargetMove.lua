@@ -1,0 +1,10 @@
+---@class UUAESkillAction_TrackingTargetMove:UUAESkillAction
+---@field MoveSpeed float
+---@field TargetPicker UUAESkillPicker
+---@field RotationRate float
+---@field bCheckPawnCollision bool
+---@field AcceptanceRadius float
+---@field MaxDuration float
+---@field EventNameOnMoveStop FString
+---@field KeepLookAtTarget bool
+---@field bMaintainHorizontalGroundVelocity bool

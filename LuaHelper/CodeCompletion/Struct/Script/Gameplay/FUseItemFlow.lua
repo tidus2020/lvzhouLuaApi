@@ -1,0 +1,3 @@
+---@class FUseItemFlow
+---@field ItemSpesificID int32
+---@field UseCount int32

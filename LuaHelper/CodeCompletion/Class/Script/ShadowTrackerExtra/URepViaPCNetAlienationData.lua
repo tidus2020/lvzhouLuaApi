@@ -1,0 +1,9 @@
+---@class URepViaPCNetAlienationData:UNetAlienationData
+---@field GetCacheConnections:fun():ULuaArrayHelper
+---@field OnRep_Owner:fun()
+---@field ClearRelevantFor:fun()
+---@field RemoveRelevantFor:fun(InPC:ASTExtraPlayerController)
+---@field AddRelevantFor:fun(InPC:ASTExtraPlayerController)
+---@field RelevantPCs ULuaSetHelper
+---@field ReplicatedOwner UNetAlienationDataComponent
+---@field CacheConnections ULuaArrayHelper

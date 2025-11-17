@@ -1,0 +1,3 @@
+---@class FSGLuaUnitTestFuncReturns
+---@field Ret FSGLuaUnitTestFuncParamValues
+---@field Out FSGLuaUnitTestFuncParamValues

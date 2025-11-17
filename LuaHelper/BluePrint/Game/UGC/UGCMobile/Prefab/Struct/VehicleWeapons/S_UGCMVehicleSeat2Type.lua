@@ -1,0 +1,6 @@
+---@class S_UGCMVehicleSeat2Type
+---@field MainSeat0 int32
+---@field MainSeat1 int32
+---@field Seat2 int32
+---@field Seat3 int32
+---@field Seat4 int32

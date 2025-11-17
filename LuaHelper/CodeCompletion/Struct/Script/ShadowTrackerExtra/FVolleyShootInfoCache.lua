@@ -1,0 +1,3 @@
+---@class FVolleyShootInfoCache
+---@field StartLoc FVector
+---@field ShootDir FVector

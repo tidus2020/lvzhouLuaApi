@@ -1,0 +1,3 @@
+---@class FDoorNetInfo
+---@field DoorStateValue uint8
+---@field DoorNetGUID uint32

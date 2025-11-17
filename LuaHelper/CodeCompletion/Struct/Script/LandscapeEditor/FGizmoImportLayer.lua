@@ -1,0 +1,4 @@
+---@class FGizmoImportLayer
+---@field LayerFilename FString
+---@field LayerName FString
+---@field bNoImport bool

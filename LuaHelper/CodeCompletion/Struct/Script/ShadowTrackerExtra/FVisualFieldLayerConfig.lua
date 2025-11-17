@@ -1,0 +1,2 @@
+---@class FVisualFieldLayerConfig
+---@field VisualLayerList ULuaArrayHelper

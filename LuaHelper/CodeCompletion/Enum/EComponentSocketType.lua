@@ -1,0 +1,4 @@
+---@class EComponentSocketType
+---@field Invalid int32
+---@field Bone int32
+---@field Socket int32

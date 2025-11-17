@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostCircleInfoChanged
+---@field Add:fun(Callback:fun(IntParam:int32,floatParam:float,status:ECircleStatus),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IntParam:int32,floatParam:float,status:ECircleStatus),DelegateWrapper:UObject)

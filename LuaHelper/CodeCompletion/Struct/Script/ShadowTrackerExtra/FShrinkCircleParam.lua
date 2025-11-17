@@ -1,0 +1,6 @@
+---@class FShrinkCircleParam
+---@field StartDelay float
+---@field ShrinkTime float
+---@field ShrinkFromRadius float
+---@field ShrinkToRadius float
+---@field PoisonDamage float

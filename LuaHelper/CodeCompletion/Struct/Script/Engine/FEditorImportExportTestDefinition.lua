@@ -1,0 +1,5 @@
+---@class FEditorImportExportTestDefinition
+---@field ImportFilePath FFilePath
+---@field ExportFileExtension FString
+---@field bSkipExport bool
+---@field FactorySettings ULuaArrayHelper

@@ -1,0 +1,1 @@
+---@class UWST_Array:UWigetSkinType

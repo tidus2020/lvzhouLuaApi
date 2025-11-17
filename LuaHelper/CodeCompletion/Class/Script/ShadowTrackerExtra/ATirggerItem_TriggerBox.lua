@@ -1,0 +1,4 @@
+---@class ATirggerItem_TriggerBox:ATriggerBox
+---@field OnTriggerExit:fun(OverlappedActor:AActor,other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field ExtraMsgInfo FString

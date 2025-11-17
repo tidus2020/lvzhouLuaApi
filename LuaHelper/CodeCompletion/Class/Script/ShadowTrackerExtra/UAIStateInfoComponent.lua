@@ -1,0 +1,86 @@
+---@class UAIStateInfoComponent:UActorComponent
+---@field RegisterPlayerInfoDelegates:fun(bRegister:bool)
+---@field OnPlayerGotoDie:fun(PlayerCharacter:ASTExtraBaseCharacter)
+---@field OnAIReceiveVoiceMsg:fun(msgItem:FInGameChatMsg,PlayerKey:FString)
+---@field EndFreeCamera:fun()
+---@field BeginFreeCamera:fun(InRotation:FRotator)
+---@field GetPartnerAIStateRequestPacked:fun():ULuaArrayHelper
+---@field GetCurStateSerialNoPartner:fun():uint32
+---@field GetCurStateSerialNo:fun():uint32
+---@field GetParametrixRealPlayerStateRequestPacked:fun():ULuaArrayHelper
+---@field GetInnerStatePBData:fun():ULuaArrayHelper
+---@field GetParametrixAIStateRequestPacked:fun(bNeedFullState:bool):ULuaArrayHelper
+---@field OnAirAttackNotify:fun(InType:EAirAttackInfo,Waveindex:int32,AirAttackMode:EAirAttackMode)
+---@field HasValidPartnerStateInfo:fun():bool
+---@field HasValidStateInfo:fun():bool
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field CanCollectEscapeModeState:fun():bool
+---@field CanCollectBlastingModeState:fun():bool
+---@field GetBlastingModeBombProgressBarState:fun():FBlastingModeAIStatProgressBarState
+---@field GetPlayerCampID:fun():int32
+---@field GetBlastingModeGameState:fun():FBlastingModeAIStatGameState
+---@field GetNearestElevator:fun():AActivityBaseActor
+---@field GetElevatorState:fun(Elevator:AActivityBaseActor):FElevatorState
+---@field IsMinerCanUse:fun(Miner:AActivityBaseActor,AIC:AFakePlayerAIController):bool
+---@field IsEscapeKeyDoorOpen:fun(Box:AActivityBaseActor):bool
+---@field GetEscapeModeSupplyBoxType:fun(Box:AActivityBaseActor):uint8
+---@field IsEscapeModeSupplyBoxCanOpen:fun(Box:AActivityBaseActor,AIC:AFakePlayerAIController):bool
+---@field IsOpeningEscapeBox:fun(AIC:AFakePlayerAIController):bool
+---@field GetEscapeModePlayerSettlePoints:fun(MyChar:ASTExtraBaseCharacter):ULuaArrayHelper
+---@field VisibilityTraceChannel ECollisionChannel
+---@field VisibilityTraceStartOffset ULuaMapHelper
+---@field VisibilityTraceEndOffset ULuaMapHelper
+---@field bVisibilityTraceComplex bool
+---@field ProjFragTag FName
+---@field ProjStunTag FName
+---@field ProjBurnTag FName
+---@field ProjSmokeTag FName
+---@field ProjFragExplodeRadius float
+---@field ProjStunExplodeRadius float
+---@field ProjBurnExplodeRadius float
+---@field ProjSmokeExplodeRadius float
+---@field MetDoorTag FName
+---@field SmokeTraceChannel ECollisionChannel
+---@field SenseEnemyRadius float
+---@field SenseEnemyRadiusWeatherFactors ULuaMapHelper
+---@field SenseEnemyAngle float
+---@field SenseMaxEnemy int32
+---@field bSenseTeammate bool
+---@field SenseEnemyNoVisibileTestHP float
+---@field SenseAirDropRadius float
+---@field SenseAirDropItemRadius float
+---@field SenseBoxRadius float
+---@field SenseItemRadius float
+---@field SenseMaxBox int32
+---@field SenseMaxItem int32
+---@field SenseObstacleRadius float
+---@field SenseAmmoDepotRadius float
+---@field SenseElevatorDist float
+---@field AmmoDepotTag FName
+---@field SupplyBoxTag FName
+---@field EscapeKeyDoorTag FName
+---@field EscapeBigDrillingRigTag FName
+---@field EscapeKarakinMinerTag FName
+---@field AmmoDepotHPName FName
+---@field AmmoDepotMaxHPName FName
+---@field SenseMaxObstacle int32
+---@field SenseThrownRadius float
+---@field SenseSmokeThrownRadius float
+---@field SenseStunBuffName FName
+---@field SenseMaxThrown int32
+---@field SenseDoorRadius float
+---@field SenseMaxDoor int32
+---@field SenseVehicleRadius float
+---@field SenseMaxVehicle int32
+---@field MarkMap ULuaMapHelper
+---@field TTKCheckReportConfig ULuaArrayHelper
+---@field TTKCheckInitHP float
+---@field TTKCheckShootTimes int32
+---@field MLAIKOAndKillOtherReportConfig ULuaArrayHelper
+---@field MLAIKOAndKilledByOtherReportConfig ULuaArrayHelper
+---@field LongDepositTimeToReport float
+---@field LongDepositTimeToReportProbability int32
+---@field OwnerAIC AFakePlayerAIController
+---@field OwnerCtrl AController
+---@field MLAIModeId int32
+---@field bAIPartnerMode bool

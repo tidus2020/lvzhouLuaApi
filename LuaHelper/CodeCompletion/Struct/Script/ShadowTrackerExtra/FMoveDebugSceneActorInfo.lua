@@ -1,0 +1,15 @@
+---@class FMoveDebugSceneActorInfo
+---@field Tag FString
+---@field Actor AActor
+---@field Component UPrimitiveComponent
+---@field ActorName FString
+---@field ActorLocation FVector
+---@field ActorRotation FRotator
+---@field ActorScale FVector
+---@field ComponentName FString
+---@field ComponentLocation FVector
+---@field ComponentRotation FRotator
+---@field ComponentScale FVector
+---@field ImpactPoint FVector
+---@field FaceIndex int32
+---@field Mobility uint8

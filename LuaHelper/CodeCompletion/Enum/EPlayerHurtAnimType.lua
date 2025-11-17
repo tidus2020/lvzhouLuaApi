@@ -1,0 +1,5 @@
+---@class EPlayerHurtAnimType
+---@field EPlayerHurtAnim_None int32
+---@field EPlayerHurtAnim_Point int32
+---@field EPlayerHurtAnim_Melee int32
+---@field EPlayerHurtAnim_Max int32

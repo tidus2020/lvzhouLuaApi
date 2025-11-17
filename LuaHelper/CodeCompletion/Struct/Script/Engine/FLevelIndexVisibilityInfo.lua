@@ -1,0 +1,3 @@
+---@class FLevelIndexVisibilityInfo
+---@field Visible bool
+---@field MappingIndex int32

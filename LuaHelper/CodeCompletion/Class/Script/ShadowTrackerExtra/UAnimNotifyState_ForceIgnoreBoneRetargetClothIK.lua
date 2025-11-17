@@ -1,0 +1,3 @@
+---@class UAnimNotifyState_ForceIgnoreBoneRetargetClothIK:UAnimNotifyState
+---@field bForceResetAllIKVariable_Battle bool
+---@field bForceResetAllIKVariable_Lobby bool

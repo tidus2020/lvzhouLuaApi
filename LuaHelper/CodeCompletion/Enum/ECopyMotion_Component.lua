@@ -1,0 +1,5 @@
+---@class ECopyMotion_Component
+---@field TranslationX int32
+---@field TranslationY int32
+---@field TranslationZ int32
+---@field RotationAngle int32

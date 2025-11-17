@@ -1,0 +1,19 @@
+---@class FVehicleAerofoilConfig
+---@field Type EAerofoilType
+---@field bEnable bool
+---@field DragCurve UCurveFloat
+---@field DragMultiplier float
+---@field LiftCurve UCurveFloat
+---@field LiftMultiplier float
+---@field Camber float
+---@field StallAngel float
+---@field MaxInvalidAngel float
+---@field Area float
+---@field MaxControlAngel float
+---@field UpAxis FVector
+---@field Offset FVector
+---@field ForceScale float
+---@field CurWorldForce FVector
+---@field CurControlSurfaceAngel float
+---@field MinVelocityCalcLift float
+---@field ForceDampingFactor FVector

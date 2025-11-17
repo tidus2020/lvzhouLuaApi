@@ -1,0 +1,9 @@
+---@class UBTService_UpdateDisguiseState:UBTService
+---@field InNormalToDisguisedRandomInterval FVector2D
+---@field InNormalToDisguisedProbability int32
+---@field InDisguisedBehaviorRandomInterval FVector2D
+---@field InDisguisedBehaviorRandomBehaviors ULuaArrayHelper
+---@field InFightingStateTimeThreshold float
+---@field OutDisguiseActionBBkey FBlackboardKeySelector
+---@field OutDisguiseItemIDBBkey FBlackboardKeySelector
+---@field OutDisguiseBehaviorBBkey FBlackboardKeySelector

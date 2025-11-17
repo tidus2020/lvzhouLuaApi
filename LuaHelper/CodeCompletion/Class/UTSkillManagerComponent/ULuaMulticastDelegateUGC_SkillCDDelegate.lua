@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_SkillCDDelegate
+---@field Add:fun(Callback:fun(SkillPath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillPath:FString),DelegateWrapper:UObject)

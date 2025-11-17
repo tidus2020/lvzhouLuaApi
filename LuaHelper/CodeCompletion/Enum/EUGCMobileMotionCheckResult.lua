@@ -1,0 +1,5 @@
+---@class EUGCMobileMotionCheckResult
+---@field NoError int32
+---@field PosRotDataInvalid int32
+---@field PositionError int32
+---@field RotationError int32

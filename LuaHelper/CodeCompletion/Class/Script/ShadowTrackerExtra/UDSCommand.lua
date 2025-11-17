@@ -1,0 +1,5 @@
+---@class UDSCommand:UObject
+---@field DeviceType FString
+---@field BaseName FString
+---@field Parent UObject
+---@field CVars ULuaArrayHelper

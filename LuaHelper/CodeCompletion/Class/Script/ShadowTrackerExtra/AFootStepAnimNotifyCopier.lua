@@ -1,0 +1,6 @@
+---@class AFootStepAnimNotifyCopier:AActor
+---@field RefBlendSpaceAsset UBlendSpaceBase
+---@field DestBlendSpaceAsset UBlendSpaceBase
+---@field CopyFootStepNotifyResult FString
+---@field bOpenAutoKey bool
+---@field BackwardString FString

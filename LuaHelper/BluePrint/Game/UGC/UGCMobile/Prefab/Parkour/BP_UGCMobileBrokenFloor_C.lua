@@ -1,0 +1,21 @@
+---@class BP_UGCMobileBrokenFloor_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field OverlapCheckArea UOverlapCheckAreaComponent
+---@field OverlapMesh UStaticMeshComponent
+---@field BrokenFloor UStaticMeshComponent
+---@field WarningDelayTime float
+---@field BrokenDelayTime float
+---@field bTriggerByPawn bool
+---@field bCanRespawn bool
+---@field RespawnTime float
+---@field bEnable bool
+---@field WarningMat UMaterialInstance
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field BrokenEvent FUGCMobileObjectEvent
+---@field EnableEvent FUGCMobileObjectEvent
+---@field DisableEvent FUGCMobileObjectEvent
+---@field CurFloorState int32
+---@field TestFloat float
+---@field bRoundFightReset bool

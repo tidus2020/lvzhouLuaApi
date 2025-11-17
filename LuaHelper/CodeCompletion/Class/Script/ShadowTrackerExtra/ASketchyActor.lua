@@ -1,0 +1,10 @@
+---@class ASketchyActor:AUAERegionActor
+---@field GetOriginalActor:fun():AActor
+---@field OnRep_SyncOriginalActor:fun()
+---@field OnRep_OriginalActorTransform:fun(LastTransform:FTransform)
+---@field OriginalActorTransform FTransform
+---@field SyncOriginalActor AActor
+---@field bPendingInitWithOriginalActor bool
+---@field bPropertyRepBlackList bool
+---@field bPropertyRepInitialOnly bool
+---@field bSwitchCollisionByOriginStatus bool

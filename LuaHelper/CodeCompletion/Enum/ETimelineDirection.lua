@@ -1,0 +1,3 @@
+---@class ETimelineDirection
+---@field Forward int32
+---@field Backward int32

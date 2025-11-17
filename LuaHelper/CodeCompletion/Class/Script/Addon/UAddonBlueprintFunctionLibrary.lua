@@ -1,0 +1,7 @@
+---@class UAddonBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetBoolParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,DefaultValue:bool):bool
+---@field GetFloatParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,DefaultValue:float):float
+---@field GetIntParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,DefaultValue:int32):int32
+---@field SetBoolParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,Value:bool)
+---@field SetFloatParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,Value:float)
+---@field SetIntParameterValue fun(OwnerContextObject:UObject,ParameterCollection:UClass,ParameterName:FName,Value:int32)

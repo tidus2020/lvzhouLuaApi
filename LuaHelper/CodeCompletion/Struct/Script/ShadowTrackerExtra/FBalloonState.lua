@@ -1,0 +1,3 @@
+---@class FBalloonState
+---@field bBroken bool
+---@field BalloonComponent UChildActorComponent

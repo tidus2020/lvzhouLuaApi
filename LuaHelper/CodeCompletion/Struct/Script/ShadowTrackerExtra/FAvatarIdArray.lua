@@ -1,0 +1,2 @@
+---@class FAvatarIdArray
+---@field AvatarIdArray ULuaArrayHelper

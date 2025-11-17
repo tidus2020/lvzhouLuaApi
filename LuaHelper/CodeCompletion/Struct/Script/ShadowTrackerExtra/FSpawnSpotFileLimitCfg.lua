@@ -1,0 +1,3 @@
+---@class FSpawnSpotFileLimitCfg
+---@field LogicTag FString
+---@field Total int32

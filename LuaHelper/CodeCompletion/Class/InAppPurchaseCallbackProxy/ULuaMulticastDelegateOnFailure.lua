@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFailure
+---@field Add:fun(Callback:fun(CompletionStatus:EInAppPurchaseState,InAppPurchaseInformation:FInAppPurchaseProductInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CompletionStatus:EInAppPurchaseState,InAppPurchaseInformation:FInAppPurchaseProductInfo),DelegateWrapper:UObject)

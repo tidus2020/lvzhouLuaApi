@@ -1,0 +1,6 @@
+---@class UUAEVehicleAnimListCompBase:UUAEAnimListComponentBase
+---@field GetCharacterAnim:fun(AnimType:EVehicleAnimType,IsNeedLoadSynchronous:bool):UAnimationAsset
+---@field BPRequestSetChildComponent:fun(ChildComp:UUAEVehicleAnimListCompBase,AnimLayer:EAnimLayerType,bAdd:bool)
+---@field InitDefaultData:fun()
+---@field DefaultLoadAllAnim bool
+---@field VehAnimDataList ULuaArrayHelper

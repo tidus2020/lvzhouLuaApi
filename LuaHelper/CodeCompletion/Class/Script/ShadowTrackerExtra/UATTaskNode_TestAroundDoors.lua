@@ -1,0 +1,5 @@
+---@class UATTaskNode_TestAroundDoors:UATTaskNodeBase
+---@field SearchRange FVector2D
+---@field PC ASTExtraPlayerController
+---@field MoveAndTestDoorClass UClass
+---@field TargetDoorNum int32

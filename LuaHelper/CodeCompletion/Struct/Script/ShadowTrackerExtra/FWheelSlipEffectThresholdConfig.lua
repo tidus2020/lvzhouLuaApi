@@ -1,0 +1,3 @@
+---@class FWheelSlipEffectThresholdConfig
+---@field LongSlipEffectThreshold float
+---@field LatSlipEffectThreshold float

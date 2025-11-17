@@ -1,0 +1,2 @@
+---@class FAnimNode_BlendListBySlots
+---@field CheckActiveSlotNames ULuaArrayHelper

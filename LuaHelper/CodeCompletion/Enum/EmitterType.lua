@@ -1,0 +1,3 @@
+---@class EmitterType
+---@field E_SINGlESHOT int32
+---@field E_CONTIOUS int32

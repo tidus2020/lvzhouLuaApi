@@ -1,0 +1,3 @@
+---@class UHighResolutionRenderLevelConfig:UObject
+---@field UIUpToHighResolutionRenderLevel ULuaArrayHelper
+---@field ForceHighResolutionRenderLevel ULuaArrayHelper

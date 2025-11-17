@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionStartStop_StateChangeInfo
+---@field MotionIndex int32
+---@field NextState FUGCMobileMotionStartStopState
+---@field NextStateTime double

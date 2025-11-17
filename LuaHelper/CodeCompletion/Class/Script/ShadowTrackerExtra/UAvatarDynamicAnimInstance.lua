@@ -1,0 +1,16 @@
+---@class UAvatarDynamicAnimInstance:UAnimInstance
+---@field IsUseMeshShiftAdaptFeature:fun():bool
+---@field bUseMeshShiftAdaptFeature bool
+---@field InGameSimulationSpace AnimPhysSimSpaceType
+---@field LobbySimulationSpace AnimPhysSimSpaceType
+---@field LobbyAlphaValue float
+---@field LobbyAlphaStateMap FAlphaStateConfig
+---@field AnimDynAlpha float
+---@field RigidBodyAlpha float
+---@field FirstAlpha float
+---@field SecondAlpha float
+---@field ThirdAlpha float
+---@field CurrentSimulateSpace AnimPhysSimSpaceType
+---@field OwnerCharacterMesh USkeletalMeshComponent
+---@field AnimUpdateRateAdaptInjector FAnimUpdateRateOptimizationAdapter_Injector
+---@field AnimDeviceQuality int32

@@ -1,0 +1,10 @@
+---@class UGameModeLuaDataManagerComponent:UGameModeBaseComponent
+---@field CheckEnableUseRandomPlanePath:fun():bool
+---@field SetIDIPRandomPlaneClassPaths:fun(RandomPathMap:ULuaMapHelper):ULuaMapHelper
+---@field GetIDIPRandomPlaneClassPaths:fun():ULuaMapHelper
+---@field SetIDIPPlaneClassPath:fun(Path:FString)
+---@field GetIDIPPlaneClassPath:fun():FString
+---@field LuaGetIDIPPlaneClassPath:fun():FString
+---@field GetLuaModule:fun():FString
+---@field IDIPPlaneClassPath FString
+---@field IDIPRandomPlaneClassPaths ULuaMapHelper

@@ -1,0 +1,4 @@
+---@class USpawnManagerStrategy_Day:USpawnManagerStrategyBase
+---@field MaxSpawnTime int32
+---@field SchemeTableName FString
+---@field AttrTableName FString

@@ -1,0 +1,7 @@
+---@class FWeaponAttachmentAttrModify
+---@field ModifyAttr FString
+---@field ComponentClassName FString
+---@field Op EAttrOperator
+---@field bModifyResource bool
+---@field ModifyValue float
+---@field ModifyResValue UObject

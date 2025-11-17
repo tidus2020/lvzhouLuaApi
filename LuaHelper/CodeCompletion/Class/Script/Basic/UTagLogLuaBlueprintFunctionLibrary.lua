@@ -1,0 +1,6 @@
+---@class UTagLogLuaBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field PrintRawTagLogToWidget fun(CategoryName:FName,Verbosity:uint8,InString:FString)
+---@field PrintRawTagLog fun(CategoryName:FName,Verbosity:uint8,InString:FString)
+---@field IsEnableTagLogOutput fun():bool
+---@field SetEnableTagLogOutput fun(bEnable:bool)
+---@field Lua_PrintTagLog fun():int32

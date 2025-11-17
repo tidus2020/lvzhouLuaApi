@@ -1,0 +1,2 @@
+---@class UPKRoomFinishedShowEndCondition:UPKRoomSettleCondition
+---@field RemoveRoomHandle FTimerHandle

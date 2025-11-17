@@ -1,0 +1,7 @@
+---@class UUAESkillCondition_IsHandleInFold:UUAESkillCondition
+---@field CheckFolderLength float
+---@field BoxHalfSize FVector
+---@field StartStandOffset FVector
+---@field StartCrouchOffset FVector
+---@field StartProneOffset FVector
+---@field FinalTraceDis float

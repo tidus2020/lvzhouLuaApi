@@ -1,0 +1,15 @@
+---@class FNormalProjectileVerifyConfig
+---@field MaxShootPointTolerateDistanceOffset float
+---@field MaxShootPointTolerateDistanceOffsetVehicle float
+---@field MaxImpactPointTolerateDistanceOffset float
+---@field BlockVerifyImpactNormalOffset float
+---@field bVerifyMuzzleHitBlock bool
+---@field bVerifyBulletScDiff bool
+---@field MaxDiffServerClient float
+---@field bVerifyShootDir2D bool
+---@field ShortDirReverseDistance float
+---@field TolerateBulletDirOffsetSquared float
+---@field bVerifyWeaponFireInfoTimeForcePunish bool
+---@field bVerifyClientFlySpeed bool
+---@field bVerifyLauchTimeWithServer bool
+---@field ClientServerFlyTimeTorelate float

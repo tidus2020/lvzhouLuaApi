@@ -1,0 +1,14 @@
+---@class FAnimNode_SpringBone
+---@field SpringBone FBoneReference
+---@field bLimitDisplacement bool
+---@field MaxDisplacement float
+---@field SpringStiffness float
+---@field SpringDamping float
+---@field ErrorResetThresh float
+---@field bNoZSpring_DEPRECATED bool
+---@field bTranslateX bool
+---@field bTranslateY bool
+---@field bTranslateZ bool
+---@field bRotateX bool
+---@field bRotateY bool
+---@field bRotateZ bool

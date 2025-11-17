@@ -1,0 +1,2 @@
+---@class UFXPreloadComponent:UActorComponent
+---@field ImpactActorTemplate UClass

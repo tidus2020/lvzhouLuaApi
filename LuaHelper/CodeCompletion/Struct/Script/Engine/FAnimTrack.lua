@@ -1,0 +1,2 @@
+---@class FAnimTrack
+---@field AnimSegments ULuaArrayHelper

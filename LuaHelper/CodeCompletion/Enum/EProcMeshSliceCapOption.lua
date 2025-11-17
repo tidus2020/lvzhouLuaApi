@@ -1,0 +1,4 @@
+---@class EProcMeshSliceCapOption
+---@field NoCap int32
+---@field CreateNewSectionForCap int32
+---@field UseLastSectionForCap int32

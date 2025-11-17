@@ -1,0 +1,14 @@
+---@class UUnrealEdEngine:UEditorEngine
+---@field EditorOptionsInst UUnrealEdOptions
+---@field AutoReimportManager UAutoReimportManager
+---@field MaterialCopyPasteBuffer UMaterial
+---@field MatineeCopyPasteBuffer ULuaArrayHelper
+---@field SoundCueCopyPasteBuffer USoundCue
+---@field AnimationCompressionAlgorithms ULuaArrayHelper
+---@field PackagesToBeFullyLoadedAtStartup ULuaArrayHelper
+---@field CurrentLODParentActor AActor
+---@field bNeedWarningForPkgEngineVer uint8
+---@field bNeedWarningForWritePermission uint8
+---@field SortedSpriteCategories_DEPRECATED ULuaArrayHelper
+---@field TemplateMapInfos ULuaArrayHelper
+---@field CookServer UCookOnTheFlyServer

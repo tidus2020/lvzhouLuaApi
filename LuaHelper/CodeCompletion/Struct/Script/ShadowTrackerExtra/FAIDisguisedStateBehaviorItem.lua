@@ -1,0 +1,3 @@
+---@class FAIDisguisedStateBehaviorItem
+---@field BehaviorType EAIDisguisedStateBehaviorType
+---@field Weight int32

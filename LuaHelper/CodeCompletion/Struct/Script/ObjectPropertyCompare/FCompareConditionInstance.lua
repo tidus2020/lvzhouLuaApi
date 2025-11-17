@@ -1,0 +1,3 @@
+---@class FCompareConditionInstance
+---@field ParamIndex int32
+---@field ConditionInstance UCompareBaseCondition

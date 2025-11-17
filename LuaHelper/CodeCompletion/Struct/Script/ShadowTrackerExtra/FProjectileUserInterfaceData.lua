@@ -1,0 +1,2 @@
+---@class FProjectileUserInterfaceData
+---@field ProjectileIcon FSoftObjectPath

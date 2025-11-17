@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClicked
+---@field Add:fun(Callback:fun(TouchedActor:AActor,ButtonPressed:FKey),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TouchedActor:AActor,ButtonPressed:FKey),DelegateWrapper:UObject)

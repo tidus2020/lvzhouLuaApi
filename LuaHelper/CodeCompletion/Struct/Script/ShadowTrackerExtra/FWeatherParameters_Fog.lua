@@ -1,0 +1,12 @@
+---@class FWeatherParameters_Fog
+---@field FogDensity float
+---@field FogLowHeight float
+---@field FogLowDensity float
+---@field FogLowColor FLinearColor
+---@field FogHighHeight float
+---@field FogHighDensity float
+---@field FogHighColor FLinearColor
+---@field FogInscatteringColor FLinearColor
+---@field FogHeightFalloff float
+---@field FogMaxOpacity float
+---@field FogStartDistance float

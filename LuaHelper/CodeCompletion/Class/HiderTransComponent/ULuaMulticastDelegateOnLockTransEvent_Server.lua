@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLockTransEvent_Server
+---@field Add:fun(Callback:fun(HiderCom:UHiderTransComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HiderCom:UHiderTransComponent),DelegateWrapper:UObject)

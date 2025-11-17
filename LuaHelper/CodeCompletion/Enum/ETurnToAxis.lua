@@ -1,0 +1,5 @@
+---@class ETurnToAxis
+---@field X int32
+---@field X_Reverse int32
+---@field Y int32
+---@field Y_Reverse int32

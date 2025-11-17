@@ -1,0 +1,3 @@
+---@class UVehicleSpotObject:UObject
+---@field SpotRandomInfo FVehicleGenerateRandomInfo
+---@field MyWorld UWorld

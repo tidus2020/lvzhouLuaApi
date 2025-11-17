@@ -1,0 +1,3 @@
+---@class UAnimationBudgetBlueprintLibrary:UBlueprintFunctionLibrary
+---@field SetAnimationBudgetParameters fun(WorldContextObject:UObject,InParameters:FAnimationBudgetAllocatorParameters)
+---@field EnableAnimationBudget fun(WorldContextObject:UObject,bEnabled:bool)

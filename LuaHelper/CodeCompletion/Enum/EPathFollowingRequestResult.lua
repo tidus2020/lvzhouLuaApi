@@ -1,0 +1,4 @@
+---@class EPathFollowingRequestResult
+---@field Failed int32
+---@field AlreadyAtGoal int32
+---@field RequestSuccessful int32

@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegateOnExternalOpen
+---@field Add:fun(Callback:fun(Url:FString,Name:FString,Features:FString,Replace:bool,ReturnValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Url:FString,Name:FString,Features:FString,Replace:bool,ReturnValue:int32),DelegateWrapper:UObject)

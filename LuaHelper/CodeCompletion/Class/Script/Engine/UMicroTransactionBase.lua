@@ -1,0 +1,4 @@
+---@class UMicroTransactionBase:UPlatformInterfaceBase
+---@field AvailableProducts ULuaArrayHelper
+---@field LastError FString
+---@field LastErrorSolution FString

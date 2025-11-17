@@ -1,0 +1,3 @@
+---@class FRoundDiceInfo
+---@field LastTeamDiceTime float
+---@field LastDicePlayerKey uint32

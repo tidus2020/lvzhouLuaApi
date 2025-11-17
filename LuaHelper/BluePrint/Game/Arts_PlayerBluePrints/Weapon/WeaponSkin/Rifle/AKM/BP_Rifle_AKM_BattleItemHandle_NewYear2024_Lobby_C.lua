@@ -1,0 +1,1 @@
+---@class BP_Rifle_AKM_BattleItemHandle_NewYear2024_Lobby_C:UBackpackWeaponHandle

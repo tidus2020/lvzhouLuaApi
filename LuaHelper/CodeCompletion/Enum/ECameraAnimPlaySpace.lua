@@ -1,0 +1,4 @@
+---@class ECameraAnimPlaySpace
+---@field CameraLocal int32
+---@field World int32
+---@field UserDefined int32

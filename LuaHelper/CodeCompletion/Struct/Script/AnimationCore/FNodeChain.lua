@@ -1,0 +1,2 @@
+---@class FNodeChain
+---@field Nodes ULuaArrayHelper

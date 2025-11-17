@@ -1,0 +1,6 @@
+---@class FActionInfo
+---@field ActionName FName
+---@field WidgetSoftPath FSoftClassPath
+---@field ActionState EActionStateType
+---@field WidgetWeakPrt UUAEUserWidget
+---@field VerticalBoxSlotPtr UVerticalBoxSlot

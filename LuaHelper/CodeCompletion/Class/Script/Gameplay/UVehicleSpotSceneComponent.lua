@@ -1,0 +1,10 @@
+---@class UVehicleSpotSceneComponent:USpotSceneComponent
+---@field SetSpotRandomInfo:fun(RandomInfo:FVehicleGenerateRandomInfo):FVehicleGenerateRandomInfo
+---@field GenerateSpot:fun():bool
+---@field SpotGroupType ESpotGroupType
+---@field RegionType ERegionType
+---@field bHasGenerateSpot bool
+---@field bRandomRotation bool
+---@field RandomRotationMin float
+---@field RandomRotationMax float
+---@field SpotRandomInfo FVehicleGenerateRandomInfo

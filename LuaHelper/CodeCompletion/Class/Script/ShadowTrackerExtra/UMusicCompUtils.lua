@@ -1,0 +1,2 @@
+---@class UMusicCompUtils:UBlueprintFunctionLibrary
+---@field GetMusicClientSeatIndex fun(Pawn:ASTExtraBaseCharacter):int32

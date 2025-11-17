@@ -1,0 +1,7 @@
+---@class UScreenAppearanceProvider_SpecialPlane:UScreenAppearanceProvider_Plane
+---@field AssignMaterialParameters:fun()
+---@field LinearFadeParameter FScreenAppearanceLinearFadeParameter
+---@field BreathFadeParameter FScreenAppearanceBreathFadeParameter
+---@field BreathRotationParameter FScreenAppearanceBreathRotationParameter
+---@field CustomParameter FScreenAppearanceCustomParameter
+---@field VerticalFlowParameter FScreenAppearanceVerticalFlowParameter

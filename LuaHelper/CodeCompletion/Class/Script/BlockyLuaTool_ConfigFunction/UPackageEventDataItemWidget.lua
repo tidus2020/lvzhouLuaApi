@@ -1,0 +1,5 @@
+---@class UPackageEventDataItemWidget:UUserWidget
+---@field TextBlock_Index UTextBlock
+---@field Button_Del UButton
+---@field EditableTextBox_Package UEditableTextBox
+---@field Main UMainWidget

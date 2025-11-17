@@ -1,0 +1,5 @@
+---@class FUTAddedSkillSturct
+---@field SkillUID int32
+---@field bActive bool
+---@field LoadingSlot int32
+---@field UIElemType int32

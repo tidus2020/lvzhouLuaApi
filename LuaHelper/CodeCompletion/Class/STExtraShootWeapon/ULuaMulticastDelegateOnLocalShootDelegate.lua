@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLocalShootDelegate
+---@field Add:fun(Callback:fun(ShootNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShootNum:int32),DelegateWrapper:UObject)

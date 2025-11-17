@@ -1,0 +1,5 @@
+---@class FWeatherParameterCurves_SunAndMoon
+---@field CloudMaskMul UCurveFloat
+---@field RimContrast UCurveFloat
+---@field UseSunOrMoon UCurveFloat
+---@field SunMoonTransparent UCurveFloat

@@ -1,0 +1,4 @@
+---@class FLocationInfoWrapper
+---@field ErrorCode int32
+---@field Longitude double
+---@field Latitude double

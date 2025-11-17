@@ -1,0 +1,5 @@
+---@class FAvatarDisplayLightSettings
+---@field LightTag FName
+---@field ApplyDirectionLight bool
+---@field ApplyPointLight bool
+---@field ApplySkyLight bool

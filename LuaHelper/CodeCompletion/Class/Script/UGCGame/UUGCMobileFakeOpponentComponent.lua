@@ -1,0 +1,7 @@
+---@class UUGCMobileFakeOpponentComponent:UGameModeBaseComponent
+---@field RemoveOneFakeOpponent:fun()
+---@field CleanFakeOpponents:fun()
+---@field SpawnFakeOpponent:fun(TeamID:int32):AFakePlayerAIController
+---@field SpawnOneFakeOpponent:fun()
+---@field SpawnFakeOpponents:fun(NumToSpawn:int32)
+---@field SpawnedFakeOpponents ULuaArrayHelper

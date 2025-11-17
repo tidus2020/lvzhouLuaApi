@@ -1,0 +1,4 @@
+---@class UMovieScenePESkillAnimTrack:UMovieSceneNameableTrack
+---@field CheckType ETrackCheckNeedRunType
+---@field ActiveConditions ULuaArrayHelper
+---@field AnimationSections ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ERainbowSwingStateType
+---@field Normal int32
+---@field Follow int32
+---@field Prepare int32
+---@field Shoot int32

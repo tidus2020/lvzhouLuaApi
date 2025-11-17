@@ -1,0 +1,4 @@
+---@class EARTrackingQuality
+---@field NotAvailable int32
+---@field Limited int32
+---@field Normal int32

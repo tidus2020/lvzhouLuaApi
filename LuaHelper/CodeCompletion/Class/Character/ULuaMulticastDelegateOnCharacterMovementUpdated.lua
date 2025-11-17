@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterMovementUpdated
+---@field Add:fun(Callback:fun(DeltaSeconds:float,OldLocation:FVector,OldVelocity:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeltaSeconds:float,OldLocation:FVector,OldVelocity:FVector),DelegateWrapper:UObject)

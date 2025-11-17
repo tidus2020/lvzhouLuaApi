@@ -1,0 +1,6 @@
+---@class FBTAISenseGrenadeMemory
+---@field GrenadeSensedDistance ULuaMapHelper
+---@field GrenadeSensedDistanceSquared ULuaMapHelper
+---@field fMaxSenseDistance float
+---@field GrenadeBBKeyInfo ULuaMapHelper
+---@field GrenadeClassesMap ULuaMapHelper

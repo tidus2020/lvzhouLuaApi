@@ -1,0 +1,5 @@
+---@class AMikuRhythmGameActor:AActivityBaseActor
+---@field IsBigWorldRhythmGame:fun():bool
+---@field IsStageRhythmGame:fun():bool
+---@field RhythmGameType EMikuRhythmGameType
+---@field PKRoomTypeOverride int32

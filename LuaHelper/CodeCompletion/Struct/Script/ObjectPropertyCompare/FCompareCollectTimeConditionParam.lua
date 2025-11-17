@@ -1,0 +1,6 @@
+---@class FCompareCollectTimeConditionParam
+---@field SwitchType EPlayDataReporterSwitchType
+---@field bTriggerReturnWaitState bool
+---@field TriggerTime float
+---@field ParamIndex int32
+---@field NodeClass UClass

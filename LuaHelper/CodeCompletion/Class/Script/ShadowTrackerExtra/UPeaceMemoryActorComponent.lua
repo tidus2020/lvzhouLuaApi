@@ -1,0 +1,22 @@
+---@class UPeaceMemoryActorComponent:UActorComponent
+---@field ClientGetDumpData:fun(InUID:FString,InNeedRecordTime:float):ULuaArrayHelper
+---@field ClientReceiveLobbyInfo:fun(InUID:uint64,InIndex:int32,Bits:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckOrRequireIndexData:fun(InUID:uint64,InIndex:int32)
+---@field PlayPeaceMemoryReplay:fun(InUID:uint64,InIndex:int32)
+---@field OnPlayerLanded:fun()
+---@field OnCharacertDied:fun(InPawn:ASTExtraBaseCharacter)
+---@field DSChangeDiscribeText:fun(ActorID:int32,CoustomText:FString)
+---@field DSPostPeaceMemoryInfo:fun(ActorID:int32)
+---@field ServerTryRecordSelf:fun(CustomText:FString)
+---@field TriggerClickEvent:fun(OtherPCUIDs:ULuaArrayHelper,CustomText:FString,InPosition:FVector)
+---@field ServerAddGiveLike:fun(InTargetUID:uint64,ActorID:int32)
+---@field ServerUpdatePMActorState:fun(ActorID:int32,InState:int32)
+---@field ClientBeginRecordOther:fun(OtherPawn:ASTExtraBaseCharacter)
+---@field ClientNeedRecordReplay:fun(NeedTimes:float,DelayTime:float,OtherPawns:ULuaArrayHelper,RecordTime:int64,RecordLocation:FVector,ShowType:int32,DescribeText:FString,RecordID:int32)
+---@field LuaUpLoadReplayBits:fun(InMemoryID:int32,InBits:ULuaArrayHelper)
+---@field UpLoadReplayBits:fun(InMemoryID:int32)
+---@field LuaRequestReplayBits:fun(InUID:uint64,InMemoryID:int32)
+---@field LuaBindS2CNetProtocol:fun()
+---@field ToolClass UClass
+---@field OtherPawnRecordTimes float
+---@field ClientReplayTool UIngameMemoryPlayback

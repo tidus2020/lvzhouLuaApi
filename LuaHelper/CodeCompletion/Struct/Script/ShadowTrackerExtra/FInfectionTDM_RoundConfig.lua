@@ -1,0 +1,11 @@
+---@class FInfectionTDM_RoundConfig
+---@field TotalRound int32
+---@field TotalTime float
+---@field TacticalChoiceTime float
+---@field ConfrontationTime float
+---@field ConflictTime float
+---@field DecisiveBattleTime float
+---@field RoundSwitchTime float
+---@field PlayerNumBecomeSuperman int32
+---@field DropAmmoTime float
+---@field DropFortifierTime float

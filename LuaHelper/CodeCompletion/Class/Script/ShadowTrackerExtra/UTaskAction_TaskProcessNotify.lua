@@ -1,0 +1,4 @@
+---@class UTaskAction_TaskProcessNotify:UTaskAction_Base
+---@field bRepeatTask bool
+---@field bNotifyController bool
+---@field bNotifyMgr bool

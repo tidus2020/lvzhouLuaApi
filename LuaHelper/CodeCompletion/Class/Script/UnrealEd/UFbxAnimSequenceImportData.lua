@@ -1,0 +1,15 @@
+---@class UFbxAnimSequenceImportData:UFbxAssetImportData
+---@field bImportMeshesInBoneHierarchy bool
+---@field AnimationLength EFBXAnimationLengthImportType
+---@field StartFrame_DEPRECATED int32
+---@field EndFrame_DEPRECATED int32
+---@field FrameImportRange FInt32Interval
+---@field bUseDefaultSampleRate bool
+---@field SourceAnimationName FString
+---@field bImportCustomAttribute bool
+---@field bSetMaterialDriveParameterOnCustomAttribute bool
+---@field MaterialCurveSuffixes ULuaArrayHelper
+---@field bRemoveRedundantKeys bool
+---@field bDeleteExistingMorphTargetCurves bool
+---@field bDoNotImportCurveWithZero bool
+---@field bPreserveLocalTransform bool

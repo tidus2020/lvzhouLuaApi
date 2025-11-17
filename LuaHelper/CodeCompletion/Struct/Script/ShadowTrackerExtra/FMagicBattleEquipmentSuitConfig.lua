@@ -1,0 +1,7 @@
+---@class FMagicBattleEquipmentSuitConfig
+---@field SuitList ULuaSetHelper
+---@field NeedActiveCount int32
+---@field AttrModify FAttrModifyItemSimple
+---@field SuitDetails FString
+---@field ActiveCountNow int32
+---@field AttrModifyItemUniqueID FString

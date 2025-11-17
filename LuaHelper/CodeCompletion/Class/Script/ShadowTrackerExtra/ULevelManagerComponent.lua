@@ -1,0 +1,2 @@
+---@class ULevelManagerComponent:UGameModeBaseComponent
+---@field DataSource UGMDataSource_LevelManager

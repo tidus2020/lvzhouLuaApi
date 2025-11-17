@@ -1,0 +1,3 @@
+---@class EGMPUnitTestEnum3
+---@field Enum3 int32
+---@field Enum4 int32

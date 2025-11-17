@@ -1,0 +1,4 @@
+---@class FCompatableComsumableItemType
+---@field BattleItemData FBattleItemData
+---@field ConsumableItemType EConsumeItemType
+---@field ItemPriority int32

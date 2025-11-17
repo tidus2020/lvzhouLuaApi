@@ -1,0 +1,7 @@
+---@class UParticleModuleSpawn:UParticleModuleSpawnBase
+---@field Rate FRawDistributionFloat
+---@field RateScale FRawDistributionFloat
+---@field ParticleBurstMethod EParticleBurstMethod
+---@field BurstList ULuaArrayHelper
+---@field BurstScale FRawDistributionFloat
+---@field bApplyGlobalSpawnRateScale uint8

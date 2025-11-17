@@ -1,0 +1,18 @@
+---@class AConcertPlayerActor:AActor
+---@field BindApplicationactivated:fun()
+---@field JumpToPos:fun(InPos:float)
+---@field StopSequence:fun(NetPlayAgain:bool)
+---@field PlaySequence:fun(InIndex:int32)
+---@field ReceiveSequenceEventType:fun(InEventType:int32,InParamValue:int32,InParamStr:FString,InEventTime:float)
+---@field SequenceEventName:fun(InEventType:FName,InParamValue:int32,InParamStr:FString)
+---@field ReceiveSequenceEventName:fun(InEventType:FName,InParamValue:int32,InParamStr:FString)
+---@field SequenceEvent:fun(InActivity:EConcertActivityType,InEventType:EConcertEventType,InParamValue:int32,InParamStr:FString)
+---@field ReceiveSequenceEvent:fun(InActivity:EConcertActivityType,InEventType:EConcertEventType,InParamValue:int32,InParamStr:FString)
+---@field ClientRequestSync:fun(InSyncData:FConcertSendSyncData)
+---@field SendSync:fun(InRequestPlayer:ASTExtraPlayerController)
+---@field RequestSync:fun()
+---@field OnApplicationactivated:fun(IsActive:bool)
+---@field OnReconnected:fun()
+---@field ConcertPlayerComponent UConcertPlayerComponent
+---@field bSetupObStart bool
+---@field timehandle FTimerHandle

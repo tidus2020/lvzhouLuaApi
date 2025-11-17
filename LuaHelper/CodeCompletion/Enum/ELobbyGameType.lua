@@ -1,0 +1,6 @@
+---@class ELobbyGameType
+---@field LobbyTypeMobile int32
+---@field LobbyTypeSimulator int32
+---@field LobbyTypeExternalSimulator int32
+---@field LobbyTypeBlackRoom int32
+---@field LobbyTypeNovice int32

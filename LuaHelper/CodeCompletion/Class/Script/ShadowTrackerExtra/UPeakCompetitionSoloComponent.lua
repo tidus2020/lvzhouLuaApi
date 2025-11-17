@@ -1,0 +1,7 @@
+---@class UPeakCompetitionSoloComponent:UGameModeBaseComponent
+---@field GetTeammateSoloName fun(SelfPlayerState:ASTExtraPlayerState,TeammateUID:uint64,TeammateName:FString):bool,FString
+---@field GetPlayerName:fun(PlayerKey:uint32):FString
+---@field GetPeakSoloPlayerName:fun(PlayerKey:uint32):FString
+---@field SetPeakSoloPlayerName:fun(PlayerKey:uint32,PlayerName:FString)
+---@field NameIndex int32
+---@field SoloPeakPlayerName ULuaMapHelper

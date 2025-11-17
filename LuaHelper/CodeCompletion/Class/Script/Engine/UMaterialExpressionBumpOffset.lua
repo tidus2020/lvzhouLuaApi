@@ -1,0 +1,7 @@
+---@class UMaterialExpressionBumpOffset:UMaterialExpression
+---@field Coordinate FExpressionInput
+---@field Height FExpressionInput
+---@field HeightRatioInput FExpressionInput
+---@field HeightRatio float
+---@field ReferencePlane float
+---@field ConstCoordinate uint32

@@ -1,0 +1,4 @@
+---@class EAffectSightType
+---@field Normal int32
+---@field Angle int32
+---@field Both int32

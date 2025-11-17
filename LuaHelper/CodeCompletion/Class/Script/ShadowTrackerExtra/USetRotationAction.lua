@@ -1,0 +1,2 @@
+---@class USetRotationAction:ULobbyBaseAction
+---@field IsRelative bool

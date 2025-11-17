@@ -1,0 +1,12 @@
+---@class UUAESkillAction_MeleeAttackInitCombo:UUAESkillAction
+---@field StandExtractAsset UMeleeAttackExtractDataAsset
+---@field CrouchExtractAsset UMeleeAttackExtractDataAsset
+---@field bMoveStopMontageOnPostCombo bool
+---@field bPoseChangeStopMontageOnPostCombo bool
+---@field EndPhaseID int32
+---@field NextComboPhaseID int32
+---@field ComboLongPressTimeThreshold float
+---@field OptionalDamageStrategyClass UClass
+---@field ChargePhaseID int32
+---@field ChargeLongPressTimeThreshold float
+---@field NextComboJumpConditions ULuaArrayHelper

@@ -1,0 +1,23 @@
+---@class UParachuteAnimInstanceBase:UAnimInstance
+---@field ParachuteMeshSimulatePhysics:fun()
+---@field HandleParachuteStateChanged:fun()
+---@field IsNearTheLocalMainChar:fun():bool
+---@field C_SkipOpenParachute bool
+---@field C_IsLanding bool
+---@field C_ParachuteState EParachuteState
+---@field C_MoveDir FVector
+---@field C_RightHandBoneName FName
+---@field C_RightHandLoc FVector
+---@field C_LeftHandBoneName FName
+---@field C_LeftHandLoc FVector
+---@field MaxSimulatePhysicDist float
+---@field MoveDirParachuteLerpSpeed float
+---@field DynamicParamName FName
+---@field DynamicMatPassTotalTime float
+---@field DelayClearTime float
+---@field bAddSimulateMoveVelocity bool
+---@field MoveDownSpeed float
+---@field MoveVelocityRightSpeed float
+---@field MoveVelocityBackSpeed float
+---@field SimulateBoneNames ULuaArrayHelper
+---@field OwnerPlayer ASTExtraPlayerCharacter

@@ -1,0 +1,24 @@
+---@class UMultiInstanceManager:UGameModeBaseComponent
+---@field GetPlayerInfos:fun():ULuaArrayHelper
+---@field GetInstanceInfos:fun():ULuaArrayHelper
+---@field GetPlayerInfo:fun(UID:uint64):FInstancePlayerInfo
+---@field GetInstanceInfo:fun(InstanceID:uint64):FInstanceBaseInfo
+---@field HasPlayer:fun(UID:uint64,InstanceID:uint64):bool
+---@field HasInstance:fun(InstanceID:uint64):bool
+---@field UnregisterPlayer:fun(InstanceID:uint64,UID:uint64)
+---@field RegisterPlayer:fun(InstanceID:uint64,UID:uint64,PlayerInfo:FInstancePlayerInfo)
+---@field RemoveInstance:fun(InstanceID:uint64,Reason:FString)
+---@field ReceiveInstanceData:fun(InstanceID:uint64,Config:UInstanceBaseConfig)
+---@field AddInstance:fun(InstanceID:uint64,InstanceInfo:FInstanceBaseInfo)
+---@field OnPlayerUnregisteredDelegate__DelegateSignature:fun(InstanceID:uint64,UID:uint64)
+---@field OnPlayerRegisteredDelegate__DelegateSignature:fun(InstanceID:uint64,UID:uint64)
+---@field OnInstanceRemovedDelegate__DelegateSignature:fun(InstanceID:uint64)
+---@field OnInstanceDataReceivedDelegate__DelegateSignature:fun(InstanceID:uint64,Config:UInstanceBaseConfig)
+---@field OnInstanceAddedDelegate__DelegateSignature:fun(InstanceID:uint64)
+---@field OnInstanceAddedDelegate ULuaMulticastDelegateOnInstanceAddedDelegate
+---@field OnInstanceDataReceivedDelegate ULuaMulticastDelegateOnInstanceDataReceivedDelegate
+---@field OnInstanceRemovedDelegate ULuaMulticastDelegateOnInstanceRemovedDelegate
+---@field OnPlayerRegisteredDelegate ULuaMulticastDelegateOnPlayerRegisteredDelegate
+---@field OnPlayerUnregisteredDelegate ULuaMulticastDelegateOnPlayerUnregisteredDelegate
+---@field InstanceInfos ULuaArrayHelper
+---@field PlayerInfos ULuaArrayHelper

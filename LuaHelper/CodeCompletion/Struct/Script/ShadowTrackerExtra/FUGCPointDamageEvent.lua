@@ -1,0 +1,2 @@
+---@class FUGCPointDamageEvent
+---@field DamageTypeID int32

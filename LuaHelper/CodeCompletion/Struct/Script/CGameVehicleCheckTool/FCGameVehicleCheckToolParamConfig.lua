@@ -1,0 +1,5 @@
+---@class FCGameVehicleCheckToolParamConfig
+---@field ParamName FString
+---@field ParamValue FString
+---@field CompareRule ECompareRule
+---@field ParamType ECustomParamType

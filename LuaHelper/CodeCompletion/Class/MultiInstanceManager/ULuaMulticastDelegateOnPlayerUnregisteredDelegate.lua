@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerUnregisteredDelegate
+---@field Add:fun(Callback:fun(InstanceID:uint64,UID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:uint64,UID:uint64),DelegateWrapper:UObject)

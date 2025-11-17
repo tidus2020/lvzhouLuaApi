@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_MoveAdditiveLayering:UAnimGraphNode_Base
+---@field Node FAnimNode_MoveAdditiveLayering

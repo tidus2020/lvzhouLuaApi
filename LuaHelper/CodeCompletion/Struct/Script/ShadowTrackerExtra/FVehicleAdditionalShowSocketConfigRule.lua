@@ -1,0 +1,4 @@
+---@class FVehicleAdditionalShowSocketConfigRule
+---@field VehicleBackPackShowScoketConfig FVehicleAdditionalShowSocketConfig
+---@field BackPackItemNum int32
+---@field Template UStaticMeshComponent

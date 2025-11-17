@@ -1,0 +1,10 @@
+---@class FOpenParachuteParticleParam
+---@field Particle UParticleSystem
+---@field SocketName FName
+---@field Transform FTransform
+---@field Sound UAkAudioEvent
+---@field bSoundUseSwitch bool
+---@field SwitchGroup FString
+---@field SwitchState FString
+---@field ContinuousSound UAkAudioEvent
+---@field OpenParachuteParticleType EOpenParachuteParticleType

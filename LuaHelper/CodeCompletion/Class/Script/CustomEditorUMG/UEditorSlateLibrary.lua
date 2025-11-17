@@ -1,0 +1,5 @@
+---@class UEditorSlateLibrary:UBlueprintFunctionLibrary
+---@field CreateEditorUserWidgetByClass fun(WidgetClass:UClass):UEditorUserWidget
+---@field OpenWindowByClass fun(WidgetClass:UClass,WindowsTitle:FText,WindowSize:FVector2D)
+---@field OpenAssetDialog fun(Config:FOpenAssetDialogConfig_BP):ULuaArrayHelper
+---@field TestFunction fun():UObject

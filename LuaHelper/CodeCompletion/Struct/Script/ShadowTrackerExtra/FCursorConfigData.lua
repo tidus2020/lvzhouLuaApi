@@ -1,0 +1,6 @@
+---@class FCursorConfigData
+---@field UseIt bool
+---@field CursorFlickerStopWithText bool
+---@field TimeShow float
+---@field TimeHide float
+---@field CursorShowText FString

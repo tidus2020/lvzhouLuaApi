@@ -1,0 +1,6 @@
+---@class EDynaConfigEnum
+---@field GameModeProperty int32
+---@field ConsoleVariable int32
+---@field ConsoleVariableByControlChannel int32
+---@field SecurityScheme int32
+---@field None int32

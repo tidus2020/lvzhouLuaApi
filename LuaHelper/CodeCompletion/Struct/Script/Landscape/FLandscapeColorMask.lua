@@ -1,0 +1,4 @@
+---@class FLandscapeColorMask
+---@field ColorMaskName FString
+---@field ColorMaskLayerList ULuaArrayHelper
+---@field LayerIndexUsed ULuaArrayHelper

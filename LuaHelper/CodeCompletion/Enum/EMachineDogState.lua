@@ -1,0 +1,6 @@
+---@class EMachineDogState
+---@field None int32
+---@field Warning int32
+---@field BeenInvaded int32
+---@field BeenHit int32
+---@field FindEnemy int32

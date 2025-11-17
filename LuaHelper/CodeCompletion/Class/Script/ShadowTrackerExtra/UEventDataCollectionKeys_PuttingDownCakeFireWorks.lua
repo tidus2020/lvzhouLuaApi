@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_PuttingDownCakeFireWorks:UEventDataCollectionKeys
+---@field GetFireWorksOpenId fun(ReturnValue:FString)
+---@field GetCakeOpenId fun(ReturnValue:FString)

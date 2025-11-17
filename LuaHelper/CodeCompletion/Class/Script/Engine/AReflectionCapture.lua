@@ -1,0 +1,4 @@
+---@class AReflectionCapture:AActor
+---@field CaptureComponent UReflectionCaptureComponent
+---@field SpriteComponent UBillboardComponent
+---@field CaptureOffsetComponent UBillboardComponent

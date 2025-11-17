@@ -1,0 +1,5 @@
+---@class UGrassViewComponent:UActorComponent
+---@field HandleTickViewLocationList:fun(LocationList:ULuaArrayHelper)
+---@field IgnoreMinViewDistanceSQ float
+---@field IgnoreMaxViewDistanceSQ float
+---@field IgnoreMaxViewAngle float

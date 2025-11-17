@@ -1,0 +1,4 @@
+---@class AAsianGameTrack:AUAERegionActor
+---@field AsianGameTrackComponent UAsianGameTrackComponent
+---@field ActorTreeLinkComponent UActorTreeLinkComponent
+---@field SaveToBlueprintComponent USaveToBlueprintComponent

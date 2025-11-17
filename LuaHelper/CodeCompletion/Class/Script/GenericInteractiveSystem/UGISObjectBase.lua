@@ -1,0 +1,24 @@
+---@class UGISObjectBase:UObject
+---@field GetComponentBase:fun():UActorComponent
+---@field GetGISInteractingActor:fun():AActor
+---@field GetGISOwnerActor:fun():AActor
+---@field GetGISOwnerComponent:fun():UObject
+---@field GetBlackBoard:fun():UUAEBlackboard
+---@field IsDedicatedServer:fun():bool
+---@field OwnerGraph UEdGraph
+---@field LastEditedDocuments ULuaArrayHelper
+---@field ParentNode UGISObjectBaseAction
+---@field NodeName FString
+---@field bReplicatesAction bool
+---@field ActionInstanceID int32
+---@field FromTemplate UGISObjectBase
+---@field bIsRootAction bool
+---@field MasterIndex int32
+---@field ParamList ULuaArrayHelper
+---@field NodeParamList ULuaArrayHelper
+---@field BlackBoard UUAEBlackboard
+---@field InteractingActor AActor
+---@field ComponentBase UActorComponent
+---@field pOwner UObject
+---@field RootAction UGISObjectBase
+---@field InstanceMap ULuaMapHelper

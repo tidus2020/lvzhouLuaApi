@@ -1,0 +1,87 @@
+---@class USTExtraPlayerAIHostComponent:UActorComponent
+---@field GetCurrTimeStamp:fun():float
+---@field ClearAllFocus:fun()
+---@field MoveToLocation:fun(Dest:FVector,AcceptanceRadius:float,bStopOnOverlap:bool,bUsePathfinding:bool,bProjectDestinationToNavigation:bool,bCanStrafe:bool,FilterClass:UClass,bAllowPartialPath:bool,bUseNavLink:bool):EPathFollowingRequestResult
+---@field GetFocusActor:fun():AActor
+---@field GetFocalPointOnActor:fun(Actor:AActor):FVector
+---@field GetFocalPoint:fun():FVector
+---@field OnGameplayTaskResourcesClaimed:fun(NewlyClaimed:FGameplayResourceSet,FreshlyReleased:FGameplayResourceSet)
+---@field OnAutonomousClientExitAIHost:fun()
+---@field OnAutonomousClientEnterAIHost:fun()
+---@field OnRep_bAIHosted:fun()
+---@field RPCClientStopFire:fun()
+---@field RPCClientStartFire:fun(ShootTargetLocation:FVector)
+---@field SetCurAttackMeEnemy:fun(NewPawn:APawn)
+---@field GetCurAIWayPoint:fun():AActor
+---@field IsCampFriendlyWith:fun(OtherCtrl:AController):bool
+---@field GetRatingDamageFiringAccuRadius:fun(PlayerController:ASTExtraPlayerController):float
+---@field UpdateAIMissShootInfo:fun(CurrentTime:float,MissRange:FVector2D,MissOnPurposeCD:float)
+---@field UseAIFeatureInfo:fun():bool
+---@field InitAI:fun(InFeatureID:int32):bool
+---@field GetAILivingRangeLimitComponent:fun():UAILivingRangeLimitComponent
+---@field GetBlackboardComponent:fun():UBlackboardComponent
+---@field PostStopAIHosting:fun()
+---@field PostStartAIHosting:fun(BTAsset:UBehaviorTree)
+---@field KickOutPlayer:fun()
+---@field ServerRequestStopAIHosting:fun()
+---@field ServerRequestStartAIHosting:fun()
+---@field StopAIHosting:fun()
+---@field StartAIHosting:fun():bool
+---@field GetOwnerPawn:fun():APawn
+---@field OnRepAIHostedDelegate ULuaMulticastDelegateOnRepAIHostedDelegate
+---@field BehaviorComp UBehaviorTreeComponent
+---@field BlackboardComp UBlackboardComponent
+---@field AIHostBTAsset UBehaviorTree
+---@field bAutoStartAIHost bool
+---@field bAutoStopAIHost bool
+---@field NoInputEnterAIHostTime uint32
+---@field KickOutTime uint32
+---@field CancelSkills ULuaArrayHelper
+---@field ClearBBKs ULuaArrayHelper
+---@field ShootingSimulatePawnRotationPeriod float
+---@field AIFeatureID int32
+---@field DefaultAIFeatureConfigID int32
+---@field AIFeatureInfo FAIFeatureInfo
+---@field AIShootMissInfo FAIShootMissInfo
+---@field shootingPoseOffsetInfo FAIShootingPoseOffsetInfo
+---@field AITargetInViewOffset FAITargetInViewOffset
+---@field AIType uint8
+---@field BindActionNames ULuaArrayHelper
+---@field BindAxisNames ULuaArrayHelper
+---@field BindAxisKeys ULuaArrayHelper
+---@field bUseDefaultDamageScale bool
+---@field DefaultDamageScale float
+---@field BehaviorTreeTickInterval float
+---@field AIFeatureInfoTableName FString
+---@field AIWeaponRangeTableName FString
+---@field AIDifficultyInfoTableName FString
+---@field AITagTableName FString
+---@field HitRateConfigNum int32
+---@field WarningNotifyComp UAIWarningNotifyComponent
+---@field PriorityChooseTargetComp UAIPriorityChooseTargetComponent
+---@field LivingRangeLimitComp UAILivingRangeLimitComponent
+---@field DefaultNavigationFilterClass UClass
+---@field InitSkillMgrComp UAIInitSkillManagerComponent
+---@field FormationComp UAIFormationComponent
+---@field LastAIWayPointID int32
+---@field CurAIWayPointID int32
+---@field bStopAILogicOnUnposses uint8
+---@field ActorLocationTetherDistance float
+---@field bAIHosted bool
+---@field bAllowStrafe uint8
+---@field bSetControlRotationFromPawnOrientation uint8
+---@field AIHostCachedData FAIHostControllerCachedData
+---@field PathFollowingComponent UPathFollowingComponent
+---@field AIControllerCachedData FAIControllerCachedData
+---@field CheckPeriod float
+---@field RandomDeviation float
+---@field ProtectCountdownTime float
+---@field SpawnEquipDelayTime float
+---@field SpawnEquipFreezeRadius float
+---@field ProtectShootRadius FVector2D
+---@field NoTouchTimeStamp float
+---@field AIHostedTime float
+---@field bIsShooting bool
+---@field AIHostDuration float
+---@field ShootingSimulatePawnRotationTime float
+---@field AIHostCount int32

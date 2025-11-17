@@ -1,0 +1,10 @@
+---@class USkillObjectInterface:UInterface
+---@field SetSelectTransforms:fun(Transforms:ULuaArrayHelper)
+---@field SetSelectTransform:fun(Transform:FTransform)
+---@field SetSelectDirection:fun(Direction:FVector)
+---@field SetSelectTargetActor:fun(Actors:ULuaArrayHelper)
+---@field IsActivating:fun():bool
+---@field CancelSkill:fun()
+---@field ActivateSkillWithoutCheck:fun()
+---@field ActivateSkill:fun()
+---@field CanActivateSkill:fun():bool

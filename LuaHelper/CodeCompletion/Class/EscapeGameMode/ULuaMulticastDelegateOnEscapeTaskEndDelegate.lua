@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEscapeTaskEndDelegate
+---@field Add:fun(Callback:fun(PlayerController:ASTExtraPlayerController,TaskID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:ASTExtraPlayerController,TaskID:int32),DelegateWrapper:UObject)

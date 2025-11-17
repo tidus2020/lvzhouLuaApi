@@ -1,0 +1,2 @@
+---@class USourceCodeAccessSettings:UObject
+---@field PreferredAccessor FString

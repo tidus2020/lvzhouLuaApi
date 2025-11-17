@@ -1,0 +1,2 @@
+---@class UUTSkillLocationPicker_Blackboard:UUTSkillLocationPicker
+---@field LocationKey FUAEBlackboardKeySelector

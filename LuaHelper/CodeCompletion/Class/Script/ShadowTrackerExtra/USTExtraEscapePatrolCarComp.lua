@@ -1,0 +1,75 @@
+---@class USTExtraEscapePatrolCarComp:UVehicleComponent
+---@field OnRep_PatrolCarBackDoorState:fun()
+---@field OnRep_AttackTarget:fun()
+---@field OnRep_AIShooterWeapon:fun()
+---@field K2_GetWeaponMeshComp:fun():UMeshComponent
+---@field StopAttack:fun()
+---@field SetAttakTarget:fun(InAttackTarget:AActor)
+---@field InitTurret:fun()
+---@field ResetAIShooterRotate:fun()
+---@field UpdateAIShooterState:fun(bActive:bool)
+---@field GetDSDoorTransform:fun():FTransform
+---@field HandleVehicleTakeDamage:fun(Damage:float)
+---@field HandleVehicleExplosionOnServer:fun()
+---@field PlayEffectAndAudio:fun()
+---@field SetPatrolCarBackDoorState:fun(InState:EPatrolCarBackDoorState)
+---@field GetPatrolCarBackDoorState:fun():EPatrolCarBackDoorState
+---@field KillAllSpawnedAI:fun()
+---@field RegisterSpawnedAI:fun(InAICharacter:ASTExtraBaseCharacter)
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field PatrolCarStopHPPercent float
+---@field PatrolCarEffectSwitchPercent float
+---@field CurrentEventState EPatrolCarEventState
+---@field IsStoppedBlackboardName FName
+---@field IsForceStoppedBlackboardName FName
+---@field SpeedModifierBlackboardName FName
+---@field VehicleSlowDownPercent float
+---@field VehiclePlayWarnSoundTime float
+---@field VehicleWarnSoundList ULuaArrayHelper
+---@field bCanPlayWarnSound bool
+---@field bUseDelayOpenBackDoor bool
+---@field DelayOpenBackDoorTime float
+---@field DoorSocketName FName
+---@field DoorBoneName FName
+---@field DoorBlockBoxExtent FVector
+---@field bDrawBackDoorInfo bool
+---@field DoorPushVelSize float
+---@field DoorBoxExtent FVector
+---@field DoorShapeCenterOffset FVector
+---@field BackDoorRotationSpeed float
+---@field BackDoorMaxRotationPitch float
+---@field CurrentDorRotationPitch float
+---@field CurrentDoorWorldOrigin FVector
+---@field CachedCarSpawner ASTSpawnerBase
+---@field SpawnEventID int32
+---@field KillMonsterDamage float
+---@field FakeCharacterClass UClass
+---@field WeaponTemplate UClass
+---@field WeaponItemTableID int32
+---@field LogicSocket FName
+---@field FakeCharacter ASTExtraSimpleCharacter
+---@field FakeCharacterName FString
+---@field AIShooterAttachSocket FName
+---@field ShootWeaponAttachSocket FName
+---@field CachedAIShooterWeapon ASTExtraShootWeapon
+---@field AttackTarget AActor
+---@field CachedAIShooterAIC AMobAIController
+---@field PitchLimit FVector2D
+---@field YawLimit FVector2D
+---@field GunRotateInterpSpeed float
+---@field GunLockAngleTime float
+---@field IsAIShooterActiveBlackboardName FName
+---@field ShooterActiveHPPercent float
+---@field ShooterStopHPPercent float
+---@field WeaponRotatePitchBoneName FName
+---@field WeaponRotateYawBoneName FName
+---@field MuzzleAnimCurrentRot FRotator
+---@field MuzzleCurrentRot FRotator
+---@field MuzzleAnimRelativeTargetRot FRotator
+---@field MuzzleRelativeTargetRot FRotator
+---@field bIsShooterFiring bool
+---@field IsAIShooterActive bool
+---@field bEnableTickUpdateVehicleEvent bool
+---@field SpawnedAISolders ULuaArrayHelper
+---@field PatrolCarBackDoorState EPatrolCarBackDoorState
+---@field CachedWeaponMeshComponent UMeshComponent

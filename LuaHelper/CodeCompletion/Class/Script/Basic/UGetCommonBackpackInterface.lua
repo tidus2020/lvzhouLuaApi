@@ -1,0 +1,4 @@
+---@class UGetCommonBackpackInterface:UInterface
+---@field GetCommonBackpackOwnerName:fun():FString
+---@field GetBattleBackpackInterface:fun():TScriptInterface
+---@field GetCommonBackpackInterface:fun():TScriptInterface

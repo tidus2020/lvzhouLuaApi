@@ -1,0 +1,2 @@
+---@class FBuffApplierFunctionWrapper
+---@field BuffApplyFunctionByConfigList ULuaArrayHelper

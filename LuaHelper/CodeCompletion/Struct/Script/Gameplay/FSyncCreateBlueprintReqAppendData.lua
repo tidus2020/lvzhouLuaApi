@@ -1,0 +1,7 @@
+---@class FSyncCreateBlueprintReqAppendData
+---@field Width float
+---@field Length float
+---@field Height int32
+---@field StructureNum int32
+---@field DecorationNum int32
+---@field WallpaperNum int32

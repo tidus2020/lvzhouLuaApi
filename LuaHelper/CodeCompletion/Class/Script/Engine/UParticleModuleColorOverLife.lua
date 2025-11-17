@@ -1,0 +1,6 @@
+---@class UParticleModuleColorOverLife:UParticleModuleColorBase
+---@field ColorOverLife FRawDistributionVector
+---@field AlphaOverLife FRawDistributionFloat
+---@field ColorOverLifeHDR FRawDistributionVector
+---@field AlphaOverLifeHDR FRawDistributionFloat
+---@field bClampAlpha uint8

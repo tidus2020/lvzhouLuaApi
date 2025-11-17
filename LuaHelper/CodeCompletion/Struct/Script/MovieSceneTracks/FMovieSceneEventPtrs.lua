@@ -1,0 +1,3 @@
+---@class FMovieSceneEventPtrs
+---@field Function UFunction
+---@field BoundObjectProperty UProperty

@@ -1,0 +1,5 @@
+---@class UWindowTitleBarArea:UContentWidget
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field bDoubleClickTogglesFullscreen bool

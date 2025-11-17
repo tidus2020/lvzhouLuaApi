@@ -1,0 +1,19 @@
+---@class UFacingTargetComponent:UActorComponent
+---@field TickFacingTarget_Implementation:fun(DeltaSeconds:float)
+---@field TickFacingTarget:fun(DeltaSeconds:float)
+---@field SetFacingComponent:fun(InFacingComponent:USceneComponent)
+---@field SetCollisionComponent:fun(InCollisionComponent:UPrimitiveComponent)
+---@field SetFacingTargetSelectableInterface:fun(InFacingTargetSelectableInterface:TScriptInterface)
+---@field OnRep_FacingTarget:fun()
+---@field OnTargetEndFaced__DelegateSignature:fun(Sender:UFacingTargetComponent)
+---@field OnTargetBeginFaced__DelegateSignature:fun(Sender:UFacingTargetComponent,FacingTarget:AActor)
+---@field OnFacedTarget__DelegateSignature:fun(Sender:UFacingTargetComponent,FacingTarget:AActor,FacingComponent:USceneComponent,DeltaRotation:FRotator)
+---@field OnFacedTarget ULuaMulticastDelegateOnFacedTarget
+---@field OnTargetBeginFaced ULuaMulticastDelegateOnTargetBeginFaced
+---@field OnTargetEndFaced ULuaMulticastDelegateOnTargetEndFaced
+---@field FacingSpeed float
+---@field bXRotationLocked bool
+---@field bYRotationLocked bool
+---@field bZRotationLocked bool
+---@field FacingTarget AActor
+---@field FacingTargetSelectableInterface TScriptInterface

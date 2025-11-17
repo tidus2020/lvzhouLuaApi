@@ -1,0 +1,23 @@
+---@class AUGCMobileSplineGroupActor:AActor
+---@field SetSplineMeshMaterial:fun(InComp:USplineMeshComponent,InStyleKey:int32,MI:UMaterialInterface)
+---@field FindSplineSameKey:fun(InLeft:UUGCMobileSplinePointComponent,InRight:UUGCMobileSplinePointComponent):int32
+---@field FindSplineSameKeyByKeys:fun(InLeft:ULuaArrayHelper,InRight:ULuaArrayHelper):int32
+---@field RefreshSpline:fun(InKey:int32)
+---@field GetSplineStyleKey:fun(InKey:int32):int32
+---@field SetSplineStyle:fun(InKey:int32,InStyleKey:int32):bool
+---@field RemovePointToSplines:fun(InKey:int32,InSplinePointComps:ULuaArrayHelper):bool
+---@field RemovePointToSpline:fun(InKey:int32,InSplinePointComp:UUGCMobileSplinePointComponent):bool
+---@field AddPointToSplines:fun(InKey:int32,InSplinePointComps:ULuaArrayHelper,InsertFront:bool):bool
+---@field AddPointToSpline:fun(InKey:int32,InSplinePointComp:UUGCMobileSplinePointComponent,InsertFront:bool):bool
+---@field RemoveSpline:fun(InKey:int32):bool
+---@field AddSpline:fun(InSplinePointComps:ULuaArrayHelper,InStyleKey:int32):int32
+---@field UpdateStyleParam:fun(InStyleKey:int32,InStyleParam:FUGCMobileSplineStyleParam)
+---@field AddNewStyleParam:fun(InStyleParam:FUGCMobileSplineStyleParam):int32
+---@field TimerHandle FTimerHandle
+---@field StylePool ULuaMapHelper
+---@field SplineCfgs ULuaMapHelper
+---@field SplineDirtyPool ULuaMapHelper
+---@field SplineMeshDirtyPool ULuaMapHelper
+---@field ParticleLineDirtyPool ULuaMapHelper
+---@field ParticlePointDirtyPool ULuaMapHelper
+---@field NextTickRefreshList ULuaArrayHelper

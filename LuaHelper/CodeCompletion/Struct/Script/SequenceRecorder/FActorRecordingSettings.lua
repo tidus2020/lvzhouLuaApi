@@ -1,0 +1,2 @@
+---@class FActorRecordingSettings
+---@field Settings ULuaArrayHelper

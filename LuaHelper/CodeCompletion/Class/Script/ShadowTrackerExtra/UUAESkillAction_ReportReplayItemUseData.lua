@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ReportReplayItemUseData:UUAESkillAction
+---@field DefineID FItemDefineID
+---@field Count int32
+---@field Status int32

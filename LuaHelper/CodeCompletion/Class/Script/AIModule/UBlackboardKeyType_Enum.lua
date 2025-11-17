@@ -1,0 +1,4 @@
+---@class UBlackboardKeyType_Enum:UBlackboardKeyType
+---@field EnumType UEnum
+---@field EnumName FString
+---@field bIsEnumNameValid uint8

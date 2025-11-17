@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerLoseDelegate
+---@field Add:fun(Callback:fun(ArenaID:int32,Loser:uint32,IsHeadShot:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ArenaID:int32,Loser:uint32,IsHeadShot:bool),DelegateWrapper:UObject)

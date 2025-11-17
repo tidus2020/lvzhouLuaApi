@@ -1,0 +1,78 @@
+---@class UProduceDropItemComponent:UActorComponent
+---@field GetDataTable:fun(TableName:FString):UUAEDataTable,FString
+---@field ClearGenerateActorList:fun()
+---@field TraceGroundPoint:fun(StartPos:FVector,IgnoreActor:AActor):FVector
+---@field SetAutoDrop:fun(bAutoDrop:bool)
+---@field GetGenerateWrapperList:fun():ULuaArrayHelper
+---@field FlushDropQueue:fun()
+---@field DropItemToGround:fun(PropData:FPickUpItemData,WrapperTrans:FTransform,bSnapToGround:bool):AActor
+---@field DropToGround:fun(PropData:FPickUpItemData,WrapperTrans:FTransform,StartPos:FVector,ShowGroundEffect:bool):AActor
+---@field RandomCircleDrop:fun(PropDatas:ULuaArrayHelper,PawnTrans:FTransform,IgnorePawn:AActor,KillerActor:AActor)
+---@field NineGridDrop:fun(PropDatas:ULuaArrayHelper,PawnTrans:FTransform,IgnorePawn:AActor,KillerActor:AActor)
+---@field DropToCommonLootBox:fun(Producer:AActor,BoxTrans:FTransform,CommonTreasureBox:ACommonTreasureBox)
+---@field DropToCommonTreasureBox:fun(Producer:AActor)
+---@field DropToTombBox:fun(PropData:ULuaArrayHelper,DeadPawn:ACharacter,BoxName:FString)
+---@field DropToTarget:fun(DefineID:FItemDefineID,Count:int32,Backpack:UBackpackComponent)
+---@field DropToTreasureBox:fun(PropData:ULuaArrayHelper,TargetActor:AActor,BoxName:FString,BoxType:EPickUpBoxType,SpawnLoc:FVector,ShouldTreasureBoxHidden:bool,InLifeTime:float,bAddToNewRegion:bool):bool
+---@field DropOutPropsToPosition:fun(PropData:ULuaArrayHelper,KillerPawn:ACharacter,DeadPawn:AActor,DestinPos:FVector,BoxName:FString)
+---@field DropOutProps:fun(PropData:ULuaArrayHelper,KillerPawn:ACharacter,DeadPawn:AActor,BoxName:FString)
+---@field StartDropToPosition:fun(DestinPos:FVector,KillerPawn:ACharacter,DeadPawn:AActor,InTraceGround:bool)
+---@field StartDrop:fun(DeadCharacter:AActor,Killer:AController)
+---@field OnPickUpDataEmptyOnServer:fun(SelfRef:AActor)
+---@field OnOwnerPawnDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field CalcDropItemListByDropRule:fun(DropRuleCfg:FDropItemConfig,DropItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetDropItemCfgList:fun(DropList:ULuaArrayHelper):FString,ULuaArrayHelper
+---@field SetDropItemLifeSpan:fun(ItemTime:int32)
+---@field SetProduceID:fun(produceID:int32)
+---@field GenerateDropItemByOwner:fun(FinalDropItems:ULuaArrayHelper):FString,ULuaArrayHelper
+---@field CustomDropRule FCustomDropRule
+---@field GroundHitInfo FHitResult
+---@field GridStep int32
+---@field Mode2RandomMax int32
+---@field OwnerPawn ASTExtraCharacter
+---@field DropItemCfgTableName FString
+---@field DropItemRuleTableName FString
+---@field pDropItemCfgTable UUAEDataTable
+---@field pDropItemRuleTable UUAEDataTable
+---@field CachedDataTable ULuaArrayHelper
+---@field UGCDropItemCfgTable UUAEDataTable
+---@field UGCDropItemRuleTable UUAEDataTable
+---@field ProduceID int32
+---@field IsDropSuc bool
+---@field DeadInventoryBoxTemplate UClass
+---@field DelayDropTime float
+---@field TombBoxLifeTime float
+---@field DropToTargetReason EBattleItemPickupReason
+---@field DropGroundEffect UParticleSystem
+---@field bUsePickUpSelfEffect bool
+---@field DropGroundEffectTransform FTransform
+---@field DropGroundItemLifeOverride float
+---@field IsAutoDrop bool
+---@field bIsIgonreSelf bool
+---@field DropGroundEffectLifeSpan float
+---@field DropGroundNetCullDistanceSquared float
+---@field DropGroundInRandomCircle bool
+---@field UseLocalCenterOffest bool
+---@field TraceUseOwnerUpDir bool
+---@field DropGroundCenterOffest FVector
+---@field DropGroundOuterCircleRadius float
+---@field DropGroundInnerCircleRadius float
+---@field DropGroundStartAndgle float
+---@field DropGroundEndAngle float
+---@field bDropGroundAngleRange bool
+---@field DropGroundAngleRangeList ULuaArrayHelper
+---@field bApplyPickUpTrace bool
+---@field bApplyBoxTrace bool
+---@field bDropGroundForceStatic bool
+---@field OpenDropGroundEffect int32
+---@field RandomDropGroundEffect int32
+---@field DropGroundItemLifeSpan float
+---@field IsDropped bool
+---@field GenerateActorList ULuaArrayHelper
+---@field MaxTraceDist float
+---@field bUseDropCurveAnim bool
+---@field bUseDropCurveAnim_DropToTombBox bool
+---@field OnItemSpawned ULuaMulticastDelegateOnItemSpawned
+---@field DropItemCurveAnimComponent UDropItemCurveAnimComponent
+---@field IsFoeceNotTrainingMode bool
+---@field DropPropQueue FDropPropQueue

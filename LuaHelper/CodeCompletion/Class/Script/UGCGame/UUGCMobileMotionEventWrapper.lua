@@ -1,0 +1,2 @@
+---@class UUGCMobileMotionEventWrapper:UUGCMobileEventWrapper
+---@field GetMotionEventIndex:fun():int32

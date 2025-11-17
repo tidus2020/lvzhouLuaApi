@@ -1,0 +1,3 @@
+---@class EAIFollowStatus
+---@field Idle int32
+---@field Follow int32

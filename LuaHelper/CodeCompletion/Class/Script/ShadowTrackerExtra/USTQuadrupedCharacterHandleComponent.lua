@@ -1,0 +1,4 @@
+---@class USTQuadrupedCharacterHandleComponent:UActorComponent
+---@field RemoveQuickSignInfo:fun(Key:FString):bool
+---@field AddQuickSignInfo:fun(Key:FString,Info:FSTQuadrupedCharacterQuickSignInfo)
+---@field ClientQuickSignInfo ULuaMapHelper

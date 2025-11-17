@@ -1,0 +1,3 @@
+---@class FUAESpotWeight
+---@field Name FName
+---@field Weight int32

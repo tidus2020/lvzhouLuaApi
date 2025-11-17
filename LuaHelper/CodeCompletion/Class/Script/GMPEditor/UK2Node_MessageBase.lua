@@ -1,0 +1,5 @@
+---@class UK2Node_MessageBase:UK2Node
+---@field MsgTag FMessageTag
+---@field ParameterTypes ULuaArrayHelper
+---@field AuthorityType uint8
+---@field bAllowLatentFuncs bool

@@ -1,0 +1,3 @@
+---@class FOBPlayerAdditionalInfo
+---@field uPlayerKey uint32
+---@field SimpleItems ULuaArrayHelper

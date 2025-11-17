@@ -1,0 +1,13 @@
+---@class ASTPopkartRaceAward:AActor
+---@field EnterAwardQueue:fun(Award:FPopRaceAwardConfig)
+---@field ProduceDropItem:fun(AwardConfig:FPopRaceAwardConfig)
+---@field ProcessDropBox:fun()
+---@field OnRep_ShowDropBox:fun()
+---@field ShowDropBox bool
+---@field BeginPlayProcessDropBox bool
+---@field DropItemDelayTime float
+---@field HideDropBoxTime float
+---@field HideDropBoxElapse float
+---@field CurDropAwardList ULuaArrayHelper
+---@field AwardInterval float
+---@field EndRaceShowTipsID int32

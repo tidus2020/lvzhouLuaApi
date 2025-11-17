@@ -1,0 +1,3 @@
+---@class FUGCMobBehaviorInitConfig
+---@field bReturnIfRangeOfActivity bool
+---@field RangeOfActivity float

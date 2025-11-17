@@ -1,0 +1,3 @@
+---@class ESTExtraDoorMachineCameraMode
+---@field Shooting int32
+---@field Driving int32

@@ -1,0 +1,6 @@
+---@class ACaveStoneActor:AUAENetActor
+---@field BrokenVelocity float
+---@field DefaultRoot USceneComponent
+---@field TotalHP float
+---@field CurHP float
+---@field bBroken float

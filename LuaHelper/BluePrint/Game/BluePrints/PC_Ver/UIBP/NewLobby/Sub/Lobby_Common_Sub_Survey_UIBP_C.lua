@@ -1,0 +1,7 @@
+---@class Lobby_Common_Sub_Survey_UIBP_C:UUAEUserWidget
+---@field Button_Survey UNewButton
+---@field CanvasPanel_Survey_Present UCanvasPanel
+---@field Image_Icon UImage
+---@field Survey_Blue Common_PC_Prompt_Item_UIBP_C
+---@field Survey_HoverBtn_State UCanvasPanel
+---@field TextBlock_Name UTextBlock

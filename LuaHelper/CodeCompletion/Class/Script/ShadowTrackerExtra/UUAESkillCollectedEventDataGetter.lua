@@ -1,0 +1,2 @@
+---@class UUAESkillCollectedEventDataGetter:UObject
+---@field GetCollectedEventDataFromEventId:fun(STExtraCharacter:ASTExtraCharacter,EventId:ECollectedEventDataEventId):FCollectedEventData

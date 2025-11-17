@@ -1,0 +1,4 @@
+---@class EAnimationMode
+---@field AnimationBlueprint int32
+---@field AnimationSingleNode int32
+---@field AnimationCustomMode int32

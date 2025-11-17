@@ -1,0 +1,1 @@
+---@class USTHorseByRidingStateComponent:USTMyriapodStateComponent

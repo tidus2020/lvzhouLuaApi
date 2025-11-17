@@ -1,0 +1,15 @@
+---@class EEasingFunc
+---@field Linear int32
+---@field Step int32
+---@field SinusoidalIn int32
+---@field SinusoidalOut int32
+---@field SinusoidalInOut int32
+---@field EaseIn int32
+---@field EaseOut int32
+---@field EaseInOut int32
+---@field ExpoIn int32
+---@field ExpoOut int32
+---@field ExpoInOut int32
+---@field CircularIn int32
+---@field CircularOut int32
+---@field CircularInOut int32

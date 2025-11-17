@@ -1,0 +1,3 @@
+---@class FNameMapping
+---@field NodeName FName
+---@field BoneName FName

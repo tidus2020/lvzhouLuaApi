@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameModeStateChangedMultiDelegate
+---@field Add:fun(Callback:fun(param:FGameModeStateChangedParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(param:FGameModeStateChangedParams),DelegateWrapper:UObject)

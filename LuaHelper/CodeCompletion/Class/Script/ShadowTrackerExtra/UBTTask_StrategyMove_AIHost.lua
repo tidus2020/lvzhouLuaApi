@@ -1,0 +1,24 @@
+---@class UBTTask_StrategyMove_AIHost:UBTTask_BlackboardBase
+---@field MoveType EAIMovePose
+---@field MovePathType EAIMoveType
+---@field SampleNumber int32
+---@field ControllPoint1 FVector2D
+---@field ControllPoint2 FVector2D
+---@field DirectionAngleRange FVector2D
+---@field MoveTargetDistRange FVector2D
+---@field ExecutionDuration FVector2D
+---@field RePlanTime float
+---@field AlwaysSuccess bool
+---@field AcceptRadius float
+---@field StopOnOverlap bool
+---@field UsePathfinding bool
+---@field bAllowStrafe bool
+---@field AllowPartialPath bool
+---@field ProjectDestinationToNavigation bool
+---@field ExceptionRandomRadius float
+---@field bCanMoveWhenNoTarget bool
+---@field bCheckWallPass bool
+---@field DebugDrawPath bool
+---@field bUseNavLink bool
+---@field bEnableCharacterAttrModifier bool
+---@field CharacterAttrModifiers ULuaArrayHelper

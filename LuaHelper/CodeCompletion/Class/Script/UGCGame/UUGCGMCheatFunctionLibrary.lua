@@ -1,0 +1,4 @@
+---@class UUGCGMCheatFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetMobBTDebugInfo fun(Mob:ACharacter,OutTreeInfo:FUGCMobBTDebugInfo,BlackBoardInfo:ULuaArrayHelper):FUGCMobBTDebugInfo:ULuaArrayHelper
+---@field GetMobCharacterClassesByPath fun(Path:FName):ULuaArrayHelper
+---@field GetMobCharacterClassesPathByPath fun(Path:FName):ULuaArrayHelper

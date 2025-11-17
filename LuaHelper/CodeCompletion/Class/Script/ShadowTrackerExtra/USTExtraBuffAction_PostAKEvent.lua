@@ -1,0 +1,6 @@
+---@class USTExtraBuffAction_PostAKEvent:USTExtraBuffAction
+---@field AkEvents ULuaArrayHelper
+---@field EventPicker UAkEventPicker
+---@field bStopOnUndo bool
+---@field AttachTo ESTExtraBuffAction_PostAKEvent_AttachTo
+---@field SoundFollowActor bool

@@ -1,0 +1,5 @@
+---@class ELoopMoveMode
+---@field ELoopMoveMode_None int32
+---@field ELoopMoveMode_NoLoop int32
+---@field ELoopMoveMode_Forward int32
+---@field ELoopMoveMode_Back int32

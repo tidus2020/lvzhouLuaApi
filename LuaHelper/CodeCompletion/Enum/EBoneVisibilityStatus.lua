@@ -1,0 +1,5 @@
+---@class EBoneVisibilityStatus
+---@field BVS_HiddenByParent int32
+---@field BVS_Visible int32
+---@field BVS_ExplicitlyHidden int32
+---@field BVS_MAX int32

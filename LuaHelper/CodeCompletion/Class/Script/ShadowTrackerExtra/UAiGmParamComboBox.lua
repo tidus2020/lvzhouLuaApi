@@ -1,0 +1,2 @@
+---@class UAiGmParamComboBox:UAiGmParamBase
+---@field ComboBoxStr UComboBoxString

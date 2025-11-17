@@ -1,0 +1,6 @@
+---@class FDeathMatchBattleData
+---@field TeamScoreDatas ULuaArrayHelper
+---@field bIsAlreadyFirstKill bool
+---@field bSentGameComingEndNotify bool
+---@field bSentHalfScoreNotify bool
+---@field bSentHalfGameTimeNotify bool

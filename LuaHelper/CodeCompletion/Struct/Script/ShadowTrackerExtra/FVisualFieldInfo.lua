@@ -1,0 +1,3 @@
+---@class FVisualFieldInfo
+---@field ViewerLayerID int32
+---@field VisualFieldMetaInfoList ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class UBTDecorator_Generic_AttrObserve_New:UBTDecorator
+---@field ObserveObject FBlackboardKeySelector
+---@field Attribute FGameAttributeContainer
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field CompareValue FCustomBlackboardProperty_Float

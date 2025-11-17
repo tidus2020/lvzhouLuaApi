@@ -1,0 +1,2 @@
+---@class FCGameTechArtWeaponPathConfigs
+---@field SeasonFolderRexPattern FString

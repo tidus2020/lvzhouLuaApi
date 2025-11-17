@@ -1,0 +1,2 @@
+---@class FSHitStopInstanceStruct
+---@field CacheMontage UAnimMontage

@@ -1,0 +1,3 @@
+---@class FNamedSlotBinding
+---@field Name FName
+---@field Content UWidget

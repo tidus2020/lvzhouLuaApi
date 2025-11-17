@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateReConnectGameStateInfoNotify
+---@field Add:fun(Callback:fun(ReConnectInfo:FReConnectGameStateInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReConnectInfo:FReConnectGameStateInfo),DelegateWrapper:UObject)

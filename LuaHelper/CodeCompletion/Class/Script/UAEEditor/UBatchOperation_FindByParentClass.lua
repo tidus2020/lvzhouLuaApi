@@ -1,0 +1,3 @@
+---@class UBatchOperation_FindByParentClass:UBatchOperationSearcher
+---@field TagClass UClass
+---@field bParentAsBaseClass bool

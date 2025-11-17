@@ -1,0 +1,2 @@
+---@class UCheckedStateBinding:UPropertyBinding
+---@field GetValue:fun():ECheckBoxState

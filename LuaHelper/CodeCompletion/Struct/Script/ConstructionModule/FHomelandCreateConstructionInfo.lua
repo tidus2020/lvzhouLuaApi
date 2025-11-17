@@ -1,0 +1,3 @@
+---@class FHomelandCreateConstructionInfo
+---@field Construction AActor
+---@field CreateTimeStamp float

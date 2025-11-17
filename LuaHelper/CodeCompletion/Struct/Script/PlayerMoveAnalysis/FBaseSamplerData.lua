@@ -1,0 +1,3 @@
+---@class FBaseSamplerData
+---@field FrameCount int32
+---@field Time int64

@@ -1,0 +1,3 @@
+---@class FCheatCommandHistory
+---@field LatestExecuteRecord FCheatCommandExecuteRecord
+---@field CommandRecordList ULuaArrayHelper

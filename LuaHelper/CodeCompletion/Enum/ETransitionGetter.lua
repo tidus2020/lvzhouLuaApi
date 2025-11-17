@@ -1,0 +1,10 @@
+---@class ETransitionGetter
+---@field AnimationAsset_GetCurrentTime int32
+---@field AnimationAsset_GetLength int32
+---@field AnimationAsset_GetCurrentTimeFraction int32
+---@field AnimationAsset_GetTimeFromEnd int32
+---@field AnimationAsset_GetTimeFromEndFraction int32
+---@field CurrentState_ElapsedTime int32
+---@field CurrentState_GetBlendWeight int32
+---@field CurrentTransitionDuration int32
+---@field ArbitraryState_GetBlendWeight int32

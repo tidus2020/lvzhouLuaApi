@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnImageChangeDelegate
+---@field Add:fun(Callback:fun(BrushChanged:FSlateBrush),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BrushChanged:FSlateBrush),DelegateWrapper:UObject)

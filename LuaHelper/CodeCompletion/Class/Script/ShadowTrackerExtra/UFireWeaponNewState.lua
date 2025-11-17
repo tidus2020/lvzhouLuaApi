@@ -1,0 +1,4 @@
+---@class UFireWeaponNewState:UFireWeaponState
+---@field GetCurrentShootingBehaviorPattern:fun():UShootingBehaviorPatternBase
+---@field ShootingBehaviorPatternTemplateMap ULuaMapHelper
+---@field CurrentShootingBehaviorPattern UShootingBehaviorPatternBase

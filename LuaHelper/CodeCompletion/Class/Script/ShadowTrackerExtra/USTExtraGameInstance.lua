@@ -1,0 +1,299 @@
+---@class USTExtraGameInstance:UUAEGameInstance
+---@field GMAutoTestUseDefaultLaunchQuality:fun(RenderQualitySetting:ERenderQuality)
+---@field GMSetRenderQuality:fun(RenderQuality:int32)
+---@field UpdatePPVMotionBlurParamPPC:fun(InEnable:bool,InPPC:UPostProcessComponent)
+---@field UpdatePPVMotionBlurParam:fun(InEnable:bool,InPPV:APostProcessVolume)
+---@field SetMotionBlurEnable:fun(InEnable:bool,InConfig:FMotionBlurConfig)
+---@field TickDepthOfFieldFade:fun(InDeltaTime:float):bool
+---@field SetDepthOfFieldFade:fun(InFadeIn:bool,InFadeSpeed:float,InConfig:FDepthOfFieldConfig)
+---@field UpdatePPVDepthOfFieldParamPPC:fun(InEnable:bool,InPPC:UPostProcessComponent)
+---@field UpdatePPVDepthOfFieldParam:fun(InEnable:bool,InPPV:APostProcessVolume)
+---@field SetDepthOfFieldEnable:fun(InEnable:bool,InConfig:FDepthOfFieldConfig)
+---@field GetAvatarStrategyManager:fun():UAvatarStrategyManager
+---@field GetGameConcernObjCollection:fun():UGameConcernObjCollection
+---@field IsPlatformSplitPakRes:fun(InPakID:ESpecialPakID):EPakSplitState
+---@field OnPostSetRenderQualityForUltimate:fun()
+---@field AddOrRemoveOnPostSetRenderQualityForUltimate:fun(bRemove:bool)
+---@field PrintMapConfig:fun()
+---@field GetEntireSwitchValue:fun(key:FString):bool
+---@field SetEntireSwitchValue:fun(key:FString,flag:bool)
+---@field UpdateDynamicConditionConfigInner:fun(InConfigName:FString)
+---@field UpdateDynamicConditionConfig fun(InConfigName:FString)
+---@field ClearCurrentConditionsInner:fun()
+---@field ClearConditionsInner:fun(InConfigName:FString)
+---@field SetConditionReadyInner:fun(InCondition:FString)
+---@field IsAllConditionReadyInner:fun():bool
+---@field ClearCurrentConditions fun()
+---@field ClearConditions fun(InConfigName:FString)
+---@field SetConditionReady fun(InCondition:FString)
+---@field IsAllConditionReady fun():bool
+---@field ReleasePlayerAvatarDynamicCacheDefaultStrategy:fun()
+---@field GetPlayerAvatarDynamicCacheDefaultStrategy:fun(InContextObj:UObject):UAvatarDynamicCacheStrategy
+---@field ResetConsoleVariable:fun(CVarType:ECVarType)
+---@field ClearConsoleVariableBunch:fun(CVarType:ECVarType)
+---@field EnableConsoleVariableBunch:fun(CVarType:ECVarType,bMapIsBigWorld:bool)
+---@field ReceiveConsoleVariableBunch_Permanent:fun(InConsoleVariablesBunch:ULuaArrayHelper)
+---@field ReceiveConsoleVariableBunch_BigWorld:fun(InConsoleVariablesBunch:ULuaArrayHelper)
+---@field SendConsoleVariableBunch:fun(CVarType:ECVarType,Connection:UNetConnection)
+---@field ResetDynaConfig:fun()
+---@field ResetDynaConfigAndDynaCVar:fun()
+---@field SetClientTravelOnAIML fun(WorldContext:UObject):bool
+---@field PostGameStage fun(StageKey:FString,StageValue:FString)
+---@field GetClientEventCenter:fun():UObject
+---@field CheckShadowReductionForResultAvatarShow:fun()
+---@field CheckShadowForResultAvatarShow:fun(InShadowQuality:int32)
+---@field GetCurPlayingReplayType:fun():EPlaybackType
+---@field UseStartupLevel:fun():bool
+---@field DumpAllSkeletalMeshMaxGpuSkinVertext:fun()
+---@field CollectExtraIDBeforeReport:fun(IDMask:int32):FString
+---@field CollectExtraMsgBeforeReport:fun(bUpStackInfo:bool):FString
+---@field ReportInfoToXpcall:fun(InfoType:FString,InMsg:FString,CallStack:FString,OpenIDStr:FString,bLuaNotCheck:bool)
+---@field ReportInfoToBuglyWithFile:fun(InfoType:FString,InMsg:FString,CallStack:FString,InFile:FString)
+---@field ReportInfoToBugly:fun(InfoType:FString,InMsg:FString,CallStack:FString)
+---@field OnStartAutoTest:fun()
+---@field OnStopAutoTest:fun()
+---@field SetHZBMobileState:fun()
+---@field IsPlayingAnyPlayback:fun():bool
+---@field isUsingAssumedNameInReplay:fun():bool
+---@field IsFastForwardingReplay:fun():bool
+---@field IsPlayingReplayOfType:fun(ReplayType:EPlaybackType):bool
+---@field IsRecordingReplayOfType:fun(ReplayType:EPlaybackType):bool
+---@field StopRecordingReplayByType:fun(ReplayType:EPlaybackType):bool
+---@field StartRecordingReplayByType:fun(ReplayType:EPlaybackType,bSkipConditionCheck:bool,RecordCondition:EPBRecordCond,TargetName:FString):bool
+---@field TryStopRecordingReplayOnFinishState:fun()
+---@field TryStartRecordingReplayOnFightStateOrReadyState:fun()
+---@field GetAnyRecordingPlayback:fun():UGameReplay
+---@field GetAnyPlayingPlayback:fun():UGameReplay
+---@field GetLivePlayback:fun():ULivePlayback
+---@field GetObPlayback:fun():UObPlayback
+---@field GetCompletePlayback:fun():UCompletePlayback
+---@field ClearPVideoStrategicCache:fun()
+---@field GetAssetRefStrategicManager:fun():UAssetRefStrategicManager
+---@field GetReplayCameraDataManager:fun():UReplayCameraDataManager
+---@field GetSkeletalDataManager:fun():UReplay_SkeletalData_Manager
+---@field GetWonderfulPlayback:fun():UWonderfulPlayback
+---@field GetDeathPlayback:fun():UDeathPlayback
+---@field GetWonderfulRecordingCut:fun():UWonderfulRecordingCut
+---@field RunLuaTest:fun()
+---@field ProfileShot:fun()
+---@field IsFoldingScreenDevice:fun(baseValue:float):bool
+---@field GetGetActiveProfileName fun():FString
+---@field SupportTournamentMap:fun():bool
+---@field IsSupportVerySmooth:fun():bool
+---@field SetVulkanSwitch:fun(flag:bool)
+---@field GetVulkanSwitch:fun():bool
+---@field IsVukanRealOpen:fun():bool
+---@field IsSupportVulkan:fun():bool
+---@field GetDefaultSoundEffectQuality:fun():bool
+---@field IsSupportCivilVoiceDevice:fun():bool
+---@field IsSupportSwitchSoundEffectQuality:fun():bool
+---@field ReSetFOVScreenSizeCullingFactor:fun()
+---@field SetFOVScreenSizeCullingFactorNoClamp:fun(FOV:float)
+---@field SetFOVScreenSizeCullingFactor:fun(FOV:float)
+---@field RefuseRenderForLowFPS:fun()
+---@field RenderForLowFPS:fun()
+---@field GetStaticInstance fun():USTExtraGameInstance
+---@field GetInstance fun(WorldContext:UObject):USTExtraGameInstance
+---@field OnAutoTestTriggleClosed:fun()
+---@field OnAutoTestTriggleOpen:fun()
+---@field IsSupportTagCulling:fun():bool
+---@field GetAutoRunPassWD fun():FString
+---@field GetAutoRunAccount fun():FString
+---@field GetAutoRunTestServerIdx fun():int32
+---@field GetAutoRunLuaTest fun():FString
+---@field SetCustomRouteLine fun()
+---@field SetDeviceNum4WebGM fun()
+---@field IsAutoRunTestGameBindCompoment fun():bool
+---@field IsAutoRunTestGame fun():bool
+---@field QuitGame:fun()
+---@field EnableStreamingLevelLOD:fun(bEnable:bool)
+---@field SetWorldCompositionRelativeDistance:fun(LODIndex:int32,distance:float)
+---@field GMStandalone:fun(map:FString)
+---@field AutoActiveVerySmoothRenderItems:fun(forceClose:bool)
+---@field AutoActiveUltralHighRenderItems:fun()
+---@field AutoActiveLDR:fun()
+---@field ActiveDynamicStyle:fun(bSet:bool,type:ERenderDynamicStyle,InterpSpeed:float,bNeedDestroyComp:bool)
+---@field ActiveNightVisionCombine:fun(bSet:bool,level:ERenderStyle)
+---@field ActiveNightVision:fun(bSet:bool)
+---@field ActiveStyle_ACESForDynamicRender:fun(type:ERenderDynamicStyle,InterpSpeed:float,DeltaTime:float):bool
+---@field ActiveStyle_PPForDynamicRender:fun(type:ERenderDynamicStyle,InterpSpeed:float,DeltaTime:float):bool
+---@field ActiveStyle_PP:fun(level:ERenderStyle)
+---@field ActiveStyle:fun(level:ERenderStyle)
+---@field ActiveMSAA:fun(bOpenMSAA:bool)
+---@field SetUserSetingMobilceContentSCale:fun(mcs:float)
+---@field GetApplyingShadowQuality:fun():bool
+---@field GetUserSetingShadowQuality:fun():bool
+---@field SetUserSetingShadowQuality:fun(bShadow:bool)
+---@field IsOpenMSAA:fun():bool
+---@field IsSupportMSAA:fun():bool
+---@field IsSupportEnhancement:fun():bool
+---@field IsOpenHDR:fun():bool
+---@field IsSupportLDR:fun():bool
+---@field GetUserQualitySettingLevel:fun():int32
+---@field GetDeviceUpdateVersionFlag:fun():int32
+---@field GetDeviceMaxFPSByDeviceLevel:fun(renderlevel:ERenderQuality,isClassic:bool):int32
+---@field GetDeviceTCQualityGrade:fun():int32
+---@field GetDeviceMaxSupportLevel:fun():ERenderQuality
+---@field GetDefaultFPS:fun():int32
+---@field GetDeviceLevel:fun():int32
+---@field GetDeviceLimit:fun():int32
+---@field ExecuteCMD:fun(CMDkey:FString,CMDvalue:FString)
+---@field DeleteSavedFiles:fun(allfilesSaved:bool):bool
+---@field CloseSequenceConfig:fun()
+---@field OpenSequenceConfig:fun()
+---@field IsRenderQualityHigherThen:fun(InRenderQuality:ERenderQuality,bIncludeEqual:bool):bool
+---@field GetDefaultRenderQualityTA:fun():ERenderQuality
+---@field InitRenderQualityLastSetTA:fun(TASetting:FRenderQualitySettings)
+---@field IsInTournamentMap:fun():bool
+---@field IsTournamentSettingOpen:fun():bool
+---@field ReSetRenderQuality:fun()
+---@field GetIsFirstInitWaterReflectionSetting:fun():bool
+---@field GetWaterReflectionSetting:fun():bool
+---@field SetWaterReflectionSetting:fun(bDoOpen:bool)
+---@field GetSoundEffectQuality:fun():int32
+---@field SetSoundEffectQuality:fun(type:int32):bool
+---@field GetPakResState:fun(InPakID:ESpecialPakID):EPakResState
+---@field IsUltimateHighRenderQuality:fun():bool
+---@field GetRenderQualityApplying:fun(isClassic:bool):FRenderQualitySettings
+---@field GetRenderQualityLastSet:fun(isClassic:bool):FRenderQualitySettings
+---@field ReSetRenderStyle:fun()
+---@field SetRenderQuality:fun(renderQualitySettings:FRenderQualitySettings)
+---@field TestReadBattleItemTable:fun()
+---@field GetStatFileName:fun(OutSettingString:FString):FString
+---@field PreSetRenderQuality:fun(renderQualitySettings:FRenderQualitySettings,renderLevelChanged:bool):bool
+---@field IsSupportSwitchRenderLevelRuntime:fun():bool
+---@field PostProcessComponentActiveChanged__DelegateSignature:fun(InOld:UPostProcessComponent,InNew:UPostProcessComponent)
+---@field PostProcessVolumeActiveChanged__DelegateSignature:fun(InOld:APostProcessVolume,InNew:APostProcessVolume)
+---@field AllConditionReadyDel__DelegateSignature:fun(ConfigName:FString)
+---@field SingleConditionReadyDel__DelegateSignature:fun(InCondition:FString)
+---@field PostSetRenderQuality__DelegateSignature:fun()
+---@field PreRenderSettingsByMap__DelegateSignature:fun()
+---@field ReplayLivePreLoadMapPendingFinish__DelegateSignature:fun()
+---@field ReplayBeginRecordingDelegate__DelegateSignature:fun()
+---@field ApplyingFPSChanged__DelegateSignature:fun()
+---@field ApplyingShadowChanged__DelegateSignature:fun(bApplyingShadow:bool)
+---@field WaterReflectionSettingChanged__DelegateSignature:fun(bOpenWaterReflection:bool)
+---@field UserMsaaSettingChanged__DelegateSignature:fun(UserMsaaSetting:bool)
+---@field UserQualitySettingChanged__DelegateSignature:fun(UserQualitySettingLevel:int32)
+---@field OnUserQualitySettingChanged ULuaMulticastDelegateOnUserQualitySettingChanged
+---@field OnUserMsaaSettingChanged ULuaMulticastDelegateOnUserMsaaSettingChanged
+---@field OnWaterReflectionSettingChanged ULuaMulticastDelegateOnWaterReflectionSettingChanged
+---@field OnReplayBeginRecordingDelegate ULuaMulticastDelegateOnReplayBeginRecordingDelegate
+---@field OnPreRenderSettingsByMap ULuaMulticastDelegateOnPreRenderSettingsByMap
+---@field OnPostSetRenderQuality ULuaMulticastDelegateOnPostSetRenderQuality
+---@field OnApplyingShadowChanged ULuaMulticastDelegateOnApplyingShadowChanged
+---@field OnFApplyingFPSChanged ULuaMulticastDelegateOnFApplyingFPSChanged
+---@field LobbyMapName FString
+---@field renderQualitySettingsLastSet FRenderQualitySettings
+---@field renderQualitySettingsApplying FRenderQualitySettings
+---@field renderQualitySettingsInit FRenderQualitySettings
+---@field Userdetailsetting FUserDetailSetting
+---@field renderQualitySettingsLastSetTA FRenderQualitySettings
+---@field renderQualitySettingsInitTA FRenderQualitySettings
+---@field ExeCmdSwitch bool
+---@field LobbyRenderSwitch bool
+---@field LobbyRenderSwitchLow bool
+---@field LobbyRenderSwitchMid bool
+---@field LobbyRenderSwitchHigh bool
+---@field bUseUGCSwitchesInMap bool
+---@field SwitchesInMaps ULuaArrayHelper
+---@field SwitchesInDefaultMap ULuaArrayHelper
+---@field PostActiveStyles ULuaArrayHelper
+---@field DefaultPostActiveStyle ULuaArrayHelper
+---@field LobbyBackupRenderSettings ULuaArrayHelper
+---@field LobbyRenderSettingsHigh ULuaArrayHelper
+---@field LobbyRenderSettingsMid ULuaArrayHelper
+---@field LobbyRenderSettingsLow ULuaArrayHelper
+---@field LobbyRenderSettingsPC ULuaArrayHelper
+---@field LowFPSBackupRenderSettings ULuaArrayHelper
+---@field LowFPSRenderSettingProfileHigh ULuaArrayHelper
+---@field LowFPSRenderSettingProfileMid ULuaArrayHelper
+---@field MobileHDROpenConfig ULuaArrayHelper
+---@field MobileHDRCloseConfig ULuaArrayHelper
+---@field TournamentMobileHDROpenConfig ULuaArrayHelper
+---@field TournamentMobileHDRCloseConfig ULuaArrayHelper
+---@field MobileUltralHighOpenConfig ULuaArrayHelper
+---@field MobileUltralHighCloseConfig ULuaArrayHelper
+---@field MobileVerySmoothOpenConfig ULuaArrayHelper
+---@field MobileVerySmoothCloseConfig ULuaArrayHelper
+---@field TournamentMobileUltralHighOpenConfig ULuaArrayHelper
+---@field TournamentMobileUltralHighCloseConfig ULuaArrayHelper
+---@field MobileFXAAOpenConfig ULuaArrayHelper
+---@field MobileFXAACloseConfig ULuaArrayHelper
+---@field MobileMSAAOpenConfig ULuaArrayHelper
+---@field Mobile2xMSAAOpenConfig ULuaArrayHelper
+---@field MobileMSAACloseConfig ULuaArrayHelper
+---@field MobilePPOpenConfig ULuaArrayHelper
+---@field MobilePPCloseConfig ULuaArrayHelper
+---@field TournamentMobilePPOpenConfig ULuaArrayHelper
+---@field TournamentMobilePPCloseConfig ULuaArrayHelper
+---@field RePairDeleteDir ULuaArrayHelper
+---@field AllowHighFpsInHighArtQuality bool
+---@field RenderStyleParamsInMaps ULuaArrayHelper
+---@field HighLevelSequenceOpenConfig ULuaArrayHelper
+---@field MiddleLevelSequenceOpenConfig ULuaArrayHelper
+---@field LowLevelSequenceOpenConfig ULuaArrayHelper
+---@field HighLevelSequenceCloseConfig ULuaArrayHelper
+---@field MiddleLevelSequenceCloseConfig ULuaArrayHelper
+---@field LowLevelSequenceCloseConfig ULuaArrayHelper
+---@field CachedDifferentCommand ULuaArrayHelper
+---@field ObjectDecorator FRemoteDecorator
+---@field NeedWaitLevelFlushFinished bool
+---@field CachedDirLightComp UDirectionalLightComponent
+---@field AutoTestTriggle bool
+---@field DeviceNum4WebGM FString
+---@field CustomLineStr FString
+---@field FOVRange FVector2D
+---@field FOVScreenSizeCullingFactorRange FVector2D
+---@field FOVStandFirstPersionOnPC float
+---@field FOVStandThirdPersionOnPC float
+---@field bFOVChanged bool
+---@field SwimRotateX float
+---@field IsCutdownForHighTemp uint8
+---@field WonderfulRecordingCut UWonderfulRecordingCut
+---@field DeathPlayback UDeathPlayback
+---@field IngamePlayback UIngameMemoryPlayback
+---@field SkeletalDataManager UReplay_SkeletalData_Manager
+---@field ReplayCameraDataManager UReplayCameraDataManager
+---@field AssetRefStrategicManager UAssetRefStrategicManager
+---@field CompletePlayback UCompletePlayback
+---@field WonderfulPlayback UWonderfulPlayback
+---@field ObPlayback UObPlayback
+---@field LivePlayback ULivePlayback
+---@field PVCachePath FString
+---@field ACConfig UAntiCheatConfig
+---@field FeatureSetCollection UFeatureSetCollection
+---@field AvatarVisibilityCollection UAvatarVisibilityCollection
+---@field AvatarVisibilityCollectionClassPath FString
+---@field FrequencyAccessActorMap ULuaMapHelper
+---@field ObjectPoolConfigs ULuaArrayHelper
+---@field IngameMemoryPlaybackClassPath FString
+---@field bOpenStartupLevel bool
+---@field FadeInfo FFadeDynamicStyleInfo
+---@field DefaultGray float
+---@field ResultAvatarShadowRenderSettingsHigh ULuaArrayHelper
+---@field ResultAvatarShadowRenderSettingsMid ULuaArrayHelper
+---@field ResultAvatarShadowRenderSettingsLow ULuaArrayHelper
+---@field UILeakWhiteList ULuaArrayHelper
+---@field ObjectLeakFilterClassList ULuaArrayHelper
+---@field ClientEventCenterIns UObject
+---@field AvatarDynamicCacheStrategy_Player_DefaultCalssPath FString
+---@field AvatarDynamicCacheStrategy_Player_Default UAvatarDynamicCacheStrategy
+---@field OnSingleConditionReady ULuaMulticastDelegateOnSingleConditionReady
+---@field OnAllConditionReady ULuaMulticastDelegateOnAllConditionReady
+---@field OnSingleConditionSetReady ULuaMulticastDelegateOnSingleConditionSetReady
+---@field DynamicConditionConfigs ULuaArrayHelper
+---@field MapConfigToPrint ULuaArrayHelper
+---@field EntireSwitchMap ULuaMapHelper
+---@field GameConcernObjCollection UGameConcernObjCollection
+---@field AvatarStrategyManager UAvatarStrategyManager
+---@field BattleItemValidator UBattleItemValidator
+---@field PPVConfigMap ULuaMapHelper
+---@field DepthOfFieldConfigList ULuaArrayHelper
+---@field DepthOfFieldFadeList ULuaArrayHelper
+---@field CurrentActivePPV APostProcessVolume
+---@field CurrentActivePPC UPostProcessComponent
+---@field PostProcessVolumeActiveChanged ULuaMulticastDelegatePostProcessVolumeActiveChanged
+---@field PostProcessComponentActiveChanged ULuaMulticastDelegatePostProcessComponentActiveChanged
+---@field MotionBlurConfigList ULuaArrayHelper
+---@field PPVMotionBlurConfigMap ULuaMapHelper

@@ -1,0 +1,6 @@
+---@class UCustomCondition_SpaceQuery:UUAESkillCondition
+---@field QueryActorClass UClass
+---@field bDSOnly bool
+---@field RotationOffset FRotator
+---@field LocationOffset FVector
+---@field bUseNativePassCondition bool

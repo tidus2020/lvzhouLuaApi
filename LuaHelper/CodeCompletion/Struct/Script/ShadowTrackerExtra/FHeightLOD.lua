@@ -1,0 +1,3 @@
+---@class FHeightLOD
+---@field Height float
+---@field LOD int32

@@ -1,0 +1,2 @@
+---@class BP_ArmsRaceWeaponManagerComponent_fpp_C:UArmsRaceWeaponManagerComponent
+---@field GroupTipsConfig ULuaArrayHelper

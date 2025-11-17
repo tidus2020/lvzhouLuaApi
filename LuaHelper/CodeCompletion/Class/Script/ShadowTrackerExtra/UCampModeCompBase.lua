@@ -1,0 +1,24 @@
+---@class UCampModeCompBase:UGameModeBaseComponent
+---@field GetCampActor:fun(CampID:uint8):ACampActor
+---@field GMKillAllPlayer:fun(CampID:uint8)
+---@field CheckGameEnd:fun():bool
+---@field IsWinCamp:fun(CampID:uint8):bool
+---@field UpdateCampDead:fun(CampID:uint8)
+---@field GetReverseDeadOrder:fun(CampID:uint8):uint8
+---@field UpdateRealCampNum:fun()
+---@field GetSurviveCampNum:fun():uint8
+---@field OnTeamBattleResultBatch:fun(InTeamIDList:ULuaArrayHelper)
+---@field OnTeamBattleResult:fun(InTeamID:int32)
+---@field OnHandleGameModeStateChanged:fun(Params:FGameModeStateChangedParams)
+---@field CreateCampActor:fun()
+---@field OnGameModeInitFinished:fun()
+---@field GetCampType:fun():uint8
+---@field Init:fun()
+---@field CampActorPath FString
+---@field CampType uint8
+---@field UseCampModeName bool
+---@field DefaultCampModeName FString
+---@field CampModeNameMap ULuaMapHelper
+---@field CampActorList ULuaArrayHelper
+---@field DeadCampQueue ULuaArrayHelper
+---@field RealCampNum uint8

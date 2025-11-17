@@ -1,0 +1,3 @@
+---@class UBTService_RefreshBuildMaterials:UBTService
+---@field BuildActorRefreshDatas ULuaArrayHelper
+---@field IsNotSeeTargetTime float

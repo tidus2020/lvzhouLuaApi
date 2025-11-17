@@ -1,0 +1,2 @@
+---@class UUAEDsDependenciesCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

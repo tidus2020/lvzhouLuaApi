@@ -1,0 +1,8 @@
+---@class UUniversalTaskUtil:UBlueprintFunctionLibrary
+---@field CopyPropertyValue fun(Property:UProperty,SrcObj:UObject,DstObj:UObject)
+---@field UpdateModifiedProperties fun(DuplicatedBaseTask:UUniversalTask,DerivedTask:UUniversalTask)
+---@field RegisterEvent fun(WorldActor:AActor,InTask:UUniversalTask)
+---@field CreateSharedBlackboardInstance fun(Owner:UObject,SharedBlackboardAsset:USharedBlackboardAsset):UUniversalTaskBlackboard
+---@field CreateTaskIntanceByDefaultObject fun(OwnerActor:AActor,DefaultTaskObject:UUniversalTask):UUniversalTask
+---@field CreateCheckTaskIntance fun(Owner:UObject,TaskObject:UObject):UGameCheckTask
+---@field CreateTaskIntance fun(OwnerActor:AActor,TaskClassPath:FString,InTaskID:int32,InTaskTypeID:int32,IsDuplicatedTask:bool):UUniversalTask

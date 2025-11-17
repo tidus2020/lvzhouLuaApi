@@ -1,0 +1,58 @@
+---@class UVehicleAttachToVehicleComponent:UVehicleComponent
+---@field UpdateAttachToVehicleShapesTransform:fun(ForceUpdate:bool)
+---@field AfterVehicleOverridePhysX:fun()
+---@field FindCanAttachVehicle:fun():ASTExtraVehicleBase
+---@field MulticastDrawDebugBox:fun(Center:FVector,Extent:FVector,Rotation:FQuat,Color:FColor,bPersistentLines:bool,LifeTime:float,DepthPriority:uint8,Thickness:float)
+---@field CheckPositionIsValid:fun(Pos:FVector,Extend:FVector,AttachVehicle:ASTExtraVehicleBase,ShouldIgnoreAttachToVehicle:bool):bool
+---@field GetFinalLeaveActorLocationAndRotation:fun(LeavePosition:FVector,LeaveRotation:FRotator):FVector:FRotator
+---@field GetLeaveLocation:fun(Row:EAttachVehicleLeavePos,Line:EAttachVehicleLeavePos,Floor:EAttachVehicleLeavePos):FVector
+---@field FindProperLeavePosition:fun(LeavePos:FVector):bool,FVector
+---@field CheckAttachHaveEnoughSpace:fun():bool
+---@field ModifyOwnerVehicleShapeCollisionAndQueryFlag:fun(Enable:bool)
+---@field GetVehicleAttachTo:fun():ASTExtraVehicleBase
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field ForceSyncUpdateAttachedShape:fun()
+---@field OnRep_VehicleAttachToBP:fun()
+---@field OnRep_VehicleAttachTo:fun()
+---@field AttachToVehicleChange_Both:fun(IsAttachment:bool)
+---@field AttachToVehicleChange_Client:fun(IsAttachment:bool)
+---@field AttachToVehicleChange_Server:fun(IsAttachment:bool)
+---@field CheckCanDetachFromOtherVehicle:fun():bool
+---@field CheckCanAttachToOtherVehicleBP:fun(InVehicle:ASTExtraVehicleBase,ShowTips:bool):bool
+---@field CheckCanAttachToOtherVehicle:fun(InVehicle:ASTExtraVehicleBase,ShowTips:bool):bool
+---@field ForceDetach:fun()
+---@field ReqDettachFromOtherVehicle:fun()
+---@field ReqAttachToOtherVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field SetVehicleAttachTo:fun(InVehicle:ASTExtraVehicleBase)
+---@field VehicleAttachToInfo FVehicleAttachedToInfo
+---@field VehicleAttachSocketName FName
+---@field DriverIndexAfterAttach int32
+---@field AttachOffset FVector
+---@field EnoughSpaceCheckBoxExtend_Attach FVector
+---@field ShouldMakeAttachedVehicleNotIgnorePassengerBullet bool
+---@field FindCanAttachSphereRadius float
+---@field FindCanAttachViewValidAngle float
+---@field FindAttachVehicleCheckBoxExtend FVector
+---@field VehicleFireworkClass UClass
+---@field EnoughSpaceCheckBoxExtend_Detach FVector
+---@field EnoughSpaceCheckOutsideExtend FVector
+---@field LeavePosUndergroundLineTraceHeight float
+---@field ShouldCreateShapeAfterAttached bool
+---@field AttachToVehicleCreatePhysicsAsset UPhysicsAsset
+---@field ShouldUpdateAttachedShape bool
+---@field ShouldBeCommonHP bool
+---@field ShouldFindLeavePosWhenDetach bool
+---@field ShouldUpdateIdentityBoxAfterAttach bool
+---@field AttachVehicleCollisionEnableType_OriginShape EAttachVehicleShapeCollisionEnableType
+---@field AttachVehicleCollisionEnableType_CreateShape EAttachVehicleShapeCollisionEnableType
+---@field AttachVehicleShapeControlType EAttachVehicleShapeControlType
+---@field TipsID_CanBeAttachedByOtherVehicle int32
+---@field TipsID_HasAttached int32
+---@field TipsID_CantFindSocket int32
+---@field TipsID_CantAttachedDestroyedVehicle int32
+---@field TipsID_OwnerVehicleHasDestroyed int32
+---@field TipsID_NotEnoughSpace int32
+---@field OnVehicleAttachToAnotherVehicle ULuaMulticastDelegateOnVehicleAttachToAnotherVehicle
+---@field OnVehicleDetachFromAnotherVehicle ULuaMulticastDelegateOnVehicleDetachFromAnotherVehicle
+---@field LastAttachedVehicle ASTExtraVehicleBase
+---@field OwnerVehicle ASTExtraVehicleBase

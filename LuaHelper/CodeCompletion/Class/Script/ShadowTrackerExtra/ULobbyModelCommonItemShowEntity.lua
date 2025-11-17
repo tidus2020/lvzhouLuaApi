@@ -1,0 +1,15 @@
+---@class ULobbyModelCommonItemShowEntity:ULobbyModelShowEntity
+---@field CreateAndApplyOneMeshComp:fun(battleItemHandleBase:UBackpackLobbyItemHandle,fatherComp:USceneComponent,SocketName:FName,SocketTrans:FTransform):UMeshComponent
+---@field ApplyParticleEffect:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent)
+---@field ApplyMateriaByHandle:fun(battleItemHandleBase:UBattleItemHandleBase,MeshComp:UMeshComponent)
+---@field GetMeshObjByHandle:fun(battleItemHandleBase:UBackpackLobbyItemHandle):UObject
+---@field ClearEntity:fun()
+---@field CanPutOnComponent:fun(resID:int32):bool
+---@field PlayAnimOrMontage:fun(animPath:FString,animType:int32):float
+---@field PlayItemMontage:fun(animPath:FString,animType:int32)
+---@field ApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ApplyMeshComp:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent,fatherEntity:ULobbyModelShowEntity,SocketName:FName)
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field Init:fun(showActor:ALobbyItemShowActor)
+---@field Socket2MeshComponentMap ULuaMapHelper
+---@field FatherMeshComp UMeshComponent

@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionSyncData
+---@field SyncID int32
+---@field WorldTime double
+---@field EssentialDataList ULuaArrayHelper

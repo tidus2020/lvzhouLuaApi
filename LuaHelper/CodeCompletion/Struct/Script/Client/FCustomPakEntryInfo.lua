@@ -1,0 +1,4 @@
+---@class FCustomPakEntryInfo
+---@field bExist bool
+---@field bEncrypted bool
+---@field CompressionMethod int32

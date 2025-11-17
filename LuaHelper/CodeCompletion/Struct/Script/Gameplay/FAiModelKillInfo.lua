@@ -1,0 +1,8 @@
+---@class FAiModelKillInfo
+---@field UID uint64
+---@field KillTime float
+---@field IsAi bool
+---@field ModelAiType int32
+---@field bIsFatal bool
+---@field KillConsumeTime float
+---@field DamageToKiller float

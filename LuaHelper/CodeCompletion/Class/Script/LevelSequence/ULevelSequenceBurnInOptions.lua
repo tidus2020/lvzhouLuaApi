@@ -1,0 +1,4 @@
+---@class ULevelSequenceBurnInOptions:UObject
+---@field bUseBurnIn bool
+---@field BurnInClass FSoftClassPath
+---@field Settings ULevelSequenceBurnInInitSettings

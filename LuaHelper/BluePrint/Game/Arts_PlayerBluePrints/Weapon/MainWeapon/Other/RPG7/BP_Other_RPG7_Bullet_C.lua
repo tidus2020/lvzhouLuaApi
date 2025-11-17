@@ -1,0 +1,6 @@
+---@class BP_Other_RPG7_Bullet_C:AExplosionProjectileBullet
+---@field HandleRecycle:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field UserConstructionScript:fun()
+---@field ParticleSystem UParticleSystemComponent
+---@field Ak UAkComponent
+---@field StaticMesh UStaticMeshComponent

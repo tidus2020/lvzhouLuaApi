@@ -1,0 +1,5 @@
+---@class FGameTerminatorInfo
+---@field LastKillerPlayerKey uint32
+---@field LastDeadPlayerKey uint32
+---@field GameTerminatorPlayerKey uint32
+---@field DamageType int32

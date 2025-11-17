@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanRescueOtherChange
+---@field Add:fun(Callback:fun(OwnerPawn:ACharacter,RescuedPawn:ACharacter,IsTurnInto:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerPawn:ACharacter,RescuedPawn:ACharacter,IsTurnInto:bool),DelegateWrapper:UObject)

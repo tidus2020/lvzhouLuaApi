@@ -1,0 +1,2 @@
+---@class UAndroidCommonDeviceProfileMatchingRules:UObject
+---@field GradeMatchProfile ULuaArrayHelper

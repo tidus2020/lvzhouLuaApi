@@ -1,0 +1,3 @@
+---@class FDropItemPositionInfo
+---@field SourcePos FVector
+---@field TargetPos FVector

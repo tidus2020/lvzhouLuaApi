@@ -1,0 +1,18 @@
+---@class MobileEditor_SkyBox_But_UIBP_C:UUAEUserWidget
+---@field NewButton_Confirm UNewButton
+---@field NewButton_CreateTrans UNewButton
+---@field NewButton_PreviewTrans UNewButton
+---@field NewButton_StopPreview UNewButton
+---@field TextBlock_0 UTextBlock
+---@field TextBlock_1 UTextBlock
+---@field TextBlock_2 UTextBlock
+---@field TextBlock_3 UTextBlock
+---@field TextBlock_NameNo UTextBlock
+---@field TextBlock_NameOK UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But03_UIBP_C_0 UGCM_But03_UIBP_C
+---@field UGCM_But03_UIBP_C_1 UGCM_But03_UIBP_C
+---@field UGCM_But03_UIBP_C_2 UGCM_But03_UIBP_C
+---@field UGCM_But04Disable_UIBP UGCM_But04Disable_UIBP_C
+---@field UGCM_But04Disable_UIBP_C_0 UGCM_But04Disable_UIBP_C
+---@field WidgetSwitcher_Test UWidgetSwitcher

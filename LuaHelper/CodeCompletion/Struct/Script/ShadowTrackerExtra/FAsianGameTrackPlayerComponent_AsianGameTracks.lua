@@ -1,0 +1,2 @@
+---@class FAsianGameTrackPlayerComponent_AsianGameTracks
+---@field AsianGameTracks ULuaSetHelper

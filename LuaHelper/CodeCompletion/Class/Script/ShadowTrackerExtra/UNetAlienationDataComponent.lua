@@ -1,0 +1,15 @@
+---@class UNetAlienationDataComponent:UActorComponent
+---@field HandleObChange:fun()
+---@field MarkPendingNetUpdate:fun(InData:UNetAlienationData)
+---@field RemoveAlienationDataByClass:fun(Data:UNetAlienationData)
+---@field GetAlienationDataByClass:fun(Class:UClass):ULuaArrayHelper
+---@field CreateAlienationDataByClass:fun(Class:UClass):UNetAlienationData
+---@field OnAlienationDataChange ULuaMulticastDelegateOnAlienationDataChange
+---@field OnAlienationDataChangeNew ULuaMulticastDelegateOnAlienationDataChangeNew
+---@field NetAlienationDataArray ULuaArrayHelper
+---@field NetAlienationLocalDataArray ULuaArrayHelper
+---@field NetAlienationViaPCDataArray ULuaArrayHelper
+---@field LocalPendingNetUpdateObjs ULuaSetHelper
+---@field InitializeNetDataClassConfig ULuaArrayHelper
+---@field bUseLocalPendingNetUpdate bool
+---@field bRepNetAlienDataViaPC bool

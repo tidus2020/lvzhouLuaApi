@@ -1,0 +1,10 @@
+---@class UPhotonDestructibleInstancedSurfaceComponent:UHierarchicalInstancedStaticMeshComponent
+---@field Client_OnProcessHit:fun(HitData:FPhotonDestructibleSurfaceHitData)
+---@field OnRep_SurfaceNetData:fun()
+---@field Server_ProcessHit:fun(HitData:FPhotonDestructibleSurfaceHitData)
+---@field MaskUAxis EFracturedAxis
+---@field MaskVAxis EFracturedAxis
+---@field Texture2DArrayMaterial UMaterialInterface
+---@field AtlasMaterial UMaterialInterface
+---@field SurfaceNetData FPDSurfaceNetData
+---@field TargetPuppetGUID ULuaArrayHelper

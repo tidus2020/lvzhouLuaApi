@@ -1,0 +1,6 @@
+---@class UBTTask_PlayAnimation:UBTTaskNode
+---@field AnimationToPlay UAnimationAsset
+---@field bLooping uint8
+---@field bNonBlocking uint8
+---@field MyOwnerComp UBehaviorTreeComponent
+---@field CachedSkelMesh USkeletalMeshComponent

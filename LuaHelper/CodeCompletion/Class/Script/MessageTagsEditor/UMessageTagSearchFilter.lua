@@ -1,0 +1,1 @@
+---@class UMessageTagSearchFilter:UContentBrowserFrontEndFilterExtension

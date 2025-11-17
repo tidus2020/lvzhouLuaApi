@@ -1,0 +1,30 @@
+---@class UBorder:UContentWidget
+---@field SetDesiredSizeScale:fun(InScale:FVector2D)
+---@field GetDynamicMaterial:fun():UMaterialInstanceDynamic
+---@field SetBrushFromMaterial:fun(Material:UMaterialInterface)
+---@field SetBrushFromTexture:fun(Texture:UTexture2D)
+---@field SetBrushFromAsset:fun(Asset:USlateBrushAsset)
+---@field SetBrush:fun(InBrush:FSlateBrush)
+---@field SetBrushColor:fun(InBrushColor:FLinearColor)
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field SetResetBlendColor:fun(bResetBlendColor:bool)
+---@field SetContentColorAndOpacity:fun(InContentColorAndOpacity:FLinearColor)
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field bShowEffectWhenDisabled uint8
+---@field ContentColorAndOpacity FLinearColor
+---@field ContentColorAndOpacityDelegate ULuaDelegateContentColorAndOpacityDelegate
+---@field ResetBlendColor bool
+---@field Padding FMargin
+---@field Background FSlateBrush
+---@field BackgroundDelegate ULuaDelegateBackgroundDelegate
+---@field BrushColor FLinearColor
+---@field BrushColorDelegate ULuaDelegateBrushColorDelegate
+---@field DesiredSizeScale FVector2D
+---@field OnMouseButtonDownEvent ULuaDelegateOnMouseButtonDownEvent
+---@field OnMouseButtonUpEvent ULuaDelegateOnMouseButtonUpEvent
+---@field OnMouseMoveEvent ULuaDelegateOnMouseMoveEvent
+---@field OnMouseDoubleClickEvent ULuaDelegateOnMouseDoubleClickEvent
+---@field Brush_DEPRECATED USlateBrushAsset

@@ -1,0 +1,29 @@
+---@class USTExtraSCA_SpingArmMoveTo:USightActionLerpNode
+---@field UpdateFirstViewDestinTransform:fun(SightScopeMgr:USTextraSightScopeMgr)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field BindSameEvent:fun(NodeOwner:USTextraSightScopeMgr,IsBind:bool)
+---@field WeaponAttachMesh UMeshComponent
+---@field AngleAttachScaleRule EAttachmentRule
+---@field bCameraMoveUseWeaponStartSocket bool
+---@field bAttachUseWeaponMesh bool
+---@field bIgnoreAngleSight bool
+---@field LerpScopeAngleTime float
+---@field LerpScopeAngleSpeed float
+---@field bHasWeaponSightSocketOffset bool
+---@field WeaponSightSocketOffset FVector
+---@field AngleLerpCurve UCurveFloat
+---@field bIsFirstViewScope bool
+---@field CachePawnMesh USkeletalMeshComponent
+---@field bFirstViewScopeUseFixedRotator bool
+---@field bFirstViewScopeConsiderRelative bool
+---@field FirstViewScopeFixedRotator FRotator
+---@field HandWeaponBoneName FName
+---@field HandWeaponBoneFlag FName
+---@field HandWeaponBoneFlagNoAnim FName
+---@field BeforePeekFlagName FName
+---@field FPPBoneName_spine_01 FName
+---@field FirstViewScopeMeshCache UMeshComponent
+---@field FirstViewAngleScopeMeshCache UMeshComponent
+---@field SightMeshRelativeTransform FTransform
+---@field AngleMeshRelativeTransform FTransform

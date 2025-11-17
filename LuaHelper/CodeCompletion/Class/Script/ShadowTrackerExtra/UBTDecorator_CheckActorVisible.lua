@@ -1,0 +1,4 @@
+---@class UBTDecorator_CheckActorVisible:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector

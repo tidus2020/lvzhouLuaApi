@@ -1,0 +1,8 @@
+---@class EBossBattleFieldState
+---@field Normal int32
+---@field BeginSeq int32
+---@field ShootingBox int32
+---@field QTE int32
+---@field ShootingCore int32
+---@field Leave int32
+---@field Finish int32

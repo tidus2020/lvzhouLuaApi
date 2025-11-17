@@ -1,0 +1,8 @@
+---@class S_UGCMCameraConfig
+---@field ConfigName FString
+---@field ApplyTarget EUGCSwitchTargetTrigger
+---@field ApplyTeamIDs S_TeamChoice
+---@field Perspective EUGCMCameraPerspective
+---@field FPConfig S_UGCMCameraFPConfig
+---@field TPConfig S_UGCMCameraTPConfig
+---@field Action_Apply FUGCMobileObjectAction

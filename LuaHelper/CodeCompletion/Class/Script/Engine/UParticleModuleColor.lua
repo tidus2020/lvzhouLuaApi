@@ -1,0 +1,6 @@
+---@class UParticleModuleColor:UParticleModuleColorBase
+---@field StartColor FRawDistributionVector
+---@field StartAlpha FRawDistributionFloat
+---@field StartColorHDR FRawDistributionVector
+---@field StartAlphaHDR FRawDistributionFloat
+---@field bClampAlpha uint8

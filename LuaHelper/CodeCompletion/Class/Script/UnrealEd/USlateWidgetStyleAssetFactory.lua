@@ -1,0 +1,2 @@
+---@class USlateWidgetStyleAssetFactory:UFactory
+---@field StyleType UClass

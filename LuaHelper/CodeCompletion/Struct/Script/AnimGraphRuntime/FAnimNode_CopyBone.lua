@@ -1,0 +1,7 @@
+---@class FAnimNode_CopyBone
+---@field SourceBone FBoneReference
+---@field TargetBone FBoneReference
+---@field bCopyTranslation bool
+---@field bCopyRotation bool
+---@field bCopyScale bool
+---@field ControlSpace EBoneControlSpace

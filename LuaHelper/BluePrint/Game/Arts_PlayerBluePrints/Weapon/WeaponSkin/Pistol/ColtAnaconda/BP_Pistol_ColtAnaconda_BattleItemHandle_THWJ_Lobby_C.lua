@@ -1,0 +1,1 @@
+---@class BP_Pistol_ColtAnaconda_BattleItemHandle_THWJ_Lobby_C:UBackpackWeaponHandle

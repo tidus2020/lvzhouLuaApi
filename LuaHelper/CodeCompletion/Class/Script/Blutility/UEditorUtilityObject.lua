@@ -1,0 +1,2 @@
+---@class UEditorUtilityObject:UObject
+---@field Run:fun()

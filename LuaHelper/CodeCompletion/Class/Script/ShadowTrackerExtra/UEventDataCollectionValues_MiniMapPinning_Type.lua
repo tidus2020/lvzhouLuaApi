@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_MiniMapPinning_Type:UEventDataCollectionValues
+---@field GetNonPinning fun(ReturnValue:FString)
+---@field GetPinning fun(ReturnValue:FString)

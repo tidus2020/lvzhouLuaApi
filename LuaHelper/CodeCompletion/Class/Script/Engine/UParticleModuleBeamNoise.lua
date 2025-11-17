@@ -1,0 +1,21 @@
+---@class UParticleModuleBeamNoise:UParticleModuleBeamBase
+---@field bLowFreq_Enabled uint8
+---@field Frequency int32
+---@field Frequency_LowRange int32
+---@field NoiseRange FRawDistributionVector
+---@field NoiseRangeScale FRawDistributionFloat
+---@field bNRScaleEmitterTime uint8
+---@field NoiseSpeed FRawDistributionVector
+---@field bSmooth uint8
+---@field NoiseLockRadius float
+---@field bNoiseLock uint8
+---@field bOscillate uint8
+---@field NoiseLockTime float
+---@field NoiseTension float
+---@field bUseNoiseTangents uint8
+---@field NoiseTangentStrength FRawDistributionFloat
+---@field NoiseTessellation int32
+---@field bTargetNoise uint8
+---@field FrequencyDistance float
+---@field bApplyNoiseScale uint8
+---@field NoiseScale FRawDistributionFloat

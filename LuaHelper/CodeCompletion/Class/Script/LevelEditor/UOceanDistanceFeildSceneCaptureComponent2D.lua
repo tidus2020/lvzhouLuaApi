@@ -1,0 +1,4 @@
+---@class UOceanDistanceFeildSceneCaptureComponent2D:USceneCaptureComponent2D
+---@field Ocean AOcean
+---@field DistanceFieldtemp UTextureRenderTarget2D
+---@field IndirectMaptemp UTextureRenderTarget2D

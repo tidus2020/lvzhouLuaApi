@@ -1,0 +1,2 @@
+---@class UUniversalTaskFunctionNode:UUniversalTaskActionNode
+---@field FuncNameKey FTaskFuncNameSelector

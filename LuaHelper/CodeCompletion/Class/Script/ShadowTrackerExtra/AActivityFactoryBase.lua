@@ -1,0 +1,3 @@
+---@class AActivityFactoryBase:AActivityBaseActor
+---@field bCustomNetZ bool
+---@field bNetRelevantZ float

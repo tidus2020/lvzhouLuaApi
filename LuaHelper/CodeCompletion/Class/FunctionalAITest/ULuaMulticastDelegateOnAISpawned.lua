@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAISpawned
+---@field Add:fun(Callback:fun(Controller:AAIController,Pawn:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Controller:AAIController,Pawn:APawn),DelegateWrapper:UObject)

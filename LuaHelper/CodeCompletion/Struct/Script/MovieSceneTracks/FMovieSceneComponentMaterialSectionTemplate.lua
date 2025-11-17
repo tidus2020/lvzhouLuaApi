@@ -1,0 +1,2 @@
+---@class FMovieSceneComponentMaterialSectionTemplate
+---@field MaterialIndex int32

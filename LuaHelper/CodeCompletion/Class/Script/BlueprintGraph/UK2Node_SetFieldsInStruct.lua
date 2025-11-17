@@ -1,0 +1,1 @@
+---@class UK2Node_SetFieldsInStruct:UK2Node_MakeStruct

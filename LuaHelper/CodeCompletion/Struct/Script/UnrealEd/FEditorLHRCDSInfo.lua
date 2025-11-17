@@ -1,0 +1,8 @@
+---@class FEditorLHRCDSInfo
+---@field GameId uint64
+---@field GSIP FString
+---@field GSPort uint32
+---@field DSIP FString
+---@field DSPort uint32
+---@field DSAgentGSIP FString
+---@field DSAgentGSPort uint32

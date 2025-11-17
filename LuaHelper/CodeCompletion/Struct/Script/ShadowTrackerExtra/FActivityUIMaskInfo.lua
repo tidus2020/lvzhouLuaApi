@@ -1,0 +1,3 @@
+---@class FActivityUIMaskInfo
+---@field bSetUp bool
+---@field param FString

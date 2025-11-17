@@ -1,0 +1,7 @@
+---@class UCustomMovemeneSimpleFlyingWithSprint:UCustomMovemeneSimpleFlying
+---@field SprintVelocityZ float
+---@field SprintTime float
+---@field FlyMaxSpeed float
+---@field MaxHeight float
+---@field FlyDirType ECustomSimpleFlyingDirType
+---@field bIsSprint bool

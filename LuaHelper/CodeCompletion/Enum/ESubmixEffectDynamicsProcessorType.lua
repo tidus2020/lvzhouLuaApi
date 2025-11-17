@@ -1,0 +1,6 @@
+---@class ESubmixEffectDynamicsProcessorType
+---@field Compressor int32
+---@field Limiter int32
+---@field Expander int32
+---@field Gate int32
+---@field Count int32

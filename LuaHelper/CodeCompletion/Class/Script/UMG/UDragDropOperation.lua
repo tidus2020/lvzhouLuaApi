@@ -1,0 +1,14 @@
+---@class UDragDropOperation:UObject
+---@field Dragged:fun(PointerEvent:FPointerEvent)
+---@field DragCancelled:fun(PointerEvent:FPointerEvent)
+---@field Drop:fun(PointerEvent:FPointerEvent)
+---@field Tag FString
+---@field Payload UObject
+---@field DefaultDragVisual UWidget
+---@field Pivot EDragPivot
+---@field Offset FVector2D
+---@field StartOffset FVector2D
+---@field bRemoveMoveAnimDelay bool
+---@field OnDrop ULuaMulticastDelegateOnDrop
+---@field OnDragCancelled ULuaMulticastDelegateOnDragCancelled
+---@field OnDragged ULuaMulticastDelegateOnDragged

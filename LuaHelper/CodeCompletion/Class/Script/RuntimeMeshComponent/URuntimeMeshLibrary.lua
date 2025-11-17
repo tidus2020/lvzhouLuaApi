@@ -1,0 +1,8 @@
+---@class URuntimeMeshLibrary:UBlueprintFunctionLibrary
+---@field CopyRuntimeMeshFromStaticMeshComponent fun(StaticMeshComp:UStaticMeshComponent,LODIndex:int32,RuntimeMeshComp:URuntimeMeshComponent,bShouldCreateCollision:bool)
+---@field GetSectionFromStaticMesh fun(InMesh:UStaticMesh,LODIndex:int32,SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UVs:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field GenerateTessellationIndexBuffer fun(Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,UVs:ULuaArrayHelper,Normals:ULuaArrayHelper,Tangents:ULuaArrayHelper,OutTessTriangles:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field CalculateTangentsForMesh fun(Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,UVs:ULuaArrayHelper,Normals:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field CreateBoxMesh fun(BoxRadius:FVector,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UVs:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field CreateGridMeshTriangles fun(NumX:int32,NumY:int32,bWinding:bool,Triangles:ULuaArrayHelper):ULuaArrayHelper
+---@field ConvertQuadToTriangles fun(Triangles:ULuaArrayHelper,Vert0:int32,Vert1:int32,Vert2:int32,Vert3:int32)

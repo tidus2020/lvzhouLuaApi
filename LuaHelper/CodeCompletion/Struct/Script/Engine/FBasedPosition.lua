@@ -1,0 +1,6 @@
+---@class FBasedPosition
+---@field Base AActor
+---@field Position FVector
+---@field CachedBaseLocation FVector
+---@field CachedBaseRotation FRotator
+---@field CachedTransPosition FVector

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEquipZoomScope
+---@field Add:fun(Callback:fun(ZoomValue:float,ScopeType:ESightType,UseZoomScope:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ZoomValue:float,ScopeType:ESightType,UseZoomScope:bool),DelegateWrapper:UObject)

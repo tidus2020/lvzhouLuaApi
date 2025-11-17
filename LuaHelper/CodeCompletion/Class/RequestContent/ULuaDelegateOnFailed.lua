@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnFailed
+---@field Add:fun(Callback:fun(ErrorText:FText,ErrorCode:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ErrorText:FText,ErrorCode:int32),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class FUVMapSettings
+---@field Size FVector
+---@field UVTile FVector2D
+---@field Position FVector
+---@field Rotation FRotator
+---@field Scale FVector

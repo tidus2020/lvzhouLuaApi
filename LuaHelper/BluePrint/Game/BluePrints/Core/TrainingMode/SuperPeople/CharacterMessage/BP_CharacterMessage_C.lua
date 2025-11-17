@@ -1,0 +1,13 @@
+---@class BP_CharacterMessage_C:AActivityBaseActor
+---@field RequestTalk:fun(NewParam:FGISCCF_Param)
+---@field CanTalk:fun(NewParam:FGISCCF_Param):bool
+---@field UserConstructionScript:fun()
+---@field CG020_SuperMan_Resurrection UStaticMeshComponent
+---@field ActivityFakePossessMultiply UActivityFakePossessMultiplyComponent
+---@field GISActorComponentBase UGISActorComponentBase
+---@field Trigger USphereComponent
+---@field DefaultSceneRoot USceneComponent
+---@field TalkPlayer ULuaArrayHelper
+---@field UIStyle UUserWidgetStyle
+---@field bIsActive bool
+---@field CoolDownTime float

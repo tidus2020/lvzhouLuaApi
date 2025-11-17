@@ -1,0 +1,3 @@
+---@class FMaterialAssetSet
+---@field Material UMaterialInterface
+---@field MatSlot FName

@@ -1,0 +1,8 @@
+---@class UMeshReconstructorBase:UObject
+---@field DisconnectMRMesh:fun()
+---@field ConnectMRMesh:fun(Mesh:UMRMeshComponent):FMRMeshConfiguration
+---@field IsReconstructionPaused:fun():bool
+---@field IsReconstructionStarted:fun():bool
+---@field PauseReconstruction:fun()
+---@field StopReconstruction:fun()
+---@field StartReconstruction:fun()

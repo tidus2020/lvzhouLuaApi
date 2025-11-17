@@ -1,0 +1,5 @@
+---@class EFortressDoorState
+---@field EndOpen int32
+---@field BeginOpen int32
+---@field EndClose int32
+---@field BeginClose int32

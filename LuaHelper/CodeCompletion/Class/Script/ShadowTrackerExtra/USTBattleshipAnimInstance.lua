@@ -1,0 +1,6 @@
+---@class USTBattleshipAnimInstance:USTVehicleAnimInstance
+---@field DeformToHighSpeedStart bool
+---@field DeformToHighSpeedEnd bool
+---@field DeformToNormalStart bool
+---@field DeformToNormalEnd bool
+---@field SwitchToHighSpeed bool

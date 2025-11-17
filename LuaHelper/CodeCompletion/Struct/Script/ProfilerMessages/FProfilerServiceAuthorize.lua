@@ -1,0 +1,3 @@
+---@class FProfilerServiceAuthorize
+---@field SessionId FGuid
+---@field InstanceId FGuid

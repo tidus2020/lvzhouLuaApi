@@ -1,0 +1,5 @@
+---@class FEditorCommand
+---@field Parent FName
+---@field CommandName FName
+---@field ExecCommand FString
+---@field Description FString

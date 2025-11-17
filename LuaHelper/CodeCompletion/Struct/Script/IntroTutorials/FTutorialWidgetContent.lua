@@ -1,0 +1,8 @@
+---@class FTutorialWidgetContent
+---@field Content FTutorialContent
+---@field WidgetAnchor FTutorialContentAnchor
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field Offset FVector2D
+---@field ContentWidth float
+---@field bAutoFocus bool

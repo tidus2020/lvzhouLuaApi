@@ -1,0 +1,15 @@
+---@class UEconomicBaseComponent:UActorComponent
+---@field ClearPlayerMoneyTypeCache:fun(Player:ASTExtraPlayerController)
+---@field SetPlayerEconomicToZero:fun(Player:ASTExtraPlayerController)
+---@field DebugEconomicInfo:fun()
+---@field InitEconomictypeRealMap:fun()
+---@field IncreasePlayerEconomicByEconomictype:fun(Player:ASTExtraPlayerController,type:int32,Multi:int32)
+---@field DeCreasePlayerEconomicNotBlowZero:fun(Player:ASTExtraPlayerController,DecreaseMoney:int32):bool
+---@field SetPlayerEconomic:fun(Player:ASTExtraPlayerController,UpdateMoney:int32)
+---@field IncreasePlayerEconomic:fun(Player:ASTExtraPlayerController,IncreaseMoney:int32,type:int32)
+---@field MultiAllEconomic float
+---@field EconomictypeRealMap ULuaMapHelper
+---@field EcoTypeParmRealMap ULuaMapHelper
+---@field EconomictypeTips ULuaMapHelper
+---@field EconomicDataTableName FName
+---@field PlayerEconomic ULuaMapHelper

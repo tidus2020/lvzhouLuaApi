@@ -1,0 +1,15 @@
+---@class UStaticMeshOccluderEditorSettings:UObject
+---@field bSaveAssets bool
+---@field MaxTriangleLimit int32
+---@field MinTriangleLimit int32
+---@field LimitTrianglePercent float
+---@field AllowError float
+---@field MinPatchArea float
+---@field MaxPatches int32
+---@field MinThickness float
+---@field PatchSampleGap float
+---@field PatchAngelDiff float
+---@field NumRaySamples int32
+---@field bRayBackCulling bool
+---@field SampleExtent float
+---@field MinOcclusionRatio float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBountyBuyItemListDelegate
+---@field Add:fun(Callback:fun(ServerBountyBoughtItemList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ServerBountyBoughtItemList:ULuaArrayHelper),DelegateWrapper:UObject)

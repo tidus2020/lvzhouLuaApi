@@ -1,0 +1,86 @@
+---@class ABRGameStateTeam_DeathMatch:ASTExtraGameStateBase
+---@field DeathMatchNeedToTrackKiller:fun():bool
+---@field OnRep_RepIsAlreadyFirstKill:fun()
+---@field OnRep_TDMPlayerBattleDatas:fun()
+---@field OnRep_TDMTeamBattleDatas:fun()
+---@field OnPlayerStateChanged:fun()
+---@field OnRep_ReplayDeathMatchTeamScoreDatas:fun()
+---@field OnRep_EditorBattleResultData:fun()
+---@field OnRep_ReplayMaxBluePlayerUID:fun()
+---@field OnRep_ReplayMaxRedPlayerUID:fun()
+---@field OnRep_ReplayBlueTeamMaxScore:fun()
+---@field OnRep_ReplayRedTeamMaxScore:fun()
+---@field ShouldCheckIsTeamMaxScoreChanged:fun():bool
+---@field CheckIsTeamMaxScoreChanged:fun()
+---@field OnRep_RefreshReplayScore:fun()
+---@field Server_BroadcastDeathMatchGameStartFightNotify:fun()
+---@field AfterCalcKillScore:fun(calcScore:int32,orignalScore:int32,KillerKey:int32):int32
+---@field RegisterPostProcessMgr:fun(ExtraChar:ASTExtraCharacter)
+---@field IsRecordingReplay:fun():bool
+---@field GetRealPlayerNumber:fun():int32
+---@field GetPlayerNumber:fun():int32
+---@field GetCurrentClientDeathMatchPlayerStateData:fun():FDeathMatchPlayerStateData
+---@field GetLastDeadPlayerDamageFlowRecord:fun(OutData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetDeathMatchTeamScoreRank:fun(InPlayerKey:int32,OutTeamRank:int32,OutPlayerRank:int32):bool,int32,int32
+---@field LuaOnAddPlayerState:fun(PlayerStateData:FDeathMatchPlayerStateData)
+---@field LuaOnRemovePlayerState:fun(PlayerKey:int64)
+---@field PlayerKillEnd:fun(KillerKey:int64,VictimKey:int64)
+---@field PlayerKill:fun(KillerKey:int64,VictimKey:int64,AssisterKeys:ULuaArrayHelper,DamageEvent:FDamageEvent)
+---@field OnKilled:fun(Killer:AController,Victim:AController,DamageEvent:FDamageEvent)
+---@field DSUpdateTeamBattleData:fun(TeamBattleData:FTDMTeamBattleData)
+---@field DSUpdatePlayerBattleData:fun(PlayerBattleData:FTDMPlayerBattleData)
+---@field UpdatePlayerStateData:fun(PlayerStateData:FDeathMatchPlayerStateData)
+---@field DeathMatchSubModeType EDeathMatchSubModeType
+---@field RemainMatchTime int32
+---@field DeathMatchWinScore int32
+---@field RespawnInvincibleTime int32
+---@field Score_Kill int32
+---@field ContinuouKillNum int32
+---@field SuperGodKillNum int32
+---@field GameComingEndNotify_RemainKillNum int32
+---@field GameComingEndNotify_RemainTime int32
+---@field GameComingEndNotify_HalfTime int32
+---@field replayTeamScore FReplayTeamScore
+---@field bCheckKilledPlayerNotify bool
+---@field ReplayRedTeamMaxScore int32
+---@field ReplayBlueTeamMaxScore int32
+---@field ARModeTeamMaxScoreReplayDelegate ULuaMulticastDelegateARModeTeamMaxScoreReplayDelegate
+---@field ReplayMaxRedPlayerUID FString
+---@field ReplayMaxBluePlayerUID FString
+---@field ARModeTeamMaxPlayerChangedDelegate ULuaMulticastDelegateARModeTeamMaxPlayerChangedDelegate
+---@field SelectedArmsRaceWeaponGroupID int32
+---@field EditorBattleResultData FTestDeathMatchBattleResultData
+---@field TableName FString
+---@field FuncName FString
+---@field bUseTopPlayerScoreAsTeamScore bool
+---@field MedalDataTableName FString
+---@field DeathMatchWeaponConfigTableName FString
+---@field DeathMatchTeamScoreDatas ULuaArrayHelper
+---@field ReplayDeathMatchTeamScoreDatas ULuaArrayHelper
+---@field OnLookReplayDeathMatchTeamScoreDatas ULuaArrayHelper
+---@field TDMTeamBattleDatas ULuaArrayHelper
+---@field TDMPlayerBattleDatas ULuaArrayHelper
+---@field bRepIsAlreadyFirstKill bool
+---@field SettingName_Deathcamera FName
+---@field SettingName_Deathcamera_MenuOpenKey int32
+---@field DeathMatchMedalPriorityTable ULuaMapHelper
+---@field DMServer_OnAddPlayerStateDataDelegate ULuaMulticastDelegateDMServer_OnAddPlayerStateDataDelegate
+---@field DMServer_OnRemovePlayerStateDataDelegate ULuaMulticastDelegateDMServer_OnRemovePlayerStateDataDelegate
+---@field DMServer_OnPlayerKillDelegate ULuaMulticastDelegateDMServer_OnPlayerKillDelegate
+---@field DMServer_OnPlayerKillEndDelegate ULuaMulticastDelegateDMServer_OnPlayerKillEndDelegate
+---@field DMServer_OnGlobalNotifyDelegate ULuaMulticastDelegateDMServer_OnGlobalNotifyDelegate
+---@field DMServer_OnGlobalAudioDelegate ULuaMulticastDelegateDMServer_OnGlobalAudioDelegate
+---@field OnDeathMatchTeamAddPlayerDelegate ULuaMulticastDelegateOnDeathMatchTeamAddPlayerDelegate
+---@field OnDeathMatchTeamRemovePlayerDelegate ULuaMulticastDelegateOnDeathMatchTeamRemovePlayerDelegate
+---@field OnDeathMatchTeamScoreChangeDelegate ULuaMulticastDelegateOnDeathMatchTeamScoreChangeDelegate
+---@field OnDeathMatchPlayerScoreDatasChangeDelegate ULuaMulticastDelegateOnDeathMatchPlayerScoreDatasChangeDelegate
+---@field OnDeathMatchGlobalNotifyDelegate ULuaMulticastDelegateOnDeathMatchGlobalNotifyDelegate
+---@field OnDeathMatchGlobalAudioDelegate ULuaMulticastDelegateOnDeathMatchGlobalAudioDelegate
+---@field OnDeathMatchGameEndDelegate ULuaMulticastDelegateOnDeathMatchGameEndDelegate
+---@field OnDeathMatchTeamScoreChangeReplayDelegate ULuaMulticastDelegateOnDeathMatchTeamScoreChangeReplayDelegate
+---@field WWISEManagerComponent UDeathMatchWWISEManagerComponent
+---@field SpecialWWISEManagerComponent UDeathMatchWWISEManagerComponent
+---@field DeathMatchWWISEManagerComponent_Class UClass
+---@field bHaveVehicle bool
+---@field bIsAlreadyFirstKill bool
+---@field PlayKillFrameCount uint64

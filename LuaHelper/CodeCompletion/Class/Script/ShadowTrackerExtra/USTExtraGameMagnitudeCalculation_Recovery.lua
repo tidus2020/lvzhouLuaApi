@@ -1,0 +1,1 @@
+---@class USTExtraGameMagnitudeCalculation_Recovery:USTExtraGameMagnitudeCalculation

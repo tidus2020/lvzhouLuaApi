@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFailure
+---@field Add:fun(Callback:fun(WrittenAchievementName:FName,WrittenProgress:float,WrittenUserTag:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WrittenAchievementName:FName,WrittenProgress:float,WrittenUserTag:int32),DelegateWrapper:UObject)

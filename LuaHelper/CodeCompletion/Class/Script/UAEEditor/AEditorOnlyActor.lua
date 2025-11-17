@@ -1,0 +1,3 @@
+---@class AEditorOnlyActor:AActor
+---@field HideAndSeekMainActorGroupID int32
+---@field HideAndSeekMainActorGroupIDWeight int32

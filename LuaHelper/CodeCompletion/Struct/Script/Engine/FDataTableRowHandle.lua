@@ -1,0 +1,3 @@
+---@class FDataTableRowHandle
+---@field DataTable UDataTable
+---@field RowName FName

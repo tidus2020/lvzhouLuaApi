@@ -1,0 +1,7 @@
+---@class FLaserAimingActorInitData
+---@field TargetActor AActor
+---@field TargetOffset FVector
+---@field SourceOffset FVector
+---@field SourceActor ASTExtraCharacter
+---@field AttachTargetSocketName FName
+---@field AttachSocketName FName

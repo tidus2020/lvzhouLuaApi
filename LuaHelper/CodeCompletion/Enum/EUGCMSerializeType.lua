@@ -1,0 +1,4 @@
+---@class EUGCMSerializeType
+---@field None int32
+---@field OldSerializeSystem int32
+---@field NewSerializeSystem int32

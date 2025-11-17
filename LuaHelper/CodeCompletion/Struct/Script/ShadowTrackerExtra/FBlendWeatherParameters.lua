@@ -1,0 +1,3 @@
+---@class FBlendWeatherParameters
+---@field BlendTime float
+---@field BlendCurve UCurveFloat

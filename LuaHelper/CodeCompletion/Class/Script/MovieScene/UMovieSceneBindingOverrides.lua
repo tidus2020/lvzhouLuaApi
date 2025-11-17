@@ -1,0 +1,5 @@
+---@class UMovieSceneBindingOverrides:UObject
+---@field GetGuidStr:fun(BindingID:FMovieSceneObjectBindingID):FString
+---@field MakeBindingID:fun(InBindingID:FGuid,InSequenceID:FMovieSceneSequenceID,InSpace:EMovieSceneObjectBindingSpace):FMovieSceneObjectBindingID
+---@field GetBindingData:fun(ReturnValue:ULuaArrayHelper)
+---@field BindingData ULuaArrayHelper

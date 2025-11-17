@@ -1,0 +1,4 @@
+---@class UWingmanCallerHandle:UBackpackSkillHandleBase
+---@field TriggerSkill:fun()
+---@field InitSkillInfo:fun(ThePC:ASTExtraPlayerController,EffectID:int32)
+---@field WingmanEffect ULuaMapHelper

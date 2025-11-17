@@ -1,0 +1,3 @@
+---@class AGeometryCacheActor:AActor
+---@field GetGeometryCacheComponent:fun():UGeometryCacheComponent
+---@field GeometryCacheComponent UGeometryCacheComponent

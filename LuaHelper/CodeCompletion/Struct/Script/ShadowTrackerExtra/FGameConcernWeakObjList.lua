@@ -1,0 +1,2 @@
+---@class FGameConcernWeakObjList
+---@field WeakObjList ULuaArrayHelper

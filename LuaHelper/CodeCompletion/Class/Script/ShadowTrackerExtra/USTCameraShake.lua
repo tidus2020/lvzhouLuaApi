@@ -1,0 +1,3 @@
+---@class USTCameraShake:UCameraShake
+---@field OnObjectPropertyChanged:fun()
+---@field CameraShakeDataAsset USTCameraShakeDataAsset

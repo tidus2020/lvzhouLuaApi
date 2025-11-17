@@ -1,0 +1,8 @@
+---@class UNewFPPAnimFMObj_IK:USTExtraAnimFMObj_IK
+---@field OldAnim_EnableIK bool
+---@field OldAnim_LeftHandBlendWeight float
+---@field OldAnim_RightHandBlendWeight float
+---@field bCopyOldIKFMInfo bool
+---@field bCheckPlayingTPPMontageSlotAfterIK bool
+---@field TPPAfterIKMontageSlotName ULuaSetHelper
+---@field bPlayingTPPMontageAfterIk bool

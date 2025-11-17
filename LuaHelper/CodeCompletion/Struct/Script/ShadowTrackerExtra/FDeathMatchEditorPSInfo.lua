@@ -1,0 +1,6 @@
+---@class FDeathMatchEditorPSInfo
+---@field Transform FTransform
+---@field BornID int32
+---@field RegionID int32
+---@field SerialNum int32
+---@field bMarkOccupied bool

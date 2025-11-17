@@ -1,0 +1,3 @@
+---@class FSkillActiveRepData
+---@field SkillUID int32
+---@field bActive bool

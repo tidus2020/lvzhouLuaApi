@@ -1,0 +1,3 @@
+---@class EHomelandAddActorPositionPolicy
+---@field KeepWorldPosition int32
+---@field KeepRelativeOffset int32

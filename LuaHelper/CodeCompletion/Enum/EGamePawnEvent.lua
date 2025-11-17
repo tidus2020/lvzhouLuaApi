@@ -1,0 +1,17 @@
+---@class EGamePawnEvent
+---@field None int32
+---@field Birth int32
+---@field ViewPlane int32
+---@field Plane int32
+---@field Jump int32
+---@field Parachute int32
+---@field Land int32
+---@field Die int32
+---@field ReBirth int32
+---@field HeightCheck_High int32
+---@field HeightCheck_Mid int32
+---@field HeightCheck_Low int32
+---@field Fighting int32
+---@field ShrinkCircle int32
+---@field ReceiveInvite int32
+---@field InBombingArea int32

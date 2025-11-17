@@ -1,0 +1,2 @@
+---@class UGSListener_PlayerUseRecoverItem:USTNewbieGuideSuccessListenerBase
+---@field OnPlayerUseRecoverItem:fun()

@@ -1,0 +1,5 @@
+---@class FPerTombBoxItemRstForMe
+---@field TombBox APlayerTombBox
+---@field Me ASTExtraPlayerState
+---@field RstsInBox ULuaArrayHelper
+---@field IsFinalRst bool

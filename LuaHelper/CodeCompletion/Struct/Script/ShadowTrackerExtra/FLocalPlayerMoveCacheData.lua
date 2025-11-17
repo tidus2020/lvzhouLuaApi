@@ -1,0 +1,4 @@
+---@class FLocalPlayerMoveCacheData
+---@field FrameID int32
+---@field Location FVector
+---@field WorldTime float

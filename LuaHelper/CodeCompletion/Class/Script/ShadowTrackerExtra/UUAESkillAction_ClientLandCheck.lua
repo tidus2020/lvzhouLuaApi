@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ClientLandCheck:USTExtraBuffAction
+---@field ActionBunch UUAESkillAction_ActionsBunch

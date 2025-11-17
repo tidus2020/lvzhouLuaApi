@@ -1,0 +1,2 @@
+---@class FBPClassItem
+---@field ClassTagName FString

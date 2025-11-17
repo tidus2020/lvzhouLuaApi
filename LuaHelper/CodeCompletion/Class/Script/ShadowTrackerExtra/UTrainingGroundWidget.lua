@@ -1,0 +1,9 @@
+---@class UTrainingGroundWidget:UUAEUserWidget
+---@field OnRefreshPlayersHeadWidget:fun(ChooseInfos:ULuaArrayHelper)
+---@field OnOpenPlayerInfoDetailUI:fun(CurPlayerInfo:FPlayerOBInfo)
+---@field GetPlayerInfoByUID:fun(inUIDStr:FString,CurPlayerInfo:FPlayerOBInfo):bool,FPlayerOBInfo
+---@field SendRequestPlayerInfo:fun(inUIDStr:FString)
+---@field OnWidgetInitialized:fun()
+---@field PlayerHeadWidgetMap ULuaMapHelper
+---@field PlayerInfosMap ULuaMapHelper
+---@field HeadUIRoot UCanvasPanel

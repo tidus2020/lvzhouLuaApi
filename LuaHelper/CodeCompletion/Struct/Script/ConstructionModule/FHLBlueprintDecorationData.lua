@@ -1,0 +1,2 @@
+---@class FHLBlueprintDecorationData
+---@field GBlueprintData ULuaMapHelper

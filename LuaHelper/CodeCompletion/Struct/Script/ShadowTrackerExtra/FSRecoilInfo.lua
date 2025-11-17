@@ -1,0 +1,11 @@
+---@class FSRecoilInfo
+---@field RecoilCurveStart float
+---@field RecoilCurveEnd float
+---@field RecoilCurveOneBurstStart float
+---@field RecoilCurveOneBurstEnd float
+---@field RecoilCurveMultiBurstStart float
+---@field RecoilCurveMultiBurstEnd float
+---@field RecoilCurveSamplingInterval float
+---@field RecoilCurveArray ULuaArrayHelper
+---@field RecoilCurveOneBurstArray ULuaArrayHelper
+---@field RecoilCurveMultiBurstArray ULuaArrayHelper

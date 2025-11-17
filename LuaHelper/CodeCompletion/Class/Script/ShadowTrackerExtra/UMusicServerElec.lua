@@ -1,0 +1,2 @@
+---@class UMusicServerElec:UMusicServerCompBase
+---@field MapSeatComp ULuaMapHelper

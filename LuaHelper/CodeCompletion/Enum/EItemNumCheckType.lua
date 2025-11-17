@@ -1,0 +1,4 @@
+---@class EItemNumCheckType
+---@field ItemNumGreater int32
+---@field ItemNumLess int32
+---@field ItemNumEequal int32

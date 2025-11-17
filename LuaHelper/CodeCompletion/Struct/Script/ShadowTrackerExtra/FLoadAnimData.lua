@@ -1,0 +1,5 @@
+---@class FLoadAnimData
+---@field LoadIndex int32
+---@field AnimMapData FAnimMapData
+---@field TargetAnim UAnimInstance
+---@field LoadedAnimInstanceClass UClass

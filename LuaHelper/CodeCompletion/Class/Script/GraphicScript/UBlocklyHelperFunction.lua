@@ -1,0 +1,14 @@
+---@class UBlocklyHelperFunction:UBlueprintFunctionLibrary
+---@field GetSingleConnection fun(Block:UBlock,OrphanBlock:UBlock):UBlockConnection
+---@field GetConnectionForOrphanedOutput fun(StartBlock:UBlock,OrphanBlock:UBlock):UBlockConnection
+---@field GetConnectionForOrphanedConnection fun(Block:UBlock,OrphanConnection:UBlockConnection):UBlockConnection
+---@field GetConnectionOppositeType fun(ConnType:EConnectionType):EConnectionType
+---@field RegexReplace fun(SrcStr:FString,RegexPattern:FString,ReplaceString:FString,GlobalMatch:bool,MultiLine:bool):FString
+---@field CreateWorkSpace fun(Outer:UObject):UWorkSpace
+---@field CreateBlockFieldByName fun(OuterBlock:UBlock,FieldName:FString,Options:ULuaMapHelper):UBlockField
+---@field CreateBlockField fun(OuterBlock:UBlock,SubClass:UClass):UBlockField
+---@field GetLuaGenerator fun():UGenerator
+---@field DestroyBlocklyStructureManager fun(InWorldContextObject:UObject,SubClass:UClass)
+---@field GetBlocklyStructureManager fun(InWorldContextObject:UObject,SubClass:UClass):UBlockStructureManager
+---@field GenUID fun():FString
+---@field AllUsedVarModels fun(WorkSpace:UWorkSpace):ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FOnReplaySetViewTarget
+---@field LastTeamID int32
+---@field isSameTeam bool
+---@field NewPlayerState ASTExtraPlayerState

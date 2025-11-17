@@ -1,0 +1,7 @@
+---@class UBowEnergyAccumulateComponent:UEnergyAccumulateShootComponent
+---@field IsEnoughEnergy:fun():bool
+---@field MinAccTEnergyTime float
+---@field MaxAccTEnergyTime float
+---@field BowBulletImpactDamageMinEnergy int32
+---@field BowBulletImpactDamageMaxEnergy int32
+---@field BowEnergyDeviationCurve UCurveFloat

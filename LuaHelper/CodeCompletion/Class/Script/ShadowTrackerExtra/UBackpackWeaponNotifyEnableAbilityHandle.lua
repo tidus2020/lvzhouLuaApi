@@ -1,0 +1,2 @@
+---@class UBackpackWeaponNotifyEnableAbilityHandle:UBackpackWeaponDSEnableAbilityHandle
+---@field OnEnableChange2:fun(Enable:bool,Character:ASTExtraBaseCharacter,Weapon:ASTExtraWeapon)

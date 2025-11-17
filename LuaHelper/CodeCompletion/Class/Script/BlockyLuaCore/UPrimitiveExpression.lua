@@ -1,0 +1,16 @@
+---@class UPrimitiveExpression:UExpressionBase
+---@field GetValueType fun(ptr:FBlockyLuaHandle):EBlockyValueType
+---@field GetValueString fun(ptr:FBlockyLuaHandle,str:FString):FString
+---@field Clear fun(ptr:FBlockyLuaHandle)
+---@field CreatePrimitiveExpression_Bool fun(value:bool):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Double fun(value:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Float fun(value:float):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_UInt64 fun(value:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Int64 fun(value:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_UInt32 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Int32 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_UInt16 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Int16 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_UInt8 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Int8 fun(value:int32):FBlockyLuaHandle
+---@field CreatePrimitiveExpression_Str fun(value:FString):FBlockyLuaHandle

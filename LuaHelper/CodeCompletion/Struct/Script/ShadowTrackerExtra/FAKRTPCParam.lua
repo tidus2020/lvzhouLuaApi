@@ -1,0 +1,6 @@
+---@class FAKRTPCParam
+---@field RTPC FString
+---@field Value float
+---@field ValueCurve UCurveFloat
+---@field InterpolationTimeMs int32
+---@field NeedTick bool

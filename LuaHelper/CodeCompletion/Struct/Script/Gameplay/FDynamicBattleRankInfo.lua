@@ -1,0 +1,6 @@
+---@class FDynamicBattleRankInfo
+---@field BattleRank int32
+---@field PlayerUID uint64
+---@field RevivalTimes int32
+---@field KillerUIDs ULuaArrayHelper
+---@field DeadTimes int32

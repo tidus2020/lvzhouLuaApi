@@ -1,0 +1,8 @@
+---@class AAIPatrolPointActor:AActor
+---@field ID int32
+---@field bStartPoint bool
+---@field Links ULuaArrayHelper
+---@field SphereComponent USphereComponent
+---@field PatrolPointShowSprite UBillboardComponent
+---@field PatrolStartPointShowSprite UBillboardComponent
+---@field EdRenderComp UAIPatrolPointRenderingComponent

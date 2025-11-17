@@ -1,0 +1,2 @@
+---@class FDecoratorSchemaAction_NewNode
+---@field NodeTemplate UBehaviorTreeDecoratorGraphNode

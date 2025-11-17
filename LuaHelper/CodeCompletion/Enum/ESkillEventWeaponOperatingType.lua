@@ -1,0 +1,8 @@
+---@class ESkillEventWeaponOperatingType
+---@field ESkillEventWeaponOperatingType_Reload int32
+---@field ESkillEventWeaponOperatingType_Fired int32
+---@field ESkillEventWeaponOperatingType_Stop int32
+---@field ESkillEventWeaponOperatingType_Change int32
+---@field ESkillEventWeaponOperatingType_ScopeIn int32
+---@field ESkillEventWeaponOperatingType_ScopeOut int32
+---@field ESkillEventWeaponOperatingType_Pickup int32

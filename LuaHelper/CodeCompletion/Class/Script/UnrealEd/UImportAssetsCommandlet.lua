@@ -1,0 +1,3 @@
+---@class UImportAssetsCommandlet:UCommandlet
+---@field GlobalImportData UAutomatedAssetImportData
+---@field ImportDataList ULuaArrayHelper

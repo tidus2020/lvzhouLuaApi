@@ -1,0 +1,4 @@
+---@class EDropRuleItemPackageMode
+---@field DropRuleItemPackageMode_Bulk int32
+---@field DropRuleItemPackageMode_Packaged int32
+---@field DropRuleItemPackageMode_None int32

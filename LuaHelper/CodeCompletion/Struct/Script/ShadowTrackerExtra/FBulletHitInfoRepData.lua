@@ -1,0 +1,13 @@
+---@class FBulletHitInfoRepData
+---@field bHasDetailInfo bool
+---@field ImpactPoint FVector_NetQuantize
+---@field bNetSerializeImpactPoint bool
+---@field RelativeImpactPoint FVector_NetQuantize
+---@field bNetSerializeRelativeImpactPoint bool
+---@field ImpactNormal FVector_NetQuantizeNormal8
+---@field ShootMomentMuzzlePos FVector_NetQuantize
+---@field SurfaceType int8
+---@field HitBodyType uint8
+---@field bIsUnderWater uint8
+---@field bNetSerializeOp bool
+---@field bOutOfRange bool

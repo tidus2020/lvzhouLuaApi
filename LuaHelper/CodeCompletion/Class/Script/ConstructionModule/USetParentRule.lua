@@ -1,0 +1,4 @@
+---@class USetParentRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData
+---@field ImpactNormalZeroDelta float
+---@field TraceStartOffset float

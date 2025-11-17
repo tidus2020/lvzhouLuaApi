@@ -1,0 +1,3 @@
+---@class UButtonStyleTemplateSettings:UObject
+---@field Styles ULuaArrayHelper
+---@field DefaultHoverSound FString

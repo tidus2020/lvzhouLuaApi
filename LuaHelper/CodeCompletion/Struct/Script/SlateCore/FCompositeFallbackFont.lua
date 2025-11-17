@@ -1,0 +1,3 @@
+---@class FCompositeFallbackFont
+---@field Typeface FTypeface
+---@field ScalingFactor float

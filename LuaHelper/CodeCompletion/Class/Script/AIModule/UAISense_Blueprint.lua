@@ -1,0 +1,11 @@
+---@class UAISense_Blueprint:UAISense
+---@field K2_OnNewPawn:fun(NewPawn:APawn)
+---@field GetAllListenerComponents:fun(ListenerComponents:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllListenerActors:fun(ListenerActors:ULuaArrayHelper):ULuaArrayHelper
+---@field OnListenerUnregistered:fun(ActorListener:AActor,PerceptionComponent:UAIPerceptionComponent)
+---@field OnListenerUpdated:fun(ActorListener:AActor,PerceptionComponent:UAIPerceptionComponent)
+---@field OnListenerRegistered:fun(ActorListener:AActor,PerceptionComponent:UAIPerceptionComponent)
+---@field OnUpdate:fun(EventsToProcess:ULuaArrayHelper):float
+---@field ListenerDataType UClass
+---@field ListenerContainer ULuaArrayHelper
+---@field UnprocessedEvents ULuaArrayHelper

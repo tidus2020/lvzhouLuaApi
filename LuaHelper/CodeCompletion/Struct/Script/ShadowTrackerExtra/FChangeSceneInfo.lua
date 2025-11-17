@@ -1,0 +1,5 @@
+---@class FChangeSceneInfo
+---@field SystemName FString
+---@field NewSceneID int32
+---@field NewLightID int32
+---@field MoveObjInfo ULuaArrayHelper

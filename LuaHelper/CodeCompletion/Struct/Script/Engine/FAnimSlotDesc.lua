@@ -1,0 +1,3 @@
+---@class FAnimSlotDesc
+---@field SlotName FName
+---@field NumChannels int32

@@ -1,0 +1,2 @@
+---@class ASceneCapture:AActor
+---@field MeshComp UStaticMeshComponent

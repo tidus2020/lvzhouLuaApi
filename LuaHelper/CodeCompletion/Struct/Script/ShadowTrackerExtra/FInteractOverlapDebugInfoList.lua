@@ -1,0 +1,3 @@
+---@class FInteractOverlapDebugInfoList
+---@field bPrecsice bool
+---@field InteractOverlapDebugInfos ULuaArrayHelper

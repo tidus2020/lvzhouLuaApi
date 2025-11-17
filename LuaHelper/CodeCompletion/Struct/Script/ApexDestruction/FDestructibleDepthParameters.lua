@@ -1,0 +1,2 @@
+---@class FDestructibleDepthParameters
+---@field ImpactDamageOverride EImpactDamageOverride

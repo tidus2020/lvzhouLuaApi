@@ -1,0 +1,5 @@
+---@class FGameWidgetConfig
+---@field Path FString
+---@field Container FString
+---@field ZOrder int32
+---@field WidgetClass UClass

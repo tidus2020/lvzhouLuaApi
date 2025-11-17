@@ -1,0 +1,3 @@
+---@class UPESkillCondition_ValidSelectedTargets:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field TargetCondition EPESkillTargetConditionType

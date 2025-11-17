@@ -1,0 +1,3 @@
+---@class UExceptionReportComponent:UActorComponent
+---@field TestHandlFunc:fun(Context:UObject):FString
+---@field ServerExceptionReport:fun(Context:UObject,ExceptionType:FString,ClientData:FString,HandleFunctionTarget:UObject)

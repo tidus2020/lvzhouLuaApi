@@ -1,0 +1,4 @@
+---@class EGameFeatureFileRootType
+---@field None int32
+---@field xls int32
+---@field csv int32

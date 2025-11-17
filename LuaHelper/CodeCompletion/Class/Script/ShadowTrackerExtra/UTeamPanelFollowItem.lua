@@ -1,0 +1,5 @@
+---@class UTeamPanelFollowItem:UUAEUserWidget
+---@field BP_RefreshState:fun(InTeamIndex:int32,InPlayerInTeamIndex:int32,InTeammateFollowState:FParachuteFollowState,InPlayerFollowState:FParachuteFollowState,InPlayerLiveState:ExtraPlayerLiveState)
+---@field BP_InitItem:fun(InTeammateName:FString)
+---@field BP_SimInvite:fun()
+---@field BP_InitWidget:fun()

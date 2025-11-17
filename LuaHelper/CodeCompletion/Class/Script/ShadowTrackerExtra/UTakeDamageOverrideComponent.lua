@@ -1,0 +1,7 @@
+---@class UTakeDamageOverrideComponent:UActorComponent
+---@field OnFinalDamageModify:fun(Victim:AActor,Damage:float,DamageTypeCDO:UDamageType,InstigatedBy:AController,DamageCauser:AActor,DamageTypeID:uint8):float
+---@field OnBodyPartDurabilityModify:fun(ReduceDurability:float,DamageEvent:FDamageEvent,DamageCauser:AActor,BodyDurabilityName:FString):float
+---@field OnBulletHitDataModify:fun(DamageCauser:AActor,BulletHitInfo:FBulletHitInfoUploadData)
+---@field OnBulletHitBreakthroughModify:fun(AmmoBreakthrough:float,DamageCauser:AActor,BulletHitInfo:FBulletHitInfoUploadData):float
+---@field OnBulletHitDamageModify:fun(Damage:float,DamageCauser:AActor,BulletHitInfo:FBulletHitInfoUploadData):float
+---@field OnTakeDamageModify:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,IsHeadShot:bool,DamageHitPosition:uint8,TakeDamageParams:FTakeDamageParams):float

@@ -1,0 +1,2 @@
+---@class UTargetSelectCondition_Mob:UTargetSelectConditionBase
+---@field MobScoreScale float

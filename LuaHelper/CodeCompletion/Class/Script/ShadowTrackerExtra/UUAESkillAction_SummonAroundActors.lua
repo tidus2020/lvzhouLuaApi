@@ -1,0 +1,5 @@
+---@class UUAESkillAction_SummonAroundActors:UUAESkillAction
+---@field SummonCountPerPlayer uint8
+---@field SummonTimeInterval float
+---@field SummonFunction FString
+---@field TargetPicker UUAESkillPicker_Fan

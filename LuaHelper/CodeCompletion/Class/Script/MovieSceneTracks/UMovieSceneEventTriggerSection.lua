@@ -1,0 +1,3 @@
+---@class UMovieSceneEventTriggerSection:UMovieSceneNewEventSectionBase
+---@field KeyTimes ULuaArrayHelper
+---@field KeyValues ULuaArrayHelper

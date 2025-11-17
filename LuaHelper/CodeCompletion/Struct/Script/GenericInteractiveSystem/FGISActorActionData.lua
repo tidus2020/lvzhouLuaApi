@@ -1,0 +1,4 @@
+---@class FGISActorActionData
+---@field GISActorActionMap ULuaMapHelper
+---@field GISActorActionParams ULuaMapHelper
+---@field CanTriggerConditions ULuaArrayHelper

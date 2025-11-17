@@ -1,0 +1,2 @@
+---@class FElementID
+---@field IDValue int32

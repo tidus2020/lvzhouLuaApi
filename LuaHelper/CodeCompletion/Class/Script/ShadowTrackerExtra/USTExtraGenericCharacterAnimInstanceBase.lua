@@ -1,0 +1,5 @@
+---@class USTExtraGenericCharacterAnimInstanceBase:UAnimInstanceBase
+---@field UpdateBPAnimAssets:fun()
+---@field IAnimAccess TScriptInterface
+---@field DisableSharingAlpha float
+---@field SharingMasterSKM USkeletalMeshComponent

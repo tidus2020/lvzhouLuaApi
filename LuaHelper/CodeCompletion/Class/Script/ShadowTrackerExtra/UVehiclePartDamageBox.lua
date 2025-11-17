@@ -1,0 +1,6 @@
+---@class UVehiclePartDamageBox:UBoxComponent
+---@field GetDamageScale:fun():float
+---@field SetDamageScale:fun(InDamageScale:float)
+---@field OnServerChangeDamageScale ULuaMulticastDelegateOnServerChangeDamageScale
+---@field OnClientChangeDamageScale ULuaMulticastDelegateOnClientChangeDamageScale
+---@field DamageScale float

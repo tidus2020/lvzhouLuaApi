@@ -1,0 +1,13 @@
+---@class UWrapBoxSlot:UPanelSlot
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetForceNewLine:fun(bInForceNewLine:bool)
+---@field SetFillSpanWhenLessThan:fun(InFillSpanWhenLessThan:float)
+---@field SetFillEmptySpace:fun(InbFillEmptySpace:bool)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field bFillEmptySpace bool
+---@field bForceNewLine bool
+---@field FillSpanWhenLessThan float
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment

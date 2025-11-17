@@ -1,0 +1,3 @@
+---@class UPESkillTask_OnNextHeatlh:UPESkillTaskBase
+---@field CalculatorClass UClass
+---@field AttrItems ULuaArrayHelper

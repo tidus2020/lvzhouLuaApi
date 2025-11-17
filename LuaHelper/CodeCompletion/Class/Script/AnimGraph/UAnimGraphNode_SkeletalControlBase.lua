@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_SkeletalControlBase:UAnimGraphNode_Base

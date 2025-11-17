@@ -1,0 +1,2 @@
+---@class FParticleEditorPromotionSettings
+---@field DefaultParticleAsset FFilePath

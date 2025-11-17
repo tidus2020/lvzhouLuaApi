@@ -1,0 +1,2 @@
+---@class FTestDeathMatchBattleResultData
+---@field TeamLists ULuaArrayHelper

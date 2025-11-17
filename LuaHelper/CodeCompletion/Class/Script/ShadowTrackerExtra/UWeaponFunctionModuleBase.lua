@@ -1,0 +1,17 @@
+---@class UWeaponFunctionModuleBase:UObject
+---@field OnDynamicRemove:fun()
+---@field OnDynamicAdd:fun()
+---@field EndPlay:fun()
+---@field Tick:fun(DeltaTime:float)
+---@field InitWeaponOwner:fun(InOwnerWeapon:ASTExtraWeapon,InOwnerActor:AActor)
+---@field Init:fun(InOwnerWeapon:ASTExtraWeapon)
+---@field bServerAvailable bool
+---@field bEnableReplicated bool
+---@field bClientAvailable bool
+---@field bForceClientAvailable bool
+---@field bSimulateClientDisable bool
+---@field bEnableTick bool
+---@field DisableGameModeIDList ULuaArrayHelper
+---@field OwnerWeapon ASTExtraWeapon
+---@field OwnerActor AActor
+---@field OwnerPlayer ASTExtraCharacter

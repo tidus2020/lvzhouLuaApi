@@ -1,0 +1,3 @@
+---@class FCompetitionDisplayLevelRepData
+---@field LevelName FString
+---@field bOnlyVisibleToObserver bool

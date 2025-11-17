@@ -1,0 +1,5 @@
+---@class UUAEDataTable:UDataTable
+---@field nameToProperty ULuaMapHelper
+---@field UsedLazyLoadTable bool
+---@field DataTableNameProperty ULuaMapHelper
+---@field UpdateTable UDataTable

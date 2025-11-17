@@ -1,0 +1,4 @@
+---@class FReferencePose
+---@field PoseName FName
+---@field ReferencePose ULuaArrayHelper
+---@field ReferenceMesh USkeletalMesh

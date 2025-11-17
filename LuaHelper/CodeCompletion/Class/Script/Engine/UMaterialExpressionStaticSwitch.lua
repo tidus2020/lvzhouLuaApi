@@ -1,0 +1,5 @@
+---@class UMaterialExpressionStaticSwitch:UMaterialExpression
+---@field DefaultValue uint8
+---@field A FExpressionInput
+---@field B FExpressionInput
+---@field Value FExpressionInput

@@ -1,0 +1,5 @@
+---@class FAIStatPlayerMarkMsg
+---@field MsgType int32
+---@field MsgLoc FVector
+---@field MsgItem FAIStatNearbyItemState
+---@field MsgVehicle FAIStatVehicleState

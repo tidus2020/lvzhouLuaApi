@@ -1,0 +1,9 @@
+---@class FIDIPActivityActorInfo
+---@field ActivityActorID int32
+---@field IDIPID int32
+---@field bEnable bool
+---@field BeginTime FDateTime
+---@field EndTime FDateTime
+---@field Params FString
+---@field bLastest bool
+---@field LoopEndTime FDateTime

@@ -1,0 +1,17 @@
+---@class AParachuteTrainingChair:AActivityBaseActor
+---@field IsFullOfPassengers:fun():bool
+---@field RemovePassenger:fun(Passenger:ASTExtraBaseCharacter,PassengerController:ASTExtraPlayerController):bool
+---@field AddPassenger:fun(Passenger:ASTExtraBaseCharacter,PassengerController:ASTExtraPlayerController):bool
+---@field GetInputVector:fun(bUpLift:bool):FVector
+---@field CancelInteraction:fun(_Passenger:ASTExtraBaseCharacter,_PassengerController:ASTExtraPlayerController)
+---@field OnArrivedLimitedLocDelegateEvent:fun(ArrivedLoc:FVector)
+---@field InteractiveCondition:fun(GISCCF_Param:FGISCCF_Param):bool
+---@field InteractiveButton:fun(GISCCF_Param:FGISCCF_Param)
+---@field MaxPassengerNum int32
+---@field LiftOffset FVector
+---@field Passengers ULuaArrayHelper
+---@field PassengersController ULuaArrayHelper
+---@field BoxCollision UBoxComponent
+---@field ChairMesh USkeletalMeshComponent
+---@field ChairMovementComp ULiftMovementComponent
+---@field FakePossessMultiplyComp UActivityFakePossessMultiplyComponent

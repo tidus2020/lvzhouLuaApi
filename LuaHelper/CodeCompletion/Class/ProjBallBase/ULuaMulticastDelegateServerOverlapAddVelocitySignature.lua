@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateServerOverlapAddVelocitySignature
+---@field Add:fun(Callback:fun(OverlapActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OverlapActor:AActor),DelegateWrapper:UObject)

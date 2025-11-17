@@ -1,0 +1,3 @@
+---@class ERecoveryType
+---@field ERecovery_AddDirectly int32
+---@field ERecovery_AddTo int32

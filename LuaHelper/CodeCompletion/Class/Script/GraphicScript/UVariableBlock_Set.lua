@@ -1,0 +1,3 @@
+---@class UVariableBlock_Set:UBlock
+---@field OnVariableChange:fun()
+---@field VariableTypes ULuaArrayHelper

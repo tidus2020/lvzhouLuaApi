@@ -1,0 +1,2 @@
+---@class FChangeCameraSpringArmLengthData
+---@field PrevIndoorCameraData FCameraOffsetData

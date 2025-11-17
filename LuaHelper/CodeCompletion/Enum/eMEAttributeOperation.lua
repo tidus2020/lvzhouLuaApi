@@ -1,0 +1,4 @@
+---@class eMEAttributeOperation
+---@field Add int32
+---@field Multiply int32
+---@field Set int32

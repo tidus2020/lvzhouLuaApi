@@ -1,0 +1,4 @@
+---@class FActivityViewTargetInfo
+---@field bSetUp bool
+---@field OwningActor AActor
+---@field BlendTime float

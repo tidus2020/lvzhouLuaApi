@@ -1,0 +1,28 @@
+---@class USTExtraHammerSharkMovementComp:USTExtraAircraftMovementComponent
+---@field IsMovingToWaterSurface:fun():bool
+---@field IsNearWaterSurface:fun():bool
+---@field GetCurrentWaterSurfaceDistance:fun():float
+---@field IsCurrentLandWater:fun():bool
+---@field GetOwnerShark:fun():ASTExtraHammerShark
+---@field IsHeightLowerThanEnterFlyHeight:fun():bool
+---@field UpdateDistanceToLand:fun()
+---@field IsHasPower:fun():bool
+---@field MaxbodyPitchAngle_UpInput float
+---@field BodyPitchTorqueScale_UpInput float
+---@field BodyPitchZSpeedThreshold_UpInput float
+---@field BodyPitchHighDistanceThreshold_UpInput float
+---@field BodyPitchLowDistanceThreshold_UpInput float
+---@field MaxbodyPitchAngle_NearWater_UpInput float
+---@field BodyPitchTorqueScale_NearWater_UpInput float
+---@field NearWaterThreshold_Above_UpInput float
+---@field NearWaterThreshold_Under_UpInput float
+---@field InWaterDistanceBuoyancyTestPointIndex int32
+---@field TopWingsInputScaleToNoDriverHoverDistance float
+---@field NoDriverHoverDistance float
+---@field NoDriverHoverDistanceThrshold float
+---@field WaterActorClass UClass
+---@field BodyRollTorqueReturnScale float
+---@field WaterSurfaceDistance float
+---@field ShouldHover bool
+---@field OwnerShark ASTExtraHammerShark
+---@field ShouldIgnoreActor AActor

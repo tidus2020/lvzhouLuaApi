@@ -1,0 +1,9 @@
+---@class FWheelFrictionCurve
+---@field m_ExtremumSlip float
+---@field m_ExtremumValue float
+---@field m_AsymptoteSlip float
+---@field m_AsymptoteValue float
+---@field m_Stiffness float
+---@field MaxForce float
+---@field ClampSlipMin float
+---@field ClampSlipMax float

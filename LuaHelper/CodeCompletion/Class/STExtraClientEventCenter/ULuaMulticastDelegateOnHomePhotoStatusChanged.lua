@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomePhotoStatusChanged
+---@field Add:fun(Callback:fun(BoolParam:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BoolParam:bool),DelegateWrapper:UObject)

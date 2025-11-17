@@ -1,0 +1,15 @@
+---@class UATTaskGraph_DoorTest:UATTaskGraph
+---@field GetCurrentInfo:fun():FString
+---@field PC ASTExtraPlayerController
+---@field BlockSize FVector2D
+---@field WorldLeftTopCorner FVector2D
+---@field WorldSize FVector2D
+---@field BlockLoadTime float
+---@field TestResultShowTime float
+---@field MoveAndTestBlockClass UClass
+---@field AllBlocksNum int32
+---@field FinishedBlocksNum int32
+---@field FinishedDoosNum int32
+---@field CurrentProcessNodesList ULuaArrayHelper
+---@field bTestEnd bool
+---@field bTestSuccess bool

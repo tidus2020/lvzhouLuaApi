@@ -1,0 +1,5 @@
+---@class FAKBusEffectType
+---@field AudioName FString
+---@field AudioNodeID int32
+---@field SlotType EBusEffectSlotType
+---@field SharedSetName FString

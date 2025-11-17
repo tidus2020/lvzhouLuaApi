@@ -1,0 +1,3 @@
+---@class FUGCDropGroupItemData
+---@field Parameter int32
+---@field DropID int32

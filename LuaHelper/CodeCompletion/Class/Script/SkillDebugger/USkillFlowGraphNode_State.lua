@@ -1,0 +1,3 @@
+---@class USkillFlowGraphNode_State:USkillFlowGraphNode
+---@field BoundGraph UEdGraph
+---@field bIsEndStateNode bool

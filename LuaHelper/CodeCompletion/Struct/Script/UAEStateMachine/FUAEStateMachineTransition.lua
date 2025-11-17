@@ -1,0 +1,5 @@
+---@class FUAEStateMachineTransition
+---@field TransiteFromStates ULuaArrayHelper
+---@field TransitToState FUAETransitionState
+---@field AutoFiredDelayTime float
+---@field AutoFiredForcedTransit bool

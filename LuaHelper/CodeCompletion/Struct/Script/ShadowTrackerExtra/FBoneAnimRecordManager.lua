@@ -1,0 +1,10 @@
+---@class FBoneAnimRecordManager
+---@field RecordTarget ASTExtraPlayerCharacter
+---@field AllRecordData ULuaArrayHelper
+---@field BufferMaxBits int32
+---@field MaxBufferTime float
+---@field MinDumpTime float
+---@field TrimUnitTime float
+---@field MaxRecordNum int32
+---@field SlotsToRecord ULuaArrayHelper
+---@field PlaybackInst UIngameMemoryPlayback

@@ -1,0 +1,2 @@
+---@class FGamePlayTagCustomMovementModePairs
+---@field Pairs ULuaArrayHelper

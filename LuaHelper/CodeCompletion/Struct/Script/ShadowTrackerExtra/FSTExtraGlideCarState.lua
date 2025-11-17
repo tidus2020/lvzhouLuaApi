@@ -1,0 +1,3 @@
+---@class FSTExtraGlideCarState
+---@field State ESTExtraGlideCarGlideState
+---@field StateTimer float

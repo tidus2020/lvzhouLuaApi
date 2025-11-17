@@ -1,0 +1,3 @@
+---@class FWeightedUnit
+---@field Index int32
+---@field Weight int32

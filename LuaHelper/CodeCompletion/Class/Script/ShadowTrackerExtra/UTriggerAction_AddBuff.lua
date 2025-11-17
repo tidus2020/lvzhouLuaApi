@@ -1,0 +1,4 @@
+---@class UTriggerAction_AddBuff:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field BuffName FName
+---@field LayerCount int32

@@ -1,0 +1,5 @@
+---@class FRigidBodyContactInfo
+---@field ContactPosition FVector
+---@field ContactNormal FVector
+---@field ContactPenetration float
+---@field PhysMaterial UPhysicalMaterial

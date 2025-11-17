@@ -1,0 +1,2 @@
+---@class UWeaponFlowConditionOperation:UWeaponFlowConditionNode
+---@field ConditionList ULuaArrayHelper

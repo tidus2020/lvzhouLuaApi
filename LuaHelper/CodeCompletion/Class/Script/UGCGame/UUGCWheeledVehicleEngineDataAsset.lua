@@ -1,0 +1,2 @@
+---@class UUGCWheeledVehicleEngineDataAsset:UDataAsset
+---@field EngineData FUGCWheeledVehicleEngineData

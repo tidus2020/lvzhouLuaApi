@@ -1,0 +1,27 @@
+---@class UBackpackStateChangeHandle:UBattleItemHandleBase
+---@field GetServerTime:fun():float
+---@field GetPC:fun():ASTExtraPlayerController
+---@field GetBackPackComponent:fun():UBackpackComponent
+---@field SpawnWrapperOnGround:fun(InWrapperClass:UClass,InCount:int32,bUseRandomLoc:bool):APickUpWrapperActor
+---@field JumptoState:fun(StateID:int32)
+---@field GetCurrentState:fun():int32
+---@field OnHandleStateChange:fun()
+---@field SetStateTimer:fun()
+---@field SetAdditionalData:fun(UseWrapperData:bool)
+---@field ExtractItemData:fun():FBattleItemData
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field StateInfos ULuaMapHelper
+---@field AdditionalData_StateInfo FName
+---@field AdditionalData_TimeInfo FName
+---@field AdditionalData_AvatarInfo FName
+---@field EnterStateID int32
+---@field AllowedThreshold float
+---@field CurrentState int32
+---@field CurrentStateEndTime float
+---@field CurrentStateLastTime float
+---@field StateTimeHandle FTimerHandle
+---@field WrapperClass UClass
+---@field NeedTransAdditionalData bool

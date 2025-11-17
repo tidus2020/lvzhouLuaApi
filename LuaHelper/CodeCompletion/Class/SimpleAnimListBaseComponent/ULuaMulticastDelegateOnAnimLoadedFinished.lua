@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAnimLoadedFinished
+---@field Add:fun(Callback:fun(AsyncLoadAnimParams:FAsyncLoadAnimParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AsyncLoadAnimParams:FAsyncLoadAnimParams),DelegateWrapper:UObject)

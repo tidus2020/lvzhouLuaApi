@@ -1,0 +1,4 @@
+---@class FTouchMoveFingerData
+---@field FingerIndex ETouchIndex
+---@field Priority uint8
+---@field Loc FVector

@@ -1,0 +1,2 @@
+---@class FBackpackMemento
+---@field PropertyBytes ULuaArrayHelper

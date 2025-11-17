@@ -1,0 +1,2 @@
+---@class ATriggerItem_PicnicMat:ATriggerItem_Task
+---@field PicnicMatID int32

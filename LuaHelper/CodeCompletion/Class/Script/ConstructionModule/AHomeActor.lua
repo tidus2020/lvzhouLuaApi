@@ -1,0 +1,9 @@
+---@class AHomeActor:AActor
+---@field SetLevel:fun(InLevel:int32)
+---@field GetOperationPermissionPlayerUIDMap:fun():ULuaArrayHelper
+---@field CheckPermission:fun(PlayerUID:int64):bool
+---@field RemoveOperator:fun(PlayerUID:int64)
+---@field AddOperator:fun(PlayerUID:int64)
+---@field SetOperatorList:fun(PlayerUIDList:ULuaArrayHelper)
+---@field OperationPermissionPlayerUID ULuaArrayHelper
+---@field Level int32

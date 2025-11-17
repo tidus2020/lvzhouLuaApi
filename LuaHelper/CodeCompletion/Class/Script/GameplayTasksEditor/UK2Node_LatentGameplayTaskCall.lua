@@ -1,0 +1,2 @@
+---@class UK2Node_LatentGameplayTaskCall:UK2Node_BaseAsyncTask
+---@field SpawnParamPins ULuaArrayHelper

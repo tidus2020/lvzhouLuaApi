@@ -1,0 +1,4 @@
+---@class ELoadLevelAtStartup
+---@field None int32
+---@field ProjectDefault int32
+---@field LastOpened int32

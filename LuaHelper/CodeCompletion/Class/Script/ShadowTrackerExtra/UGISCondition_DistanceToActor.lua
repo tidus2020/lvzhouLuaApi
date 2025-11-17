@@ -1,0 +1,3 @@
+---@class UGISCondition_DistanceToActor:UGISObjectCondition
+---@field ValidDistance float
+---@field CheckOffsetLocation FVector

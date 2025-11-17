@@ -1,0 +1,32 @@
+---@class BP_TangDao_Block_C:AUAERegionActor
+---@field CheckDisableUploadAbsolutePointOnBulletImpact:fun(ShootWeapon:ASTExtraShootWeapon,HitComp:USceneComponent):bool
+---@field CheckIgnoreBulletOnImpact:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase,bStartPenetrating:bool):bool
+---@field CheckUploadRelativePointOnBulletImpact:fun(ShootWeapon:ASTExtraShootWeapon,HitComp:USceneComponent):bool
+---@field GetOverrideBulletHitComp:fun():UPrimitiveComponent
+---@field IsNeedBeHitFeedback:fun(InHitTriggerActor:AActor):bool
+---@field IsNeedHitFeedback:fun(InHitActor:AActor):bool
+---@field GetBulletHitEffectDataAssetWithCaster:fun(HitComp:UPrimitiveComponent,Caster:UObject,CasterOwner:AActor):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAsset:fun(HitComp:UPrimitiveComponent):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAssetTag:fun(Comp:UPrimitiveComponent):FString
+---@field ShouldHideBulletHitEffect:fun(BulletOwner:UObject):bool
+---@field TriggerEntryEvent:fun(EntryEvent:EUTSkillEntry):bool
+---@field BlueprintGetHitEffectFX:fun(ImpactComponent:UPrimitiveComponent):UParticleSystem
+---@field BlueprintGetHitEffectFXWithBodyType:fun(ImpactComponent:UPrimitiveComponent,HitBodyType:int32,bIsAutonomousClient:bool):UParticleSystem
+---@field UserConstructionScript:fun()
+---@field TriggerHitFeedback:fun(InHitActor:AActor)
+---@field HandleHitByBullet:fun(Causer:AActor,bIsHeadshot:bool)
+---@field HandleSkillEnd:fun(SkillID:int32,Reason:UTSkillStopReason)
+---@field HandleSkillStart:fun(SkillID:int32)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType)
+---@field TriggerCustomEvent:fun(EventType:EUAESkillEvent)
+---@field TriggerCustomEventWithOwnerPawn:fun(EventType:EUAESkillEvent,OwnerPawn:AActor)
+---@field ReceiveAnyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field InitFromSkill:fun(SkillOwner:AUAEBaseSkill,InSkillManager:UUTSkillManagerComponent)
+---@field TriggerBeHitFeedback:fun(InHitTriggerActor:AActor)
+---@field Box UBoxComponent
+---@field DamageToEnergyRate float
+---@field OwnerSkill AUTSkill
+---@field OwnerSkillManager UUAESkillManagerComponent
+---@field Timer FTimerHandle
+---@field LastHitTime float
+---@field BlockThreshold float

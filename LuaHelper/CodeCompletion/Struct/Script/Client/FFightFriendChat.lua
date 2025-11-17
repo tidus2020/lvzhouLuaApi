@@ -1,0 +1,6 @@
+---@class FFightFriendChat
+---@field uid FString
+---@field name FString
+---@field msg FString
+---@field selfMsg bool
+---@field flag int32

@@ -1,0 +1,3 @@
+---@class UScriptHelperServer_WorldParallelism:UObject
+---@field SyncParallelWorldDestroyed fun(DSHUD:UDSHUD,WorldParallelismID:uint32)
+---@field SyncNewParallelWorld fun(DSHUD:UDSHUD,WorldParallelismID:uint32)

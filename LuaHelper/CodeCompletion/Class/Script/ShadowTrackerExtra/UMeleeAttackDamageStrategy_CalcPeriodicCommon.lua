@@ -1,0 +1,15 @@
+---@class UMeleeAttackDamageStrategy_CalcPeriodicCommon:UMeleeAttackDamageStrategyBase
+---@field bUseSweepTrace bool
+---@field SplitAxis EAxis
+---@field InterpolationType EMeleeTraceInterpolationType
+---@field MinInterpCnt int32
+---@field MaxInterpCnt int32
+---@field MinInterpAngle float
+---@field MaxInterpAngle float
+---@field InterpTimesPerAngle float
+---@field MeleeAttackBoxType EMeleeAttackBoxType
+---@field BoxConfigsWithSocket ULuaArrayHelper
+---@field ServerReceivedHitInfoDelegate ULuaMulticastDelegateServerReceivedHitInfoDelegate
+---@field ClientReceivedHitInfoDelegate ULuaMulticastDelegateClientReceivedHitInfoDelegate
+---@field CachedHitActors ULuaArrayHelper
+---@field ServerCachedDamageInfo FMeleeAttackDamageSubmitInfo

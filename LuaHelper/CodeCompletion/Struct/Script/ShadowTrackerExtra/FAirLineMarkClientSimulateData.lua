@@ -1,0 +1,6 @@
+---@class FAirLineMarkClientSimulateData
+---@field IsShown bool
+---@field RangeType EMarkDispatchRange
+---@field PlaneStartLoc FVector
+---@field PlaneEndLoc FVector
+---@field PlayersInstanceID ULuaArrayHelper

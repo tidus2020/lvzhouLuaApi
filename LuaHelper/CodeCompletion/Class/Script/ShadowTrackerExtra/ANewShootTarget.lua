@@ -1,0 +1,35 @@
+---@class ANewShootTarget:AEasyActivityTarget
+---@field ClientCurArmorChange:fun()
+---@field OnRep_CurArmor:fun()
+---@field RandomCurArmor:fun()
+---@field GetRandomArmor:fun():EArmorTypeEnum
+---@field GetCurArmorHeadCoef:fun():float
+---@field GetCurArmorBodyCoef:fun():float
+---@field BisCanTakeDamage:fun():bool
+---@field AddShowHitDamage:fun(Damage:float,bHeadShot:bool,bDeadlyShot:bool,EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent)
+---@field RPC_Client_NotifyDamageNumber:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field FisrtTimeTakeDamage:fun(damage:float)
+---@field DestroySelf:fun()
+---@field BPTargetBeHit:fun()
+---@field BPAfterHandleHealthZero:fun()
+---@field GetHandRangeComponent:fun():UPrimitiveComponent
+---@field GetFootRangeComponent:fun():UPrimitiveComponent
+---@field GetLimbsRangeComponent:fun():ULuaArrayHelper
+---@field GetCritcalComponent:fun():UPrimitiveComponent
+---@field CurBoxShootID uint32
+---@field CriticalCoef int32
+---@field NormalCoef int32
+---@field FirstTakeDamageTime float
+---@field LastTakeDamageTime float
+---@field BisTakeFirstDamage bool
+---@field DamageTimePeriod float
+---@field CriticalBoxTag FName
+---@field BisDestroySelf bool
+---@field BisDamageFonts bool
+---@field BisTakeDamage bool
+---@field CurShootID uint32
+---@field ArmorRandomSetting ULuaMapHelper
+---@field ArmorBodyCoef ULuaMapHelper
+---@field ArmorHeadCoef ULuaMapHelper
+---@field ArmorScoreCoef ULuaMapHelper
+---@field CurArmor EArmorTypeEnum

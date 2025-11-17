@@ -1,0 +1,2 @@
+---@class FSkillBlackBoardSyncDataArrayWrapper
+---@field Array ULuaArrayHelper

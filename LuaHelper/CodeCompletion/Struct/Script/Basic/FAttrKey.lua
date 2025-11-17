@@ -1,0 +1,3 @@
+---@class FAttrKey
+---@field AttrName FName
+---@field Owner UObject

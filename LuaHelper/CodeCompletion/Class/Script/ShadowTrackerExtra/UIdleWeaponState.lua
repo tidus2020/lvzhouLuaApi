@@ -1,0 +1,5 @@
+---@class UIdleWeaponState:UWeaponStateBase
+---@field CheckDriverReload:fun():bool
+---@field AmmoCheckFrequency int32
+---@field CurAmmoCheckFrequency int32
+---@field OwnerShootWeapon ASTExtraShootWeapon

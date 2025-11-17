@@ -1,0 +1,4 @@
+---@class EGameAttributeValueType
+---@field Float int32
+---@field Int32 int32
+---@field InValid int32

@@ -1,0 +1,3 @@
+---@class UGISCondition_HasSkillInitialized:UGISObjectCondition
+---@field GetSkillManagerComponent:fun():UUTSkillManagerComponent
+---@field SkillManagerComponentCache UUTSkillManagerComponent

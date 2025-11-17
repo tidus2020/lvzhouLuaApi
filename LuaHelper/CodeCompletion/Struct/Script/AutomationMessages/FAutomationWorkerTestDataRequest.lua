@@ -1,0 +1,6 @@
+---@class FAutomationWorkerTestDataRequest
+---@field DataType FString
+---@field DataPlatform FString
+---@field DataTestName FString
+---@field DataName FString
+---@field JsonData FString

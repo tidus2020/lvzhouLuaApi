@@ -1,0 +1,4 @@
+---@class ELerpInterpolationMode
+---@field QuatInterp int32
+---@field EulerInterp int32
+---@field DualQuatInterp int32

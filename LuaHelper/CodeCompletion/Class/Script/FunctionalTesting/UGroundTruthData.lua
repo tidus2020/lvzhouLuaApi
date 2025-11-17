@@ -1,0 +1,6 @@
+---@class UGroundTruthData:UObject
+---@field CanModify:fun():bool
+---@field LoadObject:fun():UObject
+---@field SaveObject:fun(GroundTruth:UObject)
+---@field bResetGroundTruth bool
+---@field ObjectData UObject

@@ -1,0 +1,3 @@
+---@class FEmoteSequenceInfo
+---@field EmoteIDList ULuaArrayHelper
+---@field IsLoop bool

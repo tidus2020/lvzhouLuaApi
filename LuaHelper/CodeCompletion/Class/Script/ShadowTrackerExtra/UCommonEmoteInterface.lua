@@ -1,0 +1,6 @@
+---@class UCommonEmoteInterface:UInterface
+---@field CanPlayEmote:fun():bool
+---@field GetEmoteOwnPlayController:fun():APlayerController
+---@field SetEmoteState:fun(IsPlayEmote:bool)
+---@field StopEmoteSlotAnim:fun(SlotName:FName,blendTime:float)
+---@field PlayEmoteAnimMontage:fun(MontageToPlay:UAnimMontage,PlayRate:float,StartPosition:float)

@@ -1,0 +1,5 @@
+---@class FWS_TimelineEventFunc
+---@field Type EWS_TimelineEventFuncType
+---@field UIMsgParams FWS_UIMsgParams
+---@field TipsParams FWS_TipsParams
+---@field AkEventParams FWS_AkEventParams

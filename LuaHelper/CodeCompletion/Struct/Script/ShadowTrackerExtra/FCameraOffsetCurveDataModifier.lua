@@ -1,0 +1,2 @@
+---@class FCameraOffsetCurveDataModifier
+---@field ActiveCurveModifiers ULuaArrayHelper

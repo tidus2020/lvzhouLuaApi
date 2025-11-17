@@ -1,0 +1,14 @@
+---@class USTStrategyLocation_Range:USTStrategyLocation
+---@field AddSpawnArea:fun(NewArea:FSpawnArea,ForceAdd:bool)
+---@field ModifyBaseLocation:fun(InLocation:FVector)
+---@field GetSpawnLocation:fun(Requester:AActor,ReferenceCount:int32,OutArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field bUseNavmesh uint8
+---@field Range float
+---@field MaxTryTimes int32
+---@field bCheckPlayerSight uint8
+---@field VerticalOffset float
+---@field PlayerViewDistance float
+---@field CollisionChannel ECollisionChannel
+---@field MaxLocationTraceHeightZ float
+---@field CustomAreas ULuaArrayHelper

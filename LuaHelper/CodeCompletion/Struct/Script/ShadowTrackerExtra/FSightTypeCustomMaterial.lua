@@ -1,0 +1,3 @@
+---@class FSightTypeCustomMaterial
+---@field CurrentIndex int32
+---@field MaterialList ULuaArrayHelper

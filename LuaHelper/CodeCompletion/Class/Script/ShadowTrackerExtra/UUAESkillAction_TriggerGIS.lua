@@ -1,0 +1,7 @@
+---@class UUAESkillAction_TriggerGIS:UUAESkillAction
+---@field Indexes ULuaArrayHelper
+---@field bSendCustomMessage bool
+---@field bTriggerAll bool
+---@field Parameters ULuaArrayHelper
+---@field WhenToCall ULuaSetHelper
+---@field WhenToIgnoreCanTrigger ULuaSetHelper

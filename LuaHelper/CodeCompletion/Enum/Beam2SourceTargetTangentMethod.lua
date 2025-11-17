@@ -1,0 +1,6 @@
+---@class Beam2SourceTargetTangentMethod
+---@field PEB2STTM_Direct int32
+---@field PEB2STTM_UserSet int32
+---@field PEB2STTM_Distribution int32
+---@field PEB2STTM_Emitter int32
+---@field PEB2STTM_MAX int32

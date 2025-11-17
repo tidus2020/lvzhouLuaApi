@@ -1,0 +1,2 @@
+---@class AAggregatedCollisionActor:AActor
+---@field AggregatedCollisionComponent UAggregatedCollisionComponent

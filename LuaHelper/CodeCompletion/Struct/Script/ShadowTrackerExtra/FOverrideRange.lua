@@ -1,0 +1,5 @@
+---@class FOverrideRange
+---@field MovementMode EMovementMode
+---@field LerpSpeedCurve_X UCurveFloat
+---@field LerpSpeedCurve_Y UCurveFloat
+---@field LerpSpeedCurve_Z UCurveFloat

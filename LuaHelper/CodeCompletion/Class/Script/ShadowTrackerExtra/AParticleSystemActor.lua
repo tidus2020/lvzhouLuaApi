@@ -1,0 +1,2 @@
+---@class AParticleSystemActor:AUAERegionActor
+---@field ParticleSystemComponent UParticleSystemComponent

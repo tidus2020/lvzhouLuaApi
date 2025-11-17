@@ -1,0 +1,7 @@
+---@class UBackpackTombBoxSkinHandle:UBackpackWeaponAbilityHandle
+---@field RegisteModifyProperty:fun()
+---@field ModifyFocusTarget:fun():bool
+---@field IsFocusOnTargetObject:fun(InFocusTarget:UObject):bool
+---@field NeedCleanModifyListBeforeRegisteModify bool
+---@field ModifyList ULuaArrayHelper
+---@field ModifyPropertyList ULuaArrayHelper

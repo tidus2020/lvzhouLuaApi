@@ -1,0 +1,41 @@
+---@class UBackpackWeaponAbilityHandle:UBattleItemHandleBase
+---@field CollectResources:fun(InWeapon:ASTExtraWeapon):ULuaArrayHelper
+---@field ClientWeaponAbilityDeactivate:fun(InWeapon:ASTExtraWeapon)
+---@field ClientWeaponAbilityActivate:fun(InWeapon:ASTExtraWeapon)
+---@field WeaponAbilityDeactivate:fun(InWeapon:ASTExtraWeapon)
+---@field WeaponAbilityActivate:fun(InWeapon:ASTExtraWeapon)
+---@field OnClientUnloadAbilityHandle:fun(InAvatarComponent:UWeaponAvatarComponent)
+---@field OnClientLoadedAbilityHandle:fun(InAvatarComponent:UWeaponAvatarComponent,InAdditionalData:FSyncAdditionData)
+---@field IsUseClientOverrideByPlayerInfo:fun():bool
+---@field GetOwnerPlayerKey:fun():FString
+---@field GetKillsNumNew:fun(InPC:ASTExtraPlayerController):int32
+---@field GetKillsNum:fun():int32
+---@field GetFinalTypeSpecificIDNew:fun(InPC:ASTExtraPlayerController):int32
+---@field GetFinalTypeSpecificID:fun():int32
+---@field GetCurIDConfigIndexNew:fun(InPC:ASTExtraPlayerController):int32
+---@field GetCurIDConfigIndex:fun():int32
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field ModifyFocusTarget:fun():bool
+---@field IsFocusOnTargetObject:fun(InFocusTarget:UObject):bool
+---@field BackpackComp UBackpackComponent
+---@field BindWeaponSkinID FItemDefineID
+---@field FocusTarget UObject
+---@field WeaponSkinTable FString
+---@field DataTable UUAEDataTable
+---@field bSingletonWeaponAbilityHandle bool
+---@field IsNeedRepDataToClient bool
+---@field AbilityRepType EWeaponAbilityRepType
+---@field IsNeedOverrideClientShowMode bool
+---@field OverrideIDConfigClientShowMode EAttrClientShowMode
+---@field CountKillsFunc EWeaponAbilityKillCount
+---@field DataTableOverrideIDConfig ULuaArrayHelper
+---@field EnableType EWeaponAbilityEnableType
+---@field bLocalActive bool
+---@field WeaponAbilityPriority int32
+---@field AvailableWeaponSkinList ULuaArrayHelper
+---@field AvatarAbilityAttrModifyConfigs_Character ULuaArrayHelper
+---@field AvatarAbilityAttrModifyConfigs_Weapon ULuaArrayHelper
+---@field bClientCanActiveWhenNotDownloadPak bool
+---@field bIsIndependentAbility bool

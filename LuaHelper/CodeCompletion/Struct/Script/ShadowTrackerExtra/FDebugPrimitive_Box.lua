@@ -1,0 +1,5 @@
+---@class FDebugPrimitive_Box
+---@field Center FVector
+---@field Size FVector
+---@field Rotation FQuat
+---@field Color FColor

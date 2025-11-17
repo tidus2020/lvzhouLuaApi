@@ -1,0 +1,6 @@
+---@class UBTService_CheckHasPath:UBTService
+---@field InStartingPoint FBlackboardKeySelector
+---@field StartingPointOffset FVector
+---@field InEndPoint FBlackboardKeySelector
+---@field EndPointOffset FVector
+---@field OutHasPath FBlackboardKeySelector

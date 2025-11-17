@@ -1,0 +1,2 @@
+---@class UNullExpression:UExpressionBase
+---@field CreateNullExpression fun():FBlockyLuaHandle

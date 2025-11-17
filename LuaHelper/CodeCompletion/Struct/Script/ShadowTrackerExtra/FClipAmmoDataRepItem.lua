@@ -1,0 +1,3 @@
+---@class FClipAmmoDataRepItem
+---@field AmmoID int32
+---@field Count int32

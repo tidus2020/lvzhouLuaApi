@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDSLackResource
+---@field Add:fun(Callback:fun(ResourceName:FString,DependencyChain:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ResourceName:FString,DependencyChain:FString),DelegateWrapper:UObject)

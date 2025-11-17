@@ -1,0 +1,13 @@
+---@class UUAESkillAction_SendCustomEventToActorInRange:UUAESkillAction
+---@field Range float
+---@field ActorTag FName
+---@field ActorClass UClass
+---@field EventType EUAESkillEvent
+---@field EndEventType EUAESkillEvent
+---@field bStopsAtFirstEncounter bool
+---@field bLocalOnly bool
+---@field bDSOnly bool
+---@field bSendEndEvent bool
+---@field bTriggerActivity bool
+---@field TriggerActivityMsg FString
+---@field bForceInteractiveActor bool

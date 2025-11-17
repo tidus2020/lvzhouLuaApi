@@ -1,0 +1,4 @@
+---@class UEnvQueryGenerator_PathingGrid:UEnvQueryGenerator_SimpleGrid
+---@field PathToItem FAIDataProviderBoolValue
+---@field NavigationFilter UClass
+---@field ScanRangeMultiplier FAIDataProviderFloatValue

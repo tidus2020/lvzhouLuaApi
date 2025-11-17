@@ -1,0 +1,5 @@
+---@class ULaserSeekAndLockWeapon3DWidget:USeekAndLockWeapon3DWidget
+---@field BindCustomUserEvent:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field BPOnTraceUIStageChange:fun(NewStage:ELaserTraceUIStage)
+---@field CurStage ELaserTraceUIStage
+---@field LaserTraceComp ULaserSeekAndLockWeaponComponent

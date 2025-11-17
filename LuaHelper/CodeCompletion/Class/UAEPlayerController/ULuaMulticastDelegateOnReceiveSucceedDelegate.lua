@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveSucceedDelegate
+---@field Add:fun(Callback:fun(BadPlayerKey:uint32,BanPlayerUID:uint64,SecMarkType:uint8,ReportedByMe:bool,TimeStamp:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BadPlayerKey:uint32,BanPlayerUID:uint64,SecMarkType:uint8,ReportedByMe:bool,TimeStamp:int64),DelegateWrapper:UObject)

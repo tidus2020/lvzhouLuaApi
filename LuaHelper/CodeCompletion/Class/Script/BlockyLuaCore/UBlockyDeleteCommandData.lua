@@ -1,0 +1,4 @@
+---@class UBlockyDeleteCommandData:UBlockyCommandData
+---@field Position FBlockPoint
+---@field NextBlock UBlockBase
+---@field HostSlotBlock UBlockBase

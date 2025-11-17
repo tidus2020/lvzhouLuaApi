@@ -1,0 +1,9 @@
+---@class FConcertSequenceEventData
+---@field ActivityType EConcertActivityType
+---@field EventType EConcertEventType
+---@field EventTypeName FName
+---@field EventIntType int32
+---@field DataIndex int32
+---@field TriggerTime float
+---@field EventTime float
+---@field DataStr FString

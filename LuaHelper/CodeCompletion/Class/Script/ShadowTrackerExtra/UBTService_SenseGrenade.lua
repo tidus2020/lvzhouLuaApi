@@ -1,0 +1,10 @@
+---@class UBTService_SenseGrenade:UBTService
+---@field GrenadeSenseEnable ULuaMapHelper
+---@field SenseDistanceConfig ULuaArrayHelper
+---@field GrenadeClasses ULuaMapHelper
+---@field GrenadeBBKeyConfig ULuaArrayHelper
+---@field GrenadeCollisionChannels ULuaArrayHelper
+---@field BBKeyHasBeenFlashed FBlackboardKeySelector
+---@field FlashBombBuffName FName
+---@field BBKeyHasSensedGrenade FBlackboardKeySelector
+---@field StopVelocityThreshold float

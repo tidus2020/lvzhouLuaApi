@@ -1,0 +1,10 @@
+---@class FWeaponShootDisRecordDataConfig
+---@field DistanceVeryNear float
+---@field DistanceNear float
+---@field DistanceMiddle float
+---@field DistanceMiddleFar float
+---@field DistanceFar float
+---@field AotoAimTargetCacheTime float
+---@field ShootItemDataCacheTime float
+---@field FlushInterval float
+---@field ShootTypeList ULuaArrayHelper

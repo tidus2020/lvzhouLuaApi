@@ -1,0 +1,4 @@
+---@class UShootWeaponAutoTestHandle:UObject
+---@field TryFlushData:fun(Param1:int32,Param2:int32)
+---@field GenerateBulletsImpactJsonStringAndClearData:fun():FString
+---@field OwnerWeapon ASTExtraShootWeapon

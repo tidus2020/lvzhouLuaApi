@@ -1,0 +1,2 @@
+---@class UBTTask_AddBuff:UBTTaskNode
+---@field BuffName FName

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnStateChangeDelegate
+---@field Add:fun(Callback:fun(CurStateType:EStateType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurStateType:EStateType),DelegateWrapper:UObject)

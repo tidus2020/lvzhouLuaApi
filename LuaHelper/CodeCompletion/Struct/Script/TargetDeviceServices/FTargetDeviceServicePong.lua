@@ -1,0 +1,18 @@
+---@class FTargetDeviceServicePong
+---@field Connected bool
+---@field HostName FString
+---@field HostUser FString
+---@field Make FString
+---@field Model FString
+---@field Name FString
+---@field DeviceUser FString
+---@field DeviceUserPassword FString
+---@field Shared bool
+---@field SupportsMultiLaunch bool
+---@field SupportsPowerOff bool
+---@field SupportsPowerOn bool
+---@field SupportsReboot bool
+---@field SupportsVariants bool
+---@field Type FString
+---@field DefaultVariant FName
+---@field Variants ULuaArrayHelper

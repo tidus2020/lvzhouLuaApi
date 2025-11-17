@@ -1,0 +1,3 @@
+---@class FUGCRankingListAwardItem
+---@field ItemID int32
+---@field ItemNum int32

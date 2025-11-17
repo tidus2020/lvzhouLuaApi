@@ -1,0 +1,1 @@
+---@class BP_Sniper_Mini14_BattleItemHandle_JXT_Lobby_C:UBackpackWeaponHandle

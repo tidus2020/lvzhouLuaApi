@@ -1,0 +1,5 @@
+---@class FLeftQueueShowInfo
+---@field RecordItem FClientFatalDamageRecordData
+---@field bCanExecuteShow bool
+---@field Index int32
+---@field AssetsReferences ULuaArrayHelper

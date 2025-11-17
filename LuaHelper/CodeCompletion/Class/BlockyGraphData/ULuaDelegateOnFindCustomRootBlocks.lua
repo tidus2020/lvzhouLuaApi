@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnFindCustomRootBlocks
+---@field Add:fun(Callback:fun(RootBlocks:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RootBlocks:ULuaArrayHelper),DelegateWrapper:UObject)

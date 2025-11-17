@@ -1,0 +1,3 @@
+---@class ELandscapeImportAlphamapType
+---@field Additive int32
+---@field Layered int32

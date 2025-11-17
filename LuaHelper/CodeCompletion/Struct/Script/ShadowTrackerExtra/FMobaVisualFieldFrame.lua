@@ -1,0 +1,2 @@
+---@class FMobaVisualFieldFrame
+---@field MobaVisualFieldFrameMap ULuaMapHelper

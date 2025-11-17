@@ -1,0 +1,3 @@
+---@class UUAESkillAction_CustomEvent:UUAESkillAction
+---@field CustomEvent EUAESkillEvent
+---@field UTCustomEvent UTSkillEventType

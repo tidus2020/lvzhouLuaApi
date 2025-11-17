@@ -1,0 +1,3 @@
+---@class FHomeCoinItem
+---@field CoinType int32
+---@field Amount int32

@@ -1,0 +1,2 @@
+---@class UGeneratorActorAIInterface:UInterface
+---@field RegisterAIPickupPoint:fun(BuildingLoc:FVector,SpotLoc:FVector,PickupActor:AActor)

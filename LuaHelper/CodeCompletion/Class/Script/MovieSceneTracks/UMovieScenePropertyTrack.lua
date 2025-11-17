@@ -1,0 +1,5 @@
+---@class UMovieScenePropertyTrack:UMovieSceneNameableTrack
+---@field UniqueTrackName FName
+---@field PropertyName FName
+---@field PropertyPath FString
+---@field Sections ULuaArrayHelper

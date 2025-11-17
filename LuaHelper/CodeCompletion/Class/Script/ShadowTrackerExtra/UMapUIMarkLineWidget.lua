@@ -1,0 +1,19 @@
+---@class UMapUIMarkLineWidget:UMapUIMarkBaseWidget
+---@field OnSetCurUIPos:fun()
+---@field UpdateLinePoints:fun()
+---@field DecodeStrToPoints:fun(InStr:FString)
+---@field IsAutoSize bool
+---@field RotatorStart bool
+---@field RotatorEnd bool
+---@field LastStartPos FVector2D
+---@field LastEndPos FVector2D
+---@field PointStart FVector
+---@field PointEnd FVector
+---@field StartWidget UWidget
+---@field LineWidget UWidget
+---@field EndWidget UWidget
+---@field DefaultAnchors FAnchors
+---@field DefaultMargin FMargin
+---@field PosStartOffset FVector2D
+---@field PosLineOffset FVector2D
+---@field PosEndOffset FVector2D

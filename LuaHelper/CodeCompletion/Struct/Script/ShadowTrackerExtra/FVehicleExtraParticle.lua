@@ -1,0 +1,6 @@
+---@class FVehicleExtraParticle
+---@field SocketForExtra FName
+---@field ExtraParticle UParticleSystem
+---@field OffsetTrans FTransform
+---@field bDeactivateWhenMove bool
+---@field bShowForDisplayActor bool

@@ -1,0 +1,6 @@
+---@class UAiGmBitEnumPanel:UUserWidget
+---@field OnBtnClose:fun()
+---@field Enum UEnum
+---@field EnumList UScrollBox
+---@field BtnClose UButton
+---@field ItemClass UClass

@@ -1,0 +1,15 @@
+---@class UUGCM_RTEFunc_Map:UUGCM_RTEFunctionBase
+---@field SetGridHeight:fun(height:int32)
+---@field SetGridHeightLock:fun(bLock:bool)
+---@field SetGridInterval:fun(InInterval:int32)
+---@field SetGridAutoAdjust:fun(bEnable:bool)
+---@field SetGridVisible:fun(bVisible:bool)
+---@field GetMotionCompMaxCount:fun():int32
+---@field GetMotionCompCount:fun():int32
+---@field GetCurItemVolume:fun(InCludeDisable:bool):int32
+---@field GetMaxSceneActorVolume:fun():int32
+---@field TriggerBackup:fun()
+---@field ClientTickAutoBackup:fun(DeltaSeconds:float)
+---@field ClientBackupTimeElaps float
+---@field MotionCompMaxCount int32
+---@field Luapath FString

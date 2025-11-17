@@ -1,0 +1,3 @@
+---@class FAPTCSkeletalAnimationSyncData
+---@field SocketBase USceneComponent
+---@field Status bool

@@ -1,0 +1,4 @@
+---@class EAddtiveFOVState
+---@field None int32
+---@field LerpIn int32
+---@field LerpOut int32

@@ -1,0 +1,2 @@
+---@class ANameBasedPickUpWrapperActor:APickUpWrapperActor
+---@field ItemName FName

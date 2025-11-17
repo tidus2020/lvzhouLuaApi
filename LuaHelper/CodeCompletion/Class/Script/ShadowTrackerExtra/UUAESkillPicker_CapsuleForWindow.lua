@@ -1,0 +1,2 @@
+---@class UUAESkillPicker_CapsuleForWindow:UUAESkillPicker_Capsule
+---@field bUseCapsuleTrace bool

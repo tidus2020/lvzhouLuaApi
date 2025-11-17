@@ -1,0 +1,5 @@
+---@class URollItemPickupStrategy:UEOGStrategyBase
+---@field MakeLog:fun()
+---@field MakeXPCallReport:fun()
+---@field ReportFlow:fun()
+---@field SpcVertify:fun(InPlayer:ASTExtraBaseCharacter,InPickup:APickUpWrapperActor,pickCount:int32,ItemData:FPickUpItemData):int32

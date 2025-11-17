@@ -1,0 +1,9 @@
+---@class FVibrateAssetItemConfig
+---@field AssetID int32
+---@field TriggerCondition FVibrateTriggerCondition
+---@field AssetPath FString
+---@field PlayKeyParam FString
+---@field AutoStopTime float
+---@field PlayPriority int32
+---@field PlayDuration float
+---@field AbsPath FString

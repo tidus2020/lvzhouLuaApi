@@ -1,0 +1,7 @@
+---@class UPxLogMgr:UObject
+---@field PxLogToggleSwitchLevel fun(eLogLevel:EPxLogLevels,beOpen:bool)
+---@field PxLogToggleSwitchGroup fun(eLogGroup:EPxLogGroups,beOpen:bool)
+---@field PxLogEnable fun(beEnable:bool)
+---@field DispatchLog fun(eLogGroup:EPxLogGroups,eLogLevel:EPxLogLevels,fstrLogContent:FString)
+---@field Get fun():UPxLogMgr
+---@field LogDelegate ULuaMulticastDelegateLogDelegate

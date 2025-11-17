@@ -1,0 +1,2 @@
+---@class UUGCMConstraintCheckerComponent:UActorComponent
+---@field LuaCheckMapConstraints:fun(Reason:EUGCMobileCheckMapConstraintReason):bool

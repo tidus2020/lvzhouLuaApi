@@ -1,0 +1,5 @@
+---@class FDeadBoxItem
+---@field item_id int32
+---@field cur_count int32
+---@field total_count int32
+---@field weight int32

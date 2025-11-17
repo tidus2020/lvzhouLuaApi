@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVoiceCheckShowWeaponShootImage
+---@field Add:fun(Callback:fun(OtherCharacter:ASTExtraBaseCharacter,IsExplosion:bool,Alpha:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OtherCharacter:ASTExtraBaseCharacter,IsExplosion:bool,Alpha:float),DelegateWrapper:UObject)

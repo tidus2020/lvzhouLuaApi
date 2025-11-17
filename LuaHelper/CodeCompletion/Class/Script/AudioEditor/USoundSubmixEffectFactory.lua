@@ -1,0 +1,2 @@
+---@class USoundSubmixEffectFactory:UFactory
+---@field SoundEffectSubmixPresetClass UClass

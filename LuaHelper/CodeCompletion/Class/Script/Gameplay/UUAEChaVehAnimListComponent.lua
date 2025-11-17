@@ -1,0 +1,7 @@
+---@class UUAEChaVehAnimListComponent:UUAECharAnimListCompBase
+---@field OnIdleAnimListAsyncLoadingFinished:fun()
+---@field OnAnimListAsyncLoadingFinished:fun(LoadingParam:FAsyncLoadCharVehAnimParams)
+---@field DefaultLoadAllAnim bool
+---@field VehCharAnimDataList ULuaArrayHelper
+---@field bIsGreandeUseAimOffsetAnim bool
+---@field VehCharGrenadeAimOffsetAnimDataList ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FWeaponMuzzleEffectConfig_TabRes
+---@field IndexID int32
+---@field EffectPath FString
+---@field ScopeEffectPath FString
+---@field LocalEffectScale_f float
+---@field RemoteEffectScale_f float

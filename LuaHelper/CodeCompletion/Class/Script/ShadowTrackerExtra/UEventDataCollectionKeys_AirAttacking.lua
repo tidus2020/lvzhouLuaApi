@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_AirAttacking:UEventDataCollectionKeys
+---@field GetWorldLocation fun(ReturnValue:FString)
+---@field GetCenter fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class USTGISObjectAction_TriggerComponentLogics:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field TargetComponentNames ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class EBigWorldItemType
+---@field NotBigWorldItem int32
+---@field BigWorldDSItem int32
+---@field BigWorldCloudItem int32
+---@field BigWorldLobbyItem int32
+---@field BigWorldHomeItem int32
+---@field BigWorldUGCItem int32

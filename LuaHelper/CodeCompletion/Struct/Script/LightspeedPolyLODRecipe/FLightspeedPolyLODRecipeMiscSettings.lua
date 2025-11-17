@@ -1,0 +1,2 @@
+---@class FLightspeedPolyLODRecipeMiscSettings
+---@field bUseImportedLOD bool

@@ -1,0 +1,1 @@
+---@class UNewFPPAnimFMObj_Death:USTExtraAnimFMObj_Death

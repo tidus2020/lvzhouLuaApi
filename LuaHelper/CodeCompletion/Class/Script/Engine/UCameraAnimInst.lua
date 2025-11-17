@@ -1,0 +1,11 @@
+---@class UCameraAnimInst:UObject
+---@field SetScale:fun(NewDuration:float)
+---@field SetDuration:fun(NewDuration:float)
+---@field Stop:fun(bImmediate:bool)
+---@field SetCurrentTime:fun(NewTime:float)
+---@field CamAnim UCameraAnim
+---@field InterpGroupInst UInterpGroupInst
+---@field PlayRate float
+---@field MoveTrack UInterpTrackMove
+---@field MoveInst UInterpTrackInstMove
+---@field PlaySpace ECameraAnimPlaySpace

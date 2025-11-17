@@ -1,0 +1,29 @@
+---@class UHomePawnMgrComponent:UActorComponent
+---@field DisuseBuildEqiupment:fun()
+---@field ChangeCapsuleHalfHeight:fun(bIsClassicState:bool)
+---@field GetActualCullDistance:fun():float
+---@field OnHomeCharacterAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field GetCameraArmLength:fun():float
+---@field ClientSwitchToNewPawnState:fun(eLastState:EHomePawnState,eNewState:EHomePawnState)
+---@field LocalReconnetNotify:fun()
+---@field ServerReconnetNotifyPawnState_Native:fun()
+---@field ServerReconnetNotifyPawnState:fun()
+---@field ServerSwitchToNewPawnState_Native:fun(NewHomePawnState:EHomePawnState)
+---@field ServerSwitchToNewPawnState:fun(NewHomePawnState:EHomePawnState)
+---@field GetPawnState:fun():EHomePawnState
+---@field SetHomePawnStateCamera:fun(LastPanwState:EHomePawnState,HomePawnState:EHomePawnState)
+---@field ReqNotifyPlayerEnterFlying:fun(bEnter:bool)
+---@field PlayerAddForce:fun(bAdd:bool,nValue:int32)
+---@field IsClassicState:fun():bool
+---@field IsFlying:fun():bool
+---@field ExitFlyingMode:fun()
+---@field EnterFlyingMode:fun()
+---@field CameraInfo FSimpleCameraInfo
+---@field HomeCapsuleInfo FHomeCapsuleInfo
+---@field BuildCameraOffsetData FCameraOffsetData
+---@field FlyingCameraOffsetData FCameraOffsetData
+---@field ExitCameraOffsetData FCameraOffsetData
+---@field m_ePawnClientMutex EHomelandMutexState
+---@field m_pFlyingComponent UHomeFlyingComponent
+---@field m_pAnimManager UHomePawnAnimManager
+---@field m_ePawnState EHomePawnState

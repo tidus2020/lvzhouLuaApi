@@ -1,0 +1,5 @@
+---@class FDeadDropItemLimitInfo
+---@field ItemID int32
+---@field MinDropLimit int32
+---@field DropRatio_Min float
+---@field DropRatio_Max float

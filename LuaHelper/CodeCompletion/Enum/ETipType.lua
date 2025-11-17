@@ -1,0 +1,4 @@
+---@class ETipType
+---@field DefaultTip int32
+---@field DevTip int32
+---@field PopUpWindow int32

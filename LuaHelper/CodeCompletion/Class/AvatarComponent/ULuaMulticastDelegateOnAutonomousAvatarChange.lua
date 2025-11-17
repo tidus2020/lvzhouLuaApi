@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAutonomousAvatarChange
+---@field Add:fun(Callback:fun(IsAutonomousAvatar:bool,LoadEventFrom:UAvatarComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsAutonomousAvatar:bool,LoadEventFrom:UAvatarComponent),DelegateWrapper:UObject)

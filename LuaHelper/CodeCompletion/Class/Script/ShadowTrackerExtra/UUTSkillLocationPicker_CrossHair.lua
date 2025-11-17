@@ -1,0 +1,8 @@
+---@class UUTSkillLocationPicker_CrossHair:UUTSkillLocationPicker
+---@field TraceType ESLP_CrossHair_TraceType
+---@field TraceDistance float
+---@field MinDistanceLimit float
+---@field TraceChannel ECollisionChannel
+---@field TraceExtern FVector
+---@field WrongTargetsClass ULuaArrayHelper
+---@field PickedActorKey FUAEBlackboardKeySelector

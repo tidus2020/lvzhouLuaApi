@@ -1,0 +1,4 @@
+---@class ULevelEventCenterFunctionLibrary:UBlueprintFunctionLibrary
+---@field QuickFireLevelEvent_SpawnAirplane fun(EventActor:AActor,PlayerKeys:ULuaArrayHelper,RespawnLocation:FVector)
+---@field QuickFireLevelEvent_ActiveActor fun(EventFuncName:FString,EventActor:AActor,EventTag:FString)
+---@field QuickFireLevelEvent fun(EventFuncName:FString,PlayerActor:AActor,PlayerKey:FString,EventTag:FString,ConfigIndex:int32)

@@ -1,0 +1,12 @@
+---@class UFbxStaticMeshImportData:UFbxMeshImportData
+---@field StaticMeshLODGroup FName
+---@field VertexColorImportOption EVertexColorImportOption
+---@field VertexOverrideColor FColor
+---@field bRemoveDegenerates uint8
+---@field bBuildAdjacencyBuffer uint8
+---@field bBuildReversedIndexBuffer uint8
+---@field bIgnoreTriangleOrderOptimization uint8
+---@field bGenerateLightmapUVs uint8
+---@field bOneConvexHullPerUCX uint8
+---@field bAutoGenerateCollision uint8
+---@field bCombineMeshes uint8

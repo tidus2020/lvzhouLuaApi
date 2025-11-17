@@ -1,0 +1,4 @@
+---@class ECDType
+---@field CDT_Timer int32
+---@field CDT_Energy int32
+---@field CDT_Point int32

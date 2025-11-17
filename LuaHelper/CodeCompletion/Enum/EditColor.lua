@@ -1,0 +1,11 @@
+---@class EditColor
+---@field Red int32
+---@field Orange int32
+---@field Yellow int32
+---@field Green int32
+---@field Blue int32
+---@field Indigo int32
+---@field Violet int32
+---@field Pink int32
+---@field Magenta int32
+---@field Cyan int32

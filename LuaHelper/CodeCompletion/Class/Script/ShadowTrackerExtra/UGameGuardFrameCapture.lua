@@ -1,0 +1,7 @@
+---@class UGameGuardFrameCapture:UObject
+---@field StartCapture:fun()
+---@field Tick:fun()
+---@field Close:fun()
+---@field Initialize:fun()
+---@field FetchFrameDelay int32
+---@field ProtocolSettings UMovieSceneCaptureProtocolSettings

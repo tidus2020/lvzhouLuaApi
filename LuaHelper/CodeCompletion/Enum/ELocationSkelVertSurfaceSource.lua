@@ -1,0 +1,4 @@
+---@class ELocationSkelVertSurfaceSource
+---@field VERTSURFACESOURCE_Vert int32
+---@field VERTSURFACESOURCE_Surface int32
+---@field VERTSURFACESOURCE_MAX int32

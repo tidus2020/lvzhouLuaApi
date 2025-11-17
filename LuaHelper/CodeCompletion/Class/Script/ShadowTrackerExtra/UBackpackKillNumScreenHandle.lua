@@ -1,0 +1,20 @@
+---@class UBackpackKillNumScreenHandle:UBackpackWeaponAbilityHandle
+---@field PutOnEquipmentLogic:fun(avatarComponent:UAvatarComponent)
+---@field GetColorFromHex fun(InHex:FString):FColor
+---@field CountingScreenConfig:fun(CurOwnerWeapon:ASTExtraWeapon,InKillNum:int32,MeshPath:FSoftObjectPath,Color:FLinearColor,master:bool,InAvatarComponent:UWeaponAvatarComponent):int32:FSoftObjectPath:FLinearColor:bool
+---@field ClientRefreshKillCounterMaterial:fun(InAvatarComponent:UWeaponAvatarComponent,InKillNum:int32)
+---@field GetLevelUpMeshPath:fun(KillNum:int32):FSoftObjectPath
+---@field IsGameModeTypeValid:fun(InWorldObject:UObject):bool
+---@field GetHistoryKillsNum:fun():int32
+---@field KillCounterSetting ULuaArrayHelper
+---@field BTModeDataTable UUAEDataTable
+---@field WeaponCountingScreenConfigTable UUAEDataTable
+---@field FriendStateToShowPropertyName FString
+---@field ValidFriendStateToShowList ULuaArrayHelper
+---@field ValidModeIDList ULuaArrayHelper
+---@field KillTipsItemList ULuaArrayHelper
+---@field MaterialLow UMaterialInterface
+---@field MaterialLow_ParamIndex int32
+---@field MaterialLow_ParamName FString
+---@field CanLevelUp bool
+---@field LevelUpMeshPaths ULuaArrayHelper

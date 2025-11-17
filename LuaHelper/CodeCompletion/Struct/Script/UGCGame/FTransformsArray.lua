@@ -1,0 +1,2 @@
+---@class FTransformsArray
+---@field Transforms ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FSkirtConfigData
+---@field PawnStateList ULuaArrayHelper
+---@field DynamicChainData FSkirtChainData
+---@field BoneModifyData FSkirtModifyListData

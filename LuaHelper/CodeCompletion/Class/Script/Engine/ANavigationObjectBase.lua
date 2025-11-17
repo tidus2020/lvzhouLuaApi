@@ -1,0 +1,5 @@
+---@class ANavigationObjectBase:AActor
+---@field CapsuleComponent UCapsuleComponent
+---@field GoodSprite UBillboardComponent
+---@field BadSprite UBillboardComponent
+---@field bIsPIEPlayerStart uint8

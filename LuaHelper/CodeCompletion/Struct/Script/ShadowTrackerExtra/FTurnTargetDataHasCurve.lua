@@ -1,0 +1,6 @@
+---@class FTurnTargetDataHasCurve
+---@field MaxCanTurnAngele float
+---@field TurnTargetVelocity float
+---@field IsFixedTimeTurn bool
+---@field IsUseCurve bool
+---@field CurveName FString

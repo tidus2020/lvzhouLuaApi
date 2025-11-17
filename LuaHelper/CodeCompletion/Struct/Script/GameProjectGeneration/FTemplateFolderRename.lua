@@ -1,0 +1,3 @@
+---@class FTemplateFolderRename
+---@field From FString
+---@field To FString

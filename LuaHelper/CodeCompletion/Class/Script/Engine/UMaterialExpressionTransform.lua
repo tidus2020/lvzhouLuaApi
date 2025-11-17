@@ -1,0 +1,4 @@
+---@class UMaterialExpressionTransform:UMaterialExpression
+---@field Input FExpressionInput
+---@field TransformSourceType EMaterialVectorCoordTransformSource
+---@field TransformType EMaterialVectorCoordTransform

@@ -1,0 +1,4 @@
+---@class UTriggerCondition_SpecifiedArea:UTriggerCondition_Task
+---@field SetTriggerAreaType:fun(TriggerAreaType:ETaskTriggerAreaType)
+---@field GetTriggerAreaTypeFromData:fun(InDataSource:UVariableSet,outTriggerAreaType:ETaskTriggerAreaType):bool,ETaskTriggerAreaType
+---@field SpecifiedTriggerAreaType ETaskTriggerAreaType

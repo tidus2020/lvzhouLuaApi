@@ -1,0 +1,2 @@
+---@class FExtraPartAnimAsyncDataArray
+---@field ExtraPartAnimAsyncDataArray ULuaArrayHelper

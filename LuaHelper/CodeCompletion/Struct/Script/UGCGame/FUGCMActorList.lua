@@ -1,0 +1,2 @@
+---@class FUGCMActorList
+---@field Datas ULuaArrayHelper

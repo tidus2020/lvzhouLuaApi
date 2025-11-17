@@ -1,0 +1,17 @@
+---@class AActivityActorForClient:AUAERegionActor
+---@field GetLevelSequencePlayer:fun():ULevelSequencePlayer
+---@field SetScreenProvider:fun(bEnable:bool)
+---@field SetLevelSequenceTransformOrign:fun(Trasnfrom:FTransform)
+---@field GetBindingObject:fun(Binding:FMovieSceneObjectBindingID):ULuaArrayHelper
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field Resume:fun()
+---@field Pause:fun()
+---@field JumpToState:fun(StateName:FName,EnterTime:float,bPause:bool)
+---@field GetCurrentStateName:fun():FName
+---@field PlaybackSetting FActorPlaybackSetting
+---@field bAutoActiveArm bool
+---@field SequenceLoadingAppearance UClass
+---@field StateMachineInfo ULuaArrayHelper
+---@field CurrentIndex FActivityStateRep
+---@field SequenceWrapper FActivitySequenceWrapper

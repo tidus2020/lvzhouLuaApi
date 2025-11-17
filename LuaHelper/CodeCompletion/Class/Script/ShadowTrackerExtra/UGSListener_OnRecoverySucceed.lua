@@ -1,0 +1,2 @@
+---@class UGSListener_OnRecoverySucceed:USTNewbieGuideSuccessListenerBase
+---@field OnRecoveredSucceed:fun(RecoveredCharacter:ASTExtraBaseCharacter)

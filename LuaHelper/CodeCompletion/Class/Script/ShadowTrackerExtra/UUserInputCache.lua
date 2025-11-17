@@ -1,0 +1,4 @@
+---@class UUserInputCache:UObject
+---@field CheckIsNameReport fun(ReportName:FString):bool
+---@field CacheReportComplaintName fun(ReportName:FString,IsReport:bool)
+---@field ResetReportComplaintNames fun()

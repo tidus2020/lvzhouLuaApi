@@ -1,0 +1,3 @@
+---@class FVehicleAvatarMaterialEffectData
+---@field StateValueMapSetting ULuaMapHelper
+---@field BaseMatEffectData FBaseAvatarMaterialEffectData

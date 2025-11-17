@@ -1,0 +1,3 @@
+---@class EPEConditionResultType
+---@field EPEConditionResultType_Normal int32
+---@field EPEConditionResultType_Negation int32

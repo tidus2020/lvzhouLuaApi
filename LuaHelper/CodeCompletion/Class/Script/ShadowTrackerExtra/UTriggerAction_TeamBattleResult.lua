@@ -1,0 +1,2 @@
+---@class UTriggerAction_TeamBattleResult:UTriggerAction
+---@field HandleTeamBattleResult:fun(TeamID:int32)

@@ -1,0 +1,15 @@
+---@class UActorMoveInterface:UInterface
+---@field ClampTransform:fun()
+---@field GetValidRotation:fun(NewRotation:FRotator):FRotator
+---@field ClampRotation:fun()
+---@field GetValidScale:fun(NewScale:FVector):FVector
+---@field ClampScale:fun()
+---@field SetScale:fun(NewScale:FVector)
+---@field RecordInitTransform:fun()
+---@field ResetTransform:fun()
+---@field GetInitTransform:fun():FTransform
+---@field ShouldPushItem:fun():bool
+---@field ShouldPushVehicle:fun():bool
+---@field ShouldPushPawn:fun():bool
+---@field SuspectToMove:fun():bool
+---@field IsMoving:fun():bool

@@ -1,0 +1,9 @@
+---@class UUGCMDropItemMonitorComponent:UActorComponent
+---@field RemoveItem:fun(InItem:AActor)
+---@field OnDropItemPreDestroy:fun(InItem:AActor)
+---@field OnDropItemSpawned:fun(InItem:AActor)
+---@field UnregisterDropItemEvents:fun()
+---@field RegisterDropItemEvents:fun()
+---@field CellLength int32
+---@field MaxNumPerCell int32
+---@field DropItemDatas ULuaMapHelper

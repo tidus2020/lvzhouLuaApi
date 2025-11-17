@@ -1,0 +1,16 @@
+---@class FSecPlayerKillFlow
+---@field GameSvrId FString
+---@field dtEventTime int64
+---@field GameAppID FString
+---@field OpenID FString
+---@field PlatID int8
+---@field AreaID int8
+---@field ZoneID FString
+---@field BattleID uint64
+---@field UserName FString
+---@field SvrRoleID uint64
+---@field ClientStartTime int64
+---@field SecPlayerKillFlowID int8
+---@field GunID int32
+---@field KilledPlayerRoleID uint64
+---@field RecoilInfo FRecoilInfo

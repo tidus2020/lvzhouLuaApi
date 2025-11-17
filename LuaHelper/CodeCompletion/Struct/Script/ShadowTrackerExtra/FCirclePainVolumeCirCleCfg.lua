@@ -1,0 +1,20 @@
+---@class FCirclePainVolumeCirCleCfg
+---@field DelayTime float
+---@field SafeZoneAppearTime float
+---@field BlueCirclePreWarning ULuaArrayHelper
+---@field LastTime float
+---@field Pain float
+---@field bUseCustomBluePoint bool
+---@field Bluepoint FVector2D
+---@field BlueRadius float
+---@field WhiteRadius float
+---@field Alpha float
+---@field bUseCustomWhitePoint bool
+---@field WhitePoint FVector2D
+---@field bUseCustomRandomWhitePoint bool
+---@field RandomWhitePoint FVector2D
+---@field RandomWhiteRadius float
+---@field bUseContainActor bool
+---@field DestinyChance float
+---@field CirclePainDamageMagnifier1 FCirclePainDamageMagnifier
+---@field CirclePainDamageMagnifier2 FCirclePainDamageMagnifier

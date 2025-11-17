@@ -1,0 +1,14 @@
+---@class UBTTask_MobaHero_CastSkill:UBTTaskNode
+---@field bEnableSubtreeParamOverride bool
+---@field AISkillType EMobaHeroAISkillType
+---@field SkillTarget FBlackboardKeySelector
+---@field bSetSkillTransform bool
+---@field bIgnoreCD bool
+---@field bEnableSkillTimeOut bool
+---@field CastSkillTimeOut float
+---@field bEnablePhaseTwo bool
+---@field bEnablePowerUpRotation bool
+---@field EnterPhaseTwoTime float
+---@field EnterPhaseRandomDeviation float
+---@field bEnableJumpTwice bool
+---@field EnterJumpTwiceTime float

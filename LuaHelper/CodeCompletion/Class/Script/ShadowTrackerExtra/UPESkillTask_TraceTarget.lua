@@ -1,0 +1,8 @@
+---@class UPESkillTask_TraceTarget:UPESkillTaskBase
+---@field MaxTraceAngle FFloatGetter
+---@field AngleTraceSpeed FFloatGetter
+---@field MinTraceDistance FFloatGetter
+---@field MaxTraceDistance FFloatGetter
+---@field TraceDistanceIgnoreZAxis bool
+---@field TraceSpeed FFloatGetter
+---@field TargetActor AActor

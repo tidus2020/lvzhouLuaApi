@@ -1,0 +1,8 @@
+---@class EPlaybackType
+---@field NoReplay int32
+---@field CompletePlayback int32
+---@field DeathPlayback int32
+---@field WonderfulPlayback int32
+---@field ObPlayback int32
+---@field LivePlayback int32
+---@field Max int32

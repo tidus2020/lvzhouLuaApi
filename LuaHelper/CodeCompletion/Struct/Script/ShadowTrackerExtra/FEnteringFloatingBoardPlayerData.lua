@@ -1,0 +1,2 @@
+---@class FEnteringFloatingBoardPlayerData
+---@field OverlappedCharacter ASTExtraBaseCharacter

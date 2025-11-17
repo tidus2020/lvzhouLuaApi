@@ -1,0 +1,9 @@
+---@class UPIEPreviewDeviceSpecification:UObject
+---@field PreviewDeviceType EPIEPreviewDeviceType
+---@field GPUFamily FString
+---@field GLVersion FString
+---@field VulkanVersion FString
+---@field AndroidVersion FString
+---@field DeviceMake FString
+---@field DeviceModel FString
+---@field UsingHoudini bool

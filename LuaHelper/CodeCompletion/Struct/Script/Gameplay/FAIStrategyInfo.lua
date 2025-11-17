@@ -1,0 +1,16 @@
+---@class FAIStrategyInfo
+---@field ts int64
+---@field circle int8
+---@field battleid uint64
+---@field mapid int32
+---@field submodegroup int32
+---@field rai int32
+---@field fai int32
+---@field teams ULuaArrayHelper
+---@field aiteams ULuaArrayHelper
+---@field superaiteams ULuaArrayHelper
+---@field superaiteamsinfo ULuaArrayHelper
+---@field midsuperairesult ULuaArrayHelper
+---@field teamstructureaicurrent ULuaMapHelper
+---@field teamstructureairemain ULuaMapHelper
+---@field midsuperaikilled ULuaArrayHelper

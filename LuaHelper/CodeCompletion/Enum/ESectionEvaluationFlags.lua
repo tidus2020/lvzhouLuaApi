@@ -1,0 +1,4 @@
+---@class ESectionEvaluationFlags
+---@field None int32
+---@field PreRoll int32
+---@field PostRoll int32

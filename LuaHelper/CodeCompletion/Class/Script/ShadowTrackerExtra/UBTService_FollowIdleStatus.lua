@@ -1,0 +1,14 @@
+---@class UBTService_FollowIdleStatus:UBTService
+---@field LongIdleTime float
+---@field bOnlyEnterFollowWhenFollowPawnMove bool
+---@field StartTurnAngle float
+---@field DelayTurnTime float
+---@field KeepLongIdleKey FBlackboardKeySelector
+---@field InLongIdleTimeKey FBlackboardKeySelector
+---@field InTooFarFromFollowPawnKey FBlackboardKeySelector
+---@field IsFollowWaitKey FBlackboardKeySelector
+---@field InTurnKey FBlackboardKeySelector
+---@field OutFollowPawnKey FBlackboardKeySelector
+---@field OutPlayIdleMontageTimeKey FBlackboardKeySelector
+---@field BreakIdleMontageTimeKey FBlackboardKeySelector
+---@field BreakTurnTimeKey FBlackboardKeySelector

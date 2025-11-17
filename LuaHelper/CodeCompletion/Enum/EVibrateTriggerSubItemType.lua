@@ -1,0 +1,4 @@
+---@class EVibrateTriggerSubItemType
+---@field EVibrateTriggerSubItemType_None int32
+---@field EVibrateTriggerSubItemType_WeaponAttachment int32
+---@field EVibrateTriggerSubItemType_VehicleGear int32

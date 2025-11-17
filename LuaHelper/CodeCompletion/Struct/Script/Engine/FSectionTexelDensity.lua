@@ -1,0 +1,7 @@
+---@class FSectionTexelDensity
+---@field MeshArea float
+---@field UVArea float
+---@field bIsOverSpace bool
+---@field bIsInPCDictionary bool
+---@field SectionIndex int32
+---@field TextureDensities ULuaArrayHelper

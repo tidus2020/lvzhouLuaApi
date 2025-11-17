@@ -1,0 +1,8 @@
+---@class FItemEntityGenerator_TresureBox
+---@field TresureBoxTemplate UClass
+---@field bApplyPickUpTrace bool
+---@field ShouldTreasureBoxHidden bool
+---@field TresureBoxItemLifeSpan float
+---@field BoxType EPickUpBoxType
+---@field bAddToNewRegion bool
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType

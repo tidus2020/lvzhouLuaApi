@@ -1,0 +1,9 @@
+---@class FGMPItemInfo
+---@field MsgName FName
+---@field TotalCallNum int32
+---@field AverageFrequency float
+---@field IntervalFrequency float
+---@field MaxFrequency float
+---@field LastCallTime float
+---@field TotalExecTime float
+---@field MaxSingleExcTime float

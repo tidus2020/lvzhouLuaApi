@@ -1,0 +1,6 @@
+---@class UTaskCondition_PlayerKillsWithTime:UTaskCondition_Base
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field RequiredKillNum int32
+---@field RequiredKillNumTableParamType EUniversalTaskTableParamType
+---@field TimeLimitation int32
+---@field TimeLimitationTableParamType EUniversalTaskTableParamType

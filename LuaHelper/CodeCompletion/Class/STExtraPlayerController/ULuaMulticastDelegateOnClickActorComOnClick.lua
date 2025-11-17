@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClickActorComOnClick
+---@field Add:fun(Callback:fun(ClickCompActor:AActor,Index:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ClickCompActor:AActor,Index:int32),DelegateWrapper:UObject)

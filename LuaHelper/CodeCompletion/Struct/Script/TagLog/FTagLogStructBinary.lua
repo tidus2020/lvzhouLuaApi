@@ -1,0 +1,3 @@
+---@class FTagLogStructBinary
+---@field Data ULuaArrayHelper
+---@field StructType UScriptStruct

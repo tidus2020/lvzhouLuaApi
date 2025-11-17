@@ -1,0 +1,9 @@
+---@class UDamageBoxComponent:UBoxComponent
+---@field SetDamageBoxEnable:fun(bEnable:bool)
+---@field DamageDetectType EDamageBoxDetectType
+---@field bInitialEnableDamageBox bool
+---@field QueryChannel ECollisionChannel
+---@field CollisionDamage float
+---@field MinDamageInterval float
+---@field IgnoreDamageActorTags ULuaArrayHelper
+---@field SweepTimerInterval float

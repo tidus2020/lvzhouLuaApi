@@ -1,0 +1,10 @@
+---@class UCircularThrobber:UWidget
+---@field SetRadius:fun(InRadius:float)
+---@field SetPeriod:fun(InPeriod:float)
+---@field SetNumberOfPieces:fun(InNumberOfPieces:int32)
+---@field NumberOfPieces int32
+---@field Period float
+---@field Radius float
+---@field PieceImage_DEPRECATED USlateBrushAsset
+---@field Image FSlateBrush
+---@field bEnableRadius bool

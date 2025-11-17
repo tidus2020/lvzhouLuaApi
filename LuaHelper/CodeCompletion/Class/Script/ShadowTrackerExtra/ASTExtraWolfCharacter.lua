@@ -1,0 +1,6 @@
+---@class ASTExtraWolfCharacter:ASTExtraSimpleCharacter
+---@field BroadcastClientsShowHpBar:fun()
+---@field healthBarFC UFC_HealthBar
+---@field redEyeFXFC UFC_EffectFeature
+---@field deathBurnFC UFC_EffectFeature
+---@field WolfKD WolfKind

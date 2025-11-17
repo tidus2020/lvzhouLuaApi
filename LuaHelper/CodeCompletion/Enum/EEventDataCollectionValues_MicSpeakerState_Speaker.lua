@@ -1,0 +1,4 @@
+---@class EEventDataCollectionValues_MicSpeakerState_Speaker
+---@field None int32
+---@field Lbs int32
+---@field Team int32

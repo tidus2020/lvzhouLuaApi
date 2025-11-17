@@ -1,0 +1,3 @@
+---@class FGMCommandLine
+---@field CommandName FString
+---@field CommandString FString

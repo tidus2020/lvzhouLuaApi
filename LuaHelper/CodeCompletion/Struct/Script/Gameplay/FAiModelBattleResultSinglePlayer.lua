@@ -1,0 +1,4 @@
+---@class FAiModelBattleResultSinglePlayer
+---@field bHasTrainData bool
+---@field PlayerData FAiModelBattlePlayer
+---@field PlayerTrainData FAiModelPlayerTrainData

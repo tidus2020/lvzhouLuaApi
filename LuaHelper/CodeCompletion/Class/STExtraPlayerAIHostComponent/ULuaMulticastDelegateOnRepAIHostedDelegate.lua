@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepAIHostedDelegate
+---@field Add:fun(Callback:fun(bAIHosted:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bAIHosted:bool),DelegateWrapper:UObject)

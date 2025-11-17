@@ -1,0 +1,4 @@
+---@class FAsianGameTrack_CircleComponentDevDebugInfo
+---@field bDrawDebug bool
+---@field Radius float
+---@field PlayerDevDebugInfos ULuaArrayHelper

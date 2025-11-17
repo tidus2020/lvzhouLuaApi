@@ -1,0 +1,3 @@
+---@class FUGCLevelTaskLineTask
+---@field Level int32
+---@field DSTaskList ULuaArrayHelper

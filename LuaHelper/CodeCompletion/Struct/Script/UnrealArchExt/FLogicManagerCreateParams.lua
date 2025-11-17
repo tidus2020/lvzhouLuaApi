@@ -1,0 +1,2 @@
+---@class FLogicManagerCreateParams
+---@field pLogicManagerClass UClass

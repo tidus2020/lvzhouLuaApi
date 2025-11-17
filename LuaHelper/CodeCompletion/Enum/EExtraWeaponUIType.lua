@@ -1,0 +1,7 @@
+---@class EExtraWeaponUIType
+---@field EWUT_None int32
+---@field EWUT_MeleeWeapon int32
+---@field EWUT_ShootWeapon int32
+---@field EWUT_Greanade int32
+---@field EWUT_KeroseneFurnace int32
+---@field EWUT_Shiled int32

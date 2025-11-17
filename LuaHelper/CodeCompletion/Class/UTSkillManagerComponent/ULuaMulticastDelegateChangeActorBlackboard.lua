@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateChangeActorBlackboard
+---@field Add:fun(Callback:fun(SkillManager:UUTSkillManagerComponent,KeyName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillManager:UUTSkillManagerComponent,KeyName:FName),DelegateWrapper:UObject)

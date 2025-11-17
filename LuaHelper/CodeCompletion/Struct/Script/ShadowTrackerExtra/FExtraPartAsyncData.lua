@@ -1,0 +1,2 @@
+---@class FExtraPartAsyncData
+---@field ExtraPartAsyncData ULuaMapHelper

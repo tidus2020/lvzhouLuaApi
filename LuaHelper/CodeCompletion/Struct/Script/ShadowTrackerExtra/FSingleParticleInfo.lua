@@ -1,0 +1,5 @@
+---@class FSingleParticleInfo
+---@field ParticleRes UParticleSystem
+---@field AttachSocket FName
+---@field OffsetTrans FTransform
+---@field ExtraTime float

@@ -1,0 +1,4 @@
+---@class FAFB_NewFPP_SlotInfo
+---@field SlotMeshComp USkeletalMeshComponent
+---@field ItemID int32
+---@field AvatarMeshConfig FAvatarMeshConfig

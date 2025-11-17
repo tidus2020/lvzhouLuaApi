@@ -1,0 +1,11 @@
+---@class AnimNotifyState_VaultEvent_NewFPP_C:UAnimNotifyState
+---@field Received_NotifyTick:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,FrameDeltaTime:float,InvokeAnimInstance:UAnimInstance):bool
+---@field Received_NotifyEnd:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,InvokeAnimInstance:UAnimInstance):bool
+---@field Received_NotifyBegin:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,TotalDuration:float,InvokeAnimInstance:UAnimInstance):bool
+---@field bEnableCheckCameraCollision bool
+---@field NewFPPSpringArmTraceDirOffset FVector
+---@field NewFPPSpringArmCollisionRaidus float
+---@field NewFPPSpringArmDesiredZOffset float
+---@field NewFPPSprinArmRelativeLocInterpValue float
+---@field NewFPPSpringArmTraceStartOffset FVector
+---@field NewFPPSpringArmZHeightMax float

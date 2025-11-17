@@ -1,0 +1,4 @@
+---@class FSGLuaUnitTestReturn
+---@field ExecInCpp FString
+---@field ExecInBP FString
+---@field ExecInLua FString

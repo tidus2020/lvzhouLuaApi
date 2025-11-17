@@ -1,0 +1,18 @@
+---@class UActivityFakePossessCore:UObject
+---@field GetCurrentPossesser:fun():ASTExtraBaseCharacter
+---@field SetDoNotSwitchWeaponWhenRecover:fun(Setup:bool)
+---@field IsPossessedBy:fun(Character:ASTExtraBaseCharacter):bool
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter):bool
+---@field FakeUnPossess:fun(Reason:EUnPossessReason)
+---@field FakePossess:fun(PC:AController):bool
+---@field UnInit:fun()
+---@field Init:fun(Value:FRegistPossessValue)
+---@field OnPossess ULuaMulticastDelegateOnPossess
+---@field OnUnPossess ULuaMulticastDelegateOnUnPossess
+---@field OnUnPossessWithReason ULuaMulticastDelegateOnUnPossessWithReason
+---@field OnPossessIncludingAI ULuaMulticastDelegateOnPossessIncludingAI
+---@field OnUnPossessIncludingAI ULuaMulticastDelegateOnUnPossessIncludingAI
+---@field PossessValue FRegistPossessValue
+---@field PossessQueue FFakePossessQueue
+---@field PossessQueueLock FFakePossessQueueLock
+---@field CurrentPossessCharacter ASTExtraBaseCharacter

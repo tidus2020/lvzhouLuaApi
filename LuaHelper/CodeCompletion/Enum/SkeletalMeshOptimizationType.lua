@@ -1,0 +1,5 @@
+---@class SkeletalMeshOptimizationType
+---@field SMOT_NumOfTriangles int32
+---@field SMOT_MaxDeviation int32
+---@field SMOT_ScreenSize int32
+---@field SMOT_MAX int32

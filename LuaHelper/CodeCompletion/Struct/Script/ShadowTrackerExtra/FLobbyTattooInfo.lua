@@ -1,0 +1,5 @@
+---@class FLobbyTattooInfo
+---@field Tattoo UTexture
+---@field ParamName FName
+---@field SwitchName FName
+---@field MatSlotName FName

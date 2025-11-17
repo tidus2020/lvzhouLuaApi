@@ -1,0 +1,5 @@
+---@class FTaskDetailInfo
+---@field TaskID int32
+---@field CurrentProcess int32
+---@field TotalProcess int32
+---@field WeekIndex uint8

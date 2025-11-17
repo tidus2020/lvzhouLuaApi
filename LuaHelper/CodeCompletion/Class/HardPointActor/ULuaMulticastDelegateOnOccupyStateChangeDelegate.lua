@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOccupyStateChangeDelegate
+---@field Add:fun(Callback:fun(HardPointActor:AHardPointActor,OccupyState:EHardPointOccupyState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HardPointActor:AHardPointActor,OccupyState:EHardPointOccupyState),DelegateWrapper:UObject)

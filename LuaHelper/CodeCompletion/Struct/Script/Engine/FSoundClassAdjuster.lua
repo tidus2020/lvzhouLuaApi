@@ -1,0 +1,6 @@
+---@class FSoundClassAdjuster
+---@field SoundClassObject USoundClass
+---@field VolumeAdjuster float
+---@field PitchAdjuster float
+---@field bApplyToChildren uint8
+---@field VoiceCenterChannelVolumeAdjuster float

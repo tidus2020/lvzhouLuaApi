@@ -1,0 +1,7 @@
+---@class EMobWalkType
+---@field Normal int32
+---@field IdleWalk int32
+---@field AttackWalk int32
+---@field SprintRun int32
+---@field Sideways int32
+---@field MaxSpeed int32

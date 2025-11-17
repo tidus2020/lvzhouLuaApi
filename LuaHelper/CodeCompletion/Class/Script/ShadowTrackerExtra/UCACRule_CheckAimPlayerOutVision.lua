@@ -1,0 +1,10 @@
+---@class UCACRule_CheckAimPlayerOutVision:UCheckAimCheatRule
+---@field UploadAimOutVisionRecordData:fun(UploadData:FUCACRule_UploadAimOutVisionRecordData)
+---@field AccumulatedAimThreshold float
+---@field TargetDistanceThresholdMin float
+---@field TargetDistanceThresholdMax float
+---@field XPCallInterval float
+---@field TargetRadius float
+---@field bCanDrawDebugLine bool
+---@field EnableHitCollisionObjectType ULuaArrayHelper
+---@field AimingTargetPlayer AActor

@@ -1,0 +1,5 @@
+---@class UGlobalIDIPConfigComponent:UGameModeBaseComponent
+---@field GetIDIPConfigByParam:fun(param:FString):FString
+---@field CallGetIDIPConfigByParam:fun(Conf:FString)
+---@field OnRep_IDIPConfig:fun()
+---@field IDIPConfig FString

@@ -1,0 +1,7 @@
+---@class UAIPerceptionStimuliSourceComponent:UActorComponent
+---@field UnregisterFromSense:fun(SenseClass:UClass)
+---@field UnregisterFromPerceptionSystem:fun()
+---@field RegisterForSense:fun(SenseClass:UClass)
+---@field RegisterWithPerceptionSystem:fun()
+---@field bAutoRegisterAsSource uint8
+---@field RegisterAsSourceForSenses ULuaArrayHelper

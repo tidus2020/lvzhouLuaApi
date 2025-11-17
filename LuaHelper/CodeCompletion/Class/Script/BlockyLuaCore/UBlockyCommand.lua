@@ -1,0 +1,5 @@
+---@class UBlockyCommand:UObject
+---@field UndoData UBlockyCommandData
+---@field RedoData UBlockyCommandData
+---@field Graph UBlockyGraph
+---@field AdditionCommands ULuaArrayHelper

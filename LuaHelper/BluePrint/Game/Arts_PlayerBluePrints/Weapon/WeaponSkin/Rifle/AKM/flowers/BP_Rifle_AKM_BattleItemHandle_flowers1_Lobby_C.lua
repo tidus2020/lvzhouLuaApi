@@ -1,0 +1,1 @@
+---@class BP_Rifle_AKM_BattleItemHandle_flowers1_Lobby_C:UBackpackWeaponHandle

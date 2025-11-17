@@ -1,0 +1,4 @@
+---@class UPaintModeSettings:UMeshPaintSettings
+---@field PaintMode EPaintMode
+---@field VertexPaintSettings FVertexPaintSettings
+---@field TexturePaintSettings FTexturePaintSettings

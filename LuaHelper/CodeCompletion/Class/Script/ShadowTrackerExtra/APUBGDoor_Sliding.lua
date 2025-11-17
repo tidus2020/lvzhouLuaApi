@@ -1,0 +1,18 @@
+---@class APUBGDoor_Sliding:APUBGDoor
+---@field GetTriggerBoxExtent:fun(InIsExDoor:bool):FVector
+---@field GetTriggerBoxCenter:fun(InIsExDoor:bool):FVector
+---@field GetDoorOffset:fun(InIsExDoor:bool):FVector
+---@field GetDoorWorldOffset:fun(InIsExDoor:bool):FVector
+---@field SyncTriggerBoxType EDoorSyncTriggerBoxType
+---@field DoorMoveLength float
+---@field DoorMoveLengthEx float
+---@field DoorMoveDir FVector
+---@field DoorMoveDirEx FVector
+---@field OriginRelativeLocation FVector
+---@field OriginRelativeLocationEx FVector
+---@field SimulateTriggerBoxExtentSliding FVector
+---@field SimulateTriggerBoxCenterSliding FVector
+---@field SimulateTriggerBoxExtentSlidingEx FVector
+---@field SimulateTriggerBoxCenterSlidingEx FVector
+---@field MotionCurve UCurveFloat
+---@field DoorLocationMotionList ULuaArrayHelper

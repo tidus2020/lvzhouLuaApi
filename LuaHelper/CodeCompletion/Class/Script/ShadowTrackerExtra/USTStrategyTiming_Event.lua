@@ -1,0 +1,6 @@
+---@class USTStrategyTiming_Event:USTStrategyTiming
+---@field OnSpawnEventBroadcast:fun(SpawnerID:int32)
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field EventID int32
+---@field EventName FString

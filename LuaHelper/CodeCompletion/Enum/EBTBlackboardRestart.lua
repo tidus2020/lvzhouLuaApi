@@ -1,0 +1,3 @@
+---@class EBTBlackboardRestart
+---@field ValueChange int32
+---@field ResultChange int32

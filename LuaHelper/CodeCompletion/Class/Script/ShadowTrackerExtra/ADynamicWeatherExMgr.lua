@@ -1,0 +1,31 @@
+---@class ADynamicWeatherExMgr:ADynamicWeatherMgr
+---@field ClientPreviewWeather:fun(WeatherIndex:int32,LerpValue:float)
+---@field BlendToWeatherFog:fun(bDstWeatherFog:bool)
+---@field LocalGotoNextWeather:fun()
+---@field BlendWeatherByIndex:fun(Index:int32)
+---@field UseCircleIndex bool
+---@field CircleIndex int32
+---@field SrcControllerCfg FWeatherControllerRepData
+---@field DstControllerCfg FWeatherControllerRepData
+---@field UseSwitchWeaterByIndex bool
+---@field BlendWeatherList ULuaArrayHelper
+---@field ScreenAppearanceCfg FScreenAppearanceCfg
+---@field TickOBPlayerCD float
+---@field TickWeatherFogCD float
+---@field TickLocalWeatherIndexCD float
+---@field UseWeatherChangeStarted bool
+---@field SrcController UDynamicWeatherController
+---@field DstController UDynamicWeatherController
+---@field ScreenAppearanceComponent USTScreenAppearanceComponent
+---@field LocalPlayerController ASTExtraPlayerController
+---@field UseLocalWeatherChange bool
+---@field UseWeatherFogCfg bool
+---@field WeatherFogCfg FWeatherFogCfg
+---@field UseClientPreviewWeather bool
+---@field ClientPreviewWeatherBlendSpeed float
+---@field ClientPreviewWeatherStartLerpValue float
+---@field ClientPreviewWeatherController UDynamicWeatherController
+---@field CurrentWeatherIndex int32
+---@field LastWeatherIndex int32
+---@field PlayerKeyDstWeatherList ULuaArrayHelper
+---@field OBPlayerKeyDstWeatherList ULuaArrayHelper

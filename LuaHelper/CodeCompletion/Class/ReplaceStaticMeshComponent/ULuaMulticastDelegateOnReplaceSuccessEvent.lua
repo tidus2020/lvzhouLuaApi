@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReplaceSuccessEvent
+---@field Add:fun(Callback:fun(ConfigIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConfigIndex:int32),DelegateWrapper:UObject)

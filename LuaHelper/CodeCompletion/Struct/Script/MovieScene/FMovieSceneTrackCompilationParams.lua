@@ -1,0 +1,3 @@
+---@class FMovieSceneTrackCompilationParams
+---@field bForEditorPreview bool
+---@field bDuringBlueprintCompile bool

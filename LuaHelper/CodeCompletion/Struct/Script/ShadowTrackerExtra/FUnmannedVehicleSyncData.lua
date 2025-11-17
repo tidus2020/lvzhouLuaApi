@@ -1,0 +1,3 @@
+---@class FUnmannedVehicleSyncData
+---@field eUAVUseType EUAVUseType
+---@field CurrentUnmannedVehicle ASTExtraVehicleBase

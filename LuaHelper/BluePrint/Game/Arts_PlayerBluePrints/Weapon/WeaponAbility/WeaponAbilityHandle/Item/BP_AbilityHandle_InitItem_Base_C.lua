@@ -1,0 +1,1 @@
+---@class BP_AbilityHandle_InitItem_Base_C:UBackpackWeaponInitialItemAbilityHandle

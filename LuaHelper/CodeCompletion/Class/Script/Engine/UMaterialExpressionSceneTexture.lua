@@ -1,0 +1,5 @@
+---@class UMaterialExpressionSceneTexture:UMaterialExpression
+---@field Coordinates FExpressionInput
+---@field SceneTextureId ESceneTextureId
+---@field bClampUVs bool
+---@field bFiltered bool

@@ -1,0 +1,13 @@
+---@class UDialogTextInterface:UInterface
+---@field SetAnimationList:fun(InAnimationList:ULuaArrayHelper):bool
+---@field SetAudioList:fun(InAudioList:ULuaArrayHelper):bool
+---@field SetContentList:fun(InContentList:ULuaArrayHelper):bool
+---@field SetTitleList:fun(InTitleList:ULuaArrayHelper):bool
+---@field SetIsContainAnimation:fun(bInContainAnimation:bool):bool
+---@field SetIsContainAudio:fun(bInContainAudio:bool):bool
+---@field GetAnimationList:fun(OutAnimationList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAudioList:fun(OutAudioList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetContentList:fun(OutContentList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetTitleList:fun(OutTitleList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetIsContainAnimation:fun(bOutContainAnimation:bool):bool
+---@field GetIsContainAudio:fun(bOutContainAudio:bool):bool

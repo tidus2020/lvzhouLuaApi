@@ -1,0 +1,75 @@
+---@class UDynamicVibrateSystemManager:UObject
+---@field CheckAndCopyFilesToSavedDir fun(Mgr:UDynamicVibrateSystemManager)
+---@field ModifyVehicleEngineVibrationSetting:fun(Val:bool)
+---@field ModifyVehicleVibrationLevel:fun(Val:int32)
+---@field LoadUserSettingData:fun(inCharacterVibrationLevel:int32,inWeaponVibrationLevel:int32,inVehicleVibrationLevel:int32,inSoundUIVibrationLevel:int32,binCharacterBeHitVibrate:bool,binCharacterClimbVibrate:bool,binCharacterFallVibrate:bool,binCharacterSwimVibrate:bool,binVehicleEngineVibrate:bool,binVehicleBeHitVibrate:bool,binVehicleCrashVibrate:bool,binFootstepSoundUIVibrate:bool,binFireShotSoundUIVibrate:bool,binGlassBrokenSoundUIVibrate:bool,binVehicleSoundUIVibrate:bool,inEntireVibrationLevel:int32,binAutoWeaponVibrate:bool,binSemiAutoWeaponVibrate:bool,binBoltWeaponVibrate:bool,binOtherWeaponVibrate:bool)
+---@field ModifyEntireVibrationLevel:fun(Val:int32)
+---@field GetAmplitudeByAlpha:fun(Alpha:float):int32
+---@field StopVibrate:fun()
+---@field PlayVibrateEntity:fun(Entity:FVibrateEntity)
+---@field InvalidateVibrateEntityByEventType:fun(EventType:EVibrateTriggerEventType)
+---@field PostVibrateTriggerActionDirectly:fun(SpesifyID:int32,Amplitude:int32)
+---@field PostVibrateTriggerAction:fun(Action:FVibrateTriggerAction,bCheckGate:bool,bCheckInterval:bool,SpesifyID:int32)
+---@field GetInstance fun(WorldContext:UObject,bAutoCreate:bool):UDynamicVibrateSystemManager
+---@field ClassPath FString
+---@field VibrateAssetTablePath FString
+---@field MaxAmplitude int32
+---@field GroundSpesificMatVibrationMinGrear int32
+---@field VehicleBreakingMinSpeedThreshold float
+---@field VehicleGearMinSpeedThreshold float
+---@field VehicleSlipMinSpeedThreshold float
+---@field TriggerVehicleVibrateGroundPhysicMatList ULuaArrayHelper
+---@field TriggerVehicleVibrateMinSlip float
+---@field TriggerVehicleVibrateMinSuspensionRaisePercent float
+---@field VehicleRaiseSuspensionVibrateInerval float
+---@field InitAssetProccessNumFrames int32
+---@field StopVibrateMinTime float
+---@field LoadedVibrateAssetIDAndEventTypeMap ULuaMapHelper
+---@field VibrateStrengthLevelModifireMap ULuaMapHelper
+---@field VibrateEventMinIntervalMap ULuaMapHelper
+---@field CharacterVibrateEventList ULuaArrayHelper
+---@field WeaponVibrateEventList ULuaArrayHelper
+---@field VehicleVibrateEventList ULuaArrayHelper
+---@field SoundUIVibrateEventList ULuaArrayHelper
+---@field CharacterBeHitVibrateEventList ULuaArrayHelper
+---@field VehicleEngineVibrateEventList ULuaArrayHelper
+---@field VehicleBeHitVibrateEventList ULuaArrayHelper
+---@field CharacterVibrationLevel int32
+---@field WeaponVibrationLevel int32
+---@field VehicleVibrationLevel int32
+---@field SoundUIVibrationLevel int32
+---@field EntireVibrationLevel int32
+---@field bCharacterVibrate bool
+---@field bWeaponVibrate bool
+---@field bVehicleVibrate bool
+---@field bSoundUIVibrate bool
+---@field bCharacterBeHitVibrate bool
+---@field bCharacterClimbVibrate bool
+---@field bCharacterFallVibrate bool
+---@field bCharacterSwimVibrate bool
+---@field bAutoWeaponVibrate bool
+---@field bSemiAutoWeaponVibrate bool
+---@field bBoltWeaponVibrate bool
+---@field bOtherWeaponVibrate bool
+---@field bVehicleEngineVibrate bool
+---@field bVehicleBeHitVibrate bool
+---@field bVehicleCrashVibrate bool
+---@field bFootstepSoundUIVibrate bool
+---@field bFireShotSoundUIVibrate bool
+---@field bGlassBrokenSoundUIVibrate bool
+---@field bVehicleSoundUIVibrate bool
+---@field StopVibrateHandle FTimerHandle
+---@field CurPlayingVibrateAssetIndex int32
+---@field CurLoopPlayingVibrateAssetIndex int32
+---@field DeviceSupportVibrateType int32
+---@field bHasEndplay bool
+---@field bIsHandBreaking bool
+---@field bHasLastVehicle bool
+---@field LastVehicleGear int32
+---@field bIsLastVehicleBreaking bool
+---@field bIsLastVehicleSlipping bool
+---@field LastVehicleGroundContactMaterialSurfaceType int32
+---@field LastVehicleGearVibrateCache ULuaMapHelper
+---@field LastVibrateEventTimeMap ULuaMapHelper
+---@field CurVehicleRaiseSuspensionVibrateCD float
+---@field CacheVibrateEntityList ULuaArrayHelper

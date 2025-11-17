@@ -1,0 +1,3 @@
+---@class EPlayerHeadType
+---@field ForName int32
+---@field ForDistance int32

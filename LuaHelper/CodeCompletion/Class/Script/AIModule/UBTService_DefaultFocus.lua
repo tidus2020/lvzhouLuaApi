@@ -1,0 +1,2 @@
+---@class UBTService_DefaultFocus:UBTService_BlackboardBase
+---@field FocusPriority uint8

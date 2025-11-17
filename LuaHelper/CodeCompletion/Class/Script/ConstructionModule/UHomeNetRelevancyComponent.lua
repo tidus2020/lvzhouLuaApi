@@ -1,0 +1,24 @@
+---@class UHomeNetRelevancyComponent:UActorComponent
+---@field GetNotRelevantButVisiblePawns:fun():ULuaArrayHelper
+---@field GetAllRelevantPawns:fun():ULuaArrayHelper
+---@field NotifyHomeTeamChanged:fun(NewTeamID:uint64)
+---@field NotifyHomeTypeChanged:fun(NewHomeType:EHomeInstanceType)
+---@field RefreshRelevantListDelegate__DelegateSignature:fun()
+---@field RefreshRelevantListDelegate ULuaMulticastDelegateRefreshRelevantListDelegate
+---@field NetCullDistance float
+---@field RelevantListMaxLength int32
+---@field DistanceWeight float
+---@field FriendWeight float
+---@field HomeOwnerWeight float
+---@field TeammateWeight float
+---@field bVisibleToOthers bool
+---@field OwningPawn ASTExtraBaseCharacter
+---@field RelevantList ULuaArrayHelper
+---@field InvertedRelevantList ULuaArrayHelper
+---@field NotRelevantButVisibleList ULuaArrayHelper
+---@field bIsHomeOwner bool
+---@field PlayerName FString
+---@field UID uint64
+---@field HomeIndex FHomeIndexParams
+---@field RoomTeammatesID uint64
+---@field HomeRelation int32

@@ -1,0 +1,11 @@
+---@class FSkillBlackBoardSyncData
+---@field IntValue int32
+---@field FloatValue float
+---@field BoolValue bool
+---@field NameValue FName
+---@field StringValue FString
+---@field VectorValue FVector
+---@field RotatorValue FRotator
+---@field ReplicatedActorPointer AActor
+---@field Name FName
+---@field Type EUAEBlackboardType

@@ -1,0 +1,8 @@
+---@class FLevelCollection
+---@field GameState AGameStateBase
+---@field NetDriver UNetDriver
+---@field DemoNetDriver UDemoNetDriver
+---@field MDNetDriverServer UNetDriver
+---@field MDNetDriverClient UNetDriver
+---@field PersistentLevel ULevel
+---@field Levels ULuaSetHelper

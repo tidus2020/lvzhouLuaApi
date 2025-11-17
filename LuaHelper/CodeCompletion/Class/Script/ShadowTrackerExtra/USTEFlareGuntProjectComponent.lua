@@ -1,0 +1,3 @@
+---@class USTEFlareGuntProjectComponent:USTEShootWeaponProjectComponent
+---@field bUseMuzzleDirection bool
+---@field UseCameraRotThs float

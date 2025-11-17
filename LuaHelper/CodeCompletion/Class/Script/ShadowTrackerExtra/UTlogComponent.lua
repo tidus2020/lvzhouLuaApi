@@ -1,0 +1,28 @@
+---@class UTlogComponent:UGameModeBaseComponent
+---@field GetPlayerStateBaseInfo:fun(InPlayerState:APlayerState):FPlayerStateBaseInfo
+---@field GetOldData:fun(PlayerKey:uint32):FDataStorageStruct
+---@field GetData:fun(PlayerKey:uint32):FDataStorageStruct
+---@field GetPersonalEventData:fun(PlayerKey:int64,EventID:int32):FStreamDataStruct
+---@field ClearTlogData:fun(PlayerKey:int64)
+---@field SendTlog:fun(PlayerKey:int64)
+---@field QuickStatistics:fun(ID:int32,Player:ASTExtraPlayerController,ExtraActor:AActor)
+---@field StatisticsPeriod:fun(ID:int32,Value1:FString,Value2:FString,PlayerKey:int64,Position:FVector)
+---@field StatisticsGlobal:fun(ID:int32,Value1:FString,Value2:FString,Position:FVector)
+---@field StatisticsPersonal:fun(ID:int32,Value1:FString,Value2:FString,PlayerKey:int64,Position:FVector)
+---@field StatisticsCustom:fun(ID:int32,Type1:EType,Value1:FString,Type2:EType,Value2:FString,PlayerKey:int64,Position:FVector)
+---@field GlobalProtocol FString
+---@field PersonalProtocol FString
+---@field IntervalMin int32
+---@field TickInterval float
+---@field NumPerFrame int32
+---@field QuickStatisticsTableName FString
+---@field PersonalData ULuaMapHelper
+---@field GlobalData FDataStorageStruct
+---@field bFinished bool
+---@field CurAccumulativeTime float
+---@field QuickStatisticsData ULuaMapHelper
+---@field QuickStatisticsTable UUAEDataTable
+---@field CommonTlogInterface UEnum
+---@field CommonTlogPos UEnum
+---@field CommonTlogValue UEnum
+---@field CommonTlogType UEnum

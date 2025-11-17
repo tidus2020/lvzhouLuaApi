@@ -1,0 +1,3 @@
+---@class FAttrRequestContext
+---@field TargetActor ACharacter
+---@field RequestAttrNameList ULuaArrayHelper

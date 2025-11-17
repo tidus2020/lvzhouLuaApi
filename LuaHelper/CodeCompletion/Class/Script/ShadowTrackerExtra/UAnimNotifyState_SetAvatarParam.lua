@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_SetAvatarParam:UAnimNotifyState
+---@field bNeedRevertParam bool
+---@field bNeedSetOffHandWeapon bool
+---@field PendantScale float
+---@field PendantScaleCache ULuaMapHelper
+---@field OffHandPendantScaleCache ULuaMapHelper

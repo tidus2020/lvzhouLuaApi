@@ -1,0 +1,4 @@
+---@class EGoogleVRMode
+---@field Cardboard int32
+---@field Daydream int32
+---@field DaydreamAndCardboard int32

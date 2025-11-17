@@ -1,0 +1,94 @@
+---@class UStaticMesh:UObject
+---@field GetMaterialIndex:fun(MaterialSlotName:FName):int32
+---@field GetMaterial:fun(MaterialIndex:int32):UMaterialInterface
+---@field GetNumSections:fun(InLOD:int32):int32
+---@field GetBoundingBox:fun():FBox
+---@field GetBounds:fun():FBoxSphereBounds
+---@field GetNumLODs:fun():int32
+---@field GetAllSectionTexelDensities:fun():ULuaArrayHelper
+---@field bHasROCData bool
+---@field FSOCOccluder UFlakeOccluder
+---@field ReplaceMaterial UMaterialInterface
+---@field bCloseMeshOpt bool
+---@field UVDensityMultiplier float
+---@field SourceModels ULuaArrayHelper
+---@field MeshDescriptions UStaticMeshDescriptions
+---@field SectionInfoMap FMeshSectionInfoMap
+---@field OriginalSectionInfoMap FMeshSectionInfoMap
+---@field LODGroup FName
+---@field bAutoComputeLODScreenSize uint8
+---@field ImportVersion int32
+---@field MaterialRemapIndexPerImportVersion ULuaArrayHelper
+---@field LightmapUVVersion int32
+---@field Id_DEPRECATED FGuid
+---@field PerLODBiasTypeInfo ULuaArrayHelper
+---@field bUseLODBiasExt bool
+---@field bAutoUpdateLODBiasExt bool
+---@field PerLODBiasTypeInfoExt ULuaArrayHelper
+---@field MinLOD int32
+---@field Materials_DEPRECATED ULuaArrayHelper
+---@field StaticMaterials ULuaArrayHelper
+---@field LightmapUVDensity float
+---@field LightMapResolution int32
+---@field LightMapCoordinateIndex int32
+---@field DistanceFieldSelfShadowBias float
+---@field ExpectedQualityLimit FExpectedQuality
+---@field bGenerateMeshDistanceField uint8
+---@field bLazyLoadBulkData uint8
+---@field bAllowMinLodBiasCfg uint8
+---@field BodySetup UBodySetup
+---@field LODForCollision int32
+---@field CullingScreenSize float
+---@field bUseScreenSizeModifier bool
+---@field ScreenSizeCullingRoughDistance float
+---@field bIsUsedInLandscapeFlaten bool
+---@field FlattenXHalfLength float
+---@field FlattenYHalfLength float
+---@field FlattenZHeight float
+---@field FlattenFallOffDistance float
+---@field bIsGrass bool
+---@field bIsTree bool
+---@field bStripComplexCollisionForConsole_DEPRECATED uint8
+---@field bHasNavigationData uint8
+---@field bIsStreamable bool
+---@field bCompressData bool
+---@field bUseCoarseGIMip bool
+---@field bSupportUniformlyDistributedSampling uint8
+---@field LpvBiasMultiplier float
+---@field bAllowCPUAccess bool
+---@field bCustomWaterBeOccludeed bool
+---@field AssetImportData UAssetImportData
+---@field SourceFilePath_DEPRECATED FString
+---@field SourceFileTimestamp_DEPRECATED FString
+---@field ThumbnailInfo UThumbnailInfo
+---@field EditorCameraPosition FAssetEditorOrbitCameraPosition
+---@field bCustomizedCollision bool
+---@field bUseFSOCOccluder bool
+---@field OccluderMesh UStaticMesh
+---@field OccluderBadFaceMesh UStaticMesh
+---@field OccluderAvgValidRate float
+---@field OccluderAvgErrorRate float
+---@field bPreviewDraco bool
+---@field bUseHighPrecision bool
+---@field bUseUVAverage bool
+---@field bOptimizeNormal bool
+---@field SubBoundsIncludedVertices ULuaArrayHelper
+---@field EncodeBits_Position int32
+---@field EncodeBits_TexCoord int32
+---@field EncodeBits_Normal int32
+---@field EncodeBits_Generic int32
+---@field EncodeBits_VertexColor int32
+---@field EncodeSpeed int32
+---@field DecodeSpeed int32
+---@field Sockets ULuaArrayHelper
+---@field PositiveBoundsExtension FVector
+---@field NegativeBoundsExtension FVector
+---@field ExtendedBounds FBoxSphereBounds
+---@field SubLocalBounds ULuaArrayHelper
+---@field OcclusionCullingVertex ULuaArrayHelper
+---@field IndirectLightingCachePositionOffset FVector
+---@field bUseQuantization bool
+---@field ElementToIgnoreForTexFactor int32
+---@field AssetUserData ULuaArrayHelper
+---@field NavCollision UNavCollision
+---@field SimpleMaterials ULuaArrayHelper

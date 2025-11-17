@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNewbieGuideFinishedInitDelegate
+---@field Add:fun(Callback:fun(Comp:UNewbieGuideComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Comp:UNewbieGuideComponent),DelegateWrapper:UObject)

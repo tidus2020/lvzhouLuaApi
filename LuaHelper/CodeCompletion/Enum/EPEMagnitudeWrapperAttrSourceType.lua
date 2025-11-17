@@ -1,0 +1,3 @@
+---@class EPEMagnitudeWrapperAttrSourceType
+---@field PEMagnitudeWrapperAttrSourceType_Causer int32 @ 计算类型
+---@field PEMagnitudeWrapperAttrSourceType_Target int32 @ 计算类型

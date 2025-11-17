@@ -1,0 +1,4 @@
+---@class ACyberBlade_SwordContainer:AUAERegionActor
+---@field Amplitude float
+---@field Frequency float
+---@field FloatDirection FVector

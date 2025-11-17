@@ -1,0 +1,4 @@
+---@class FWeaponPlayAnimInstanceState
+---@field CurrentWeapon ASTExtraWeapon
+---@field bHasFindedRequiredSkeleton bool
+---@field AccmulateTime float

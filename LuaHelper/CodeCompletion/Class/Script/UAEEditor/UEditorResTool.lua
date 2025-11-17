@@ -1,0 +1,66 @@
+---@class UEditorResTool:UDataAsset
+---@field FixLevelWorldComposition:fun()
+---@field FixRedirector:fun()
+---@field ReplaceAssetReferences:fun()
+---@field PathRefCheck:fun()
+---@field Test:fun()
+---@field ModifyRefTool:fun()
+---@field BPModifyLuaModuleTool:fun()
+---@field BPCompileCheck:fun()
+---@field MoveRef:fun()
+---@field DeleteRef:fun()
+---@field Rename_File:fun()
+---@field Rename_Folder:fun()
+---@field CheckBPContainClass:fun()
+---@field FindAllBPByClass:fun()
+---@field FindLuaBP:fun()
+---@field OpenBPLuaPathURL:fun()
+---@field ExportBPLuaPath:fun()
+---@field OpenP4SaveCheckOut:fun()
+---@field IgnorePath ULuaArrayHelper
+---@field ForceReCheckPath ULuaArrayHelper
+---@field BPLuaExportPathList ULuaArrayHelper
+---@field BPLuaPathURL FString
+---@field FindLuaPath FString
+---@field AnalyzeType UClass
+---@field CheckBPContainClass_AnalyzeType UClass
+---@field CheckBPContainClass_CheckClass UClass
+---@field RenameTool_ContentPath FString
+---@field RenameTool_SplitFileName FString
+---@field RenameTool_FileList ULuaArrayHelper
+---@field RenameTool_Type EEditorResToolRenameType
+---@field RenameTool_Key FString
+---@field RenameTool_Replace FString
+---@field DeleteRefTool_ContentPath FString
+---@field DeleteRefTool_FileList ULuaArrayHelper
+---@field MoveRefTool_ContentPath FString
+---@field MoveRefTool_TargetPath FString
+---@field MoveRefTool_FileList ULuaArrayHelper
+---@field BPCompileTool_ContentPath FString
+---@field bForceCompile bool
+---@field BPModifyLuaModuleTool_ContentPath FString
+---@field BPModifyLuaModuleTool_LuaSourcePath FString
+---@field BPModifyLuaModuleTool_TargetSourcePath FString
+---@field ModifyRefTool_FileList ULuaArrayHelper
+---@field ModifyRefTool_OldPath FString
+---@field ModifyRefTool_NewPath FString
+---@field TestPath FString
+---@field OldAsset UClass
+---@field NewAsset UClass
+---@field PathRefCheck_SourcePathArray ULuaArrayHelper
+---@field PathRefCheck_OuterPathArray ULuaArrayHelper
+---@field PathRefCheck_IgnoreAssetArray ULuaArrayHelper
+---@field MaxDepth int32
+---@field bUseBFS bool
+---@field ReplaceAssetReferences_CheckAssetPath FString
+---@field MaxRecursiveDepth int32
+---@field ReplaceAssetReferences_NewAssetPath FString
+---@field ReplaceAssetReferences_OldAssetPath FString
+---@field ReplaceAssetReferences_ReplaceAssetPathNames ULuaArrayHelper
+---@field ReplaceAssetReferences_OldAssetPathNameToNewAssetPathNameMap ULuaMapHelper
+---@field FixRedirector_SearchPath FString
+---@field FixRedirector_NewAssetPath FString
+---@field FixRedirector_OldAssetPath FString
+---@field FixRedirector_OldAssetToNewAssetMap ULuaMapHelper
+---@field FixLevelWorldComposition_CheckLevel UObject
+---@field FixLevelWorldComposition_ContainName FString

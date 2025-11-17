@@ -1,0 +1,10 @@
+---@class UUAENavDynamicModifierComponent:UNavModifierComponent
+---@field DebugCacheModifiedPolygons:fun()
+---@field SetNavModifierAreaWalkbaleInLocation fun(WorldContextObject:UObject,InLocation:FVector,bWalkable:bool)
+---@field CacheNavMeshModifiedPolygons:fun(NavMesh:AUAERecastNavMesh)
+---@field SetNavModifierAreaWalkbale:fun(bWalkable:bool)
+---@field QueryPolysBoxExpand FVector
+---@field AreaSortCostOverride float
+---@field NotNavModifierAreaTag FName
+---@field bDrawDebugQueryBox bool
+---@field DrawDebugQueryBoxLifeTime float

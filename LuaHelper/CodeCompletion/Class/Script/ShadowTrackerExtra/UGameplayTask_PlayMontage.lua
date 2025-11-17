@@ -1,0 +1,6 @@
+---@class UGameplayTask_PlayMontage:UUAEGameplayTask
+---@field GameplayTask_PlayMontage fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,PlayMontageData:FGameplayTask_PlayMontage_Data):UGameplayTask_PlayMontage
+---@field OnPreAnimClearScriptInstance:fun()
+---@field HandleOnAnimInitialized:fun()
+---@field PlayMontage_Data FGameplayTask_PlayMontage_Data
+---@field OwnerCharacter ASTExtraBaseCharacter

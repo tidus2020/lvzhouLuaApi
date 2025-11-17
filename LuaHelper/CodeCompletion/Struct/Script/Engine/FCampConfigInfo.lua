@@ -1,0 +1,3 @@
+---@class FCampConfigInfo
+---@field CampID int32
+---@field CampName FName

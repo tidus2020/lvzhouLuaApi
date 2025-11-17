@@ -1,0 +1,2 @@
+---@class ULightmassPortalComponent:USceneComponent
+---@field PreviewBox UBoxComponent

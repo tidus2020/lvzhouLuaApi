@@ -1,0 +1,10 @@
+---@class FBigWorldTaskRuntimeData
+---@field TaskState EUniversalTaskState
+---@field MsgBlackBoard ULuaMapHelper
+---@field NodeStateMap ULuaMapHelper
+---@field EventFuncArray ULuaArrayHelper
+---@field bMarkForDelete bool
+---@field bCreated bool
+---@field bIsDSTask bool
+---@field bInitTask EBigWorldTaskInitState
+---@field NodeTickList ULuaArrayHelper

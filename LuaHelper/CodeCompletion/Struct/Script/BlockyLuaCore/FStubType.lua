@@ -1,0 +1,3 @@
+---@class FStubType
+---@field Type EBlockyLuaStubArgType
+---@field Struct UScriptStruct

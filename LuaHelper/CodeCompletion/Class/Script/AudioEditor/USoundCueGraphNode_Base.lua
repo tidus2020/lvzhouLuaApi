@@ -1,0 +1,1 @@
+---@class USoundCueGraphNode_Base:UEdGraphNode

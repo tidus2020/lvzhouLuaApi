@@ -1,0 +1,43 @@
+---@class USplineMeshComponent:UStaticMeshComponent
+---@field SetBoundaryMax:fun(InBoundaryMax:float,bUpdateMesh:bool)
+---@field GetBoundaryMax:fun():float
+---@field SetBoundaryMin:fun(InBoundaryMin:float,bUpdateMesh:bool)
+---@field GetBoundaryMin:fun():float
+---@field SetSplineUpDir:fun(InSplineUpDir:FVector,bUpdateMesh:bool)
+---@field GetSplineUpDir:fun():FVector
+---@field SetForwardAxis:fun(InForwardAxis:ESplineMeshAxis,bUpdateMesh:bool)
+---@field GetForwardAxis:fun():ESplineMeshAxis
+---@field SetEndOffset:fun(EndOffset:FVector2D,bUpdateMesh:bool)
+---@field GetEndOffset:fun():FVector2D
+---@field SetEndRoll:fun(EndRoll:float,bUpdateMesh:bool)
+---@field GetEndRoll:fun():float
+---@field SetEndScale:fun(EndScale:FVector2D,bUpdateMesh:bool)
+---@field GetEndScale:fun():FVector2D
+---@field SetStartOffset:fun(StartOffset:FVector2D,bUpdateMesh:bool)
+---@field GetStartOffset:fun():FVector2D
+---@field SetStartRoll:fun(StartRoll:float,bUpdateMesh:bool)
+---@field GetStartRoll:fun():float
+---@field SetStartScale:fun(StartScale:FVector2D,bUpdateMesh:bool)
+---@field GetStartScale:fun():FVector2D
+---@field SetStartAndEnd:fun(StartPos:FVector,StartTangent:FVector,EndPos:FVector,EndTangent:FVector,bUpdateMesh:bool)
+---@field SetEndTangent:fun(EndTangent:FVector,bUpdateMesh:bool)
+---@field GetEndTangent:fun():FVector
+---@field SetEndPosition:fun(EndPos:FVector,bUpdateMesh:bool)
+---@field GetEndPosition:fun():FVector
+---@field SetStartTangent:fun(StartTangent:FVector,bUpdateMesh:bool)
+---@field GetStartTangent:fun():FVector
+---@field SetStartPosition:fun(StartPos:FVector,bUpdateMesh:bool)
+---@field GetStartPosition:fun():FVector
+---@field UpdateMesh:fun()
+---@field SplineParams FSplineMeshParams
+---@field SplineUpDir FVector
+---@field bAllowSplineEditingPerInstance uint8
+---@field bSmoothInterpRollScale uint8
+---@field ForwardAxis ESplineMeshAxis
+---@field SplineBoundaryMin float
+---@field SplineBoundaryMax float
+---@field BodySetup UBodySetup
+---@field CachedMeshBodySetupGuid FGuid
+---@field bSelected uint8
+---@field bMeshDirty uint8
+---@field bHasBeenBakedWithLandcape uint8

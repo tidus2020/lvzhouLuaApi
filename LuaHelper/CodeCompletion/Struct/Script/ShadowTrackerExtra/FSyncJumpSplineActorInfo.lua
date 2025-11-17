@@ -1,0 +1,4 @@
+---@class FSyncJumpSplineActorInfo
+---@field token int32
+---@field LaunchActor AActor
+---@field SyncCurMoveDis float

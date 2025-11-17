@@ -1,0 +1,12 @@
+---@class URegistPossessConfigSetting:UDeveloperSettings
+---@field DefaultInteractingConfig FFakePossessConfigValue
+---@field DefaultSkillConfig FFakePossessConfigValue
+---@field TransformConfig FFakePossessConfigValue
+---@field ForcedPerformanceConfig FFakePossessConfigValue
+---@field ShowUIInteractingConfig FFakePossessConfigValue
+---@field StrongInteractingConfig FFakePossessConfigValue
+---@field AIFollowConfig FFakePossessConfigValue
+---@field InstantTriggerConfig FFakePossessConfigValue
+---@field PassiveSkillConfig FFakePossessConfigValue
+---@field MovementModeSkillConfig FFakePossessConfigValue
+---@field NewInteractiongConfig FFakePossessConfigValue

@@ -1,0 +1,6 @@
+---@class ESkillNodeActionType
+---@field ES_SelectAll int32
+---@field ES_Delete int32
+---@field ES_Copy int32
+---@field ES_Cut int32
+---@field ES_Duplicate int32

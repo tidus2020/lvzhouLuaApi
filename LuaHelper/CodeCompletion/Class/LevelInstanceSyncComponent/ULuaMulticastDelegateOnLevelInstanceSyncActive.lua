@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLevelInstanceSyncActive
+---@field Add:fun(Callback:fun(LevelInfo:FLevelInstanceInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LevelInfo:FLevelInstanceInfo),DelegateWrapper:UObject)

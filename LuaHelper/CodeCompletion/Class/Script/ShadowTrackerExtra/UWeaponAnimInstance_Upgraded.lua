@@ -1,0 +1,7 @@
+---@class UWeaponAnimInstance_Upgraded:UWeaponAnimInstanceBase
+---@field Control_Montage_Stop:fun(InBlendOutTime:float,Montage:UAnimMontage)
+---@field Control_Montage_Play:fun(MontageToPlay:UAnimMontage,InPlayRate:float,ReturnValueType:EMontagePlayReturnType,InTimeToStartMontageAt:float)
+---@field OnSimulateCharStateChanged:fun(InCurrentStates:uint64,InPrevStates:uint64)
+---@field OnCharStateInterrupted:fun(stateID:int32,interruptedBy:int32)
+---@field OnCharStateChanged:fun(ChangedState:EPawnState)
+---@field OnCharPoseStateChanged:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)

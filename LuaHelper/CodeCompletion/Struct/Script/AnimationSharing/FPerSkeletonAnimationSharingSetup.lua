@@ -1,0 +1,11 @@
+---@class FPerSkeletonAnimationSharingSetup
+---@field Skeleton USkeleton
+---@field SkeletalMesh USkeletalMesh
+---@field BlendAnimBlueprint UClass
+---@field AdditiveAnimBlueprint UClass
+---@field StateProcessorClass UClass
+---@field bOverrideAnimUpdateRateParameters bool
+---@field BaseNonRenderedUpdateRate int32
+---@field BaseVisibleDistanceFactorThesholds ULuaArrayHelper
+---@field ScalabilitySettings FAnimationSharingScalability
+---@field AnimationStates ULuaArrayHelper

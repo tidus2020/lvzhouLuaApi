@@ -1,0 +1,3 @@
+---@class FGameStateParams
+---@field GameStateParams ULuaMapHelper
+---@field Specifier FString

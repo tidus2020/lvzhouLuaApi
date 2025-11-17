@@ -1,0 +1,11 @@
+---@class USwitchDSDelegatesMgr:UBlueprintFunctionLibrary
+---@field ReleaseInstance fun()
+---@field GetInstance fun():USwitchDSDelegatesMgr
+---@field OnPlayerTryingSwitchOutDDelegate ULuaMulticastDelegateOnPlayerTryingSwitchOutDDelegate
+---@field OnPlayerSwitchingOutDSDelegate ULuaMulticastDelegateOnPlayerSwitchingOutDSDelegate
+---@field OnPlayerSwitchedOutDSDelegate ULuaMulticastDelegateOnPlayerSwitchedOutDSDelegate
+---@field OnPlayerSwitchDSExitDelegate ULuaMulticastDelegateOnPlayerSwitchDSExitDelegate
+---@field OnPlayerSwitchingInDSDelegate ULuaMulticastDelegateOnPlayerSwitchingInDSDelegate
+---@field OnPlayerSwitchedInDSDelegate ULuaMulticastDelegateOnPlayerSwitchedInDSDelegate
+---@field OnPlayerSwitchDSLoginDelegate ULuaMulticastDelegateOnPlayerSwitchDSLoginDelegate
+---@field OnPlayerSwitchDSFailedDelegate ULuaMulticastDelegateOnPlayerSwitchDSFailedDelegate

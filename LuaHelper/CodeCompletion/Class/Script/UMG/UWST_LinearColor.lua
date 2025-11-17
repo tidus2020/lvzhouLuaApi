@@ -1,0 +1,2 @@
+---@class UWST_LinearColor:UWigetSkinType
+---@field Value FLinearColor

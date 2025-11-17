@@ -1,0 +1,14 @@
+---@class UUAESkillAction_ChangeCameraSpringArmLength:UUAESkillAction
+---@field NewSpringArm float
+---@field bModifyEnableCameraLag bool
+---@field bEnableCameraLag bool
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field bOverrideSocket bool
+---@field bOverrideTarget bool
+---@field bOverrideOperateType bool
+---@field OperateType ECameraDataOperateType
+---@field CameraDataName FName
+---@field CameraData FCameraOffsetData
+---@field bForceUndo bool
+---@field bShowLog bool

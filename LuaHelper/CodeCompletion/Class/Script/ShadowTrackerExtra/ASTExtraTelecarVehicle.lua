@@ -1,0 +1,33 @@
+---@class ASTExtraTelecarVehicle:ASTExtraUAVVehicleBase
+---@field OnRep_ReplicatedState:fun()
+---@field STServerUpdateState:fun(InSteeringInput:int8,InThrottleInput:int8,InBrakeInput:int8,InHandbrakeInput:int8,CurrentGear:int8)
+---@field ServerViewCameraRotation:fun(InRotator:FRotator)
+---@field GetNowCamera:fun():UCameraComponent
+---@field OnRep_ViewCameraRotation:fun()
+---@field BroadcastSelfDstructExplosionEffect:fun()
+---@field SendToServerReqSelDestruct:fun()
+---@field VehicleMovement UTelecarMovementComponent
+---@field telecarSfxLoop FSTExtraVehicleSfxLoop
+---@field DrownedEffectAudio UAkAudioEvent
+---@field SelfDestructTimeConfig float
+---@field SelfDestructExplosionBaseDamage float
+---@field SelfDestructExplosionMinimumDamage float
+---@field SelfDestructExplosionRadiusInner float
+---@field SelfDestructExplosionRadiusOuter float
+---@field SelfDestructExplosionDamageFalloff float
+---@field SelfDestructExplosionBaseMomentumMag float
+---@field SelfDestructExplosionDamageType UClass
+---@field SelfDestructWarningTime float
+---@field selfDestructleftTime float
+---@field SelfDestruct_Explosion UParticleSystem
+---@field SelfDestructEffectAudio UAkAudioEvent
+---@field LinearDamping float
+---@field AngularDamping float
+---@field MaxValidSpeed int32
+---@field InWaterLiveTime float
+---@field Play_Vehicles_Start UAkAudioEvent
+---@field Play_Vehicles_LowPower UAkAudioEvent
+---@field Play_Vehicles_Recall UAkAudioEvent
+---@field Play_Vehicles_Disppear UAkAudioEvent
+---@field ViewCameraRotation FRotator
+---@field STReplicatedState FSTReplicatedVehicleState

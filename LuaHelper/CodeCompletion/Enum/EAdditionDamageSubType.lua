@@ -1,0 +1,4 @@
+---@class EAdditionDamageSubType
+---@field AdditionDamageToVehicle int32
+---@field AdditionDamageToZombie int32
+---@field AdditionDamageToDoor int32

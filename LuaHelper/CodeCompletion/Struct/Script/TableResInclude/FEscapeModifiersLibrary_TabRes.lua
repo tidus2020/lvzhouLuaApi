@@ -1,0 +1,5 @@
+---@class FEscapeModifiersLibrary_TabRes
+---@field ID int32
+---@field LibraryID int32
+---@field ModifiersID int32
+---@field Weight int32

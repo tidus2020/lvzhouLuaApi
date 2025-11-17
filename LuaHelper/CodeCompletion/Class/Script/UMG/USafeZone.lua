@@ -1,0 +1,6 @@
+---@class USafeZone:UContentWidget
+---@field SetSidesToPad:fun(InPadLeft:bool,InPadRight:bool,InPadTop:bool,InPadBottom:bool)
+---@field PadLeft bool
+---@field PadRight bool
+---@field PadTop bool
+---@field PadBottom bool

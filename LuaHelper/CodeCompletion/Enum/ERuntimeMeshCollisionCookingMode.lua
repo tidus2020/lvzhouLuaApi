@@ -1,0 +1,3 @@
+---@class ERuntimeMeshCollisionCookingMode
+---@field CollisionPerformance int32
+---@field CookingPerformance int32

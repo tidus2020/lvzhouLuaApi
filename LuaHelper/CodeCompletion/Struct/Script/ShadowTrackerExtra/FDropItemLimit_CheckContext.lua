@@ -1,0 +1,5 @@
+---@class FDropItemLimit_CheckContext
+---@field ItemID int32
+---@field ItemCount int32
+---@field ActorTags ULuaArrayHelper
+---@field ProducerID int32

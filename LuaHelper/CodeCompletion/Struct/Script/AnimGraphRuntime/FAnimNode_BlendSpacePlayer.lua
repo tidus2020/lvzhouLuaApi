@@ -1,0 +1,23 @@
+---@class FAnimNode_BlendSpacePlayer
+---@field X float
+---@field Y float
+---@field Z float
+---@field PlayRate float
+---@field bLoop bool
+---@field StartPosition float
+---@field BlendSpace UBlendSpaceBase
+---@field bResetPlayTimeWhenBlendSpaceChanges bool
+---@field bResetPlayTimeWhenBlendSpaceReactive bool
+---@field bResetSampleCacheWhenBlendSpaceChanges bool
+---@field BlendFilter FBlendFilter
+---@field BlendSampleDataCache ULuaArrayHelper
+---@field PreviousBlendSpace UBlendSpaceBase
+---@field EnableBSBlend bool
+---@field BSBlendOutTime float
+---@field BSBlendBySyncGroup bool
+---@field BSBlendResetNewTimeAccumulator bool
+---@field BSBlendOutTime_Counter float
+---@field BSBlendOutTime_Alpha float
+---@field BSBlendOutWeight float
+---@field LastBlendSpace UBlendSpaceBase
+---@field BlendOutPlayers_Cache ULuaArrayHelper

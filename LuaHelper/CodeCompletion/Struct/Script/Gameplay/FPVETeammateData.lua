@@ -1,0 +1,5 @@
+---@class FPVETeammateData
+---@field MonsterKillTotalNum int32
+---@field MonsterHeadShootKillTotalNum int32
+---@field MonsterDamageAmount float
+---@field MonsterKillIDToNum ULuaMapHelper

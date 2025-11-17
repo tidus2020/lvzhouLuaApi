@@ -1,0 +1,3 @@
+---@class USignificanceFunctionLibrary:UBlueprintFunctionLibrary
+---@field IsRecentlyRendered fun(WorldContextObject:UObject,InComp:UPrimitiveComponent):bool
+---@field IsNotVisibleByMainCamera fun(Target:FVector,Controller:APlayerController,VisibleDist:float):bool

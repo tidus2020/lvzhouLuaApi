@@ -1,0 +1,3 @@
+---@class ASTExtraFlyZombieCharacter:ASTExtraZombieCharacter
+---@field OnRep_ReplicatedMovement:fun()
+---@field MinSimulateSyncSyncSpeed float

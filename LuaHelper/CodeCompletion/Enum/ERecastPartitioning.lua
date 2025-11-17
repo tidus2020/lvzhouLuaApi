@@ -1,0 +1,4 @@
+---@class ERecastPartitioning
+---@field Monotone int32
+---@field Watershed int32
+---@field ChunkyMonotone int32

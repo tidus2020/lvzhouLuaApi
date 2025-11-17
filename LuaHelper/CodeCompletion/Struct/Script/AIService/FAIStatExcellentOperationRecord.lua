@@ -1,0 +1,6 @@
+---@class FAIStatExcellentOperationRecord
+---@field ContinueKills int32
+---@field bMaxKiller bool
+---@field bLastKiller bool
+---@field SnipeHeadCnt int32
+---@field BoomKillCnt int32

@@ -1,0 +1,7 @@
+---@class FHomeNpcOption
+---@field OptionName FString
+---@field OnTrigger ULuaMulticastDelegateOnTrigger
+---@field IconPath FSoftObjectPath
+---@field Type EHomeNpcOptionType
+---@field Priority int32
+---@field bHighLight bool

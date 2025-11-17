@@ -1,0 +1,8 @@
+---@class FAIStatRecipientState
+---@field PlayerKey uint32
+---@field TeamID int32
+---@field Position FVector
+---@field HP float
+---@field PlayerType int32
+---@field bHangingUp bool
+---@field bInBattle bool

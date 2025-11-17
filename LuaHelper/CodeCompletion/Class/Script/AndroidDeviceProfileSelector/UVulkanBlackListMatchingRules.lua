@@ -1,0 +1,2 @@
+---@class UVulkanBlackListMatchingRules:UObject
+---@field MatchProfile ULuaArrayHelper

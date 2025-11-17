@@ -1,0 +1,6 @@
+---@class UAISenseConfig_Hearing:UAISenseConfig
+---@field Implementation UClass
+---@field HearingRange float
+---@field LoSHearingRange float
+---@field bUseLoSHearing uint8
+---@field DetectionByAffiliation FAISenseAffiliationFilter

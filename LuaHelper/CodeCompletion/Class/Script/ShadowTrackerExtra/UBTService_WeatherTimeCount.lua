@@ -1,0 +1,4 @@
+---@class UBTService_WeatherTimeCount:UBTService
+---@field StartCurrentWeatherCountDownBlackboardKey FBlackboardKeySelector
+---@field IsCurrentWeatherBlackboardKey FBlackboardKeySelector
+---@field NewWeatherStatusType EWeatherStatusType

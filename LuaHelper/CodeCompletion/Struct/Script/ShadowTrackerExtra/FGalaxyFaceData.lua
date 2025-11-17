@@ -1,0 +1,3 @@
+---@class FGalaxyFaceData
+---@field FaceBoneControllers ULuaMapHelper
+---@field MakeupCommands ULuaMapHelper

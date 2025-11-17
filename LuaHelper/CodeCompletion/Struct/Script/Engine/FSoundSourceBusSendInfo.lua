@@ -1,0 +1,3 @@
+---@class FSoundSourceBusSendInfo
+---@field SendLevel float
+---@field SoundSourceBus USoundSourceBus

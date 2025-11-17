@@ -1,0 +1,22 @@
+---@class USpineSkeletonAnimationComponent:USpineSkeletonComponent
+---@field ClearTrack:fun(trackIndex:int32)
+---@field ClearTracks:fun()
+---@field GetCurrent:fun(trackIndex:int32):UTrackEntry
+---@field AddEmptyAnimation:fun(trackIndex:int32,mixDuration:float,delay:float):UTrackEntry
+---@field SetEmptyAnimation:fun(trackIndex:int32,mixDuration:float):UTrackEntry
+---@field AddAnimation:fun(trackIndex:int32,animationName:FString,loop:bool,delay:float):UTrackEntry
+---@field SetAnimation:fun(trackIndex:int32,animationName:FString,loop:bool):UTrackEntry
+---@field GetTimeScale:fun():float
+---@field SetTimeScale:fun(timeScale:float)
+---@field SetPlaybackTime:fun(InPlaybackTime:float,bCallDelegates:bool)
+---@field SetAutoPlay:fun(bInAutoPlays:bool)
+---@field AnimationStart ULuaDelegateAnimationStart
+---@field AnimationInterrupt ULuaDelegateAnimationInterrupt
+---@field AnimationEvent ULuaDelegateAnimationEvent
+---@field AnimationComplete ULuaDelegateAnimationComplete
+---@field AnimationEnd ULuaDelegateAnimationEnd
+---@field AnimationDispose ULuaDelegateAnimationDispose
+---@field PreviewAnimation FString
+---@field PreviewSkin FString
+---@field trackEntries ULuaSetHelper
+---@field bAutoPlaying bool

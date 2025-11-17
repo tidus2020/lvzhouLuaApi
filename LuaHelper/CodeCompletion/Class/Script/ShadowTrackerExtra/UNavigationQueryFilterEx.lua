@@ -1,0 +1,4 @@
+---@class UNavigationQueryFilterEx:UNavigationQueryFilter
+---@field MaxSearchNode uint32
+---@field StringPullingHeightDiff float
+---@field bUseUAERecastQueryFilter bool

@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_IsMoveHitLandScape:UUAESkillCondition
+---@field MoveHitActorKey FName
+---@field MoveHitNormalKey FName

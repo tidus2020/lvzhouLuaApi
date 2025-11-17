@@ -1,0 +1,2 @@
+---@class FEmoteBaseSeqConfig
+---@field LevelSeqToDeviceGrade ULuaMapHelper

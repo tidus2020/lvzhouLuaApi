@@ -1,0 +1,33 @@
+---@class ACustomAreaControllerActor:AActivityBaseActor
+---@field HandleAreaControllerCleanup:fun()
+---@field ApplyLeaveTagsToActor:fun(TargetActor:AActor,AreaComponent:UOverlapCheckAreaComponent)
+---@field ApplyLeaveEffectsToActor:fun(TargetActor:AActor,AreaComponent:UOverlapCheckAreaComponent)
+---@field ApplyEnterTagsToActor:fun(TargetActor:AActor,AreaComponent:UOverlapCheckAreaComponent)
+---@field ApplyEnterEffectsToActor:fun(TargetActor:AActor,AreaComponent:UOverlapCheckAreaComponent)
+---@field RemoveEffectByID:fun(EffectID:FName):bool
+---@field FindEffectByID:fun(EffectID:FName):UAreaEffectBase
+---@field RemoveAreaEffect:fun(Effect:UAreaEffectBase):bool
+---@field AddAreaEffect:fun(Effect:UAreaEffectBase)
+---@field HasAnyGameplayTags:fun(TagsToCheck:FGameplayTagContainer):bool
+---@field HasAllGameplayTags:fun(TagsToCheck:FGameplayTagContainer):bool
+---@field HasGameplayTag:fun(TagToCheck:FGameplayTag):bool
+---@field RemoveGameplayTag:fun(TagToRemove:FGameplayTag)
+---@field AddGameplayTag:fun(TagToAdd:FGameplayTag)
+---@field GetAreaComponents:fun():ULuaArrayHelper
+---@field DeactivateAreaController:fun()
+---@field ActivateAreaController:fun()
+---@field OverlapCheckAreaCompSelect ULuaArrayHelper
+---@field AreaTags FGameplayTagContainer
+---@field TagsToAddOnEnter FGameplayTagContainer
+---@field TagsToRemoveOnExit FGameplayTagContainer
+---@field bAutoActivate bool
+---@field ActorsInArea ULuaArrayHelper
+---@field OnActorEnterArea ULuaMulticastDelegateOnActorEnterArea
+---@field OnActorLeaveArea ULuaMulticastDelegateOnActorLeaveArea
+---@field OnAreaStateChanged ULuaMulticastDelegateOnAreaStateChanged
+---@field AreaEffectTypes ULuaArrayHelper
+---@field AreaEffects ULuaArrayHelper
+---@field AreaComponents ULuaArrayHelper
+---@field bEnableAreaTick bool
+---@field AreaTickInterval float
+---@field CleanupDelay float

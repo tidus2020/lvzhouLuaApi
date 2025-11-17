@@ -1,0 +1,5 @@
+---@class EDistributionVectorMirrorFlags
+---@field EDVMF_Same int32
+---@field EDVMF_Different int32
+---@field EDVMF_Mirror int32
+---@field EDVMF_MAX int32

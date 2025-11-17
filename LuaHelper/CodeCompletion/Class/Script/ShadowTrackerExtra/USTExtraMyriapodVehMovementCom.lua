@@ -1,0 +1,368 @@
+---@class USTExtraMyriapodVehMovementCom:UPawnMovementComponent
+---@field SendClientMoveToServerSimulate:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InVelocity:FVector_NetQuantize10)
+---@field ServerMoveDualBigWorld:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InVelocity:FVector_NetQuantize10)
+---@field ServerMoveBigWorld:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InVelocity:FVector_NetQuantize10)
+---@field ClientAdjustPositionAndRotationWithTrailer:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8,ExtraTrailerParams:FTrailerServerMoveDataInfo)
+---@field ClientAdjustPositionWithTrailer:fun(TimeStamp:float,NewLoc:FVector,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8,ExtraTrailerParams:FTrailerServerMoveDataInfo)
+---@field ClientAdjustCustomMovement:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,ServerMovementMode:uint8)
+---@field ClientAdjustRootMotionSourcePosition:fun(TimeStamp:float,ServerRootMotion:FRootMotionSourceGroup,bHasAnimRootMotion:bool,ServerMontageTrackPosition:float,ServerLoc:FVector,ServerRotation:FVector_NetQuantizeNormal,ServerVelZ:float,ServerBase:UPrimitiveComponent,ServerBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAdjustRootMotionPosition:fun(TimeStamp:float,ServerMontageTrackPosition:float,ServerLoc:FVector,ServerRotation:FVector_NetQuantizeNormal,ServerVelZ:float,ServerBase:UPrimitiveComponent,ServerBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientVeryShortAdjustPosition:fun(TimeStamp:float,NewLoc:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAdjustPositionAndRotation:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAdjustPosition:fun(TimeStamp:float,NewLoc:FVector,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAckGoodMove:fun(TimeStamp:float)
+---@field ServerMoveOld:fun(OldTimeStamp:float,OldAccel:FVector_NetQuantize10,OldMoveFlags:uint8)
+---@field ServerMoveDualHybridRootMotion:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field ServerMoveDual:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FMyriapodServerMoveExtraParams)
+---@field ServerMove:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FMyriapodServerMoveExtraParams)
+---@field ServerMoveDualWithTrailer:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FMyriapodServerMoveExtraParams,ExtraTrailerParams:FTrailerServerMoveDataInfo)
+---@field ServerMoveWithTrailer:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FMyriapodServerMoveExtraParams,ExtraTrailerParams:FTrailerServerMoveDataInfo)
+---@field K2_ComputeFloorDist:fun(CapsuleLocation:FVector,LineDistance:float,SweepDistance:float,SweepRadius:float,FloorResult:FFindFloorResult):FFindFloorResult
+---@field K2_FindFloor:fun(CapsuleLocation:FVector,FloorResult:FFindFloorResult):FFindFloorResult
+---@field GetPredictVelocity:fun(PredictTime:float):FVector
+---@field SetWalkableFloorZ:fun(InWalkableFloorZ:float)
+---@field K2_GetWalkableFloorZ:fun():float
+---@field SetWalkableFloorAngle:fun(InWalkableFloorAngle:float)
+---@field K2_GetWalkableFloorAngle:fun():float
+---@field IsWalkable:fun(Hit:FHitResult):bool
+---@field GetValidPerchRadius:fun():float
+---@field GetPerchRadiusThreshold:fun():float
+---@field AddDirectionalBrakingAcceleration:fun(BrakingAcceleration:FVector)
+---@field AddForce:fun(Force:FVector)
+---@field AddImpulse:fun(Impulse:FVector,bVelocityChange:bool)
+---@field ClearAccumulatedForces:fun()
+---@field GetAnalogInputModifier:fun():float
+---@field GetCurrentAcceleration:fun():FVector
+---@field GetMaxBrakingDeceleration:fun():float
+---@field GetMaxAcceleration:fun():float
+---@field K2_GetModifiedMaxAcceleration:fun():float
+---@field GetMinAnalogSpeed:fun():float
+---@field GetMaxJumpHeightWithJumpTime:fun():float
+---@field GetMaxJumpHeight:fun():float
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field CalcVelocity:fun(DeltaTime:float,Friction:float,bFluid:bool,BrakingDeceleration:float)
+---@field GetImpartedMovementBaseVelocity:fun():FVector
+---@field GetMovementBase:fun():UPrimitiveComponent
+---@field DisableMovement:fun()
+---@field IsWalking:fun():bool
+---@field SetMovementMode:fun(NewMovementMode:EMovementMode,NewCustomMode:uint8)
+---@field SetAvoidanceEnabled:fun(bEnable:bool)
+---@field SetGroupsToIgnoreMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetGroupsToIgnore:fun(GroupFlags:int32)
+---@field SetGroupsToAvoidMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetGroupsToAvoid:fun(GroupFlags:int32)
+---@field SetAvoidanceGroupMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetAvoidanceGroup:fun(GroupFlags:int32)
+---@field DragOnGround:fun(DeltaTime:float):bool
+---@field GetSteeringInput:fun():float
+---@field GetThrottleInput:fun():float
+---@field SetUpdateActorForward:fun(bForce:bool)
+---@field SetAcceptInput:fun(bIsAccept:bool)
+---@field ServerSetThrottleInput:fun(rate:float)
+---@field ServerSetSteeringInput:fun(rate:float)
+---@field SetThrottleInput:fun(rate:float)
+---@field SetSteeringInput:fun(rate:float)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field IsSeriousInjuriedAllowJumping:fun():bool
+---@field EnterOrExitVehicleJump:fun(IsEnter:bool)
+---@field OnExitVehicle:fun()
+---@field OnEnterVehicle:fun(IsSucc:bool)
+---@field CheckOverlapByClientPosition:fun(ClientWorldLocation:FVector,ClientRot:FRotator):bool
+---@field AdjustRotWithVelocity:fun(newVelocity:FVector)
+---@field JumpLandClearAngularSpeed:fun()
+---@field GetDesireAcceleration:fun():float
+---@field CalculateCurrentVerticalSpeed:fun():float
+---@field GetAngularVelocityByCurve:fun(Speed:float,AsForce:bool):float
+---@field CalculateAngularVelocityByCurve:fun(AngularVelocity:UCurveFloat,Speed:float,AsForce:bool):float
+---@field GetJumpingHeightByCurve:fun(Speed:float):float
+---@field GetSlopeSpeedFactor:fun(speed:float):float
+---@field GetBreakAcceleration:fun(speed:float):float
+---@field GetWalkingDecResistance:fun(Speed:float):float
+---@field GetWalkingAccResistance:fun(Speed:float):float
+---@field AngularVelocityCurve UCurveFloat
+---@field AccResistanceCurve UCurveFloat
+---@field JumpingHeightCurve UCurveFloat
+---@field DecResistanceCurve UCurveFloat
+---@field BreakAccelerationCurve UCurveFloat
+---@field SlopeSpeedFactorCurve UCurveFloat
+---@field FallDownDecAcc float
+---@field DefaultAcceleration float
+---@field DefaultAngularVelocity float
+---@field DefaultResistanceCoefficient float
+---@field DefaultStaticResistance float
+---@field DefaultBrakeAcceleration float
+---@field DefaultSpeed float
+---@field MaxBackSpeed float
+---@field bIsControlJumpHeight bool
+---@field DefaultJumpHeight float
+---@field StandByJumpSpeed float
+---@field bOpenCombineMove bool
+---@field bCloseCombinMoveInFalling bool
+---@field JumpVelocityIncreaseFactor float
+---@field DeltaDotFactor float
+---@field FallingHeadResolveSpeed float
+---@field bHeadMoveSucceed bool
+---@field bDrawDebugWhenStartPenetrating bool
+---@field AnimationDiscardVelocity float
+---@field MinJumpSpeed float
+---@field CurrentVerticalSpeed float
+---@field ForwardAcceleration float
+---@field AngularAcceleration float
+---@field AngularSpeed float
+---@field targetAngularSpeed float
+---@field AngularSpeedLerpFactor float
+---@field OldVerticalSpeed float
+---@field OldAngularSpeed float
+---@field RightToLeftSpeedLerpFactor float
+---@field JumpAngularSpeedLerpFactor float
+---@field SpotTurnAngularSpeed float
+---@field MaxBackAcceleration float
+---@field fSpotTurnStartTime float
+---@field fSpotTurnEndTime float
+---@field fBeginTurnInterpSpeed float
+---@field fEndTurnInterpSpeed float
+---@field SlowSlopeSpeedFactor float
+---@field FastSlopeSpeedFactor float
+---@field bEnableBoxMoveScoped bool
+---@field fKeepMinSpeed float
+---@field SpotRotator FVector
+---@field bUseSelfCheck bool
+---@field AllowMaxDiatanceSqAtServer float
+---@field bDisableOBSmooth bool
+---@field JumpRootPositionCurve UCurveVector
+---@field JumpRootPositionCurveHighSpeed UCurveVector
+---@field JumpRootPositionCurveobstacle UCurveVector
+---@field fHighSpeedBigJumpAnimLength float
+---@field fHighSpeedSmallJumpAnimLength float
+---@field fObstacleJumpAnimLength float
+---@field fJumpUseCurveModifySpeedZTime float
+---@field fJumpUseCurveModifySpeedZSize float
+---@field bJumpUseCurve bool
+---@field bUserCurveInHeight bool
+---@field HighSpeed float
+---@field SimulatedCorrectTimer float
+---@field SimulatedCorrectDis float
+---@field SimulatedCorrectZ float
+---@field BigWorldSimulatedCorrectDis float
+---@field BigWorldSimulatedCorrectZ float
+---@field BigWorldVirtualControlNotCorrectSelf bool
+---@field bUpdateWithPhysTeleport bool
+---@field FallingMoveModeWithoutFallingHeightMaxTime float
+---@field LastServerMoveFallingStateClientPosition FVector
+---@field FallingMoveModeWithoutFallingCheckExtend FVector
+---@field FallingMoveModeWithoutFallingCheckZOffset float
+---@field bDrawDebugMoveStartPenetrating bool
+---@field bDSCheckClientLocationByOverlap bool
+---@field bDSCheckErrorWhenServerPenetrating bool
+---@field bAdjustClientOnlyPosition bool
+---@field bAdjustRotWithVelocity bool
+---@field DisToLand float
+---@field PlayAnimDisToLand float
+---@field VehicleOwner ASTExtraMyriapodVehicle
+---@field bForceUpdateActorFarwardUseVelocity bool
+---@field MovementHandBrakeRate float
+---@field STThrottleInput float
+---@field STSteeringInput float
+---@field bIsAcceptInput bool
+---@field bOpenCustomBodyBox bool
+---@field bComputeFloorDistUseBoxWhenLineTrace bool
+---@field bServermoveAcceptRot bool
+---@field bNotSlide bool
+---@field bAdjustRotator bool
+---@field bCalDisSmallBoxUseOld bool
+---@field bsafemoveWithSmallBox bool
+---@field AdjustFloorHeightWithReduce bool
+---@field AdjustFloorHeightReduce float
+---@field bOpenHeadCheck bool
+---@field FloorCheckZReduce float
+---@field FloorCheckXReduce float
+---@field bHeadCheckFailSlide bool
+---@field RotationUseVelocity FVector
+---@field UseRotationVelocity bool
+---@field DragOnGroundTimer float
+---@field bEnableLowFrequencyTick bool
+---@field LowFrequencyTickInterval float
+---@field bUseCapsuleSweep bool
+---@field bUseBoxSweep bool
+---@field bUseOverlapGetSafeNormal bool
+---@field fGetSafeNormalOverlapInflation float
+---@field bGetSafeNormalReturnZeroNormal bool
+---@field fNorSafeNormalZValue float
+---@field fCalcSafeByComponentLocMinPenetrationDepth float
+---@field CustomPenetrationDepth float
+---@field ResolvePenetrationWithOverlapLength float
+---@field ResolvePenetrationWithOverlapMaxLength float
+---@field ResolvePenetrationWithOverlapMinLength float
+---@field fCurResolvePenetrationWithSpeedLength float
+---@field ResolvePenetrationWithOverlapZOffset float
+---@field ResolvePenetrationBoxInflation float
+---@field bDrawDebugOverlap bool
+---@field bUseOverlapResolvePenertration bool
+---@field ResolvePenertrationFailLoc FVector
+---@field bComputeFloorDisUseActorUp bool
+---@field CustomMoveIgnoreActors ULuaArrayHelper
+---@field bServerMoveWithActorRotation bool
+---@field bUseNewCalcVelocityNew bool
+---@field ClientTrailerLocation FVector
+---@field fTrailerLocationDisCheck float
+---@field bApplyGravityWhileJumping uint8
+---@field GravityScale float
+---@field MaxStepHeight float
+---@field JumpZVelocity float
+---@field JumpOffJumpZFactor float
+---@field WalkableFloorAngle float
+---@field WalkableFloorZ float
+---@field MovementMode EMovementMode
+---@field CustomMovementMode uint8
+---@field GroundFriction float
+---@field MaxWalkSpeed float
+---@field MaxWalkSpeedCrouched float
+---@field MaxSwimSpeed float
+---@field MaxFlySpeed float
+---@field MaxCustomMovementSpeed float
+---@field MaxAcceleration float
+---@field MinAnalogWalkSpeed float
+---@field BrakingFrictionFactor float
+---@field BrakingFriction float
+---@field BrakingDecelerationWalking float
+---@field BrakingDecelerationFalling float
+---@field BrakingDecelerationSwimming float
+---@field SwimFriction float
+---@field BrakingDecelerationFlying float
+---@field AirControl float
+---@field AirControlBoostMultiplier float
+---@field AirControlBoostVelocityThreshold float
+---@field FallingLateralFriction float
+---@field CrouchedHalfHeight float
+---@field Buoyancy float
+---@field FloatingUpZ float
+---@field PerchRadiusThreshold float
+---@field PerchAdditionalHeight float
+---@field RotationRate FRotator
+---@field SmoothRotationLerpFactor float
+---@field SideSetpModeRotationLerpFactor float
+---@field DeltaRotated FRotator
+---@field SeriousInjuriedSpeedLostFactor float
+---@field bUseControllerDesiredRotation uint8
+---@field bOrientRotationToMovement uint8
+---@field bNeedBackward uint8
+---@field bSweepWhileNavWalking uint8
+---@field bAutoFloatingUp uint8
+---@field bAutoFloatingUpDis float
+---@field bJumpAllowedWhenSeriousInjuried uint8
+---@field bMovementInProgress uint8
+---@field bEnableScopedMovementUpdates uint8
+---@field bForceMaxAccel uint8
+---@field bRunPhysicsWithNoController uint8
+---@field bForceNextFloorCheck uint8
+---@field bShrinkProxyCapsule uint8
+---@field bCanWalkOffLedges uint8
+---@field bCanWalkOffLedgesWhenCrouching uint8
+---@field bNetworkSkipProxyPredictionOnNetUpdate uint8
+---@field bForceNoSimulatePrediction uint8
+---@field bDeferUpdateMoveComponent uint8
+---@field DeferredUpdatedMoveComponent USceneComponent
+---@field MaxOutOfWaterStepHeight float
+---@field OutofWaterZ float
+---@field Mass float
+---@field bEnablePhysicsInteraction bool
+---@field bTouchForceScaledToMass bool
+---@field bPushForceScaledToMass bool
+---@field bPushForceUsingZOffset bool
+---@field bScalePushForceToVelocity bool
+---@field StandingDownwardForceScale float
+---@field InitialPushForceFactor float
+---@field PushForceFactor float
+---@field PushForcePointZOffsetFactor float
+---@field TouchForceFactor float
+---@field MinTouchForce float
+---@field MaxTouchForce float
+---@field RepulsionForce float
+---@field bForceBraking_DEPRECATED uint8
+---@field CrouchedSpeedMultiplier_DEPRECATED float
+---@field UpperImpactNormalScale_DEPRECATED float
+---@field Acceleration FVector
+---@field PendingDirectionalBrakingAccelerationToApply FVector
+---@field LastUpdateLocation FVector
+---@field LastUpdateRotation FQuat
+---@field LastUpdateVelocity FVector
+---@field ServerLastTransformUpdateTimeStamp float
+---@field PendingImpulseToApply FVector
+---@field PendingForceToApply FVector
+---@field AnalogInputModifier float
+---@field MaxSimulationTimeStep float
+---@field MaxSimulationIterations int32
+---@field MaxDepenetrationWithGeometry float
+---@field MaxDepenetrationWithGeometryAsProxy float
+---@field MaxDepenetrationWithPawn float
+---@field MaxDepenetrationWithPawnAsProxy float
+---@field NetworkSimulatedSmoothLocationTime float
+---@field NetworkSimulatedSmoothRotationTime float
+---@field ListenServerNetworkSimulatedSmoothLocationTime float
+---@field ListenServerNetworkSimulatedSmoothRotationTime float
+---@field NetProxyShrinkRadius float
+---@field NetProxyShrinkHalfHeight float
+---@field NetworkMaxSmoothUpdateDistance float
+---@field NetworkNoSmoothUpdateDistance float
+---@field bReplaySmoothUseInterp bool
+---@field NetworkSmoothingMode ENetworkSmoothingMode
+---@field LedgeCheckThreshold float
+---@field JumpOutOfWaterPitch float
+---@field CurrentFloor FFindFloorResult
+---@field DefaultLandMovementMode EMovementMode
+---@field DefaultWaterMovementMode EMovementMode
+---@field GroundMovementMode EMovementMode
+---@field bMaintainHorizontalGroundVelocity uint8
+---@field bImpartBaseVelocityX uint8
+---@field bImpartBaseVelocityY uint8
+---@field bImpartBaseVelocityZ uint8
+---@field bImpartBaseAngularVelocity uint8
+---@field bJustTeleported uint8
+---@field bNetworkUpdateReceived uint8
+---@field bNetworkMovementModeChanged uint8
+---@field bIgnoreClientMovementErrorChecksAndCorrection uint8
+---@field bNotifyApex uint8
+---@field bCheatFlying uint8
+---@field bWantsToCrouch uint8
+---@field bCrouchMaintainsBaseLocation uint8
+---@field bIgnoreBaseRotation uint8
+---@field bFastAttachedMove uint8
+---@field bAlwaysCheckFloor uint8
+---@field bUseFlatBaseForFloorChecks uint8
+---@field bPerformingJumpOff uint8
+---@field bWantsToLeaveNavWalking uint8
+---@field bUseRVOAvoidance uint8
+---@field bRequestedMoveUseAcceleration uint8
+---@field bHasRequestedVelocity uint8
+---@field bNeedSLerpRequestedVelocity uint8
+---@field bRequestedMoveWithMaxSpeed uint8
+---@field bWasAvoidanceUpdated uint8
+---@field bProjectNavMeshWalking uint8
+---@field bProjectNavMeshOnBothWorldChannels uint8
+---@field bNeedSlowDownRequestedVelocity uint8
+---@field SlowDownRequestedVelocityFactor float
+---@field AvoidanceConsiderationRadius float
+---@field RequestedVelocity FVector
+---@field AvoidanceUID int32
+---@field AvoidanceGroup FNavAvoidanceMask
+---@field GroupsToAvoid FNavAvoidanceMask
+---@field GroupsToIgnore FNavAvoidanceMask
+---@field AvoidanceWeight float
+---@field PendingLaunchVelocity FVector
+---@field NavMeshProjectionInterval float
+---@field NavMeshProjectionTimer float
+---@field NavMeshProjectionInterpSpeed float
+---@field NavMeshProjectionHeightScaleUp float
+---@field NavMeshProjectionHeightScaleDown float
+---@field NavWalkingFloorDistTolerance float
+---@field NavRotationFactor float
+---@field NavWantedSpeed float
+---@field PostPhysicsTickFunction FMyriapodVehicleMovementComponentPostPhysicsTickFunction
+---@field MinTimeBetweenTimeStampResets float
+---@field CurrentRootMotion FRootMotionSourceGroup
+---@field RootMotionParams FRootMotionMovementParams
+---@field AnimRootMotionVelocity FVector
+---@field bWasSimulatingRootMotion bool
+---@field bAllowPhysicsRotationDuringAnimRootMotion uint8

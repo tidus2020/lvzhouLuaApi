@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSignalHPChanged
+---@field Add:fun(Callback:fun(theValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(theValue:float),DelegateWrapper:UObject)

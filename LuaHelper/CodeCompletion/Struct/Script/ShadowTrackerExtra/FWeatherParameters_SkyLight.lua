@@ -1,0 +1,4 @@
+---@class FWeatherParameters_SkyLight
+---@field SkyLightIntensity float
+---@field SkyLightColor FLinearColor
+---@field SkyLightLowerHemisphereColor FLinearColor

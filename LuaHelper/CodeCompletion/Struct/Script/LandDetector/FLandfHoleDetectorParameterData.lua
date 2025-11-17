@@ -1,0 +1,10 @@
+---@class FLandfHoleDetectorParameterData
+---@field Size int32
+---@field Height float
+---@field Depth float
+---@field bDebugDraw bool
+---@field bShowBlockedLines bool
+---@field DrawDuration float
+---@field FileName FString
+---@field Thickness float
+---@field PointSize float

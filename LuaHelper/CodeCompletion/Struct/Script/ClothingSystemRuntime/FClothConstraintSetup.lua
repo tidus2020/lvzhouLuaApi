@@ -1,0 +1,5 @@
+---@class FClothConstraintSetup
+---@field Stiffness float
+---@field StiffnessMultiplier float
+---@field StretchLimit float
+---@field CompressionLimit float

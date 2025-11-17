@@ -1,0 +1,7 @@
+---@class FKSphylElem
+---@field TM_DEPRECATED FMatrix
+---@field Orientation_DEPRECATED FQuat
+---@field Center FVector
+---@field Rotation FRotator
+---@field Radius float
+---@field Length float

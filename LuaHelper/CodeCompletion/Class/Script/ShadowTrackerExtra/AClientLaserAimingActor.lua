@@ -1,0 +1,15 @@
+---@class AClientLaserAimingActor:AActor
+---@field InitLaserActor:fun(initData:FLaserAimingActorInitData)
+---@field DestroyLaserActor:fun()
+---@field ParticleParameterName FName
+---@field LaserLength float
+---@field ParticleSystemComponent UParticleSystemComponent
+---@field bDebugLines bool
+---@field MaxLaserTraceDistance float
+---@field IgnoredObjects ULuaArrayHelper
+---@field aimData FLaserAimingActorInitData
+---@field StartLocation FVector
+---@field EndLocation FVector
+---@field LookAtVector FRotator
+---@field TargetMeshComponent UMeshComponent
+---@field SourceActorMesh UMeshComponent

@@ -1,0 +1,4 @@
+---@class FCameraParams
+---@field RelativeTransform FTransform
+---@field FieldOfView float
+---@field bUsePawnControlRotation bool

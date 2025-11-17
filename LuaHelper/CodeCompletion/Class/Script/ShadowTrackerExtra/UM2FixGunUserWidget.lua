@@ -1,0 +1,3 @@
+---@class UM2FixGunUserWidget:UUAEUserWidget
+---@field ShootingUIWidgetRef UUAEUserWidget
+---@field MainBaseUIWidgetRef UUAEUserWidget

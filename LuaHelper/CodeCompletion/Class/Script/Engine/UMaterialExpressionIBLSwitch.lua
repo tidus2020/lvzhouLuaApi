@@ -1,0 +1,5 @@
+---@class UMaterialExpressionIBLSwitch:UMaterialExpression
+---@field IBLOn FExpressionInput
+---@field IBLOff FExpressionInput
+---@field ConstA float
+---@field ConstB float

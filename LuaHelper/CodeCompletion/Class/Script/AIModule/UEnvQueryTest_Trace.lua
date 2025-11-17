@@ -1,0 +1,6 @@
+---@class UEnvQueryTest_Trace:UEnvQueryTest
+---@field TraceData FEnvTraceData
+---@field TraceFromContext FAIDataProviderBoolValue
+---@field ItemHeightOffset FAIDataProviderFloatValue
+---@field ContextHeightOffset FAIDataProviderFloatValue
+---@field Context UClass

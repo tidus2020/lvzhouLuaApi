@@ -1,0 +1,24 @@
+---@class UObserverHostComponent:UTimerRegistComponent
+---@field OnMakeCircle:fun(index:int32)
+---@field GetAdditionalData:fun(Name:FString):FObserverHostAdditionalData
+---@field SetAdditionalData:fun(Data:FObserverHostAdditionalData)
+---@field GetEventCDInfo:fun(EventName:FString):FObserverHostEventCDInfo
+---@field OnRep_AdditionalData:fun()
+---@field OnRep_EventCDInfo:fun()
+---@field OnRep_DynamicEventCDInfo:fun()
+---@field ServerGameState:fun(InCmd:FName)
+---@field ServerSetNextCircle:fun(CirclePos:FVector)
+---@field ServerSelectDynamicEvent:fun(WaveIndex:int32,EventName:FName)
+---@field ServerTriggerEventWithPlayerKey:fun(EventName:FName,PlayerKey:FString)
+---@field ServerTriggerEvent:fun(EventName:FName)
+---@field OnRepAdditionalDataDelegate__DelegateSignature:fun()
+---@field OnEventCDChangeDelegate__DelegateSignature:fun()
+---@field EventCDChangeDelegate ULuaMulticastDelegateEventCDChangeDelegate
+---@field OnRepAdditionalDataDelegate ULuaMulticastDelegateOnRepAdditionalDataDelegate
+---@field OnUpdateDynamicEventCDDelegate ULuaMulticastDelegateOnUpdateDynamicEventCDDelegate
+---@field DynamicEventCfg ULuaArrayHelper
+---@field MultipleTriggerEventIDList ULuaArrayHelper
+---@field CurDynamicEvents ULuaArrayHelper
+---@field EventCDInfo ULuaArrayHelper
+---@field AdditionalData ULuaArrayHelper
+---@field EventCDServerInfo ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EFindPointOnNavmeshType
+---@field FindOnNavmesh_Default int32
+---@field FindOnNavmesh_UpWard int32
+---@field FindOnNavmesh_DownWard int32

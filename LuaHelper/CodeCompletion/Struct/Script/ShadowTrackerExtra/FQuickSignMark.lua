@@ -1,0 +1,19 @@
+---@class FQuickSignMark
+---@field MsgID FString
+---@field MarkType FString
+---@field PlayerInTeamIndex int32
+---@field IconPath FString
+---@field IconBGPath FString
+---@field IconOuterPath FString
+---@field IconOuterBGPath FString
+---@field ReplyID FString
+---@field Loc FVector
+---@field MaxNum int32
+---@field LifeSpan int32
+---@field IsSelfMark bool
+---@field IsReplied bool
+---@field NewStyleConfig FString
+---@field ParamString FString
+---@field HitActor AActor
+---@field AttachedActor AActor
+---@field AttachOffset FVector

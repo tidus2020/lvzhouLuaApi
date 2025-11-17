@@ -1,0 +1,3 @@
+---@class FFormationPositionInfo
+---@field Base int32
+---@field Position FVector

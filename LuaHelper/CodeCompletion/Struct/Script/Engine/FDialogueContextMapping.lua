@@ -1,0 +1,5 @@
+---@class FDialogueContextMapping
+---@field Context FDialogueContext
+---@field SoundWave USoundWave
+---@field LocalizationKeyFormat FString
+---@field Proxy UDialogueSoundWaveProxy

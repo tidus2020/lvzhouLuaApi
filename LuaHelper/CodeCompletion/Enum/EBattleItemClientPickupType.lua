@@ -1,0 +1,11 @@
+---@class EBattleItemClientPickupType
+---@field PickupDefalut int32
+---@field PickupIntoSafetyBox int32
+---@field ForceIntoBackpack int32
+---@field PickupAttachmentIntoSafetyBox int32
+---@field PickupAttachmentIntoBackpack int32
+---@field PickupAttachmentEquip int32
+---@field PickupIntoGunbag int32
+---@field PickupIntoVehicleBackpack int32
+---@field PickupIntoAdditionalBackpack int32
+---@field PickupAutoSafetyBox int32

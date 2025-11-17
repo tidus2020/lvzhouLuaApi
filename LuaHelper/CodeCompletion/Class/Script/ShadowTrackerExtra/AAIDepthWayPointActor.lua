@@ -1,0 +1,6 @@
+---@class AAIDepthWayPointActor:AAIWayPointActor
+---@field SetIsActive:fun(InbIsActive:bool)
+---@field bSpecialPointType bool
+---@field AIType uint8
+---@field DepthWayPointLink FDepthWayPointLink
+---@field bIsActive bool

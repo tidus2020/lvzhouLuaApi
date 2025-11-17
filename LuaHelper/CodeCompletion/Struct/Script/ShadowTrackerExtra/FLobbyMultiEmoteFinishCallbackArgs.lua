@@ -1,0 +1,7 @@
+---@class FLobbyMultiEmoteFinishCallbackArgs
+---@field DstTag FString
+---@field InviterUid FString
+---@field InviteeUid ULuaArrayHelper
+---@field EmoteHandleID int32
+---@field bPlayIgnoreAnimation bool
+---@field bPlayAnimationSuccess bool

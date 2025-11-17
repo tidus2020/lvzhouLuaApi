@@ -1,0 +1,2 @@
+---@class FTagLogAttributes
+---@field Attributes ULuaSetHelper

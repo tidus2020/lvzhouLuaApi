@@ -1,0 +1,3 @@
+---@class UProceduralFoliageTile:UObject
+---@field FoliageSpawner UProceduralFoliageSpawner
+---@field InstancesArray ULuaArrayHelper

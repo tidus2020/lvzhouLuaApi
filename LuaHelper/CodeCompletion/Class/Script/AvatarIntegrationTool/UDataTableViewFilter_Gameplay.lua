@@ -1,0 +1,2 @@
+---@class UDataTableViewFilter_Gameplay:UDataTableViewFilter
+---@field TargetTableName FString

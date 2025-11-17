@@ -1,0 +1,2 @@
+---@class FItemPlaceTab
+---@field TabName FName

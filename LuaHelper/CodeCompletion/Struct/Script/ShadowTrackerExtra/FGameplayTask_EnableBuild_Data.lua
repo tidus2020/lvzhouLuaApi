@@ -1,0 +1,4 @@
+---@class FGameplayTask_EnableBuild_Data
+---@field BuildingActorClass UClass
+---@field bUseCustomizeBuildingData bool
+---@field CustomizeBuildingData FBuildingData

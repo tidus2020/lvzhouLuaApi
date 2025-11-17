@@ -1,0 +1,3 @@
+---@class FCustomSettingSaveGame
+---@field LayoutSlotName FString
+---@field SaveGame USaveGame

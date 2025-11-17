@@ -1,0 +1,17 @@
+---@class EDeathMatchPersonalMedalType
+---@field SuperGod int32
+---@field ContinuouKill int32
+---@field SuperGodEnd int32
+---@field TopSpotEnd int32
+---@field ContinuouKillEnd int32
+---@field FirstKill int32
+---@field Revenge int32
+---@field HeadShot int32
+---@field Hunter int32
+---@field Rally int32
+---@field Cheer int32
+---@field Sharpshooter int32
+---@field GorgeousExplosion int32
+---@field Slaughter int32
+---@field AntiKill int32
+---@field SunderArmorExperts int32

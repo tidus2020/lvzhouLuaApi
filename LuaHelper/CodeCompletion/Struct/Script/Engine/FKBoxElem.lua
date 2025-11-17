@@ -1,0 +1,8 @@
+---@class FKBoxElem
+---@field TM_DEPRECATED FMatrix
+---@field Orientation_DEPRECATED FQuat
+---@field Center FVector
+---@field Rotation FRotator
+---@field X float
+---@field Y float
+---@field Z float

@@ -1,0 +1,2 @@
+---@class UUGCWheeledVehicleDifferential4WDataAsset:UDataAsset
+---@field Differential4WData FVehicleDifferential4WData

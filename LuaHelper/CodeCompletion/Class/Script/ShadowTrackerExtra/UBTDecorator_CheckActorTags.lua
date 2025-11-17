@@ -1,0 +1,4 @@
+---@class UBTDecorator_CheckActorTags:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field ContainTags ULuaArrayHelper
+---@field ExcludeTags ULuaArrayHelper

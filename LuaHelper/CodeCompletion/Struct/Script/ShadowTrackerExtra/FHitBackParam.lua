@@ -1,0 +1,7 @@
+---@class FHitBackParam
+---@field TimeSeconds int32
+---@field CurrentPriority int32
+---@field LastSessionID int32
+---@field CurrentSessionID int32
+---@field HitBackDir FVector
+---@field HitBackCfg FOnHurtEffect_HitBack

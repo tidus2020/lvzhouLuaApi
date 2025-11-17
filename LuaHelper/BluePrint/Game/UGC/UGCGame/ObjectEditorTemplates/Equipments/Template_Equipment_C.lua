@@ -1,0 +1,2 @@
+---@class Template_Equipment_C:UUGCEquipmentItemHandleBase
+---@field GetLuaModule:fun():FString

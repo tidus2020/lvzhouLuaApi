@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarPreMeshCompDestroy
+---@field Add:fun(Callback:fun(SlotID:int32,MeshComponent:UMeshComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotID:int32,MeshComponent:UMeshComponent),DelegateWrapper:UObject)

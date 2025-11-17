@@ -1,0 +1,3 @@
+---@class FBackpackWeaponAbilityConfigItem
+---@field PropertyName FName
+---@field AssetPath FSoftObjectPath

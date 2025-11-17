@@ -1,0 +1,13 @@
+---@class FHierarchicalSimplification
+---@field TransitionScreenSize float
+---@field OverrideDrawDistance float
+---@field bUseOverrideDrawDistance bool
+---@field bAllowSpecificExclusion uint8
+---@field bSimplifyMesh bool
+---@field ProxySetting FMeshProxySettings
+---@field MergeSetting FMeshMergingSettings
+---@field DesiredBoundRadius float
+---@field DesiredFillingPercentage float
+---@field MinNumberOfActorsToBuild int32
+---@field bOnlyGenerateClustersForVolumes bool
+---@field bReusePreviousLevelClusters bool

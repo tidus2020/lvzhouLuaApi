@@ -1,0 +1,8 @@
+---@class EPawnPoseSwitchType
+---@field StandToProne int32
+---@field CrouchToProne int32
+---@field StandToCrouch int32
+---@field ProneToCrouch int32
+---@field CrouchToStand int32
+---@field ProneToStand int32
+---@field None int32

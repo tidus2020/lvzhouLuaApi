@@ -1,0 +1,1 @@
+---@class UUTSkillLocationPicker:UUTSkillBaseWidget

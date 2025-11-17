@@ -1,0 +1,2 @@
+---@class URescueWeaponComponent:USTEShootWeaponProjectComponent
+---@field BulletAddEnergyVal float

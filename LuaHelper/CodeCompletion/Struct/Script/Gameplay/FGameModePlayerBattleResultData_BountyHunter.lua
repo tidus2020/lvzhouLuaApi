@@ -1,0 +1,4 @@
+---@class FGameModePlayerBattleResultData_BountyHunter
+---@field DragonBreathCastTimes int32
+---@field PlayerAchievementList ULuaArrayHelper
+---@field BountyGold int32

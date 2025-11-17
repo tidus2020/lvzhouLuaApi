@@ -1,0 +1,5 @@
+---@class EVisibilityAggressiveness
+---@field VIS_LeastAggressive int32
+---@field VIS_ModeratelyAggressive int32
+---@field VIS_MostAggressive int32
+---@field VIS_Max int32

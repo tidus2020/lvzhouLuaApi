@@ -1,0 +1,5 @@
+---@class FLevelStreamingStatus
+---@field PackageName FName
+---@field bShouldBeLoaded uint8
+---@field bShouldBeVisible uint8
+---@field LODIndex uint32

@@ -1,0 +1,3 @@
+---@class UVariableSet:UObject
+---@field BlackboardVariableDescList ULuaMapHelper
+---@field DataActors FVariableSetCachedActors

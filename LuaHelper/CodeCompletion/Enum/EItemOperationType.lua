@@ -1,0 +1,7 @@
+---@class EItemOperationType
+---@field None int32
+---@field Pickup int32
+---@field Drop int32
+---@field Use int32
+---@field Disuse int32
+---@field Clear int32

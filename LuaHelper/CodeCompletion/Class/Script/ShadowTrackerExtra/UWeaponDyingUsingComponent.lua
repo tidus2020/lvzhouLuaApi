@@ -1,0 +1,13 @@
+---@class UWeaponDyingUsingComponent:UWeaponLogicBaseComponent
+---@field RemoveCachedDyingUsingWeaponAnimList:fun()
+---@field HandleOnDyingUsingWeaponCharAnimLoadingFinished:fun()
+---@field UpdateWeaponAnimList:fun()
+---@field BP_PreDestroyed:fun()
+---@field HandlePostLocalEquipWeapon:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field HandlePlayerNearDeath:fun(IsNearDeath:bool)
+---@field GetWeaponOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field DefaultDyingUsingWeaponAnimLayer EAnimLayerType
+---@field DyingUsingWeaponAnimListName FString
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field CachedDyingUsingWeaponAnimListCompBase UUAECharAnimListCompBase

@@ -1,0 +1,26 @@
+---@class UPlayerSimpleCharacterScreenWidget:UObjectPositionWidget
+---@field OnSimpleCharPostTakeDamage:fun(Causer:AActor)
+---@field OnBaseCharPostTakeDamage:fun(SelfRef:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field OnCharBuffRemove:fun(BuffName:FName)
+---@field OnCharBuffAdd:fun(BuffName:FName)
+---@field Event_OnCharacterPostNetInit:fun()
+---@field OnCharacterPostNetInit:fun()
+---@field Event_OnHPChange:fun()
+---@field OnHandleHit:fun(Causer:AActor)
+---@field OnBaseCharacterHPChange:fun(InHPCurrent:float,InHPMax:float,PrevHP:float)
+---@field OnSimpleCharacterHpChange:fun(InHPCurrent:float,InHPMax:float)
+---@field bUseDefaultScreenPos bool
+---@field DefaultScreenPos FVector2D
+---@field OwnerCharacter ASTExtraCharacter
+---@field BHideInPlane bool
+---@field BBindHPChange bool
+---@field BUseHelmetSocket bool
+---@field BDeadHide bool
+---@field DeadLocOffset FVector
+---@field HelmetSocketOffset float
+---@field BeHitShowDuration float
+---@field bShowBySelfHit bool
+---@field bShowObserver bool
+---@field HelmetSocketName FName
+---@field OcclusionSocketName FName
+---@field MeshComponent UMeshComponent

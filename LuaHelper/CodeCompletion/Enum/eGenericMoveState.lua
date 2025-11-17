@@ -1,0 +1,6 @@
+---@class EGenericMoveState
+---@field None int32 @ 移动状态枚举
+---@field Moving int32 @ 移动状态枚举
+---@field Success int32 @ 移动状态枚举
+---@field Failed int32 @ 移动状态枚举
+---@field Blocked int32 @ 移动状态枚举

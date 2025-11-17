@@ -1,0 +1,59 @@
+---@class USTExtraMapFunctionLibrary:UBlueprintFunctionLibrary
+---@field AddDynamicVoiceIcon fun(WorldContext:UObject,InActor:AActor,PosVector:FVector,ShowTime:float,InBrush:FSlateBrush)
+---@field IsVoiceVisualizationFlagEnable fun(WorldContext:UObject,InFlag:EVoiceVisualizationFlag):bool
+---@field SetVoiceVisualization fun(WorldContext:UObject,InFlag:EVoiceVisualizationFlag,bIsEnable:bool)
+---@field ClearMapMarkGraph fun(AddMarkFlag:EAddMarkFlag)
+---@field MakeMapMarkGraph fun(WorldContext:UObject,WorldCorners:ULuaArrayHelper,InColor:FColor,RadiusOrLineWidth:float,bRecolorOrBlending:bool,AddMarkFlag:EAddMarkFlag)
+---@field ValidateLandingLocation fun(World:UWorld,InLocation:FVector,InCollisionBox:FVector,HoverHeight:float,FlyHeight:float,ValidLocationActorTag:FName):bool,FVector
+---@field GetCirclePointsLineList fun():ULuaArrayHelper
+---@field DrawDash fun(InContext:FPaintContext,DashSize:float,DashColor:FLinearColor,Start:FVector,End:FVector,MapImageExtent:float,LineThickness:float,bAntiAlias:bool)
+---@field CalMapItemOffset fun(TargetLoc:FVector,LevelLandScapeCenter:FVector,LevelToMapScale:float,RotatedAngle:float):FVector2D
+---@field CalMapTranslation fun(Target:APawn,LevelLandscapeCenter:FVector,LevelToMapScale:float,RotatedAngle:float,ImageExtent:float,MapWindowExtent:float):FVector2D
+---@field ChgLevelLocToMapOffsetDockInMiniMap fun(LevelLoc:FVector,LevelLandscapeCenter:FVector,LevelToMapScale:float,RotateAngle:float,PlayerController:APlayerController,MiniMapWindowExtent:float,MapAdjustOffset:FVector2D,Offset:FVector2D):bool,FVector2D
+---@field ChgLevelLocToMapOffset fun(LevelLoc:FVector,LevelLandscapeCenter:FVector,LevelToMapScale:float,RotateAngle:float):FVector2D
+---@field SetLeftRouteLength fun(LeftRouteSlot:UCanvasPanelSlot,PassedRouteSlot:UCanvasPanelSlot,FlyingProcess:float,RouteTotalLengthInMap:float,MapScale:float,TopOffset:float,BottomOffset:float,bIsWar:bool)
+---@field FindPointInWhichLandscape fun(TargetPoint:FVector,ContextObject:UObject):FVector2D
+---@field CalPlayerToMarkerDelYawAndDist fun(PC:APlayerController,MarkerAlign:FVector,LevelLandscapeExtent:float,LandscapeCenter:FVector,DelYaw:float,Dist:float):float:float
+---@field IsPlayerOutSafeZone fun(PC:APlayerController,GS:ASTExtraGameStateBase):bool
+---@field TApmSetQuality fun(Quality:int32)
+---@field RnederThreadSetBigCore fun(isbig:bool)
+---@field GameThreadSetBigCore fun(isbig:bool)
+---@field GetAlivePlayerNumber fun():int32
+---@field CalPlayerToMarkerDist fun(PC:APlayerController,LevelLandScapeExtent:float,MarkerInMap:FVector2D,LevelLandscapeCenter:FVector,RotateAngle:float,bUseRotateAngle:bool):float
+---@field CalcVerticalLinePointPos:fun(StartPos:FVector,EndPos:FVector,MakerInMap:FVector):FVector
+---@field CalPlayerRotationToPointDelYaw:fun(PC:APlayerController,TargetPoint:FVector):float
+---@field CheckVehicleRotException fun(myPS:ASTExtraPlayerState,rot:FRotator)
+---@field UpdatePlayersLocAndRotByData fun(PlayerInfoWidgetArray:ULuaArrayHelper,LevelLandscapeCenter:FVector,CorrectMapScale:float,RotateAngle:float,myPS:ASTExtraPlayerState,PlayerRotWidgetArray:ULuaArrayHelper,MapAdjustOffset:FVector2D,MapWindowHalfExtent:float,OutOfRangeTeammateIndex:ULuaArrayHelper,isEntireMap:bool,PlayerWidgetLocList:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field UpdatePlayersLocAndRot fun(TeamMateStateArray:ULuaArrayHelper,PlayerInfoWidgetArray:ULuaArrayHelper,LevelLandscapeCenter:FVector,CorrectMapScale:float,RotateAngle:float,myPS:ASTExtraPlayerState,PlayerRotWidgetArray:ULuaArrayHelper,MapAdjustOffset:FVector2D,MapWindowHalfExtent:float,OutOfRangeTeammateIndex:ULuaArrayHelper,isEntireMap:bool,PlayerWidgetLocList:ULuaArrayHelper,UAVInfoWidgetArray:ULuaArrayHelper,UAVRotWidgetArray:ULuaArrayHelper,bCircleMiniMap:bool,bPerpspectiveMap:bool,CameraTransform:FTransform,CameraFOVAngle:float,MapImageSize:FVector2D):ULuaArrayHelper:ULuaArrayHelper
+---@field UpdateTeamMateLocAndRot fun(TeamMateStateArray:ULuaArrayHelper,TeamMateInfoGridArray:ULuaArrayHelper,LevelLandscapeCenter:FVector,CorrectMapScale:float,RotateAngle:float,myPS:ASTExtraPlayerState,ArrowImageArray:ULuaArrayHelper,MapAdjustOffset:FVector2D,MapWindowHalfExtent:float,OutOfRangeTeammateIndex:ULuaArrayHelper,isEntireMap:bool):ULuaArrayHelper
+---@field GetRotatedVector2D fun(InputVector:FVector2D,RotateAngle:float):FVector2D
+---@field DrawCircleCustom:fun(InContext:FPaintContext,CircleCenter:FVector2D,CircleColor:FLinearColor,CircleRadius:float,Interval:int32,bAntiAlias:bool,Thickness:float)
+---@field DrawCircleDottedLine:fun(InContext:FPaintContext,CircleCenter:FVector2D,CircleColor:FLinearColor,CircleRadius:float,MapWindowExtent:float,PlayerCoord:FVector2D,MapType:EMapType,Interval:int32,bAntiAlias:bool)
+---@field DrawPlayerItineraryInMap:fun(InContext:FPaintContext,PlayerPosList:ULuaArrayHelper,MapSize:FVector2D,LevelLandScapeCenter:FVector,LevelToMapScale:float,LineColor:FLinearColor,StartIndex:int32,MapType:EMapType,PlayerCoord:FVector2D,LayerOffset:int32,FixedThickness:int32)
+---@field ChangeMapResource fun(PC:ASTExtraPlayerController,MapPath:FString,CenterPos:FVector,MapSizeAndTileSize:float,MapScale:float):bool
+---@field GetCurMiniMapPath fun():FString
+---@field SetCurMiniMapPath fun(InMiniMapPath:FString)
+---@field GetMapRealTimeInfo:fun(PC:ASTExtraPlayerController,GS:ASTExtraGameStateBase,LevelLandScapeCenter:FVector,LevelToMapScale:float,RotateAngle:float,CacheMapInfo:FMapRealTimeInfo,isEntireMap:bool,bCalPlaneRouteData:bool):FMapRealTimeInfo
+---@field DrawAirplaneRouteInEntiremap:fun(InContext:FPaintContext,DashSize:float,DashColor:FLinearColor,MapWindowExtent:float,MapImageExtent:float,MiniMapWindowExtent:float,MiniMapImageExtent:float,MapCenterToPlayer:FVector,StartCoord:FVector2D,EndCoord:FVector2D,LineThickness:float,bAntiAlias:bool)
+---@field DrawAirplaneRouteInMiniMap:fun(InContext:FPaintContext,DashSize:float,DashColor:FLinearColor,MapWindowExtent:float,MapImageExtent:float,MapCenterToPlayer:FVector,EndCoord:FVector2D,PlayerCoord:FVector2D,RouteVelocity:FVector2D,LineThickness:float,bAntiAlias:bool)
+---@field GetDistanceToPlayer:fun(PC:APlayerController,PositionInWorld:FVector):float
+---@field GetMapLocation:fun(PositionInWorld:FVector,LevelLandScapeCenter:FVector,LevelToMapScale:float,RotateAngle:float,MapType:EMapType,MapWindowExtent:float,PlayerCoord:FVector2D):FVector2D
+---@field GetEntireMapPos fun(PosInWorld:FVector2D,LevelLandScapeCenter:FVector,LevelToMapScale:float,RotateAngle:float):FVector2D
+---@field CalcMarkDistForPerspMap fun(PlayerController:ASTExtraPlayerController,MarkAlig:FVector2D,CameraTransform:FTransform,CameraFOVAngle:float,NearClipPlane:float,FarClipPlane:float):float
+---@field DeprojectPerspectiveMapLocation fun(MapLocation:FVector2D,CameraTransform:FTransform,CameraFOVAngle:float,OutWorldOrigin:FVector,OutWorldDirection:FVector,NearClipPlane:float,FarClipPlane:float):FVector:FVector
+---@field ProjectPerspectiveMapLocation fun(WorldLocation:FVector,CameraTransform:FTransform,CameraFOVAngle:float,MapImageSize:FVector2D):FVector2D
+---@field GetPlayerLocation fun(PC:ASTExtraPlayerController,OutLocation:FVector):bool,FVector
+---@field GetCircleMapLocation:fun(CirclePositionInWorld:FVector,LevelLandScapeCenter:FVector,LevelToMapScale:float,RotateAngle:float):FVector2D
+---@field DrawCircle:fun(InContext:FPaintContext,CircleCenter:FVector2D,CircleColor:FLinearColor,CircleRadius:float,MapWindowExtent:float,PlayerCoord:FVector2D,MapType:EMapType,bAntiAlias:bool)
+---@field DrawGuideLine:fun(InContext:FPaintContext,DashSize:float,DashColor:FLinearColor,MapWindowExtent:float,MapImageExtent:float,WhiteCircleCenter:FVector2D,PlayerCoord:FVector2D,MapType:EMapType,LineThickness:float,bAntiAlias:bool,bCheckPlayerIconInMinimapCenter:bool,PlayerToMapCenter:FVector2D)
+---@field IsNeedDrawGuideLine:fun(WhiteCircleRadius:float,PlayerCoord:FVector2D,WhiteCircleCoord:FVector2D):bool
+---@field DrawPlayerMarkerInGrid fun(PC:ASTExtraPlayerController,PlayerMarkerPanelSlot:UGridSlot,PlayerCoord:FVector2D,PlayerMarkerImagePanel:UPanelWidget,PlayerOperation:EPlayerOperation,RotateAngle:float)
+---@field DrawPlayerMarker fun(PC:ASTExtraPlayerController,PlayerMarkerPanel:UPanelWidget,PlayerCoord:FVector2D,PlayerOperation:EPlayerOperation,RotateAngle:float,selfArrow:UPanelWidget,isEntireMap:bool)
+---@field AdjustMapPosition fun(MapCanvas:UCanvasPanelSlot,MapCenterToPlayer:FVector2D,RotateAngle:float,MiniMapWindowHalfSize:float,MapImageSize:float):FVector2D
+---@field MapCenterToPointVector2D fun(PointLocInLevel:FVector2D,LevelLandScapeCenter:FVector,LevelToMapScale:float):FVector2D
+---@field MapCenterToPointVector fun(PointLocationInLevel:FVector,LevelLandScapeCenter:FVector,LevelToMapScale:float):FVector
+---@field GetMapStandardPoint fun(WorldContextObject:UObject):AMiniMapStandardPoint
+---@field GetLandscapeMidPoint fun(WorldContextObject:UObject):FVector2D
+---@field GetLevelLandscapeBoundsWithoutFakeTile fun(WorldContextObject:UObject):float
+---@field GetLevelLandscapeBounds fun(WorldContextObject:UObject):float
+---@field MapFuncLibInstance fun():USTExtraMapFunctionLibrary

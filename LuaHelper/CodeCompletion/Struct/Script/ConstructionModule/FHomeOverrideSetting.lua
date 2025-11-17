@@ -1,0 +1,3 @@
+---@class FHomeOverrideSetting
+---@field HomeConfig FString
+---@field GameConfig FString

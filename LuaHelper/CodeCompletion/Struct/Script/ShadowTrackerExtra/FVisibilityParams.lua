@@ -1,0 +1,5 @@
+---@class FVisibilityParams
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field bTraceChannel uint8
+---@field BlockChannel ECollisionChannel
+---@field BlockObjectTypes ULuaArrayHelper

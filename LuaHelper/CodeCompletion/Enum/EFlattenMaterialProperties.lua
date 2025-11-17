@@ -1,0 +1,12 @@
+---@class EFlattenMaterialProperties
+---@field Diffuse int32
+---@field Metallic int32
+---@field Specular int32
+---@field Roughness int32
+---@field Normal int32
+---@field Opacity int32
+---@field Emissive int32
+---@field SubSurface int32
+---@field OpacityMask int32
+---@field AmbientOcclusion int32
+---@field NumFlattenMaterialProperties int32

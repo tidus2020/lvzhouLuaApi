@@ -1,0 +1,32 @@
+---@class UVehicleSkillManagerComponent:UVehicleComponent
+---@field OnVehicleExplosion:fun()
+---@field OnClientChangeAvatarOverridePhysics:fun()
+---@field OnVehicleCharacterDropItem:fun(DropItem:UItemHandleBase)
+---@field OnVehicleCharacterPickupItem:fun(NewItem:UItemHandleBase)
+---@field CheckVehicleCharacterHaveItem:fun(ItemID:FItemDefineID):bool
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field OnClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ProcessItemSkillHandle:fun(ItemID:int32,HandleBase:UItemHandleBase,Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,CurHaveHandle:UVehicleSkillBaseHandle)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnVehicleLeanOut:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter)
+---@field OnShowVehicleUI:fun(ControlUI:UVehicleControlPanelUI,bDriver:bool)
+---@field AddReference:fun(VehicleSkillBaseHandle:UVehicleSkillBaseHandle)
+---@field RemoveReference:fun(VehicleSkillBaseHandle:UVehicleSkillBaseHandle)
+---@field RemoveSkillHandle:fun(RemoveHandle:UVehicleSkillBaseHandle,Reason:int32)
+---@field AddSkillHandle:fun(NewHandle:UVehicleSkillBaseHandle)
+---@field AddToWaitApply:fun(WaitApplyPersist:UVehicleSkillBaseHandle)
+---@field GetOrCreateSkillHandle:fun(Instigator:ASTExtraPlayerCharacter,HandleBase:UItemHandleBase,SeatType:ESTExtraVehicleSeatType):UVehicleSkillBaseHandle
+---@field GetSkillHandleByClass:fun(Class:UClass):UVehicleSkillBaseHandle
+---@field GetSkillHandle:fun(SkillID:int32):UVehicleSkillBaseHandle
+---@field ReqDisUseVehicleSkill:fun(SkillID:int32)
+---@field UseVehicleSkillHandle:fun(HandleInstanceID:int32,Character:ASTExtraBaseCharacter)
+---@field MulticastUseVehicleSkill:fun(SkillID:int32,Result:int32)
+---@field RspUseVehicleSkill:fun(SkillID:int32,Result:int32)
+---@field ReqUseVehicleSkill:fun(Skillid:int32)
+---@field InitVehicleSkill:fun(Skillid:int32)
+---@field NativeVehicleTick:fun(DeltaTime:float)
+---@field SkillHandleArray ULuaArrayHelper
+---@field ClientWaitApply ULuaArrayHelper
+---@field CheckItemSkillHandleList ULuaArrayHelper
+---@field bEnterVehicleCheckSkillItem bool

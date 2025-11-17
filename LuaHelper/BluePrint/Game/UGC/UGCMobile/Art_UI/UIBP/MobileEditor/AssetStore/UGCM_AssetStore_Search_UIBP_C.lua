@@ -1,0 +1,19 @@
+---@class UGCM_AssetStore_Search_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_Close UCanvasPanel
+---@field CanvasPanel_Null UCanvasPanel
+---@field CanvasPanel_Search UCanvasPanel
+---@field DX_Chicken DX_Chicken_C
+---@field EditableText_SearchContent UEditableText
+---@field NewButton_ClearRecord UNewButton
+---@field NewButton_ClearSearchContent UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_PasteCombinationCode UNewButton
+---@field NewButton_Search UNewButton
+---@field ReuseList2_Combination ReuseList2_C
+---@field TextBlock_Null UTextBlock
+---@field UGCM_AssetStore_AssetTips UGCM_AssetStore_AssetTips_UIBP_C
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field WidgetSwitcher_Content UWidgetSwitcher
+---@field WidgetSwitcher_Paste UWidgetSwitcher
+---@field WrapGroupBox_HistoryRecord UWrapGroupBox

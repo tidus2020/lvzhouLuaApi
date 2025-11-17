@@ -1,0 +1,3 @@
+---@class UExplosionEnvEffect:UObject
+---@field ExplosionParticle UParticleSystem
+---@field ExplosionSound UAkAudioEvent

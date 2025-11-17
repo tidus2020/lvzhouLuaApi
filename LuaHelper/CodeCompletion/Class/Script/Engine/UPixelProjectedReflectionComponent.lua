@@ -1,0 +1,13 @@
+---@class UPixelProjectedReflectionComponent:USceneCaptureComponent
+---@field PreviewBox UBoxComponent
+---@field NormalDistortionStrength float
+---@field SkyDistanceFadeoutStart float
+---@field SkyDistanceFadeoutEnd float
+---@field DistanceFromPlaneFadeStart_DEPRECATED float
+---@field DistanceFromPlaneFadeEnd_DEPRECATED float
+---@field DistanceFromPlaneFadeoutStart float
+---@field DistanceFromPlaneFadeoutEnd float
+---@field AngleFromPlaneFadeStart float
+---@field AngleFromPlaneFadeEnd float
+---@field HeightAdjustmentVolumes ULuaArrayHelper
+---@field VisibilityVolumes ULuaArrayHelper

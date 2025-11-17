@@ -1,0 +1,10 @@
+---@class UAIFormationComponent:UAIAbilityComponent
+---@field GetFormationMembersInRange:fun(SearchRadius:float,bIncludeSelf:bool,SearchTag:FName):ULuaArrayHelper
+---@field GetOwnerPawn:fun():APawn
+---@field GetReviseWayPointFromFormation:fun(InWayPoint:AAIWayPointActor,InWayPointLoc:FVector):FVector
+---@field ReceiveDamageFromFormation:fun(EventInstigator:AController,DamageCauser:AActor)
+---@field OnUnPossessBP:fun(UnpossessedPawn:APawn)
+---@field OnPossessBP:fun(PossessedPawn:APawn)
+---@field FormationAutoFormedRadius float
+---@field bReviseWayPointRelativeToFormation bool
+---@field bReviseWayPointUse2DRelativeLocation bool

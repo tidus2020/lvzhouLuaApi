@@ -1,0 +1,8 @@
+---@class FReplayParser_VehicleChangeSkin
+---@field EventTime float
+---@field UID int64
+---@field VehicleID int32
+---@field VehicleObjID int32
+---@field OldSkinID int32
+---@field NewSkinID int32
+---@field VehicleName FString

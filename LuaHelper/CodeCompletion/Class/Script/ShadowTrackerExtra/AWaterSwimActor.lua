@@ -1,0 +1,21 @@
+---@class AWaterSwimActor:AActor
+---@field UGCMobileAddScreenEffect:fun(IsAdd:bool,InActor:AActor)
+---@field CameraLeaveWater:fun()
+---@field CameraEnterWater:fun()
+---@field InitCustomData:fun(ForceInit:bool)
+---@field GetWaterZHeight:fun(MinHeight:float,MaxHeight:float,TargetPos:FVector):bool,float,float
+---@field IsLocationInWater:fun(location:FVector,ZAxisTolerance:float):bool
+---@field DeferredWaterMaterial UMaterialInterface
+---@field WaterSufaceOffset float
+---@field bIsWaterEnabled bool
+---@field WaterBoxComp UBoxComponent
+---@field UnWaterBoxCompList ULuaArrayHelper
+---@field Priority int32
+---@field WaterRangeType EWaterRangeType
+---@field CylinderRadius float
+---@field VolumeCenter USceneComponent
+---@field VolumeActorTagName FName
+---@field VolumeActorList ULuaArrayHelper
+---@field WaterVolumeVertex ULuaArrayHelper
+---@field WaterVolumeTriangle ULuaArrayHelper
+---@field WaterVolumeMesh UStaticMesh

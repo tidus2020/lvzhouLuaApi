@@ -1,0 +1,12 @@
+---@class UForLoopStatement:UStatementBase
+---@field SetLoopIndexName fun(ptr:FBlockyLuaHandle,loopIndexName:FString)
+---@field SetLoopBody fun(ptr:FBlockyLuaHandle,loopBody:FBlockyLuaHandle)
+---@field SetStepExpression fun(ptr:FBlockyLuaHandle,stepExpression:FBlockyLuaHandle)
+---@field SetEndExpression fun(ptr:FBlockyLuaHandle,endExpression:FBlockyLuaHandle)
+---@field SetBeginExpression fun(ptr:FBlockyLuaHandle,beginExpression:FBlockyLuaHandle)
+---@field GetLoopIndexName fun(ptr:FBlockyLuaHandle):FString
+---@field GetLoopBody fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetStepExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetEndExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetBeginExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateForLoopStatement fun():FBlockyLuaHandle

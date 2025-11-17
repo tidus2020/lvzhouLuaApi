@@ -1,0 +1,5 @@
+---@class ASimpleTestModeCharacter:ACharacter
+---@field CameraBoom USpringArmComponent
+---@field FollowCamera UCameraComponent
+---@field BaseTurnRate float
+---@field BaseLookUpRate float

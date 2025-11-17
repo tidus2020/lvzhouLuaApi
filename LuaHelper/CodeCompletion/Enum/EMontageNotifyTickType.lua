@@ -1,0 +1,3 @@
+---@class EMontageNotifyTickType
+---@field Queued int32
+---@field BranchingPoint int32

@@ -1,0 +1,2 @@
+---@class ULobbyBaseAction:UObject
+---@field IsTickAction bool

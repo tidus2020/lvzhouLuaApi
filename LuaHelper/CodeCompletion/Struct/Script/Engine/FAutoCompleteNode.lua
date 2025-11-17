@@ -1,0 +1,3 @@
+---@class FAutoCompleteNode
+---@field IndexChar int32
+---@field AutoCompleteListIndices ULuaArrayHelper

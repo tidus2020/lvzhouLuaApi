@@ -1,0 +1,9 @@
+---@class EColorVisionDeficiency
+---@field CVD_NormalVision int32
+---@field CVD_Deuteranomly int32
+---@field CVD_Deuteranopia int32
+---@field CVD_Protanomly int32
+---@field CVD_Protanopia int32
+---@field CVD_Tritanomaly int32
+---@field CVD_Tritanopia int32
+---@field CVD_Achromatopsia int32

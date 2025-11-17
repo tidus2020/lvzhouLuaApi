@@ -1,0 +1,13 @@
+---@class UWeaponFunctionModule_BulletExplodeOnImpact:UWeaponFunctionModuleBase
+---@field BPHandleBulletOnImpactToServer:fun(HitData:FBulletHitInfoUploadData,SurfaceType:int32,ShootWeapon:ASTExtraShootWeapon,ImpactVelocity:FVector)
+---@field HandleBulletOnImpactToServerPostApplyDamage:fun(HitData:FBulletHitInfoUploadData,ShootWeapon:ASTExtraShootWeapon)
+---@field HandleBulletOnImpactToServerCommon:fun(HitData:FBulletHitInfoUploadData,ShootWeapon:ASTExtraShootWeapon)
+---@field HandleBulletOnImpactToServer:fun(HitData:FBulletHitInfoUploadData,ShootWeapon:ASTExtraShootWeapon)
+---@field ExplosionConfig FExplosionFinderWrapper
+---@field ExtraSimulateCount int32
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field DebugImpactPoint FVector
+---@field DebugShootMomentMuzzlePos FVector
+---@field DebugShootDir FRotator
+---@field DebugFlyTime float
+---@field bEnableDebugParam bool

@@ -1,0 +1,4 @@
+---@class FHomeNaturalDayNightPlan
+---@field StartLinuxTimeStamp int64
+---@field EndLinuxTimeStamp int64
+---@field Timeline ULuaArrayHelper

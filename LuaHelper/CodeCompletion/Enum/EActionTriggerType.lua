@@ -1,0 +1,4 @@
+---@class EActionTriggerType
+---@field OnlyServer int32
+---@field OnlyClient int32
+---@field All int32

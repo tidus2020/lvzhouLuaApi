@@ -1,0 +1,4 @@
+---@class FHomeMallItem
+---@field ItemMallID int32
+---@field ItemID int32
+---@field ItemPrice int32

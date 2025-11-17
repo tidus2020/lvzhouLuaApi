@@ -1,0 +1,8 @@
+---@class FSkillAction_AttachActorCreateData
+---@field ActorTemplate UClass
+---@field AttachSocketName FName
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field DestroyAfterSkill bool
+---@field DestroyAfterPhase bool
+---@field bAllowedAttachFPPMesh bool

@@ -1,0 +1,4 @@
+---@class FESCombinedItemRst
+---@field ID FItemDefineID
+---@field Attachments ULuaArrayHelper
+---@field Durability int32

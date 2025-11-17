@@ -1,0 +1,10 @@
+---@class UBlueprintMapLibrary:UBlueprintFunctionLibrary
+---@field SetMapPropertyByName fun(Object:UObject,PropertyName:FName,Value:ULuaMapHelper)
+---@field Map_Clear fun(TargetMap:ULuaMapHelper)
+---@field Map_Length fun(TargetMap:ULuaMapHelper):int32
+---@field Map_Values fun(TargetMap:ULuaMapHelper,Values:ULuaArrayHelper):ULuaArrayHelper
+---@field Map_Keys fun(TargetMap:ULuaMapHelper,Keys:ULuaArrayHelper):ULuaArrayHelper
+---@field Map_Contains fun(TargetMap:ULuaMapHelper,Key:int32):bool
+---@field Map_Find fun(TargetMap:ULuaMapHelper,Key:int32,Value:int32):bool,int32
+---@field Map_Remove fun(TargetMap:ULuaMapHelper,Key:int32):bool
+---@field Map_Add fun(TargetMap:ULuaMapHelper,Key:int32,Value:int32)

@@ -1,0 +1,9 @@
+---@class FWeatherChangeControl
+---@field WeatherChangeStarted bool
+---@field WeatherChangeFinished bool
+---@field WeatherChangeStartTime float
+---@field ElapsedTime float
+---@field NextWeather EWeatherStatusType
+---@field NextDuration float
+---@field WeatherTotalWeight float
+---@field TimelineOffset float

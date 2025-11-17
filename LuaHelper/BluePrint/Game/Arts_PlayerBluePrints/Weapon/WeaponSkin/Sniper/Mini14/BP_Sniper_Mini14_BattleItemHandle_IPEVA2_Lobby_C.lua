@@ -1,0 +1,1 @@
+---@class BP_Sniper_Mini14_BattleItemHandle_IPEVA2_Lobby_C:UBackpackWeaponHandle

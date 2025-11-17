@@ -1,0 +1,3 @@
+---@class FUGCMobileClickActorOnFingerRemoveInfo
+---@field OriginActor AActor
+---@field SelfCreateActor AActor

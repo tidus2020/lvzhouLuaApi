@@ -1,0 +1,3 @@
+---@class ECameraDataLerpFunction
+---@field LerpConfigSpeed int32
+---@field LerpInputSpeed int32

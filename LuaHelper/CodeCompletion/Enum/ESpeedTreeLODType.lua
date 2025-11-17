@@ -1,0 +1,3 @@
+---@class ESpeedTreeLODType
+---@field STLOD_Pop int32
+---@field STLOD_Smooth int32

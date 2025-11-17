@@ -1,0 +1,4 @@
+---@class EPythonProjectItemType
+---@field Project int32
+---@field Folder int32
+---@field File int32

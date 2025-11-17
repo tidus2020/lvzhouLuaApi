@@ -1,0 +1,5 @@
+---@class EViewLimitType
+---@field EVLT_Pitch int32
+---@field EVLT_Yaw int32
+---@field EVLT_Roll int32
+---@field EVLT_None int32

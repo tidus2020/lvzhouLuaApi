@@ -1,0 +1,8 @@
+---@class EDriftInputSerializeFlag
+---@field None int32
+---@field Steer int32
+---@field Brake int32
+---@field DriftState int32
+---@field MinSpeed int32
+---@field SlipAngel int32
+---@field Max int32

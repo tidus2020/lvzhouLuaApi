@@ -1,0 +1,5 @@
+---@class AScoreBoardActor:AActor
+---@field GetRedTeamScore:fun():int32
+---@field GetBlueTeamScore:fun():int32
+---@field OnScoreChanged:fun()
+---@field BP_UpdateDisplay:fun(BlueScore:int32,RedScore:int32)

@@ -1,0 +1,3 @@
+---@class FItemSkillsConfig
+---@field bActive bool
+---@field bImmediatelyRemove bool

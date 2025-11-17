@@ -1,0 +1,2 @@
+---@class FCollisionProfileName
+---@field Name FName

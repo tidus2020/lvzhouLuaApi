@@ -1,0 +1,8 @@
+---@class APainCausingVolume:APhysicsVolume
+---@field bPainCausing uint8
+---@field DamagePerSec float
+---@field DamageType UClass
+---@field PainInterval float
+---@field bEntryPain uint8
+---@field BACKUP_bPainCausing uint8
+---@field DamageInstigator AController

@@ -1,0 +1,3 @@
+---@class EPESkillTeamConditionType
+---@field EPESkillTeamConditionType_InTeam int32
+---@field EPESkillTeamConditionType_NotInTeam int32

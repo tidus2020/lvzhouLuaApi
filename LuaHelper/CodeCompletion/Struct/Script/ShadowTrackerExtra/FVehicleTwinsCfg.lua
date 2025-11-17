@@ -1,0 +1,6 @@
+---@class FVehicleTwinsCfg
+---@field TwinsMaterialList ULuaArrayHelper
+---@field TwinsParticleList ULuaArrayHelper
+---@field EnterAnimAudio UAkAudioEvent
+---@field EnterParticleList ULuaArrayHelper
+---@field BurnTireAudio UAkAudioEvent

@@ -1,0 +1,4 @@
+---@class EInertializationSpace
+---@field Default int32
+---@field WorldSpace int32
+---@field WorldRotation int32

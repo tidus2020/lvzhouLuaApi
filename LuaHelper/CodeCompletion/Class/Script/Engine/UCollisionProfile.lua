@@ -1,0 +1,6 @@
+---@class UCollisionProfile:UDeveloperSettings
+---@field Profiles ULuaArrayHelper
+---@field DefaultChannelResponses ULuaArrayHelper
+---@field EditProfiles ULuaArrayHelper
+---@field ProfileRedirects ULuaArrayHelper
+---@field CollisionChannelRedirects ULuaArrayHelper

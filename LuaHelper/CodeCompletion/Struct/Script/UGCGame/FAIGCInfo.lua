@@ -1,0 +1,2 @@
+---@class FAIGCInfo
+---@field PrimitiveModel ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class AWarPlayerState:ASTExtraPlayerState
+---@field RepPlayerStateScore FWarPlayerStateScore
+---@field DisplayTipsScore FWarPlayerStateScore
+---@field CachePlayerStateScore FWarPlayerStateScore

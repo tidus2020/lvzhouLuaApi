@@ -1,0 +1,5 @@
+---@class UUGCMotionDelegates:UObject
+---@field GetInstance fun():UUGCMotionDelegates
+---@field OnStartMotionDelegate ULuaMulticastDelegateOnStartMotionDelegate
+---@field OnPauseMotionDelegate ULuaMulticastDelegateOnPauseMotionDelegate
+---@field OnResetMotionDelegate ULuaMulticastDelegateOnResetMotionDelegate

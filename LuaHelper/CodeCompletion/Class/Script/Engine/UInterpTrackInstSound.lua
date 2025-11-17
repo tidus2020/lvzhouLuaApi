@@ -1,0 +1,3 @@
+---@class UInterpTrackInstSound:UInterpTrackInst
+---@field LastUpdatePosition float
+---@field PlayAudioComp UAudioComponent

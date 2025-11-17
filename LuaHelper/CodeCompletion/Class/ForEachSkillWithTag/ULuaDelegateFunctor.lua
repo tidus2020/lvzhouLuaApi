@@ -1,0 +1,3 @@
+---@class ULuaDelegateFunctor
+---@field Add:fun(Callback:fun(Skill:AUTSkill,SkillIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Skill:AUTSkill,SkillIndex:int32),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FShapeRangeParam
+---@field CircleR float
+---@field SectorR float
+---@field SectorDegree float

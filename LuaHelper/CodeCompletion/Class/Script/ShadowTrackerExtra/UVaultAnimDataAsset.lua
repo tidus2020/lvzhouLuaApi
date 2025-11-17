@@ -1,0 +1,5 @@
+---@class UVaultAnimDataAsset:UDataAsset
+---@field VaultAnimMap ULuaMapHelper
+---@field FPPVaultAnimMap ULuaMapHelper
+---@field bSyncLoadVaultAnim bool
+---@field NewFPPVaultAnimMap ULuaMapHelper

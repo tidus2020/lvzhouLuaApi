@@ -1,0 +1,3 @@
+---@class FIconStateParam
+---@field IconBrush FSlateBrush
+---@field IconNameText FIconStateTextParam

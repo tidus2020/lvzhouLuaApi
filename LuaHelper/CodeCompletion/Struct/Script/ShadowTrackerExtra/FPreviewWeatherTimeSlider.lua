@@ -1,0 +1,5 @@
+---@class FPreviewWeatherTimeSlider
+---@field Value float
+---@field CurValue float
+---@field MinTime float
+---@field MaxTime float

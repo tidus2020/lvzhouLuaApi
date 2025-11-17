@@ -1,0 +1,10 @@
+---@class UGameplayTasksComponent:UActorComponent
+---@field K2_RunGameplayTask fun(TaskOwner:TScriptInterface,Task:UGameplayTask,Priority:uint8,AdditionalRequiredResources:ULuaArrayHelper,AdditionalClaimedResources:ULuaArrayHelper):EGameplayTaskRunResult
+---@field OnRep_AutonomousTasks:fun()
+---@field OnRep_SimulatedTasks:fun()
+---@field SimulatedTasks ULuaArrayHelper
+---@field AutonomousTasks ULuaArrayHelper
+---@field TaskPriorityQueue ULuaArrayHelper
+---@field TickingTasks ULuaArrayHelper
+---@field KnownTasks ULuaArrayHelper
+---@field OnClaimedResourcesChange ULuaMulticastDelegateOnClaimedResourcesChange

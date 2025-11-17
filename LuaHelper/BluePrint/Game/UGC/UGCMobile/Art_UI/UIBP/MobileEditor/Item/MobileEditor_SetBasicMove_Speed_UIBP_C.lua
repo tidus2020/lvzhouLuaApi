@@ -1,0 +1,12 @@
+---@class MobileEditor_SetBasicMove_Speed_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnPreviewKeyDown:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field OnKeyUp:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field NewButton_Clear UNewButton
+---@field NewButton_ClearOne UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_Mask UNewButton
+---@field NewButton_Sure UNewButton
+---@field Text_ScreenDisplay UTextBlock
+---@field TextBlock_Text UTextBlock
+---@field WrapGroupBox_Num UWrapGroupBox

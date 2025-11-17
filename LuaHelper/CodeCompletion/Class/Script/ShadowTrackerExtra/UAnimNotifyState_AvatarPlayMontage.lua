@@ -1,0 +1,7 @@
+---@class UAnimNotifyState_AvatarPlayMontage:UAnimNotifyState
+---@field bDisableNotify bool
+---@field bDisableBoneSolver bool
+---@field bForceStopOverridePoseType bool
+---@field TargetAvatarSlot EAvatarSlotType
+---@field SameAvatarSlotAnimConditions ULuaArrayHelper
+---@field AvatarSlotAnimConditions ULuaArrayHelper

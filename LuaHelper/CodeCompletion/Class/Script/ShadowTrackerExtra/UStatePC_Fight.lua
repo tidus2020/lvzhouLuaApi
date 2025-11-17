@@ -1,0 +1,2 @@
+---@class UStatePC_Fight:UStatePC
+---@field DelayClearParachuteTime float

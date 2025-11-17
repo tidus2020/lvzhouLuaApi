@@ -1,0 +1,4 @@
+---@class FGameTableCheckTableCheckerList
+---@field ParentCheckMode FString
+---@field CheckModeList ULuaArrayHelper
+---@field TableCheckerList ULuaArrayHelper

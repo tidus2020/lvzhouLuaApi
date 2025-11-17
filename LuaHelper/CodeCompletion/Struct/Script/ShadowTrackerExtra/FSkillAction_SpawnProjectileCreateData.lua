@@ -1,0 +1,10 @@
+---@class FSkillAction_SpawnProjectileCreateData
+---@field ProjectileTemplate UClass
+---@field OffsetLocation FVector
+---@field OffsetRotation FRotator
+---@field SpawnType ESpawnProjectileType
+---@field ProjectileNum int32
+---@field RingData FSkillAction_SpawnProjectileRingData
+---@field FanData FSkillAction_SpawnProjectileFanData
+---@field bCanMultiple bool
+---@field bRingType bool

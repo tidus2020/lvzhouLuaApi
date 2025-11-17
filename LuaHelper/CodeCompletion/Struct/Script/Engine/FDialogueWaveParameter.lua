@@ -1,0 +1,3 @@
+---@class FDialogueWaveParameter
+---@field DialogueWave UDialogueWave
+---@field Context FDialogueContext

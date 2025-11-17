@@ -1,0 +1,12 @@
+---@class ABattleRoyalCorpsWarGameState:ASTExtraGameStateBase
+---@field OnCorpsJoinGame:fun(CorpsID:int32)
+---@field OnCorpsOutGame:fun(KillerCorpsID:int32,CorpsID:int32)
+---@field ReCalculateCorpsDetailList:fun(bIsGameEnd:bool,bForceOutGame:bool)
+---@field GetTotalCorpsNums:fun():int32
+---@field GetActiveCorpsNum:fun():int32
+---@field GetSortedCorpsDetailList:fun():ULuaArrayHelper
+---@field GetCorpsInfoByID:fun(ID:int32):FCorpsBaseInfo
+---@field CorpsInfoArray ULuaArrayHelper
+---@field CachedSortedCorpsDetailList ULuaArrayHelper
+---@field OutGameCorpsDetailList ULuaArrayHelper
+---@field PlayerKeyToCorpsList ULuaArrayHelper

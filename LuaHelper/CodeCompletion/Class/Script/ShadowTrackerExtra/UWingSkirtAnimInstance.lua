@@ -1,0 +1,52 @@
+---@class UWingSkirtAnimInstance:USkirtAnimInstanceBase
+---@field OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)
+---@field UpdateWingAnim:fun(InDeltaTime:float)
+---@field RefreshWingState:fun(InTargetState:EPawnState,InInterruptState:EPawnState,InIsInterrupted:bool)
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter
+---@field IsTriggerMoveState:fun(InTestState:EPawnState):bool
+---@field IsTriggerSprintState:fun(InTestState:EPawnState):bool
+---@field HasTriggerWingState:fun():bool
+---@field IsStateTriggerWing:fun(InTestState:EPawnState):bool
+---@field bOnGround_C bool
+---@field Phase_OnGround int32
+---@field InitialPhaseTime_OnGround float
+---@field InitialTime_OnGround float
+---@field bOnGround_Idle_C bool
+---@field Phase_OnGround_Idle int32
+---@field InitialPhaseTime_OnGround_Idle float
+---@field InitialTime_OnGround_Idle float
+---@field bJumping_C bool
+---@field Phase_Jumping int32
+---@field InitialPhaseTime_Jumping float
+---@field InitialTime_Jumping float
+---@field bFalling_C bool
+---@field Phase_Falling int32
+---@field InitialPhaseTime_Falling float
+---@field InitialTime_Falling float
+---@field bMove_C bool
+---@field Phase_Move int32
+---@field InitialPhaseTime_Move float
+---@field InitialTime_Move float
+---@field bSprint_C bool
+---@field Phase_Sprint int32
+---@field InitialPhaseTime_Sprint float
+---@field InitialTime_Sprint float
+---@field bCrouch_C bool
+---@field Phase_Crouch int32
+---@field bEnableState_Crouch bool
+---@field InitialPhaseTime_Crouch float
+---@field InitialTime_Crouch float
+---@field bProne_C bool
+---@field Phase_Prone int32
+---@field bEnableState_Prone bool
+---@field InitialPhaseTime_Prone float
+---@field InitialTime_Prone float
+---@field GroundToIdleThresholdTime float
+---@field JumpToFallingThresholdTime float
+---@field PlaneToJumpDelayThresholdTime float
+---@field JumpStartTime float
+---@field OnGroundStartTime float
+---@field bCountLeavePlaneDelay bool
+---@field TriggerWingStateList ULuaArrayHelper
+---@field bTriggerWhenHoldWeapon_Autonomous bool
+---@field bTriggerWhenHoldWeapon_Simluate bool

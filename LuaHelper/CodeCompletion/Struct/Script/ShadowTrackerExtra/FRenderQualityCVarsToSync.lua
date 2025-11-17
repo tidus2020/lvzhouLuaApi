@@ -1,0 +1,3 @@
+---@class FRenderQualityCVarsToSync
+---@field StaticMeshLodDistanceScale float
+---@field ShadowQuality int32

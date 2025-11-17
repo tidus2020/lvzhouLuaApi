@@ -1,0 +1,71 @@
+---@class ALightShadowAdventureActor:AActivityBaseActor
+---@field LuaTick:fun()
+---@field CheckAndReportDamageFreeBuff:fun()
+---@field GetTeamPlayerTotal:fun():int32
+---@field ServerLeaveActivityActor:fun(PC:ASTExtraPlayerController)
+---@field ServerSetPlayerReadyTips:fun(PC:ASTExtraPlayerController,Ready:bool)
+---@field LuaPlayerGoToGaming:fun(PlayerState:AActor,PC:ASTExtraPlayerController)
+---@field LuaOnReadyFour:fun()
+---@field LuaOnReadyThree:fun()
+---@field LuaOnReadyTwo:fun()
+---@field LuaOnReadyOne:fun()
+---@field LuaOnRep_Status:fun()
+---@field ServerSetIconStatus:fun(Status:FString)
+---@field ServerInitIcon:fun()
+---@field ServerForceCancelAllReadyPlayer:fun()
+---@field ServerCheckAllPlayerReady:fun()
+---@field ServerCheckCancelReady:fun()
+---@field AddInfoList:fun(PC:ASTExtraPlayerController)
+---@field RemoveInfoList:fun(PC:ASTExtraPlayerController)
+---@field InPCInfoList:fun(PC:ASTExtraPlayerController):bool
+---@field ServerCheckShowGamingButton:fun(PC:ASTExtraPlayerController,InAreaIndex:int32):bool
+---@field ServerCheckShowCancelReadyButton:fun(PC:ASTExtraPlayerController,InAreaIndex:int32):bool
+---@field ServerCheckShowReadyButton:fun(PC:ASTExtraPlayerController,InAreaIndex:int32):bool
+---@field GetActivityBaseActorPlayerStartLocation:fun(OutLocationList:ULuaArrayHelper):ULuaArrayHelper
+---@field ServerPlayerGaming:fun(PC:ASTExtraPlayerController,InAreaIndex:int32)
+---@field OnServerPlayerCancelReady:fun(PC:ASTExtraPlayerController)
+---@field ServerPlayerCancelReady:fun(PC:ASTExtraPlayerController,InAreaIndex:int32)
+---@field ServerPlayerReady:fun(PC:ASTExtraPlayerController,InAreaIndex:int32)
+---@field OnServerGoToStatus:fun(InStatus:ELightShadowAdventureActorStatus)
+---@field ServerGoToStatus:fun(InStatus:ELightShadowAdventureActorStatus)
+---@field RelevantPawns:fun()
+---@field TeleportPlayers:fun()
+---@field LevelActorStartPlay:fun()
+---@field ServerGoToGaming:fun()
+---@field ServerGoToTeleport:fun()
+---@field ServerGoToPreGame:fun()
+---@field ServerGoToReady:fun()
+---@field ServerGoToAwake:fun()
+---@field ServerGoToSleep:fun()
+---@field ServerCreateAreaIndex:fun()
+---@field GMPlayGame:fun(PC:ASTExtraPlayerController,WithTeammate:bool)
+---@field OnRep_ReadyFour:fun()
+---@field OnRep_ReadyThree:fun()
+---@field OnRep_ReadyTwo:fun()
+---@field OnRep_ReadyOne:fun()
+---@field OnRep_Status:fun()
+---@field OnRep_AreaIndex:fun()
+---@field OnRep_UnLoadUI:fun()
+---@field OnRep_LoadUI:fun()
+---@field SpawnGameActivityBaseActor:fun()
+---@field NeedLoadUI int32
+---@field NeedUnLoadUI int32
+---@field AreaIndex int32
+---@field Status ELightShadowAdventureActorStatus
+---@field ReadyOne bool
+---@field ReadyTwo bool
+---@field ReadyThree bool
+---@field ReadyFour bool
+---@field ActivityBaseActorPath FString
+---@field ActivityBaseActorLocationList ULuaArrayHelper
+---@field AreaHight float
+---@field AwakeDuration float
+---@field StopDuration float
+---@field KickOutPlayerPosList ULuaArrayHelper
+---@field ActivityBaseActor AActivityBaseActor
+---@field TeamID int32
+---@field PCInfoList ULuaArrayHelper
+---@field IconID int32
+---@field TeamPlayerTotal int32
+---@field TickFreq float
+---@field bIsCheckInstance bool

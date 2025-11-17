@@ -1,0 +1,8 @@
+---@class FPEBuffInfo
+---@field UIInfo FPEBuffUIInfo @Buff的UI信息
+---@field ApplyTagGroup FGameplayTagGroups @Tag的配置组，包含该Buff与各个Tag的互斥关系
+---@field MergeConditionType EPEBuffMergeConditionType @配置另一个Buff能够与当前Buff合并的判断条件，可以通过CanMerge_BP扩展这个条件，CanMerge_BP与当前条件是“与”的关系
+---@field MergeTypeMask uint32
+---@field MaxStackNum int32 @最大堆叠次数
+---@field DurationStrategy EPEBuffDurationType @堆叠持续时长计算方式
+---@field BuffEffects ULuaArrayHelper @触发效果

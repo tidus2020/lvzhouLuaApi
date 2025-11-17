@@ -1,0 +1,4 @@
+---@class FAIAttackAnimalRatingDamage
+---@field RatingDamageScale float
+---@field FiringAccuracyRadius float
+---@field SectionRightValue float

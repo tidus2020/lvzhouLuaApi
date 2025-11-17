@@ -1,0 +1,3 @@
+---@class EEscalatorApplySpeedType
+---@field Absolute int32
+---@field Relative int32

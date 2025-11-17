@@ -1,0 +1,18 @@
+---@class UColorDesc:UObjectDesc
+---@field NameContainsString:fun(filter:FString):bool
+---@field GetLocaleName:fun():FString
+---@field GetHSVStr:fun():FString
+---@field GetColor:fun():FLinearColor
+---@field IsCodeNameEmpty:fun():bool
+---@field IsNameEmpty:fun():bool
+---@field GetType:fun():FType
+---@field KeyName FString
+---@field Name FString
+---@field CodeName FString
+---@field Menu FText
+---@field Category FText
+---@field Color FLinearColor
+---@field IsSelected bool
+---@field Visible bool
+---@field Removed bool
+---@field Localed bool

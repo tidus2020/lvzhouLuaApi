@@ -1,0 +1,5 @@
+---@class FHurtAnimWeightToPawnDynamicState
+---@field PawnGameplayTagPossess FGameplayTag
+---@field WeightValueInPawnDynamicstate_Neck float
+---@field WeightValueInPawnDynamicstate_Clavicle float
+---@field WeightValueInPawnDynamicstate_Thigh float

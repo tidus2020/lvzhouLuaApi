@@ -1,0 +1,6 @@
+---@class UMaterialExpressionTerrainBlendHeight:UMaterialExpressionTerrainBlendBase
+---@field UV FExpressionInput
+---@field CameraWeight FExpressionInput
+---@field bUseHPTerrainHeight bool
+---@field Inputs ULuaArrayHelper
+---@field ConstCoordinate uint32

@@ -1,0 +1,4 @@
+---@class UUNGCondition_IsInSomePoseForXSec:USTNewbieGuideConditionBase
+---@field OnPlayerStateChange:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field ActiveTime float
+---@field CheckState ESTEPoseState

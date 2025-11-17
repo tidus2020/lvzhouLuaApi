@@ -1,0 +1,4 @@
+---@class ECampRelation
+---@field Same int32
+---@field Neutral int32
+---@field Enemy int32

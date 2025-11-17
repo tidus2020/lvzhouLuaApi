@@ -1,0 +1,8 @@
+---@class FOrientedBox
+---@field Center FVector
+---@field AxisX FVector
+---@field AxisY FVector
+---@field AxisZ FVector
+---@field ExtentX float
+---@field ExtentY float
+---@field ExtentZ float

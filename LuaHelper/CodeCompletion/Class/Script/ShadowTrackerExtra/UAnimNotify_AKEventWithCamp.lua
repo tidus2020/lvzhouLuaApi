@@ -1,0 +1,1 @@
+---@class UAnimNotify_AKEventWithCamp:UAnimNotify_AKEvenCpp

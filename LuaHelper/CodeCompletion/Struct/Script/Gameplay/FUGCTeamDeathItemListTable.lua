@@ -1,0 +1,2 @@
+---@class FUGCTeamDeathItemListTable
+---@field ItemTable ULuaArrayHelper

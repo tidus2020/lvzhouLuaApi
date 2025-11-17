@@ -1,0 +1,2 @@
+---@class FAITargetPointArr
+---@field AITargetPoints ULuaArrayHelper

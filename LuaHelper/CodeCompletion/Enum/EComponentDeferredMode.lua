@@ -1,0 +1,8 @@
+---@class EComponentDeferredMode
+---@field None int32
+---@field ServerSide int32
+---@field ClientSide int32
+---@field Replicated int32
+---@field NameStable int32
+---@field Instanced int32
+---@field BothSide int32

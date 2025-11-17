@@ -1,0 +1,6 @@
+---@class ETestBoneVertexType
+---@field None int32
+---@field ContainOneIgnoreBone int32
+---@field AllInTestBone int32
+---@field OnlyInOneTestBone int32
+---@field Max int32

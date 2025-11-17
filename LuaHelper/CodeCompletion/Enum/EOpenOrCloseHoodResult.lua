@@ -1,0 +1,6 @@
+---@class EOpenOrCloseHoodResult
+---@field EOOCHR_Success int32
+---@field EOOCHR_BPRejected int32
+---@field EOOCHR_Busy int32
+---@field EOOCHR_ShouldStop int32
+---@field EOOCHR_AlreadySuccess int32

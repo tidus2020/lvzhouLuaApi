@@ -1,0 +1,7 @@
+---@class AActivityAreaCPP:AUAENetActor
+---@field OnRep_PawnDoneList:fun()
+---@field OnRep_ShowRabbitAnim:fun()
+---@field OnRep_IsDayTime:fun()
+---@field IsDayTime uint8
+---@field ShowRabbitAnim bool
+---@field PawnDoneList ULuaArrayHelper

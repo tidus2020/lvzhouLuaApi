@@ -1,0 +1,4 @@
+---@class FVehicleBehaveParticle
+---@field SocketForExtra FName
+---@field BehaveParticle UParticleSystem
+---@field OffsetTrans FTransform

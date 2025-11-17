@@ -1,0 +1,12 @@
+---@class FTestActivityState
+---@field StateName FName
+---@field CurPawn APawn
+---@field StateEnterFunctionName FName
+---@field StateLeaveFunction UFunction
+---@field StateLeaveFunctionName FName
+---@field StateIndex int32
+---@field LinkArray ULuaArrayHelper
+---@field bStateMachineEntry bool
+---@field bNeedStateSequence bool
+---@field StateSequenceName FName
+---@field SequenceLength float

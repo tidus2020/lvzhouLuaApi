@@ -1,0 +1,7 @@
+---@class FComparisonToleranceAmount
+---@field Red uint8
+---@field Green uint8
+---@field Blue uint8
+---@field Alpha uint8
+---@field MinBrightness uint8
+---@field MaxBrightness uint8

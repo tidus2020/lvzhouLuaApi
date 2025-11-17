@@ -1,0 +1,36 @@
+---@class UActivityFloatingActorMovement:UMovementComponent
+---@field CalcSpeed:fun(DeltaTime:float):float
+---@field MoveBySetTransform:fun(WorldTranform:FTransform,KeepVelocity:bool,DeltaTime:float)
+---@field ForceSetTransform:fun(WorldTranform:FTransform,KeepVelocity:bool)
+---@field AddRotateVector:fun(WorldRotator:FRotator,bForce:bool)
+---@field AddInputVector:fun(WorldVector:FVector,bForce:bool)
+---@field MaxSpeed float
+---@field Acceleration float
+---@field Deceleration float
+---@field TurningBoost float
+---@field FloatingMoveSpeedScale float
+---@field RotatorSpeed float
+---@field MovementSmoothAlpha float
+---@field MovementSmoothEps float
+---@field bAllowSlide bool
+---@field InputMin FVector
+---@field InputMax FVector
+---@field RotateMin FRotator
+---@field RotateMax FRotator
+---@field MaxPredictTime float
+---@field PredictScale float
+---@field LocationInterpolationCoefficient float
+---@field InterpolationAccScale float
+---@field TeleportThreshold float
+---@field RotationInterpolationCoefficient float
+---@field bDSTickOptimization bool
+---@field LastReplicatedData FMoveReplicatedData
+---@field CachedSpeed float
+---@field OnLerp ULuaMulticastDelegateOnLerp
+---@field BeforeTick ULuaMulticastDelegateBeforeTick
+---@field ActorOwner AActor
+---@field bPositionCorrected uint8
+---@field bUseForceTransform bool
+---@field bHaveFixedTransform bool
+---@field TempTeleportCount uint16
+---@field LastActiveTime float

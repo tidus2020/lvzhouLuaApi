@@ -1,0 +1,58 @@
+---@class UBackpackWeaponAttachHandle:UBattleItemHandleBase
+---@field HandleAvatarEntityRemoveParticles:fun(AvatarEntity:UWeaponAvatarEntity,SlotID:int32)
+---@field HandleAvatarEntityApplyParticles:fun(AvatarEntity:UWeaponAvatarEntity,SlotID:int32)
+---@field ApplyFPPDynamicSocketInfo:fun(SKMesh:USkeletalMesh,STMesh:UStaticMesh,WeaponAvatarComp:UWeaponAvatarComponent)
+---@field RecordNewFPPSocketInfo:fun(SpecialMachineConfigFPP:ULuaArrayHelper,bUsePCMeshConfigCollection:bool,InOldSKMesh:USkeletalMesh,InOldSTMesh:UStaticMesh)
+---@field FindReplacedAttachIndex:fun(ParentWeaponDefineID:FItemDefineID,ParentWeaponSkinID:FItemDefineID,WorldContext:UObject):int32
+---@field SetParentWeaponHandle:fun(InParentWeaponHandle:UItemHandleBase)
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field NeedTransAdditionalData:fun():bool
+---@field HandleEquipOrUnEquipToWeaponDelegate:fun(Weapon:ASTExtraWeapon,bIsEquip:bool)
+---@field GetReadyPakItemDefineID:fun(WorldContextObj:UObject):FItemDefineID
+---@field GetSKMeshPath:fun():FString
+---@field GetSTMeshPath:fun():FString
+---@field IsAvatarWeapon_Interface:fun(WorldContextObj:UObject):bool
+---@field IsAvatarWeaponAttachment:fun(WorldContextObj:UObject):bool
+---@field IsAvatarOf:fun(ResID:int32):bool
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field GetWidgetList:fun(UIList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAnimationBPAssetLobby:fun():FSoftObjectPath
+---@field GetAnimationBPLobby:fun():UClass
+---@field GetAnimationBPAsset:fun():FSoftObjectPath
+---@field GetAnimationBP:fun():UClass
+---@field GetAttachmentConfig:fun():FWeaponAttachmentConfig
+---@field GetReplacedMeshPackCfgCopy:fun(ParentWeaponDefineID:FItemDefineID,ParentWeaponSkinID:FItemDefineID,WorldContext:UObject):FWeaponMeshCfg
+---@field GetMeshPackCfgCopy:fun(bExtra:bool):FWeaponMeshCfg
+---@field GetReplacedMeshPackCfg:fun(MeshCfg:FWeaponMeshCfg,ParentWeaponDefineID:FItemDefineID,ParentWeaponSkinID:FItemDefineID,WorldContext:UObject):FWeaponMeshCfg
+---@field GetAnimationBPAsset_OldWithFPP:fun():FSoftObjectPath
+---@field GetAnimationBPAsset_FPP:fun():FSoftObjectPath
+---@field GetMeshPackCfg:fun(MeshCfg:FWeaponMeshCfg):FWeaponMeshCfg
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field ResetNeedReturnBulletsWhenDisuseExtendMaxBulletDJ:fun()
+---@field HandleDisuseReplaceByNew:fun(NewHandle:UBackpackWeaponAttachHandle)
+---@field ReturnWeaponAdditionalBulletsToBackpack:fun(Weapon:ASTExtraShootWeapon,BulletNum:int32)
+---@field ApplyAttrModifySpecialById:fun(InWeapon:ASTExtraShootWeapon,OutModifyAttrNameSet:ULuaSetHelper):ULuaSetHelper
+---@field EquipOrUnEuipAttachment:fun(InWeapon:ASTExtraShootWeapon,IsEquip:bool,Reason:EBattleItemDisuseReason):bool
+---@field OnEquipOrUnEquipToWeaponDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon,bIsEquip:bool)
+---@field WeaponAttachmentConfig FWeaponAttachmentConfig
+---@field animBP UClass
+---@field PendantConfigList ULuaArrayHelper
+---@field WeaponPendantMap ULuaArrayHelper
+---@field BackpackComp UBackpackComponent
+---@field SightNodeContainerIndex int32
+---@field ShootWeaponDataModeConfigMap ULuaMapHelper
+---@field DynamicUIBPName FString
+---@field OnEquipOrUnEquipToWeaponDelegate ULuaMulticastDelegateOnEquipOrUnEquipToWeaponDelegate
+---@field SightCameraSocket FName
+---@field SightCameraSocketTransform FTransform
+---@field bCacheNotifyRPC bool
+---@field bCanSpawnWrapperOnDrop bool
+---@field CachedApplyedAttrUniqueIDList ULuaArrayHelper
+---@field bDropedByPlayer bool
+---@field ParentWeaponHandle UItemHandleBase
+---@field AttrModifyConfigs_Character ULuaArrayHelper
+---@field AttrModifyConfigs_Weapon ULuaArrayHelper
+---@field SpecialWeaponAttachmentAttrByGameplayTag ULuaMapHelper
+---@field DynamicMeshSocketInfo ULuaMapHelper
+---@field bOverrideAvatarEntityParticlesByHandleBP bool

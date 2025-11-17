@@ -1,0 +1,5 @@
+---@class FTriggerParamRepData
+---@field ParamType uint8
+---@field ParamSubType uint8
+---@field ParamName FString
+---@field ParamData ULuaArrayHelper

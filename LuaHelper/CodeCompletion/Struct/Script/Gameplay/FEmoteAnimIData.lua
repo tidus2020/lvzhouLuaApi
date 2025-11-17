@@ -1,0 +1,3 @@
+---@class FEmoteAnimIData
+---@field EmoteID int32
+---@field EmoteAnimTimes int32

@@ -1,0 +1,21 @@
+---@class UBackpackWingPlaneHandle:UBattleItemHandleBase
+---@field GetMeshMat:fun():FString
+---@field GetSKMeshPath:fun():FString
+---@field GetAdditionSTMeshPath:fun():ULuaArrayHelper
+---@field GetSTMeshPath:fun():FString
+---@field battleSkMesh USkeletalMesh
+---@field battleSkMeshEntranceAnim UAnimationAsset
+---@field TeamAssembleDisplayAnim UAnimationAsset
+---@field battleStMesh UStaticMesh
+---@field BattleAdditionStMesh ULuaArrayHelper
+---@field BattleParticleSystem UParticleSystem
+---@field CallAirdropAkAudioEvent UAkAudioEvent
+---@field BattleAkAudioEvent UAkAudioEvent
+---@field WinnerResultAkAudioEvent UAkAudioEvent
+---@field LobbySkMesh USkeletalMesh
+---@field LobbySkMeshLod00 USkeletalMesh
+---@field MeshMat UMaterialInterface
+---@field Lod00MeshMat UMaterialInterface
+---@field LobbyParticleEffect_helpSocket UParticleSystem
+---@field LobbyParticleEffect_helpSocket_0 UParticleSystem
+---@field LobbyWingManTranslucentPriority int32

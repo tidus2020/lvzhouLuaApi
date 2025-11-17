@@ -1,0 +1,4 @@
+---@class ASkyLight:AInfo
+---@field OnRep_bEnabled:fun()
+---@field LightComponent USkyLightComponent
+---@field bEnabled uint8

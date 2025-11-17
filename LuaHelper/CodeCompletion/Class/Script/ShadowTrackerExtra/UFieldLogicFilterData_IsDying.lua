@@ -1,0 +1,1 @@
+---@class UFieldLogicFilterData_IsDying:UFieldLogicFilterDataBase

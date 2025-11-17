@@ -1,0 +1,24 @@
+---@class UNetConnection:UPlayer
+---@field Children ULuaArrayHelper
+---@field Driver UNetDriver
+---@field PackageMapClass UClass
+---@field PackageMap UPackageMap
+---@field OpenChannels ULuaArrayHelper
+---@field SentTemporaries ULuaArrayHelper
+---@field ViewTarget AActor
+---@field OwningActor AActor
+---@field MaxPacket int32
+---@field InternalAck uint8
+---@field PlayerId FUniqueNetIdRepl
+---@field LastReceiveTime double
+---@field NoPacketTimeOut float
+---@field NoAckTimeOut float
+---@field PacketsLateFramesArrayCount int32
+---@field PacketsArriveFramesArrayCount int32
+---@field ChannelsToTick ULuaArrayHelper
+---@field bOpenClientClampDeltaTime bool
+---@field ClientClampDeltaTimeMin float
+---@field ClientClampDeltaTimeMax float
+---@field NetViewers ULuaArrayHelper
+---@field ShadowNetViewers ULuaArrayHelper
+---@field NeedDealwithRPCBatchChannels ULuaArrayHelper

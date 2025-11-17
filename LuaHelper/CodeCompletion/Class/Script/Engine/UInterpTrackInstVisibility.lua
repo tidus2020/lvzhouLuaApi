@@ -1,0 +1,3 @@
+---@class UInterpTrackInstVisibility:UInterpTrackInst
+---@field Action EVisibilityTrackAction
+---@field LastUpdatePosition float

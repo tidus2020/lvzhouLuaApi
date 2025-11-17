@@ -1,0 +1,4 @@
+---@class ESRRayTracerType
+---@field CPU int32
+---@field EMBREE int32
+---@field GPU int32

@@ -1,0 +1,6 @@
+---@class EFreeCombinationVoiceWaitConflictType
+---@field WaitConflict_NotMatch int32
+---@field WaitConflict_Replace int32
+---@field WaitConflict_Abandon int32
+---@field WaitConflict_Quene int32
+---@field WaitConflict_Insert int32

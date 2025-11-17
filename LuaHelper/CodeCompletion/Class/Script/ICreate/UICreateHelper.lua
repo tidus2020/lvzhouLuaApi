@@ -1,0 +1,9 @@
+---@class UICreateHelper:UObject
+---@field GetErrorText fun(ErrorCode:EICreateErrorCode):FText
+---@field SendBinaryEvent fun(EventType:int32,Data:ULuaArrayHelper):bool
+---@field SendTextEvent fun(EventText:FString):bool
+---@field QuerySettings fun(Timeout:uint32):bool
+---@field OpenPage fun(PageUrl:FString):bool
+---@field CreateChannel fun():bool
+---@field InitSDK fun(UserOpenID:FString,ClientVersion:FString,LoginType:EICreateUserLoginType,ServerID:int32):bool
+---@field IsSDKAvailable fun():bool

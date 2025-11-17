@@ -1,0 +1,6 @@
+---@class UVehicleVarComponent:UVehicleComponent
+---@field Client_SetEngineDataReq:fun(Index:uint16,ServerEngineData:FEngineData)
+---@field Server_GetEngineDataRsp:fun(Index:uint16,ClientEngineData:FEngineData)
+---@field Client_GetEngineDataReq:fun(Index:uint16)
+---@field LastDriver ASTExtraPlayerCharacter
+---@field VehicleMovementComponent USTExtraVehicleMovementComponent4W

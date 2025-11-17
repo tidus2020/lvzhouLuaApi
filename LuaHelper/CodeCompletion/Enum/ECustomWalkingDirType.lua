@@ -1,0 +1,6 @@
+---@class ECustomWalkingDirType
+---@field ECustomWalkingDirType_CharacterForward int32
+---@field ECustomWalkingDirType_CharacterForwardWithAcc int32
+---@field ECustomWalkingDirType_AccelerationDir int32
+---@field ECustomWalkingDirType_SpecifyDirection int32
+---@field ECustomWalkingDirType_AccelerationModifyDir int32

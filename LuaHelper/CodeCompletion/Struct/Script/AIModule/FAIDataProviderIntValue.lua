@@ -1,0 +1,2 @@
+---@class FAIDataProviderIntValue
+---@field DefaultValue int32

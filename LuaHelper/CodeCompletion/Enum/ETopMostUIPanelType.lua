@@ -1,0 +1,3 @@
+---@class ETopMostUIPanelType
+---@field ETopUIPanelType_MainInputPanel int32
+---@field ETopUIPanelType_BackpackPanel int32

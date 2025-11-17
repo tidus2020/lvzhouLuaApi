@@ -1,0 +1,34 @@
+---@class UJumpPadComponent:UActorComponent
+---@field SetMovable:fun(Actor:AActor,bIsMovable:bool)
+---@field GetGravityZ:fun():float
+---@field AddActorToLaunch:fun(OtherActor:AActor)
+---@field LaunchFinished:fun(Actor:AActor)
+---@field PreLaunch:fun(JumpActorInfo:FJumpActorInfo):FJumpActorInfo
+---@field Launch:fun(Actor:AActor)
+---@field CanLaunch:fun(TestActor:AActor):bool
+---@field SetEnabled:fun(bSetEnable:bool)
+---@field IsEnabled:fun():bool
+---@field CalculateJumpVelocity:fun(JumpActor:AActor):FVector
+---@field SetTargetByActor:fun(JumpActor:AActor,NewTarget:FVector)
+---@field SetFixedTarget:fun(NewTarget:FVector)
+---@field OnRep_Enable:fun()
+---@field OnLaunchFinished__DelegateSignature:fun(Actor:AActor)
+---@field OnPreLaunch__DelegateSignature:fun(Actor:AActor)
+---@field bSetMoveableFalse bool
+---@field bTickLaunch bool
+---@field bSetMovementModeToFalling bool
+---@field bAbsoluteCoordinates bool
+---@field bUseFixedJumpTarget bool
+---@field JumpTarget FVector
+---@field JumpTime float
+---@field RestrictedJumpTime float
+---@field bMaintainVelocity bool
+---@field bEnable bool
+---@field PendingJumpActorsInfo ULuaArrayHelper
+---@field OnPreLaunch ULuaMulticastDelegateOnPreLaunch
+---@field OnLaunchFinished ULuaMulticastDelegateOnLaunchFinished
+---@field AuthoredGravityZ float
+---@field bUseAutoOverlap bool
+---@field CheckOverlapInterval float
+---@field OverlapComponentName FString
+---@field OverlapComponentCache UPrimitiveComponent

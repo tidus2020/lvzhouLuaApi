@@ -1,0 +1,3 @@
+---@class FMonsterGropDataDetail
+---@field PawnID int32
+---@field MonsterNumber int32

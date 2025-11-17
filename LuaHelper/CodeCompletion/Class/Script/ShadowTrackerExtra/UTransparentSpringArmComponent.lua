@@ -1,0 +1,2 @@
+---@class UTransparentSpringArmComponent:UCustomSpringArmComponent
+---@field HiddenActors ULuaMapHelper

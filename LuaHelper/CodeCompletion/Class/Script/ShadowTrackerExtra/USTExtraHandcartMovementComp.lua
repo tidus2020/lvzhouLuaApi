@@ -1,0 +1,8 @@
+---@class USTExtraHandcartMovementComp:USTExtraVehicleMovementComponent4W
+---@field NormalSteerForwardSpeedThreshold float
+---@field NormalSteerBackwardSpeedThreshold float
+---@field ForwardWheelMaxSteerAngle float
+---@field BackwardWheelMaxSteerAngle float
+---@field SpinAroundThrottleInputScale float
+---@field EnableTargetThrottleInput bool
+---@field TargetRawThrottleInput float

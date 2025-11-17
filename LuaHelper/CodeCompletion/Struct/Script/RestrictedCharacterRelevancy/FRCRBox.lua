@@ -1,0 +1,9 @@
+---@class FRCRBox
+---@field Type ERCRBoxType
+---@field BoxIndex uint8
+---@field Group uint8
+---@field Transform FTransform
+---@field Extent FVector
+---@field OutDirection FVector
+---@field bIsActive bool
+---@field DebugName FString

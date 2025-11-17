@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSwitchSightAngled
+---@field Add:fun(Callback:fun(type:uint8,IsOnlyTurn:bool,InstanceID:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(type:uint8,IsOnlyTurn:bool,InstanceID:int64),DelegateWrapper:UObject)

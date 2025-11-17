@@ -1,0 +1,6 @@
+---@class FStrongholdMiniMapData
+---@field MapIconID int32
+---@field DelayShowCD int32
+---@field UnActivatedIndex int32
+---@field ActivatedIndex int32
+---@field GrayIndex int32

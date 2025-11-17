@@ -1,0 +1,14 @@
+---@class Debug_RoleSet_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_Fold UButton
+---@field Button_Minimize UButton
+---@field CanvasPanel_List UCanvasPanel
+---@field CanvasPanel_Main UCanvasPanel
+---@field CanvasPanel_Title UCanvasPanel
+---@field CommonHint Debug_CommonHint_UIBP_C
+---@field Debug_BuffSet_UIBP Debug_BuffSet_UIBP_C
+---@field Debug_PropertyTab_UIBP Debug_PropertyTab_UIBP_C
+---@field Debug_SkillDebug_UIBP Debug_SkillDebug_UIBP_C
+---@field NewButton_Close UButton
+---@field UGC_ReuseList2_SubBut UGC_ReuseList2_C
+---@field WidgetSwitcher_List UWidgetSwitcher

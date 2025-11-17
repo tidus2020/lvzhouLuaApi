@@ -1,0 +1,4 @@
+---@class FPlayAnimConfig
+---@field playStartTime float
+---@field playRandom bool
+---@field playCertainAnim int32

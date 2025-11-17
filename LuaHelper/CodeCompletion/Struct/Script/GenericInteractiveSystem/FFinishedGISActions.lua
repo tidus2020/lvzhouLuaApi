@@ -1,0 +1,2 @@
+---@class FFinishedGISActions
+---@field FinishedActions ULuaArrayHelper

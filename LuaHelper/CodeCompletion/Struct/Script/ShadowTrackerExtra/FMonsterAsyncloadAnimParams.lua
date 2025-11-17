@@ -1,0 +1,2 @@
+---@class FMonsterAsyncloadAnimParams
+---@field PosType EMonsterPoseType

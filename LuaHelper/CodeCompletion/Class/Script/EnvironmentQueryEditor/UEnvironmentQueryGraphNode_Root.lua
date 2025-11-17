@@ -1,0 +1,3 @@
+---@class UEnvironmentQueryGraphNode_Root:UEnvironmentQueryGraphNode
+---@field DebugMessages ULuaArrayHelper
+---@field bHasDebugError bool

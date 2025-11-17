@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerPutDownActor
+---@field Add:fun(Callback:fun(TargetPlayer:ASTExtraBaseCharacter,TargetActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetPlayer:ASTExtraBaseCharacter,TargetActor:AActor),DelegateWrapper:UObject)

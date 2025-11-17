@@ -1,0 +1,4 @@
+---@class UDeathMatchWWISEManagerComponent:UActorComponent
+---@field bSingle bool
+---@field RandEventPool ULuaMapHelper
+---@field GlobalEventPool ULuaMapHelper

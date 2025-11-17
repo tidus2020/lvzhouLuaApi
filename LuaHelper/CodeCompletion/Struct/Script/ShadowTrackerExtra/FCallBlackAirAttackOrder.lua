@@ -1,0 +1,11 @@
+---@class FCallBlackAirAttackOrder
+---@field waveIndex int32
+---@field bombsPosition ULuaArrayHelper
+---@field bombsInterval ULuaArrayHelper
+---@field HeightOffset float
+---@field DelayTime float
+---@field TargetArr ULuaArrayHelper
+---@field InstanceID int32
+---@field Count int32
+---@field AirAttackArea FVector
+---@field Caller AActor

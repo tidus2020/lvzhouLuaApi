@@ -1,0 +1,5 @@
+---@class AEscortPlane:AActor
+---@field GetPlaneCharacter:fun():APlaneCharacter
+---@field PlayCameraShake:fun()
+---@field ReceivePostTickPosition:fun(DeltaTime:float)
+---@field ActorSpawnedTransform FTransform

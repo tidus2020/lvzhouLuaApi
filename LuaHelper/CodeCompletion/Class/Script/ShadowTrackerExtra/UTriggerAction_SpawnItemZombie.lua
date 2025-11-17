@@ -1,0 +1,7 @@
+---@class UTriggerAction_SpawnItemZombie:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemZombieCfg FSpawnItemZombieCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize
+---@field HostActor AActor
+---@field SpawnZombieTotalCfgList ULuaArrayHelper

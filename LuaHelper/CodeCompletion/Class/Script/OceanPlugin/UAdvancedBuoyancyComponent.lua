@@ -1,0 +1,32 @@
+---@class UAdvancedBuoyancyComponent:USceneComponent
+---@field TriangleArea:fun(A:FVector,B:FVector,C:FVector):float
+---@field GetOceanDepthFromGrid:fun(Position:FVector,bJustGetHeightAtLocation:bool):float
+---@field ApplyForce:fun(TriForce:FForceTriangle)
+---@field SplitTriangle:fun(H:FBuoyancyVertex,M:FBuoyancyVertex,L:FBuoyancyVertex,InArrow:FVector):ULuaArrayHelper
+---@field ApplySlamForce:fun(SlamForce:FVector,TriCenter:FVector)
+---@field SetMeshDensity:fun(NewDensity:float,NewWaterDensity:float)
+---@field DrawDebugStuff:fun(TriForce:FForceTriangle,DebugColor:FColor)
+---@field GetOcean:fun()
+---@field bUseDrag bool
+---@field bDebugOn bool
+---@field TheOcean AOceanManager
+---@field WaterDensity float
+---@field Gravity float
+---@field MeshDensity float
+---@field BuoyantMesh UStaticMeshComponent
+---@field MeshTransform FTransform
+---@field FalseVolume float
+---@field BuoyancyReductionCoefficient float
+---@field BuoyancyPitchReductionCoefficient float
+---@field DensityCorrection float
+---@field DensityCorrectionModifier float
+---@field SubmergedVolume float
+---@field ImpactCoefficient float
+---@field DragCoefficient FVector
+---@field SuctionCoefficient FVector
+---@field ViscousDragCoefficient float
+---@field MaxSlamAcceleration float
+---@field AdvancedGridHeight ULuaArrayHelper
+---@field SubmergedTris ULuaArrayHelper
+---@field TriSizes ULuaArrayHelper
+---@field TriSubmergedArea ULuaArrayHelper

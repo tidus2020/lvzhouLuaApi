@@ -1,0 +1,7 @@
+---@class FCollisionResponseTemplate
+---@field Name FName
+---@field CollisionEnabled ECollisionEnabled
+---@field ObjectTypeName FName
+---@field CustomResponses ULuaArrayHelper
+---@field HelpMessage FString
+---@field bCanModify bool

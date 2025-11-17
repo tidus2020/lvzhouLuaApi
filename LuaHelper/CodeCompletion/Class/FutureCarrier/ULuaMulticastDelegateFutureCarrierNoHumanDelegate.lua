@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateFutureCarrierNoHumanDelegate
+---@field Add:fun(Callback:fun(IsGoToSleep:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsGoToSleep:bool),DelegateWrapper:UObject)

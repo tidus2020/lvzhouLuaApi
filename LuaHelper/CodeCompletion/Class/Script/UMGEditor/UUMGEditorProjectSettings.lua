@@ -1,0 +1,7 @@
+---@class UUMGEditorProjectSettings:UDeveloperSettings
+---@field bCookSlowConstructionWidgetTree bool
+---@field DebugResolutions ULuaArrayHelper
+---@field bShowWidgetsFromEngineContent bool
+---@field bShowWidgetsFromDeveloperContent bool
+---@field CategoriesToHide ULuaArrayHelper
+---@field WidgetClassesToHide ULuaArrayHelper

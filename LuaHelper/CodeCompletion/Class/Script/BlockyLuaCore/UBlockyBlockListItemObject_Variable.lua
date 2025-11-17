@@ -1,0 +1,2 @@
+---@class UBlockyBlockListItemObject_Variable:UBlockyBlockListItemObject
+---@field SourceVar UNamedVar

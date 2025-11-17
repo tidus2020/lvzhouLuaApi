@@ -1,0 +1,2 @@
+---@class FChangeAkRT
+---@field CachedAK UAkComponent

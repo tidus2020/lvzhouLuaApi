@@ -1,0 +1,5 @@
+---@class UPlayerAvatarDynamicCacheStrategy:UAvatarDynamicCacheStrategy
+---@field GetDynamicCacheInfo:fun(InAvatarCompObj:UObject):FAvatarDynamicCacheInfo
+---@field bCacheSelfOnly bool
+---@field DynamicCacheSlotList ULuaArrayHelper
+---@field DynamicCacheInfoMap ULuaMapHelper

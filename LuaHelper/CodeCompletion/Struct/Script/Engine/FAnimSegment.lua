@@ -1,0 +1,7 @@
+---@class FAnimSegment
+---@field AnimReference UAnimSequenceBase
+---@field StartPos float
+---@field AnimStartTime float
+---@field AnimEndTime float
+---@field AnimPlayRate float
+---@field LoopingCount int32

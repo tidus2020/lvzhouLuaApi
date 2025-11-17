@@ -1,0 +1,2 @@
+---@class FGameConcernWeakActorList
+---@field WeakActorList ULuaArrayHelper

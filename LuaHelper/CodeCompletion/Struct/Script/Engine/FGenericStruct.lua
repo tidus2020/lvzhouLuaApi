@@ -1,0 +1,2 @@
+---@class FGenericStruct
+---@field Data int32

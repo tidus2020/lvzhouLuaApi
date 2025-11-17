@@ -1,0 +1,7 @@
+---@class AJoyJumpTemplate:AActivityActorForClient
+---@field GetLuaModule:fun():FString
+---@field SpawnFromStr:fun(InStr:FString,ReturnValue:ULuaArrayHelper)
+---@field AddCallBack:fun(PlayerID:int32,callback:ULuaDelegatecallback)
+---@field CallBack:fun(PlayerController:ASTExtraPlayerController,BuffScore:int32,SPScore:int32,TotalTime:float,bIsSucceed:bool)
+---@field EntryWithCallBack:fun(BaseCharacter:ASTExtraBaseCharacter,callback:ULuaDelegatecallback)
+---@field CachedCallBack ULuaMapHelper

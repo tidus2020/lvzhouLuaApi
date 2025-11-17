@@ -1,0 +1,33 @@
+---@class ADynamicWeatherMgr:AActor
+---@field GetGlobalWeatherSystemTimeOnServer:fun():float
+---@field GetNextWeatherCountDownTimeByType:fun(Type:EWeatherStatusType):float
+---@field GotoSpecificWeather:fun(WeatherIndex:int32)
+---@field ForceStartNextWeatherChangeOnServer:fun()
+---@field ForceStopDynamicWeatherChangeOnServer:fun()
+---@field RefreshWeatherPredictionUI:fun()
+---@field RPC_S2C_UINotify:fun(WeatherStatus:EWeatherStatusType)
+---@field GetInProgressElapsedTimeSecWithWeather:fun():float
+---@field GetNextWeatherDataByWeatherType:fun(OutData:FWeatherChangeSequenceItem,WeatherStatusType:EWeatherStatusType):bool,FWeatherChangeSequenceItem
+---@field GetNextWeatherData:fun(OutData:FWeatherChangeSequenceItem):bool,FWeatherChangeSequenceItem
+---@field GetCurrentWeatherDetailStatus:fun():FWeatherDetailStatus
+---@field HandleClientHasReactivated:fun()
+---@field RPCRequire:fun()
+---@field OnDynamicWeatherChangeDelegate__DelegateSignature:fun(Event:FWeatherChangeEvent)
+---@field WeatherChangeConfig FWeatherChangeConfig
+---@field CurUseFixWeatherIndex int32
+---@field WeatherChangeControl FWeatherChangeControl
+---@field DynamicWeatherLookupTable ULuaMapHelper
+---@field ControllerRepData FWeatherControllerRepData
+---@field ControllerRepDataForReplay FWeatherControllerRepData
+---@field ServerElapsedTime float
+---@field bAllowRPCRequire bool
+---@field NextWeatherStatus EWeatherStatusType
+---@field NextWeatherCountDownTime float
+---@field bEnableWeatherPredictionUI bool
+---@field OnDynamicWeatherChangeDelegate ULuaMulticastDelegateOnDynamicWeatherChangeDelegate
+---@field bDisableModifyControllerRepData bool
+---@field GameState ASTExtraGameStateBase
+---@field UICountDownType WeatherUICountDownType
+---@field ForbidServerHandleRepData bool
+---@field Adaptor USTWeatherV1ToV2Adaptor
+---@field bDisableEffect bool

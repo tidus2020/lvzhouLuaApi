@@ -1,0 +1,3 @@
+---@class EUpScaleMethod
+---@field Nearest int32
+---@field Bilinear int32

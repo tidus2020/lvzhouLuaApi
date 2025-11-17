@@ -1,0 +1,4 @@
+---@class FTextureParameterValue
+---@field ParameterName FName
+---@field ParameterValue UTexture
+---@field ExpressionGUID FGuid

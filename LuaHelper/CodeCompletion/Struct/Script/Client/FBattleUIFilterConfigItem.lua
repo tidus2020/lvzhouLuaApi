@@ -1,0 +1,7 @@
+---@class FBattleUIFilterConfigItem
+---@field UIPath FString
+---@field bDefaultPassValue bool
+---@field IncludeGameModeList ULuaArrayHelper
+---@field IncludeSubSystemList ULuaArrayHelper
+---@field ExcludeGameModeList ULuaArrayHelper
+---@field ExcludeSubSystemList ULuaArrayHelper

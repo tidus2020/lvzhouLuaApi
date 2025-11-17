@@ -1,0 +1,19 @@
+---@class UUAETableManager:UObject
+---@field LoadTranslateTables:fun()
+---@field GetDataTableStaticAsync fun(TableName:FString,SuccDelegate:ULuaDelegateSuccDelegate)
+---@field GetDataTableStatic fun(TableName:FString):UUAEDataTable
+---@field ReleaseTable:fun(TableName:FName)
+---@field GetTableNamesWithRegex:fun(RegexPattern:FString):ULuaArrayHelper
+---@field GetTablePtr_Legacy:fun(TableName:FName):UDataTable
+---@field OnAsyncLoadedCallback:fun(TableName:FName)
+---@field GetTablePtrAsync:fun(TableName:FName,SuccDelegate:ULuaDelegateSuccDelegate)
+---@field GetTablePtr:fun(TableName:FName):UUAEDataTable
+---@field TableRelativeDir FString
+---@field InitalizedTables ULuaArrayHelper
+---@field TableObjList ULuaArrayHelper
+---@field TableObjList_Legacy ULuaArrayHelper
+---@field TableObjMap ULuaMapHelper
+---@field TableObjMap_Legacy ULuaMapHelper
+---@field PendingTableAsyncRequestList ULuaArrayHelper
+---@field TransientTableMap ULuaMapHelper
+---@field TablesNeedReleasedInBattle ULuaArrayHelper

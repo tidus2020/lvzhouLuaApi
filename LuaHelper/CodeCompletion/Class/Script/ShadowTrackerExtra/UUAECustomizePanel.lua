@@ -1,0 +1,40 @@
+---@class UUAECustomizePanel:UCanvasPanel
+---@field ResetDefaultLayoutData:fun()
+---@field InitOriginDefaultLayoutData:fun()
+---@field InitLayoutData:fun(InData:FUIElemLayoutDetail)
+---@field GetOriginDefaultLayoutData:fun():FUIElemLayoutDetail
+---@field GetDefaultLayoutData:fun():FUIElemLayoutDetail
+---@field GetLayoutDataFromSG:fun(FireMode:int32,LayoutIdx:int32):FUIElemLayoutDetail
+---@field GetLayoutData:fun():FUIElemLayoutDetail
+---@field ShowRuntimeDataInfo:fun(Prefix:FString,Type:int32)
+---@field ShowLayoutDataInfo:fun(Prefix:FString,InData:FUIElemLayoutDetail)
+---@field GetType:fun():int32
+---@field SetLayoutData:fun(InData:FUIElemLayoutDetail)
+---@field ApplyLayoutData:fun(InData:FUIElemLayoutDetail)
+---@field ApplyLayoutFromSG:fun(FireMode:int32,LayoutIdx:int32)
+---@field ApplyDefaultLayout:fun()
+---@field GetFirstBorder:fun(Widget:UWidget):UBorder
+---@field GetDetailInfoFromSG:fun(pSaveGame:USaveGame,CrtUseIndex:int32,LayoutDetail:FUIElemLayoutDetail):bool,FUIElemLayoutDetail
+---@field BP_ApplyCustomizeData:fun(pSaveGame:USaveGame,CrtUseIndex:int32)
+---@field ApplyCustomizeData:fun(pSaveGame:USaveGame,CrtUseIndex:int32)
+---@field CurrentLayoutData FUIElemLayoutDetail
+---@field DefaultLayoutData FUIElemLayoutDetail
+---@field OriginDefaultLayoutData FUIElemLayoutDetail
+---@field Border_Opacity UBorder
+---@field Border_OtherName FString
+---@field OpacticyMin float
+---@field OpacityMax float
+---@field OpacticyMin_Customize float
+---@field OpacityMax_Customize float
+---@field BackgroundBrushMin float
+---@field LinerColor0 FLinearColor
+---@field LinerColor1 FLinearColor
+---@field DynamicMatImageInfoList ULuaArrayHelper
+---@field bUseDynamicMatImageFeature bool
+---@field EnableDynamicMatImageFeature int32
+---@field Threshold float
+---@field EnableOffset bool
+---@field bIgnoreOriginSize bool
+---@field bWinReleaseApplyAnchors bool
+---@field PCSlotType int32
+---@field PCSlotWeight int32

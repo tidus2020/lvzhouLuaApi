@@ -1,0 +1,7 @@
+---@class UAiGmParamBitEnum:UAiGmParamBase
+---@field OnParamButton:fun()
+---@field OnBitEnumValueChanged:fun()
+---@field BitEnumPanelClass UClass
+---@field ParamButton UButton
+---@field ButtonText UTextBlock
+---@field BitEnumPanel UAiGmBitEnumPanel

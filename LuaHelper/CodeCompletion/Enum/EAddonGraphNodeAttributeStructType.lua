@@ -1,0 +1,3 @@
+---@class EAddonGraphNodeAttributeStructType
+---@field AttrModifyItem int32
+---@field AttrModifyItemSimple int32

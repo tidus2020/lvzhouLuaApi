@@ -1,0 +1,4 @@
+---@class FWeaponAttributeModifyConfig
+---@field AttrModifyActiveCondition EWeaponGAActiveCondition
+---@field AttrModifyItemSimple FAttrModifyItemSimple
+---@field AttrModifyItemUniqueID FString

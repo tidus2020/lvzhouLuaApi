@@ -1,0 +1,32 @@
+---@class ABattlePet:ASTAnimalCharacter
+---@field GetMasterPawn:fun():APawn
+---@field GetMananger:fun():ABattlePetsManager
+---@field ResumeBTLogic:fun(Reason:FString)
+---@field PauseBTLogic:fun(Reason:FString)
+---@field BP_PostTeleport:fun(bTeleSucc:bool)
+---@field BP_PreTeleport:fun(DestLocation:FVector,DestRotation:FRotator):bool
+---@field DoRealTeleport:fun(DestLocation:FVector,DestRotation:FRotator):bool
+---@field DelayDoRealTeleport:fun(DestLocation:FVector,DestRotation:FRotator)
+---@field TeleportToMaster:fun(DelayTime:float):bool
+---@field TeleportToDest:fun(DestLocation:FVector,DestRotation:FRotator,DelayTime:float):bool
+---@field IsPetCalledOut:fun():bool
+---@field BP_OnCallStateChange:fun()
+---@field OnDelayCallBackInternal:fun()
+---@field CallBack:fun()
+---@field BP_PostCallback:fun()
+---@field BP_OnCallOut:fun()
+---@field CallOut:fun(InMaster:APawn)
+---@field BP_OnRecycled:fun()
+---@field BP_OnRespawned:fun()
+---@field bTakeCirclePoisonDamage bool
+---@field CirclePoisonDamage float
+---@field CirclePoisonDamageInterval float
+---@field SpawnOffsetFromOwner FVector
+---@field AvaliableTeammateDamageType ULuaArrayHelper
+---@field PetManager ABattlePetsManager
+---@field bOwnerMoveIgnorePet bool
+---@field CachedAIC AAnimalAIController
+---@field IsCalledOut bool
+---@field Master APawn
+---@field DisappearDuration float
+---@field TeleportToMasterDelayTimeDefault float

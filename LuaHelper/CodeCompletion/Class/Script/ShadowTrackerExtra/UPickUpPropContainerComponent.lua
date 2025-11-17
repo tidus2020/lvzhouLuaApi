@@ -1,0 +1,2 @@
+---@class UPickUpPropContainerComponent:UActorComponent
+---@field InventoryData ULuaArrayHelper

@@ -1,0 +1,11 @@
+---@class EMPMatchOutcome
+---@field None int32
+---@field Quit int32
+---@field Won int32
+---@field Lost int32
+---@field Tied int32
+---@field TimeExpired int32
+---@field First int32
+---@field Second int32
+---@field Third int32
+---@field Fourth int32

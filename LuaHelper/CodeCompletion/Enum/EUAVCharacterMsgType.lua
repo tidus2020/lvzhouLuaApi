@@ -1,0 +1,6 @@
+---@class EUAVCharacterMsgType
+---@field UAV_None int32
+---@field UAV_VehicleSound int32
+---@field UAV_CharacterMoveSound int32
+---@field UAV_BulletSound int32
+---@field UAV_HurtSoud int32

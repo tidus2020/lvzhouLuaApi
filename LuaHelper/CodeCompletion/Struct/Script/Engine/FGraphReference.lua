@@ -1,0 +1,4 @@
+---@class FGraphReference
+---@field MacroGraph UEdGraph
+---@field GraphBlueprint UBlueprint
+---@field GraphGuid FGuid

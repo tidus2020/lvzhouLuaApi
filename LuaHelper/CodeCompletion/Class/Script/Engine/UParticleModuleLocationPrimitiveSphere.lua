@@ -1,0 +1,2 @@
+---@class UParticleModuleLocationPrimitiveSphere:UParticleModuleLocationPrimitiveBase
+---@field StartRadius FRawDistributionFloat

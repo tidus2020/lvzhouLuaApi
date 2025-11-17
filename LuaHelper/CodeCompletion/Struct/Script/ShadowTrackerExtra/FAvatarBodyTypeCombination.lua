@@ -1,0 +1,3 @@
+---@class FAvatarBodyTypeCombination
+---@field MasterBodyType int32
+---@field SlaveBodyType int32

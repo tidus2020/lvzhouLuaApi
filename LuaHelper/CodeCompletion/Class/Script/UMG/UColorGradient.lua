@@ -1,0 +1,7 @@
+---@class UColorGradient:UWidget
+---@field SetDatas:fun(datas:ULuaArrayHelper)
+---@field FindIndexByPercent:fun(InPercent:float):int32
+---@field GetCellByIndex:fun(Idx:int32,OutPercent:float,OutColorRGB:FLinearColor):bool,float,FLinearColor
+---@field GetNum:fun():int32
+---@field ColorRGBsDelegate ULuaDelegateColorRGBsDelegate
+---@field ColorRGBs ULuaArrayHelper

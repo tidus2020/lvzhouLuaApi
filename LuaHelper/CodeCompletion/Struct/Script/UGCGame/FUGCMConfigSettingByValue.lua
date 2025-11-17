@@ -1,0 +1,3 @@
+---@class FUGCMConfigSettingByValue
+---@field Key FString
+---@field Value float

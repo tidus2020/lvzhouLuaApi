@@ -1,0 +1,2 @@
+---@class FSlotMoveInfoMap
+---@field SlotMoveInfos ULuaMapHelper

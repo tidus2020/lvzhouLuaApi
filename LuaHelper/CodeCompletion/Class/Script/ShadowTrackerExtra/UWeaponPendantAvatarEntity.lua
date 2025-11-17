@@ -1,0 +1,13 @@
+---@class UWeaponPendantAvatarEntity:UWeaponAvatarEntity
+---@field SetPendantScale:fun(scale:float)
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field LODIsChange:fun(lod:int32)
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field SetPendantSocketType:fun(SocketType:EWeaponPendantSocketType)
+---@field GetPendantSocket:fun():FWeaponPendantSocket
+---@field IsForceEnableAnim:fun():bool
+---@field EnterRenderPipeline:fun()
+---@field SetSocketName:fun()
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field PendantSocketType EWeaponPendantSocketType
+---@field WeaponHideLODLevel int32

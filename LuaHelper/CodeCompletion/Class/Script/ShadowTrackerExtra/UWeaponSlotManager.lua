@@ -1,0 +1,7 @@
+---@class UWeaponSlotManager:UObject
+---@field GetWeaponSlotUIType:fun(Slot:ESurviveWeaponPropSlot,Weapon:ASTExtraWeapon):int32
+---@field GetWeaponSlotBySlotTypeCommon:fun(SlotType:ESurviveWeaponPropSlot):UWeaponSlotBase
+---@field GetWeaponSlotManager fun(ContextObject:UObject):UWeaponSlotManager
+---@field WeaponSlotsClassConfig ULuaMapHelper
+---@field WeaponSlotsDataMap ULuaMapHelper
+---@field OwnerMgr UWeaponManagerComponent

@@ -1,0 +1,24 @@
+---@class UCommonEmoteComponent:UActorComponent
+---@field SetPlayRate:fun(InPlayRate:float)
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackEmoteHandle
+---@field ServerOnEmoteFinished:fun()
+---@field InterruptEmoteOnClient:fun()
+---@field InterruptEmoteOnServer:fun()
+---@field ServerStopPlayEmote:fun()
+---@field StopPlayEmote:fun()
+---@field OnRep_EmoteRepData:fun()
+---@field OnServerAsyncLoadEmoteAnim:fun(EmoteID:int32,CurrentEmoteAnim:UAnimationAsset)
+---@field PlayNextEmote:fun():bool
+---@field StartPlayEmoteSequence:fun()
+---@field ServerPlayEmoteSequence:fun(EmoteIDs:ULuaArrayHelper,Loop:bool)
+---@field ServerPlayEmote:fun(EmoteID:int32)
+---@field PlayEmoteImpl:fun(EmoteID:int32)
+---@field ClientPlayEmote:fun(EmoteID:int32,ReqMulti:bool)
+---@field EmoteBPIDToAnimHandleMap ULuaMapHelper
+---@field EmoteSlot FName
+---@field bCheckEmoteHandle uint8
+---@field EmotePlayRate float
+---@field EmoteRepData FCommonEmoteRepData
+---@field CurrentEmoteState FCurrentPlayEmoteState
+---@field CurrentEmoteSeq FCommonEmoteSequenceInfo
+---@field ServerEmoteTimer FTimerHandle

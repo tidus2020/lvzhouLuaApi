@@ -1,0 +1,3 @@
+---@class FTLogicTipsWidgetToPC
+---@field MobileWidget FString
+---@field ExtraType int32

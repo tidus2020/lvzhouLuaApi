@@ -1,0 +1,4 @@
+---@class FAutoAdjustGridIntervalItem
+---@field GridIntervalType EGridIntervalType
+---@field MinDistance float
+---@field MaxDistance float

@@ -1,0 +1,9 @@
+---@class UGC_PCVerEditor_HoverTips_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field RefreshTips:fun(TipsIDList:ULuaArrayHelper)
+---@field CanvasPanel_TipsMain UCanvasPanel
+---@field Image_2 UImage
+---@field Image_BG UImage
+---@field keyImage UImage
+---@field TextBlock_Name1 UTextBlock
+---@field TextBlock_Name2 UTextBlock

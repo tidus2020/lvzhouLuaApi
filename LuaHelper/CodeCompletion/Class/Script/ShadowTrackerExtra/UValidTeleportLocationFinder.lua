@@ -1,0 +1,4 @@
+---@class UValidTeleportLocationFinder:UObject
+---@field QueryValidLocationWithParams:fun(OwnerPawn:APawn,InTransform:FTransform,StartQueryIndex:int32,OutLocation:FVector,LocationParams:FLocationQueryParams):bool,FVector
+---@field QueryValidLocation:fun(OwnerPawn:APawn,InTransform:FTransform,StartQueryIndex:int32,OutLocation:FVector):bool,FVector
+---@field QueryConfig FLocationQueryConfig

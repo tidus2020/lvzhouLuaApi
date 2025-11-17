@@ -1,0 +1,24 @@
+---@class AFrameCaptureActor:AActor
+---@field GetSubPath:fun(FullName:FString):FString
+---@field SetUploadPath:fun()
+---@field OnBulletHit:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field Tick:fun(DeltaSeconds:float)
+---@field DownloadCaptureFrames:fun():bool
+---@field C2S_OnFramesUploaded:fun(Res:int32,URL:FString)
+---@field UploadCaptureFrames:fun():bool
+---@field OnFrameSaved:fun()
+---@field CaptureFrame:fun()
+---@field CreateCapture:fun()
+---@field OnDownloadCompleteEvent__DelegateSignature:fun(bSucceeded:bool,SourceUrl:FString)
+---@field FrameCapture UGameGuardFrameCapture
+---@field DownloadCompleteEvent ULuaDelegateDownloadCompleteEvent
+---@field LastUploadFileName FString
+---@field CacheWeapons ULuaArrayHelper
+---@field MainRolePlayer ASTExtraPlayerController
+---@field MainRole ASTExtraBaseCharacter
+---@field PastWeaponShootTime float
+---@field OutOfCombatTime float
+---@field KillNumThreshold int32
+---@field AlivePlayers int32
+---@field IsEnableCapture bool
+---@field RealFilePath FString

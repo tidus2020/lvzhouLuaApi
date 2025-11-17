@@ -1,0 +1,3 @@
+---@class FNetEventUID
+---@field PropName FString
+---@field PropOwner UObject

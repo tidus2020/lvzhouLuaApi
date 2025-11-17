@@ -1,0 +1,3 @@
+---@class FHomeRSHSceneTree
+---@field ActorLeafMap ULuaMapHelper
+---@field Handler UHomeRSHHandler

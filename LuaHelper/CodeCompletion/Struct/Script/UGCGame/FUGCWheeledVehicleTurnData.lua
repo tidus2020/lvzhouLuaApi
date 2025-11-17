@@ -1,0 +1,4 @@
+---@class FUGCWheeledVehicleTurnData
+---@field AngularDamping float
+---@field SteeringInputRate FVehicleInputRate
+---@field SteeringCurve FRuntimeFloatCurve

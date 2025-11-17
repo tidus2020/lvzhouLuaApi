@@ -1,0 +1,2 @@
+---@class FDecalParameter
+---@field DecalTexture UTexture2D

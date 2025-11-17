@@ -1,0 +1,15 @@
+---@class UBlockySearchResults_GraphItemWidget:UUAEUserWidget
+---@field GetKeyWordColor:fun():FString
+---@field MarkSearchingStringWithColor:fun(InputString:FString,Target:FString,ColorString:FString):FString
+---@field IsSearchUseCase:fun():bool
+---@field OnClickedBlock:fun()
+---@field OnBlockWidgetSelected:fun(bSelected:bool)
+---@field IconSize FVector2D
+---@field SearchingStr FString
+---@field BlockDisplayString FString
+---@field BlockGraph UBlockyGraph
+---@field Block UBlockBase
+---@field HostResultPanel UBlockySearchResultPanel
+---@field bIsDragging bool
+---@field BlockIcon UImage
+---@field TextBlock_BlockDisplay UBlockyRichTextBlock

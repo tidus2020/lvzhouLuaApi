@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientExitVehicleDelegate
+---@field Add:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType),DelegateWrapper:UObject)

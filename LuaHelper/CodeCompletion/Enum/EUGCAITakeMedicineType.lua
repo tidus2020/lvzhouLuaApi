@@ -1,0 +1,8 @@
+---@class EUGCAITakeMedicineType
+---@field Bandage int32
+---@field Painkiller int32
+---@field AdrenalineSyringe int32
+---@field FirstAidKit int32
+---@field MedKit int32
+---@field EnergyDrink int32
+---@field Max int32

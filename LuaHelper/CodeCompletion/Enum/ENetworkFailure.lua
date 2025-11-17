@@ -1,0 +1,15 @@
+---@class ENetworkFailure
+---@field NetDriverAlreadyExists int32
+---@field NetDriverCreateFailure int32
+---@field NetDriverListenFailure int32
+---@field ConnectionLost int32
+---@field ConnectionTimeout int32
+---@field FailureReceived int32
+---@field OutdatedClient int32
+---@field OutdatedServer int32
+---@field PendingConnectionFailure int32
+---@field NetGuidMismatch int32
+---@field NetChecksumMismatch int32
+---@field MDNetDriverAlreadyExists int32
+---@field MDNetDriverCreateFailure int32
+---@field MDNetDriverListenFailure int32

@@ -1,0 +1,16 @@
+---@class FHitEffectInstanceData
+---@field InHitEffectTag FName
+---@field bHitCharacter bool
+---@field bIsUnderWater bool
+---@field InstanceTransform FTransform
+---@field SurfaceHit FBulletHitInfoUploadData
+---@field bAudioOnly bool
+---@field DecalScale FVector
+---@field ImpactActor AActor
+---@field TargetImpactComp UPrimitiveComponent
+---@field bFXOnly bool
+---@field bIsAutonomousClient bool
+---@field bLocalControlled bool
+---@field HitDir2NormalDegree float
+---@field OverrideHitEffectDataAsset UHitEffectDataAsset
+---@field CurWeapon ASTExtraWeapon

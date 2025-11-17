@@ -1,0 +1,7 @@
+---@class EUGCMobState
+---@field MobState_None int32 @ 怪物状态类型
+---@field MobState_Born int32 @ 怪物状态类型
+---@field MobState_Alive_Stand int32 @ 怪物状态类型
+---@field MobState_Alive_Stun int32 @ 怪物状态类型
+---@field MobState_Alive_Move int32 @ 怪物状态类型
+---@field MobState_Dead int32 @ 怪物状态类型

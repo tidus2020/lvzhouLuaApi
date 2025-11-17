@@ -1,0 +1,21 @@
+---@class UHLAdsorption:UObject
+---@field GetSphereAdsorptionSocket:fun(SphereCenter:FPosInt32Hash,AdsorptionType:int32,PlaceInstanceID:int32,PlaceBuildingID:int32,OutPos:FVector,OutOffsetYaw:int32,OutIsComplementary:bool,OutComplementaryAngle:float):bool,FVector,int32,bool,float
+---@field CheckComplementary:fun(InstanceID:int32,SocketPos:FPosInt32Hash,BuildingID:int32,AdsorptionType:int32,OutComplementaryBuildingID:int32):bool,int32
+---@field IsSocketAvailableForDistance:fun(SocketDis:float,Socket:FHLAdsorptionSocket):bool
+---@field IsSocketAvailableForBuildingID:fun(BuildingID:int32,Socket:FHLAdsorptionSocket):bool
+---@field IsComplementaryOccupied:fun(InstanceID:int32,BuildingID:int32,OccupiedInstanceIDList:ULuaArrayHelper,OutComplementaryAngle:float,OutComplementaryBuildingID:int32):bool,float,int32
+---@field GetHLComponentByInstanceID:fun(InstanceID:int32):UHLComponent
+---@field GetConstructionManager:fun():UConstructionManager
+---@field IsSocketAvailable:fun(SocketPos:FPosInt32Hash,BuildingID:int32,AdsorptionType:int32,InstanceID:int32):bool
+---@field DelSocketsByInstanceID:fun(InstanceID:int32)
+---@field SetSocketOccupied:fun(SocketPos:FPosInt32Hash,AdsorptionType:int32,IsOccupied:bool,InstanceID:int32)
+---@field IsSocketOccupied:fun(SocketPos:FPosInt32Hash,BuildingID:int32,AdsorptionType:int32,InstanceID:int32,OutOccupiedInstanceIDList:ULuaArrayHelper,OutIsComplementary:bool,OutComplementaryAngle:float):bool,ULuaArrayHelper,bool,float
+---@field GetAdsorptionSocket:fun(AdsorptionType:int32,InstanceID:int32,TracePos:FVector,PlaceInstanceID:int32,PlaceBuildingID:int32,OutPos:FVector,OutOffsetYaw:int32,OutIsComplementary:bool,OutComplementaryAngle:float):bool,FVector,int32,bool,float
+---@field ReplaceAdsorption:fun(InstanceID:int32,AdsorptionData:ULuaArrayHelper)
+---@field DeleteAdsorption:fun(InstanceID:int32,AdsorptionType:int32,PlacePos:FVector)
+---@field ModifyAdsorption:fun(InstanceID:int32,AdsorptionType:int32,OldPos:FVector,PlacePos:FVector,AdsorptionData:ULuaArrayHelper)
+---@field PlaceAdsorption:fun(InstanceID:int32,AdsorptionType:int32,PlacePos:FVector,AdsorptionData:ULuaArrayHelper)
+---@field InitHomeAreaAdsorption:fun(AdsorptionData:ULuaArrayHelper)
+---@field Init:fun(InAnchor:FVector)
+---@field Anchor FVector
+---@field Position2Socket ULuaMapHelper

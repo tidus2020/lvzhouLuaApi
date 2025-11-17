@@ -1,0 +1,3 @@
+---@class EParticleDirection
+---@field Up int32
+---@field Down int32

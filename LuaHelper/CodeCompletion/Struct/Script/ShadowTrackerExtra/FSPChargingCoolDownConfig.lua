@@ -1,0 +1,9 @@
+---@class FSPChargingCoolDownConfig
+---@field SkillID int32
+---@field SkillUID int32
+---@field NowChargeType int32
+---@field InitEnergy float
+---@field MaxEnergy float
+---@field CurrentEnergy float
+---@field CastEnergy float
+---@field MinCastEnergyPercent float

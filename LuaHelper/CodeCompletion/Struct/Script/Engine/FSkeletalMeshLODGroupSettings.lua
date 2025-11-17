@@ -1,0 +1,3 @@
+---@class FSkeletalMeshLODGroupSettings
+---@field ScreenSize float
+---@field OptimizationSettings FSkeletalMeshOptimizationSettings

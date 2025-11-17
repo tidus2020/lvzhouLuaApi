@@ -1,0 +1,2 @@
+---@class ASTExtraPhotonDestructibleSurfaceActor:AActor
+---@field SurfaceComponent USTExtraPhotonDestructibleSurfaceComponent

@@ -1,0 +1,3 @@
+---@class UNetRelevancyGroupInterface:UInterface
+---@field SetNetRelevancyGroup:fun(Group:FNetRelevancyGroup)
+---@field GetNetRelevancyGroup:fun():FNetRelevancyGroup

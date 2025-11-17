@@ -1,0 +1,5 @@
+---@class EBlurType
+---@field BlurType_Default int32
+---@field BlurType_Directional int32
+---@field BlurType_Radial int32
+---@field BlurType_Rotate int32

@@ -1,0 +1,4 @@
+---@class Skill_Punch_Fist_bp_Monster_C:AUAEBaseSkill
+---@field UserConstructionScript:fun()
+---@field UTSkillPhase UUTSkillPhase
+---@field DefaultSceneRoot USceneComponent

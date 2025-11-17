@@ -1,0 +1,4 @@
+---@class FUGCGenericCharacterMeshSlotAttachInfo
+---@field AttachPos FMeshSocketSelector
+---@field MeshInstance UObject
+---@field MeshCompName FName

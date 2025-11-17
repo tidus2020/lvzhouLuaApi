@@ -1,0 +1,4 @@
+---@class UBackpackWeaponKillLevelAbilitytHanle:UBackpackWeaponAbilityHandle
+---@field GetKillLevelIndex:fun(KillCount:int32):int32
+---@field GetKillLevelConfigByKillCount:fun(KillLevelConfig:FWeaponAbilityKillLevelConfig,KillCount:int32):bool,FWeaponAbilityKillLevelConfig
+---@field KillLevelConfigList ULuaArrayHelper

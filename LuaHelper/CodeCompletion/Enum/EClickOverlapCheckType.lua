@@ -1,0 +1,3 @@
+---@class EClickOverlapCheckType
+---@field ClickOverlapCheckType_Tick int32
+---@field ClickOverlapCheckType_Event int32

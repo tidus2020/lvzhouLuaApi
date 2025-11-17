@@ -1,0 +1,201 @@
+---@class UVehicleDriftComponent:UVehicleSkillBaseComponent
+---@field SaveTireContactOffset:fun()
+---@field StopVehicleDriftBrake:fun()
+---@field StartVehicleDriftBrake:fun()
+---@field VehicleDriftBoost:fun()
+---@field ProcessPostNetReceivePhysicsState:fun()
+---@field ProcessLeaveDriverSeat:fun()
+---@field ClientHandleOnExitVehicle:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field TickDriftEffect:fun(DeltaTime:float)
+---@field SyncVehiclePhysicsStateToServer:fun()
+---@field TickVehicleAudio:fun(DeltaTime:float)
+---@field InitVehicleAudio:fun()
+---@field UpdateSlipAndAngular:fun(Slip:float,Angular:float)
+---@field OnAfterOverrideVehiclePhyX:fun()
+---@field OnAvatarVehicleStateChanged:fun(InState:EAvatarVehicleState,IsAdd:bool,Value:float)
+---@field GoToDriftOrDragDriftState:fun()
+---@field VehicleDriftStateChange:fun()
+---@field OnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field TickNIODriftEffect:fun(DeltaTime:float)
+---@field DoRspUseDriftAcceleration:fun(bSuccess:bool,AccType:EVehicleAcclerateType,RspValue:FSyncDriftNIO)
+---@field RspUseDriftAcceleration:fun(bSuccess:bool,AccType:EVehicleAcclerateType,RspValue:FSyncDriftNIO)
+---@field ReqUseDriftAcceleration:fun(AccType:EVehicleAcclerateType)
+---@field ProcessNIOAccelerate:fun(LinearVel:FVector,DeltaTime:float):FVector
+---@field OnRep_NIOSyncData:fun()
+---@field DoRepNIOSyncData:fun()
+---@field InitVehicleUpgradeFactor:fun(UpgradeType:FVehicleUpgradeData)
+---@field OnRep_VehicleUpgradeSyncList:fun()
+---@field OnRep_NIOAccelerationPercent:fun()
+---@field OnRep_NIOCalcFactor:fun()
+---@field OnRep_StartVehicleAcclerateFactor:fun()
+---@field AddDriftNIOToServer:fun(ClientValue:float,AddValue:float)
+---@field SendDriftNIOToServer:fun(CurValue:FSyncDriftNIO)
+---@field OnRep_SyncDriftNIO:fun()
+---@field UpdateSyncDriftNIO:fun(NewValue:FSyncDriftNIO)
+---@field OnRep_DriftDampingVelocityFactor:fun()
+---@field CalcDampingVelocity:fun(NewSlip:float,NewAngular:float):float
+---@field TickSimulateClientDriftDynamic:fun(DeltaTime:float)
+---@field DriftDynamic:fun(DeltaTime:float)
+---@field UpdateDriftState:fun(DeltaTime:float)
+---@field ResetState:fun()
+---@field ResetDriftTimeStat:fun()
+---@field OnVehicleUpdateFinish:fun(DeltaTime:float)
+---@field EnterDriftStateFail:fun(FailReason:EVehicleDriftStopReason)
+---@field ProcessStopDrift:fun(StopReason:EVehicleDriftStopReason,AdjustVel:bool)
+---@field InDriftState:fun():bool
+---@field OnDriftStartEvent:fun()
+---@field OnDriftStopEvent:fun()
+---@field ProcessMinSpeed:fun(Speed:float)
+---@field VehicleCanDrift:fun(DeltaTime:float):EVehicleDriftStopReason
+---@field CanUseDrift:fun():bool
+---@field SendDriftStateToServer:fun(ClientState:FDriftInput,SyncData:FVehicleClientSyncData)
+---@field SendDriftInputToServer:fun(bDrift:bool,InputDriftRate:float,ClientDriftState:EVehicleDriftState,ClientSpeed:float)
+---@field CalculateDriftScore:fun(DeltaTime:float)
+---@field OnRep_RepDriftInputState:fun()
+---@field DoCorrectClientDriftState:fun(ClientSyncData:FVehicleClientSyncData,ServerDriftState:FDriftInput)
+---@field RspCorrectClientDriftState:fun(ClientSyncData:FVehicleClientSyncData,ServerDriftState:FDriftInput)
+---@field ApplyVehicleRecord:fun(RecordDriftInput:FDriftInput)
+---@field ReleaseBrakeBtn:fun()
+---@field PressBrakeBtn:fun()
+---@field bForceEnableSimulate bool
+---@field MinDriftSpeedPercent float
+---@field RawCosSlipAngel float
+---@field CurSlipAngel float
+---@field LastDriftSteerInput float
+---@field CurDriftInput float
+---@field DriftBtnState bool
+---@field CurDriftState EVehicleDriftState
+---@field LastDriftState EVehicleDriftState
+---@field RepDriftInputState FDriftInput
+---@field CurrentDriftInputState FDriftInput
+---@field SimulateClientInputState FDriftInput
+---@field MinSpeedOnDrift float
+---@field PostPhysxComponentTick FVehicleDriftPostPhysxTick
+---@field bPostProcessLinearVelocity bool
+---@field bPostProcessSetAngularVelocity bool
+---@field bPostProcessLinearVelocityByRotation bool
+---@field StopResetBtnState bool
+---@field DriftStateFailReasonTips int32
+---@field MaxPitchCanDrift float
+---@field MaxDamageWheelCanDrift float
+---@field bCanDriftOnServerAuthorized bool
+---@field MiniForwardSpeedCanDrift float
+---@field MiniYawAngularVel float
+---@field StopDriftSlipAngel float
+---@field MaxInAirTime float
+---@field CurAirTime float
+---@field NIOAccelerateCDTime float
+---@field NegativeSlipDecreaseFactor float
+---@field MaxNegativeAngularTime float
+---@field CurTotalNegativeAngularTime float
+---@field SteerInput_FrameUpdate float
+---@field BtnState_FrameUpdate bool
+---@field SlipAngleOnVehicleSimulateFinish float
+---@field AngularVelocityOnVehicleSimulateFinish float
+---@field RotOnOnVehicleSimulateFinish FRotator
+---@field bEnablePostTick bool
+---@field bUseNewDriftUpdate bool
+---@field bUseNewDriftDynamic bool
+---@field bUseLastSlipAngel bool
+---@field bUseLastAngular bool
+---@field bEnableReverseVelocityCheck bool
+---@field bEnablePhysXWriteLoc bool
+---@field bEnableReverseForwardInputCheck bool
+---@field ReverseForwardInputCheckThreshold float
+---@field IntoDriftMinSlipAngle float
+---@field IntoDriftMinAngularVelocity float
+---@field SlipAngelIncreaseCurve UCurveFloat
+---@field SlipAngelIncreaseCurveByTime UCurveFloat
+---@field SlipAngelIncreaseCurveByTimeOnDragDrift UCurveFloat
+---@field DriftAngularVelocityIncreaseFromSameDir bool
+---@field AnglarVelocityIncreaseCurve UCurveFloat
+---@field AnglarVelocityIncreaseCurveByTime UCurveFloat
+---@field AnglarVelocityIncreaseCurveByTimeOnDrag UCurveFloat
+---@field ReverseInputValidTime float
+---@field MinDriftTime float
+---@field SlipAngleDecreaseFactor float
+---@field SlipAngleDecreaseCurve UCurveFloat
+---@field SlipAngleDecreaseExtraCurve UCurveFloat
+---@field AngularVelocityDecreaseCurve UCurveFloat
+---@field AnugularDecreaseExtraCurve UCurveFloat
+---@field AngularLerpFactor float
+---@field ReverseInputAngularCurveByTime UCurveFloat
+---@field ReverseInputSlipAngleCurveByTime UCurveFloat
+---@field MaxReverseAngular float
+---@field DriftReverseInputTime float
+---@field MaxSlipDeg float
+---@field MinSlipDeg float
+---@field MaxAngularVel float
+---@field MinAngularVel float
+---@field DriftUsePhysxVehicleForceFactor float
+---@field DriftToNormalContinueTime float
+---@field DriftOrDragDriftContinueTime float
+---@field NormalDriftContinueTime float
+---@field DragDriftContinueTime float
+---@field CurTotalDriftTime float
+---@field ForwordVelClampAngularVelCurve UCurveFloat
+---@field FoworadVelToAngularVelLerpFactor float
+---@field FirstIntoDriftDampVel float
+---@field DriftDampingVelocityCurve UCurveFloat
+---@field DragDriftDampingVelocityCurve UCurveFloat
+---@field DriftNothingDampVelocityCurve UCurveFloat
+---@field DriftDampingVelocityFactor float
+---@field DriftDampingVelocityFactor_Original float
+---@field NegativeForwardInputDampingVelocityFactor float
+---@field MaxVehicleSpeed float
+---@field SyncDriftNIO FSyncDriftNIO
+---@field DriftScore float
+---@field LastSyncDriftScore float
+---@field MaxDriftNIO float
+---@field StartVehicleAcclerateFactor float
+---@field StartVehicleAcclerateFactor_Original float
+---@field NIOCalcFactor float
+---@field NIOCalcFactor_Original float
+---@field SingleNIOAccelerationNeedScore float
+---@field DriftFinishAccelerationPercent float
+---@field NIOAccelerationPercent float
+---@field NIOAccelerationEffectTime float
+---@field NIOAccelerationPercent_Original float
+---@field NIOPercentToAccelerateImpluse FVector2D
+---@field MinNIOPercentCanUseAccelerate float
+---@field bCalcNIOAtNormalState bool
+---@field MinCalculateNIOSpeed float
+---@field MinCalculateNIOSlipAngel float
+---@field DriftEffectName FName
+---@field VehicleUpgradeConfigs ULuaArrayHelper
+---@field IDToUpgradeDataType ULuaMapHelper
+---@field CurrentUpgradeFactorMap ULuaMapHelper
+---@field CurUpgradeData FVehicleUpgradeData
+---@field VehicleUpgradeSyncList ULuaArrayHelper
+---@field NIOAccSyncData FVehicleNIOSyncData
+---@field bEnableNIOAccAutoForward bool
+---@field NIOAccelerateEffectName FName
+---@field NIOCameraEffectNameEffectName FName
+---@field NIOCameraEffectNameInDriftStateEffectName FName
+---@field bEnableSimulateClientDoNIOAccelerate bool
+---@field bUseImpluseAcc bool
+---@field NIOAccelerateCurve UCurveFloat
+---@field OnDriftStateChangeEvent ULuaMulticastDelegateOnDriftStateChangeEvent
+---@field bEnableCalcPhysxDefaultForce bool
+---@field bNeedUseDeepAirCheck bool
+---@field AKID_AngularVelocity uint32
+---@field bInitDriftLoop bool
+---@field DriftSfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_DriftLoop UAkAudioEvent
+---@field Sfx_StartDrift UAkAudioEvent
+---@field Sfx_StopDrift UAkAudioEvent
+---@field Sfx_NIOBoost UAkAudioEvent
+---@field PreSimulRotationDampFactor float
+---@field LastReceiveReplicatedMovementTime float
+---@field LerpReplicatedTime float
+---@field LastReplicatedMovement FRepMovement
+---@field bEnableDriftAtSimulateClient bool
+---@field SlipAngelIncreaseFactor_SimulateClient float
+---@field AngularIncreaseFactor_SimulateClient float
+---@field SlipAngelDecreaseFactor_SimulateClient float
+---@field AngularDecreaseFactor_SimulateClient float
+---@field VelocityDampingFactor_NormalDrift_SimulateClient float
+---@field VelocityDampingFactor_DragDrift_SimulateClient float
+---@field VelocityDampingFactor_NothingDrift_SimulateClient float

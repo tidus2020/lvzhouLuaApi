@@ -1,0 +1,9 @@
+---@class UPhysicalAnimationComponent:UActorComponent
+---@field GetBodyTargetTransform:fun(BodyName:FName):FTransform
+---@field ApplyPhysicalAnimationProfileBelow:fun(BodyName:FName,ProfileName:FName,bIncludeSelf:bool,bClearNotFound:bool)
+---@field SetStrengthMultiplyer:fun(InStrengthMultiplyer:float)
+---@field ApplyPhysicalAnimationSettingsBelow:fun(BodyName:FName,PhysicalAnimationData:FPhysicalAnimationData,bIncludeSelf:bool)
+---@field ApplyPhysicalAnimationSettings:fun(BodyName:FName,PhysicalAnimationData:FPhysicalAnimationData)
+---@field SetSkeletalMeshComponent:fun(InSkeletalMeshComponent:USkeletalMeshComponent)
+---@field StrengthMultiplyer float
+---@field SkeletalMeshComponent USkeletalMeshComponent

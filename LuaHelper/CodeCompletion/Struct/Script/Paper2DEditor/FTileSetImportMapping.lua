@@ -1,0 +1,4 @@
+---@class FTileSetImportMapping
+---@field SourceName FString
+---@field ImportedTileSet UPaperTileSet
+---@field ImportedTexture UTexture

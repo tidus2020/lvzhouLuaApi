@@ -1,0 +1,21 @@
+---@class USTSpawnSubsystem:UGameInstanceSubsystem
+---@field GetSpawnManagerComponent:fun():USTSpawnLogicComponent
+---@field CheckCategoryLimit:fun(Spawner:ASTSpawnerBase,AvailableBalance:int32):bool,int32
+---@field ModifyConfiguration:fun(TickFreq:float,ThinkTimes:int32)
+---@field UnitFindSpawner:fun(UnitUID:int32):ASTSpawnerBase
+---@field GetUnitConfigID:fun(Unit:AActor):int32
+---@field GetAllUnits:fun():ULuaArrayHelper
+---@field FindSpawner:fun(SpawnerID:uint32):ASTSpawnerBase
+---@field CleanQueue:fun()
+---@field EnQueue:fun(SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase):FSTSpawnParam
+---@field UnregisterSpawner:fun(Spawner:ASTSpawnerBase)
+---@field RegisterSpawner:fun(Spawner:ASTSpawnerBase)
+---@field OnSpawnSysUnitSpawnedSuc ULuaMulticastDelegateOnSpawnSysUnitSpawnedSuc
+---@field SpawnersMap ULuaMapHelper
+---@field TickFrequency float
+---@field ThinkTimesPerFrame int32
+---@field ReadySpawnFrequency float
+---@field MaxWaitSpawnQueSize int32
+---@field bWaitSpawnInOrder bool
+---@field RecAliveUnits int32
+---@field WaitSpawnInOrderIndex int32

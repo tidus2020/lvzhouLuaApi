@@ -1,0 +1,1 @@
+---@class USTExtraDamageType_Pet:USTExtraDamageType

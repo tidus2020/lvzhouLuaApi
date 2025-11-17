@@ -1,0 +1,9 @@
+---@class UHLStructureSetup:UObject
+---@field GetComponentReplaceType:fun(AssetID:int32):int32
+---@field GetComponentLinkConfigId:fun(AssetID:int32):int32
+---@field GetComponentSetupDataRotationValue:fun(AssetID:int32):int32
+---@field GetComponentReplacementGroup:fun(AssetID:int32):int32
+---@field LoadComponentSetupData:fun(Comp:UHLComponent)
+---@field GetComponentSetupData:fun(AssetID:int32,OutMirrorAxis:int32,OutHeight:float,OutSockets:ULuaArrayHelper):bool,int32,float,ULuaArrayHelper
+---@field Init:fun(InWorld:UWorld)
+---@field ComponentSetups ULuaMapHelper

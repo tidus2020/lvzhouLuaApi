@@ -1,0 +1,3 @@
+---@class UWeaponMovementBaseInterface:UInterface
+---@field CheckBulletMoveDependentOnSameMoveBase:fun(ShootTraceHitInfo:FHitResult):bool
+---@field CheckBulletMoveDependent:fun():bool

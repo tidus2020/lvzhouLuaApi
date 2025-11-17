@@ -1,0 +1,26 @@
+---@class UPixelInspectorView:UObject
+---@field FinalColor FLinearColor
+---@field SceneColor FLinearColor
+---@field Luminance float
+---@field HdrColor FLinearColor
+---@field Normal FVector
+---@field PerObjectGBufferData float
+---@field Metallic float
+---@field Specular float
+---@field Roughness float
+---@field MaterialShadingModel EMaterialShadingModel
+---@field SelectiveOutputMask int32
+---@field BaseColor FLinearColor
+---@field IndirectIrradiance float
+---@field AmbientOcclusion float
+---@field SubSurfaceColor FLinearColor
+---@field SubsurfaceProfile FVector
+---@field Opacity float
+---@field ClearCoat float
+---@field ClearCoatRoughness float
+---@field WorldNormal FVector
+---@field BackLit float
+---@field Cloth float
+---@field EyeTangent FVector
+---@field IrisMask float
+---@field IrisDistance float

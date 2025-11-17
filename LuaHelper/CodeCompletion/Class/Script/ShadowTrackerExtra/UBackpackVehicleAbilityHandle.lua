@@ -1,0 +1,21 @@
+---@class UBackpackVehicleAbilityHandle:UBattleItemHandleBase
+---@field OnNewbieGuideSpawn:fun(InNewbieGuideComponent:UNewbieGuideComponent)
+---@field UnRegisterNewbieGuide:fun(InVehicle:ASTExtraVehicleBase)
+---@field RegisterNewbieGuide:fun(InVehicle:ASTExtraVehicleBase)
+---@field ClientRestoreFocusTarget:fun(InVehicle:ASTExtraVehicleBase)
+---@field ClientModifyFocusTarget:fun(InVehicle:ASTExtraVehicleBase)
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field ServerDeactiveFocusTarget:fun()
+---@field ServerActiveFocusTarget:fun()
+---@field ModifyFocusTarget:fun():bool
+---@field IsFocusOnTargetObject:fun(InFocusTarget:UObject):bool
+---@field BackpackComp UBackpackComponent
+---@field BindWeaponSkinID FItemDefineID
+---@field FocusTarget ASTExtraVehicleBase
+---@field WeaponSkinTable FString
+---@field DataTable UUAEDataTable
+---@field ModifyPropertyList ULuaArrayHelper
+---@field bUseForClient bool
+---@field NewbieGuideItems ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UAkAudioBusEffectManagerStrategic:UAssetRefStrategicBase
+---@field BusEffectConfig ULuaMapHelper
+---@field CurrentGameModeID FString

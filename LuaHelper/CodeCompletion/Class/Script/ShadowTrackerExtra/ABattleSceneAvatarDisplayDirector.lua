@@ -1,0 +1,50 @@
+---@class ABattleSceneAvatarDisplayDirector:AUAEAvatarDisplayDirector
+---@field SetDisplayStreamingTextureMipOffset:fun(NewMipOffset:int32,SizeLimited:bool)
+---@field ConstructMVPActionHandle:fun(InMVPActionID:int32):UObject
+---@field ReplaceDefaultCameraAnim:fun(InNewCameraAnimParam:FCameraAnimParam):FCameraAnimParam
+---@field CheckMVPActionCameraAnim:fun(InMVPActionID:int32)
+---@field SetPointLightEnable fun(WorldContextObject:UObject,IsPointLightEnable:bool,PointLightTag:FName)
+---@field SetSkyLightEnable fun(WorldContextObject:UObject,IsSkyLightEnable:bool,SkyLightTag:FName)
+---@field SetDirectionLightEnable fun(WorldContextObject:UObject,IsDirectionLightEnable:bool,DirectionLightTag:FName)
+---@field LogLightState fun(WorldContextObject:UObject)
+---@field CheckLightState fun(WorldContextObject:UObject)
+---@field CheckCameraState fun(WorldContextObject:UObject)
+---@field IsShippingOrTestENV fun():bool
+---@field RecoverLight:fun()
+---@field SwitchAndCacheLight:fun()
+---@field GetMVPAvatarShowSettings:fun(Settings:FAvatarMVPShowSetting):bool,FAvatarMVPShowSetting
+---@field GetAvatarMVPAnimID:fun():int32
+---@field PlayPreformSequence:fun()
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AutoBindingSequence:fun()
+---@field ResetSequencePlaybackLoopSetting:fun(LoopCount:int32)
+---@field PrepareLevelSequence_BP:fun()
+---@field PrepareLevelSequence:fun(SeqKey:int32)
+---@field GetAvatarDisplayInfo:fun(InTargetPlayerName:FString):FBattleSceneAvatarDisplayInfo
+---@field GetFreeDisplayAvatarPoseComponent:fun():UBattleSceneAvatarDisplayPoseComponent
+---@field GetDisplayAvatarPoseComponent:fun(InTargetPlayerName:FString):UBattleSceneAvatarDisplayPoseComponent
+---@field IsCurrentInDisplay:fun():bool
+---@field PlayEmote:fun(InPlayEmoteID:int32):bool
+---@field GetAvatarDisplayActionFlowList:fun(ReturnValue:ULuaArrayHelper)
+---@field StartDirctorActionFlow:fun(InElapsedTime:float,InTotalDisplayTime:float)
+---@field InitDisplayAvatar:fun()
+---@field FinishDirectorDisplay:fun()
+---@field ResetDirector:fun(bForce:bool)
+---@field InitDirector:fun()
+---@field ForceClientMode:fun(InForceClientMode:bool)
+---@field DisplayType EBattleSceneAvatarDisplayType
+---@field DisplayID int32
+---@field TotalDisplayTime float
+---@field AvatarDisplayActionFlowList ULuaArrayHelper
+---@field AvatarDisplayPosList ULuaArrayHelper
+---@field AvatarDisplayInfoList ULuaArrayHelper
+---@field LightCache ULuaMapHelper
+---@field LightSettings FAvatarDisplayLightSettings
+---@field PreformLevelSequence ULevelSequence
+---@field UseLevelSequenceMap bool
+---@field PreformLevelSequenceMap ULuaMapHelper
+---@field bDestroyLevelSpawnedObject uint8
+---@field SequencePlaybackSettings FMovieSceneSequencePlaybackSettings
+---@field LevelSequencePlayer ULevelSequencePlayer
+---@field LevelSequenceActor ALevelSequenceActor

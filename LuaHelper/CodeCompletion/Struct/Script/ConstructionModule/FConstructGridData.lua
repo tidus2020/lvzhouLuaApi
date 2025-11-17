@@ -1,0 +1,7 @@
+---@class FConstructGridData
+---@field GridSize FVector
+---@field GroundTileBaseScale FVector
+---@field DecoBaseScale FVector
+---@field GridCenter FVector
+---@field ValidConstructionAreaMin FVector2D
+---@field ValidConstructionAreaMax FVector2D

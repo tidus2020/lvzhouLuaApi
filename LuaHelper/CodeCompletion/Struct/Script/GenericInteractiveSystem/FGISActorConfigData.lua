@@ -1,0 +1,10 @@
+---@class FGISActorConfigData
+---@field ActionData FGISActorActionData
+---@field CDResetTimePerType float
+---@field MasterCDTime float
+---@field MaxTotalTriggerTimes int32
+---@field MaxTriggerTimesPerPlayer int32
+---@field ActivityCatagory int32
+---@field bSkipInvalidAfterTrigger bool
+---@field RunSide ULuaMapHelper
+---@field OriginalIndexInArray int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorEndOverlap
+---@field Add:fun(Callback:fun(OverlappedActor:AActor,OtherActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OverlappedActor:AActor,OtherActor:AActor),DelegateWrapper:UObject)

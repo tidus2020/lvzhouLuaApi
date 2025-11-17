@@ -1,0 +1,3 @@
+---@class UGlobalMontageSocketAnimCurvesDataAsset:UDataAsset
+---@field RefreshDataAsset:fun()
+---@field MontageCurveMap ULuaMapHelper

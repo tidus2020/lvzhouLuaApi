@@ -1,0 +1,3 @@
+---@class EMontagePlayReturnType
+---@field MontageLength int32
+---@field Duration int32

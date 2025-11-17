@@ -1,0 +1,13 @@
+---@class FAIStatGameState
+---@field bOver bool
+---@field AlivePlayerCount int32
+---@field WinnerState FAIStatWinnerState
+---@field ExecuteTime int32
+---@field TeamPoints ULuaArrayHelper
+---@field bBombed bool
+---@field bExploded bool
+---@field bDefused bool
+---@field Bombpos FVector
+---@field CurrentRound int32
+---@field CurrentStage int32
+---@field SurvivingTeamCount int32

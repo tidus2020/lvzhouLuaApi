@@ -1,0 +1,2 @@
+---@class FTaskExtraInfo
+---@field TalkTime float

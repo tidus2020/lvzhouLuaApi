@@ -1,0 +1,3 @@
+---@class UCurveRotationAdaptDataAsset:UDataAsset
+---@field RotationAssetConfig ULuaArrayHelper
+---@field CurveRootMotionMinAngle float

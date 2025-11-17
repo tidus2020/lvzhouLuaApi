@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_DeviceTCQualityGrade_Low:UAssetRedirectorCondition_DeviceTCQualityGrade

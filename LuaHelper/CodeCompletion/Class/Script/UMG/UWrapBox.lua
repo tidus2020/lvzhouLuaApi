@@ -1,0 +1,6 @@
+---@class UWrapBox:UPanelWidget
+---@field AddChildWrapBox:fun(Content:UWidget):UWrapBoxSlot
+---@field SetInnerSlotPadding:fun(InPadding:FVector2D)
+---@field InnerSlotPadding FVector2D
+---@field WrapWidth float
+---@field bExplicitWrapWidth bool

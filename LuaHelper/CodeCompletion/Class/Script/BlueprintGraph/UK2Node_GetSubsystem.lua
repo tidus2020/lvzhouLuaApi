@@ -1,0 +1,2 @@
+---@class UK2Node_GetSubsystem:UK2Node
+---@field CustomClass UClass

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CachedBoneTransform:UAnimGraphNode_Base
+---@field Node FAnimNode_CachedBoneTransform

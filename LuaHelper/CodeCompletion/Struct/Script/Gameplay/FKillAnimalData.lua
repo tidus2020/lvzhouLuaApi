@@ -1,0 +1,3 @@
+---@class FKillAnimalData
+---@field AnimalType uint8
+---@field KillNum int32

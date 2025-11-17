@@ -1,0 +1,4 @@
+---@class EConditionType
+---@field MaxHealth int32
+---@field MinHealth int32
+---@field UsingMachineGun int32

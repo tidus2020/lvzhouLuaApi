@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCurrentPlayerKillNumChangedDelegate
+---@field Add:fun(Callback:fun(KillCount:int32,bIsAI:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillCount:int32,bIsAI:bool),DelegateWrapper:UObject)

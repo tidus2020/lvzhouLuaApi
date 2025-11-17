@@ -1,0 +1,6 @@
+---@class UMassiveEntitySkillAction_PlayAnim:UMassiveEntitySkillAction
+---@field AnimState eMEAnimationState
+---@field StopAnimState eMEAnimationState
+---@field bFaceToTarget bool
+---@field TimeRate float
+---@field AttackMontages ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_UpdateScreenAppearanceParameters:USTExtraBuffAction
+---@field bAllScreenAppearance bool
+---@field AppearanceName FName
+---@field ParametersCurve ULuaArrayHelper

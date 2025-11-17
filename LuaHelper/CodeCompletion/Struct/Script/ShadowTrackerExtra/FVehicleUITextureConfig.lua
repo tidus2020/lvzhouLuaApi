@@ -1,0 +1,4 @@
+---@class FVehicleUITextureConfig
+---@field ButtonConfig ULuaArrayHelper
+---@field ImageConfig ULuaArrayHelper
+---@field TextConfig ULuaArrayHelper

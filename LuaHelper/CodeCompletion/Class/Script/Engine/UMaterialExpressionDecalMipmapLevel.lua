@@ -1,0 +1,4 @@
+---@class UMaterialExpressionDecalMipmapLevel:UMaterialExpression
+---@field TextureSize FExpressionInput
+---@field ConstWidth float
+---@field ConstHeight float

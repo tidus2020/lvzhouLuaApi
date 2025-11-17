@@ -1,0 +1,4 @@
+---@class UBattleEquipComponent:UActorComponent
+---@field GetPlayerEquipIDList:fun():ULuaArrayHelper
+---@field RemoveEquipFromPlayerEquipList:fun(EquipID:int32,InstanceID:int32):bool
+---@field ADDEquipToPlayerEquipList:fun(EquipID:int32,IsAddEquipList:bool):bool

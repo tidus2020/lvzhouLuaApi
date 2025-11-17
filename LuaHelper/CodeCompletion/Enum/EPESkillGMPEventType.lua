@@ -1,0 +1,16 @@
+---@class EPESkillGMPEventType
+---@field AttributeChanged int32
+---@field PawnPreTakeDamage int32
+---@field PawnPostTakeDamage int32
+---@field PawnKilled int32
+---@field MobPreTakeDamage int32
+---@field MobPostTakeDamage int32
+---@field MobKilled int32
+---@field SkillCast int32
+---@field StateChanged int32
+---@field WeaponReload int32
+---@field WeaponFire int32
+---@field WeaponStopFire int32
+---@field WeaponSwitch int32
+---@field WeaponScopeIn int32
+---@field WeaponScopeOut int32

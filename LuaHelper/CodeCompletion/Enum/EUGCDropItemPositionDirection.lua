@@ -1,0 +1,4 @@
+---@class EUGCDropItemPositionDirection
+---@field DropItemPositionDirection_Random int32 @ 掉落物选点方式
+---@field DropItemPositionDirection_PseudoRandom int32 @ 掉落物选点方式
+---@field DropItemPositionDirection_FacePlayer int32 @ 掉落物选点方式

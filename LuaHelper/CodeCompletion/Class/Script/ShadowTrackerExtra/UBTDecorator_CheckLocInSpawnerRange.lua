@@ -1,0 +1,3 @@
+---@class UBTDecorator_CheckLocInSpawnerRange:UBTDecorator
+---@field TargetLoc FBlackboardKeySelector
+---@field SpawnerActor FBlackboardKeySelector

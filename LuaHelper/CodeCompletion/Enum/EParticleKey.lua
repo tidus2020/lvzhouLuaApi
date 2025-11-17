@@ -1,0 +1,5 @@
+---@class EParticleKey
+---@field Activate int32
+---@field Deactivate int32
+---@field Trigger int32
+---@field Loading int32

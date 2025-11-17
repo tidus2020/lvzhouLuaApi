@@ -1,0 +1,3 @@
+---@class EServerType
+---@field DIRECT int32
+---@field PROXY int32

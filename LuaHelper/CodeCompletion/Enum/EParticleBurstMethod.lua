@@ -1,0 +1,4 @@
+---@class EParticleBurstMethod
+---@field EPBM_Instant int32
+---@field EPBM_Interpolated int32
+---@field EPBM_MAX int32

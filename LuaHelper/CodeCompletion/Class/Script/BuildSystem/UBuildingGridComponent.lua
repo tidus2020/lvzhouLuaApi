@@ -1,0 +1,3 @@
+---@class UBuildingGridComponent:UBoxComponent
+---@field CollisionProfileName FName
+---@field BuildCenterOffset FVector

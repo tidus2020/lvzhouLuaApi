@@ -1,0 +1,4 @@
+---@class FAudio3dQueueInfo
+---@field _InWeakActor AActor
+---@field AudioEvent3D UAkAudioEvent
+---@field PlayTime float

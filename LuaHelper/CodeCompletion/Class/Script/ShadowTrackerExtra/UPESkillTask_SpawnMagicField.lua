@@ -1,0 +1,8 @@
+---@class UPESkillTask_SpawnMagicField:UPESkillTaskPeriod
+---@field MagicFieldClass UClass
+---@field SpawnTarget EPESkillSpawnTargetType
+---@field Offset FTransform
+---@field DestroyOnTaskEnd bool
+---@field IntervalOverride FFloatGetter
+---@field DurationOverride FFloatGetter
+---@field SpawnedMagicFields ULuaArrayHelper

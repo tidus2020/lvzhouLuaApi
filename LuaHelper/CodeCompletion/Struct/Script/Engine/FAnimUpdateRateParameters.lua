@@ -1,0 +1,21 @@
+---@class FAnimUpdateRateParameters
+---@field UpdateRate int32
+---@field EvaluationRate int32
+---@field bInterpolateSkippedFrames uint8
+---@field bShouldUseLodMap uint8
+---@field bShouldUseMinLod uint8
+---@field bSkipUpdate uint8
+---@field bSkipEvaluation uint8
+---@field TickedPoseOffestTime float
+---@field AdditionalTime float
+---@field BaseNonRenderedUpdateRate int32
+---@field BaseNonRenderedUpdateRateHigh int32
+---@field MaxDistFromMainChar float
+---@field BaseVisibleDistanceFactorThesholds ULuaArrayHelper
+---@field BaseVisibleDistanceFactorSkipNum int32
+---@field MinEvaluationRate int32
+---@field LockAnimUpdateRate int32
+---@field EnableUROInterpolation bool
+---@field LODToFrameSkipMap ULuaMapHelper
+---@field MaxEvalRateForInterpolation int32
+---@field ShiftBucket EUpdateRateShiftBucket

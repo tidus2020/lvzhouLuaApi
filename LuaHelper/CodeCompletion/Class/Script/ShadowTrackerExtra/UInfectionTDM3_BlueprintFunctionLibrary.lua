@@ -1,0 +1,3 @@
+---@class UInfectionTDM3_BlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetCharacterInfectCamp fun(CurType:EInfectionPlayerInfectType):uint8
+---@field IsSameTeam fun(OwnerPawn:ASTExtraBaseCharacter,Character:ASTExtraBaseCharacter):bool

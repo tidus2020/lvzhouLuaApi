@@ -1,0 +1,6 @@
+---@class FHitEventsNet
+---@field HitedInstancesID ULuaArrayHelper
+---@field VersionID int32
+---@field IndexLastRep int32
+---@field ClientVersionID int32
+---@field LastRepFrame uint64

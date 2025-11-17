@@ -1,0 +1,3 @@
+---@class FVehicleGenerateStatisticsData
+---@field VehicleSpotStatisticsData ULuaArrayHelper
+---@field VehicleClassStatisticsData ULuaMapHelper

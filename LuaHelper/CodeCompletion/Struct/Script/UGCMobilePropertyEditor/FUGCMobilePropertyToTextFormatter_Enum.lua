@@ -1,0 +1,2 @@
+---@class FUGCMobilePropertyToTextFormatter_Enum
+---@field EnumValueToTextMap ULuaMapHelper

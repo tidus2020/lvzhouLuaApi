@@ -1,0 +1,3 @@
+---@class UTestBTDecorator_DelayedAbort:UBTDecorator
+---@field DelayTicks int32
+---@field bOnlyOnce bool

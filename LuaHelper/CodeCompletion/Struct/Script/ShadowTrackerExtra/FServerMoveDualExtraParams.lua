@@ -1,0 +1,21 @@
+---@class FServerMoveDualExtraParams
+---@field ClientWorldTime float
+---@field MaxMoveSpeed float
+---@field PendingClientVelocity FVector_NetQuantize10
+---@field ClientVelocity FVector_NetQuantize10
+---@field CustomFlag uint8
+---@field PendingCustomFlag uint8
+---@field ClientSysRelativeTime float
+---@field PendingClientSysRelativeTime float
+---@field JumpCount uint8
+---@field PendingJumpCount uint8
+---@field CustmoMovementParam ULuaArrayHelper
+---@field PendingCustmoMovementParam ULuaArrayHelper
+---@field CriticalVerifyParams_PendingMove FServerMoveExtraParams_CriticalVerify
+---@field CriticalVerifyParams_NewMove FServerMoveExtraParams_CriticalVerify
+---@field ServerMoveID uint16
+---@field ClientPredictionLocation FVector_NetQuantize10
+---@field UserFloorInfoParams_PendingMove FUserFloorInfoParams
+---@field UserFloorInfoParams_NewMove FUserFloorInfoParams
+---@field ImpactedComponent UPrimitiveComponent
+---@field PendingImpactedComponent UPrimitiveComponent

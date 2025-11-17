@@ -1,0 +1,4 @@
+---@class ESplineRouteType
+---@field None int32
+---@field Straight int32
+---@field Circle int32

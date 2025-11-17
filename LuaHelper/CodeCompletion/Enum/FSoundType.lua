@@ -1,0 +1,4 @@
+---@class FSoundType
+---@field ESoundMove int32
+---@field ESoundFire int32
+---@field ESoundVehicle int32

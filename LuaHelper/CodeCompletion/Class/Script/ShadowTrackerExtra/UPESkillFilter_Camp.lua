@@ -1,0 +1,2 @@
+---@class UPESkillFilter_Camp:UPESkillFilter
+---@field FilterCamp ECampRelation

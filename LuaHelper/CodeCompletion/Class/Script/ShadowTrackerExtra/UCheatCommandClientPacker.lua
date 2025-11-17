@@ -1,0 +1,14 @@
+---@class UCheatCommandClientPacker:UBlueprintFunctionLibrary
+---@field PackAndPushCommand_SetNeonCreation fun(InCommandTriggerObj:UObject,CommandType:int32,InIsOpen:int32):bool
+---@field PackAndPushCommand_SetGlobalTimeDilation fun(InCommandTriggerObj:UObject,NewTimeDilation:float):bool
+---@field PackAndPushCommand_CameraFreeMove fun(InCommandTriggerObj:UObject,InIsCameraFreeMove:int32):bool
+---@field PackAndPushCommand_SetPlayerProperty fun(InCommandTriggerObj:UObject,InPlayerCheatProperty:FPlayerCheatProperty):bool
+---@field PackAndPushCommand_SetInvincible fun(InCommandTriggerObj:UObject,InIsInvincible:int32):bool
+---@field PackAndPushCommand_AirDrop fun(InCommandTriggerObj:UObject,InAirDropLocation:FVector2D,InAirDropType:int32,InAirDropDelay:float):bool
+---@field PackAndPushCommand_AirAttack fun(InCommandTriggerObj:UObject,InAirAttackLocation:FVector,InAirAttackRadius:float,InAirAttackDelay:float):bool
+---@field PackAndPushCommand_SetVehicleMaxRPMScale fun(InCommandTriggerObj:UObject,InMaxRPMScale:float):bool
+---@field PackAndPushCommand_SetVehicleTorqueScale fun(InCommandTriggerObj:UObject,InTorqueScale:float):bool
+---@field PackAndPushCommand_SpawnVehicle fun(InCommandTriggerObj:UObject,InVehicleID:int32,InVehicleHP:float):bool
+---@field PackAndPushCommand_AddItem fun(InCommandTriggerObj:UObject,InItemID:int32,InItemCount:int32):bool
+---@field PackAndPushCommand_MoveTo fun(InCommandTriggerObj:UObject,InMoveLocation:FVector):bool
+---@field PushCheatCommand fun(InCommandTriggerObj:UObject,InCheatCommandInfo:FCheatCommandInfo):bool

@@ -1,0 +1,11 @@
+---@class UAESkillAction_MaintenanceVehicle:UUAESkillAction
+---@field RunOnServer bool
+---@field PercentValue float
+---@field FixTire bool
+---@field bUseBlackBoardKeyValue_Car bool
+---@field CarBlackBoardKey FUAEBlackboardKeySelector
+---@field bReportSkillCastInfo bool
+---@field HeroID int32
+---@field SkillID int32
+---@field HPRecoverRecordName FString
+---@field TireRepairRecordName FString

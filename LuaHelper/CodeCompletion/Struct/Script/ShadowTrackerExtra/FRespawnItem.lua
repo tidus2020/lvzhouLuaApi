@@ -1,0 +1,3 @@
+---@class FRespawnItem
+---@field ItemTableID int32
+---@field Count int32

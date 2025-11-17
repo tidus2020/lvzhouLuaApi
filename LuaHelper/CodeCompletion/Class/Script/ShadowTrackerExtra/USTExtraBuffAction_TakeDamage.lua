@@ -1,0 +1,7 @@
+---@class USTExtraBuffAction_TakeDamage:USTExtraBuffAction
+---@field IntervalTime float
+---@field DamageValue float
+---@field DamageTypeClass UClass
+---@field bUseRadialDamage bool
+---@field ItemID int32
+---@field ExplosionRadius float

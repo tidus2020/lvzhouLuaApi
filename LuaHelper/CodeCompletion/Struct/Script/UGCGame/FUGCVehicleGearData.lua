@@ -1,0 +1,4 @@
+---@class FUGCVehicleGearData
+---@field Ratio float
+---@field DownRatio float
+---@field UpRatio float

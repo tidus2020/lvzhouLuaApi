@@ -1,0 +1,3 @@
+---@class UDEPRECATED_K2Node_GetSequenceBindings:UK2Node
+---@field BindingGuids ULuaArrayHelper
+---@field Sequence UMovieSceneSequence

@@ -1,0 +1,18 @@
+---@class USpotSceneComponent:UItemSceneComponent
+---@field LineTraceSingle:fun(WorldContextObject:UObject,Start:FVector,End:FVector,bTraceComplex:bool,ActorsToIgnore:ULuaArrayHelper,OutHit:FHitResult,bIgnoreSelf:bool):bool,FHitResult
+---@field IsSpotValid:fun():bool
+---@field SetSpotValid:fun(Valid:bool)
+---@field GenerateActor:fun(ActorClass:UClass,ActorLocation:FVector,ActorRotator:FRotator,SpawnActorCollisionHandlingMethod:ESpawnActorCollisionHandlingMethod,ItemData:FItemGenerateSpawnClass):AActor,FVector,FRotator
+---@field GenerateSpot:fun():bool
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field bGenereateSpreadSpot bool
+---@field SpotCookSpreadParam FSpotCookSpreadParam
+---@field SpotType ESpotType
+---@field HalfHeight float
+---@field SpotProbability int32
+---@field WorldCompositionID int32
+---@field bRepeatGenerateItem bool
+---@field bIsSpotValid bool
+---@field LineOffsetZ float

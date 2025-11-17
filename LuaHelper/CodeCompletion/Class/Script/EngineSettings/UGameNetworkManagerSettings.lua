@@ -1,0 +1,12 @@
+---@class UGameNetworkManagerSettings:UObject
+---@field MinDynamicBandwidth int32
+---@field MaxDynamicBandwidth int32
+---@field TotalNetBandwidth int32
+---@field BadPingThreshold int32
+---@field bIsStandbyCheckingEnabled uint8
+---@field StandbyRxCheatTime float
+---@field StandbyTxCheatTime float
+---@field PercentMissingForRxStandby float
+---@field PercentMissingForTxStandby float
+---@field PercentForBadPing float
+---@field JoinInProgressStandbyWaitTime float

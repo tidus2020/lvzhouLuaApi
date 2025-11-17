@@ -1,0 +1,6 @@
+---@class FSingleParticleConfigInfo
+---@field ParticleSystemPath FSoftObjectPath
+---@field ParticleSystemTransform FTransform
+---@field SocketName FName
+---@field ParticleSystemObject UParticleSystem
+---@field PSC UParticleSystemComponent

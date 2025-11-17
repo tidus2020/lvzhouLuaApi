@@ -1,0 +1,20 @@
+---@class AGameStateBase:AInfo
+---@field OnRep_PauseInfo:fun()
+---@field GetPlayerRespawnDelay:fun(Controller:AController):float
+---@field GetPlayerStartTime:fun(Controller:AController):float
+---@field HasMatchStarted:fun():bool
+---@field HasBegunPlay:fun():bool
+---@field GetServerWorldTimeSecondsForReplay:fun():float
+---@field GetServerWorldTimeSeconds:fun():float
+---@field PauseStateDelegate__DelegateSignature:fun(bIsPause:bool)
+---@field GameModeClass UClass
+---@field AuthorityGameMode AGameModeBase
+---@field SpectatorClass UClass
+---@field PlayerArray ULuaArrayHelper
+---@field bReplicatedHasBegunPlay bool
+---@field ReplicatedWorldTimeSeconds float
+---@field ServerWorldTimeSecondsDelta float
+---@field ServerWorldTimeSecondsUpdateFrequency float
+---@field bRecordControllerReplay bool
+---@field PauseInfo bool
+---@field OnPauseState ULuaMulticastDelegateOnPauseState

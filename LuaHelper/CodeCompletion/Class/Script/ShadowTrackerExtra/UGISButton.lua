@@ -1,0 +1,24 @@
+---@class UGISButton:UUAEUserWidget
+---@field SetResourceStylByImage:fun(InImage:UImage)
+---@field SetResourceStyle:fun(InSlateBrush:FSlateBrush)
+---@field OnPullTrigger:fun(PlayerController:APlayerController,GISActorInstanceID:int32,GISActorTypeID:int32)
+---@field ShouldHideButton:fun():bool
+---@field OnButtonClicked:fun()
+---@field OnInitCompleted:fun()
+---@field GetSprite:fun():UObject
+---@field SkillLoaded:fun()
+---@field SpriteLoaded:fun()
+---@field Init:fun()
+---@field ButtonInstanceID int32
+---@field AssociatedGISActorInstances ULuaArrayHelper
+---@field ButtonTypeID int32
+---@field LoadedSkillClass UClass
+---@field BaseRow int32
+---@field bNotTriggerByInteract bool
+---@field CreationParam FGISButtonCreationParam
+---@field OnGISButtonPressed ULuaMulticastDelegateOnGISButtonPressed
+---@field OnShouldHideChanged ULuaMulticastDelegateOnShouldHideChanged
+---@field Manager UGISButtonManager
+---@field SpritePrivateResourceObject UObject
+---@field OwnerActor AActor
+---@field SelfPlayerController APlayerController

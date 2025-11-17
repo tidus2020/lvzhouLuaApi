@@ -1,0 +1,3 @@
+---@class FRootCurveEvent
+---@field EventTimers float
+---@field EventNames FName

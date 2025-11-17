@@ -1,0 +1,5 @@
+---@class FLostTomb_RoomLevel
+---@field CacheIndex int32
+---@field LevelName ULuaArrayHelper
+---@field OffsetYaw float
+---@field MiniMap UTexture

@@ -1,0 +1,4 @@
+---@class EListenEscMethod
+---@field None int32
+---@field Listen int32
+---@field NotListen int32

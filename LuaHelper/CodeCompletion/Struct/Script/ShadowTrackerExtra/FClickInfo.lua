@@ -1,0 +1,9 @@
+---@class FClickInfo
+---@field CheckFunction FClick_CheckFunctionName
+---@field ExcuteFunction FClick_ExcuteFunctionName
+---@field UIInfo FClickUIInfo
+---@field ExtraMessage FString
+---@field GlobalCD float
+---@field ID int32
+---@field TlogID int32
+---@field bIgnoreScopeInteractionGetBehavior bool

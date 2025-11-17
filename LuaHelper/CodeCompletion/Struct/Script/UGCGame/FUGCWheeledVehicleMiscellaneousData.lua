@@ -1,0 +1,9 @@
+---@class FUGCWheeledVehicleMiscellaneousData
+---@field DragCoefficient float
+---@field BrakeTorqueBase float
+---@field BrakeTorqueCoefficient float
+---@field HandBrakeTorqueBase float
+---@field HandBrakeTorqueCoefficient float
+---@field ThrottleInputRate FVehicleInputRate
+---@field BrakeInputRate FVehicleInputRate
+---@field HandbrakeInputRate FVehicleInputRate

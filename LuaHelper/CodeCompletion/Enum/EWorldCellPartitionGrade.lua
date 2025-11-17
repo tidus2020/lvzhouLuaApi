@@ -1,0 +1,4 @@
+---@class EWorldCellPartitionGrade
+---@field Default int32
+---@field Grade_Big int32
+---@field Grade_Largest int32

@@ -1,0 +1,4 @@
+---@class UBTService_ChooseFightbackEnemy:UBTService
+---@field SensedRadius float
+---@field EquipWeaponSensedRadius float
+---@field EmergencyRadius float

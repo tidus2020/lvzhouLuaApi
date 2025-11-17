@@ -1,0 +1,2 @@
+---@class FRpcMessage
+---@field CallId FGuid

@@ -1,0 +1,3 @@
+---@class UTriggerEvent:UObject
+---@field EventInstigator UObject
+---@field RelevantListener ULuaMapHelper

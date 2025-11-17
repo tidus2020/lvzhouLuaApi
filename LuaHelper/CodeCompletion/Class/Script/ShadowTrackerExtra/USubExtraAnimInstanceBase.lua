@@ -1,0 +1,5 @@
+---@class USubExtraAnimInstanceBase:USubAnimInstanceBase
+---@field SetParentAnimInstance:fun(InParentAnimInstance:UAnimInstance)
+---@field C_ParentExtraAnimInstanceBase USTExtraAnimInstanceBase
+---@field C_ParentExtraAnimInstance USTExtraAnimInstance
+---@field C_OwnerBaseCharacter ASTExtraBaseCharacter

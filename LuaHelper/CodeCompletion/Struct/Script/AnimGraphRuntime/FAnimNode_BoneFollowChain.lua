@@ -1,0 +1,15 @@
+---@class FAnimNode_BoneFollowChain
+---@field BasePose FPoseLink
+---@field ToParentDisTolerence int32
+---@field ToParentMaxDisTolerence int32
+---@field bLeaderBoneMoveFromAnim bool
+---@field bClearParentBonePathWhenNoMove bool
+---@field bEnableTerrainAdaptFeature bool
+---@field TerrainTraceStart float
+---@field TerrainTraceEnd float
+---@field ToParentRotationScale float
+---@field bLerpBoneRotaion bool
+---@field bLerpBoneRotaionCalcCurFrameBoneTransform bool
+---@field MaxBonePathRecordBufferSize int32
+---@field LeaderBone FBoneReference
+---@field FollowBoneList ULuaArrayHelper

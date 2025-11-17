@@ -1,0 +1,5 @@
+---@class FUGCItemData
+---@field ItemTargetClasses ULuaArrayHelper
+---@field JsonData FString
+---@field TemplateName FString
+---@field JsonKeyToSoftObjectPaths ULuaMapHelper

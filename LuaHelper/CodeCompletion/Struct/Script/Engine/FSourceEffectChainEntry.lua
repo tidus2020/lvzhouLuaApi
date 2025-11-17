@@ -1,0 +1,3 @@
+---@class FSourceEffectChainEntry
+---@field Preset USoundEffectSourcePreset
+---@field bBypass uint8

@@ -1,0 +1,42 @@
+---@class UUGCM_RTEFunc_Actor:UUGCM_RTEFunctionBase
+---@field HandlePropertyPostChangeWithArg:fun(InActor:AActor,EventArgs:FUGCMobilePropertyChangedEventArgs)
+---@field HandlePropertyPreChangeWithArg:fun(InActor:AActor,EventArgs:FUGCMobilePropertyChangedEventArgs)
+---@field HandlePropertyChange:fun(InActor:AActor)
+---@field DoFreeMove:fun(InTar:AActor,InScreenPosition:FVector2D,IsDPIPoint:bool,NeedCheckBoundBox:bool)
+---@field CreateActorSyncEnd:fun(bForceEnd:bool)
+---@field GetCombinationAllActor:fun(InActor:AActor,InCludeLinkActor:bool,InCludeCombineActor:bool):ULuaArrayHelper
+---@field IsActorInCombination:fun(InActor:AActor):bool
+---@field IsCombinationActor:fun(InActor:AActor):bool
+---@field ActorHasNotDoFlag:fun(InActor:AActor,InNotDoMask:int32):bool
+---@field GetActorItemID:fun(InActor:AActor):int32
+---@field ActorHasState:fun(InActor:AActor,InStateType:ERTEActorStateType):bool
+---@field GetBindRelationAllActors:fun(InTargetActor:AActor,OutActorList:ULuaArrayHelper,InCludeLinkActor:bool):ULuaArrayHelper
+---@field PostAddActorState:fun(InActor:AActor,InStateType:ERTEActorStateType)
+---@field AddActorState:fun(InActor:AActor,InStateType:ERTEActorStateType,InUpdateEffect:bool,InCheckChild:bool)
+---@field PreAddActorState:fun(InActor:AActor,InStateType:ERTEActorStateType)
+---@field RemoveActorState:fun(InActor:AActor,InStateType:ERTEActorStateType,InUpdateEffect:bool,InCheckChild:bool)
+---@field GetActorBindRelation:fun(InActor:AActor):ERTEActorBindRelationType
+---@field IsValidActorInstanceID:fun(InInstanceID:int32):bool
+---@field ApplyCurrentActorImage:fun(IsNewData:bool)
+---@field RemoveActorImage:fun(InOperateResult:FRTEOperateResult):bool
+---@field CreateActorImage:fun(InActorList:ULuaArrayHelper,ImageType:EObjectImageType,InAppendToIndex:int32):FRTEOperateResult
+---@field PostRemoveActorList:fun(InActorList:ULuaArrayHelper,checkLinkActor:bool)
+---@field RemoveActorList:fun(InActorList:ULuaArrayHelper,checkLinkActor:bool):ULuaArrayHelper
+---@field PreRemoveActorList:fun(InActorList:ULuaArrayHelper,checkLinkActor:bool)
+---@field PostRemoveActor:fun(InActor:AActor)
+---@field RemoveActor:fun(InActor:AActor,forceRemove:bool,checkLinkActor:bool):bool
+---@field PreRemoveActor:fun(InActor:AActor)
+---@field HandleRemoveActor:fun(InActor:AActor)
+---@field HandleSpawnActor:fun(InActor:AActor)
+---@field FindActorWithInstanceID:fun(InInstanceID:int32):AActor
+---@field GetParentActorList:fun(InActor:AActor,InCheckSelfCreate:bool,OutChildActorList:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveActorAddImageResult FRTEOperateResult
+---@field bIsInRemoveActorList bool
+---@field bPauseCreateImage bool
+---@field CachedInput UUGCM_RTEFunc_Input
+---@field CachedMapFunc UUGCM_RTEFunc_Map
+---@field OwnerPc ASTExtraPlayerController
+---@field ChacedUIActorImage UUGCMobile_RTEActorImage
+---@field Luapath FString
+---@field TempCombineActorList ULuaArrayHelper
+---@field StartMultiPropertyModify bool

@@ -1,0 +1,4 @@
+---@class FPlayerPetInfo
+---@field PetID int32
+---@field Park_Visible bool
+---@field Park_Teammate_Visible bool

@@ -1,0 +1,9 @@
+---@class Template_BulletBase_ItemHandle_C:UUGCBattleItemHandleBase
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field CreateWrapperOnGround:fun(Count:int32,Reason:EBattleItemDropReason)
+---@field UGC_GetItemSubType:fun():int32
+---@field UGC_GetItemType:fun():int32
+---@field UGCWrapperClass UClass
+---@field OwningPC AController
+---@field BackpackComp UBackpackComponent

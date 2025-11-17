@@ -1,0 +1,64 @@
+---@class UUGCMobileMotionComponent:UActorComponent
+---@field GetValidConfigDataNum:fun():int32
+---@field ResetUnusedDataForSerialize:fun()
+---@field LuaOnMotionPostSerialize:fun()
+---@field LuaOnMotionPreSerialize:fun()
+---@field GetRunningMotionCenterOffset:fun():FVector
+---@field InitRunningDataList:fun()
+---@field ClientCheckMotionSyncData:fun(SyncData:FUGCMobileMotionSyncData)
+---@field SetMotionStatusOnActor:fun(Target:AActor)
+---@field SetMotionCenterOffset:fun(Target:AActor,MotionCenterOffset:FVector)
+---@field ResetMotionCenterOffset:fun(Target:AActor)
+---@field ApplyMotionCenterOffset:fun(Target:AActor)
+---@field GetLuaModule:fun():FString
+---@field GetStartStopFlowDataByIndexName:fun(IndexName:FName,Result:FUGCMobileMotionStartStopFlowData):bool,FUGCMobileMotionStartStopFlowData
+---@field GetPointVelocity:fun(WorldPoint:FVector,TargetComponent:USceneComponent):FVector
+---@field ReceiveEventTest:fun(Event:int32)
+---@field ClientAutoStart:fun(StartTime:double)
+---@field ReceiveEvent:fun(Event:uint32)
+---@field UnregisterEvents:fun()
+---@field RegisterEvents:fun()
+---@field UpdateAngularInRunningData:fun()
+---@field UpdateVelocityInRunningData:fun()
+---@field UnregisterRunningActions:fun()
+---@field RegisterRunningActions:fun()
+---@field UnregisterMotionActions:fun()
+---@field RegisterMotionActions:fun()
+---@field ApplyStartData:fun(SyncData:FUGCMobileMotionStartData)
+---@field ApplySyncData_Net:fun(SyncData:FUGCMobileMotionSyncData_Net)
+---@field GetSyncData_Net:fun(SyncData:FUGCMobileMotionSyncData_Net):FUGCMobileMotionSyncData_Net
+---@field ApplySyncData:fun(SyncData:FUGCMobileMotionSyncData)
+---@field GetSyncData:fun(SyncData:FUGCMobileMotionSyncData,bContainAutoStart:bool):FUGCMobileMotionSyncData
+---@field OnSync:fun()
+---@field NeedSync:fun():bool
+---@field CallTickComponent:fun(DeltaTime:float)
+---@field GetMotionIndex:fun(ConfigID:int32,IsDynamic:bool):int32
+---@field ResetMotion:fun(ConfigID:int32)
+---@field PauseMotion:fun(ConfigID:int32)
+---@field StartMotion:fun(ConfigID:int32)
+---@field StartSingleMotion:fun(ConfigID:int32)
+---@field StartPlayMotionMachine:fun(bForceStart:bool)
+---@field ClearDynamicMotionData:fun()
+---@field EndPlayMap:fun(EnvType:EUGCMobileEnvType)
+---@field InitMotion:fun(EnvType:EUGCMobileEnvType)
+---@field Destroy:fun()
+---@field TryStartMotion:fun(EnvType:EUGCMobileEnvType)
+---@field BeginPlayMap:fun(EnvType:EUGCMobileEnvType)
+---@field IsMoving:fun():bool
+---@field Movable:fun():bool
+---@field CenterComponent UUGCMobileMotionDataCenterComponent
+---@field MotionCenter FVector
+---@field ConfigDataList ULuaArrayHelper
+---@field CachedConfigDataList ULuaArrayHelper
+---@field DynamicDataList ULuaArrayHelper
+---@field RunningDataList ULuaArrayHelper
+---@field MotionMachineList ULuaArrayHelper
+---@field SimpleEditorTest bool
+---@field MoveStateChange ULuaMulticastDelegateMoveStateChange
+---@field bIsMoving bool
+---@field bMotionAuthority bool
+---@field AlignTimeComp UCustomAlignTimeComponent
+---@field bInitRunData bool
+---@field SyncDataVersionTime double
+---@field bStarted bool
+---@field Transformer UUGCMobileTransformer

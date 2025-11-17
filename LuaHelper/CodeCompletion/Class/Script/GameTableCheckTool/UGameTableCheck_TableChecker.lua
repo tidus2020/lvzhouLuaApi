@@ -1,0 +1,9 @@
+---@class UGameTableCheck_TableChecker:UObject
+---@field RemarkName FString
+---@field TableName FString
+---@field OuterTable FString
+---@field OuterField FString
+---@field bRowMustExist bool
+---@field bLogValue bool
+---@field NotifyAuthorData FGameTableCheckNotifyAuthor
+---@field FieldCheckList ULuaArrayHelper

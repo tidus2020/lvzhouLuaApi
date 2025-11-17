@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMaxKillerStateChanged
+---@field Add:fun(Callback:fun(MaxKillerState:EFatalDamageMaxKillStatus),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MaxKillerState:EFatalDamageMaxKillStatus),DelegateWrapper:UObject)

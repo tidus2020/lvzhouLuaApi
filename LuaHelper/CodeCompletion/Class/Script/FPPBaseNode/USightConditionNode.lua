@@ -1,0 +1,3 @@
+---@class USightConditionNode:USightExecutionNode
+---@field FailNodeResult EConditionNodeResult
+---@field bIsInEnterCondition bool

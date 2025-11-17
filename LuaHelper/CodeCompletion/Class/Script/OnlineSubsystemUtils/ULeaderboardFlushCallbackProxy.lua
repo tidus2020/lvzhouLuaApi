@@ -1,0 +1,4 @@
+---@class ULeaderboardFlushCallbackProxy:UObject
+---@field CreateProxyObjectForFlush fun(PlayerController:APlayerController,SessionName:FName):ULeaderboardFlushCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

@@ -1,0 +1,2 @@
+---@class UBTDecorator_Cooldown:UBTDecorator
+---@field CoolDownTime float

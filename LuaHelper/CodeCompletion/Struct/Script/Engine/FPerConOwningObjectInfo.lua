@@ -1,0 +1,3 @@
+---@class FPerConOwningObjectInfo
+---@field Actor AActor
+---@field Channel UActorChannel

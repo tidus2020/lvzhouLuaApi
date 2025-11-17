@@ -1,0 +1,6 @@
+---@class EPlayerCameraMode
+---@field PCM_Normal int32
+---@field PCM_Near int32
+---@field PCM_Aim int32
+---@field PCM_Plane int32
+---@field PCM_FPP int32

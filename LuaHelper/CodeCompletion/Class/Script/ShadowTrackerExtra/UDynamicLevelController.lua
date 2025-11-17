@@ -1,0 +1,7 @@
+---@class UDynamicLevelController:UDynamicWeatherController
+---@field DynamicLevelName FName
+---@field bAutoUnloadLevel bool
+---@field bUseLocalPlayerLocation bool
+---@field PlayerLocationOffset FTransform
+---@field bUseWorldLocation bool
+---@field WorldLocationOffset FTransform

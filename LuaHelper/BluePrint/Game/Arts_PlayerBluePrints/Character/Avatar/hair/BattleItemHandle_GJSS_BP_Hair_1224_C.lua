@@ -1,0 +1,1 @@
+---@class BattleItemHandle_GJSS_BP_Hair_1224_C:BattleItemHandle_AvatarBP_C

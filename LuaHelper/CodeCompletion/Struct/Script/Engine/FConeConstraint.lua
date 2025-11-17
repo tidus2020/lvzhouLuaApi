@@ -1,0 +1,5 @@
+---@class FConeConstraint
+---@field Swing1LimitDegrees float
+---@field Swing2LimitDegrees float
+---@field Swing1Motion EAngularConstraintMotion
+---@field Swing2Motion EAngularConstraintMotion

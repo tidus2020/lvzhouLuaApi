@@ -1,0 +1,18 @@
+---@class AFlowerLantern:AUAERegionActor
+---@field K2_OnBulletHit:fun()
+---@field OnImpactFlowerLantern:fun(PlayerKey:FString)
+---@field OnRep_IsInCDTime:fun()
+---@field OnActorOverlap:fun()
+---@field GetFlowerLanternMgr:fun():AFlowerLanternMgr
+---@field LanternMesh UStaticMeshComponent
+---@field LanternBounds UBoxComponent
+---@field bIsInCDTime bool
+---@field MoveSpeed float
+---@field MovePath ULuaArrayHelper
+---@field MoveInterval float
+---@field SourceLoc FVector
+---@field MoveTime float
+---@field CurMoveIndex int32
+---@field RotatingSpeed float
+---@field bIsRotating bool
+---@field CheckOverlapInterval float

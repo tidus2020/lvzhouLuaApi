@@ -1,0 +1,6 @@
+---@class EGameplayCondition_OperatorType
+---@field EGameplayCondition_Operator_Equal int32
+---@field EGameplayCondition_Operator_Greater int32
+---@field EGameplayCondition_Operator_Less int32
+---@field EGameplayCondition_Operator_GreaterEqual int32
+---@field EGameplayCondition_Operator_LessEqual int32

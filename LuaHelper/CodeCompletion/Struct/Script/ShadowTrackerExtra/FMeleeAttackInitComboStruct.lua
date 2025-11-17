@@ -1,0 +1,2 @@
+---@class FMeleeAttackInitComboStruct
+---@field OptionalDamageStrategy UMeleeAttackDamageStrategyBase

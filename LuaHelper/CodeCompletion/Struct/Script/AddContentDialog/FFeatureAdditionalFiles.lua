@@ -1,0 +1,3 @@
+---@class FFeatureAdditionalFiles
+---@field DestinationFilesFolder FString
+---@field AdditionalFilesList ULuaArrayHelper

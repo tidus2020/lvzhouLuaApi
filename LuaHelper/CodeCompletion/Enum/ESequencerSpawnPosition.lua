@@ -1,0 +1,3 @@
+---@class ESequencerSpawnPosition
+---@field SSP_Origin int32
+---@field SSP_PlaceInFrontOfCamera int32

@@ -1,0 +1,4 @@
+---@class FItemDefineSortingInfo
+---@field defineID FItemDefineID
+---@field bUsed bool
+---@field bMainHand bool

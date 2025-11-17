@@ -1,0 +1,3 @@
+---@class FSyncHomeBuildingRspCompressedDatas
+---@field Blocks ULuaArrayHelper
+---@field UncompressSize int32

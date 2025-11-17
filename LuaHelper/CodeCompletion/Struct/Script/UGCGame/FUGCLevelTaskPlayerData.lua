@@ -1,0 +1,3 @@
+---@class FUGCLevelTaskPlayerData
+---@field Level int32
+---@field TaskInfoList ULuaArrayHelper

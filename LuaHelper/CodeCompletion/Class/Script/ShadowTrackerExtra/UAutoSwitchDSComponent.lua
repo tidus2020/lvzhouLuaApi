@@ -1,0 +1,5 @@
+---@class UAutoSwitchDSComponent:UGameModeBaseComponent
+---@field GetState:fun():EAutoSwitchDSState
+---@field switch_inst_state_req:fun(inst_id:uint64,state:FString)
+---@field Pipelines ULuaArrayHelper
+---@field PipelineIndex int32

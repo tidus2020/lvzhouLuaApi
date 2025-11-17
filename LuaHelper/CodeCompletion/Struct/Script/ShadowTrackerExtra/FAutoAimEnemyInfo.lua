@@ -1,0 +1,4 @@
+---@class FAutoAimEnemyInfo
+---@field EnemyPawn ACharacter
+---@field DisToScreenCenter float
+---@field WorldLocation FVector

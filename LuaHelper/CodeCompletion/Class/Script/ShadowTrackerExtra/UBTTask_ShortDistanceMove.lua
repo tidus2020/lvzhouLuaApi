@@ -1,0 +1,18 @@
+---@class UBTTask_ShortDistanceMove:UBTTask_BlackboardBase
+---@field MoveType EAIMovePose
+---@field MovePathType EAIMoveType
+---@field SampleNumber int32
+---@field ControllPoint1 FVector2D
+---@field ControllPoint2 FVector2D
+---@field DirectionAngleRange FVector2D
+---@field MoveTargetDistRange FVector2D
+---@field ExecutionDuration FVector2D
+---@field RePlanTime float
+---@field AlwaysSuccess bool
+---@field AcceptRadius float
+---@field StopOnOverlap bool
+---@field UsePathfinding bool
+---@field AllowPartialPath bool
+---@field ProjectDestinationToNavigation bool
+---@field ExceptionRandomRadius float
+---@field DebugDrawPath bool

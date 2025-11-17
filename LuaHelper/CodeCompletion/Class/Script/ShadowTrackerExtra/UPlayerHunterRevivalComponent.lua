@@ -1,0 +1,21 @@
+---@class UPlayerHunterRevivalComponent:UActorComponent
+---@field OnPlayerEscapeWhenGameEnd:fun(bIsPlayerAlive:bool)
+---@field IsInWaittingRevivalState:fun():bool
+---@field OnPlayerQuitSpectating:fun(PlayerKey:uint32)
+---@field OnPlayerGotoSpectating:fun(PlayerKey:uint32)
+---@field OnPlayerExitGame:fun()
+---@field OnPlayerShopRevived:fun(SaviorPC:ASTExtraPlayerController)
+---@field LeaveShopReivalState:fun(SaviorKey:uint32)
+---@field EnterShopRevivalState:fun()
+---@field OnPlayerSelfRevived:fun(SaviorPC:ASTExtraPlayerController)
+---@field LeaveSelfReivalState:fun(SaviorKey:uint32)
+---@field EnterSelfRevivalState:fun()
+---@field CanSelfRevival:fun():bool
+---@field EnterRevivalState:fun()
+---@field RevivalCountDownTime int32
+---@field RevivalCircleBlackList ULuaArrayHelper
+---@field SelfRevivalTombBoxSkinID int32
+---@field GotoSpectatingTime int32
+---@field SelfRevivalGotoSpectatingTips FString
+---@field ShopRevivalGotoSpectatingTips FString
+---@field OwningPC ASTExtraPlayerController

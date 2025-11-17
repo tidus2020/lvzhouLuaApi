@@ -1,0 +1,13 @@
+---@class UPESkillTask_Camera:UPESkillTaskBase
+---@field CameraData FCameraOffsetData
+---@field DataName FName
+---@field bUseDirection bool
+---@field UGCCameraData FUGCCameraOffsetData
+---@field TriggerFunction FBindFunctionSelector
+---@field UGCCameraDataMap ULuaMapHelper
+---@field FadeInTime float
+---@field FadeOutTime float
+---@field bIsSupportVisualize bool
+---@field ReviewRot FRotator
+---@field CameraTask UGameplayTask_AddCustomCameraData
+---@field bIsFadeOut bool

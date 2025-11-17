@@ -1,0 +1,6 @@
+---@class UPlayerStartManagerComponent:UGameModeBaseComponent
+---@field FindPlayerStartByBornPointID:fun(BornPointID:int32,CheckOccupied:bool):AActor
+---@field PlayerStartData UGMDataSource_PlayerStart
+---@field PlayerNumPerTeam int32
+---@field UsedTeamList ULuaArrayHelper
+---@field EditorPlayerStart APlayerStart

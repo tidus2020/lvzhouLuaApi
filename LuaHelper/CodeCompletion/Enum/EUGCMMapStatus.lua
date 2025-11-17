@@ -1,0 +1,4 @@
+---@class EUGCMMapStatus
+---@field Normal int32
+---@field NeedUpdate int32
+---@field Expired int32

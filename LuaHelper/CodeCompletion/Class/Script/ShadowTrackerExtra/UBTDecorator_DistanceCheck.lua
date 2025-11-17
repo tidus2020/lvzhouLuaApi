@@ -1,0 +1,5 @@
+---@class UBTDecorator_DistanceCheck:UBTDecorator
+---@field CenterActorBlackBoardKey FBlackboardKeySelector
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field CompareOperation ECompareLengthType
+---@field Distance float

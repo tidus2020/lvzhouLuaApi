@@ -1,0 +1,6 @@
+---@class ESurvivePickUpGlobalCategory
+---@field SurvivePickUpItemGlobalCategory_None int32
+---@field SurvivePickUpItemGlobalCategory_Weapon int32
+---@field SurvivePickUpItemGlobalCategory_PlayerEquipment int32
+---@field SurvivePickUpItemGlobalCategory_WeaponComponent int32
+---@field SurvivePickUpItemGlobalCategory_ConsumeItem int32

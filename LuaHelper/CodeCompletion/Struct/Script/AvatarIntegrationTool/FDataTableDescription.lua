@@ -1,0 +1,5 @@
+---@class FDataTableDescription
+---@field ColumnId FName
+---@field ColumnSource EAvatarIntegrationDataTableType
+---@field bAssetPathColumn bool
+---@field CustomRuleClass UClass

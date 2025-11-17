@@ -1,0 +1,2 @@
+---@class FItemDataBaseStruct
+---@field AdditionProperties ULuaArrayHelper

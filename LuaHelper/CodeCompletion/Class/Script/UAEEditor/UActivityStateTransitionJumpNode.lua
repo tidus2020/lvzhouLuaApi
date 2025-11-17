@@ -1,0 +1,2 @@
+---@class UActivityStateTransitionJumpNode:UActivityStateTransitionNode
+---@field JumpToStateFunction UEdGraphNode

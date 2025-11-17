@@ -1,0 +1,3 @@
+---@class FZombieTimingTips
+---@field TipsAppearanceTime float
+---@field TipsID FString

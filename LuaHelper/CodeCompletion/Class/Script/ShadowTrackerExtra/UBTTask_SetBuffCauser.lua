@@ -1,0 +1,3 @@
+---@class UBTTask_SetBuffCauser:UBTTaskNode
+---@field BuffName FName
+---@field CauserBlackboardKey FBlackboardKeySelector

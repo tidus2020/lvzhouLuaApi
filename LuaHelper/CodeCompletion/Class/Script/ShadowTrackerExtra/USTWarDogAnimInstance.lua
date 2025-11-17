@@ -1,0 +1,37 @@
+---@class USTWarDogAnimInstance:USTExtraMonsterAnimInstance
+---@field IsInAlertState:fun():bool
+---@field bIsInAlertState bool
+---@field bIsForcePawnState bool
+---@field LocomotionType EWarDogLocomotionType
+---@field LastLocomotionType EWarDogLocomotionType
+---@field VehicleState EWarDogVehicleState
+---@field bInLongIdle bool
+---@field bIsFalling bool
+---@field bIsClimbing bool
+---@field bIsClimbingLast bool
+---@field bIsClimbingLast2 bool
+---@field VerticalSpeed float
+---@field HorizontalSpeed float
+---@field bHasOwningPlayer bool
+---@field bIsInTimerLookAtMode bool
+---@field LookAtTimer float
+---@field LookAtTarget EWarDogLookAtTargetType
+---@field VehicleAnimMap ULuaMapHelper
+---@field CurVehicleAnim FWarDogVehicleSingleSeatAnimConfig
+---@field CurLookAtAOBlendSpeed float
+---@field LookAtPlayerBlendSpeed float
+---@field BarkingLookAtBlendSpeed float
+---@field LookAtTimeLen float
+---@field NotLookAtTimeLen float
+---@field MoveType EAIFollowSpeedType
+---@field MoveTypeAnimConfig ULuaMapHelper
+---@field SwimAnimSpeedConfig FWarDogMoveTypeAnimConfig
+---@field ProneAnimSpeedConfig FWarDogMoveTypeAnimConfig
+---@field MoveAnimPlayRate float
+---@field LastFallVerticalSpeed float
+---@field MoveLeanDeltaYawScale float
+---@field MoveLeanDeltaYaw float
+---@field VaultComp USTQuadrupedCharacterVaultComp
+---@field WarDogComp UWarDogComp
+---@field CharMoveComp UCharacterMovementComponent
+---@field WarDogChar ASTQuadrupedCharacter

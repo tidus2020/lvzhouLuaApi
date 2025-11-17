@@ -1,0 +1,11 @@
+---@class UFightingCommentaryVoicePlay:UFreeCombinationVoicePlayBase
+---@field Tick:fun()
+---@field EndPlayVoice:fun(Interrupt:bool)
+---@field StartPlayVoice:fun(VoiceID:int32)
+---@field Init:fun()
+---@field FightingCommentaryVoiceTable UUAEDataTable
+---@field AsyncLoadSerialNumber int32
+---@field AsyncReqID int32
+---@field AkPlayingID int32
+---@field PlayEndTime float
+---@field HoldAudioEvent UAkAudioEvent

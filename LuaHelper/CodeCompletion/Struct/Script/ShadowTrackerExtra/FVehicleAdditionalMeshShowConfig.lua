@@ -1,0 +1,4 @@
+---@class FVehicleAdditionalMeshShowConfig
+---@field VehicleAdditionalShowMeshConfig FVehicleAdditionalShowSocketConfig
+---@field ConfigMesh UStaticMesh
+---@field Template UStaticMeshComponent

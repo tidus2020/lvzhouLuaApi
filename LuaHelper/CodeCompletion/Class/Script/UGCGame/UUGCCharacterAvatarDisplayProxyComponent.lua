@@ -1,0 +1,1 @@
+---@class UUGCCharacterAvatarDisplayProxyComponent:UHomeCharacterAvatarDisplayProxyComponent

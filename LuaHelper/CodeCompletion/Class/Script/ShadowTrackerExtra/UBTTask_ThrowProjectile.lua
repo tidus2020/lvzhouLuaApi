@@ -1,0 +1,9 @@
+---@class UBTTask_ThrowProjectile:UBTTaskNode
+---@field InProjectileID int32
+---@field InThrowMode EThrowGrenadeMode
+---@field InThrowTargetLoc FBlackboardKeySelector
+---@field InThrowRotation FBlackboardKeySelector
+---@field InSwitchWeaponTime float
+---@field InRandomTimeBeforeThrow FVector2D
+---@field InRandomTimeAfterThrow FVector2D
+---@field bRestoreWeaponOnFinished bool

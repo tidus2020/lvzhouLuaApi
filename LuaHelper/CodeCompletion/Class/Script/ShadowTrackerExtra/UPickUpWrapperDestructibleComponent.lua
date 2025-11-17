@@ -1,0 +1,6 @@
+---@class UPickUpWrapperDestructibleComponent:UActorComponent
+---@field OnDestructed__DelegateSignature:fun(DestructedComponent:UPickUpWrapperDestructibleComponent)
+---@field LastHitInfo FDestructInfo
+---@field Health float
+---@field OnDestructed ULuaMulticastDelegateOnDestructed
+---@field bDestructed uint8

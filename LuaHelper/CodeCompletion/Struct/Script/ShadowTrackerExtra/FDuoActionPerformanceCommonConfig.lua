@@ -1,0 +1,5 @@
+---@class FDuoActionPerformanceCommonConfig
+---@field bMM bool
+---@field bMF bool
+---@field bFF bool
+---@field bFM bool

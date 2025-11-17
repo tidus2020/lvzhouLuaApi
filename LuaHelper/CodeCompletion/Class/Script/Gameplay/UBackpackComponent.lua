@@ -1,0 +1,202 @@
+---@class UBackpackComponent:UActorComponent
+---@field InitOpenBackpackExtendFeature:fun(bInOpenBackpackExtendFeature:bool):bool
+---@field ServerChangeItemStoreArea:fun(DefineID:FItemDefineID,InItemStoreArea:EItemStoreArea,Count:int32)
+---@field OnRep_SafetyBoxCapacity:fun()
+---@field GetItemListByStoreArea:fun(InStoreArea:EItemStoreArea):ULuaArrayHelper
+---@field TryMergeSafetyBoxItemHandles:fun(DefineID:FItemDefineID)
+---@field ChangeItemStoreArea:fun(DefineID:FItemDefineID,InItemStoreArea:EItemStoreArea):bool
+---@field PickupItemIntoSafetyBox:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field CheckSafetyBoxCapacityForItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Count:int32):int32,FBattleItemPickupInfo
+---@field GetSafetyBoxOccupiedCapacity:fun():float
+---@field GetSafetyBoxCapacity:fun():float
+---@field EscpaeUpdateOccupiedCapacity:fun()
+---@field InitOpenSafetyBox:fun(bOpen:bool)
+---@field GetLeastElectrictyBattleItemData:fun(DefineID:FItemDefineID,AdditionalDataName:FString):FBattleItemData
+---@field UnlockUpdateItemListReceive:fun()
+---@field LockUpdateItemListReceive:fun()
+---@field IsVirtualItemData:fun(ItemData:FBattleItemData):bool
+---@field IsItemForbidden:fun(ID:int32):bool
+---@field GetItemDefineIDList:fun():ULuaArrayHelper
+---@field TickReplicateItems:fun()
+---@field SettingHandleOwnningPawn:fun(ItemHandle:UBattleItemHandleBase)
+---@field CheckItemDropToGroup:fun(DefineID:FItemDefineID):bool
+---@field GetSuitDefaultHair:fun():FItemDefineID
+---@field SetSuitDefaultHair:fun(InTargetItem:FItemDefineID)
+---@field GetSuitDefaultHead:fun():FItemDefineID
+---@field SetSuitDefaultHead:fun(InTargetItem:FItemDefineID)
+---@field GetSuitSkinList:fun():FSuitSkinList
+---@field GetSuitSkinNum:fun():int32
+---@field GetItemCount:fun(TypeSpecificID:int32):int32
+---@field GetFirstItemByDefineIDIgnoreInstance:fun(DefineID:FItemDefineID):FBattleItemData
+---@field GetItemListByDefineID:fun(DefineID:FItemDefineID):ULuaArrayHelper
+---@field HasItemByDefindIdRange:fun(LowValue:int32,HighValue:int32,bValidItemOnly:bool):bool
+---@field HasItemBySubType:fun(subType:int32):bool
+---@field GetItemListByTypeSpecificID:fun(TypeSpecificID:int32,OutItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetItemCountByItemSpecialID:fun(InItemSpecialID:int32):int32
+---@field GetItemByDefineID:fun(DefineID:FItemDefineID,ReturnValue:FBattleItemData)
+---@field GetAllItemList:fun(InStoreArea:EItemStoreArea,ReturnValue:ULuaArrayHelper)
+---@field GetBattleItemFeatureDataByDefineID:fun(DefineID:FItemDefineID):FBattleItemFeatureData
+---@field ServerSetShowBounty:fun(bShowBounty:bool)
+---@field OnRep_showBounty:fun()
+---@field OnRep_specialCountLimit:fun()
+---@field GetTimeLimitEndRemainingTime:fun(DefineID:FItemDefineID):float
+---@field GetTimeLimitStartRemainingTime:fun(DefineID:FItemDefineID):float
+---@field IsItemValid:fun(DefineID:FItemDefineID):bool
+---@field GetTimeLimitStatus:fun(DefineID:FItemDefineID):ETimeLimitStatus
+---@field OnWorldTimeUpdateDelegate:fun(NewServerTimeSeconds:float)
+---@field EscapeCheckCapacityForItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Count:int32):int32,FBattleItemPickupInfo
+---@field CheckCapacityForItem:fun(DefineID:FItemDefineID,Count:int32):int32
+---@field ReturnItem:fun(DefineID:FItemDefineID,Count:int32,bCallHandlePickup:bool):int32
+---@field TakeItem:fun(DefineID:FItemDefineID,Count:int32,bCallHandleDrop:bool):int32
+---@field ConsumeItem:fun(DefineID:FItemDefineID,Count:int32):int32
+---@field UnequipItem:fun(DefineID:FItemDefineID)
+---@field EquipItem:fun(DefineID:FItemDefineID)
+---@field ClearItemsForSettlement:fun()
+---@field ClearItems:fun()
+---@field SwapItem:fun(DefineID1:FItemDefineID,DefineID2:FItemDefineID):bool
+---@field CanDisuseToBackpack:fun(DefineID:FItemDefineID):bool
+---@field DisuseItem:fun(DefineID:FItemDefineID,Reason:EBattleItemDisuseReason):bool
+---@field ClientUseItem:fun(DefineID:FItemDefineID,Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field SetDisableItemByItemTag:fun(ItemTag:FName,bDisable:bool)
+---@field AddAssociation:fun(DefineID:FItemDefineID,Target:FBattleItemAssociationTarget):bool
+---@field IsItemCanUse:fun(DefineID:FItemDefineID):bool
+---@field UseItem:fun(DefineID:FItemDefineID,Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field VerifyItemHandleDefineID:fun(LogStr:FString,DefineID:FItemDefineID,DefineIDOnHandle:FItemDefineID,bConsiderAvatar:bool):bool
+---@field ServerEnableItem:fun(DefineID:FItemDefineID,bUse:bool)
+---@field PickupItemIntelligence:fun(RetCount:int32,DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):bool,int32
+---@field CustomPickUpItemToAdditionalBackpack:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):int32
+---@field CustomPickUpItemToVehicleSocket:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):int32
+---@field CustomPickUpItemExtend:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):bool
+---@field CustomPickUpItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):bool
+---@field DropItem:fun(DefineID:FItemDefineID,Count:int32,Reason:EBattleItemDropReason):bool
+---@field FinishPickupItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field TestPickupItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field PickupItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):bool
+---@field UseInitialItem:fun(ItemHandle:UBattleItemHandleBase,PickupInfo:FBattleItemPickupInfo):bool
+---@field DelayToUseInitialItemInBackpack:fun()
+---@field UseInitialItemInBackpack:fun()
+---@field PickupInitialItem:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,bUseItem:bool):bool
+---@field RegisterItemGeneratedIfUnregistered:fun(TypeSpecificID:int32,Count:int32,InstanceID:uint64,GenerateReason:EGenerateItemReason)
+---@field RegisterItemGenerated:fun(TypeSpecificID:int32,Count:int32,InstanceID:uint64,GenerateReason:EGenerateItemReason,bTotalStatistics:bool)
+---@field RecordItemFlow:fun(Operation:EItemFlowOperation,DefineID:FItemDefineID,Count:int32,GenerateReason:EGenerateItemReason,ValidateConfigId:int32)
+---@field ValidateGenerateItem:fun(DefineID:FItemDefineID,Count:int32,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):bool
+---@field BroadcastItemOperationFailedDelegate:fun(DefineID:FItemDefineID,OperationType:EBattleItemOperationType,FailedReason:EBattleItemOperationFailedReason)
+---@field BroadcastInitialDelayUseDelegate:fun()
+---@field BroadcastInitialPickupDelegate:fun()
+---@field BroadcastItemOperationDelegate:fun(DefineID:FItemDefineID,OperationType:EBattleItemOperationType,Reason:uint8)
+---@field BroadcastItemOperationInfoDelegate:fun(ItemOperationInfo:FItemOperationInfo)
+---@field ForceNetUpdate:fun()
+---@field NotifyCapacityUpdated:fun()
+---@field NotifyItemListUpdated:fun()
+---@field NotifyItemRemoved:fun(DefineID:FItemDefineID)
+---@field NotifyItemUpdated:fun(DefineID:FItemDefineID,bUpdateCapacity:bool)
+---@field ItemsToString:fun():FString
+---@field ClientSuitSkinIntoCD:fun(CDSkill:float)
+---@field UseSuitSkinClient:fun(index:int32)
+---@field UseSuitSkinServer:fun(index:int32)
+---@field IsItemExist:fun(DefineId:FItemDefineID):bool
+---@field IsEquipmentUsefulByAttr:fun(pickItemDefineID:FItemDefineID,backItemDefineID:FItemDefineID):FItemUsefulType
+---@field ServerUpdatePlanLua:fun(isApply:bool,weaponCfgList:ULuaArrayHelper)
+---@field ServerUpdatePlan:fun(isApply:bool,weaponCfgList:ULuaArrayHelper)
+---@field MergeWeaponCfg:fun(OldWeaponCfgList:ULuaArrayHelper,DiffWeaponCfgList:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdatePlanWeaponAdd:fun(isApply:bool,OldWeaponCfgList:ULuaArrayHelper,NewWeaponCfgList:ULuaArrayHelper)
+---@field CheckDropPreHandle:fun(DefineID:FItemDefineID)
+---@field IsItemUsefulInner:fun(weaponComp:UActorComponent,defineID:FItemDefineID):FItemUsefulType
+---@field IsNewPlanAttachNeedOnWeapon:fun(AttachID:int32,WeaponID:int32,OtherAttachID:int32):bool
+---@field GetSwitcherCfgList:fun(configName:FString):bool
+---@field IsNewPlanApply2:fun():bool
+---@field IsNewPlanApply:fun():bool
+---@field DestroyLua:fun()
+---@field InitLua:fun()
+---@field RemoveItemProxy:fun(DefineID:FItemDefineID)
+---@field RemoveItemHandleByIDSet:fun(ItemIDSet:ULuaSetHelper)
+---@field RemoveItemHandle:fun(DefineID:FItemDefineID,bRecycle:bool):bool
+---@field GMAddItemHandle:fun(DefineID:FItemDefineID,ItemHandle:UItemHandleBase):bool
+---@field AddItemHandle:fun(DefineID:FItemDefineID,ItemHandle:UItemHandleBase,bUpdateCapacity:bool):bool
+---@field GetWorld_BP:fun():UWorld
+---@field CreateItemProxy:fun(DefineID:FItemDefineID):UItemProxyBase
+---@field CreateItemHandle:fun(DefineID:FItemDefineID):UItemHandleBase
+---@field OnReconnectOnServer:fun()
+---@field isNewlyApply bool
+---@field WeaponAttachmentChangedDelegate ULuaMulticastDelegateWeaponAttachmentChangedDelegate
+---@field ItemBeforeRemovedDelegate ULuaMulticastDelegateItemBeforeRemovedDelegate
+---@field ItemUpdatedDelegate ULuaMulticastDelegateItemUpdatedDelegate
+---@field ItemRemovedDelegate ULuaMulticastDelegateItemRemovedDelegate
+---@field ItemListUpdatedDelegate ULuaMulticastDelegateItemListUpdatedDelegate
+---@field ReplicateItemsDelegate ULuaMulticastDelegateReplicateItemsDelegate
+---@field ItemListUIUpdatedDelegate ULuaMulticastDelegateItemListUIUpdatedDelegate
+---@field SingleItemUpdatedDelegate ULuaMulticastDelegateSingleItemUpdatedDelegate
+---@field SingleItemDeleteDelegate ULuaMulticastDelegateSingleItemDeleteDelegate
+---@field BatchItemUpdateDelegate ULuaMulticastDelegateBatchItemUpdateDelegate
+---@field BatchItemDeleteDelegate ULuaMulticastDelegateBatchItemDeleteDelegate
+---@field CapacityUpdatedDelegate ULuaMulticastDelegateCapacityUpdatedDelegate
+---@field ItemOperationDelegate ULuaMulticastDelegateItemOperationDelegate
+---@field ItemOperationInfoDelegate ULuaMulticastDelegateItemOperationInfoDelegate
+---@field ItemOperationFailedDelegate ULuaMulticastDelegateItemOperationFailedDelegate
+---@field ItemClearAllDelegate ULuaMulticastDelegateItemClearAllDelegate
+---@field ItemClearAllSaveParamDelegate ULuaMulticastDelegateItemClearAllSaveParamDelegate
+---@field ItemInitialPickupDelegate ULuaMulticastDelegateItemInitialPickupDelegate
+---@field ItemInitialDelayUseDelegate ULuaMulticastDelegateItemInitialDelayUseDelegate
+---@field SuitSkinUpdatedDelegate ULuaMulticastDelegateSuitSkinUpdatedDelegate
+---@field SuitSkinCDDelegate ULuaMulticastDelegateSuitSkinCDDelegate
+---@field TimeLimitItemUpdateDelegate ULuaMulticastDelegateTimeLimitItemUpdateDelegate
+---@field ItemTakenDelegate ULuaMulticastDelegateItemTakenDelegate
+---@field ItemConsumedDelegate ULuaMulticastDelegateItemConsumedDelegate
+---@field BackPackCapacityChangedDelegate ULuaMulticastDelegateBackPackCapacityChangedDelegate
+---@field DSTravelRestoreDelegate ULuaMulticastDelegateDSTravelRestoreDelegate
+---@field UGC_ItemOperationFailedDelegate ULuaMulticastDelegateUGC_ItemOperationFailedDelegate @生效范围SC; 物品操作失败时通知; @param DefineID 物品DefineID; @param OperationType 操作类型; @param OperationFailedReason 失败原因
+---@field UGC_ItemOperationDelegate ULuaMulticastDelegateUGC_ItemOperationDelegate @生效范围SC; 物品操作时通知; @param DefineID 物品DefineID; @param OperationType 操作类型; @param Reason 操作原因
+---@field UGC_ItemBeforeRemovedDelegate ULuaMulticastDelegateUGC_ItemBeforeRemovedDelegate @生效范围S; 物品被移除前通知; @param DefineID 物品DefineID
+---@field UGC_CapacityUpdatedDelegate ULuaMulticastDelegateUGC_CapacityUpdatedDelegate @生效范围SC; 背包最大容量变化时通知
+---@field specialCountLimit ULuaArrayHelper
+---@field LimitItemList ULuaArrayHelper
+---@field showBounty bool
+---@field DisuseButUndropItemList ULuaArrayHelper
+---@field bReplicateItemsSwitch bool
+---@field bHasBeenInitialized bool
+---@field bInitializedReplicateItems bool
+---@field BackpackMemento FBackpackMemento
+---@field ItemList ULuaArrayHelper
+---@field ItemListIndex ULuaMapHelper
+---@field ItemListNetNew FIncNetArrayNew
+---@field ItemListNetCacheNew FIncNetArrayNew
+---@field BroadcastInsertItemList ULuaArrayHelper
+---@field BroadcastUpdateItemList ULuaArrayHelper
+---@field BroadcastDeleteItemList ULuaArrayHelper
+---@field CurrentEquippingItemList ULuaMapHelper
+---@field EmoteItemPickupOrder ULuaMapHelper
+---@field AutoEquipAim bool
+---@field AutoEquipAimAKM bool
+---@field SuitSkinList FSuitSkinList
+---@field GlidSkinList ULuaArrayHelper
+---@field SuitDefaultHead FItemDefineID
+---@field SuitDefaultHair FItemDefineID
+---@field ItemHandleList ULuaArrayHelper
+---@field ItemHandleMap ULuaMapHelper
+---@field ItemProxyMap ULuaMapHelper
+---@field ItemInterfaceMap ULuaMapHelper
+---@field CapacityThreshold int32
+---@field Capacity float
+---@field OtherCapacity float
+---@field SuitCapacity float
+---@field OccupiedCapacity float
+---@field InitialItemPickupInfoCached ULuaMapHelper
+---@field LimitedClothAvatarIDArray ULuaArrayHelper
+---@field isForbidReceiveItemList bool
+---@field ForbiddenIDList ULuaArrayHelper
+---@field ItemUseForbiddenDelegate ULuaMulticastDelegateItemUseForbiddenDelegate
+---@field CommonItemUpdatedDelegate ULuaMulticastDelegateCommonItemUpdatedDelegate
+---@field CommonItemDeleteDelegate ULuaMulticastDelegateCommonItemDeleteDelegate
+---@field DeleteItemResultDelegate ULuaMulticastDelegateDeleteItemResultDelegate
+---@field OnRepSuitDefaultHeadDelegate ULuaMulticastDelegateOnRepSuitDefaultHeadDelegate
+---@field OnRepSuitDefaultHairDelegate ULuaMulticastDelegateOnRepSuitDefaultHairDelegate
+---@field CommonItemConsumedDelegate ULuaMulticastDelegateCommonItemConsumedDelegate
+---@field bOpenSafetyBoxOp bool
+---@field SafetyBoxCapacity float
+---@field SafetyBoxOccupiedCapacity float
+---@field ItemStroeAreaChangeDelegate ULuaMulticastDelegateItemStroeAreaChangeDelegate
+---@field PickupAdditionalInfo FEscapePickupAdditionalInfo
+---@field CustomPickupAdditionalInfo FCustomPickupAdditionalInfo
+---@field bOpenBackpackExtendFeature bool
+---@field BackpackExtendFeature UBackpackExtendFeature
+---@field bForbidTeammatePickupDropTag bool

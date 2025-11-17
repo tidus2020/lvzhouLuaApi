@@ -1,0 +1,5 @@
+---@class UReplayWidgetDeath:UReplayWidgetBase
+---@field GetVictimCharacter:fun():ASTExtraBaseCharacter
+---@field UIRoot_VictimHeadUI UCanvasPanel
+---@field VictimPlayerName FString
+---@field VictimHeadWidgetPath FString

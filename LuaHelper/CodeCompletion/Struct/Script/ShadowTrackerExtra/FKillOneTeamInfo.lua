@@ -1,0 +1,4 @@
+---@class FKillOneTeamInfo
+---@field KillTime float
+---@field VictimTeamID int32
+---@field KillerKey FString

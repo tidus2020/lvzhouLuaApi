@@ -1,0 +1,15 @@
+---@class FAirplaneParam
+---@field PlaneBT UBehaviorTree
+---@field Radius1 float
+---@field Radius3 float
+---@field Radius2 float
+---@field CircleModeJumpRadiusPercent float
+---@field PermitAreaMaxPoint FVector2D
+---@field PermitAreaMinPoint FVector2D
+---@field MapCenter FVector
+---@field PlaneSpeed float
+---@field PlaneHeight float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field PlaneType EPlaneTypeForTlog

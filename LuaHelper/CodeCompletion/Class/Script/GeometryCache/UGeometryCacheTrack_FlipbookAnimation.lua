@@ -1,0 +1,3 @@
+---@class UGeometryCacheTrack_FlipbookAnimation:UGeometryCacheTrack
+---@field AddMeshSample:fun(MeshData:FGeometryCacheMeshData,SampleTime:float)
+---@field NumMeshSamples uint32

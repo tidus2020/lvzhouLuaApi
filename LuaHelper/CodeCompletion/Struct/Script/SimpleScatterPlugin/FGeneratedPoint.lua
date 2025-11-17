@@ -1,0 +1,3 @@
+---@class FGeneratedPoint
+---@field Location FVector
+---@field Depth float

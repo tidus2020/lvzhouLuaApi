@@ -1,0 +1,3 @@
+---@class FActivityLevelSequenceBinding
+---@field SourceSequence FSoftObjectPath
+---@field Binding FMovieSceneObjectBindingID

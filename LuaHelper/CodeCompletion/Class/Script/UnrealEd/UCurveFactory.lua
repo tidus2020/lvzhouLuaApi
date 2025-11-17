@@ -1,0 +1,2 @@
+---@class UCurveFactory:UFactory
+---@field CurveClass UClass

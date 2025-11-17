@@ -1,0 +1,3 @@
+---@class FAIBeginAttackEachOther
+---@field BeginAttackEachOtherTime float
+---@field RightRatingSection float

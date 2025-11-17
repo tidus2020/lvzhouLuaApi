@@ -1,0 +1,2 @@
+---@class UPxgNavLinkCustomComponent:UNavLinkCustomComponent
+---@field bEnablePathfinding bool

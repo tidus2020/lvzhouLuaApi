@@ -1,0 +1,7 @@
+---@class FEditorConfigBlenderAttributeSetTableData
+---@field TableStruct UScriptStruct
+---@field TableSavePath FString
+---@field BeginID int32
+---@field IDBindTable FString
+---@field IDTypeName FString
+---@field DefaultValues ULuaMapHelper

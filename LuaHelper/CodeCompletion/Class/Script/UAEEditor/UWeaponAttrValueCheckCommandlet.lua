@@ -1,0 +1,5 @@
+---@class UWeaponAttrValueCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper
+---@field ResultPath FString
+---@field AttrConfigPath FString
+---@field WhiteListPath FString

@@ -1,0 +1,3 @@
+---@class EPSkillEventWeaponHitCounterType
+---@field EPSkillEventWeaponHitCounterType_Once int32
+---@field EPSkillEventWeaponHitCounterType_Repeat int32

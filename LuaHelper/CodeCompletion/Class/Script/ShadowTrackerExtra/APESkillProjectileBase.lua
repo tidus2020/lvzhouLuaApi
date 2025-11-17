@@ -1,0 +1,32 @@
+---@class APESkillProjectileBase:AUniversalProjectileCore
+---@field ShowClientDebugPoint:fun(Point1:FVector,Point2:FVector)
+---@field DelayDestroyFinish:fun()
+---@field SearchTargetActorByPriorityBP:fun(InActors:ULuaArrayHelper,CurrentTarget:AActor):AActor,ULuaArrayHelper @ 弹射轨迹的自定义优先级算法;生效范围：S;@param InActors 传入的Actor数组;@param CurrentTarget 当前碰撞对象;@return AActor 最后返回的结果对象
+---@field ReceiveConditionTrigger:fun(ApplyCondition:EProjectileEffectApplyCondition,TargetData:FPESkillTargetData)
+---@field DelayDestroy:fun(DelayTime:float)
+---@field RPC_Multicast_ClearAllActionEffects:fun()
+---@field RPC_Multicast_ClearConditionActionEffects:fun(Condition:EProjectileEffectApplyCondition)
+---@field LocalClearAllActionEffects:fun()
+---@field LocalClearConditionActionEffects:fun(Condition:EProjectileEffectApplyCondition)
+---@field GetActionEffectByClass:fun(Condition:EProjectileEffectApplyCondition,ActionEffectClass:UClass):UProjectileActionEffectBase
+---@field GetActionEffectsByClass:fun(Condition:EProjectileEffectApplyCondition,ActionEffectClass:UClass):ULuaArrayHelper
+---@field SetEffectSimulateEnable:fun(bEnable:bool)
+---@field RPC_Multicast_TriggerEffect:fun(ApplyCondition:EProjectileEffectApplyCondition,TargetData:FPESkillTargetData)
+---@field StartIntervalTrigger:fun(ApplyCondition:EProjectileEffectApplyCondition,TargetData:FPESkillTargetData)
+---@field CheckAndRpcTrigger:fun(ApplyCondition:EProjectileEffectApplyCondition,TargetData:FPESkillTargetData)
+---@field ReceiveStoppedBP:fun(LastHitResult:FHitResult) @ 完全停止后的额外接口;生效范围：SC;@param FHitResult 碰撞结果
+---@field PostReceiveOnImpactBP:fun(ImpactResult:FHitResult,TargetData:FPESkillTargetData) @ 碰撞处理Action结束后的额外接口;生效范围：SC;@param FHitResult 碰撞结果;@param FPESkillTargetData 通用数据
+---@field ReceiveOnImpactBP:fun(ImpactResult:FHitResult,TargetData:FPESkillTargetData) @ 碰撞时处理Action前的额外接口;生效范围：SC;@param FHitResult 碰撞结果;@param FPESkillTargetData 通用数据
+---@field OnTargetChangeDelegate__DelegateSignature:fun(Pawn:APawn)
+---@field MovementPathTemplate UProjectileMovementPathBase
+---@field EffectList ULuaArrayHelper
+---@field bEnableSyncMoveCondition bool
+---@field bEnableActionEffectSimulate bool
+---@field ActionTypeSet ULuaSetHelper
+---@field IntervalEffectWrapperList ULuaArrayHelper
+---@field ReplicatedActionEffect ULuaSetHelper
+---@field HitGroundOffset float
+---@field HitGroundStartOffset float
+---@field HitGroundEndOffset float
+---@field CurrentSplitTimes int32
+---@field CurrentTargetBounceTimes int32

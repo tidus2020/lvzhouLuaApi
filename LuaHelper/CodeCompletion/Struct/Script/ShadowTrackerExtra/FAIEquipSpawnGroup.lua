@@ -1,0 +1,2 @@
+---@class FAIEquipSpawnGroup
+---@field Item ULuaArrayHelper

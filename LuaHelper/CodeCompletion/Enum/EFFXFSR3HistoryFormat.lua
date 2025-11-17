@@ -1,0 +1,3 @@
+---@class EFFXFSR3HistoryFormat
+---@field FloatRGBA int32
+---@field FloatR11G11B10 int32

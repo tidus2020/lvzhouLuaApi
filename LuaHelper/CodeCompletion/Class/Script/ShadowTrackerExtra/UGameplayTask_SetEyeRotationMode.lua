@@ -1,0 +1,5 @@
+---@class UGameplayTask_SetEyeRotationMode:UUAEGameplayTask
+---@field GameplayTask_SetEyeRotationMode fun(TaskOwner:TScriptInterface,Character:ASTExtraBaseCharacter,SetEyeRotationModeData:FGameplayTask_SetEyeRotationMode_Data):UGameplayTask_SetEyeRotationMode
+---@field SetEyeRotationMode_Data FGameplayTask_SetEyeRotationMode_Data
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field bSwitched bool

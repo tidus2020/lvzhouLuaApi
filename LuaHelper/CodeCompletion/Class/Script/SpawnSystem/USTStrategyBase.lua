@@ -1,0 +1,22 @@
+---@class USTStrategyBase:UObject
+---@field GetStrategyDesc:fun():FString
+---@field UpdateSnapshot:fun(New:FString)
+---@field GetSnapshot:fun():FString
+---@field CDRemaining:fun():float
+---@field IsOnCD:fun():bool
+---@field GetOwnerSpawner:fun():ASTSpawnerBase
+---@field GetTickEnable:fun():bool
+---@field IsSTActive:fun():bool
+---@field DeactivateStrategy:fun()
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field LuaFilePath FString
+---@field bShouldCD uint8
+---@field ConfigCDDuration float
+---@field OwnerSpawner ASTSpawnerBase
+---@field bSTActive uint8
+---@field bTickEnable uint8
+---@field CDCounter float
+---@field OwnerName FString
+---@field StrategyName FString
+---@field StrategySnapshot FString

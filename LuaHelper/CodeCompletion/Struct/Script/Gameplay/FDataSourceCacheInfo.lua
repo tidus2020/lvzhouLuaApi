@@ -1,0 +1,3 @@
+---@class FDataSourceCacheInfo
+---@field DataSource UGMDataSource
+---@field AssociatedSubSystems ULuaArrayHelper

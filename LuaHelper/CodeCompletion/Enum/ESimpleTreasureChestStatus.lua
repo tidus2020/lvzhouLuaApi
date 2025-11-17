@@ -1,0 +1,3 @@
+---@class ESimpleTreasureChestStatus
+---@field Close int32
+---@field Open int32

@@ -1,0 +1,6 @@
+---@class UMaterialExpressionStaticComponentMaskParameter:UMaterialExpressionParameter
+---@field Input FExpressionInput
+---@field DefaultR uint8
+---@field DefaultG uint8
+---@field DefaultB uint8
+---@field DefaultA uint8

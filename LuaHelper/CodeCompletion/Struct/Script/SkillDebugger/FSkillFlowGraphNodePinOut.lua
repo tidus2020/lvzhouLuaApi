@@ -1,0 +1,3 @@
+---@class FSkillFlowGraphNodePinOut
+---@field PinID FGuid
+---@field FollowNodes ULuaArrayHelper

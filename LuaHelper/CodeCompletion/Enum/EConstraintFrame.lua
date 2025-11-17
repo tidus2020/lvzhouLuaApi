@@ -1,0 +1,3 @@
+---@class EConstraintFrame
+---@field Frame1 int32
+---@field Frame2 int32

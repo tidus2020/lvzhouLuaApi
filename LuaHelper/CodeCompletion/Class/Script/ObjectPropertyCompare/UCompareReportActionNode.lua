@@ -1,0 +1,6 @@
+---@class UCompareReportActionNode:UCompareBaseActionNode
+---@field bDoActionComplated bool
+---@field bReportToBugly bool
+---@field bIsComplated bool
+---@field ReportType FString
+---@field ParamList ULuaArrayHelper

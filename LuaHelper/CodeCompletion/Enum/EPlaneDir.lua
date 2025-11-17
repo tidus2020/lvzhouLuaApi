@@ -1,0 +1,5 @@
+---@class EPlaneDir
+---@field Top int32
+---@field Down int32
+---@field Left int32
+---@field Right int32

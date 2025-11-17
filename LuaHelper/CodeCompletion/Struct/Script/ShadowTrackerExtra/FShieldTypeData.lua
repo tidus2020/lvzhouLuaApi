@@ -1,0 +1,3 @@
+---@class FShieldTypeData
+---@field MaxValue float
+---@field CurrentValue float

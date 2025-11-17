@@ -1,0 +1,5 @@
+---@class EToMove
+---@field X int32
+---@field InvertX int32
+---@field Y int32
+---@field InvertY int32

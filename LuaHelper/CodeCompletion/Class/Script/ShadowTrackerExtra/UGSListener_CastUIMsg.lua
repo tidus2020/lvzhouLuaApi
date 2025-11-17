@@ -1,0 +1,4 @@
+---@class UGSListener_CastUIMsg:USTNewbieGuideSuccessListenerBase
+---@field bIsStart bool
+---@field ModuleName FString
+---@field FunctionName FString

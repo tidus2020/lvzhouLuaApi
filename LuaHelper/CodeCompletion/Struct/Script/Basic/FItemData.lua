@@ -1,0 +1,5 @@
+---@class FItemData
+---@field DefineID FItemDefineID
+---@field Name FString
+---@field Icon FString
+---@field ItemHandle UItemHandleBase

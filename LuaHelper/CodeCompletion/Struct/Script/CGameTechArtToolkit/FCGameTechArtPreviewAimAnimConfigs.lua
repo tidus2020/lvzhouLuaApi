@@ -1,0 +1,2 @@
+---@class FCGameTechArtPreviewAimAnimConfigs
+---@field AnimListComponentConfigs ULuaMapHelper

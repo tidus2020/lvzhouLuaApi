@@ -1,0 +1,11 @@
+---@class UQuadrupedCharacterMovementComponent:UCustomCharacterMovementComponent
+---@field PreMovementMode EMovementMode
+---@field PreCustomMovementMode uint8
+---@field bEnableWalkModeNetworkSimulatedSmoothRotationSpeed bool
+---@field NetworkSimulatedSmoothRotationSpeed float
+---@field bEnableWalkModeNetworkSimulatedSmoothRotationSpeed_AfterRootMotion bool
+---@field NetworkSimulatedSmoothRotationSpeed_AfterRootMotion float
+---@field NetworkSimulatedSmoothRotation_AfterRootMotionInterpolationTime float
+---@field WaterFrictionWithWaterActor float
+---@field bKeepCurveRootMotionWhenTriggerInWater bool
+---@field DepthToFloatSpeedCurve UCurveFloat

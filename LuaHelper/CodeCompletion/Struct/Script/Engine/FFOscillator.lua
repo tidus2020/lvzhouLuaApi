@@ -1,0 +1,4 @@
+---@class FFOscillator
+---@field Amplitude float
+---@field Frequency float
+---@field InitialOffset EInitialOscillatorOffset

@@ -1,0 +1,4 @@
+---@class UGameplayTask_TimeLimitedExecution:UGameplayTask
+---@field TaskFinishDelegate__DelegateSignature:fun()
+---@field OnFinished ULuaMulticastDelegateOnFinished
+---@field OnTimeExpired ULuaMulticastDelegateOnTimeExpired

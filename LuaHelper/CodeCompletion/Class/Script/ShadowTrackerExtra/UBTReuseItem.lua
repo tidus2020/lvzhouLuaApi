@@ -1,0 +1,3 @@
+---@class UBTReuseItem:UCanvasPanel
+---@field space USpacer
+---@field CustomItem UUserWidget

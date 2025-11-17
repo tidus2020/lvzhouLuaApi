@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_ParachuteState:UUAESkillCondition
+---@field ParachuteStateArray ULuaArrayHelper

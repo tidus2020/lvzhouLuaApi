@@ -1,0 +1,1 @@
+---@class BP_Rifle_Famas_BattleItemHandle_IPEVA2B_Lobby_C:UBackpackWeaponHandle

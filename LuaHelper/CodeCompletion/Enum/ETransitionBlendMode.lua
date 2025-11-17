@@ -1,0 +1,3 @@
+---@class ETransitionBlendMode
+---@field TBM_Linear int32
+---@field TBM_Cubic int32

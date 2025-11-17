@@ -1,0 +1,2 @@
+---@class UAttrModifyFilterDataAsset:UDataAsset
+---@field AllAttrModifyMap ULuaMapHelper

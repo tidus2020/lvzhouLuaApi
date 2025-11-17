@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleEnjoyVoiceSfxWrapper
+---@field AkComp UAkComponent
+---@field AkEvent UAkAudioEvent

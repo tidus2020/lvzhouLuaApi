@@ -1,0 +1,3 @@
+---@class UInterpCurveEdSetup:UObject
+---@field Tabs ULuaArrayHelper
+---@field ActiveTab int32

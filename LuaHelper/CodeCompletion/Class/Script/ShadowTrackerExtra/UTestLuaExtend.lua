@@ -1,0 +1,14 @@
+---@class UTestLuaExtend:UObject
+---@field InitBPRunaway fun()
+---@field DestroySelf:fun()
+---@field TestFuncInInterface:fun(Value:int32):int32
+---@field TestSetObjectCall:fun(Value:ASTExtraBaseCharacter)
+---@field TestGetObjectCall:fun():ASTExtraBaseCharacter
+---@field TestSetFStructCall:fun(Value:FMarkDispatchAction)
+---@field TestGetFStructCall:fun():FMarkDispatchAction
+---@field RunPerformanceTest:fun()
+---@field LoopCount int32
+---@field CppTimes ULuaMapHelper
+---@field TestPawnClass UClass
+---@field TestComplexStruct FMarkDispatchAction
+---@field TestComplexActor ASTExtraBaseCharacter

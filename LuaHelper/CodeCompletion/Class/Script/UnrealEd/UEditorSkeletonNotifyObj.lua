@@ -1,0 +1,2 @@
+---@class UEditorSkeletonNotifyObj:UObject
+---@field Name FName

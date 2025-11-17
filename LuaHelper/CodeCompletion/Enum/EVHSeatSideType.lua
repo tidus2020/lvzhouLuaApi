@@ -1,0 +1,4 @@
+---@class EVHSeatSideType
+---@field EVHSeatSideType_Center int32
+---@field EVHSeatSideType_Left int32
+---@field EVHSeatSideType_Right int32

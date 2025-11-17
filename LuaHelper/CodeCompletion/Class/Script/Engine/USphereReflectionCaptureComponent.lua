@@ -1,0 +1,5 @@
+---@class USphereReflectionCaptureComponent:UReflectionCaptureComponent
+---@field InfluenceRadius float
+---@field PerformShapeTestOnMobile bool
+---@field CaptureDistanceScale float
+---@field PreviewInfluenceRadius UDrawSphereComponent

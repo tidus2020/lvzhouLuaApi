@@ -1,0 +1,6 @@
+---@class FCustomizePanelInitLayoutData
+---@field Position FVector2D
+---@field Scale FVector2D
+---@field Size FVector2D
+---@field Opacity float
+---@field Anchors FAnchors

@@ -1,0 +1,9 @@
+---@class FUGCMobileSpawnParameters
+---@field Class UClass
+---@field Template AActor
+---@field Name FName
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale3D FVector
+---@field Owner AActor
+---@field SpawnCollisionHandlingOverride ESpawnActorCollisionHandlingMethod

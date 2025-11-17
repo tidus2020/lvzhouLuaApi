@@ -1,0 +1,3 @@
+---@class FTipsBackgroundPair
+---@field Main FTopTipImageWidgetConfig
+---@field Sec FTopTipImageWidgetConfig

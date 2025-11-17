@@ -1,0 +1,3 @@
+---@class UUniversalProjectileFilter_ActorClass:UUniversalProjectileFilter
+---@field bExplicitClass uint8
+---@field IncludedActorClasses ULuaArrayHelper

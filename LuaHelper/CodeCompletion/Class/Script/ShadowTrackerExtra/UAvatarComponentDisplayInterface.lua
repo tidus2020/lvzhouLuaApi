@@ -1,0 +1,7 @@
+---@class UAvatarComponentDisplayInterface:UInterface
+---@field IsNeedUseLobbyMesh:fun():bool
+---@field IsInteracting:fun():bool
+---@field DontUseMaterialEffectSystem:fun():bool
+---@field DontHideParticle:fun():bool
+---@field CanDownload:fun():bool
+---@field IsDisplayAvatar:fun():bool

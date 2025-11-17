@@ -1,0 +1,2 @@
+---@class ULobbyParticleHandle:UBattleItemHandleBase
+---@field ParticleList ULuaArrayHelper

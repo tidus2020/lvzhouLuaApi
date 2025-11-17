@@ -1,0 +1,3 @@
+---@class EAvatarMatDynamicParameterType
+---@field SocketLocation_WorldSpace int32
+---@field SocketRotation_WorldSpace int32

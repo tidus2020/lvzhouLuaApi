@@ -1,0 +1,3 @@
+---@class ERegionlMapActorPlusUIShowType
+---@field OnEnterRegion int32
+---@field FollowActorLifetime int32

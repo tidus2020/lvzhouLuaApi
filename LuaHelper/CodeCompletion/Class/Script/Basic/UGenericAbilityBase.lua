@@ -1,0 +1,22 @@
+---@class UGenericAbilityBase:UObject
+---@field GetGAOuter:fun():UObject
+---@field GetGAInstanceID:fun():FString
+---@field GetCarrierActor:fun():AActor
+---@field IsActiveOnCarrier:fun():bool
+---@field IsMountedToCarrier:fun():bool
+---@field IsWorkOnClientSide:fun():bool
+---@field IsWorkOnServerSide:fun():bool
+---@field GenericAbilityDeactivate:fun()
+---@field GenericAbilityActivate:fun()
+---@field CanDeactivateGenericAbility:fun():bool
+---@field CanActivateGenericAbility:fun():bool
+---@field GenericAbilityUnmountFromCarrier:fun()
+---@field GenericAbilityMountToCarrier:fun(InCarrier:TScriptInterface)
+---@field GenericAbilityInit:fun(GAID:FGenericAbilityKey,GAType:int32,InHandleGiver:UBattleItemHandleBase)
+---@field ShouldWorkOnGivenSide fun(InWorkSide:uint8,InNetRole:ENetRole):bool
+---@field GenericAbilityWorkSide uint8
+---@field GenericAbilityKey FGenericAbilityKey
+---@field GenericAbilityType int32
+---@field ItemHandleGiver UBattleItemHandleBase
+---@field Carrier TScriptInterface
+---@field bActiveOnCarrier bool

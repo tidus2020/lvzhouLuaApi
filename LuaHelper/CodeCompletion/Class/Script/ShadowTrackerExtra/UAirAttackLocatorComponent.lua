@@ -1,0 +1,45 @@
+---@class UAirAttackLocatorComponent:UActorComponent
+---@field GetIsDispatchAssignedMarkData:fun():bool
+---@field RecycleMarkInstanceID:fun(InstanceID:int32)
+---@field GetMarkInstanceID:fun():int32
+---@field SetItemExsist:fun(bExsist:bool)
+---@field GetAALAvaliable:fun():bool
+---@field GetTargetDistance:fun():float
+---@field ServerSetAirAttackLocation:fun(BeginLocation:FVector,EndLocation:FVector)
+---@field SwitchAALCamera:fun(bOpen:bool)
+---@field CheckAALAvaliable:fun():bool
+---@field SetAALFov:fun(bOpen:bool)
+---@field AALOpenMotionSensibility float
+---@field AALOpenSensibility float
+---@field OpenAALFOV float
+---@field MaxDist int32
+---@field MinDist int32
+---@field DangerDist int32
+---@field ADSModify FCameraModifyData
+---@field bEnableServerConfirmItemExsist bool
+---@field bLocationCheckStartLocUseCamera bool
+---@field bNoWeaponAAlOpenAttach bool
+---@field bEnableTargetArmLengthOffset bool
+---@field TargetArmLengthOffsetValue float
+---@field bEnableTickCheckAirraidActor bool
+---@field bEnableHandleWeaponScopeOut bool
+---@field bHasTargetArmLengthOffset bool
+---@field AirraidActor AActor
+---@field MarkInstanceIDs ULuaArrayHelper
+---@field FreeArrowParticle UParticleSystem
+---@field AirAttackLocatorCalledActor AAirAttackLocatorCalledActor
+---@field FreeArrowComp UParticleSystemComponent
+---@field FixedArrowComp UParticleSystemComponent
+---@field FixArrowScaleDistance float
+---@field ArrowScaleFactor1 float
+---@field ArrowScalePlus1 float
+---@field ArrowScaleFactor2 float
+---@field ArrowScalePlus2 float
+---@field BeginCheckDist float
+---@field ShortDist float
+---@field ChannelType ECollisionChannel
+---@field TargetLocation FVector
+---@field bNotifyCallAirAttackLocator bool
+---@field NotifyCallAALHorizontalDist float
+---@field NotifyCallAALVerticalDist float
+---@field bDispatchAssignedMarkData bool

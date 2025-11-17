@@ -1,0 +1,2 @@
+---@class ELevelObjectSets
+---@field ELevelObjectSets_Level int32

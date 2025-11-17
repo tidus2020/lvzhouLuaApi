@@ -1,0 +1,4 @@
+---@class EUGCPercentTaskResetType
+---@field NotReset int32 @ 任务线重置类型枚举
+---@field DailyReset int32 @ 任务线重置类型枚举
+---@field WeeklyReset int32 @ 任务线重置类型枚举

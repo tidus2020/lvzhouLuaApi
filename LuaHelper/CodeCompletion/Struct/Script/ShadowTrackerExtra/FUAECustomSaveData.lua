@@ -1,0 +1,2 @@
+---@class FUAECustomSaveData
+---@field Transform FTransform

@@ -1,0 +1,3 @@
+---@class AAIWorldVolumeBase:AVolume
+---@field CellSize float
+---@field bWorldSizeRountToInt bool

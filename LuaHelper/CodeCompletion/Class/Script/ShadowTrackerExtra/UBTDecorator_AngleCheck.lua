@@ -1,0 +1,7 @@
+---@class UBTDecorator_AngleCheck:UBTDecorator
+---@field CenterActorBlackBoardKey FBlackboardKeySelector
+---@field bCheckActor bool
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field TargePointBlackBoardKey FBlackboardKeySelector
+---@field CompareOperation ECompareAngleType
+---@field Degree float

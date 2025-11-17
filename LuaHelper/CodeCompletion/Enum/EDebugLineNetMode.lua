@@ -1,0 +1,4 @@
+---@class EDebugLineNetMode
+---@field Authority int32
+---@field Autonomous int32
+---@field AuthorityAndAutonomous int32

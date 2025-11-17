@@ -1,0 +1,3 @@
+---@class UActorFilter:UObject
+---@field FilterType EActorFilterType
+---@field bInvertFilter bool

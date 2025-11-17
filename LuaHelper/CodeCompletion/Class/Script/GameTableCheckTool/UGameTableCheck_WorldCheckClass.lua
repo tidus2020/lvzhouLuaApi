@@ -1,0 +1,3 @@
+---@class UGameTableCheck_WorldCheckClass:UGameTableCheck_WorldCheckBase
+---@field IsActorValid:fun(World:UWorld,Actor:AActor):bool
+---@field CheckClass UClass

@@ -1,0 +1,4 @@
+---@class EBloomMethod
+---@field BM_SOG int32
+---@field BM_FFT int32
+---@field BM_MAX int32

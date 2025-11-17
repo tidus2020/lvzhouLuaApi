@@ -1,0 +1,4 @@
+---@class FJumpNodeForLink
+---@field EntryNode UEdGraphNode
+---@field NodeInstance UActivityStateNodeBase
+---@field LinkedStateNode ULuaArrayHelper

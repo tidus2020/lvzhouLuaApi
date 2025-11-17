@@ -1,0 +1,7 @@
+---@class UAIMoveTurnInPlaceComponent:UOnlyActorComponent
+---@field SetMoveTurnInPlaceCurveRootMotionConfig:fun(NewConfig:ULuaArrayHelper)
+---@field bUseCurveRootMotion bool
+---@field MoveTurnInPlaceConfig ULuaArrayHelper
+---@field MoveTurnInPlaceCurveRootMotionConfig ULuaArrayHelper
+---@field MoveTurnInPlaceCurveRootMotionMinAngle float
+---@field OwnerChar ASTExtraCharacter

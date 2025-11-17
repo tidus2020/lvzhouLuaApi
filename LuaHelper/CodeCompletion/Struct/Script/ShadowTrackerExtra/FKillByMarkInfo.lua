@@ -1,0 +1,4 @@
+---@class FKillByMarkInfo
+---@field MarkKey FString
+---@field MrakTime float
+---@field MrakPos FVector2D

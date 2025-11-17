@@ -1,0 +1,2 @@
+---@class FFileCacheStructBase
+---@field PathValidation FString

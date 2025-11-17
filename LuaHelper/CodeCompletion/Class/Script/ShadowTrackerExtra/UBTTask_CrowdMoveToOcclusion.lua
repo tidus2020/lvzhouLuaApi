@@ -1,0 +1,9 @@
+---@class UBTTask_CrowdMoveToOcclusion:UBTTask_CrowdMove
+---@field SearchRadius float
+---@field UseLastPointRadius float
+---@field NearDistanceValue float
+---@field PointInNearDistanceValue float
+---@field bChoosePointByEnemy bool
+---@field bForceStand bool
+---@field CirclePainThreshold float
+---@field EnemyBlackboardKey FBlackboardKeySelector

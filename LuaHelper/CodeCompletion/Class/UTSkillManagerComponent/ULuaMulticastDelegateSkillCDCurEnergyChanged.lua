@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSkillCDCurEnergyChanged
+---@field Add:fun(Callback:fun(SkillPath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillPath:FString),DelegateWrapper:UObject)

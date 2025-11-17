@@ -1,0 +1,2 @@
+---@class FFieldCheckBaseContainer
+---@field FieldChecker UGameTableCheck_FieldCheckBase

@@ -1,0 +1,3 @@
+---@class TrueSightTestType
+---@field LINE_TRACE int32
+---@field SCENE_CAPTURE int32

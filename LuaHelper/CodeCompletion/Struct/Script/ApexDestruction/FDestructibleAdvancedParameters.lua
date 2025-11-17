@@ -1,0 +1,5 @@
+---@class FDestructibleAdvancedParameters
+---@field DamageCap float
+---@field ImpactVelocityThreshold float
+---@field MaxChunkSpeed float
+---@field FractureImpulseScale float

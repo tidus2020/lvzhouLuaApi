@@ -1,0 +1,3 @@
+---@class FPlayerBlockCacheData
+---@field LastBlockCharacter ASTExtraBaseCharacter
+---@field LastBlockTime float

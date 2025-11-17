@@ -1,0 +1,12 @@
+---@class ELuaOrder
+---@field ATOMIC int32
+---@field HIGH int32
+---@field EXPONENTIATION int32
+---@field UNARY int32
+---@field MULTIPLICATIVE int32
+---@field ADDITIVE int32
+---@field CONCATENATION int32
+---@field RELATIONAL int32
+---@field AND int32
+---@field OR int32
+---@field NONE int32

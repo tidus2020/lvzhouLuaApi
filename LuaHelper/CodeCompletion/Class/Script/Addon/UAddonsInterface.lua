@@ -1,0 +1,7 @@
+---@class UAddonsInterface:UInterface
+---@field HasAuthority:fun():bool
+---@field GetAIController:fun():AAIController
+---@field GetPlayerController:fun():APlayerController
+---@field GetController:fun():AController
+---@field GetBaseCharacter:fun():ASTExtraBaseCharacter
+---@field GetPawn:fun():APawn

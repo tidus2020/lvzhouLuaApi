@@ -1,0 +1,64 @@
+---@class UCharacterAvatarActionEffectsManager:UAvatarActionEffectsManager
+---@field CheckClothingUpgradeShowCondition:fun():bool
+---@field CheckRestoreParticle:fun(BuffName:FName)
+---@field GetCharacterAvatarActionConditions:fun():ULuaMapHelper
+---@field HandleTwinsConfig:fun(InSlotID:int32,InItemHandle:UBattleItemHandleBase)
+---@field HandleClothConfig:fun(InSlotID:int32,InItemHandle:UBattleItemHandleBase):bool
+---@field HandleAvatarActionEffectsObject:fun(AvatarActionEffectsKey:FAvatarActionEffectsKey,CharacterAvatarActionEffectsDataItem:FCharacterAvatarActionEffectsDataItem)
+---@field GetChangeTwinsStateAndSlotID:fun():ULuaMapHelper
+---@field GetBuffFastShapeParamMap:fun():ULuaMapHelper
+---@field CanDoActionByCheckBuff:fun(InBuffName:FName,InBuffFastShapeParamMap:ULuaMapHelper,State:int32):bool
+---@field OnCharBuffRemove:fun(BuffName:FName)
+---@field OnCharBuffAdd:fun(BuffName:FName)
+---@field OnAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field CanDoAction:fun(InState:int32,bInUseWhiteList:bool,bInTriggeredByAnimation:bool):bool
+---@field ReDoAllAction:fun(bSound:bool,bParticle:bool)
+---@field GetWhiteList:fun():ULuaMapHelper
+---@field RemoveItemFromDisableStatesMap:fun(InAvatarSlotType:EAvatarSlotType)
+---@field RemoveItemFromInterruptOtherStatesMap:fun(InAvatarSlotType:EAvatarSlotType)
+---@field AddItemToDisableStatesMap:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey,DisableStates:ULuaArrayHelper)
+---@field AddItemToInterruptOtherStatesMap:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey,InterruptOtherStates:ULuaArrayHelper)
+---@field GetInterruptOtherStates:fun(InState:int32):ULuaArrayHelper
+---@field ConvertEnumValueToString:fun(InState:int32):FString
+---@field HandlePlayerSwitchCameraModeEvent:fun(Mode:EPlayerCameraMode)
+---@field HandleBountyHunterVisibleChangedEvent:fun(InVisible:bool)
+---@field HandleSkillStartEvent:fun(InSkillIndex:int32)
+---@field HandleMovementModeChange:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field HandleLeaveState:fun(InLeavedState:EPawnState)
+---@field HandleEnterState:fun(InEnteredState:EPawnState)
+---@field UnBindDelegate:fun()
+---@field InitBindDelegate:fun()
+---@field ConvertClassMap:fun():ULuaMapHelper
+---@field GetAvatarActionEffectsClassMap:fun():ULuaMapHelper
+---@field UnRegisterItemHandleData:fun(InSlotID:int32)
+---@field RegisterItemHandleData:fun(InSlotID:int32,InMeshComp:UMeshComponent,InItemHandle:UBattleItemHandleBase)
+---@field Init:fun(InAvatarComponent:UAvatarComponent)
+---@field CheckBuffTick:fun(DeltaTime:float)
+---@field BP_Tick:fun(DeltaTime:float)
+---@field CharacterAvatarActionEffectsClassMap ULuaMapHelper
+---@field InterruptOtherStatesMap ULuaArrayHelper
+---@field DisableStatesMap ULuaArrayHelper
+---@field WhiteList ULuaMapHelper
+---@field WhitelistConversion ULuaMapHelper
+---@field WhiteListInfo ULuaMapHelper
+---@field BuffFastShapeParamMap ULuaMapHelper
+---@field BuffRemoveCheckState ULuaArrayHelper
+---@field DurableStates ULuaArrayHelper
+---@field CharacterAvatarActionEffectObjectClass UClass
+---@field ChangeTwinsStateAndSlotID ULuaMapHelper
+---@field bShowBounty bool
+---@field CharacterAvatarActionConditions ULuaMapHelper
+---@field BountyHunterClothIDs ULuaArrayHelper
+---@field CheckRestoreParticleTimerHandle FTimerHandle
+---@field CheckFrequency float
+---@field bCheckSwitchTwinsWithBuff bool
+---@field BlackChildrenActors ULuaArrayHelper
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field DisableSkills ULuaArrayHelper
+---@field DisableBuffs ULuaArrayHelper
+---@field TickCounter int32
+---@field BuffCheckFrequency int32
+---@field ConcernObjList ULuaArrayHelper
+---@field LastConcernObjList ULuaArrayHelper
+---@field bOpenBuffCheckTick bool
+---@field bTheJumpProblemIsOnlyDealtwithBigWorld bool

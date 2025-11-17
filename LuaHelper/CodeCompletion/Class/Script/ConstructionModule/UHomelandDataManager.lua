@@ -1,0 +1,113 @@
+---@class UHomelandDataManager:UObject
+---@field IsReportOverlapCheck:fun(OverlapActor:AActor):bool
+---@field SetHomelandCreateConstructionInfo:fun(InConstructData:FConstructData):FConstructData
+---@field HomelandDataBuildIDChangeMonitor:fun(ReportInfo:FString,ErrorMsg:FString,HomeID:int64,OperatorUID:int64)
+---@field HomelandDataBuildIDExceptionReport:fun(ReportInfo:FString,ErrorMsg:FString,HomeID:int64,OperatorUID:int64)
+---@field SendConstructExportTLog:fun(HomeID:int64,BuildID:int64,PC:ASTExtraPlayerController)
+---@field SendToClientOutputConstructionLog:fun(nHomeId:int64,eInstanceType:EHomeInstanceType,eBuildingType:EConstructBuildingType)
+---@field SendHLComponentCheckVaild:fun(nHomeId:int64,eInstanceType:EHomeInstanceType,eBuildingType:EConstructBuildingType,nHashCode:int32)
+---@field SubstituteConstructAndLifeData:fun(HomeID:int64,FromType:EHomeInstanceType,ToType:EHomeInstanceType)
+---@field CleanHomelandBlueprintData:fun(DestroyedGameModeActor:AHomeGameModeActor)
+---@field CleanUpHomelandData:fun(HomeID:int64,HomeType:EHomeInstanceType)
+---@field IsBatchOperationPermited:fun(HomeID:int64,HomeType:EHomeInstanceType,PlacePos:FVector,BatchNum:int32):bool
+---@field IsEmptyData:fun(HomeID:int64,HomeType:EHomeInstanceType):bool
+---@field GetBuildingIDListByBlueprintCode:fun(HomeID:int64,BlueprintCode:FString):ULuaArrayHelper
+---@field GetBlueprintHomelandData:fun(HomeID:int64):UHomelandData
+---@field DoesContainHomelandBlueprintData:fun(HomeID:int64,BlueprintCode:FString):bool
+---@field IsAllBlueprintStructureConnectedToGround:fun(HomeID:int64):bool
+---@field ReceiveBlueprintCode:fun(HomeID:int64,PlayerUID:int64,Code:FString,Result:FString,BlueprintType:uint8)
+---@field HandleBlueprintOperationResponseToClient:fun(Datas:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,Code:FString,nSeqId:int32)
+---@field BackendBlueprintOperationResponse:fun(Result:uint8,HomeID:int64,OperatorUID:int64,Code:FString,nSeqId:int32,Reason:FString)
+---@field SendBlueprintOperation2Backend:fun(Datas:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,Code:FString,nSeqId:int32)
+---@field ExtractConstructDataFromBlueprintData:fun(HomeID:int64,ConstructData:ULuaArrayHelper,BlueprintCode:FString,BlueprintConstructData:FBlueprintConstructDataStruct):ULuaArrayHelper
+---@field RetrieveCompressedBlueprintData:fun(HomeID:int64,BlueprintCode:FString,BlueprintDataInfo:ULuaArrayHelper,UnCompressSize:int32,nSeqId:int32):bool
+---@field RetrieveBlueprintData:fun(HomeID:int64,BlueprintCode:FString,BlueprintDataInfo:ULuaMapHelper):bool
+---@field SendBlueprintData2Backend:fun(UID:int64,HomeID:int64,BlueprintName:FString,URL:FString,AuthorName:FString,AuthorURL:FString,Sex:uint8,BlueprintFlag:EHomeBlueprintType,BP_Data:FSyncCreateBlueprintReqAppendData)
+---@field GetBlueprintGenerateInfo:fun(HomeID:int64,BuildingIndexs:ULuaArrayHelper):ULuaArrayHelper
+---@field ResetConnectedBuildings:fun(HomeID:int64)
+---@field GetConnectedBuildings:fun(HomeID:int64):ULuaArrayHelper
+---@field GetColumnOffest:fun():FVector
+---@field GetConstructionComponentByUID:fun(UID:int64):UConstructionComponent
+---@field GetConstructionComponentByConstructData:fun(InConstructData:FConstructData):UConstructionComponent,FConstructData
+---@field CheckComplementary:fun(ConstructData:FConstructData,OutComplementaryBuildingID:int32):bool,int32
+---@field GetConstructionAdsorptionDataByTransformAggr:fun(Construction:AActor,TransformAggr:FLRAggregate):ULuaArrayHelper
+---@field GetConstructionAdsorptionData:fun(Construction:AActor):ULuaArrayHelper
+---@field UpdateConstructionAdsorption:fun(ConstructData:FConstructData)
+---@field GetHomeVisitType:fun(HomeID:int64,HomeType:EHomeInstanceType):int32
+---@field GetHomelandConstrainMaxHeight:fun(HomeID:int64,HomeType:EHomeInstanceType):float
+---@field GetHomelandMaxBuildArea:fun(HomeID:int64,HomeType:EHomeInstanceType,RectMin:FVector2D,RectMax:FVector2D):FVector2D:FVector2D
+---@field GetHomelandConstrain:fun(HomeID:int64,RectMin:FVector2D,RectMax:FVector2D,HomeType:EHomeInstanceType):FVector2D:FVector2D
+---@field SetHomelandLevel:fun(HomeID:int64,Level:int32,HomeType:EHomeInstanceType)
+---@field IsHomelandFullLevel:fun(HomeID:int64,HomeType:EHomeInstanceType):bool
+---@field GetHomelandLevel:fun(HomeID:int64,HomeType:EHomeInstanceType):int32
+---@field EmptyConstructDataFailed:fun(HomeID:int64,UID:int64,nSeqId:int32)
+---@field RemoveHomelandDataPendingState:fun(HomeID:int64,bOnlyClient:bool)
+---@field SetHomelandDataInPendingState:fun(HomeID:int64)
+---@field EmptyLifeData:fun(HomeID:int64)
+---@field EmptyConstructData:fun(HomeID:int64,UID:int64,nSeqId:int32)
+---@field ImportLifeDataToConstructMode:fun(HomeID:int64,UID:int64)
+---@field RecoverLifeDataUsingLastData:fun(HomeID:int64,LastLegalLifeData:FSyncHomeBuildingRspDatas):FSyncHomeBuildingRspDatas
+---@field IsConstructDataSameAsLifeData:fun(HomeID:int64):bool
+---@field CoverHomeLifeDataUsingConstructData:fun(HomeID:int64)
+---@field GetInstanceLocation:fun(HomeID:int64,HomeType:EHomeInstanceType,InstanceID:int32):FVector
+---@field GetHomeRotate:fun(HomeID:int64,HomeType:EHomeInstanceType):float
+---@field GetAnchor:fun(HomeID:int64,HomeType:EHomeInstanceType):FVector
+---@field FallbackLocalPreviewOperation:fun(Operations:ULuaArrayHelper,HomeID:int64):ULuaArrayHelper
+---@field IsPendingBuilding:fun(HomeID:int64):bool
+---@field BackendOperationResponse:fun(Result:uint8,HomeID:int64,OperatorUID:int64,nSeqId:int32,reason:FString,ResultReasons:ULuaMapHelper)
+---@field GetGroupRootInstanceIDs:fun(HomeID:int64,InInstanceIDs:ULuaArrayHelper):ULuaArrayHelper
+---@field GetGroupDecorationRelatedInstanceIDs:fun(HomeID:int64,InInstanceIDs:ULuaArrayHelper,ResultInstanceIDs:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field GetDecorationRelatedChildsList:fun(HomeID:int64,InstanceID:int32,RelatedInstanceIDList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllChildsListRecursively:fun(HomeID:int64,InstanceID:int32,ChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllChildsList:fun(HomeID:int64,InstanceID:int32,ChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCurrentOperationInstanceID:fun(HomeID:int64,HomeType:EHomeInstanceType):int32
+---@field StructureBatchedDataCheck:fun(HomeID:int64,InOutConstructData:ULuaArrayHelper):EHLErrorCode,ULuaArrayHelper
+---@field DecorationBatchedDataPlacementCheck:fun(HomeID:int64,InOutConstructData:ULuaArrayHelper):EHLErrorCode,ULuaArrayHelper
+---@field DecorationBatchedDataCheck:fun(HomeID:int64,InOutConstructData:ULuaArrayHelper):EHLErrorCode,ULuaArrayHelper
+---@field StructureDataCheck:fun(InOutConstructData:FConstructData):EHLErrorCode,FConstructData
+---@field DecorationDataCheck:fun(InOutConstructData:FConstructData):EHLErrorCode,FConstructData
+---@field CleanHomelandSpawnedActors:fun(DestroyedGameModeActor:AHomeGameModeActor)
+---@field HandleOperationResponseToClinet:fun(Datas:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,nSeqId:int32)
+---@field HandleOperationResponse:fun(HomeID:int64,OperatorUID:int64,Result:uint8,Operations:ULuaArrayHelper,bBlueprintConstruct:bool,nSeqId:int32):ULuaArrayHelper
+---@field SendOperation2Backend:fun(Datas:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,nSeqId:int32)
+---@field UpdateHomelandDataWithNewBuildingID:fun(HomeID:int64,DataType:EHomeInstanceType,SyncHomeBuildingRepData:FSyncHomeBuildingRspDatas,BuildingVersionID:FString):FSyncHomeBuildingRspDatas
+---@field GetDataBuildingID:fun(HomeID:int64,DataType:EHomeInstanceType):FString
+---@field SetDataBuildingID:fun(HomeID:int64,DataType:EHomeInstanceType,BuildingVersionID:FString)
+---@field NotifyBuildCountChange:fun(HomeID:int64,ItemID:int32)
+---@field PostInitGData:fun(HomeID:int64,HomeType:EHomeInstanceType)
+---@field CallGameStateReady:fun()
+---@field SaveDataToLocal:fun(HomeID:int64,InFilePath:FString)
+---@field RefreshBuildAuthList:fun(HomeID:int64)
+---@field RecoverConstruction:fun(HomeID:int64,HomeType:EHomeInstanceType)
+---@field RetriveFSyncHomeBuildingRspDatas:fun(HomeID:int64,SyncData:FSyncHomeBuildingRspDatas,HomeType:EHomeInstanceType):bool,FSyncHomeBuildingRspDatas
+---@field RetriveHomelandTileData:fun(HomeID:int64,InTileData:ULuaArrayHelper,HomeType:EHomeInstanceType):bool
+---@field ExtractAllHomelandDataAndCompress:fun(HomeID:int64,Data:ULuaArrayHelper,OutUncompressSize:int32,HomeType:EHomeInstanceType):bool,ULuaArrayHelper,int32
+---@field ExtractAllHomelandData:fun(HomeID:int64,Data:ULuaMapHelper,HomeType:EHomeInstanceType):bool,ULuaMapHelper
+---@field RequestSwitchDraft:fun(HomeID:int64,DraftID:int32):bool
+---@field RequestHomelandConstructionData:fun(HomeID:int64,HomeType:FString)
+---@field IsSameAsCurrentBuildingVersionID:fun(HomeID:int64,DataType:EHomeInstanceType,InBuildingVersionID:FString):bool
+---@field InitConstructionMode:fun(HomeID:int64,OperatorHomeActor:AOperatorHomeActor,Level:int32,VisitType:int32,SpaceType:FString)
+---@field InitLifeMode:fun(HomeID:int64,LifeStateActor:ALifeStateHomeActor,Level:int32,VisitType:int32)
+---@field GetHomelandData:fun(HomeID:int64,HomeType:EHomeInstanceType):UHomelandData
+---@field InitHome:fun(HomeID:int64,OperatorHomeActor:AOperatorHomeActor,Level:int32,HomeIndex:int32,UIDs:ULuaArrayHelper,BuildAuthList:ULuaArrayHelper,VisitType:int32)
+---@field Init:fun()
+---@field StructureSetups UHLStructureSetup
+---@field OnHomelandDataInit ULuaMulticastDelegateOnHomelandDataInit
+---@field HomelandConstructDataChangeDelegate ULuaMulticastDelegateHomelandConstructDataChangeDelegate
+---@field HomelandConstructCountChangeDelegate ULuaMulticastDelegateHomelandConstructCountChangeDelegate
+---@field HomelandConstructCountBatchChangeDelegate ULuaMulticastDelegateHomelandConstructCountBatchChangeDelegate
+---@field LinkConfig ULuaMapHelper
+---@field WallColumnPath FName
+---@field WallColumnOffsetValue int32
+---@field BPStructureHeightMargin float
+---@field CreateConstructionInfo FHomelandCreateConstructionInfo
+---@field QuickBuildTime float
+---@field HomeLifeData ULuaMapHelper
+---@field HomeConstructData ULuaMapHelper
+---@field HomeBlueprintData ULuaMapHelper
+---@field PendingOperationPermission ULuaMapHelper
+---@field MinQuadSize FVector
+---@field QuadScale FVector
+---@field ColumnOffest FVector
+---@field CurrentOperationInstanceID int32
+---@field HomeRSHHandler UHomeRSHHandler

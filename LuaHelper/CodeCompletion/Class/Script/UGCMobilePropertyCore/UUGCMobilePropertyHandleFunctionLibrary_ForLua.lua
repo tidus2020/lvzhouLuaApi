@@ -1,0 +1,3 @@
+---@class UUGCMobilePropertyHandleFunctionLibrary_ForLua:UUGCMobilePropertyHandleFunctionLibrary
+---@field Lua_SetStructValue fun():int32
+---@field Lua_GetStructValue fun():int32

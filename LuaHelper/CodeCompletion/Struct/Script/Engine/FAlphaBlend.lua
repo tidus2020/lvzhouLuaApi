@@ -1,0 +1,4 @@
+---@class FAlphaBlend
+---@field BlendOption EAlphaBlendOption
+---@field CustomCurve UCurveFloat
+---@field BlendTime float

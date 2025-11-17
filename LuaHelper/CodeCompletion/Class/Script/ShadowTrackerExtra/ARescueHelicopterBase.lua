@@ -1,0 +1,19 @@
+---@class ARescueHelicopterBase:ACharacter
+---@field GetBoardedPlayerPlayerState:fun(PS:ULuaArrayHelper):ULuaArrayHelper
+---@field GetHelicopterId:fun():int32
+---@field GetOwnerPlayerKey:fun():int32
+---@field GetHelicopterTargetLocation:fun():FVector
+---@field IsOwnedByPlayer:fun(InPlayerKey:int32):bool
+---@field OwnedByPlayer:fun(InPlayerKey:int32)
+---@field OnRep_HelicopterState:fun()
+---@field MaxRescueNum int32
+---@field FlyingZ float
+---@field WaitingHeight float
+---@field HelicopterBox UBoxComponent
+---@field OwnerPlayerKey int32
+---@field HelicopterState ERescueHelicopterState
+---@field HelicopterId int32
+---@field TargetLocation FVector
+---@field PlayerKeys ULuaArrayHelper
+---@field CountDownSeconds float
+---@field bCanSeeInMiniMap bool

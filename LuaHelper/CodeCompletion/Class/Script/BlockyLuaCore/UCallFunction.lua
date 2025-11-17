@@ -1,0 +1,6 @@
+---@class UCallFunction:UExecuteable
+---@field DynamicChangeReturnType:fun(InType:uint32)
+---@field DynamicChangeParamTypeName:fun(ParamIndex:int32,TypeName:FString)
+---@field DynamicChangeParamType:fun(ParamIndex:int32,InType:uint32)
+---@field IconBrush UBrushData
+---@field SelectionBG UBrushData

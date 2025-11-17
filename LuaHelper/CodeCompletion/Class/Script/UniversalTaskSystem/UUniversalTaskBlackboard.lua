@@ -1,0 +1,48 @@
+---@class UUniversalTaskBlackboard:UObject
+---@field IsExistRotator:fun(KeyName:FName):bool
+---@field IsExistVector:fun(KeyName:FName):bool
+---@field IsExistName:fun(KeyName:FName):bool
+---@field IsExistString:fun(KeyName:FName):bool
+---@field IsExistBool:fun(KeyName:FName):bool
+---@field IsExistFloat:fun(KeyName:FName):bool
+---@field IsExistInt:fun(KeyName:FName):bool
+---@field IsExistEnum:fun(KeyName:FName):bool
+---@field IsExistClass:fun(KeyName:FName):bool
+---@field IsExistWeakObject:fun(KeyName:FName):bool
+---@field IsExistObject:fun(KeyName:FName):bool
+---@field SetValueAsRotator:fun(KeyName:FName,VectorValue:FRotator)
+---@field SetValueAsVector:fun(KeyName:FName,VectorValue:FVector)
+---@field SetValueAsName:fun(KeyName:FName,NameValue:FName)
+---@field SetValueAsString:fun(KeyName:FName,StringValue:FString)
+---@field SetValueAsBool:fun(KeyName:FName,BoolValue:bool)
+---@field SetValueAsFloat:fun(KeyName:FName,FloatValue:float)
+---@field SetValueAsInt:fun(KeyName:FName,IntValue:int32)
+---@field SetValueAsEnum:fun(KeyName:FName,EnumValue:uint8)
+---@field SetValueAsClass:fun(KeyName:FName,ClassValue:UClass)
+---@field SetValueAsWeakObject:fun(KeyName:FName,ObjectValue:UObject)
+---@field SetValueAsObject:fun(KeyName:FName,ObjectValue:UObject)
+---@field GetValueAsRotator:fun(KeyName:FName):FRotator
+---@field GetValueAsVector:fun(KeyName:FName):FVector
+---@field GetValueAsName:fun(KeyName:FName):FName
+---@field GetValueAsString:fun(KeyName:FName):FString
+---@field GetValueAsBool:fun(KeyName:FName):bool
+---@field GetValueAsFloat:fun(KeyName:FName):float
+---@field GetValueAsInt:fun(KeyName:FName):int32
+---@field GetValueAsEnum:fun(KeyName:FName):uint8
+---@field GetValueAsClass:fun(KeyName:FName):UClass
+---@field GetValueAsWeakObject:fun(KeyName:FName):UObject
+---@field GetValueAsObject:fun(KeyName:FName):UObject
+---@field DelParameter:fun(TaskParam:FUniversalTaskBlackboardParameter):bool
+---@field AddParameter:fun(TaskParam:FUniversalTaskBlackboardParameter):bool
+---@field ObjectParamMap ULuaMapHelper
+---@field WeakObjectParamMap ULuaMapHelper
+---@field ClassParamMap ULuaMapHelper
+---@field EnumParamMap ULuaMapHelper
+---@field IntParamMap ULuaMapHelper
+---@field UIntParamMap ULuaMapHelper
+---@field FloatParamMap ULuaMapHelper
+---@field BoolParamMap ULuaMapHelper
+---@field StringParamMap ULuaMapHelper
+---@field NameParamMap ULuaMapHelper
+---@field VectorParamMap ULuaMapHelper
+---@field RotatorParamMap ULuaMapHelper

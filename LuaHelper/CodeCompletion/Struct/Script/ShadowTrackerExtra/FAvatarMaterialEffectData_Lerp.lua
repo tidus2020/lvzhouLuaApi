@@ -1,0 +1,20 @@
+---@class FAvatarMaterialEffectData_Lerp
+---@field StateValue FAvatarMaterialEffectValue
+---@field NamePair FAvatarMaterialNamePair
+---@field CurveRef UCurveFloat
+---@field AvatarParticleSets ULuaArrayHelper
+---@field IsLoop bool
+---@field bIsParticle bool
+---@field CurValidState int32
+---@field IsPingPong bool
+---@field AverageLerpSpeed float
+---@field CurValue float
+---@field LerpCurTime float
+---@field LerpTotalTime float
+---@field LerpStartValue float
+---@field LerpEndValue float
+---@field EventName FString
+---@field bTriggerEvent bool
+---@field CurLinearColorValue FLinearColor
+---@field LerpStartLinearColorValue FLinearColor
+---@field LerpEndLinearColorValue FLinearColor

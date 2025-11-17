@@ -1,0 +1,2 @@
+---@class UEMPSeekAndLockWeapon3DWidget:USeekAndLockWeapon3DWidget
+---@field EmitterCameraLensEffect AEmitterCameraLensEffect

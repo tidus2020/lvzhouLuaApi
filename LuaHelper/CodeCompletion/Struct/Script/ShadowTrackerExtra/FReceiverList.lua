@@ -1,0 +1,5 @@
+---@class FReceiverList
+---@field WeakObjectList ULuaArrayHelper
+---@field BeginFuncNameList ULuaArrayHelper
+---@field EndFuncNameList ULuaArrayHelper
+---@field ReceiveRangeList ULuaArrayHelper

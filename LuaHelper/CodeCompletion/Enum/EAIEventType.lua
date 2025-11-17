@@ -1,0 +1,6 @@
+---@class EAIEventType
+---@field None int32
+---@field DeliveryBind int32
+---@field DeliverySuccess int32
+---@field DeliveryFailed int32
+---@field IsBlocked int32

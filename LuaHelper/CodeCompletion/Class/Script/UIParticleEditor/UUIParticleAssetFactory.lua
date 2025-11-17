@@ -1,0 +1,1 @@
+---@class UUIParticleAssetFactory:UFactory

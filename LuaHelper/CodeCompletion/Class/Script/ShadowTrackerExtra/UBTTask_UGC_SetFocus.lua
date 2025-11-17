@@ -1,0 +1,4 @@
+---@class UBTTask_UGC_SetFocus:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field Speed float
+---@field Precision float

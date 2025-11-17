@@ -1,0 +1,4 @@
+---@class EOpenRateCheckType
+---@field EORCT_MAX int32
+---@field EORCT_AVERAGE int32
+---@field EORCT_MIN int32

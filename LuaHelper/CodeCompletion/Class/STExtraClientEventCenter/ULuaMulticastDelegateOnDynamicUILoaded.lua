@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDynamicUILoaded
+---@field Add:fun(Callback:fun(UIClassName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UIClassName:FName),DelegateWrapper:UObject)

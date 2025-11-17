@@ -1,0 +1,8 @@
+---@class UUGCMidasInterface:UObject
+---@field SetMidasCallbackInterface:fun(callbackInterface:TScriptInterface)
+---@field LauchMpInfo:fun(offerId:FString,openId:FString,openKey:FString,sessionId:FString,sessionType:FString,pf:FString,pfKey:FString,zoneId:FString,reserv:FString,appExtends:FString)
+---@field MonthPay:fun(info:FAPMonthPayInfo)
+---@field GoodsPay:fun(info:FAPGoodsPayInfo)
+---@field Pay:fun(offerId:FString,openId:FString,openKey:FString,sessionId:FString,sessionType:FString,pf:FString,pfKey:FString,zoneId:FString,payItem:int32,productId:FString,reserv:FString,appExtends:FString)
+---@field RegisterPay:fun(offerId:FString,openId:FString,openKey:FString,sessionId:FString,sessionType:FString,pf:FString,pfKey:FString,environment:FString,zoneId:FString,reserv:FString,appExtends:FString)
+---@field midasCallbackInterface TScriptInterface

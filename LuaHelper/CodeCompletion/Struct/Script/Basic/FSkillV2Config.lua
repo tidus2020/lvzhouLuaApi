@@ -1,0 +1,4 @@
+---@class FSkillV2Config
+---@field SkillActiveCondition EItemGAActiveCondition
+---@field OverrideApplyTime float
+---@field ItemSkillInstance UBasicPersistEffect

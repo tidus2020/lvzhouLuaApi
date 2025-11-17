@@ -1,0 +1,2 @@
+---@class FUGCMobileEndPreviewMessage
+---@field Driver UUGCMobileEdDriver

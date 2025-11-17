@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateThrowGrenadeModeChangedDelegate
+---@field Add:fun(Callback:fun(NewMode:EThrowGrenadeMode,PrevMode:EThrowGrenadeMode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewMode:EThrowGrenadeMode,PrevMode:EThrowGrenadeMode),DelegateWrapper:UObject)

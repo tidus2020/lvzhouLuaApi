@@ -1,0 +1,4 @@
+---@class UCompareHasAttachParentCondition:UCompareBaseCondition
+---@field ActorClass UClass
+---@field ActorWeakPtr AActor
+---@field ParamList ULuaArrayHelper

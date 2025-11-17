@@ -1,0 +1,6 @@
+---@class UCustomNetRelevantByZ:UCustomNetRelevantBase
+---@field ZCompareMode ENetRelevantZCompareMode
+---@field BaseZ float
+---@field UpRelativeZ float
+---@field BelowRelativeZ float
+---@field bAbsolute bool

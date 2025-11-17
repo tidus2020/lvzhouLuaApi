@@ -1,0 +1,6 @@
+---@class UBTTTaskNode_FindNearestESSupplyBox:UBTTaskNode
+---@field MaxSearchRadius float
+---@field MinSearchRadius float
+---@field InSearchPoint FBlackboardKeySelector
+---@field OutSupplyBox FBlackboardKeySelector
+---@field SupplyBoxTag FName

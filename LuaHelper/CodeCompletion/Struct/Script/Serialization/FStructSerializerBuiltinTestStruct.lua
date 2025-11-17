@@ -1,0 +1,7 @@
+---@class FStructSerializerBuiltinTestStruct
+---@field Guid FGuid
+---@field Name FName
+---@field String FString
+---@field Rotator FRotator
+---@field Text FText
+---@field Vector FVector

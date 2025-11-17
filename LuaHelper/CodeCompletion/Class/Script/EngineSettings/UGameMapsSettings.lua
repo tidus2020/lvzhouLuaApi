@@ -1,0 +1,17 @@
+---@class UGameMapsSettings:UObject
+---@field EditorStartupMap FSoftObjectPath
+---@field LocalMapOptions FString
+---@field TransitionMap FSoftObjectPath
+---@field bUseSplitscreen bool
+---@field TwoPlayerSplitscreenLayout ETwoPlayerSplitScreenType
+---@field ThreePlayerSplitscreenLayout EThreePlayerSplitScreenType
+---@field bOffsetPlayerGamepadIds bool
+---@field GameInstanceClass FSoftClassPath
+---@field GameDefaultMap FSoftObjectPath
+---@field HSCDefaultMap FSoftObjectPath
+---@field UGCMDefaultMap FSoftObjectPath
+---@field ServerDefaultMap FSoftObjectPath
+---@field GlobalDefaultGameMode FSoftClassPath
+---@field GlobalDefaultServerGameMode FSoftClassPath
+---@field GameModeMapPrefixes ULuaArrayHelper
+---@field GameModeClassAliases ULuaArrayHelper

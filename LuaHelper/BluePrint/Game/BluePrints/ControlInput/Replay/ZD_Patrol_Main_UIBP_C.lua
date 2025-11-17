@@ -1,0 +1,84 @@
+---@class ZD_Patrol_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field GetTextContent:fun(SecMarkType:uint8):FText
+---@field OnReceiveLastUIDScucceed:fun()
+---@field LuaInitGameState:fun()
+---@field ReInitBombButton:fun()
+---@field OnClickToTransnfrom:fun()
+---@field OnReceiveBanSucceed:fun()
+---@field UIMsg_NotifyEagleWatcherEnter:fun(msgId:int32)
+---@field BindRadioItemEvent:fun()
+---@field UIMsg_RemoveEnemyDistanceUI:fun(pawn:APawn)
+---@field UIMsg_CreateEnemyDistanceUI:fun(pawn:APawn)
+---@field LuaInit:fun()
+---@field Construct:fun()
+---@field PostInitWidget:fun()
+---@field BT_IN UWidgetAnimation
+---@field DX_Out UWidgetAnimation
+---@field DX_In UWidgetAnimation
+---@field Button_Down UNewButton
+---@field Button_FreeCam UNewButton
+---@field Button_UP UNewButton
+---@field CanvasPanel_Arrow UCanvasPanel
+---@field CanvasPanel_BackTips UCanvasPanel
+---@field CanvasPanel_Bombing UCanvasPanel
+---@field CanvasPanel_Click UCanvasPanel
+---@field CanvasPanel_ExitPatrol UCanvasPanel
+---@field CanvasPanel_FreeCam UCanvasPanel
+---@field CanvasPanel_Group UCanvasPanel
+---@field CanvasPanel_IPX UCanvasPanel
+---@field CanvasPanel_ModeName UCanvasPanel
+---@field CanvasPanel_OpenPatrol UCanvasPanel
+---@field CanvasPanel_Radio UCanvasPanel
+---@field CanvasPanel_RayDancer UCanvasPanel
+---@field CanvasPanel_ReplayBodyUI UCanvasPanel
+---@field CanvasPanel_Stop UCanvasPanel
+---@field CanvasPanel_tips UCanvasPanel
+---@field CanvasPanel_Transfer UCanvasPanel
+---@field CanvasPanel_UPDOWN UCanvasPanel
+---@field CanvasPanel_VideoInspection UCanvasPanel
+---@field CanvasPanel_Window UCanvasPanel
+---@field CustomScrollBox_Group UCustomScrollBox
+---@field NewButton_BackLobby UNewButton
+---@field NewButton_Ban UNewButton
+---@field NewButton_Bombing UNewButton
+---@field NewButton_Click UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_Drop UNewButton
+---@field NewButton_ExitPatrol UNewButton
+---@field NewButton_Go UNewButton
+---@field NewButton_OK UNewButton
+---@field NewButton_OpenPatrol UNewButton
+---@field NewButton_RayDancer UNewButton
+---@field NewButton_Report UNewButton
+---@field NewButton_Transfer UNewButton
+---@field TextBlock_6 UTextBlock
+---@field TextBlock_9 UTextBlock
+---@field TextBlock_16 UTextBlock
+---@field TextBlock_CommonDropCD UTextBlock
+---@field TextBlock_Go UTextBlock
+---@field TextBlock_Patrol UTextBlock
+---@field TextBlock_PersonageFropCD UTextBlock
+---@field TextBlock_RayDancerCD UTextBlock
+---@field UTRichTextBlock_0 UUTRichTextBlock
+---@field UTRichTextBlock_1 UUTRichTextBlock
+---@field UTRichTextBlock_Content UUTRichTextBlock
+---@field WidgetSwitcher_Bombing UWidgetSwitcher
+---@field WidgetSwitcher_Content UWidgetSwitcher
+---@field WidgetSwitcher_Drop UWidgetSwitcher
+---@field WidgetSwitcher_jiantou UWidgetSwitcher
+---@field WidgetSwitcher_Panel UWidgetSwitcher
+---@field WidgetSwitcher_RayDancer UWidgetSwitcher
+---@field WidgetSwitcher_Stat UWidgetSwitcher
+---@field TxtConfirmNextPatrol FText
+---@field TxtQuitWatchTitle FText
+---@field TxtBtnNextPatrol FText
+---@field TxtBtnReturnLobby FText
+---@field EagleOBUIStyle UUserWidgetStyle
+---@field HeadBanActionUIInfo FObjectPosUIInfo
+---@field TextContent FText
+---@field TextPrefix ULuaArrayHelper
+---@field NoSelectUIStyle UUserWidgetStyle
+---@field BanType ULuaArrayHelper
+---@field TextNormalEnd FText
+---@field TextNetworkFailed FText

@@ -1,0 +1,4 @@
+---@class EInputSubMode
+---@field ButtonOnly int32
+---@field SteeringWheel int32
+---@field Joystick int32

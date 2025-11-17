@@ -1,0 +1,2 @@
+---@class FMikuRhythmGameTeamBonusClickInfo
+---@field Bonus int32

@@ -1,0 +1,4 @@
+---@class UNewAdsorptionPositioningRule:UConstructionModuleRuleBase
+---@field GetBatchModeDestLocation:fun(DestLocation:FVector,HoloLocation:FVector,ViewLocation:FVector,ControlRot:FRotator,InOutConstructData:FConstructData,Offset:FVector,BuildModeDisOffset:int32):FVector:FVector
+---@field GetAdsorptionSocketByHitResult:fun(InOutConstructData:FConstructData,HitArray:ULuaArrayHelper,HLStructure:UHLStructure,GlobalData:FConstructGlobalData,TraceDist:float):bool,FConstructData
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

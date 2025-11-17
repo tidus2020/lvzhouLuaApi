@@ -1,0 +1,15 @@
+---@class FFireworkAreaEmitterCfg
+---@field AreaBoxComponnentName FString
+---@field EmittEffectPath ULuaArrayHelper
+---@field TrailingEffectPath FString
+---@field ExplosionEffectPath FString
+---@field MinEffectCount int32
+---@field MaxEffectCount int32
+---@field DelayPlayTime float
+---@field PlayIntervalTime float
+---@field TotalPlayTime float
+---@field TotalShowTime float
+---@field TrailingSpeed float
+---@field TrailingDistance float
+---@field IsPlaySequence bool
+---@field IsAdjustRotation bool

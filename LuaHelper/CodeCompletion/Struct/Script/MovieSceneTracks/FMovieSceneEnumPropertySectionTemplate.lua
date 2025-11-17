@@ -1,0 +1,2 @@
+---@class FMovieSceneEnumPropertySectionTemplate
+---@field EnumCurve FIntegralCurve

@@ -1,0 +1,8 @@
+---@class UAnimGraphNode_AnimDynamics_UE5:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_AnimDynamics_UE5
+---@field bPreviewLive bool
+---@field bShowLinearLimits bool
+---@field bShowAngularLimits bool
+---@field bShowPlanarLimit bool
+---@field bShowSphericalLimit bool
+---@field bShowCollisionSpheres bool

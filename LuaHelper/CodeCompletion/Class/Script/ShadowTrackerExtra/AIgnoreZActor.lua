@@ -1,0 +1,3 @@
+---@class AIgnoreZActor:AActor
+---@field bIgnoreDown bool
+---@field bIgnoreUp bool

@@ -1,0 +1,7 @@
+---@class UCrowdEntityComponent:UActorComponent
+---@field Radius float
+---@field Height float
+---@field Channel eFilterChannel
+---@field MaxMoveSpeed float
+---@field AvoidanceParams FSteerAvoidanceParams
+---@field CollisionParams FCollisionParams

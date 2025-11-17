@@ -1,0 +1,6 @@
+---@class ENodeTitleType
+---@field FullTitle int32
+---@field ListView int32
+---@field EditableTitle int32
+---@field MenuTitle int32
+---@field MAX_TitleTypes int32

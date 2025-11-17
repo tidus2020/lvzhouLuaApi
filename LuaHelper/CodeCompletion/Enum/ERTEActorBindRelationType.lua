@@ -1,0 +1,6 @@
+---@class ERTEActorBindRelationType
+---@field ERTEActorBindRelation_None int32
+---@field ERTEActorBindRelation_BindSource int32
+---@field ERTEActorBindRelation_BindDestin int32
+---@field ERTEActorBindRelation_Combination int32
+---@field ERTEActorBindRelation_Error int32

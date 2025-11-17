@@ -1,0 +1,2 @@
+---@class FAvatarVisibilityConfig
+---@field AvatarSlotVisibilityConfigList ULuaArrayHelper

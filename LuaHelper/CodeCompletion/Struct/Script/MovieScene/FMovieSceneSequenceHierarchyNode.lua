@@ -1,0 +1,3 @@
+---@class FMovieSceneSequenceHierarchyNode
+---@field ParentID FMovieSceneSequenceID
+---@field Children ULuaArrayHelper

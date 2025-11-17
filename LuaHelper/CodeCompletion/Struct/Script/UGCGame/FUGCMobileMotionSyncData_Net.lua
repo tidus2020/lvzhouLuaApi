@@ -1,0 +1,3 @@
+---@class FUGCMobileMotionSyncData_Net
+---@field SyncID int32
+---@field EssentialData FUGCMobileMotionEssentialData_Net

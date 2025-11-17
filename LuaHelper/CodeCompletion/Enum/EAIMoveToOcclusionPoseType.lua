@@ -1,0 +1,5 @@
+---@class EAIMoveToOcclusionPoseType
+---@field PoseProne int32
+---@field PoseCrouch int32
+---@field PoseStand int32
+---@field PoseBush int32

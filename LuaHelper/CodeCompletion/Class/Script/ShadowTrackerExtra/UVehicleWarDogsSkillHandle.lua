@@ -1,0 +1,12 @@
+---@class UVehicleWarDogsSkillHandle:UVehicleSeatOccupyingSkillHandle
+---@field ServerRequestTransferWarDogOwnership:fun(OldOwner:ASTExtraPlayerCharacter,NewOwner:ASTExtraPlayerCharacter,WarDog:AActor)
+---@field ServerRequestWarDogLeaveSeat:fun(Owner:ASTExtraPlayerCharacter,WarDog:AActor)
+---@field ServerRequestWarDogWantEnterSeat:fun(Owner:ASTExtraPlayerCharacter,WarDog:AActor)
+---@field ServerRequestWarDogEnterSeat:fun(Skill:FSeatOccupyingSkillMeta):int32
+---@field MoveWarDogToTargetSeat:fun(Skill:FSeatOccupyingSkillMeta,SeatIndex:int32)
+---@field CanWarDogLeanOut:fun():bool
+---@field ValidWarDogLeanOutVehicleType ULuaArrayHelper
+---@field WardogEnterVehicleSocketOffset FVector
+---@field WardogSidewayJumpoutOffset float
+---@field ActivatedWarDogActors ULuaArrayHelper
+---@field OldActivatedWarDogActors ULuaArrayHelper

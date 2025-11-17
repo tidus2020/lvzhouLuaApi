@@ -1,0 +1,7 @@
+---@class FSTExtraAnimFM_Monster_Turning_WithSelection
+---@field AnimTurnLeftMap ULuaMapHelper
+---@field AnimTurnRightMap ULuaMapHelper
+---@field bClearAllStateWhenChangeDirection bool
+---@field bFindFirstMatch bool
+---@field bDonotPlayIfNoneFound bool
+---@field StopMontageBlend float

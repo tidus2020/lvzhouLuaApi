@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleAINavStateChangedDelegate
+---@field Add:fun(Callback:fun(AutoNavStateChange:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AutoNavStateChange:bool),DelegateWrapper:UObject)

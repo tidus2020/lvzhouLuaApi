@@ -1,0 +1,27 @@
+---@class UActorPositionWidget:UUAEUserWidget
+---@field SetActorImage:fun(Texture:UTexture2D)
+---@field PostAttachmentChanged:fun()
+---@field ShowArrowAngle:fun(Visible:bool,Angle:float)
+---@field DetachFromActor:fun(InActor:AActor)
+---@field AttachToActor:fun(InActor:AActor)
+---@field SetCurrentWidgetVisible:fun(Visible:bool)
+---@field MyCanvasPanelSlot UCanvasPanelSlot
+---@field TextBlockDist UTextBlock
+---@field AttachedActor AActor
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field LocOffset FVector
+---@field BNeedShowArrow bool
+---@field AlphaBegin float
+---@field AlphaEnd float
+---@field AlphaStep float
+---@field AlphaBeginDistance float
+---@field AlphaEndDistance float
+---@field ScaleBegin float
+---@field ScaleEnd float
+---@field ScaleStep float
+---@field ScaleBeginDistance float
+---@field ScaleEndDistance float
+---@field MaxShowDistance float
+---@field TargetDistance int32
+---@field STExtraPlayerController ASTExtraPlayerController

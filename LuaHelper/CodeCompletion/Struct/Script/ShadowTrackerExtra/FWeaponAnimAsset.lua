@@ -1,0 +1,5 @@
+---@class FWeaponAnimAsset
+---@field WeaponName FName
+---@field AnimPose UAnimSequenceBase
+---@field AnimAdd UAnimSequenceBase
+---@field WeaponAnimBP UAnimSequenceBase

@@ -1,0 +1,3 @@
+---@class FParticleCurvePair
+---@field CurveName FString
+---@field CurveObject UObject

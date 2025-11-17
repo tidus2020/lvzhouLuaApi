@@ -1,0 +1,5 @@
+---@class EBigWorldServerArea
+---@field None int32
+---@field Release int32
+---@field Development int32
+---@field Audition int32

@@ -1,0 +1,8 @@
+---@class UUEGlobalMethods:UBlueprintFunctionLibrary
+---@field GetSkeletalMeshComponentInfo fun(Mesh:USkeletalMeshComponent):FString
+---@field GetActorInfo fun(Actor:AActor):FString
+---@field GetActorComponentInfo fun(InActorComponent:UActorComponent):FString
+---@field GetHitResultSimpleInfo fun(HitResult:FHitResult):FString
+---@field GetHitResultInfo fun(HitResult:FHitResult):FString
+---@field SetCharacterByNewBasePos fun(Character:ACharacter,Location:FVector,Rotation:FRotator,bSetLoc:bool,bSetRot:bool,NewBase:UPrimitiveComponent,BoneName:FName,bNotifyActor:bool,bAlterBase:bool):bool
+---@field FindDefaultComponentByClass fun(InActorClass:UClass,InComponentClass:UClass):UActorComponent

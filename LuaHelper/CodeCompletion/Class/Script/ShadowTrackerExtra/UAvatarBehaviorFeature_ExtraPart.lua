@@ -1,0 +1,19 @@
+---@class UAvatarBehaviorFeature_ExtraPart:UAvatarBehaviorFeature_UtilFuncLayer
+---@field GetExtraPartBehavior:fun():FAvatarExtraPartBehaviorParam
+---@field OnHomeTeammateChange:fun()
+---@field OnOwnerCharCarryPawn:fun(BeCarriedPawn:ASTExtraBaseCharacter,CarringState:ECarringState)
+---@field ExtraPartBehavior FAvatarExtraPartBehaviorParam
+---@field ExtraPartMeshCompList ULuaArrayHelper
+---@field RuntimeParticleList ULuaArrayHelper
+---@field bIsHomeTeammate bool
+---@field bConcernStateChange bool
+---@field bConcernBuffChange bool
+---@field bConcernSwimState bool
+---@field bBuffStateDirty bool
+---@field TickCounter int32
+---@field bIsInTranslucentArea bool
+---@field bOverride_HideExtraPartParticleByBoneList bool
+---@field bOverride_ModifyExtraPartParticleVisibility bool
+---@field bOverride_ModifyExtraPartParticleVisibilityByPSCList bool
+---@field bOverride_ModifyExtraPartParticleVisibilityByBoneList bool
+---@field ExtraPartMeshComp UMeshComponent

@@ -1,0 +1,4 @@
+---@class FTrigger_NewTimerInfo
+---@field TimerName FString
+---@field IsRunning bool
+---@field CurTime float

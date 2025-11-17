@@ -1,0 +1,36 @@
+---@class AScreenAppearanceActor:AActor
+---@field GetCurrentViewTarget:fun():AActor
+---@field GetPlayerController:fun():APlayerController
+---@field GetPlayerCameraManager:fun():APlayerCameraManager
+---@field SetColorParameter:fun(ParameterName:FName,ParameterValue:FLinearColor)
+---@field SetScalarParameter:fun(ParameterName:FName,ParameterValue:float)
+---@field SetColorParameterOnScreenAppearance:fun(AppearanceName:FName,ParamName:FName,NewValue:FLinearColor)
+---@field SetFloatParameterOnScreenAppearance:fun(AppearanceName:FName,ParamName:FName,NewValue:float)
+---@field FindDefaultScreenAppearanceProvider:fun(Name:FName):UScreenAppearanceProvider
+---@field StopAllScreenAppearances:fun(AppearanceOwner:AActor)
+---@field FindAppearanceByName:fun(AppearanceOwner:AActor,AppearanceName:FName):UScreenAppearanceProvider
+---@field HasActiveAppearance:fun():bool
+---@field IsScreenAppearancePlaying:fun(AppearanceOwner:AActor,AppearanceName:FName):bool
+---@field StopScreenAppearance:fun(Provider:UScreenAppearanceProvider)
+---@field StopScreenAppearanceByName:fun(AppearanceOwner:AActor,AppearanceName:FName)
+---@field StopScreenAppearanceForNextTick:fun(Provider:UScreenAppearanceProvider)
+---@field StopScreenAppearanceByNameForNextTick:fun(AppearanceOwner:AActor,AppearanceName:FName)
+---@field PlayDefaultScreenAppearance:fun(AppearanceOwner:AActor,AppearanceName:FName,Causer:AActor):UScreenAppearanceProvider
+---@field FinishDeferedScreenAppearancePlaying:fun(Provider:UScreenAppearanceProvider,AppearanceOwner:AActor,Causer:AActor)
+---@field DefaultScreenAppearanceProviders ULuaArrayHelper
+---@field DefaultProviders ULuaMapHelper
+---@field SavedPlayerScreenAppearances ULuaMapHelper
+---@field PersistentScreenAppearances FScreenAppearanceProviders
+---@field RelativeTransform FTransform
+---@field FOV float
+---@field Consolidator FScreenAppearanceConsolidator
+---@field Blendables FScreenAppearancePPBlendable
+---@field ScreenAppearanceVolumesInThisWorld ULuaArrayHelper
+---@field PendingRemoveScreenAppearances ULuaArrayHelper
+---@field PPV APostProcessVolume
+---@field PreLoadProviderClass ULuaArrayHelper
+---@field LinearFadeProviderPath FSoftClassPath
+---@field BreathFadeProviderPath FSoftClassPath
+---@field BreathRotationProviderPath FSoftClassPath
+---@field CustomProviderPath FSoftClassPath
+---@field VerticalFlowProviderPath FSoftClassPath

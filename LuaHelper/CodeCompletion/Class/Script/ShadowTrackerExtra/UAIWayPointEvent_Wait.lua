@@ -1,0 +1,6 @@
+---@class UAIWayPointEvent_Wait:UAIWayPointEventBase
+---@field bRandomWaitTime bool
+---@field WaitTime float
+---@field WaitTimeMin float
+---@field WaitTimeMax float
+---@field CacheRemainingWaitTimes ULuaMapHelper

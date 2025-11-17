@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyInnerCircleAppearance
+---@field Add:fun(Callback:fun(InnerCircleType:EInnerCircleType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InnerCircleType:EInnerCircleType),DelegateWrapper:UObject)

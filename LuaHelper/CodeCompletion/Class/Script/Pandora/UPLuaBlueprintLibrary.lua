@@ -1,0 +1,13 @@
+---@class UPLuaBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetObjectFromVar fun(Value:FPLuaBPVar,Index:int32):UObject
+---@field GetBoolFromVar fun(Value:FPLuaBPVar,Index:int32):bool
+---@field GetStringFromVar fun(Value:FPLuaBPVar,Index:int32):FString
+---@field GetNumberFromVar fun(Value:FPLuaBPVar,Index:int32):float
+---@field GetIntFromVar fun(Value:FPLuaBPVar,Index:int32):int32
+---@field CreateVarFromObject fun(WorldContextObject:UObject,Value:UObject):FPLuaBPVar
+---@field CreateVarFromBool fun(Value:bool):FPLuaBPVar
+---@field CreateVarFromNumber fun(Value:float):FPLuaBPVar
+---@field CreateVarFromString fun(Value:FString):FPLuaBPVar
+---@field CreateVarFromInt fun(Value:int32):FPLuaBPVar
+---@field CallToLua fun(WorldContextObject:UObject,FunctionName:FString,StateName:FString):FPLuaBPVar
+---@field CallToLuaWithArgs fun(WorldContextObject:UObject,FunctionName:FString,Args:ULuaArrayHelper,StateName:FString):FPLuaBPVar

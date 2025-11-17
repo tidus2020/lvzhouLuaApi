@@ -1,0 +1,4 @@
+---@class EGalaxyFaceMaskType
+---@field EGalaxyFaceMask_Rough int32
+---@field EGalaxyFaceMask_Detail int32
+---@field EGalaxyFaceMask_Max int32

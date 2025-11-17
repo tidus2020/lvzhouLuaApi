@@ -1,0 +1,10 @@
+---@class UBTTask_TurnAroundByCurve:UBTTask_BlackboardBase
+---@field CanTurnAngle float
+---@field MaxLoopCount int32
+---@field TurnTargetDataList ULuaArrayHelper
+---@field TurnTolerance float
+---@field CurTurnNumBlackboardKey FBlackboardKeySelector
+---@field FocusPriority uint8
+---@field bTurnOnlyOnServer bool
+---@field bUseTurnOffset bool
+---@field TurnOffsetAngle float

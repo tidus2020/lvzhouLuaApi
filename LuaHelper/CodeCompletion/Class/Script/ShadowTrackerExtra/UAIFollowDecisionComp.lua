@@ -1,0 +1,39 @@
+---@class UAIFollowDecisionComp:UActorComponent
+---@field NotifyTickSingleStep:fun()
+---@field SwitchSingleTickStepMode:fun()
+---@field IsForceIdle:fun():bool
+---@field IsCurrentDecisionActionIdle:fun():bool
+---@field SetForcePoseState:fun(bInForceState:bool,InForceState:EPawnState)
+---@field SyncPoseImmediately:fun()
+---@field SetAlertPawnState:fun(InAlertPawnState:EPawnState)
+---@field ResumeFollowMode:fun():bool
+---@field PauseFollowMode:fun():bool
+---@field ChangeFollowPlayer:fun(InFollowCharacter:ACharacter)
+---@field StopFollowMode:fun():bool
+---@field StartFollowMode:fun(InOwnerCharacter:ACharacter,InOwnerPlayer:ACharacter,InFollowCharacter:ACharacter):bool
+---@field OnFollowStatusChanged ULuaMulticastDelegateOnFollowStatusChanged
+---@field TickFPS int32
+---@field EyeLocationOffset FVector
+---@field EyeHalfHorizontalAngles float
+---@field EyeHalfVerticalAngle float
+---@field bSmoothFollowPoint bool
+---@field SmoothFollowPointTime float
+---@field SmoothExitDistance float
+---@field StartLerpFactorFromFollowPointToFollowerLocation float
+---@field MaxPIDExitDistance float
+---@field MinPIDExitDurationTime float
+---@field BlockedTimeLimit float
+---@field PoseChangeDelayTime float
+---@field AnalysisStopMoveTime float
+---@field ForceIdle_DistanceToFollowLocation float
+---@field StartRootMotionConfig FWarDogStartRootMotionConfig
+---@field StopRootMotionConfig FWarDogStopRootMotionConfig
+---@field TurnRootMotionConfig FWarDogTurnRootMotionConfig
+---@field FastTurnRootMotionConfig FWarDogFastTurnRootMotionConfig
+---@field bDebugSingStepAction bool
+---@field bDebugEnterMoveTurn bool
+---@field bDebugEnterMoveTurnFail bool
+---@field bDebugExecMoveTurn bool
+---@field bDebugRootMotionPath bool
+---@field CurrentAction UAIFollowAction
+---@field FollowPointActor AActor

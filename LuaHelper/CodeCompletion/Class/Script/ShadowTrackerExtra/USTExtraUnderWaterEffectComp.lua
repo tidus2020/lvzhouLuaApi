@@ -1,0 +1,32 @@
+---@class USTExtraUnderWaterEffectComp:USceneComponent
+---@field UpdateUnderWaterDepthRTPC:fun(DeltaTime:float)
+---@field SetCurrentWaterFogFactor:fun(Factor:float)
+---@field RemoveDynamicUnderWaterFog:fun(Handle:int32)
+---@field AddDynamicUnderWaterFog:fun(UnderWaterEffectData:UUnderWaterEffectDataAsset,Factor:float):int32
+---@field RefreshUnderWaterEffect:fun()
+---@field IsUnderWater:fun():bool
+---@field bTickWaterEffectEnabled bool
+---@field bTickUpdateUnderWaterDepthRTPC bool
+---@field UnderWaterFogTagName FName
+---@field UnderWaterFogTagName_PC FName
+---@field ShowUnderWaterBubblesDepth float
+---@field UnderWaterBubbles UParticleSystem
+---@field UnderWaterCamEffectClass UClass
+---@field UnderWaterCamEffectTransform FTransform
+---@field SfxInWater UAkAudioEvent
+---@field SfxOutWater UAkAudioEvent
+---@field FoggyWeatherUnderWaterFogMaxOpacity float
+---@field NormalWeatherUnderWaterFogMaxOpacity float
+---@field CameraOutOfWaterZOffsetWithWaves float
+---@field CameraIntoWaterZOffsetWithWaves float
+---@field UnderWaterDepthRTPCValueMin float
+---@field UpdateUnderWaterDepthRTPCInterval float
+---@field UnderWaterFogComps ULuaArrayHelper
+---@field SceneFogComps ULuaArrayHelper
+---@field LastActiveCamComp UCameraComponent
+---@field UnderWaterAkComponent UAkComponent
+---@field CurrentWaterActor AWaterSwimActor
+---@field UnderWaterBubblesComp UParticleSystemComponent
+---@field OnCameraUnderWaterEffect ULuaMulticastDelegateOnCameraUnderWaterEffect
+---@field ScreenAppearanceMgr AScreenAppearanceActor
+---@field DynamicWaterFogList ULuaArrayHelper

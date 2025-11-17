@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_LocalRefPose:UAnimGraphNode_RefPoseBase

@@ -1,0 +1,49 @@
+---@class USTExtraVehicleSplineMovement:UPawnMovementComponent
+---@field OnRep_MoveForward:fun()
+---@field SyncMoveForwardToServer:fun(CurForward:float)
+---@field CalculateRotation:fun():FRotator
+---@field UpdateSpeedScale:fun()
+---@field InitBornDistance:fun()
+---@field OnRep_SeverDistance:fun()
+---@field SetServerDistanceTraveled:fun(NewValue:float)
+---@field CalculateVehicleTransform:fun(DeltaTime:float)
+---@field SetDesiredSplineLocation:fun(InDistance:float)
+---@field GetDistanceTraveled:fun():float
+---@field SetDistanceTraveled:fun(InDist:float)
+---@field SetSpline:fun(InSpline:USplineComponent)
+---@field ReqChangeSplineMoveDir:fun()
+---@field SetSplineMoveDir:fun(NewValue:float)
+---@field OnRep_SplineMoveDir:fun()
+---@field OnRep_RailActor:fun()
+---@field SetRailActor:fun(NewActor:AActor)
+---@field OnDestinationReachedDelegate__DelegateSignature:fun()
+---@field bUseServerAuthToMove bool
+---@field BaseSpeed float
+---@field SimulationTimeStep float
+---@field InterpolationTime float
+---@field LinearInterpolationTime float
+---@field MaxDistanceErrorToCorrect float
+---@field bMoveInverseMode bool
+---@field bUseSpeedScaling bool
+---@field bUseLinearInterpolation bool
+---@field StopMoveThreshold float
+---@field bCalculatePitch uint8
+---@field PitchCurve UCurveFloat
+---@field PitchInterpRate float
+---@field ThottleInputRate FVehicleInputRate
+---@field ZeroInputRate FVehicleInputRate
+---@field SplineMoveDir float
+---@field RailActor AActor
+---@field ServerDistanceTraveled float
+---@field Spline USplineComponent
+---@field DistanceTraveled float
+---@field DistanceError float
+---@field TimeAccumulator float
+---@field CurrentSpeedScale float
+---@field LinInterpSpeed float
+---@field PendingTraveledDistance float
+---@field bStopped bool
+---@field RawMoveForward float
+---@field ThrottleInput float
+---@field RepMoveForward float
+---@field OnMoveHitActorEvent ULuaMulticastDelegateOnMoveHitActorEvent

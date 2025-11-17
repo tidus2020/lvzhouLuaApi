@@ -1,0 +1,6 @@
+---@class UParticleModuleKillBox:UParticleModuleKillBase
+---@field LowerLeftCorner FRawDistributionVector
+---@field UpperRightCorner FRawDistributionVector
+---@field bAbsolute uint8
+---@field bKillInside uint8
+---@field bAxisAlignedAndFixedSize uint8

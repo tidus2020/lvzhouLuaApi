@@ -1,0 +1,7 @@
+---@class EScreenAppearanceTargetType
+---@field FirstController int32
+---@field SkillOrBuffOwner int32
+---@field ControlledChildActorOfBuffOwner int32
+---@field ControlledBuffOwner int32
+---@field ViewTargetChildActorOfBuffOwner int32
+---@field DefaultType int32

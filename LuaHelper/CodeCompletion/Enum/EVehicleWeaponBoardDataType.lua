@@ -1,0 +1,3 @@
+---@class EVehicleWeaponBoardDataType
+---@field EVehicleWeaponBoardDataType_None int32
+---@field EVehicleWeaponBoardDataType_MuzzlePos int32

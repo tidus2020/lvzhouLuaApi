@@ -1,0 +1,3 @@
+---@class UForceFeedbackEffect:UObject
+---@field ChannelDetails ULuaArrayHelper
+---@field Duration float

@@ -1,0 +1,16 @@
+---@class UBTService_AdvancedShooting:UBTService
+---@field bIsEnableUpdateShootTargetLoc bool
+---@field WeaponShotType EAIWeaponShootType
+---@field DeviationScale float
+---@field RandomShootFreqRange FVector2D
+---@field ReloadBlackBoardKey FBlackboardKeySelector
+---@field bSetCanSeeTargetFlag bool
+---@field bUseDifficultyLevel bool
+---@field DifficultyShootingCfg ULuaMapHelper
+---@field bCheckShootingAngle bool
+---@field TolerateShootingAngle int32
+---@field bDrawDebugShootingArea bool
+---@field DebugShootingAreaLineWidth float
+---@field DebugShootingTargetSphereRadius float
+---@field bUseBBTarget bool
+---@field ShootTarget FBlackboardKeySelector

@@ -1,0 +1,11 @@
+---@class UCarRacingUserComponent:UActorComponent
+---@field GameProgressRepDataChangedDelegate__DelegateSignature:fun(OldGameProgressRepData:FCarRacingGameProgressRepData,NewGameProgressRepData:FCarRacingGameProgressRepData)
+---@field OnRep_GameProgressRepData:fun(OldGameProgressRepData:FCarRacingGameProgressRepData)
+---@field UpdateGameProgressRepData:fun(InGameProgressRepData:FCarRacingGameProgressRepData)
+---@field ClientNotifyAutoRelocated:fun()
+---@field ServerRequestRelocateMyself:fun()
+---@field GameProgressRepDataChangedDelegate ULuaMulticastDelegateGameProgressRepDataChangedDelegate
+---@field PlayerUID uint64
+---@field PlayerName FString
+---@field GameProgressRepData FCarRacingGameProgressRepData
+---@field RoadDebugInfo FCarRacingUserRoadInfo

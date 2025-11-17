@@ -1,0 +1,3 @@
+---@class FFractureEffect
+---@field ParticleSystem UParticleSystem
+---@field Sound USoundBase

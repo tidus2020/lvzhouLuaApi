@@ -1,0 +1,5 @@
+---@class USTSpeciesDataAsset:UDataAsset
+---@field UnitConfig ULuaArrayHelper
+---@field SquadConfig ULuaArrayHelper
+---@field GroupConfig ULuaArrayHelper
+---@field RatioConfig ULuaArrayHelper

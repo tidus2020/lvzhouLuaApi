@@ -1,0 +1,4 @@
+---@class FSkillGameplayTagData
+---@field bEnableTagData bool
+---@field SkillGameplayTags FGameplayTagContainer
+---@field InterruptGameplayTags FGameplayTagContainer

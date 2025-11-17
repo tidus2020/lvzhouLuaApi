@@ -1,0 +1,9 @@
+---@class ECNP_Operation_Type
+---@field None int32
+---@field OP_Place int32
+---@field OP_StartConstructBlueprint int32
+---@field OP_PlaceConstructBlueprint int32
+---@field OP_ConfirmEdit int32
+---@field OP_ConfirmBatch int32
+---@field OP_RequestEmpty int32
+---@field OP_Max int32

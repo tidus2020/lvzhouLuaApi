@@ -1,0 +1,3 @@
+---@class UGameModeStateFinished:UGameModeState
+---@field SendBattleResult:fun()
+---@field bSendGameOver bool

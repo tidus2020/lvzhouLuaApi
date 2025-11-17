@@ -1,0 +1,171 @@
+---@class UAnimInstance:UObject
+---@field ResetNotifyQueue:fun()
+---@field GetLobbySeqIgnoreNotifyList:fun():ULuaArrayHelper
+---@field FilterForceTriggerNotifyWhenMontageJumpTick:fun(InMontage:UAnimMontage,bPlayingBackwards:bool,CurrentTrackPos:float,CurrentDeltaSeconds:float,InAnimNotifies:ULuaArrayHelper,OutForceTriggerAnimNotifies:ULuaArrayHelper):ULuaArrayHelper
+---@field SetTriggerAnimNotify:fun(NeedTrigger:bool)
+---@field CompareCachedBoneTransformByFlag:fun(InBoneName0:FName,InCacheFlag0:FName,InBoneName1:FName,InCacheFlag1:FName):int64
+---@field GetCachedBoneTransformByFlag:fun(InBoneName:FName,InCacheFlag:FName,OutTransform:FTransform,NeedLastFrameCount:int32,forceSync:bool):bool,FTransform
+---@field GetCachedBoneTransform:fun(InBoneName:FName,OutTransform:FTransform,forceSync:bool):bool,FTransform
+---@field SwapCachedBoneTransformMap:fun()
+---@field GetAllSubAnimInstances:fun():ULuaArrayHelper
+---@field GetSubAnimInstances:fun():ULuaArrayHelper
+---@field SetParentAnimInstance:fun(InParentAnimInstance:UAnimInstance)
+---@field GetParentAnimInstance:fun():UAnimInstance
+---@field SetDelayPlay:fun(IsDelay:bool,InputDelayFrames:int32)
+---@field IsFollowing:fun(TargetFollowedInstance:UAnimInstance):bool
+---@field ResetFollowedAnimInstance:fun()
+---@field SetFollowedAnimInstance:fun(InputFollowedInstance:UAnimInstance)
+---@field GetInverseRetargetIgnoreBoneList:fun(ReturnValue:ULuaArrayHelper)
+---@field UpdateAnimSlotRetargetInfo:fun(InMontage:UAnimMontage,InSlotNameRetargetInfo:ULuaMapHelper)
+---@field HasSlotNode:fun(InSlotName:FName):bool
+---@field IsUseBoneStateDirtyFeature:fun():bool
+---@field IsBoneStateDirty:fun():bool
+---@field MarkBoneStateDirty:fun(InIsDirty:bool)
+---@field OnRecycleCachedSubAnimInstances:fun(bToPersistentPool:bool)
+---@field ClearAllStopTickSubAnimInstance:fun()
+---@field RemoveCachedStopTickSubAnimInstance:fun(Instance:UAnimInstance)
+---@field AddStopTickSubAnimInstance:fun(Instance:UAnimInstance)
+---@field IsUseSubAnimInstanceBySlot:fun(SubInstanceSlotName:FName):bool
+---@field GetSubAnimInstanceBySlot:fun(SubInstanceSlotName:FName):UAnimInstance
+---@field ClearAllSubAnimBlendTime:fun()
+---@field ResetAllSubAnimNode:fun()
+---@field ResetSubAnimNodeAnimClass_EmptyClassDefaut:fun(SubInstanceSlotName:FName,FilterAnimClass:UClass,BlendTime:float)
+---@field ResetSubAnimNodeAnimClass:fun(SubInstanceSlotName:FName,FilterAnimClass:UClass,BlendTime:float)
+---@field ReplaceSubAnimNodeAnimClass_EmptyClassDefaut:fun(SubInstanceSlotName:FName,NewAnimClass:UClass,BlendTime:float):UAnimInstance
+---@field ReplaceSubAnimNodeAnimClass:fun(SubInstanceSlotName:FName,NewAnimClass:UClass,BlendTime:float):UAnimInstance
+---@field CheckCanTriggerAnimNotifyFunction_AnimIsolation_Outer:fun(InAnimNotifyEvent:FAnimNotifyEvent):bool
+---@field CheckCanTriggerNotifyState_AnimIsolation_Outer:fun(InAnimNotifyEvent:FAnimNotifyEvent,InNotifyState:UAnimNotifyState):bool
+---@field CheckCanTriggerNotify_AnimIsolation_Outer:fun(InAnimNotifyEvent:FAnimNotifyEvent,InNotify:UAnimNotify):bool
+---@field TriggerAllSequenceSwitchNotify:fun()
+---@field GetSyncGroupPosition:fun(InSyncGroupName:FName):FMarkerSyncAnimPosition
+---@field IsSyncGroupBetweenMarkers:fun(InSyncGroupName:FName,PreviousMarker:FName,NextMarker:FName,bRespectMarkerOrder:bool):bool
+---@field HasMarkerBeenHitThisFrame:fun(SyncGroup:FName,MarkerName:FName):bool
+---@field GetTimeToClosestMarker:fun(SyncGroup:FName,MarkerName:FName,OutMarkerTime:float):bool,float
+---@field UnlockAIResources:fun(bUnlockMovement:bool,UnlockAILogic:bool)
+---@field LockAIResources:fun(bLockMovement:bool,LockAILogic:bool)
+---@field CalculateDirection:fun(Velocity:FVector,BaseRotation:FRotator):float
+---@field ClearMorphTargets:fun()
+---@field SetMorphTarget:fun(MorphTargetName:FName,Value:float)
+---@field GetCurrentStateName:fun(MachineIndex:int32):FName
+---@field GetCurveValue:fun(CurveName:FName,Immediately:bool):float
+---@field GetRelevantAnimTimeFraction:fun(MachineIndex:int32,StateIndex:int32,NullAnimDefaultValue:float):float
+---@field GetRelevantAnimTime:fun(MachineIndex:int32,StateIndex:int32,NullAnimDefaultValue:float):float
+---@field GetRelevantAnimLength:fun(MachineIndex:int32,StateIndex:int32,NullAnimDefaultValue:float):float
+---@field GetRelevantAnimTimeRemainingFraction:fun(MachineIndex:int32,StateIndex:int32,NullAnimDefaultValue:float):float
+---@field GetRelevantAnimTimeRemaining:fun(MachineIndex:int32,StateIndex:int32,NullAnimDefaultValue:float):float
+---@field GetInstanceTransitionTimeElapsedFraction:fun(MachineIndex:int32,TransitionIndex:int32):float
+---@field GetInstanceTransitionTimeElapsed:fun(MachineIndex:int32,TransitionIndex:int32):float
+---@field GetInstanceTransitionCrossfadeDuration:fun(MachineIndex:int32,TransitionIndex:int32):float
+---@field GetInstanceCurrentStateElapsedTime:fun(MachineIndex:int32):float
+---@field GetInstanceStateWeight:fun(MachineIndex:int32,StateIndex:int32):float
+---@field GetInstanceMachineWeight:fun(MachineIndex:int32):float
+---@field GetInstanceAssetPlayerTimeFromEndFraction:fun(AssetPlayerIndex:int32):float
+---@field GetInstanceAssetPlayerTimeFromEnd:fun(AssetPlayerIndex:int32):float
+---@field GetInstanceAssetPlayerTimeFraction:fun(AssetPlayerIndex:int32):float
+---@field SetInstanceAssetPlayerTime_BP:fun(AssetPlayerIndex:int32,time:float)
+---@field GetInstanceAssetPlayerTime_BP:fun(AssetPlayerIndex:int32):float
+---@field GetNodeIndexWithTag:fun(NodeTag:FName):int32
+---@field SetInstanceAssetPlayerTime:fun(AssetPlayerIndex:int32,time:float)
+---@field GetInstanceAssetPlayerTime:fun(AssetPlayerIndex:int32):float
+---@field GetInstanceAssetPlayerLength:fun(AssetPlayerIndex:int32):float
+---@field SetRootMotionMode:fun(Value:ERootMotionMode)
+---@field SetForbiddenPlayMontageSlot:fun(bIsAdd:bool,SlotName:FString)
+---@field GetForbiddenPlayMontageSlot:fun():ULuaArrayHelper
+---@field ClearAllMontages:fun(BlendOut:float)
+---@field StopAllMontages:fun(BlendOut:float)
+---@field Montage_GetNextSection:fun(Montage:UAnimMontage,SectionName:FName):FName
+---@field GetCurMontageBySlot:fun(SlotName:FName):UAnimMontage
+---@field GetCurrentActiveMontages:fun():ULuaArrayHelper
+---@field GetCurrentActiveMontage:fun():UAnimMontage
+---@field IsAnyMontagePlaying:fun():bool
+---@field Montage_GetPlayRate:fun(Montage:UAnimMontage):float
+---@field Montage_GetBlendTime:fun(Montage:UAnimMontage):float
+---@field Montage_GetIsStopped:fun(Montage:UAnimMontage):bool
+---@field Montage_SetPosition:fun(Montage:UAnimMontage,NewPosition:float)
+---@field Montage_GetPosition:fun(Montage:UAnimMontage):float
+---@field Montage_GetCurrentSection:fun(Montage:UAnimMontage):FName
+---@field MontageGroup_IsPlaying:fun(GroupName:FName):bool
+---@field Montage_IsExisting:fun(Montage:UAnimMontage):bool
+---@field Montage_IsPlaying:fun(Montage:UAnimMontage):bool
+---@field Montage_IsActive:fun(Montage:UAnimMontage):bool
+---@field Montage_SetDelayFrame:fun(Montage:UAnimMontage,DelayFrame:int32)
+---@field Montage_SetPlayRate:fun(Montage:UAnimMontage,NewPlayRate:float)
+---@field Montage_SetNextSection:fun(SectionNameToChange:FName,NextSection:FName,Montage:UAnimMontage)
+---@field Montage_JumpToSectionsEnd:fun(SectionName:FName,Montage:UAnimMontage)
+---@field Montage_JumpToSection:fun(SectionName:FName,Montage:UAnimMontage)
+---@field Montage_Resume:fun(Montage:UAnimMontage)
+---@field Montage_Pause:fun(Montage:UAnimMontage)
+---@field Montage_CustomStop:fun(InBlendOutTime:float,Extra:FCustomMontageAnimInfo,Montage:UAnimMontage)
+---@field Montage_StopBySlot:fun(InBlendOutTime:float,SlotName:FName)
+---@field Montage_Stop:fun(InBlendOutTime:float,Montage:UAnimMontage)
+---@field Montage_CustomPlay:fun(MontageToPlay:UAnimMontage,Extra:FCustomMontageAnimInfo,InPlayRate:float,ReturnValueType:EMontagePlayReturnType,InTimeToStartMontageAt:float):float
+---@field Montage_Play:fun(MontageToPlay:UAnimMontage,InPlayRate:float,ReturnValueType:EMontagePlayReturnType,InTimeToStartMontageAt:float):float
+---@field ClearMontageCustomSectionsPlayInfo:fun(Montage:UAnimMontage)
+---@field SetMontageCustomSectionsPlayInfo:fun(Montage:UAnimMontage,InPlayInfo:ULuaArrayHelper)
+---@field ForceTriggerAnimEndedEvent:fun()
+---@field IsPlayingSlotAnimation:fun(Asset:UAnimSequenceBase,SlotNodeName:FName,bcheckTransientPackage:bool):bool
+---@field StopSlotAnimation:fun(InBlendOutTime:float,SlotNodeName:FName)
+---@field SetMatineeAnimPosition:fun(TargetMontage:UAnimMontage,InPosition:float,Extra:FCustomMontageAnimInfo,Weight:float)
+---@field PlaySlotAnimationAsDynamicMontageCustom:fun(Asset:UAnimSequenceBase,SlotNodeName:FName,Extra:FCustomMontageAnimInfo,BlendInTime:float,BlendOutTime:float,InPlayRate:float,LoopCount:int32,BlendOutTriggerTime:float,InTimeToStartMontageAt:float):UAnimMontage
+---@field PlaySlotAnimationAsDynamicMontage:fun(Asset:UAnimSequenceBase,SlotNodeName:FName,BlendInTime:float,BlendOutTime:float,InPlayRate:float,LoopCount:int32,BlendOutTriggerTime:float,InTimeToStartMontageAt:float):UAnimMontage
+---@field PlaySlotAnimation:fun(Asset:UAnimSequenceBase,SlotNodeName:FName,BlendInTime:float,BlendOutTime:float,InPlayRate:float,LoopCount:int32):float
+---@field BlueprintBeginPlay:fun()
+---@field BlueprintPostEvaluateAnimation:fun()
+---@field BlueprintUpdateAnimation:fun(DeltaTimeX:float)
+---@field BlueprintUnInitializeAnimation:fun()
+---@field BlueprintInitializeAnimation:fun()
+---@field BlueprintShouldSkipUpdateAnimation:fun(DeltaTimeX:float):bool
+---@field GetOwningComponent:fun():USkeletalMeshComponent
+---@field GetOwningActor:fun():AActor
+---@field SnapshotPose:fun(Snapshot:FPoseSnapshot)
+---@field SavePoseSnapshot:fun(SnapshotName:FName)
+---@field TryGetPawnOwner:fun():APawn
+---@field DeltaTime_DEPRECATED float
+---@field CurrentSkeleton USkeleton
+---@field RootMotionMode ERootMotionMode
+---@field bRunUpdatesInWorkerThreads_DEPRECATED bool
+---@field bCanUseParallelUpdateAnimation_DEPRECATED bool
+---@field bUseMultiThreadedAnimationUpdate bool
+---@field bWarnAboutBlueprintUsage_DEPRECATED bool
+---@field bBlueprintSkipUpdate bool
+---@field bUseBlueprintUpdateAnimation uint8
+---@field bUseBlueprintPostEvaluateAnimation uint8
+---@field OnMontageBlendingOut ULuaMulticastDelegateOnMontageBlendingOut
+---@field OnMontageStarted ULuaMulticastDelegateOnMontageStarted
+---@field OnMontageEnded ULuaMulticastDelegateOnMontageEnded
+---@field OnMontageRealEnded ULuaMulticastDelegateOnMontageRealEnded
+---@field OnAllMontageInstancesEnded ULuaMulticastDelegateOnAllMontageInstancesEnded
+---@field bQueueMontageEvents bool
+---@field ForbiddenPlayMontageSlot ULuaArrayHelper
+---@field PostCompileValidationClassName FSoftClassPath
+---@field ActiveAnimNotifyState ULuaArrayHelper
+---@field bNeedUpdateNotAttributeCurve bool
+---@field RefCachedSubAnimInstances ULuaArrayHelper
+---@field bIsOnlyMasterTriggerNotify bool
+---@field bIsMaster bool
+---@field bDynamicDisableBoneRetarget bool
+---@field BoneRetargetBaseRefMesh USkeletalMesh
+---@field CopyPoseFromSkelComp USkeletalMeshComponent
+---@field BoneRetargetSource FName
+---@field bUseBoneStateDirtyFeature bool
+---@field bBoneStateDirty bool
+---@field C_InverseRetargetIgnoreBoneList ULuaArrayHelper
+---@field FollowedAnimInstance UAnimInstance
+---@field FollowerAnimInstances ULuaArrayHelper
+---@field ParentAnimInstance UAnimInstance
+---@field SubAnimInstances ULuaArrayHelper
+---@field SubAnimInstancesTempRef ULuaArrayHelper
+---@field CachedSwitchNotifySequence ULuaArrayHelper
+---@field CachedBoneTransformInfoIndex int64
+---@field CachedBoneTransformMapAsync ULuaMapHelper
+---@field CachedBoneTransformMapInGame ULuaMapHelper
+---@field bIsInPoseUpdate bool
+---@field bEnableBoneCacheInGameThread bool
+---@field UpdateConditions ULuaArrayHelper
+---@field bCheckUpdateConditionResult bool
+---@field bEnableAnimBlueprintSkeletonDifferFromMeshSkeleton bool
+---@field bEnableFilterForceTriggerNotifyWhenMontageJumpTick bool
+---@field bEnableTriggerAnimNotify bool
+---@field InitNodeSourcePropertyLookupTable ULuaMapHelper
+---@field bParentPoseOverride bool
+---@field bAutoCopyPose bool

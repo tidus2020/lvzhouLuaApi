@@ -1,0 +1,2 @@
+---@class UBTTaskNode_ClearFocus:UBTTaskNode
+---@field ClearedFocus EAINewFocusPriority

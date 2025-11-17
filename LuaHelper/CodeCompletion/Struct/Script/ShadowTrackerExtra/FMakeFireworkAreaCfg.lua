@@ -1,0 +1,7 @@
+---@class FMakeFireworkAreaCfg
+---@field CookedFilePath FString
+---@field RouteWidth float
+---@field AreaRadius float
+---@field AreaNumMin int32
+---@field AreaNumMax int32
+---@field TriggerSphereZ float

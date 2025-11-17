@@ -1,0 +1,26 @@
+---@class UModeAvatarFeature:UObject
+---@field IsEnableModeVatarFeature fun():bool
+---@field GetFeatureHandleByFeatureItemID fun(InTargetCAC:UCharacterAvatarComponent,InFeatureItemID:int32):UBackpackAvatarHandle
+---@field BanFeatureHandleByID fun(InTargetHandleList:ULuaArrayHelper,InFeatureItemID:int32):bool
+---@field BanFeatureHandleByHandle fun(InTargetHandleList:ULuaArrayHelper,InFeatureHandle:UBackpackAvatarHandle):bool
+---@field IsDisplayModeAvatarFeatureMesh:fun():bool
+---@field GetOwnerPlayerName:fun():FString
+---@field GetFeatureHandle:fun():UBackpackAvatarHandle
+---@field FetchFeatureNetMetaData:fun():FModeAvatarFeatureNetMetaData
+---@field Client_ActivateFeature_GetGender:fun():int32
+---@field OnRep_FeatureNetMetaData:fun()
+---@field Client_ActivateFeature_PreFiltHandles:fun(AvatarHandle:UBackpackAvatarHandle,SyncData:FMeshSynData):bool
+---@field Client_ActivateFeature_PostAsyncRender:fun():bool
+---@field Client_ActivateFeature_PreAsyncRender:fun():bool
+---@field Client_ActivateFeature_LoadedHandleList:fun(InLoadedHandleList:ULuaArrayHelper):bool
+---@field Client_ActivateFeature_EnableHighResFaceWithSkeletonInGame:fun():bool
+---@field Client_ActivateFeature_LoadingItemList:fun(InLoadingItemDefineIDList:ULuaArrayHelper):bool
+---@field RefreshModeAvatar:fun(InTargetHandle:UBackpackAvatarHandle):bool
+---@field Client_TryRevertFeature:fun():bool
+---@field Client_TryActivateFeature:fun():bool
+---@field Server_TryRevertFeature:fun(InTargetCAC:UCharacterAvatarComponent,InTargetHandle:UBackpackAvatarHandle):bool
+---@field Server_TryActivateFeature:fun(InTargetCAC:UCharacterAvatarComponent,InTargetHandle:UBackpackAvatarHandle):bool
+---@field InitFeature:fun(InFeatureNetMeta:FModeAvatarFeatureNetMetaData)
+---@field OwnerCAC UCharacterAvatarComponent
+---@field FeatureAssociatedItemList ULuaArrayHelper
+---@field FeatureAssociatedHandleCacheMap ULuaMapHelper

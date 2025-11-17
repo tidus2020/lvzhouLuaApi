@@ -1,0 +1,4 @@
+---@class ENameType
+---@field DEVELOPER_VARIABLE int32
+---@field VARIABLE int32
+---@field PROCEDURE int32

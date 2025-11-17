@@ -1,0 +1,4 @@
+---@class FLobbyLogoData
+---@field LogoName FString
+---@field StMeshSoftPtr UStaticMesh
+---@field matSoftPtrList ULuaArrayHelper

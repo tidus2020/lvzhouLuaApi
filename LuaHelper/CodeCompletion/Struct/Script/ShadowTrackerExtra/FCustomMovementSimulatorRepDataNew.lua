@@ -1,0 +1,4 @@
+---@class FCustomMovementSimulatorRepDataNew
+---@field JumpedCount uint8
+---@field MovementBase UPrimitiveComponent
+---@field BoneName FName

@@ -1,0 +1,4 @@
+---@class ETutorialAnchorIdentifier
+---@field None int32
+---@field NamedWidget int32
+---@field Asset int32

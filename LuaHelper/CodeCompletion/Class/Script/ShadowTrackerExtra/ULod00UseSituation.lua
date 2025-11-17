@@ -1,0 +1,6 @@
+---@class ULod00UseSituation:UDataAsset
+---@field bEnableLod00 bool
+---@field EnableTeamMateSystemTag ULuaArrayHelper
+---@field DeviceLevel int32
+---@field CloseSystemTag ULuaArrayHelper
+---@field MinGPULevelEnforcedLod00ForPC int32

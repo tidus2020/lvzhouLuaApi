@@ -1,0 +1,7 @@
+---@class EUGCMobileMotionCompType
+---@field Linear int32
+---@field Rotation int32
+---@field Pendulum int32
+---@field Nonuniform int32
+---@field Scale int32
+---@field Spline int32

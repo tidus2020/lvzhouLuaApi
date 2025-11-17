@@ -1,0 +1,30 @@
+---@class UCACRule_CheckAimMoveSameDirTimes:UCheckAimCheatRule
+---@field ClientRepAVCachedData:fun(ServerAVValArr:ULuaArrayHelper,ServerAVCounterArr:ULuaArrayHelper)
+---@field ClientRepStartPosCachedData:fun(ServerStartLocationArr:ULuaArrayHelper,ServerLocationCounterArr:ULuaArrayHelper)
+---@field ServerCheckHasCachedData:fun()
+---@field UploadMoveSameDirRecordData:fun(UploadData:FUCACRule_UploadMoveSameDirRecordData)
+---@field UpdateXPCallCacheFingerMoveInfo:fun()
+---@field ClearOutTimeData:fun()
+---@field OnBulletHitCACRule:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field UpdateShootingWeaponBind:fun()
+---@field InitControllerInputEvent:fun()
+---@field InputTouchRepeat:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field ClearRemainCount int32
+---@field TangentDeviationDegreeBetweenFrames float
+---@field TouchStartPointTopTimes int32
+---@field StartTouchPointMaxDeviation float
+---@field ClearOldTimeDataMaxTime float
+---@field EnableRecordDegree float
+---@field EnableRecordDistance float
+---@field bIsOnlyUseYawInterval bool
+---@field AngularVelocityScale float
+---@field AngularVelocityTopCounts int32
+---@field RepeatRecordAVInterval int32
+---@field AngularVelocityVarianceThreshold float
+---@field AngularVelocityMaxDeviation float
+---@field IndexToTouchMoveListMapping ULuaMapHelper
+---@field CacheFingerTouchMoveScreenList ULuaArrayHelper
+---@field StartLocationToTimesMappingClient ULuaMapHelper
+---@field AngularVelocityToTimesMappingClient ULuaMapHelper

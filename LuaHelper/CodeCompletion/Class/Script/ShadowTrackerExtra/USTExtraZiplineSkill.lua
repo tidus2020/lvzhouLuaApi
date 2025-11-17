@@ -1,0 +1,9 @@
+---@class USTExtraZiplineSkill:UPersistEffectWithState
+---@field GetCustomMoveActor:fun():ASTExtraMoveAlongZiplineActor
+---@field SetCustomMoveActor:fun(MoveActor:ASTExtraMoveAlongZiplineActor)
+---@field GetZiplineActor:fun():ASTExtraZiplineActor
+---@field SetZiplineActor:fun(ZiplineActor:ASTExtraZiplineActor)
+---@field bStartFromPointA bool
+---@field bDestroyMoveActorOnUnApply bool
+---@field WeakZipline ASTExtraZiplineActor
+---@field WeakMoveActor ASTExtraMoveAlongZiplineActor

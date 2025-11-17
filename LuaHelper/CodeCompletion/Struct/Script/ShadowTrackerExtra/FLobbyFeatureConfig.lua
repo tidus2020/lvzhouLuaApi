@@ -1,0 +1,2 @@
+---@class FLobbyFeatureConfig
+---@field bCastTranslucentShadow bool

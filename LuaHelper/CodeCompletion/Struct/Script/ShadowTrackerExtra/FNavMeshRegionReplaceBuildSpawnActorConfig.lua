@@ -1,0 +1,3 @@
+---@class FNavMeshRegionReplaceBuildSpawnActorConfig
+---@field SpawnActorLocation FVector
+---@field SpawnActorRotation FRotator

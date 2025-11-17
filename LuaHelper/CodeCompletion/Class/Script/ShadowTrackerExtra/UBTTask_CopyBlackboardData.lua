@@ -1,0 +1,4 @@
+---@class UBTTask_CopyBlackboardData:UBTTaskNode
+---@field ValueType EModifyBlackboardDataValueType
+---@field SrcBlackboardKey FBlackboardKeySelector
+---@field TargetBlackboardKey FBlackboardKeySelector

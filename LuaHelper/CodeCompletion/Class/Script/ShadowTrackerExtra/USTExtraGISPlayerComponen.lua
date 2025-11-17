@@ -1,0 +1,2 @@
+---@class USTExtraGISPlayerComponen:UGISPlayerComponentBase
+---@field TriggerServerLogic_Multicast:fun(InSyncData:FGISPlayerRequestData)

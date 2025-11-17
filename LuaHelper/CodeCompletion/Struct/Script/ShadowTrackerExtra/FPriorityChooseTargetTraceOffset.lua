@@ -1,0 +1,3 @@
+---@class FPriorityChooseTargetTraceOffset
+---@field TargetClass UClass
+---@field TargetTraceOffset FVector

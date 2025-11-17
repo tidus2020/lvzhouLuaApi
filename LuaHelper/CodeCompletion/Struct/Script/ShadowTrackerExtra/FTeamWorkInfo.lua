@@ -1,0 +1,4 @@
+---@class FTeamWorkInfo
+---@field KillOneTeamInfoArray ULuaArrayHelper
+---@field KillInVehicleInfoArray ULuaArrayHelper
+---@field KillByMarkInfoArray ULuaArrayHelper

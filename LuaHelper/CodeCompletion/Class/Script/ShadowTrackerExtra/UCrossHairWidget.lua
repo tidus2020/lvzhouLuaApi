@@ -1,0 +1,19 @@
+---@class UCrossHairWidget:UUAEUserWidget
+---@field OnSpreadCrossHair_Type_4:fun(Deviation:float,UIScale:float,DevBase:float)
+---@field UpdateWidgetPtr:fun(Left:UUAEUserWidget,Right:UUAEUserWidget,Top:UUAEUserWidget,Bottom:UUAEUserWidget)
+---@field ClearWidgetPtr:fun()
+---@field OverrideEndPlay:fun():bool
+---@field OverrideDrawWeaponCrosshairInner:fun():bool
+---@field OverrideTickComponent:fun():bool
+---@field OnHideCrossHairOverride:fun(index:int32):bool
+---@field RefreshCrossHairBySetting:fun()
+---@field OnSpreadCrossHair:fun(Deviation:float,UIScale:float,DevBase:float,Rotation:float)
+---@field CurrentType int32
+---@field OriginalDistance float
+---@field VerticalOriginalDistance float
+---@field bEnableSpread bool
+---@field bFitUI bool
+---@field CrossHairLinesLeft UUAEUserWidget
+---@field CrossHairLinesRight UUAEUserWidget
+---@field CrossHairLinesTop UUAEUserWidget
+---@field CrossHairLinesBottom UUAEUserWidget

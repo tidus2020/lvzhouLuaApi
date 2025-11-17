@@ -1,0 +1,4 @@
+---@class FFoliageVertexColorChannelMask
+---@field UseMask uint8
+---@field MaskThreshold float
+---@field InvertMask uint8

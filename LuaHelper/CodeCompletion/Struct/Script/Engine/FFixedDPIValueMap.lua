@@ -1,0 +1,2 @@
+---@class FFixedDPIValueMap
+---@field ScaleValues ULuaMapHelper

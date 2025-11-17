@@ -1,0 +1,4 @@
+---@class FIDIPDynamicBlock
+---@field bUnload bool
+---@field Transforms ULuaArrayHelper
+---@field DynamicBlockClassPath FString

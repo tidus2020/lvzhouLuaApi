@@ -1,0 +1,3 @@
+---@class UCustomNetRelevantIgnoreZ:UCustomNetRelevantBase
+---@field bAbsolute bool
+---@field Height float

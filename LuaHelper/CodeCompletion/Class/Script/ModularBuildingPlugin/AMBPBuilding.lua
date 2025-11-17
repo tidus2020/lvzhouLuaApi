@@ -1,0 +1,6 @@
+---@class AMBPBuilding:AActor
+---@field OnClick:fun(ThisObject:UObject)
+---@field bAutoReplaceStaticInst bool
+---@field BuildingLinkForCopy AMBPBuilding
+---@field IsVisibilityOfCellsInRadius bool
+---@field ListOfChildFloor ULuaArrayHelper

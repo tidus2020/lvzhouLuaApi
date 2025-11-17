@@ -1,0 +1,3 @@
+---@class EPropertyTargetOwner
+---@field Self int32
+---@field Component int32

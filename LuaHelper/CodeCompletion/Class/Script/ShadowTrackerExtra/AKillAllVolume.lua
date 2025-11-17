@@ -1,0 +1,5 @@
+---@class AKillAllVolume:APhysicsVolume
+---@field KillActorClassesEnteredVolume ULuaArrayHelper
+---@field KillActorClassesLeavingVolume ULuaArrayHelper
+---@field KillActorClassesHitVolume ULuaArrayHelper
+---@field PendingKillActors ULuaArrayHelper

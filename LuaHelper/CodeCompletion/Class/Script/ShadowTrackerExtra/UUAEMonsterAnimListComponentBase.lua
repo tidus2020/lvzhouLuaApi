@@ -1,0 +1,14 @@
+---@class UUAEMonsterAnimListComponentBase:USimpleAnimListBaseComponent
+---@field RemoveChildComponent:fun(ChildComponent:UUAEAnimListComponentBase)
+---@field AddChildComponent:fun(ChildComponent:UUAEAnimListComponentBase,Layer:int32)
+---@field GetMonsterPhaseAnimAssetsByType:fun(PoseType:EMonsterPoseType):ULuaArrayHelper
+---@field GetMonsterAnimPhaseDataByType:fun(PoseType:EMonsterPoseType):ULuaArrayHelper
+---@field GetMonsterAnimArrayByType:fun(PoseType:EMonsterPoseType):ULuaArrayHelper
+---@field MonsterAnimListID int32
+---@field MosterAnimDatas ULuaArrayHelper
+---@field bUseRunAnimSpeed bool
+---@field runAnimSpeed float
+---@field runFightingAnimSpeed float
+---@field IdleBreakConfig FBreakConfig
+---@field CombactBreakConfig FBreakConfig
+---@field OnMonsterAnimLoadedFinished ULuaMulticastDelegateOnMonsterAnimLoadedFinished

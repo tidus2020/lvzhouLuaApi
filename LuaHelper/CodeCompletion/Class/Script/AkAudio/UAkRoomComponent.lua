@@ -1,0 +1,5 @@
+---@class UAkRoomComponent:USceneComponent
+---@field RemoveSpatialAudioRoom:fun()
+---@field AddSpatialAudioRoom:fun()
+---@field bEnable uint8
+---@field Priority float

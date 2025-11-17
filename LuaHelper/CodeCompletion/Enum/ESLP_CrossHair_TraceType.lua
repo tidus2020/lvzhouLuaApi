@@ -1,0 +1,6 @@
+---@class ESLP_CrossHair_TraceType
+---@field ESLP_CrossHair_Line int32
+---@field ESLP_CrossHair_Sphere int32
+---@field ESLP_CrossHair_Box int32
+---@field ESLP_CrossHair_Capsule int32
+---@field ESLP_CrossHair_Fan int32

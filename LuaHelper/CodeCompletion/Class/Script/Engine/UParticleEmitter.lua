@@ -1,0 +1,20 @@
+---@class UParticleEmitter:UObject
+---@field EmitterName FName
+---@field SubUVDataOffset int32
+---@field EmitterRenderMode EEmitterRenderMode
+---@field EmitterEditorColor FColor
+---@field LODLevels ULuaArrayHelper
+---@field ConvertedModules uint8
+---@field PeakActiveParticles int32
+---@field InitialAllocationCount int32
+---@field MediumDetailSpawnRateScale_DEPRECATED float
+---@field QualityLevelSpawnRateScale float
+---@field GPUToCPUEmitterSpawnRateScale float
+---@field DetailMode EDetailMode
+---@field bCollapsed uint8
+---@field bIsSoloing uint8
+---@field bCookedOut uint8
+---@field bDisabledLODsKeepEmitterAlive uint8
+---@field bDisableWhenInsignficant uint8
+---@field SignificanceLevel EParticleSignificanceLevel
+---@field bSupportParticleDynamicInstance uint8

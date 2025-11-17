@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_MakeDynamicAdditive:UAnimGraphNode_Base
+---@field Node FAnimNode_MakeDynamicAdditive

@@ -1,0 +1,9 @@
+---@class EArithmeticOperationType
+---@field EOT_None int32
+---@field EOT_Addition int32
+---@field EOT_Subtraction int32
+---@field EOT_Multiplication int32
+---@field EOT_Division int32
+---@field EOT_ExactDivision int32
+---@field EOT_Remainder int32
+---@field EOT_Exponentiation int32

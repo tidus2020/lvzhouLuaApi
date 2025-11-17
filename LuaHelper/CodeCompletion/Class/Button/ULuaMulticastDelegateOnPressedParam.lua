@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPressedParam
+---@field Add:fun(Callback:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent),DelegateWrapper:UObject)

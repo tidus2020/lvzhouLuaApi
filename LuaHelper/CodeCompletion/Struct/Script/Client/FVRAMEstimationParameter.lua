@@ -1,0 +1,7 @@
+---@class FVRAMEstimationParameter
+---@field Width int32
+---@field Height int32
+---@field AntiAliasingMethod bool
+---@field SuperResolution bool
+---@field SuperResolutionQuality int32
+---@field Settings ULuaMapHelper

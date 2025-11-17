@@ -1,0 +1,10 @@
+---@class AGalleryDisplayPlatformBase:AActivityBaseActor
+---@field GetItemListArray:fun():FString
+---@field GetPlatformDebugInfo:fun(InPlatformID:int32):FString
+---@field IsServer:fun():bool
+---@field GetRealPlayerController:fun():ASTExtraPlayerController
+---@field CalcAABB:fun(SkeletalMesh:USkeletalMesh,MeshComponent:USkinnedMeshComponent,LocalToWorld:FTransform):FBoxSphereBounds
+---@field RefreshBoneTransforms:fun(SkeletalMeshComponent:USkeletalMeshComponent)
+---@field ConvertMeshesToStaticMesh:fun(InMeshComponents:ULuaArrayHelper,InRootTransform:FTransform,InPackageName:FString):UStaticMesh
+---@field SweepSingleByChannel:fun(OutHit:FHitResult,Start:FVector,End:FVector,Rot:FQuat,CollisionChannel:ECollisionChannel,InHalfSizeBox:FVector,IgnoredActors:ULuaArrayHelper):bool,FHitResult
+---@field SubPlatformID int32

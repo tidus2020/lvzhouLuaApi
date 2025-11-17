@@ -1,0 +1,3 @@
+---@class FActivityEventStateView
+---@field StartOffset float
+---@field ViewWidth float

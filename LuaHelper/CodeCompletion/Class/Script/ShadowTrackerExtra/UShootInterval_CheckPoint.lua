@@ -1,0 +1,2 @@
+---@class UShootInterval_CheckPoint:UCheckPointBase
+---@field CanEnterInfoVerify:fun(InVerifyInfo:FEOGShootIntervalVerifyInfo):bool

@@ -1,0 +1,3 @@
+---@class FMovieSceneColorSectionTemplate
+---@field Curves FRichCurve
+---@field BlendType EMovieSceneBlendType

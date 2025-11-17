@@ -1,0 +1,4 @@
+---@class ULaserSeekAndLockOwnerInterface:USeekAndLockOwnerInterface
+---@field StopPlayAllWeaponLockSound:fun()
+---@field StopPlayedLaserLockedByEnemy2DSound:fun()
+---@field PlayLaserLockedByEnemy2DSound:fun()

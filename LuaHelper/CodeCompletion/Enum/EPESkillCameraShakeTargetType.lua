@@ -1,0 +1,4 @@
+---@class EPESkillCameraShakeTargetType
+---@field E_PESKILL_CameraShakeTarget_Self int32
+---@field E_PESKILL_CameraShakeTarget_SelectTargets int32
+---@field E_PESKILL_CameraShakeTarget_SelectPoint int32

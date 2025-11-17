@@ -1,0 +1,1 @@
+---@class UGameTableCheck_PropertyNeedExist:UGameTableCheck_PropertyCheckBase

@@ -1,0 +1,43 @@
+---@class AHomelandDataCenterActor:AActor
+---@field GetShouldShowDisclaimer:fun(UID:int64):bool
+---@field SetLastVisitEditBuildType:fun(InBuildType:FString)
+---@field OnRep_AuditState:fun()
+---@field RefreshBuildAuthList:fun(InHomeID:int64)
+---@field UpdateHomelandLevel:fun(HomelandBaseInfo:FHomelandBaseInfo):FHomelandBaseInfo
+---@field HomelandDataCenterReady__DelegateSignature:fun()
+---@field SetClientDataMgrReady:fun(InState:bool)
+---@field GetHomeOwner:fun():int64
+---@field SetHomeOwner:fun(InHomeIndex:int64)
+---@field GetHomeDisplayPlatformDataCenterActor:fun():AHomeDisplayPlatformDataCenterActor
+---@field GetGameplayDataCenter:fun():AHomeGameplayDataCenterActor
+---@field RequestInfo:fun(UID:int64)
+---@field DeleteInfo:fun(UID:int64)
+---@field GetHomelandCommonAuthValue:fun(AuthType:EHomelandCommonAuthType):int32
+---@field UpdateHomelandCommonAuthInfo:fun(Key:int32,Value:int32)
+---@field UpdateHomelandBuildAuthInfo:fun(HomelandBuildAuthInfo:FHomelandBuildAuthInfo)
+---@field UpdateHomelandBaseInfo:fun(HomelandBaseInfo:FHomelandBaseInfo,ChangedDataList:ULuaArrayHelper)
+---@field GetAuditState:fun():EHomeAuditState
+---@field CheckBuildAuthList:fun(HomeParam:FHomeIndexParams,HomelandBuildAuthInfo:FHomelandBuildAuthInfo)
+---@field PostHomelandDataCenterReady:fun()
+---@field OnRep_HomelandCommonAuthInfos:fun()
+---@field OnRep_HomelandBuildAuthInfoArray:fun(OldHomelandBuildAuthInfoArray:ULuaArrayHelper):ULuaArrayHelper
+---@field OnRep_HomelandBaseInfoArray:fun(OldHomelandBaseInfoArray:ULuaArrayHelper):ULuaArrayHelper
+---@field GetBuildAuthInfo:fun(UID:int64):FHomelandBuildAuthInfo
+---@field GetBaseInfo:fun(UID:int64):FHomelandBaseInfo
+---@field ReceiveHomelandCommonAuthInfo:fun(CommonAuthInfo:ULuaMapHelper)
+---@field ReceiveHomelandBuildAuthInfo:fun(HomelandBuildAuthInfo:FHomelandBuildAuthInfo)
+---@field ReceiveHomelandBaseInfo:fun(HomelandBaseInfo:FHomelandBaseInfo)
+---@field GetLuaModule:fun():FString
+---@field HomelandBaseInfoArray ULuaArrayHelper
+---@field HomelandBuildAuthInfoArray ULuaArrayHelper
+---@field HomelandCommonAuthInfos ULuaArrayHelper
+---@field OnHomelandDataCenterReady ULuaMulticastDelegateOnHomelandDataCenterReady
+---@field AuditState EHomeAuditState
+---@field LastVisitEditBuildType FString
+---@field PlayersShouldShowDisclaimer ULuaMapHelper
+---@field GameplayDataCenter AHomeGameplayDataCenterActor
+---@field HomeDisplayPlatformDataCenterActor AHomeDisplayPlatformDataCenterActor
+---@field bIsClientDataMgrReady bool
+---@field HomelandBaseInfoMap ULuaMapHelper
+---@field HomelandBuildAuthInfoMap ULuaMapHelper
+---@field HomeOwner int64

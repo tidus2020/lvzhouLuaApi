@@ -1,0 +1,17 @@
+---@class USpringArmFreeCamera:UObject
+---@field GetLookRotation:fun():FRotator
+---@field GetControlRotation:fun(DesiredRot:FRotator):FRotator
+---@field SetFreeCameraPitchLimit:fun(min:float,max:float)
+---@field ResetFreeCamera:fun()
+---@field SetFreeCameraAutoReturn:fun(bEnabled:bool)
+---@field SetFreeCameraInput:fun(deltaRot:FRotator,IsShouldAdditiveDeltaRot:bool):FRotator
+---@field UpdateFreeCamera:fun(DeltaTime:float)
+---@field InitDefaultData:fun(SpringArm:USpringArmComponent)
+---@field FreeCamRotationExtra FRotator
+---@field bFreeCamAutoReturnEnabled bool
+---@field bUseLocalSpaceClamp bool
+---@field bClampPitch bool
+---@field ResultMinPitch float
+---@field ResultMaxPitch float
+---@field SpringArmComp USpringArmComponent
+---@field FreeCamRotationReturnRate float

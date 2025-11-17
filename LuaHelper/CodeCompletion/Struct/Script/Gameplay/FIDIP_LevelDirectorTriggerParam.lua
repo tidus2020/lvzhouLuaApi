@@ -1,0 +1,3 @@
+---@class FIDIP_LevelDirectorTriggerParam
+---@field Tag FString
+---@field Params FString

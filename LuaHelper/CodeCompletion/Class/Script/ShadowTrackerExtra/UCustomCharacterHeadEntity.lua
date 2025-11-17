@@ -1,0 +1,4 @@
+---@class UCustomCharacterHeadEntity:UCharacterHeadEntity
+---@field BP_UpdateVisibility:fun()
+---@field UpdateVisibility:fun()
+---@field NeedToHideBoneIDs ULuaArrayHelper

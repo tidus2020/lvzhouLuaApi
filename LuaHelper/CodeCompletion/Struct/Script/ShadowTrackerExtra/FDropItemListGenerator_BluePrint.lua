@@ -1,0 +1,2 @@
+---@class FDropItemListGenerator_BluePrint
+---@field CachedConfig FCommonDropItemConfig

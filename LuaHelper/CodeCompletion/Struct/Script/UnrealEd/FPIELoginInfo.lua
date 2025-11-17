@@ -1,0 +1,4 @@
+---@class FPIELoginInfo
+---@field Type FString
+---@field Id FString
+---@field Token FString

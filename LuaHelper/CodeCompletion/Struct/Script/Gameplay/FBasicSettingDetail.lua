@@ -1,0 +1,3 @@
+---@class FBasicSettingDetail
+---@field SetName FString
+---@field SetValue FVector2D

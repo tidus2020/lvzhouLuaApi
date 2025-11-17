@@ -1,0 +1,11 @@
+---@class AChannelBuoyActor:AUAENetActor
+---@field OnRep_bSignalLightOff:fun()
+---@field OnSomeonePickItem:fun(PlayerKey:uint32)
+---@field OnSignalLightOff__DelegateSignature:fun()
+---@field ChannelBuoyComponent UChannelBuoyComponent
+---@field TemplateSignalLightParticleSystem UParticleSystem
+---@field SignalLightParticleSystemComponent UParticleSystemComponent
+---@field bSignalLightOff bool
+---@field OnSignalLightOff ULuaMulticastDelegateOnSignalLightOff
+---@field MarkType int32
+---@field MarkInWhichMap EAddMarkFlag

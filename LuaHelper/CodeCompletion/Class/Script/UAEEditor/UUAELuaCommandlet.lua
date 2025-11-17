@@ -1,0 +1,12 @@
+---@class UUAELuaCommandlet:UCommandlet
+---@field LuaFilePath FString
+---@field LuaBPFilePath FString
+---@field LuaCSVFilePath FString
+---@field LuaCSVBPFilePath FString
+---@field LuaBPStructFilePath FString
+---@field LuaClassName FString
+---@field Importer UUAELuaImporter
+---@field csvImporter UUAECsvImporter
+---@field CSVFactory UCSVImportFactory
+---@field CSVFilePath FString
+---@field TableClassName FString

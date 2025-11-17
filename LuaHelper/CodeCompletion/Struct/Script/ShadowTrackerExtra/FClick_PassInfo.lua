@@ -1,0 +1,4 @@
+---@class FClick_PassInfo
+---@field PassID int32
+---@field BeginTimeStamp float
+---@field EndTimeStamp float

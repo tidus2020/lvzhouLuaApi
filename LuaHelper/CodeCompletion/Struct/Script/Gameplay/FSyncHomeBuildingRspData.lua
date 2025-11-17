@@ -1,0 +1,3 @@
+---@class FSyncHomeBuildingRspData
+---@field Sub_ID int32
+---@field Data ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ESettlementType
+---@field Team int32
+---@field AllTeams int32

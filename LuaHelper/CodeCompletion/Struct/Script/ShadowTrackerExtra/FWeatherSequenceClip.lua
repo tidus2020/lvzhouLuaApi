@@ -1,0 +1,4 @@
+---@class FWeatherSequenceClip
+---@field WeatherSequence UWeatherSequence
+---@field BeginTime float
+---@field EndTime float

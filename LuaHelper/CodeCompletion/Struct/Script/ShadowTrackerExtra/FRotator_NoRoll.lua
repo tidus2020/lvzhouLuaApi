@@ -1,0 +1,3 @@
+---@class FRotator_NoRoll
+---@field Pitch float
+---@field Yaw float

@@ -1,0 +1,3 @@
+---@class UBTService_Mob_StateHandler:UBTService
+---@field HealthStateSetting ULuaArrayHelper
+---@field bCanChangeStateWhenCastSkill bool

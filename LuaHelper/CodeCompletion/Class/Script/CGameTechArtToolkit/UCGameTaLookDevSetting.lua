@@ -1,0 +1,15 @@
+---@class UCGameTaLookDevSetting:UObject
+---@field bIBL bool
+---@field bMobileHDR bool
+---@field bIndirectLightingCache bool
+---@field bEnableLocalLights bool
+---@field bEnableScreenSizeCulling bool
+---@field bEnableStaticMeshDiffuseHack bool
+---@field bEnableCharacterDiffuseHack bool
+---@field EQuality EGraphaQuality
+---@field bUseSimpleLightmap bool
+---@field bUseVlmStreaming bool
+---@field EPcQualityPreset EPcConsolePreset
+---@field EBufferViewChannel EDebugViewChannel
+---@field bBloom bool
+---@field bDOF bool

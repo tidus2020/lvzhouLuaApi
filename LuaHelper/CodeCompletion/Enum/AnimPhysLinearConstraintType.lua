@@ -1,0 +1,3 @@
+---@class AnimPhysLinearConstraintType
+---@field Free int32
+---@field Limited int32

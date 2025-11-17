@@ -1,0 +1,6 @@
+---@class ERegionType
+---@field SizeInvalid int32
+---@field SizeSmall int32
+---@field SizeMedium int32
+---@field SizeLarge int32
+---@field SizeSuperLarge int32

@@ -1,0 +1,11 @@
+---@class FProjectileParams
+---@field Speed float
+---@field GravityScale float
+---@field Direction FVector
+---@field Target APawn
+---@field TargetTransform FTransform
+---@field GeneralCampID int32
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData
+---@field bOverrideSpeedConfig bool
+---@field bOverrideDamageConfig bool

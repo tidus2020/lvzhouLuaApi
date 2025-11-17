@@ -1,0 +1,14 @@
+---@class UTextureStats:UObject
+---@field Texture UTexture
+---@field Actors ULuaArrayHelper
+---@field Type FString
+---@field MaxDim FVector2D
+---@field CurrentDim FVector2D
+---@field Format EPixelFormat
+---@field Group TextureGroup
+---@field LODBias int32
+---@field CurrentKB float
+---@field FullyLoadedKB float
+---@field NumUses int32
+---@field LastTimeRendered float
+---@field Path FString

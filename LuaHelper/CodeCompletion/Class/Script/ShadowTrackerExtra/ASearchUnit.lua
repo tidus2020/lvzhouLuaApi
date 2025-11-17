@@ -1,0 +1,22 @@
+---@class ASearchUnit:AActivityBaseActor
+---@field OnRep_Owner:fun()
+---@field CheckTargetInBlueprint:fun(Root:USceneComponent)
+---@field SearchTarget:fun()
+---@field SwitchState:fun()
+---@field UpdateUnitState:fun(CurTargetState:ESearchUnitState)
+---@field UpdateMirrorRotate:fun(DeltaTime:float)
+---@field UpdateRotateInit:fun()
+---@field SceneRoot USceneComponent
+---@field SelfRotatingCD float
+---@field CDTime float
+---@field SearchDegree float
+---@field SearchLength float
+---@field bSearching bool
+---@field bRotating bool
+---@field bSleeping bool
+---@field TargetState ESearchUnitState
+---@field CheckTarget ASTExtraBaseCharacter
+---@field ForBiddenStates ULuaArrayHelper
+---@field StandOffsetArr ULuaArrayHelper
+---@field CrouchOffsetArr ULuaArrayHelper
+---@field ProneOffsetArr ULuaArrayHelper

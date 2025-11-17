@@ -1,0 +1,6 @@
+---@class FActivityUIInfo
+---@field UIName FName
+---@field ShowMode EActivityUIShowMode
+---@field OwningActor UObject
+---@field bAvailableSlot bool
+---@field ClientCheckParam FName

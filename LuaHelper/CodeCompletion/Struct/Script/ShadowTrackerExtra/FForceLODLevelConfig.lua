@@ -1,0 +1,2 @@
+---@class FForceLODLevelConfig
+---@field LockKeys ULuaArrayHelper

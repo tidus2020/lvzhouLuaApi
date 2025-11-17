@@ -1,0 +1,13 @@
+---@class UShapeTransformationComponent:UActorComponent
+---@field OnRep_ShapeIndex:fun()
+---@field SetCameraParam:fun(Index:int32)
+---@field TransformBackToHuman:fun()
+---@field TransformByShapeIndex:fun(Index:int32)
+---@field TransformByShapeKey:fun(Key:int32)
+---@field TransformToRandomShape:fun()
+---@field DefaultCameraSpringLength float
+---@field DefaultCameraProbeSize float
+---@field ShapeDatas ULuaArrayHelper
+---@field bIsHumanShape bool
+---@field ShapeIndex int32
+---@field OwningCharacter ASTExtraBaseCharacter

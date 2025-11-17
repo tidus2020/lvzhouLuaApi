@@ -1,0 +1,5 @@
+---@class FRepPropStatisticalData
+---@field ClassName FString
+---@field PropertyName FString
+---@field ChangedCount uint32
+---@field ComparedCount uint32

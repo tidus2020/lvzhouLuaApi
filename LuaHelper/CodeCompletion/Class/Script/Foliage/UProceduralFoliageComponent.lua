@@ -1,0 +1,11 @@
+---@class UProceduralFoliageComponent:UActorComponent
+---@field FoliageSpawner UProceduralFoliageSpawner
+---@field TileOverlap float
+---@field bAllowLandscape bool
+---@field bAllowBSP bool
+---@field bAllowStaticMesh bool
+---@field bAllowTranslucent bool
+---@field bAllowFoliage bool
+---@field bShowDebugTiles bool
+---@field SpawningVolume AVolume
+---@field ProceduralGuid FGuid

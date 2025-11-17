@@ -1,0 +1,3 @@
+---@class FObjectDecorator
+---@field bIsClass bool
+---@field PropertyDecorators ULuaArrayHelper

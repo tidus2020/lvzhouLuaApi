@@ -1,0 +1,2 @@
+---@class FSingleNote
+---@field noteWidget UUserWidget

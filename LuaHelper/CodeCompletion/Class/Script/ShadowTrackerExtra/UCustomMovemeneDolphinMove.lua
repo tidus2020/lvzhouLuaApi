@@ -1,0 +1,21 @@
+---@class UCustomMovemeneDolphinMove:UCustomMovementBase
+---@field EnterState:fun()
+---@field ResetState:fun()
+---@field CanTrustClientMovementMode:fun():bool
+---@field DolphinDancerEvent:fun(State:uint8)
+---@field SetMoveFlag:fun(Flag:uint8):bool
+---@field SetCustomMoveFlag:fun(Flag:ECustomFlyingMoveFlag):bool
+---@field MaxSpeedForwardCurve UCurveFloat
+---@field MaxSpeedLeftAndRightCurve UCurveFloat
+---@field MaxSpeedBackCurve UCurveFloat
+---@field SprintMaxSpeedCurve UCurveFloat
+---@field GasSprintMaxSpeedCurve UCurveFloat
+---@field GasSprintTime float
+---@field SprintMaxAccelearation float
+---@field RunMaxAccelearation float
+---@field FrictionOverride float
+---@field JumpZVelocity float
+---@field JumpMaxCount int32
+---@field MultiJumpCD float
+---@field AirControl float
+---@field LandToJumpCD float

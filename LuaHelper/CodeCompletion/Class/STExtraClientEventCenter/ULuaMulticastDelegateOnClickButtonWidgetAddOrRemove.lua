@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClickButtonWidgetAddOrRemove
+---@field Add:fun(Callback:fun(ClickButtonWidget:UUAEUserWidget,IsAdd:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ClickButtonWidget:UUAEUserWidget,IsAdd:bool),DelegateWrapper:UObject)

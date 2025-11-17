@@ -1,0 +1,2 @@
+---@class FBoneReductionSetting
+---@field BonesToRemove ULuaArrayHelper

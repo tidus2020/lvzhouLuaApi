@@ -1,0 +1,3 @@
+---@class EColdModeItemType
+---@field firewood int32
+---@field meat int32

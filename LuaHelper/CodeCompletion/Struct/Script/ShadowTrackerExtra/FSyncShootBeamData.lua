@@ -1,0 +1,7 @@
+---@class FSyncShootBeamData
+---@field token int32
+---@field bLaunching bool
+---@field SourceActor AActor
+---@field TargetActor AActor
+---@field TargetDirection FVector
+---@field LaunchTimeStamp float

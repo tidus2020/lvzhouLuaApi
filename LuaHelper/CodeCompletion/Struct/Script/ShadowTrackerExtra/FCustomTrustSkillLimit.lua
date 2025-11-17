@@ -1,0 +1,5 @@
+---@class FCustomTrustSkillLimit
+---@field SkillMaxDistance float
+---@field SkillMaxHeight float
+---@field bAllowAdditHeight bool
+---@field bAllowSameAdditHeight bool

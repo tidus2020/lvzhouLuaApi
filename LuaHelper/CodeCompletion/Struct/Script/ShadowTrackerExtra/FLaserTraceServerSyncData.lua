@@ -1,0 +1,2 @@
+---@class FLaserTraceServerSyncData
+---@field ClientTracePos FVector

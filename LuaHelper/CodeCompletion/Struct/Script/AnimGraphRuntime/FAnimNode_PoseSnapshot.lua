@@ -1,0 +1,4 @@
+---@class FAnimNode_PoseSnapshot
+---@field Mode ESnapshotSourceMode
+---@field SnapshotName FName
+---@field Snapshot FPoseSnapshot

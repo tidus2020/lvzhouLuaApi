@@ -1,0 +1,4 @@
+---@class APointLight:ALight
+---@field SetLightFalloffExponent:fun(NewLightFalloffExponent:float)
+---@field SetRadius:fun(NewRadius:float)
+---@field PointLightComponent UPointLightComponent

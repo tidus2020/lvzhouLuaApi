@@ -1,0 +1,2 @@
+---@class UTypeConvertDesc:UObject
+---@field FunctionDesc UFunctionDesc

@@ -1,0 +1,3 @@
+---@class FItemGenerateLimit_TabRes
+---@field ID int32
+---@field CountLimit int32

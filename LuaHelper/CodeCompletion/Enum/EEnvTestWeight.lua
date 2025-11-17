@@ -1,0 +1,7 @@
+---@class EEnvTestWeight
+---@field None int32
+---@field Square int32
+---@field Inverse int32
+---@field Unused int32
+---@field Constant int32
+---@field Skip int32

@@ -1,0 +1,4 @@
+---@class FHuntedTeammateInfo
+---@field PlayerName FString
+---@field DangerDistance float
+---@field bIsNewHuntedTeamate bool

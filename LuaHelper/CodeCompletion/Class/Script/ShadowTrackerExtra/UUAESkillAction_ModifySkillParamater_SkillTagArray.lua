@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ModifySkillParamater_SkillTagArray:UUAESkillAction_ModifySkillParamater
+---@field bUseSkillTagArray bool
+---@field bNeedCheckSkillTagValid bool
+---@field SkillTagArray ULuaArrayHelper

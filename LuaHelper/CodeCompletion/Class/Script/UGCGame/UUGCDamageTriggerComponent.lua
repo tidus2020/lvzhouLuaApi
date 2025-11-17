@@ -1,0 +1,10 @@
+---@class UUGCDamageTriggerComponent:UActorComponent
+---@field Clear:fun()
+---@field RemoveDamageOnTarget:fun(Target:AActor)
+---@field ApplyDamageToTargetEx:fun(Target:AActor,InDamage:float,InDamageInterval:float,InDamageLoopCount:int32,InDamageType:ERestrictedDamageType,InbRemovePrevDamage:bool)
+---@field ApplyDamageToTarget:fun(Target:AActor)
+---@field bRemovePrevDamage bool
+---@field Damage float
+---@field DamageInterval float
+---@field DamageLoopCount int32
+---@field DamageType ERestrictedDamageType

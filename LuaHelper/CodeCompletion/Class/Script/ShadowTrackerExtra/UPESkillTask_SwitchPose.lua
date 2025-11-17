@@ -1,0 +1,3 @@
+---@class UPESkillTask_SwitchPose:UPESkillTaskBase
+---@field TargetPose EPoseStateType
+---@field AutoRevert bool

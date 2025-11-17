@@ -1,0 +1,57 @@
+---@class AWeaponShowActor:AActor
+---@field GetLobbyPlayEmoteWeaponComponent:fun():ULobbyPlayEmoteWeaponComponent
+---@field GetLobbyModelFeatureConfigComp:fun():ULobbyModelFeatureConfigComp
+---@field OnFpsChanged:fun()
+---@field GetCurrentRotateThreshold:fun():float
+---@field UpdateCurrentRotateThreshold:fun()
+---@field OnRotateStoppedEventTrigger:fun()
+---@field OnRotatingEventTrigger:fun()
+---@field GetAnimInstance:fun():UAnimInstance
+---@field DestroySeqHelperActor:fun():bool
+---@field CreateSeqHelperActor:fun():AActor
+---@field StopPlayWeaponEmote:fun():bool
+---@field PlayWeaponEmote:fun(emoteID:int32,bIsLoop:bool):bool
+---@field GetLOD00State:fun():bool
+---@field GetWeaponIsPlayingMontage:fun():bool
+---@field SetWeaponIdleStateAnim:fun()
+---@field InitWeaponIdleStateInfo:fun()
+---@field ResumeIdleStateOrNot:fun(bIsResume:bool)
+---@field EnterIdleStateOrNot:fun(bIsIn:bool,StateIndex:int32)
+---@field SetWeaponParticle:fun(socket:FName,particle:UParticleSystem,offset:FTransform)
+---@field GetSoftPtrPath:fun(SoftObjPtr:UObject):FString
+---@field GetWeaponhandle:fun():UBackpackWeaponHandle
+---@field SetWeaponhandle:fun(Handle:UBackpackWeaponHandle)
+---@field SetWeaponIdle:fun(WeaponActorForCpp:ASTExtraWeapon)
+---@field StopWeaponMontage:fun(WeaponActorForCpp:ASTExtraWeapon,path:FString)
+---@field PlayWeaponMontage:fun(WeaponActorForCpp:ASTExtraWeapon,path:FString,ignoreParticle:bool)
+---@field LoadObjBySoftObjPath:fun(Path:FSoftObjectPath):UObject
+---@field ApplyParticle:fun(ParticleID:int32,WeaponActorForCpp:ASTExtraWeapon,InTransform:FTransform)
+---@field ClearAndStopParticle:fun()
+---@field DepotItemDataTablePathString FString
+---@field WeaponHandle UBackpackWeaponHandle
+---@field WeaponAnimObj UAnimMontage
+---@field SocketForParticle FName
+---@field WeaponParticle UParticleSystem
+---@field OffsetTrans FTransform
+---@field CppDsttag FString
+---@field ParticleComponent UParticleSystemComponent
+---@field OnIdleStateChangeDelegate ULuaMulticastDelegateOnIdleStateChangeDelegate
+---@field EmoteMontageFinishedEvent ULuaMulticastDelegateEmoteMontageFinishedEvent
+---@field EmoteMontageBeginEvent ULuaMulticastDelegateEmoteMontageBeginEvent
+---@field CurIdleState int32
+---@field TotalIdleStateNum int32
+---@field CurIdleStateTime float
+---@field bIsInIdleState bool
+---@field bIsResumeIdleState bool
+---@field CurSTEWeapon ASTExtraWeapon
+---@field CurWeaponIdleStateArray ULuaArrayHelper
+---@field LobbyPlayWeaponEmoteCom ULobbyPlayEmoteWeaponComponent
+---@field RotatingEvent ULuaMulticastDelegateRotatingEvent
+---@field RotateEndEvent ULuaMulticastDelegateRotateEndEvent
+---@field CurrentRotateThreshold float
+---@field RotatedPixProduct float
+---@field RotateThresholdMin float
+---@field RotateThresholdMax float
+---@field CurFPSMax float
+---@field CurFPSMin float
+---@field CacheLobbyModelFeatureConfigComp ULobbyModelFeatureConfigComp

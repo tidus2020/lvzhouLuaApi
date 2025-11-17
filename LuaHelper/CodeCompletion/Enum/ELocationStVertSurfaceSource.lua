@@ -1,0 +1,6 @@
+---@class ELocationStVertSurfaceSource
+---@field ST_VERTSURFACESOURCE_Vert int32
+---@field ST_VERTSURFACESOURCE_Surface int32
+---@field ST_VERTSURFACESOURCE_ActorVert int32
+---@field ST_VERTSURFACESOURCE_ActorSurface int32
+---@field ST_VERTSURFACESOURCE_MAX int32

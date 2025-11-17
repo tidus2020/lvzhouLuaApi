@@ -1,0 +1,25 @@
+---@class FSkeletalMeshOptimizationSettings
+---@field ReductionMethod SkeletalMeshOptimizationType
+---@field NumOfTrianglesPercentage float
+---@field MaxDeviationPercentage float
+---@field ScreenSize int32
+---@field WeldingThreshold float
+---@field bRecalcNormals bool
+---@field NormalsThreshold float
+---@field SilhouetteImportance SkeletalMeshOptimizationImportance
+---@field TextureImportance SkeletalMeshOptimizationImportance
+---@field ShadingImportance SkeletalMeshOptimizationImportance
+---@field SkinningImportance SkeletalMeshOptimizationImportance
+---@field BoneReductionRatio float
+---@field MaxBonesPerVertex int32
+---@field bTransferMorphTarget bool
+---@field BonesToRemove_DEPRECATED ULuaArrayHelper
+---@field BaseLOD int32
+---@field LODChainLastIndex int32
+---@field bUseVertexWeights bool
+---@field bUseVertexWeightsForMaterial bool
+---@field bSimplifyMaterials bool
+---@field MaterialLODSettings_DEPRECATED FSimplygonMaterialLODSettings
+---@field MaterialSettings FMaterialProxySettings
+---@field bForceRebuild bool
+---@field BakePose_DEPRECATED UAnimSequence

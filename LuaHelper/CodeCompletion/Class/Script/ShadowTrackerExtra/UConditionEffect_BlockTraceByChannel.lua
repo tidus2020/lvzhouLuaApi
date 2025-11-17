@@ -1,0 +1,4 @@
+---@class UConditionEffect_BlockTraceByChannel:UConditionEffect_BlockCheckBase
+---@field TraceChannel ECollisionChannel
+---@field IgnoreTemplateList ULuaArrayHelper
+---@field TraceMaxLoopTime int32

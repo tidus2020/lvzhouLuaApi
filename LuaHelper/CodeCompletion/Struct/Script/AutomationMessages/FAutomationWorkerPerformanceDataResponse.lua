@@ -1,0 +1,3 @@
+---@class FAutomationWorkerPerformanceDataResponse
+---@field bSuccess bool
+---@field ErrorMessage FString

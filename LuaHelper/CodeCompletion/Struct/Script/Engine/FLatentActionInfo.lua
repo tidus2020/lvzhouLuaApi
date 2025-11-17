@@ -1,0 +1,5 @@
+---@class FLatentActionInfo
+---@field Linkage int32
+---@field UUID int32
+---@field ExecutionFunction FName
+---@field CallbackTarget UObject

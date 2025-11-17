@@ -1,0 +1,5 @@
+---@class AAreaControllerActorWithEffect:ACustomAreaControllerActor
+---@field bEnablePersistSkill bool
+---@field PersistSkillInfos ULuaArrayHelper
+---@field EffectDuration float
+---@field bMaintainEffectsOutsideArea bool

@@ -1,0 +1,6 @@
+---@class FWormholeStateConfig
+---@field StateTime float
+---@field bMove bool
+---@field bSimulateUpdown bool
+---@field SimulateUpdownDelta float
+---@field SimulateUpdownOffsetMax float

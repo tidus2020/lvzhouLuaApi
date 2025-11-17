@@ -1,0 +1,5 @@
+---@class FPeakSortInfo
+---@field TeamID int32
+---@field LastPeakMatchScore int32
+---@field PeakSegmentLevel int32
+---@field RatingScore float

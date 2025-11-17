@@ -1,0 +1,2 @@
+---@class UGameTableCheck_SameArrayNum:UGameTableCheck_OuterCheckBase
+---@field TargetNum int32

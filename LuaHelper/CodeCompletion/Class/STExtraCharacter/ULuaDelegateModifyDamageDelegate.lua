@@ -1,0 +1,3 @@
+---@class ULuaDelegateModifyDamageDelegate
+---@field Add:fun(Callback:fun(DamageInfo:FDamageInfoCollection,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageInfo:FDamageInfoCollection,ReturnValue:float),DelegateWrapper:UObject)

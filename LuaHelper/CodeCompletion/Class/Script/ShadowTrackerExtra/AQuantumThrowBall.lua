@@ -1,0 +1,130 @@
+---@class AQuantumThrowBall:AActor
+---@field DumpReplayInfo:fun(EndLocation:FVector)
+---@field EndReplay:fun()
+---@field CheckReplayIsEnd:fun(DeltaSeconds:float):bool,float
+---@field StartReplay:fun(StartLocation:FVector,StartRotation:FRotator,FlyTime:float,EndLocation:FVector)
+---@field InitReplay:fun(StartLocation:FVector,StartRotation:FRotator)
+---@field RPCCheckPosition:fun(InKeyRoutePointValue:FRepQBallKeyRoutePoint)
+---@field CheckPositionDiffTick:fun(DeltaSeconds:float)
+---@field GetServerTime:fun():float
+---@field CheckVisibleByClient:fun()
+---@field HandleBallStateChangePostTick:fun(BallActor:AQuantumThrowBall,FromState:EQuatumBallState,ToState:EQuatumBallState)
+---@field HandleBallStateChange:fun(LastState:EQuatumBallState,NewState:EQuatumBallState)
+---@field EnterBallState:fun(NewState:EQuatumBallState)
+---@field GetTransferTransform:fun(Location:FVector,Rotation:FRotator):bool,FVector,FRotator
+---@field Query_NoOccupiedPosition:fun(Location:FVector):bool,FVector
+---@field CheckTransferTransformIsOK:fun(Location:FVector,Rotation:FRotator):bool
+---@field Query_CapsuleFromTo:fun(StartLocation:FVector,EndLocation:FVector,FinalLocation:FVector):bool,FVector
+---@field Query_BackwardCapsuleFromTo:fun(InputStart:int32,InputEnd:int32,FinalLocation:FVector,BackwardRefresh:bool):bool,FVector
+---@field Query_RefreshBackwardCapsule:fun(BackwardRefresh:bool)
+---@field Query_RefreshBackwardCapsuleTick:fun(DeltaSeconds:float,StartPosition:FVector,FinalPosition:FVector)
+---@field DrawDebugLineByCVar_RPC:fun(LineStart:FVector,LineEnd:FVector,Color:FColor)
+---@field DrawDebugCapsuleByQueryResult_RPC:fun(Location:FVector,Rotation:FRotator,Color:FColor)
+---@field DrawDebugSphereByHitResult_RPC:fun(HitResult:FHitResult,Color:FColor)
+---@field CheckInWhiteListArea:fun(WorldLocation:FVector,WorldRotation:FRotator):bool
+---@field CheckCanThroughActor:fun(HitResult:FHitResult):bool,FHitResult
+---@field CheckNotInSingleFaceMesh_Pro:fun(WorldLocation:FVector,WorldRotation:FRotator,DoubleCheck:bool,bCheckHitNum:bool):bool
+---@field CheckNotInSingleFaceMesh_Normal:fun(WorldLocation:FVector,WorldRotation:FRotator,DoubleCheck:bool,bCheckHitNum:bool):bool
+---@field CheckNotInSingleFaceMesh_ProCondition:fun(WorldLocation:FVector,WorldRotation:FRotator):bool
+---@field CheckNotInSingleFaceMesh:fun(WorldLocation:FVector,WorldRotation:FRotator,DoubleCheck:bool,bCheckHitNum:bool):bool
+---@field CheckIsLegalPosition:fun(WorldLocation:FVector,WorldRotation:FRotator):bool
+---@field Move_GravityVirtual:fun(DeltaSeconds:float,FinalPosition:FVector):FVector
+---@field Move_Gravity:fun(DeltaSeconds:float,StartPosition:FVector,FinalPosition:FVector):FVector
+---@field Move_BackwardVirtual:fun(StartRotation:FRotator,FinalPosition:FVector)
+---@field Move_JudgeSlope:fun(Velocity:FVector,HitResult:FHitResult,CrossForward:FVector):bool,FHitResult,FVector
+---@field Move_ForwardVirtual:fun(DeltaSeconds:float,StartPosition:FVector,StartRotation:FRotator,FinalPosition:FVector):FVector
+---@field Move_ForwardTry:fun(DeltaSeconds:float,StartPosition:FVector,StartRotation:FRotator,FinalPosition:FVector,FinalHitResult:FHitResult,MaxTryTimes:int32):FVector:FHitResult
+---@field GetMoveSpeed:fun():float
+---@field Move_Try:fun(DeltaSeconds:float)
+---@field Move_BeginPlay:fun()
+---@field QueryVelocityToGround:fun(Location:FVector,Rotation:FRotator,NewLocation:FVector,NewVelocity:FVector):bool,FVector,FVector
+---@field QueryGround:fun(Location:FVector,Rotation:FRotator,RetHitResults:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field QueryNotInSingleFaceTest:fun(FromLocation:FVector,ToLocation:FVector,bUseSphereCheck:bool,bCheckHitNum:bool):bool
+---@field QueryNotInSingleFaceTest_DoubleCheck:fun(FromLocation:FVector,ToLocation:FVector,bUseSphereCheck:bool,DoubleCheck:bool,bCheckHitNum:bool):bool
+---@field QueryEndBallStateIsBlock:fun(FromLocation:FVector,ToLocation:FVector):bool
+---@field QueryEndBallStateIsVirtual:fun(FromLocation:FVector,ToLocation:FVector,LeaveVirtualHitResult:FHitResult,DoubleCheck:bool):bool,FHitResult
+---@field MoveSpeed float
+---@field MoveVelocityInterp float
+---@field MoveSpeedCurve UCurveFloat
+---@field GravitySpeed float
+---@field AntiGravitySpeed float
+---@field AntiGravitySpeed_Virtual float
+---@field AntiGravityHeight_Min float
+---@field AntiGravityHeight_Max float
+---@field AntiGravityHeight_MaxScale float
+---@field ForwardDegree float
+---@field ForwardSlope float
+---@field ForwardMaxTime float
+---@field MoveSpeedVirtualScale float
+---@field MoveSpeedVirtualScaleCurve UCurveFloat
+---@field MoveSpeedVirtualScale_BlendTime float
+---@field CollisionChannels ULuaArrayHelper
+---@field bDebugDrawHit bool
+---@field DebugDrawSceneDepthPriority ESceneDepthPriorityGroup
+---@field BackwardOnceDistance float
+---@field BeginPlayMaxGroundZOffset float
+---@field AntiGravityStartZOffset_Virtual float
+---@field AntiGravityMoveUpOnceMax float
+---@field AntiGravityMoveUpOnceTime float
+---@field bCheckDoubleMeshSphereType bool
+---@field CheckDoubleMeshDirection ULuaArrayHelper
+---@field bCheckDoubleMeshSphereType_Pro bool
+---@field CheckDoubleMeshDirection_Pro ULuaArrayHelper
+---@field bCheckDoubleMesh_DoubleCheck bool
+---@field bCheckDoubleMesh_CheckHitNum bool
+---@field BlackActorNames ULuaArrayHelper
+---@field BlackMeshNames ULuaArrayHelper
+---@field BlackTagNames ULuaArrayHelper
+---@field CheckDoubleMeshChannels_Overlap ULuaArrayHelper
+---@field CheckDoubleMeshChannels_ProCondition ULuaArrayHelper
+---@field CheckDoubleMesh_ProCondition_LandHeight float
+---@field CheckTransferPositionChannels ULuaArrayHelper
+---@field CheckTransferPosition_LandHeight float
+---@field bGravityIgnoreCheckGround bool
+---@field MoveForwardTryTimes int32
+---@field CheckDoubleMesh_WhiteListHeight float
+---@field CheckDoubleMesh_WhiteListNavExtend FVector
+---@field RealTimeVelocity FVector
+---@field LastVelocity FVector
+---@field RealTimeGravitySpeed float
+---@field RealTimeAntiGravitySpeed float
+---@field RealTimeAntiGravitySpeed_Virtual float
+---@field RoutePoints ULuaArrayHelper
+---@field MoveSphere USphereComponent
+---@field PawnCapsule UCapsuleComponent
+---@field MoveSphereRadius float
+---@field PawnCapsuleHeight float
+---@field PawnCapsuleRadius float
+---@field PawnCapsuleOffset FVector
+---@field QueryEndBallStateScale float
+---@field QueryGroundChannels ULuaArrayHelper
+---@field bQueryEndBallState_CheckHitNum bool
+---@field RPointIndex_EnterVirtual int32
+---@field RPointIndex_LeaveVirtual int32
+---@field RunTimeCounter_Life float
+---@field RunTimeBlendTimeCounter_Virtual float
+---@field AntiGravityMoveUpOnceTimeCounter float
+---@field AntiGravityMoveUpOnceMaxCounter float
+---@field BackwardDistanceCounter float
+---@field LastQueryBackwardIndex int32
+---@field LastQueryLocation FVector
+---@field LastQueryRotation FRotator
+---@field QueryPawnCapsuleRadiusScale float
+---@field QueryPawnCapsuleHeightScale float
+---@field FindNoOccupiedPositionWrapper FValidTeleportLocationFinderWrapper
+---@field FindNoOccupiedWrapperIndex int32
+---@field FindNoOccupiedCollisionChannels ULuaArrayHelper
+---@field FindNoOccupiedSphereRadius float
+---@field BallState EQuatumBallState
+---@field OnEnterBallState ULuaMulticastDelegateOnEnterBallState
+---@field OnLeaveBallState ULuaMulticastDelegateOnLeaveBallState
+---@field OnBallStateChangePostTick ULuaMulticastDelegateOnBallStateChangePostTick
+---@field bLineTraceVisible bool
+---@field OnBallVisibleChange ULuaMulticastDelegateOnBallVisibleChange
+---@field CheckPositionTime float
+---@field CheckPositionTime_Counter float
+---@field MaxKeyTimeDiff float
+---@field MaxPositionDiff float
+---@field KeyRoutePointValue FRepQBallKeyRoutePoint
+---@field bServerCheckWhiteList bool
+---@field bServerCheckBlackList bool

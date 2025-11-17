@@ -1,0 +1,3 @@
+---@class FFootEffectConfig
+---@field ParticleTemplate UParticleSystem
+---@field ParticleSocket FName

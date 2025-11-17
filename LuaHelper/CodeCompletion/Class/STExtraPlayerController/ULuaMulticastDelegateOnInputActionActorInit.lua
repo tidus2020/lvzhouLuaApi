@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInputActionActorInit
+---@field Add:fun(Callback:fun(InputActionActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InputActionActor:AActor),DelegateWrapper:UObject)

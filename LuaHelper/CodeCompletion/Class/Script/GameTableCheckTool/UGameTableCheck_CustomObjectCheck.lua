@@ -1,0 +1,2 @@
+---@class UGameTableCheck_CustomObjectCheck:UGameTableCheck_ObjectCheck
+---@field CheckObjectIsValid:fun(Obj:UObject):bool

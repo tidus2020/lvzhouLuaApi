@@ -1,0 +1,2 @@
+---@class UMovieSceneEnumTrack:UMovieScenePropertyTrack
+---@field Enum UEnum

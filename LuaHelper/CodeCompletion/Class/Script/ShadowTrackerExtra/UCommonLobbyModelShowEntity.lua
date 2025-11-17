@@ -1,0 +1,10 @@
+---@class UCommonLobbyModelShowEntity:ULobbyModelShowEntity
+---@field ApplyParticle:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetMeshCompTrans:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ApplyMeshComp:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent,fatherEntity:ULobbyModelShowEntity,SocketName:FName)
+---@field GetMeshAppliedMaterials:fun(avatarHandle:UBackpackAvatarHandle,meshComp:UMeshComponent,skeletalMesh:USkeletalMesh,staticMesh:UStaticMesh):ULuaArrayHelper
+---@field ClearEntity:fun()
+---@field SetMeshAndMaterial:fun(battleItemHandleBase:UBattleItemHandleBase,meshComp:UMeshComponent,matList:ULuaArrayHelper)
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field Init:fun(showActor:ALobbyItemShowActor)

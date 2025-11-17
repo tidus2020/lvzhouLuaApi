@@ -1,0 +1,9 @@
+---@class EParticleScreenAlignment
+---@field PSA_FacingCameraPosition int32
+---@field PSA_Square int32
+---@field PSA_Rectangle int32
+---@field PSA_Velocity int32
+---@field PSA_AwayFromCenter int32
+---@field PSA_TypeSpecific int32
+---@field PSA_FacingCameraDistanceBlend int32
+---@field PSA_MAX int32

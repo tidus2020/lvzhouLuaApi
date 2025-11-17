@@ -1,0 +1,2 @@
+---@class FMovieSceneTrackIdentifier
+---@field Value uint32

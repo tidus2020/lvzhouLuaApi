@@ -1,0 +1,58 @@
+---@class USeekAndLockWeaponComponent:UWeaponLogicBaseComponent
+---@field ForceScopeOut:fun()
+---@field HandleSpectatorChange:fun()
+---@field HandleRepIsSpectating:fun(bIsSpectating:bool)
+---@field UnBindEvent:fun()
+---@field BindEvent:fun()
+---@field RPC_Server_NotifyServerCancelLock:fun(LockTarget:AActor)
+---@field OnRep_CurSeekLockTargetRep:fun(OldTarget:AActor)
+---@field RecoverHideUIFailedReport:fun(Desc:FString)
+---@field PlaySound:fun(Target:AActor,Sound:UAkAudioEvent)
+---@field InitComplete:fun()
+---@field ResetSeekAndLockData:fun()
+---@field CheckTargetClassIsIncluedByClassMap:fun(Target:AActor):bool
+---@field GetCurrentLockTarget:fun():AActor
+---@field GetCurrentSeekAndLockStage:fun():ESeekAndLockStage
+---@field OnChangeSeekAndLockStageTipDelegate__DelegateSignature:fun(Tip:FString)
+---@field OnChangeTraceTargetLocDelegate__DelegateSignature:fun(HitInfo:FHitResult)
+---@field OnSeekAndLockStageEnterDelegate__DelegateSignature:fun(Stage:ESeekAndLockStage)
+---@field SeekAndLockTargetClassConfigList ULuaArrayHelper
+---@field SeekAndLockTargetClassBlackConfigList ULuaArrayHelper
+---@field SeekAreaPixelSize float
+---@field bUseWholeScreenAsSeekArea bool
+---@field Stage1Confog FSeekAndLockStageConfig
+---@field Stage2Confog FSeekAndLockStageConfig
+---@field ScopeInDelayTime float
+---@field InitialLockFrameLength float
+---@field FinalLockFrameLength float
+---@field MaxSeekDeistance float
+---@field DSMaxSeekDisVerifyOffset float
+---@field LineTraceTargetMaxDistance float
+---@field HistoryLockDataMaxCacheTime float
+---@field TrySeekAndGetLockTargetInterval float
+---@field CheckSeekAndGetLockTargetVisibilityInterval float
+---@field TraceTargetInterval float
+---@field TraceTargetIntervalNoLaserTrace float
+---@field SeekAndLockStageTipsMap ULuaMapHelper
+---@field LockStageBeginSoundConfig ULuaMapHelper
+---@field EnemyLockStageBeginSoundConfig ULuaMapHelper
+---@field LockStopSoundConfig UAkAudioEvent
+---@field EnemyLockStopSoundConfig UAkAudioEvent
+---@field EnemyLaunchRocketSound UAkAudioEvent
+---@field EnemyLaunchRocketStopSound UAkAudioEvent
+---@field HideVehicleUIMsg FString
+---@field ShowVehicleUIMsg FString
+---@field bNeedDrawUI bool
+---@field CurSeekLockTargetRep AActor
+---@field OnSeekAndLockStageEnterDelegate ULuaMulticastDelegateOnSeekAndLockStageEnterDelegate
+---@field OnChangeTraceTargetLocDelegate ULuaMulticastDelegateOnChangeTraceTargetLocDelegate
+---@field OnChangeSeekAndLockStageTipDelegate ULuaMulticastDelegateOnChangeSeekAndLockStageTipDelegate
+---@field CurTrySeekAndGetLockTargetInterval float
+---@field CurCheckSeekAndGetLockTargetVisibilityInterval float
+---@field CurTraceTargetCountTime float
+---@field bHasShowSeekAndLock3DUI bool
+---@field bEnable3DUI bool
+---@field bHasHideGameUI bool
+---@field bUseCancelLockRPCOnPC bool
+---@field UIWidgetRef USeekAndLockWeapon3DWidget
+---@field bCanLockVehicleInSameCamp bool

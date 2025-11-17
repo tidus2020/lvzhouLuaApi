@@ -1,0 +1,9 @@
+---@class FEnvOverlapData
+---@field ExtentX float
+---@field ExtentY float
+---@field ExtentZ float
+---@field ShapeOffset FVector
+---@field OverlapChannel ECollisionChannel
+---@field OverlapShape EEnvOverlapShape
+---@field bOnlyBlockingHits uint8
+---@field bOverlapComplex uint8

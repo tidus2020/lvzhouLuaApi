@@ -1,0 +1,3 @@
+---@class FWeaponParticleHiddenBehaviorParam
+---@field TickInterval int32
+---@field ParticleHiddenWeaponStateSelectorList ULuaArrayHelper

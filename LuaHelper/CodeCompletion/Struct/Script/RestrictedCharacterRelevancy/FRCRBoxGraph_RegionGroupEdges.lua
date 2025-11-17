@@ -1,0 +1,2 @@
+---@class FRCRBoxGraph_RegionGroupEdges
+---@field Edges ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class UUAESkillAction_StartFly:USTExtraBuffAction
+---@field IsBothSide bool
+---@field IsNeedDetach bool
+---@field FlySpeedMag float
+---@field FlyOffsetRotator FRotator

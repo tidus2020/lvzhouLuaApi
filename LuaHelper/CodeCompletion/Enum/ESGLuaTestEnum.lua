@@ -1,0 +1,4 @@
+---@class ESGLuaTestEnum
+---@field SGLTE_One int32
+---@field SGLTE_Two int32
+---@field SGLTE_Three int32

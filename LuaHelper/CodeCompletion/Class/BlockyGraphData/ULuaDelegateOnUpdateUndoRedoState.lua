@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnUpdateUndoRedoState
+---@field Add:fun(Callback:fun(HasUndoCommands:bool,HasRedoCommands:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HasUndoCommands:bool,HasRedoCommands:bool),DelegateWrapper:UObject)

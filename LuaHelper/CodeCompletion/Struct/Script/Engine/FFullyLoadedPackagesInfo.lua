@@ -1,0 +1,5 @@
+---@class FFullyLoadedPackagesInfo
+---@field FullyLoadType EFullyLoadPackageType
+---@field Tag FString
+---@field PackagesToLoad ULuaArrayHelper
+---@field LoadedObjects ULuaArrayHelper

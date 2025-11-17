@@ -1,0 +1,7 @@
+---@class FNavAgentProperties
+---@field AgentRadius float
+---@field AgentHeight float
+---@field AgentStepHeight float
+---@field NavWalkingSearchHeightScale float
+---@field PreferredNavData UClass
+---@field AgentType int32

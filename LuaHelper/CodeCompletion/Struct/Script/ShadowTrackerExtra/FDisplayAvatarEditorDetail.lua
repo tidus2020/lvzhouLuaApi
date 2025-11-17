@@ -1,0 +1,11 @@
+---@class FDisplayAvatarEditorDetail
+---@field Gender int32
+---@field HeadID int32
+---@field DisplayWearList ULuaArrayHelper
+---@field DisplayWeapon int32
+---@field DisplayVehicle int32
+---@field DisplayHelmet int32
+---@field DisplayBackpack int32
+---@field GalaxyFaceInfoIndex FString
+---@field PetID int32
+---@field CharmValue int32

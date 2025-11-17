@@ -1,0 +1,10 @@
+---@class EOffsetDisCriticalVerifySubKey
+---@field EOffsetDisCriticalVerifySubKey_1_Strategy0 int32
+---@field EOffsetDisCriticalVerifySubKey_2_Strategy0 int32
+---@field EOffsetDisCriticalVerifySubKey_3_Strategy0 int32
+---@field EOffsetDisCriticalVerifySubKey_1_Strategy3 int32
+---@field EOffsetDisCriticalVerifySubKey_2_Strategy3 int32
+---@field EOffsetDisCriticalVerifySubKey_3_Strategy3 int32
+---@field EOffsetDisCriticalVerifySubKey_1_Strategy4 int32
+---@field EOffsetDisCriticalVerifySubKey_2_Strategy4 int32
+---@field EOffsetDisCriticalVerifySubKey_3_Strategy4 int32

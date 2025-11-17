@@ -1,0 +1,4 @@
+---@class ETelecontrolState
+---@field TECS_None int32
+---@field TECS_ControlledByPlayer int32
+---@field TECS_ControlledByAI int32

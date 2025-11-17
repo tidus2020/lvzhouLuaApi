@@ -1,0 +1,14 @@
+---@class USlateBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetSlateConstant_GlobalScrollAmount fun():float
+---@field ScreenToViewport fun(WorldContextObject:UObject,ScreenPosition:FVector2D,ViewportPosition:FVector2D):FVector2D
+---@field ScreenToWidgetAbsolute fun(WorldContextObject:UObject,ScreenPosition:FVector2D,AbsoluteCoordinate:FVector2D):FVector2D
+---@field ScreenToWidgetLocal fun(WorldContextObject:UObject,Geometry:FGeometry,ScreenPosition:FVector2D,LocalCoordinate:FVector2D):FVector2D
+---@field AbsoluteToViewport fun(WorldContextObject:UObject,AbsoluteDesktopCoordinate:FVector2D,PixelPosition:FVector2D,ViewportPosition:FVector2D):FVector2D:FVector2D
+---@field LocalToViewport fun(WorldContextObject:UObject,Geometry:FGeometry,LocalCoordinate:FVector2D,PixelPosition:FVector2D,ViewportPosition:FVector2D):FVector2D:FVector2D
+---@field EqualEqual_SlateBrush fun(A:FSlateBrush,B:FSlateBrush):bool
+---@field GetAbsolutePosition fun(Geometry:FGeometry):FVector2D
+---@field GetAbsoluteSize fun(Geometry:FGeometry):FVector2D
+---@field GetLocalSize fun(Geometry:FGeometry):FVector2D
+---@field LocalToAbsolute fun(Geometry:FGeometry,LocalCoordinate:FVector2D):FVector2D
+---@field AbsoluteToLocal fun(Geometry:FGeometry,AbsoluteCoordinate:FVector2D):FVector2D
+---@field IsUnderLocation fun(Geometry:FGeometry,AbsoluteCoordinate:FVector2D):bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarAsyncLoadingFinished
+---@field Add:fun(Callback:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent),DelegateWrapper:UObject)

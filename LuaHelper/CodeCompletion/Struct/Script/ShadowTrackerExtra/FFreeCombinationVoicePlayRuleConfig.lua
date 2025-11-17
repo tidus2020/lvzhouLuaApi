@@ -1,0 +1,3 @@
+---@class FFreeCombinationVoicePlayRuleConfig
+---@field RuleLogic UClass
+---@field Params ULuaArrayHelper

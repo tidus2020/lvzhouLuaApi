@@ -1,0 +1,4 @@
+---@class FAssetRedirections_DataRes
+---@field OriginalPath FSoftObjectPath
+---@field RedirectedPaths ULuaArrayHelper
+---@field Conditions UClass

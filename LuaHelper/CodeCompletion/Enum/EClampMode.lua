@@ -1,0 +1,4 @@
+---@class EClampMode
+---@field CMODE_Clamp int32
+---@field CMODE_ClampMin int32
+---@field CMODE_ClampMax int32

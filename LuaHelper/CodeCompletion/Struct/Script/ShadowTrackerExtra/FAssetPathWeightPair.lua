@@ -1,0 +1,3 @@
+---@class FAssetPathWeightPair
+---@field Path FSoftObjectPath
+---@field Weight int32

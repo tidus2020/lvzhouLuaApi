@@ -1,0 +1,21 @@
+---@class UHLBuildingDataInCluster:UHLBuildingDataBase
+---@field GetHash_S:fun():int32
+---@field GetData:fun():ULuaMapHelper
+---@field LogData_S:fun():bool
+---@field CollectRootComponents:fun()
+---@field IsQueryCounterValid_S:fun(InCounter:int32,Result:bool):bool,bool
+---@field GetQueryCounter_S:fun(Result:int32):bool,int32
+---@field MarkGroundedCollectionDirty_S:fun():bool
+---@field GroundedCollection_S:fun():bool
+---@field ExtractComponents_S:fun(InComponents:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RemoveComponent_S:fun(ToRemove:UHLComponent):bool
+---@field AddComponent_S:fun(ToAdd:UHLComponent):bool
+---@field CollectAllValidCollectionKeys_S:fun(OutCollectionKeys:ULuaArrayHelper,Result:bool):bool,ULuaArrayHelper,bool
+---@field IsSame_S:fun(Other:UHLBuildingDataBase,Result:bool):bool,bool
+---@field IsCollectionAllDataPendingKill_S:fun(InTileIndex:int32,Result:bool):bool,bool
+---@field IsCollectionContainValidData_S:fun(InTileIndex:int32,Result:bool):bool,bool
+---@field Release_S:fun():bool
+---@field GClusterData ULuaMapHelper
+---@field RootComponents ULuaArrayHelper
+---@field LastQueryCounter int32
+---@field QueryCounter int32

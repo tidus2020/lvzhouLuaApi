@@ -1,0 +1,5 @@
+---@class AInteractiveTreasureBox:ASimpleDeadBox
+---@field HandleOpenTreasureBox:fun()
+---@field OnRep_SyncHasBeenOpened:fun(bOldVar:bool)
+---@field OpenBoxOnServer:fun(OpenPlayer:AUAEPlayerController)
+---@field bSyncHasBeenOpened bool

@@ -1,0 +1,5 @@
+---@class FRecorderHitchFlow
+---@field FrameNum int32
+---@field HitchModule int32
+---@field SmallHitchCount int32
+---@field BigHitchCount int32

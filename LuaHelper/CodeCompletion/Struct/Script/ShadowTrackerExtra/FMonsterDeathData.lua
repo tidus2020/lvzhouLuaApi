@@ -1,0 +1,4 @@
+---@class FMonsterDeathData
+---@field poseType EMonsterPoseType
+---@field deadDir FVector
+---@field deadUpDir FVector

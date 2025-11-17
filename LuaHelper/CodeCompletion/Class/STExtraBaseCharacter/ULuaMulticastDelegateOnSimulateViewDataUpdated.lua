@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSimulateViewDataUpdated
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraBaseCharacter),DelegateWrapper:UObject)

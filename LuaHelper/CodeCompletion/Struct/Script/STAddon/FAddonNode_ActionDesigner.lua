@@ -1,0 +1,2 @@
+---@class FAddonNode_ActionDesigner
+---@field WhatYouWant FString

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGameplayStateStageChangeHandle
+---@field Add:fun(Callback:fun(State:FGameplayTag,Stage:EWeaponGameplayStateStage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:FGameplayTag,Stage:EWeaponGameplayStateStage),DelegateWrapper:UObject)

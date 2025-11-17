@@ -1,0 +1,2 @@
+---@class UActorFilter_InnerRange:UActorFilter
+---@field InnerRangeDistance float

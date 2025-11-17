@@ -1,0 +1,3 @@
+---@class FCheckDoubleMeshConfig
+---@field CheckDoubleMeshDirection FVector
+---@field CheckLength float

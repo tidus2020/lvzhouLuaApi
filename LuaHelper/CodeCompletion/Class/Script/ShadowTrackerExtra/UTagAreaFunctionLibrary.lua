@@ -1,0 +1,1 @@
+---@class UTagAreaFunctionLibrary:UBlueprintFunctionLibrary

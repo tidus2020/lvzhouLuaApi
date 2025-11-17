@@ -1,0 +1,4 @@
+---@class FMoveIgnoreComponentsData
+---@field Comp UPrimitiveComponent
+---@field ItemIndex int32
+---@field BoneName FName

@@ -1,0 +1,11 @@
+---@class EAllAttachmentSet
+---@field GunPoint int32
+---@field Grip int32
+---@field Magazine int32
+---@field Gunstock int32
+---@field IronSight int32
+---@field RedPointScope int32
+---@field QXScope int32
+---@field X2Scope int32
+---@field X4Scope int32
+---@field X8Scope int32

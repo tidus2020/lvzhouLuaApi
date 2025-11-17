@@ -1,0 +1,3 @@
+---@class FNameCurveKey
+---@field Time float
+---@field Value FName

@@ -1,0 +1,89 @@
+---@class AWarteringAreaCPP:AUAERegionActor
+---@field GetDropFixedRelativePosition:fun(DropOwner:AActor):FVector
+---@field IsDropFixedRelativePositionSetUp:fun():bool
+---@field UseDropFixedPosition:fun():bool
+---@field OnRep_PawnDoneList:fun()
+---@field OnRep_ShowRabbitAnim:fun()
+---@field OnRep_IsDayTime:fun()
+---@field GetAttachedPlayers:fun():ULuaArrayHelper
+---@field CacheAssociatedSkillUID:fun():int32
+---@field CacheAssociatedSkillIndex:fun():int32
+---@field OnSkeletalAnimationSyncData:fun(InSkeletalAnimationSyncData:FSkeletalAnimationSyncData)
+---@field OnRep_SkeletalAnimationSyncData:fun()
+---@field OnSkeletalAnimationStateChanged:fun(AttachedComponent:USceneComponent,bShouldStartAnimation:bool)
+---@field OnRep_AttachedNumber:fun()
+---@field OnPlayerNumberChanged:fun(Number:int32)
+---@field OnPlayerDetached:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent)
+---@field OnPlayerAttached:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent)
+---@field DetachPlayerFromSockets:fun(InActor:AActor,bStopMontage:bool):bool
+---@field AttachPlayerToSockets:fun(InActor:AActor,bPlayMontage:bool):bool
+---@field OnRep_CurrentInteractingPlayerCount:fun()
+---@field OnClientCurrentInteractingPlayerCountChanged:fun()
+---@field CanTriggertEvent:fun(CurPawn:APawn):bool
+---@field OnPCCDCleared:fun(PlayerController:APlayerController)
+---@field GetIsPCInCD:fun(PlayerController:APlayerController):bool
+---@field SetCDFlagByPC:fun(PlayerController:APlayerController)
+---@field ResetPCByTime:fun(PlayerController:APlayerController,CDTime:float)
+---@field ServerDoWaterLogic:fun(PlayerController:APlayerController,ExMsg:FString)
+---@field OnRep_CurActTimeCPP:fun()
+---@field OnRep_CurActTimeBP:fun()
+---@field OnRep_CurrentScaleCPP:fun()
+---@field OnRep_CurrentScaleBP:fun()
+---@field OnStopDancing:fun(Players:ULuaArrayHelper)
+---@field StopDancing_Multicast:fun(Players:ULuaArrayHelper)
+---@field OnTimeStampRep:fun(syncData:FBunnyDanceSyncData)
+---@field OnRep_TimeStamp:fun(syncData:FBunnyDanceSyncData)
+---@field SetupMinimapDisplay fun(pController:AUAEPlayerController,treeData:ULuaArrayHelper)
+---@field DispatchPlayerDance_Multicast:fun(Players:ULuaArrayHelper,MontageIndex:int32,JoinTime:float)
+---@field OnPlayersDance:fun(Players:ULuaArrayHelper,MontageIndex:int32,JoinTime:float)
+---@field OnStartDancing:fun(MontageIndex:int32,Players:ULuaArrayHelper)
+---@field StartDancing_Multicast:fun(MontageIndex:int32,Players:ULuaArrayHelper)
+---@field SpawnTreeParticleCPP_Multicast:fun(PlayerController:APlayerController)
+---@field OnSpawnTreeParticleCPP:fun(PlayerController:APlayerController)
+---@field OnBattleResult__DelegateSignature:fun()
+---@field OnPlayerDettachedFromThisDelegate__DelegateSignature:fun(Player:ASTExtraCharacter)
+---@field OnPlayerAttachedToThisDelegate__DelegateSignature:fun(Player:ASTExtraCharacter)
+---@field OnPlayerBeforeAttachedToThisDelegate__DelegateSignature:fun(Player:ASTExtraCharacter)
+---@field OnPlayerBeforeAttachedToThisDelegate ULuaMulticastDelegateOnPlayerBeforeAttachedToThisDelegate
+---@field OnPlayerAttachedToThisDelegate ULuaMulticastDelegateOnPlayerAttachedToThisDelegate
+---@field OnPlayerDettachedFromThisDelegate ULuaMulticastDelegateOnPlayerDettachedFromThisDelegate
+---@field OnBattleResult ULuaMulticastDelegateOnBattleResult
+---@field bModifyCharacterMeshTrans bool
+---@field bForceSkipCharacterMeshRotCheckWhenHasThisMiniTree bool
+---@field bCanEnterVehicleWhenAttached bool
+---@field bCanPickUpWhenAttached bool
+---@field DanceTimeStamp FBunnyDanceSyncData
+---@field CurrentScale float
+---@field CurActTime int32
+---@field PlayerCDTable ULuaArrayHelper
+---@field bIsInMasterCD bool
+---@field SocketBaseTags FName
+---@field CurrentCarouselRotationAccel float
+---@field CurrentCarouselRotation float
+---@field CurrentInteractingPlayerCount int32
+---@field PlayerNumberForTriggerEvent int32
+---@field OccupiedSockets ULuaArrayHelper
+---@field SocketNames ULuaArrayHelper
+---@field AttachedNumber int32
+---@field SkeletalMeshAttachCounter ULuaMapHelper
+---@field SkeletalAnimationSyncData ULuaArrayHelper
+---@field PrevSkeletalAnimationSyncData ULuaArrayHelper
+---@field DropOffLocations ULuaArrayHelper
+---@field DropOffLocationType FDropOffLocationType
+---@field bDropOffRelativeUseLocationOffset bool
+---@field AssociatedSkillIndex int32
+---@field AssociatedSkillUID int32
+---@field AttachedPlayers ULuaArrayHelper
+---@field IsDayTime uint8
+---@field bSimAnimUpdateEveryFrame bool
+---@field ShowRabbitAnim bool
+---@field PawnDoneList ULuaArrayHelper
+---@field bUseSkinWeightProfile bool
+---@field bUseFixedDropPosition bool
+---@field FixedDropOffLocationType FFixedDropOffLocationType
+---@field FixedRelativeDropPositions ULuaArrayHelper
+---@field InteractiveObjectType EInteractiveObjectType
+---@field bEnableAvatarSuitGender bool
+---@field MinRotator FRotator
+---@field MaxRotator FRotator
+---@field bCanBePicked bool

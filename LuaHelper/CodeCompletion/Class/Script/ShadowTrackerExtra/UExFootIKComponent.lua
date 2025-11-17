@@ -1,0 +1,19 @@
+---@class UExFootIKComponent:USceneComponent
+---@field GetIKEffectorOffsetMinValue:fun():FVector
+---@field GetIKEffectorRotation:fun(OutIKEffectorRotation:FRotator,bOutIsValid:bool,InFootIKName:FName):FRotator:bool
+---@field GetIKEffectorOffset:fun(OutIKEffectorOffset:FVector,bOutIsValid:bool,InFootIKName:FName):FVector:bool
+---@field bEnable bool
+---@field UpwardDetectionDistance float
+---@field DownwardDetectionDistance float
+---@field DetectionSphereRadius float
+---@field bDetectLandscapeOnly bool
+---@field DetectionCollisionChannel ECollisionChannel
+---@field InterpSpeed float
+---@field bEnableIKEffectorRotation bool
+---@field bEnableKEffectorOffsetMinValue bool
+---@field ScaleOfPawn float
+---@field FootIKInfos ULuaMapHelper
+---@field bEnableOnDedicatedServer bool
+---@field TickFrequencyPerSecond float
+---@field bDebug bool
+---@field IKEffectorOffsetMinValue FVector

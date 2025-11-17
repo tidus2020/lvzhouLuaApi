@@ -1,0 +1,3 @@
+---@class FActorSequenceObjectReferenceMap
+---@field BindingIds ULuaArrayHelper
+---@field References ULuaArrayHelper

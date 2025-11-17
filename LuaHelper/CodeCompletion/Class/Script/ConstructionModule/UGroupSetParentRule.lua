@@ -1,0 +1,2 @@
+---@class UGroupSetParentRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(InOutConstructDatas:ULuaArrayHelper):bool,ULuaArrayHelper

@@ -1,0 +1,32 @@
+---@class UPlayerRespawnComponent:UGameModeBaseComponent
+---@field SetRespawnTime:fun(InPlayerRespawnTime:float,InRespawnInvincibleTime:float)
+---@field UGCAddInvincibleBuff:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field GenerateRespawnKeepItems:fun(PlayerKey:uint32,RespawnKeepAllItemData:FRespawnKeepAllItemData,bUse:bool)
+---@field GenerateRespawnInitialItems:fun(Controller:AController)
+---@field TransformPawnCachedItemsUntilRecover:fun(PlayerKey:uint32,InParams:FTransPawnCacheItemTypes)
+---@field ResetRespawnKeepItemsConfig:fun()
+---@field EnableRespawnKeepItemsConfig:fun()
+---@field RecordPlayerRespawnKeepItems:fun(PlayerKey:uint32,bTryCacheItems:bool,bTryRecoverItemsFromCached:bool,bRecordWeaponCurBulletNumInClip:bool,CleanRespawnAddiionData:bool,ForceResetInitBulletNum:bool,KeepInsatnce:bool,KeepItemEquipStatus:bool)
+---@field RecordArmorAndAttachmentCombine:fun(ItemData:FBattleItemData,AllItems:ULuaArrayHelper,OutRespawnData:FRespawnKeepItemData):bool,FRespawnKeepItemData
+---@field RecordWeaponAndAttachmentCombine:fun(ItemData:FBattleItemData,AllItems:ULuaArrayHelper,OutRespawnData:FRespawnKeepItemData):bool,FRespawnKeepItemData
+---@field GetDefaultPlayerRespawnTime:fun():float
+---@field GetRespawnInvincibleTime:fun():float
+---@field RecordPlayerItemsInRespawnPlayer:fun(PlayerKey:uint32)
+---@field RespawnAllPlayer:fun()
+---@field ClearAllPlayerRespawnTimer:fun()
+---@field RemoveRespawnPlayer:fun(PlayerKey:uint32)
+---@field AddRespawnPlayerWithTime:fun(PlayerKey:uint32,ResapwnTime:float)
+---@field AddRespawnPlayer:fun(PlayerKey:int64)
+---@field bIsEnableRespawnKeepItemsConfig_Record bool
+---@field bIsRespawnGenerateInitialItems_Record bool
+---@field DefaultPlayerRespawnTime float
+---@field DefaultRespawnInvincibleTime float
+---@field RespawnPointType ERespawnPointType
+---@field bIsRespawnGenerateInitialItems bool
+---@field bIsRespawnKeepSuitSkinConfig bool
+---@field bIsEnableRespawnKeepItemsConfig bool
+---@field RespawnKeepItemsConfig FRespawnKeepItemsConfig
+---@field bAlwaysAssociated bool
+---@field RespawnPlayerKeepItemDataMap ULuaMapHelper
+---@field RespawnPlayerCacheItemInfoUntilRecoverDataMap ULuaMapHelper
+---@field DataSource UGMDataSource_PlayerRespawn

@@ -1,0 +1,19 @@
+---@class APlayerState:AInfo
+---@field OnRep_UniqueId:fun()
+---@field OnRep_bIsInactive:fun()
+---@field OnRep_PlayerName:fun()
+---@field OnRep_Score:fun()
+---@field Score float
+---@field Ping uint8
+---@field PlayerName FString
+---@field PlayerId int32
+---@field bIsSpectator uint8
+---@field bOnlySpectator uint8
+---@field bIsABot uint8
+---@field bIsInactive uint8
+---@field bFromPreviousLevel uint8
+---@field StartTime int32
+---@field EngineMessageClass UClass
+---@field SavedNetworkAddress FString
+---@field UniqueId FUniqueNetIdRepl
+---@field PingBucketSize int32

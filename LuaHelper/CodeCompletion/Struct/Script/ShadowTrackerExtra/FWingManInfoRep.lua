@@ -1,0 +1,3 @@
+---@class FWingManInfoRep
+---@field SeverStartWingPlanesTime float
+---@field ClientPlayerWingInfos ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class UActorStateMgr:UObject
+---@field UActorStateEnter ULuaMulticastDelegateUActorStateEnter
+---@field UActorStateLeave ULuaMulticastDelegateUActorStateLeave
+---@field UActorStateTransfer ULuaMulticastDelegateUActorStateTransfer
+---@field StateMap ULuaMapHelper
+---@field CurrentState UActorStateBase
+---@field StateOwner AActor

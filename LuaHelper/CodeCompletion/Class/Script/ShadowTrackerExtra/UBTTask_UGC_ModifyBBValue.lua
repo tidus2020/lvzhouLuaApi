@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_ModifyBBValue:UBTTaskNode
+---@field ModifyBBKey FBlackboardKeySelector
+---@field ModifyValue FString

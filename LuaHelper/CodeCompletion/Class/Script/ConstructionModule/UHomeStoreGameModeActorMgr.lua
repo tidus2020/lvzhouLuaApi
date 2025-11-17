@@ -1,0 +1,7 @@
+---@class UHomeStoreGameModeActorMgr:UHomeGameModeActorMgrBase
+---@field GetHomeStoreByPlayerKey:fun(PlayerKey:uint32):AHomeStoreGameModeActor
+---@field GetHomeStore:fun(StoreID:uint64):AHomeStoreGameModeActor
+---@field GetAllHomeStores:fun():ULuaArrayHelper
+---@field DestroyHomeStoreInstance:fun(StoreID:int64)
+---@field CreateHomeStoreInstance:fun(StoreID:int64)
+---@field HomeStoreLookupTable ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class UK2Node_BitmaskLiteral:UK2Node
+---@field BitflagsEnum UEnum

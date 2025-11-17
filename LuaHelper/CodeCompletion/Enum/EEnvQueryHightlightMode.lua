@@ -1,0 +1,4 @@
+---@class EEnvQueryHightlightMode
+---@field All int32
+---@field Best5Pct int32
+---@field Best25Pct int32

@@ -1,0 +1,11 @@
+---@class EPropertyDataType
+---@field None int32
+---@field Int int32
+---@field UInt int32
+---@field Int64 int32
+---@field UInt64 int32
+---@field Float int32
+---@field Boolean int32
+---@field Object int32
+---@field Struct int32
+---@field Enum int32

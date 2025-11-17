@@ -1,0 +1,5 @@
+---@class FSimpleCharacterStateInfo
+---@field bStopStateMachine bool
+---@field bRepToClient bool
+---@field StateName FName
+---@field TriggerSkillID int32

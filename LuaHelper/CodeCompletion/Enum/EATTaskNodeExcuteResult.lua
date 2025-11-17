@@ -1,0 +1,5 @@
+---@class EATTaskNodeExcuteResult
+---@field EATTaskNodeExcuteResult_None int32
+---@field EATTaskNodeExcuteResult_Success int32
+---@field EATTaskNodeExcuteResult_Warning int32
+---@field EATTaskNodeExcuteResult_Error int32

@@ -1,0 +1,4 @@
+---@class ESaveOnCompile
+---@field SoC_Never int32
+---@field SoC_SuccessOnly int32
+---@field SoC_Always int32

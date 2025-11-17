@@ -1,0 +1,1 @@
+---@class UPlayerEconomicSolo2Component:UPlayerEconomicBaseComponent

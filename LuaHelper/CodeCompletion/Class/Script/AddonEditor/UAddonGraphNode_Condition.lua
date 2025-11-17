@@ -1,0 +1,1 @@
+---@class UAddonGraphNode_Condition:UAddonGraphNode_Base

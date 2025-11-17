@@ -1,0 +1,30 @@
+---@class AUniversalTaskMgr:AActor
+---@field OnTaskDoneNotify:fun(Controller:UUniversalTaskController,TaskId:int32)
+---@field IsPlayerTaskTemplateExist:fun(InTaskType:int32):bool
+---@field IsPlayerBornTask:fun(InTaskID:int32):bool
+---@field GetTaskByID:fun(InTaskID:int32):UUniversalTask
+---@field InstantiateTaskBlackboardByType:fun(InTaskID:int32,InTaskTypeID:int32,ParentController:UUniversalTaskController):UUniversalTaskBlackboard
+---@field RegisterPlayerBornTaskListener:fun(ParentController:UUniversalTaskController)
+---@field SetPlayerTaskTargetProgress:fun(InTaskID:int32,TargetProgress:int32)
+---@field CreateAndRegisterPlayerTaskListener:fun(InTaskID:int32,InTaskTypeID:int32,ParentController:UUniversalTaskController):bool
+---@field RunAllPlayerTask:fun()
+---@field CreateOnePlayerTask:fun(InTaskID:int32,InTaskTypeID:int32,IsPlayerBornTask:bool,RunTask:bool,TargetProgress:int32)
+---@field ExecuteSimpleTask:fun(TaskController:UUniversalTaskController,TaskType:int32,Count:int32,Location:FVector,ExtraParam:FString,IsCumulative:bool)
+---@field OnTaskControllerRegistered:fun(TaskController:UUniversalTaskController)
+---@field NeedReplicatedTask:fun(TaskID:int32):bool
+---@field CreatePlayerBornTaskFormDataTable:fun():bool
+---@field ConstructTaskFlow:fun():bool
+---@field RunGlobalTasks:fun()
+---@field CreateGlobalTasks:fun()
+---@field OnGameStateReady:fun()
+---@field TaskTemplateMap ULuaMapHelper
+---@field AdditionMapList ULuaMapHelper
+---@field GlobalTaskClassList ULuaArrayHelper
+---@field PlayerTaskControllerClass UClass
+---@field bApplyToObserver bool
+---@field ComprehensiveTaskTypeID int32
+---@field PlayerTaskMap ULuaMapHelper
+---@field PlayerBornTaskSet ULuaSetHelper
+---@field GlobalTaskList ULuaArrayHelper
+---@field SharedBlackboards ULuaMapHelper
+---@field AllTaskControllers ULuaArrayHelper

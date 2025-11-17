@@ -1,0 +1,8 @@
+---@class ERCRBoxType
+---@field Invalid int32
+---@field InternalVisibleBox int32
+---@field ExternalVisibleBox int32
+---@field RegionBox int32
+---@field ExclusionBox int32
+---@field BlockingBox int32
+---@field Max int32

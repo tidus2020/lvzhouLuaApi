@@ -1,0 +1,3 @@
+---@class FWatchFlow
+---@field uid uint64
+---@field sec uint32

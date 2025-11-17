@@ -1,0 +1,3 @@
+---@class FGMPSingleShotInfo
+---@field MsgMgr UGMPManager
+---@field Sequence uint64

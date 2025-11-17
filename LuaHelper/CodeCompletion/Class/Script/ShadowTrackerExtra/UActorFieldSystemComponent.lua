@@ -1,0 +1,20 @@
+---@class UActorFieldSystemComponent:UActorComponent
+---@field CheckOverlapActor:fun()
+---@field HandleOutOverlapActor:fun(OtherActor:AActor,OtherComp:UPrimitiveComponent)
+---@field HandleInOverlapActor:fun(OtherActor:AActor,OtherComp:UPrimitiveComponent)
+---@field SetEnabled:fun(bEnable:bool)
+---@field GetEnabled:fun():bool
+---@field HasFieldLogicNode:fun(Target:EFieldLogicApplyType):bool
+---@field RemovePersistentFields:fun()
+---@field RemovePersistentField:fun(Target:EFieldLogicApplyType,Node:UFieldLogicNodeBase)
+---@field AddPersistentField:fun(Enabled:bool,Target:EFieldLogicApplyType,Node:UFieldLogicNodeBase)
+---@field OnComponentEndOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnComponentBeginOverlap:fun(OverlappedComp:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,OverlapInfo:FHitResult)
+---@field GetToString:fun():FString
+---@field FieldLogicNodes ULuaArrayHelper
+---@field OverlapComponentSelector FActorComponentSelector
+---@field OverlapComponentCache UPrimitiveComponent
+---@field bEnabled bool
+---@field OverlapCharacters ULuaArrayHelper
+---@field OverlapPhysicsActors ULuaArrayHelper
+---@field OverlapCommonActors ULuaArrayHelper

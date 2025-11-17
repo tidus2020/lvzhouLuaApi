@@ -1,0 +1,4 @@
+---@class FCompareInWaterConditionParam
+---@field UnderWaterHeight float
+---@field CurrentPawnLocation FVector
+---@field WaterWeakPtr AWaterSwimActor

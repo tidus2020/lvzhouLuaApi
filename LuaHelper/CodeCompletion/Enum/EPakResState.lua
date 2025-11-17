@@ -1,0 +1,4 @@
+---@class EPakResState
+---@field UnInit int32
+---@field MountSuccess int32
+---@field MountFailedAndDelete int32

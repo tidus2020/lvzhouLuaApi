@@ -1,0 +1,4 @@
+---@class FPreProcessedRelevancyItem
+---@field Character ASTExtraBaseCharacter
+---@field PriorityLevel int32
+---@field bAI bool

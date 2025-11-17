@@ -1,0 +1,4 @@
+---@class ECustomParamType
+---@field CustomBool int32
+---@field Customfloat int32
+---@field CustomArray int32

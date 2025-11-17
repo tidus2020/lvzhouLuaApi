@@ -1,0 +1,4 @@
+---@class EPlayerOBTransformState
+---@field None int32
+---@field Transformed int32
+---@field WaitingRecover int32

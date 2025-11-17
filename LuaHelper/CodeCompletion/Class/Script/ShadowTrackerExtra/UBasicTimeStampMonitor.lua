@@ -1,0 +1,1 @@
+---@class UBasicTimeStampMonitor:UBasicMonitorBase

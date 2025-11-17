@@ -1,0 +1,8 @@
+---@class FAsianGamesOBPlayerData
+---@field PlayerKey int64
+---@field EarnPoints int32
+---@field HitRate float
+---@field WeapenID int32
+---@field BulletID int32
+---@field BulletNumInClip int32
+---@field BulletNumInPkg int32

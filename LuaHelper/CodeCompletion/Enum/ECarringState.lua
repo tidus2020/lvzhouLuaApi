@@ -1,0 +1,6 @@
+---@class ECarringState
+---@field None int32
+---@field Waitting int32
+---@field PuttingUp int32
+---@field Carring int32
+---@field PuttingDown int32

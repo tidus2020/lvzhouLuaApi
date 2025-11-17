@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComboValueChangeDelegate
+---@field Add:fun(Callback:fun(CurComboValue:int32,CurComboStage:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurComboValue:int32,CurComboStage:int32),DelegateWrapper:UObject)

@@ -1,0 +1,50 @@
+---@class AAnimalPartnerBase:ASTAnimalCharacter
+---@field ClearCustomNetRelevantInterface:fun()
+---@field RemoveCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field AddCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field SetAnimalCollisionDisabledSafety:fun(bNewDisabled:bool,Reason:FString)
+---@field SetAnimalHiddenSafety:fun(bNewHidden:bool,Reason:FString)
+---@field OnOwnerLeavePawnState:fun(state:EPawnState)
+---@field OnOwnerEnterPawnState:fun(state:EPawnState)
+---@field OnOwnerCharacterRep:fun()
+---@field OnRep_OwnerCharacter:fun()
+---@field GetTouchableAnimalSpawnTransform:fun(OutTransform:FTransform):bool,FTransform
+---@field IsUntouchableBecauseOfCollision:fun():bool
+---@field CheckCanBeTouched:fun(ClickParam:FClick_Param):bool
+---@field DSTeleportToBox:fun(BoxExtent:FVector,BoxTransform:FTransform,bSort:bool,bOpenWallDetection:bool,bForceTeleport:bool)
+---@field SetMovementEnable:fun(bEnable:bool)
+---@field CheckOwnerInFighting:fun():bool
+---@field HasAnyAnimalState:fun(States:ULuaArrayHelper):bool
+---@field LeaveAnimalState:fun(state:EAnimalState):bool
+---@field EnterAnimalState:fun(state:EAnimalState):bool
+---@field GetPartnerName:fun():FName
+---@field SetPartnerName:fun(NewName:FName)
+---@field GetAnimalPartnerType:fun(ReturnValue:FGameplayTag)
+---@field GetTags:fun(ReturnValue:FGameplayTagContainer)
+---@field OnLeaveState:fun(state:int32)
+---@field OnEnterState:fun(state:int32)
+---@field BelongOrNot:fun():bool
+---@field HasOwner:fun():bool
+---@field GetPersistComponent:fun():UPersistBaseComponent
+---@field GetClickActorComponent:fun():UClickActorComponentBase
+---@field GetAnimalAIController:fun():AAnimalAIController
+---@field GetOwnerCharacter:fun():ASTExtraCharacter
+---@field SetOwnerCharacter:fun(Player:ASTExtraCharacter)
+---@field HandlePlayerDeadth:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field PartnerName FName
+---@field AnimalPartnerType FGameplayTag
+---@field PartnerTags FGameplayTagContainer
+---@field OwnerCharacter ASTExtraCharacter
+---@field ClickActorComponent UClickActorComponentBase
+---@field PersistComponent UPersistBaseComponent
+---@field FollowEmoteEffectPath FSoftClassPath
+---@field CanInteractEffectPath FSoftClassPath
+---@field ForbidTouchAnimalStates ULuaArrayHelper
+---@field ForbidTouchAnimalDynamicStates ULuaArrayHelper
+---@field CachedFollowEmoteEffectClass UClass
+---@field CachedCanInteractEffectClass UClass
+---@field TouchPossessConfig FRegistPossessValue
+---@field TouchCollisionTestRelativeTransform FTransform
+---@field TouchCollisionTestExtent FVector
+---@field ReplaceCustomNetRelevant TScriptInterface
+---@field AddtiveCustomNetRelevant ULuaArrayHelper

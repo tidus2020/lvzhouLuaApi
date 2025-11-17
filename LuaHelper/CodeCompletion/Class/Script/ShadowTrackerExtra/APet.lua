@@ -1,0 +1,11 @@
+---@class APet:ASTAnimalCharacter
+---@field ProcessMeshLODBias:fun()
+---@field PlayEmote:fun(EmoteID:int32)
+---@field PetManager APetsManager
+---@field CachedAIC AAnimalAIController
+---@field MasterController ASTExtraPlayerController
+---@field Master APawn
+---@field IsCalledOut bool
+---@field CallbackDisappearRes UParticleSystem
+---@field DisappearDuration float
+---@field bEnableProcessMeshLODBias bool

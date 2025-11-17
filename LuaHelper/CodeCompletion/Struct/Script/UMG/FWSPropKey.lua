@@ -1,0 +1,4 @@
+---@class FWSPropKey
+---@field WidgetName FName
+---@field PropName FName
+---@field bIsSlotProp bool

@@ -1,0 +1,10 @@
+---@class AUAERecastNavMesh:ARecastNavMesh
+---@field NewNavDataPath FString
+---@field NewNavDataPathClient FString
+---@field bUGCNavData bool
+---@field LoadInPIE bool
+---@field LoadInDS bool
+---@field LoadInClient bool
+---@field LoadInEditor bool
+---@field bUGCDynNavData bool
+---@field MaxProcessedFindPathRequests int32

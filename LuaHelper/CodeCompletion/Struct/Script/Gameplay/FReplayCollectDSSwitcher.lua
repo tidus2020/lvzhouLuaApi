@@ -1,0 +1,3 @@
+---@class FReplayCollectDSSwitcher
+---@field ID int32
+---@field Enable int32

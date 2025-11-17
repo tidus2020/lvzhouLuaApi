@@ -1,0 +1,5 @@
+---@class FAvatarAnim
+---@field GenderType ELobbyCharacterAnimType
+---@field AnimAsset UAnimationAsset
+---@field Alpha float
+---@field PoseType ESkirtPoseType

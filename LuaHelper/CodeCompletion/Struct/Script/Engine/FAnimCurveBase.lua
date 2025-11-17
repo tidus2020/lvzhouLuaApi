@@ -1,0 +1,4 @@
+---@class FAnimCurveBase
+---@field LastObservedName_DEPRECATED FName
+---@field Name FSmartName
+---@field CurveTypeFlags int32

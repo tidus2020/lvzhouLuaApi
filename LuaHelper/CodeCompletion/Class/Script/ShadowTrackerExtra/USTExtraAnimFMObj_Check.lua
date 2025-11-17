@@ -1,0 +1,27 @@
+---@class USTExtraAnimFMObj_Check:UAnimFunctionModule_ObjInstance
+---@field PostUploadException:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float)
+---@field CollectDumpFile:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float):FString
+---@field CollectDumpException:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float):FString
+---@field CollectDumpStack:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float):FString
+---@field CheckException:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float):bool
+---@field NeedSkipCheck:fun(AnimInstance:UAnimInstanceBase):bool
+---@field bEnableDumpAnim bool
+---@field bEnableDumpSubAnims bool
+---@field bEnableDumpCharacter bool
+---@field CheckFrequency float
+---@field MaxCheckDistance float
+---@field MinMaintainDuration float
+---@field bCheckAI bool
+---@field bCheckNoRecentlyRendered bool
+---@field bCheckLocallyControlled bool
+---@field OnlyCheckGameModeIDs ULuaArrayHelper
+---@field NotCheckGameModeIDs ULuaArrayHelper
+---@field MinUploadInterval float
+---@field ExceptionUploadType FString
+---@field bReportToBugly bool
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field CheckElapsedTime float
+---@field MaintainElapsedTime float
+---@field UploadElapsedTime float
+---@field CurObserveDistance float
+---@field bNeedUpload bool

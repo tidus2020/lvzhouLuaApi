@@ -1,0 +1,3 @@
+---@class EMeshPaintMode
+---@field PaintColors int32
+---@field PaintWeights int32

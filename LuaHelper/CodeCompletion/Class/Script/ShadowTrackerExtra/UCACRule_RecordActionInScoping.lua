@@ -1,0 +1,8 @@
+---@class UCACRule_RecordActionInScoping:UCheckAimCheatRule
+---@field UploadOneScopeRecordData:fun(UploadData:FUCACRule_UploadScopeRecordData)
+---@field OnRepPawn:fun(newPawn:APawn)
+---@field OnScopeOutEvent:fun()
+---@field OnScopeInEvent:fun()
+---@field OnTouchMoveEvent:fun(Loc:FVector2D,MoveDir:FVector2D)
+---@field UploadScopeRecordData FUCACRule_UploadScopeRecordData
+---@field OwnerCharacter ASTExtraBaseCharacter

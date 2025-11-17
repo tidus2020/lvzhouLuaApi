@@ -1,0 +1,25 @@
+---@class FPlayerOBInfo
+---@field IsEnableOB bool
+---@field bIsMLAI bool
+---@field UID uint64
+---@field UIDString FString
+---@field PlayerKey uint32
+---@field SegmentLevel int32
+---@field BattleMode int32
+---@field ValidBattleInfo bool
+---@field GameCount int32
+---@field WinCount int32
+---@field TopTenCount int32
+---@field KillNum int32
+---@field KDNum float
+---@field Title_Type int32
+---@field Title_RankID int32
+---@field Title_RankType int32
+---@field Title_RankNo int32
+---@field TopSegmentTime int32
+---@field TopSegmentShowTag int32
+---@field SpSegmentLevelNum int32
+---@field CurModeRating int32
+---@field RatingScoreDiffID int32
+---@field OBPlayerWearInfo FGameModePlayer_WearInfo
+---@field OBPlayerBattlePrepareDisplayWearInfo FGameModePlayer_BattlePrepareDisplayWearInfo

@@ -1,0 +1,2 @@
+---@class UWST_WidgetTransform:UWigetSkinType
+---@field Value FWidgetTransform

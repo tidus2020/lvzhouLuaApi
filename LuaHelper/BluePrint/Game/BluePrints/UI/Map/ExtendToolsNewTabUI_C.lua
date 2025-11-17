@@ -1,0 +1,10 @@
+---@class ExtendToolsNewTabUI_C:UEntireMapExtendToolsBtn
+---@field ShowExWidget:fun():bool
+---@field HideExWidget:fun():bool
+---@field RefreshExWidget:fun(bForceJump:bool):bool
+---@field OnInitTabUI:fun(TabConfig:FExtendToolsTabConfig)
+---@field CanvasPanel_NewTab UCanvasPanel
+---@field Image_Icon UImage
+---@field Image_Select UImage
+---@field NewButton_Click UNewButton
+---@field TextBlock_NewTab UTextBlock

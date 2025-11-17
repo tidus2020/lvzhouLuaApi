@@ -1,0 +1,5 @@
+---@class UEnvQueryTest_Dot:UEnvQueryTest
+---@field LineA FEnvDirection
+---@field LineB FEnvDirection
+---@field TestMode EEnvTestDot
+---@field bAbsoluteValue bool

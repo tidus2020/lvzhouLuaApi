@@ -1,0 +1,1 @@
+---@class UThumbnailInfo:UObject

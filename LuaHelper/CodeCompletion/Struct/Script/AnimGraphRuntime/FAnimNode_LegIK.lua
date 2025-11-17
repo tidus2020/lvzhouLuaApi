@@ -1,0 +1,5 @@
+---@class FAnimNode_LegIK
+---@field ReachPrecision float
+---@field MaxIterations int32
+---@field LegsDefinition ULuaArrayHelper
+---@field LegsData ULuaArrayHelper

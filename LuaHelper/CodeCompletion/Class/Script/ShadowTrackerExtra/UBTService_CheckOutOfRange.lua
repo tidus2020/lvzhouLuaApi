@@ -1,0 +1,6 @@
+---@class UBTService_CheckOutOfRange:UBTService
+---@field InReferenceBlackboardKey FBlackboardKeySelector
+---@field InCheckRange float
+---@field OutRangeBlackboardKey FBlackboardKeySelector
+---@field bCustomTestLocation bool
+---@field InCustomTestLocationBlackboardKey FBlackboardKeySelector

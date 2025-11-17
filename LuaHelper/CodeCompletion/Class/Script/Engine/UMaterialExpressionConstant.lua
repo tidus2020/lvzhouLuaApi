@@ -1,0 +1,2 @@
+---@class UMaterialExpressionConstant:UMaterialExpression
+---@field R float

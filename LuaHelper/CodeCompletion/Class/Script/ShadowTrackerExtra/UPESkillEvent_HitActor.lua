@@ -1,0 +1,5 @@
+---@class UPESkillEvent_HitActor:UPESkillEventBase
+---@field FilterContainer FProjectileFilterContainer
+---@field bNavMeshCheck bool
+---@field Extent FVector
+---@field TargetActor FActorSetter

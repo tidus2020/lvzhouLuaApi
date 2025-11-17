@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSprintArmLengthTooShortToHiddenDelegate
+---@field Add:fun(Callback:fun(bIsNewHidden:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsNewHidden:bool),DelegateWrapper:UObject)

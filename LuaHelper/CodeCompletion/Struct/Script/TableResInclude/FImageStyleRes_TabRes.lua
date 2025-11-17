@@ -1,0 +1,6 @@
+---@class FImageStyleRes_TabRes
+---@field StyleName FString
+---@field ImagePath FString
+---@field ImageSize int32
+---@field ImageColor FString
+---@field BaseLine int32

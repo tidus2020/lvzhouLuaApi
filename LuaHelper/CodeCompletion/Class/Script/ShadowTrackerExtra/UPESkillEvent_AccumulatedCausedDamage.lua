@@ -1,0 +1,1 @@
+---@class UPESkillEvent_AccumulatedCausedDamage:UPESkillEvent_AccumulatedDamageBase

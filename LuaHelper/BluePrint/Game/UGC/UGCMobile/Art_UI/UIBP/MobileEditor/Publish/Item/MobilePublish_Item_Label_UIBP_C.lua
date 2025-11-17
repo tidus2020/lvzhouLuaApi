@@ -1,0 +1,7 @@
+---@class MobilePublish_Item_Label_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field NewButton_Select UNewButton
+---@field TextBlock_Des UTextBlock
+---@field TextBlock_Des_Select UTextBlock
+---@field TextBlock_NotSelectable UTextBlock
+---@field WidgetSwitcher_Type UWidgetSwitcher

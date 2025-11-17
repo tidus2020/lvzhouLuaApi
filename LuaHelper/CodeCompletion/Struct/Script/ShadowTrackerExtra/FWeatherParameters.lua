@@ -1,0 +1,8 @@
+---@class FWeatherParameters
+---@field MaterialInstance UMaterialInstance
+---@field DirectionalLight FWeatherParameters_DirectionalLight
+---@field SkyLight FWeatherParameters_SkyLight
+---@field Fog FWeatherParameters_Fog
+---@field LensFlare FWeatherParameters_LensFlare
+---@field Atmosphere FWeatherParameters_Atmosphere
+---@field PostProcess FWeatherParameters_PostProcess

@@ -1,0 +1,14 @@
+---@class UMovieSceneAudioSection:UMovieSceneSection
+---@field Sound USoundBase
+---@field StartOffset float
+---@field AudioStartTime_DEPRECATED float
+---@field AudioDilationFactor_DEPRECATED float
+---@field AudioVolume_DEPRECATED float
+---@field SoundVolume FRichCurve
+---@field PitchMultiplier FRichCurve
+---@field bSuppressSubtitles bool
+---@field bOverrideAttenuation bool
+---@field AttenuationSettings USoundAttenuation
+---@field OnQueueSubtitles ULuaDelegateOnQueueSubtitles
+---@field OnAudioFinished ULuaMulticastDelegateOnAudioFinished
+---@field OnAudioPlaybackPercent ULuaMulticastDelegateOnAudioPlaybackPercent

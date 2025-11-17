@@ -1,0 +1,8 @@
+---@class Burn_Sallete_Mortar_C:ATslDamageField
+---@field GetHitSurfaceNormal:fun()
+---@field UserConstructionScript:fun()
+---@field Start:fun()
+---@field SetDamageTeammate:fun(bDamage:bool)
+---@field SphereCollision UCustomSphereCollisionComponent
+---@field BurningParticleSystem UParticleSystemComponent
+---@field STExtraBuffApplier USTExtraBuffApplierComponent

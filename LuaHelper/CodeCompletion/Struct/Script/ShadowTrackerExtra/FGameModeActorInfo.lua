@@ -1,0 +1,6 @@
+---@class FGameModeActorInfo
+---@field TeamID int32
+---@field SceneIndexList ULuaArrayHelper
+---@field CurrentSceneIndex int32
+---@field PCList ULuaArrayHelper
+---@field CurrentGameModeActor AGameModeActor

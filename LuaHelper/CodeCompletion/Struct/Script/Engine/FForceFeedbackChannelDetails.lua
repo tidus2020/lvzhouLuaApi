@@ -1,0 +1,6 @@
+---@class FForceFeedbackChannelDetails
+---@field bAffectsLeftLarge uint8
+---@field bAffectsLeftSmall uint8
+---@field bAffectsRightLarge uint8
+---@field bAffectsRightSmall uint8
+---@field Curve FRuntimeFloatCurve

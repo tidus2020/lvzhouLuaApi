@@ -1,0 +1,3 @@
+---@class FRTEOperateResult
+---@field DataID int32
+---@field Position int32

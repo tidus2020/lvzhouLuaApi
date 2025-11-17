@@ -1,0 +1,4 @@
+---@class UAIDataProvider_Random:UAIDataProvider_QueryParams
+---@field Min float
+---@field Max float
+---@field bInteger uint8

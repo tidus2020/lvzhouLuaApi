@@ -1,0 +1,9 @@
+---@class FAutomatedTestPassResults
+---@field Succeeded int32
+---@field SucceededWithWarnings int32
+---@field Failed int32
+---@field NotRun int32
+---@field TotalDuration float
+---@field ComparisonExported bool
+---@field ComparisonExportDirectory FString
+---@field Tests ULuaArrayHelper

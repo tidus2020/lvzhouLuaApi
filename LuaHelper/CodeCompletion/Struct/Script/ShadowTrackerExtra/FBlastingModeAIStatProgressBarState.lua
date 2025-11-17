@@ -1,0 +1,3 @@
+---@class FBlastingModeAIStatProgressBarState
+---@field AIProgressType int32
+---@field RemainTime float

@@ -1,0 +1,4 @@
+---@class FNetDriverDefinition
+---@field DefName FName
+---@field DriverClassName FName
+---@field DriverClassNameFallback FName

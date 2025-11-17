@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDialogContentChanged
+---@field Add:fun(Callback:fun(ContentString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ContentString:FString),DelegateWrapper:UObject)

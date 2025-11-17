@@ -1,0 +1,6 @@
+---@class UAnimAssetUIDDataAsset:UDataAsset
+---@field ReGenerate:fun()
+---@field ExportToCSV:fun()
+---@field VersionMD5Code FString
+---@field BlackListPaths ULuaArrayHelper
+---@field AnimAssetUIDMap ULuaArrayHelper

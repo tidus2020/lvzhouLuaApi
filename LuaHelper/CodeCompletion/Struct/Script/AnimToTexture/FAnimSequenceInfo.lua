@@ -1,0 +1,7 @@
+---@class FAnimSequenceInfo
+---@field bEnabled bool
+---@field AnimSequence UAnimSequence
+---@field bLooping bool
+---@field bUseCustomRange bool
+---@field StartFrame int32
+---@field EndFrame int32

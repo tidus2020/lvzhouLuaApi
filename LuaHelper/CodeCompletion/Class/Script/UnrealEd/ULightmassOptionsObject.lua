@@ -1,0 +1,3 @@
+---@class ULightmassOptionsObject:UObject
+---@field DebugSettings FLightmassDebugOptions
+---@field SwarmSettings FSwarmDebugOptions

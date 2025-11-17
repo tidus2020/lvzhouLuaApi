@@ -1,0 +1,10 @@
+---@class EVehiclePCTipsUIType
+---@field EVPCTUT_Default int32
+---@field EVPCTUT_4W int32
+---@field EVPCTUT_Motor int32
+---@field EVPCTUT_Bicycle int32
+---@field EVPCTUT_Horse int32
+---@field EVPCTUT_Boat int32
+---@field EVPCTUT_Motorglider int32
+---@field EVPCTUT_SP_ATGCar int32
+---@field EVPCTUT_Aircraft int32

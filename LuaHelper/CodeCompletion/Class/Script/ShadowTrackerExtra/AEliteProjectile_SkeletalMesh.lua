@@ -1,0 +1,2 @@
+---@class AEliteProjectile_SkeletalMesh:AEliteProjectile
+---@field ProjectileSkeletalMesh USkeletalMeshComponent

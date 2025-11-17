@@ -1,0 +1,10 @@
+---@class FGerstnerWave
+---@field WaveLength float
+---@field Amplitude float
+---@field Steepness float
+---@field GerstnerAngle float
+---@field WaveVector FVector2D
+---@field WaveSpeed float
+---@field WKA float
+---@field Q float
+---@field PhaseOffset float

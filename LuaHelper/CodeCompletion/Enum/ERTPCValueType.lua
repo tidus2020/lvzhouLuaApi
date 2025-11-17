@@ -1,0 +1,6 @@
+---@class ERTPCValueType
+---@field Default int32
+---@field Global int32
+---@field GameObject int32
+---@field PlayingID int32
+---@field Unavailable int32

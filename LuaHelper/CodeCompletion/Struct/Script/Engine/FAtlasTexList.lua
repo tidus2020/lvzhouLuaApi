@@ -1,0 +1,2 @@
+---@class FAtlasTexList
+---@field Atlas ULuaArrayHelper

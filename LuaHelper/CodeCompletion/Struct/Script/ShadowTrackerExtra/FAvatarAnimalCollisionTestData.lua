@@ -1,0 +1,5 @@
+---@class FAvatarAnimalCollisionTestData
+---@field TestBoneName FName
+---@field TestBoneParentName FName
+---@field TestScaleValue float
+---@field TestOffsetValue float

@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(Context:FGameMagnitudeContext,ReturnValue:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Context:FGameMagnitudeContext,ReturnValue:ULuaArrayHelper),DelegateWrapper:UObject)

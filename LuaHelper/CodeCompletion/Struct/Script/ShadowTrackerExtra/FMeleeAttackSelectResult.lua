@@ -1,0 +1,2 @@
+---@class FMeleeAttackSelectResult
+---@field ToAbsorbActor AActor

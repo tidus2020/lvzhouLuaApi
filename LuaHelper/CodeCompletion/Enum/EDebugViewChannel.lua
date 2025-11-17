@@ -1,0 +1,7 @@
+---@class EDebugViewChannel
+---@field NONE int32
+---@field Lit int32
+---@field BaseColor int32
+---@field BaseColorChecker int32
+---@field Metallic int32
+---@field Roughness int32

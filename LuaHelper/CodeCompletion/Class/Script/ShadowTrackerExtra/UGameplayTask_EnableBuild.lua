@@ -1,0 +1,10 @@
+---@class UGameplayTask_EnableBuild:UUAEGameplayTask
+---@field PlaceBuilding:fun()
+---@field GameplayTask_EnableBuild fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,EnableBuild_Data:FGameplayTask_EnableBuild_Data):UGameplayTask_EnableBuild
+---@field OnServerBuildingBreakByPawnState ULuaMulticastDelegateOnServerBuildingBreakByPawnState
+---@field OnServerPlaceBuildActor ULuaMulticastDelegateOnServerPlaceBuildActor
+---@field OnServerBuildingBreak ULuaMulticastDelegateOnServerBuildingBreak
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field BuildingActorClass UClass
+---@field BuildSystemComponent USTBuildSystemComponent
+---@field BuildingData FBuildingData

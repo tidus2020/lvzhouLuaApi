@@ -1,0 +1,5 @@
+---@class UInputMappingSubSystem:UWorldSubsystem
+---@field RemoveBindingToObject_Static fun(Object:UObject)
+---@field TriggerInputAction_Static fun(ActionTag:FGameplayTag,KeyEvent:EInputEvent,WorldContext:UObject)
+---@field BindInputAction_Static fun(ActionTag:FGameplayTag,KeyEvent:EInputEvent,Delegate:ULuaDelegateDelegate,WorldContext:UObject)
+---@field InputComponent UInputComponent

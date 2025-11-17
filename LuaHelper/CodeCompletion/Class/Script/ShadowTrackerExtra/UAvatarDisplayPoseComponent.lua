@@ -1,0 +1,27 @@
+---@class UAvatarDisplayPoseComponent:USceneComponent
+---@field SetLightChannel:fun(LightChannel:int32)
+---@field PlayAnimMontage:fun()
+---@field GetUpgradeKillCountingScreenID:fun():ULuaArrayHelper
+---@field CreateUpgradeKillCountingScreenID:fun()
+---@field GetUpgradeWeaponPendantID:fun():int32
+---@field CreateUpgradeWeaponPendant:fun()
+---@field CreateWeaponAttachmentsSkin:fun()
+---@field CreateAvatarEquipment:fun(AvatarResID:int32)
+---@field SpawnAvatar:fun(IsUseLod:bool)
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field AnimMontage UAnimMontage
+---@field AnimMontageFemale UAnimMontage
+---@field PlayerName FString
+---@field PlayerUID FString
+---@field Gender int32
+---@field InitialAvatarItem ULuaArrayHelper
+---@field InitialWeaponItem ULuaArrayHelper
+---@field InitialWeaponAttachments ULuaArrayHelper
+---@field LobbyPawn ASTExtraLobbyCharacter
+---@field PlayerAvatar UCharacterAvatarComponent
+---@field TeamID int32
+---@field PoseID int32
+---@field HeadID int32
+---@field WeaponSkinKillCount int32

@@ -1,0 +1,3 @@
+---@class FWingManStaticmesh
+---@field WingManName FString
+---@field MeshComponent UStaticMeshComponent

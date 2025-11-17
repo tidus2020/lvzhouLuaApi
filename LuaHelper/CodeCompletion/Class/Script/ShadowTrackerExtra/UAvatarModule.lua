@@ -1,0 +1,5 @@
+---@class UAvatarModule:UObject
+---@field SetModuleType:fun(InType:EAvatarModule)
+---@field GetModuleType:fun():EAvatarModule
+---@field GetAvatarComp:fun():UAvatarComponent
+---@field AvatarComp UAvatarComponent

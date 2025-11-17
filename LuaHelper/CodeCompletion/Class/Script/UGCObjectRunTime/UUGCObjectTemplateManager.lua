@@ -1,0 +1,9 @@
+---@class UUGCObjectTemplateManager:UObject
+---@field TemplateSettings UUGCObjectTemplateSetting
+---@field TemplateSettingsDataAssetPath FString
+---@field SkillSettingsDataAssetPath FString
+---@field EntitySettingsDataAssetPath FString
+---@field ItemSettingsDataAssetPath FString
+---@field DataTableSettingsDataAssetPath FString
+---@field UISettingsDataAssetPath FString
+---@field ParticleSettingsDataAssetPath FString

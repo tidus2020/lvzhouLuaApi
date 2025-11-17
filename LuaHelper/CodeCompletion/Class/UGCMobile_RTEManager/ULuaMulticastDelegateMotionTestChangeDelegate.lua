@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMotionTestChangeDelegate
+---@field Add:fun(Callback:fun(bStart:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bStart:bool),DelegateWrapper:UObject)

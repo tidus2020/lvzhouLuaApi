@@ -1,0 +1,5 @@
+---@class FSpawnArea
+---@field CenterLocation FVector
+---@field Shape ESTSpawnerVolume
+---@field ShapeSize FVector
+---@field bInsideArea bool

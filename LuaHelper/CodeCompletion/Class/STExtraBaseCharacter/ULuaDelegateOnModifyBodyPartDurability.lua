@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnModifyBodyPartDurability
+---@field Add:fun(Callback:fun(ReduceDurability:float,DamageEvent:FDamageEvent,DamageCauser:AActor,BodyDurabilityName:FString,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReduceDurability:float,DamageEvent:FDamageEvent,DamageCauser:AActor,BodyDurabilityName:FString,ReturnValue:float),DelegateWrapper:UObject)

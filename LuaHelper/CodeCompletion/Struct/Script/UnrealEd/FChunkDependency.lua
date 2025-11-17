@@ -1,0 +1,3 @@
+---@class FChunkDependency
+---@field ChunkID int32
+---@field ParentChunkID int32

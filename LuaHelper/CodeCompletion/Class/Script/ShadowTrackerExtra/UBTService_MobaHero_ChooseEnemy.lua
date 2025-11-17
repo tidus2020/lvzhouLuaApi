@@ -1,0 +1,26 @@
+---@class UBTService_MobaHero_ChooseEnemy:UBTService
+---@field OutTargetMinionActor FBlackboardKeySelector
+---@field LastHitHpThreshold float
+---@field OutTargetHeroActor FBlackboardKeySelector
+---@field CanSeeStateScore float
+---@field UnCoverStateScore float
+---@field UnCoverTime float
+---@field SeeOnMapStateScore float
+---@field UpDistanceLimit float
+---@field DistanceScoreRate float
+---@field DistanceScoreCurve UCurveFloat
+---@field HpScoreRate float
+---@field HpScoreCurve UCurveFloat
+---@field EquipmentScoreRate float
+---@field bEnableExtraDamageSocre bool
+---@field DamageTimeLimit float
+---@field DamageScoreCurve UCurveFloat
+---@field bEnableExtraStateSocre bool
+---@field ExtraStateScoreConfig ULuaArrayHelper
+---@field OutTargetTowerActor FBlackboardKeySelector
+---@field EnableAllyForHelpStrategy bool
+---@field TargetProviderParams_AllyForHelp FTargetProviderParams
+---@field EnableEnemyHatredStrategy bool
+---@field TargetProviderParams_EnemyHatred FTargetProviderParams
+---@field EnableEnemyDistanceStrategy bool
+---@field TargetProviderParams_EnemyDistance FTargetProviderParams

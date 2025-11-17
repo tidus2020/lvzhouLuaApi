@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCastVehicleSkill
+---@field Add:fun(Callback:fun(Code:EVehicleSkillErrorCode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Code:EVehicleSkillErrorCode),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueCircleSizeAndPosition
+---@field Add:fun(Callback:fun(BlueCircleSync:FVector,WhiteCircleSync:FVector,Index:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BlueCircleSync:FVector,WhiteCircleSync:FVector,Index:int32),DelegateWrapper:UObject)

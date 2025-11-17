@@ -1,0 +1,1 @@
+---@class UUAEDataModel_TeammateInfo:UUAEDataModel

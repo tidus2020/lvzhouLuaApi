@@ -1,0 +1,10 @@
+---@class UAnimCompress_Automatic:UAnimCompress
+---@field MaxEndEffectorError float
+---@field bTryFixedBitwiseCompression uint8
+---@field bTryPerTrackBitwiseCompression uint8
+---@field bTryLinearKeyRemovalCompression uint8
+---@field bTryIntervalKeyRemoval uint8
+---@field bRunCurrentDefaultCompressor uint8
+---@field bAutoReplaceIfExistingErrorTooGreat uint8
+---@field bRaiseMaxErrorToExisting uint8
+---@field bTryPerTrackVarBitCompression uint8

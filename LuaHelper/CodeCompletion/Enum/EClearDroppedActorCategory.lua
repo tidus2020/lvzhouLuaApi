@@ -1,0 +1,5 @@
+---@class EClearDroppedActorCategory
+---@field None int32
+---@field PickupWrapper int32
+---@field TombBox int32
+---@field Projectile int32

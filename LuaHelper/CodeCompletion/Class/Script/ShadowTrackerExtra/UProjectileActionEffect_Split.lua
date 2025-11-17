@@ -1,0 +1,11 @@
+---@class UProjectileActionEffect_Split:UProjectileActionEffectBase
+---@field SpawnCustomFunc:fun(Owner:AActor,InTransform:FTransform):ULuaArrayHelper
+---@field ProjectileTemplate UClass
+---@field MaxSplitTimes int32
+---@field ProjectileNum int32
+---@field SplitDirectionType EProjectileSplitDirectionType
+---@field SubProjectileParamsOverride FSubProjectileParamsOverride
+---@field SplitType EProjectileSplitType
+---@field RingData FSplitProjectileRingData
+---@field FanData FSplitProjectileFanData
+---@field ConeData FSplitProjectileConeData

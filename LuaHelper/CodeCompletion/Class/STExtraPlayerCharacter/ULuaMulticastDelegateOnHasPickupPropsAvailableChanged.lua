@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHasPickupPropsAvailableChanged
+---@field Add:fun(Callback:fun(bIsAvailable:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsAvailable:bool),DelegateWrapper:UObject)

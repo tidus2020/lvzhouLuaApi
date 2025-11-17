@@ -1,0 +1,2 @@
+---@class UBackpackBattleItem:UBackpackBaseItem
+---@field BackpackComponentWeakPtr UBackpackComponent

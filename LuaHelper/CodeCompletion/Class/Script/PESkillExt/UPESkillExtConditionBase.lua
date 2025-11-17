@@ -1,0 +1,2 @@
+---@class UPESkillExtConditionBase:UPESkillTemplateBase
+---@field CheckCondition:fun():bool

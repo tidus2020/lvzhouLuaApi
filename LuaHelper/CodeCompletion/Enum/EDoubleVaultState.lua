@@ -1,0 +1,8 @@
+---@class EDoubleVaultState
+---@field None int32
+---@field Helper_Enter int32
+---@field Helper_Ready int32
+---@field Helper_Idle int32
+---@field Helper_Help int32
+---@field Climber_StageOne int32
+---@field Climber_StageTwo int32

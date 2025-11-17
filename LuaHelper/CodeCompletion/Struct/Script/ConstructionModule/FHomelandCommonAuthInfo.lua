@@ -1,0 +1,3 @@
+---@class FHomelandCommonAuthInfo
+---@field AuthType EHomelandCommonAuthType
+---@field AuthValue uint8

@@ -1,0 +1,3 @@
+---@class UPythonBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field ExecutePythonString fun(PythonCmd:FString)
+---@field ExecutePythonScript fun(script:FString)

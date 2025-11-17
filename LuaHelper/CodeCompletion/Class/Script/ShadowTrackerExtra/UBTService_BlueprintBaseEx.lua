@@ -1,0 +1,3 @@
+---@class UBTService_BlueprintBaseEx:UBTService_BlueprintBase
+---@field NotifyBlackboardKeyValueChanged:fun(ChangedKeyName:FName)
+---@field ObservedKeyNames ULuaArrayHelper

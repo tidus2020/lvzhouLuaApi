@@ -1,0 +1,6 @@
+---@class FProjectileEvent
+---@field Location FVector
+---@field Rotation FRotator
+---@field EventFlag uint8
+---@field EventType EProjectileEventType
+---@field ReplicatedEvents ULuaArrayHelper

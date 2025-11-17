@@ -1,0 +1,24 @@
+---@class UBackgroundBlur:UContentWidget
+---@field SetLowQualityFallbackBrush:fun(InBrush:FSlateBrush)
+---@field SetBlurMask:fun(InTexture:UTexture)
+---@field SetBlurCenter:fun(InCenter:FVector2D)
+---@field SetBlurDirection:fun(InDirection:float)
+---@field SetBlurStrength:fun(InStrength:float)
+---@field SetBlurRadius:fun(InBlurRadius:int32)
+---@field SetApplyAlphaToBlur:fun(bInApplyAlphaToBlur:bool)
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field bApplyAlphaToBlur bool
+---@field BlurStrength float
+---@field bOverrideAutoRadiusCalculation bool
+---@field BlurType EBlurType
+---@field BlurDirection float
+---@field BlurCenter FVector2D
+---@field BlurRadius int32
+---@field BlurMask UTexture
+---@field LowQualityFallbackBrush FSlateBrush
+---@field BlurMaskBrush FSlateBrush

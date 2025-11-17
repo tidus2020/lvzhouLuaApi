@@ -1,0 +1,6 @@
+---@class UBlockyAddOrRemoveFromSlotCommandData:UBlockyCommandData
+---@field Position FBlockPoint
+---@field SlotHostBlock UBlockBase
+---@field ConvertBlock UBlockBase
+---@field ReplacedBlock UBlockBase
+---@field ReplacedBlockSlotHostBlock UBlockBase

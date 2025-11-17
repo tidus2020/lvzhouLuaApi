@@ -1,0 +1,9 @@
+---@class USTExtraAnimationBlueprintLibrary:UBlueprintFunctionLibrary
+---@field CharacterIsPlayingMontage fun(Character:ASTExtraBaseCharacter,bIsNewFPP:bool,Montage:UAnimMontage):bool
+---@field AddOrRemoveNewFPPWhiteListOfOldMontage fun(OnwerBSCharacter:ASTExtraBaseCharacter,bIsAdd:bool,WhiteListOldMontage:UAnimMontage)
+---@field GetMaxWeightAnimationFromBlendSpace fun(BlendSpace:UBlendSpaceBase,X:float,Y:float):UAnimSequence
+---@field ClearAllAnimNotifyState fun(SkelMesh:USkeletalMeshComponent)
+---@field ForceAnimInstanceClearNotifyAndTriggerStateEnd_AnimInstance fun(AnimInstance:UAnimInstance)
+---@field ForceAnimInstanceClearNotifyAndTriggerStateEnd fun(SkelMesh:USkeletalMeshComponent)
+---@field ForceUpdateMeshAnimInstancePose fun(SkelMesh:USkeletalMeshComponent)
+---@field GetParentAnimInstanceType fun(SkelMesh:USkeletalMeshComponent,InvokeAnimInstance:UAnimInstance):EAnimBPType

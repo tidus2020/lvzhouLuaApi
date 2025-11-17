@@ -1,0 +1,19 @@
+---@class ABattlePetsManager:AActor
+---@field IsCurrentPetCallout:fun():bool
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field BP_OnPostDestroyCurrentPet:fun(PetID:int32)
+---@field DestroyCurrentPet:fun()
+---@field BP_OnPostCallbackCurrentPet:fun()
+---@field BP_OnPreCallbackCurrentPet:fun()
+---@field CallbackCurrentPet:fun():bool
+---@field BP_OnPostCalloutPet:fun(PetID:int32):bool
+---@field BP_OnPreCalloutPet:fun(PetID:int32):bool
+---@field CalloutOrSpawnPet:fun(PetID:int32):bool
+---@field PetsConfig ULuaMapHelper
+---@field MutexPawnStates ULuaArrayHelper
+---@field MsgMasterStateInvalidTipsID int32
+---@field CurrentPetID int32
+---@field CurrentPet ABattlePet
+---@field IsCurrentPetOut bool
+---@field OnNewPetSpawnDelegate ULuaMulticastDelegateOnNewPetSpawnDelegate
+---@field IsCalling bool

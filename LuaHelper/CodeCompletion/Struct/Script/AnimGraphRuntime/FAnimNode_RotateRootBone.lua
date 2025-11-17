@@ -1,0 +1,5 @@
+---@class FAnimNode_RotateRootBone
+---@field BasePose FPoseLink
+---@field Pitch float
+---@field Yaw float
+---@field MeshToComponent FRotator

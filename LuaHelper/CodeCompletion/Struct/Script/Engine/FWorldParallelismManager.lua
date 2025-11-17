@@ -1,0 +1,5 @@
+---@class FWorldParallelismManager
+---@field World UWorld
+---@field Players ULuaArrayHelper
+---@field ParallelGameModes ULuaMapHelper
+---@field ParallelGameStates ULuaMapHelper

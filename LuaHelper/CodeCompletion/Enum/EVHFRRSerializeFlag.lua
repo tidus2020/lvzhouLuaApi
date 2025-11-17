@@ -1,0 +1,12 @@
+---@class EVHFRRSerializeFlag
+---@field EFRR_TARGETACTOR_NGUID int32
+---@field EFRR_LINEARVELOCITY int32
+---@field EFRR_ANGULARVELOCITY int32
+---@field EFRR_LOC int32
+---@field EFRR_ROT int32
+---@field EFRR_BREPPHYSICS_BSIMULATEDPHYSICSLEEP int32
+---@field EFRR_DSLASTUPDATETIMESTAMP int32
+---@field EFRR_REPEDSTATE int32
+---@field EFRR_TOTALEND int32
+---@field EFRR_NONE int32
+---@field EFRR_ALL int32

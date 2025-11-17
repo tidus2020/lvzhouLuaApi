@@ -1,0 +1,5 @@
+---@class EPhysicsSceneType
+---@field PST_Sync int32
+---@field PST_Cloth int32
+---@field PST_Async int32
+---@field PST_MAX int32

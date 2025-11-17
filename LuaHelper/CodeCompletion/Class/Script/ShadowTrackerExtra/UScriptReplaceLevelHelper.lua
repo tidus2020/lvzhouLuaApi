@@ -1,0 +1,7 @@
+---@class UScriptReplaceLevelHelper:UObject
+---@field GetLevelTypesOfSubWorld fun(InSubWorldId:FString):ULuaArrayHelper
+---@field GetAssociatedSubWorld fun(WorldContextObject:UObject,InLevelName:FString,OutSubWorldId:FString):bool,FString
+---@field ReceiveBlackLevels fun(BlackLevels:ULuaArrayHelper)
+---@field ReceiveTriggerLevels fun(TriggerLevels:ULuaArrayHelper)
+---@field ReceiveSubWorldLevels fun(SubWorldLevels:ULuaArrayHelper)
+---@field ReceiveIDIPLevels fun(IDIPLevels:ULuaArrayHelper)

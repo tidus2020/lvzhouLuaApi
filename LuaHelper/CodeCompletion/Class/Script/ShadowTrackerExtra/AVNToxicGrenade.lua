@@ -1,0 +1,8 @@
+---@class AVNToxicGrenade:AActor
+---@field OnCollisionHitAnything ULuaMulticastDelegateOnCollisionHitAnything
+---@field HitActorComponent UClass
+---@field MissActor UClass
+---@field IgnoredTemplates ULuaArrayHelper
+---@field AttachableActor ULuaArrayHelper
+---@field CapsuleComponent UCapsuleComponent
+---@field bIgnoreOwner bool

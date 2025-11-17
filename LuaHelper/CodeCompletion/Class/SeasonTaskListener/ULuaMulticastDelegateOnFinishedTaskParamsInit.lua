@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFinishedTaskParamsInit
+---@field Add:fun(Callback:fun(PC:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:AActor),DelegateWrapper:UObject)

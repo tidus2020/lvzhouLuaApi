@@ -1,0 +1,5 @@
+---@class UUniversalTaskActionNodeEvent:UUniversalTaskActionNode
+---@field EventName FString
+---@field CustomEventSelector FTriggerEventKeySelector
+---@field bIsAutoTriggered bool
+---@field TriggerFrequency float

@@ -1,0 +1,10 @@
+---@class FUGCTaskConfig
+---@field TaskID int32
+---@field TaskName FString
+---@field TaskType UUGCTaskTypeBase
+---@field TaskDesc FString
+---@field TaskAwardList ULuaArrayHelper
+---@field BeginDate FDateTime
+---@field EndDate FDateTime
+---@field IsShowOutDate bool
+---@field IsShowGotoBtn bool

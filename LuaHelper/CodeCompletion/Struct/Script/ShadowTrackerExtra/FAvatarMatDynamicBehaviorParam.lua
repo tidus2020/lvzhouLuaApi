@@ -1,0 +1,2 @@
+---@class FAvatarMatDynamicBehaviorParam
+---@field MatDynamicParam_FromBoneSocket_List ULuaArrayHelper

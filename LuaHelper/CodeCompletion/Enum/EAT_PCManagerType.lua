@@ -1,0 +1,3 @@
+---@class EAT_PCManagerType
+---@field Base int32
+---@field Regional int32

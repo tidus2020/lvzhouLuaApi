@@ -1,0 +1,4 @@
+---@class UUIMsgRouter:UGameMsgRouter
+---@field RouteUIMsg fun(WorldContextObj:UObject,InMsgName:FString)
+---@field UnRegistUIMsgListener fun(InMsgName:FString,InMsgLisenter:UObject)
+---@field RegistUIMsgListener fun(InMsgName:FString,InMsgLisenter:UObject,InMsgCallbackFuncName:FString,bInLogMsgCall:bool):bool

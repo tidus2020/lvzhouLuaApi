@@ -1,0 +1,3 @@
+---@class EPlaneType
+---@field BigPlane int32
+---@field WingPlane int32

@@ -1,0 +1,7 @@
+---@class FReplicateMemberInfo
+---@field EntityId int32
+---@field FormationIndex int32
+---@field EntityStateBits uint32
+---@field EntityCoord uint32
+---@field EntityCoord64 uint32
+---@field YawAngle uint16

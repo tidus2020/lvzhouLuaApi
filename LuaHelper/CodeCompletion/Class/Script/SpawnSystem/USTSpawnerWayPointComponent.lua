@@ -1,0 +1,12 @@
+---@class USTSpawnerWayPointComponent:UActorComponent
+---@field ClearAllSplinemesh:fun()
+---@field CreateSplinemesh:fun()
+---@field ClearOrHideSpline:fun(bHide:bool)
+---@field CreateOrShowSpline:fun(bShow:bool)
+---@field GetWayPointsLoc:fun():ULuaArrayHelper
+---@field WayPointArr ULuaArrayHelper
+---@field MeshTemplate UStaticMesh
+---@field LineWidthScale float
+---@field LineThicknessScale float
+---@field DesignedLength float
+---@field CachedSplineMeshes ULuaArrayHelper

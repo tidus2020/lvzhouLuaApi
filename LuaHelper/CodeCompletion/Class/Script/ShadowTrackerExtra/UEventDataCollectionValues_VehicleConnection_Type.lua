@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_VehicleConnection_Type:UEventDataCollectionValues
+---@field GetDetach fun(ReturnValue:FString)
+---@field GetAttach fun(ReturnValue:FString)

@@ -1,0 +1,12 @@
+---@class AVehiclePropertyValueHelper:AActor
+---@field CheckAvatarHandleProperty:fun()
+---@field ReadPropertyFile:fun()
+---@field PropertyQuery:fun()
+---@field QueryResult ULuaArrayHelper
+---@field Classes ULuaArrayHelper
+---@field DataAssetClasses ULuaArrayHelper
+---@field QueryPropertyNames ULuaArrayHelper
+---@field QueryComponentName FString
+---@field ResultFilePath FString
+---@field ShouldPrintOwnerNameEveryRow bool
+---@field CheckAvatarHandlePath FString

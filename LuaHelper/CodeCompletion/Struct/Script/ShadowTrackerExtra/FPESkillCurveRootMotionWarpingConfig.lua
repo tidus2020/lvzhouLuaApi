@@ -1,0 +1,13 @@
+---@class FPESkillCurveRootMotionWarpingConfig
+---@field EnableRotationWarping bool
+---@field UseRotBlackboardKey bool
+---@field WarpingRot FRotator
+---@field WarpingRotKeyName FName
+---@field EnableTranslationWarping bool
+---@field UseActorLocation bool
+---@field UseLocBlackboardKey bool
+---@field WarpingLocation FVector
+---@field WarpingLocKeyName FName
+---@field WarpingLocTargetPicker UUAESkillPicker
+---@field WarpingTargetOffset FVector
+---@field AdaptOffsetRelative bool

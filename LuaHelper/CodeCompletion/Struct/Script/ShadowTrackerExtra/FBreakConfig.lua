@@ -1,0 +1,6 @@
+---@class FBreakConfig
+---@field BreakProbability ULuaArrayHelper
+---@field NeedJumpBreakIndex int32
+---@field bOpenBreak bool
+---@field BreakCurveName FName
+---@field BreakTime float

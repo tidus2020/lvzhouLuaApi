@@ -1,0 +1,7 @@
+---@class UUAESkillAction_HeroSkillKillDamageRecorder:UUAESkillAction
+---@field HeroID int32
+---@field SkillID int32
+---@field bRecordKillData bool
+---@field bRecordDamageData bool
+---@field bStopRecordAfterPhaseEnd bool
+---@field bStopRecordAfterSkillEnd bool

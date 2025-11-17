@@ -1,0 +1,10 @@
+---@class FMovieSceneCameraCutSectionTemplate
+---@field CameraGuid FGuid
+---@field CutTransform FTransform
+---@field bHasCutTransform bool
+---@field BlendInTime float
+---@field BlendInType EMovieSceneBuiltInEasing
+---@field BlendOutTime float
+---@field BlendOutType EMovieSceneBuiltInEasing
+---@field RangeUpper float
+---@field bLockControlRotation bool

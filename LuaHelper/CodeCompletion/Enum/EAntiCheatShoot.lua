@@ -1,0 +1,6 @@
+---@class EAntiCheatShoot
+---@field ACS_NONE int32
+---@field ShootOK int32
+---@field FireRateOnFrame int32
+---@field FireRateInterval int32
+---@field HitTargetInterval int32

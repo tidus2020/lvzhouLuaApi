@@ -1,0 +1,4 @@
+---@class FOtherParams
+---@field Text FText
+---@field TextColor FSlateColor
+---@field TextFontInfo FSlateFontInfo

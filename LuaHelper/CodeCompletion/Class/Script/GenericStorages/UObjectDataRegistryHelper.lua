@@ -1,0 +1,2 @@
+---@class UObjectDataRegistryHelper:UBlueprintFunctionLibrary
+---@field OnActorDestroyed:fun(InActor:AActor)

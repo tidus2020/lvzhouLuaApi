@@ -1,0 +1,6 @@
+---@class FAIShootDamageMobaHeroBasedLevel
+---@field AILevel int32
+---@field FirePlayerHitRate float
+---@field FireMinionHitRate float
+---@field FireBuildingHitRate float
+---@field FireAIHeroHitRate float

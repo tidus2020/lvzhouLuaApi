@@ -1,0 +1,4 @@
+---@class UGameplayTask_AttrModify:UUAEGameplayTask
+---@field GameplayTask_AttrModify fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,AttrModifierData:FAttrModifyItem):UGameplayTask_AttrModify
+---@field AttrModifierData FAttrModifyItem
+---@field OwnerCharacter ASTExtraBaseCharacter

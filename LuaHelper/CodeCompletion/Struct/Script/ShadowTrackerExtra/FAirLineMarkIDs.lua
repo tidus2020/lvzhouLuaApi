@@ -1,0 +1,3 @@
+---@class FAirLineMarkIDs
+---@field AirLineID int32
+---@field PlaneID int32

@@ -1,0 +1,3 @@
+---@class FRedirector
+---@field OldName FName
+---@field NewName FName

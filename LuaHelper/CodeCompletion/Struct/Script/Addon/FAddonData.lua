@@ -1,0 +1,5 @@
+---@class FAddonData
+---@field AddonID int32
+---@field AddonInterface TScriptInterface
+---@field TickInterval float
+---@field TickElapsed float

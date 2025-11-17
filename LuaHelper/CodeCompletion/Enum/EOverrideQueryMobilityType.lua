@@ -1,0 +1,4 @@
+---@class EOverrideQueryMobilityType
+---@field Any int32
+---@field Static int32
+---@field DynamicAndStationary int32

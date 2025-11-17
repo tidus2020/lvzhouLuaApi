@@ -1,0 +1,11 @@
+---@class UPropReplaceManager:UObject
+---@field StartReplacePropsByDataTable:fun(DstObj:UObject,DataTable:UUAEDataTable,KeyName:FName,PropToCompNameMap:ULuaMapHelper)
+---@field StartReplacePropsByDataSetObject:fun(DstObj:UObject,InDataSetObj:UObject)
+---@field StartReplacePropsByDataSetClass:fun(DstObj:UObject,DataSetClass:UClass)
+---@field StartReplacePropsByDataSetSoftClassPathAsync:fun(DstObj:UObject,DataSetClassPath:FSoftClassPath)
+---@field InitPlatformDataSet:fun(DstObj:UObject,SpesificPlatform:EPropReplacePlatform)
+---@field GetInstance fun(WorldContext:UObject):UPropReplaceManager
+---@field ClassLoadSuccessDelegateWithID ULuaDelegateClassLoadSuccessDelegateWithID
+---@field PendingReplaceMap ULuaMapHelper
+---@field TaskID int32
+---@field PropReplaceDataSetClassCacheList ULuaArrayHelper

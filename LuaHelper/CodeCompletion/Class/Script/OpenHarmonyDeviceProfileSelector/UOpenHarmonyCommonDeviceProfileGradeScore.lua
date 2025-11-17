@@ -1,0 +1,5 @@
+---@class UOpenHarmonyCommonDeviceProfileGradeScore:UObject
+---@field MaxScore int32
+---@field bDirectPromotionMode uint8
+---@field GradeScoreProfileName ULuaArrayHelper
+---@field GradeScoreTypePercentage ULuaArrayHelper

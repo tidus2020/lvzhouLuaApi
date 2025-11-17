@@ -1,0 +1,20 @@
+---@class ECharacterVehicleHorseAnimType
+---@field ECharVehHorseAnim_Movement int32
+---@field ECharVehHorseAnim_MovementHurt int32
+---@field ECharVehHorseAnim_MovementSwim int32
+---@field ECharVehHorseAnim_TurnStart int32
+---@field ECharVehHorseAnim_Turn int32
+---@field ECharVehHorseAnim_TurnEnd int32
+---@field ECharVehHorseAnim_JumpStart int32
+---@field ECharVehHorseAnim_JumpFalling int32
+---@field ECharVehHorseAnim_JumpEnd int32
+---@field ECharVehHorseAnim_JumpLoop int32
+---@field ECharVehHorseAnim_BrakeLow int32
+---@field ECharVehHorseAnim_BrakeHigh int32
+---@field ECharVehHorseAnim_HoldWeaponBase int32
+---@field ECharVehHorseAnim_AimBase int32
+---@field ECharVehHorseAnim_Aim int32
+---@field ECharVehHorseAnim_AimLimit int32
+---@field ECharVehHorseAnim_MovementAdditive int32
+---@field ECharVehHorseAnim_FireAdditive int32
+---@field ECharVehHorseAnim_Max int32

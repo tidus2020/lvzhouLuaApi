@@ -1,0 +1,2 @@
+---@class AMediaPlane:AActor
+---@field MediaPlane UMediaPlaneComponent

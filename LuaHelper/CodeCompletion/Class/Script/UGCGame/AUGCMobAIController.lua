@@ -1,0 +1,4 @@
+---@class AUGCMobAIController:AAIController
+---@field BehaviorComp UBehaviorTreeComponent
+---@field BlackboardComp UBlackboardComponent
+---@field BehaviorTreeTickInterval float

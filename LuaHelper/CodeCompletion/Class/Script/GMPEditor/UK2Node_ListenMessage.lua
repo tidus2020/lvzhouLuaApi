@@ -1,0 +1,3 @@
+---@class UK2Node_ListenMessage:UK2Node_MessageBase
+---@field InnerVer int32
+---@field NumAdditionalInputs int32

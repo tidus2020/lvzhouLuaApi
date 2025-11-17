@@ -1,0 +1,89 @@
+---@class ULobbyCharacterPhysicsAlphaMgr:UActorComponent
+---@field GetLobbyCharacterAnimIns:fun(InCharacter:ASTExtraLobbyCharacter):ULobbyPawnAnimInstance
+---@field ResetMainCharacterAnimInstanceDynamic:fun()
+---@field ResetAvatarAnimDynamic:fun()
+---@field ResetWeaponAnimDynamic:fun()
+---@field ResetPedantAnimDynamic:fun()
+---@field ResetAllAnimDynamic:fun()
+---@field GetAvatarAnimIns:fun(SlotId:int32):USkirtAnimInstanceBase
+---@field GetAvatarAlphaStateConfig:fun(SlotId:int32):FAlphaStateConfig
+---@field AvatarSetTargetAlpha:fun(InAlphaState:EAlphaStateEnum)
+---@field UpdateAvatarAlpha:fun()
+---@field AvatarTickFunc:fun()
+---@field GetWeaponPendantAnimIns:fun():USkirtAnimInstanceBase
+---@field GetWeaponPendantAlphaStateConfig:fun():FAlphaStateConfig
+---@field WeaponPendantSetTargetAlpha:fun(InAlphaState:EAlphaStateEnum)
+---@field UpdateWeaponPendantAlpha:fun()
+---@field WeaponPendantTickFunc:fun()
+---@field GetWeaponAnimIns:fun():ULobbyBaseAnimInstance
+---@field GetWeaponAlphaStateConfig:fun():FAlphaStateConfig
+---@field WeaponSetTargetAlpha:fun(InAlphaState:EAlphaStateEnum)
+---@field UpdateWeaponAlpha:fun()
+---@field WeaponTickFunc:fun()
+---@field SetAllSlotAlphaByAlphaandFrame:fun(InAlpha:float,FrameNum:int32)
+---@field SetAllSlotAlphaByStateName:fun(StateName:FName)
+---@field GetConfigAndSetAlpha:fun(CurMeshAnimInstance:USkirtAnimInstanceBase,SlotId:int32,StateName:FName,DefaultAlphaValue:float,DefaultFrameNumber:int32)
+---@field AlphaMapSetAlphaGradWithNameArray:fun(InSlotType:int32,InAlpha:float,FrameNum:int32)
+---@field AlphaMapSetAlphaGrad:fun(CurAlphaFName:FName,InSlotType:int32,InAlpha:float,FrameNum:int32)
+---@field SetAlphaMapByAlphaNameArrayAndSlotID:fun(SlotID:int32,InAlpha:float)
+---@field AlphaMapSetSingleClothAlphaBySlotID:fun(AlphaName:FName,SlotID:int32,InAlpha:float):FName
+---@field AlphaMapCheckAndInitByMap:fun(InMap:FAlphaMap,InSlotType:int32):FAlphaMap
+---@field SetSingleAlphaTemplate:fun(CurMeshAnimInstance:USkirtAnimInstanceBase,SlotId:int32,AlphaName:FName,StateName:FName,DefaultAlphaValue:float,DefaultFrameNumber:int32)
+---@field RigidBodyAlphaMapCheckAndInit:fun(InSlotType:int32)
+---@field AlphaMapCheckAndInit:fun(InSlotType:int32)
+---@field SetSingleClothAlphaGrad:fun(InSlotType:int32,InAlpha:float,FrameNum:int32)
+---@field SetSingleClothRigidBodyAlphaGrad:fun(InSlotType:int32,InAlpha:float,FrameNum:int32)
+---@field CheckSlotUseOldLogic:fun(InSlotType:int32):bool
+---@field SetPendantAlpha:fun(InAlpha:float)
+---@field UseOldLogic:fun():bool
+---@field OnOwnerStopEmote:fun()
+---@field OnOwnerPlayEmoteEnd:fun(EmoteID:int32)
+---@field OnRotating:fun()
+---@field OnOwnerPlayEmote:fun()
+---@field OnRotateStop:fun()
+---@field OnLobbyReset:fun()
+---@field OnOwnerEmoteFinished:fun(EmoteIndex:int32)
+---@field SetMainSkelHairAlphaZero:fun()
+---@field ResetMainSkelHairAlphaGrad:fun()
+---@field DelayResetMainSkelHairAlphaGrad:fun(DelayTime:float)
+---@field SetMainSkelHairAlphaGrad:fun(InAlpha:float,FrameNum:int32)
+---@field SetMainSkelHairAlpha:fun(InAlpha:float)
+---@field SetAllClothAlphaGrad:fun(InAlpha:float,FrameNum:int32)
+---@field SetAllClothAlphaInst:fun(InAlpha:float)
+---@field SetAllClothAlpha:fun(InAlpha:float)
+---@field SetSingleClothRigidBodyAlphaBySlotID:fun(SlotID:int32,InAlpha:float)
+---@field SetSingleClothAlphaBySlotID:fun(SlotID:int32,InAlpha:float)
+---@field GetSlotAnimInstance:fun(MyAvatarComp:UCharacterAvatarComponent,SlotId:int32):USkirtAnimInstanceBase
+---@field CheckIsInSpecialIdle:fun():bool
+---@field MainSkelHairDelayTime float
+---@field ResetMainSkelHairTarAlpha float
+---@field ResetMainSkelHairFrameNum int32
+---@field DelayTimerHandle FTimerHandle
+---@field OwnerCharacter ASTExtraLobbyCharacter
+---@field AllClothDeltaAlpha float
+---@field CurAllClothAlpha float
+---@field TargetAllClothAlpha float
+---@field MainSkelHairDeltaAlpha float
+---@field TargetMainSkelHairAlpha float
+---@field AllClothDeltaAlphaMap ULuaMapHelper
+---@field CurAllClothAlphaMap ULuaMapHelper
+---@field TargetAllClothAlphaMap ULuaMapHelper
+---@field AllClothDeltaRigidBodyAlphaMap ULuaMapHelper
+---@field CurAllClothRigidBodyAlphaMap ULuaMapHelper
+---@field TargetAllClothRigidBodyAlphaMap ULuaMapHelper
+---@field AlphaParamMap ULuaMapHelper
+---@field AlphaNameArray ULuaArrayHelper
+---@field WeaponAlphaStateMap FAlphaStateConfig
+---@field WeaponTargetAlpha float
+---@field WeaponCurrentAlpha float
+---@field WeaponInterpolationSpeed float
+---@field WeaponErrorTolerance float
+---@field WeaponPendantAlphaStateMap FAlphaStateConfig
+---@field WeaponPendantTargetAlpha float
+---@field WeaponPendantCurrentAlpha float
+---@field WeaponPendantInterpolationSpeed float
+---@field WeaponPendantErrorTolerance float
+---@field AvatarTargetAlpha ULuaMapHelper
+---@field AvatarCurrentAlpha ULuaMapHelper
+---@field AvatarInterpolationSpeed ULuaMapHelper
+---@field AvatarErrorTolerance ULuaMapHelper

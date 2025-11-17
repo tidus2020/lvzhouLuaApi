@@ -1,0 +1,10 @@
+---@class FTickFunction
+---@field TickGroup ETickingGroup
+---@field EndTickGroup ETickingGroup
+---@field bTickEvenWhenPaused uint8
+---@field bCanEverTick uint8
+---@field bStartWithTickEnabled uint8
+---@field bAllowTickOnDedicatedServer uint8
+---@field bPureLogicTick uint8
+---@field TickInterval float
+---@field TickIntervalStartTime float

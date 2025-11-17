@@ -1,0 +1,13 @@
+---@class UCharacterPendantEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ClearEquipedMeshWhenRepeatPutOn:fun():bool
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field SetAttachedEntityVisibility:fun(InAttachedEntityVisibility:bool)
+---@field GetAttachPartSlotType:fun():EAvatarSlotType
+---@field GetPendantSlotType:fun():EAvatarSlotType
+---@field TickEntity:fun(DeltaTime:float)
+---@field ApplySocketRelativeTransform:fun(AvatarHandle:UBackpackAvatarHandle)
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field ClearEntity:fun(ForceClear:bool)
+---@field OnPostRender:fun()
+---@field EnterRenderPipeline:fun()

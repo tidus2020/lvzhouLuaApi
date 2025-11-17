@@ -1,0 +1,3 @@
+---@class UFlightPlaneComponent:UTimerRegistComponent
+---@field ExecuteFlightPlan:fun()
+---@field FlightPlanGenerator UFlightPlanGenerator

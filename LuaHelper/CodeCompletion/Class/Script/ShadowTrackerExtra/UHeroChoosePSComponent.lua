@@ -1,0 +1,2 @@
+---@class UHeroChoosePSComponent:UActorComponent
+---@field GetHeroID:fun():int32

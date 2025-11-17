@@ -1,0 +1,3 @@
+---@class FAudioRegionData
+---@field RegionId int32
+---@field WwiseEvent ULuaArrayHelper

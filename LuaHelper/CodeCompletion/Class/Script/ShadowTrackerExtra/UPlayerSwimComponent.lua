@@ -1,0 +1,38 @@
+---@class UPlayerSwimComponent:UActorComponent
+---@field GetCachedWeaponSlot:fun():ESurviveWeaponPropSlot
+---@field IsUnderWater:fun():bool
+---@field CalcWaterToPlayerHeightOffset:fun():float
+---@field UpdateSwimCollisionHeightCpp:fun()
+---@field SetPawnStateToSwim:fun()
+---@field EnterWater_BluePrint:fun()
+---@field IsInNoWaterVolume:fun():bool
+---@field RemoveIgnoreBreathConsume:fun(IgnoreKey:FName)
+---@field IgnoreBreathConsume:fun(IgnoreKey:FName)
+---@field LeaveWater:fun(WaterObject:AWaterSwimActor)
+---@field EnterWater:fun(WaterObject:AWaterSwimActor,bForce:bool)
+---@field GetWaterObject:fun():AActor
+---@field OnPlayerTouchWater ULuaMulticastDelegateOnPlayerTouchWater
+---@field SwimWaterSufaceOffset float
+---@field OnVehicleWaterSufaceOffset float
+---@field DistoVolume float
+---@field UpdateMeshZOffsetWithTheWaves float
+---@field MaxBreathAmount float
+---@field DrowningHurtHight float
+---@field BreathVauleChangeoffset float
+---@field OpBreathVauleChangeoffset float
+---@field BreathConsumeScale float
+---@field ExtraBreathConsume float
+---@field ExtraBreathConsumeScale float
+---@field BreathDeltaTime float
+---@field MaxSpeedScaleHeightOffset float
+---@field MinSpeedScale float
+---@field MaxCrouchWaterHeight float
+---@field MaxProneWaterHeight float
+---@field DeadInWaterLocZOffset float
+---@field RollMaxAngle float
+---@field UpdateMeshZWithTheWavesInterpolationSpeed float
+---@field UpdateMeshZWithTheWavesRatio float
+---@field bIsUpdatingMeshZ bool
+---@field bEnableConsumeBreathAmount bool
+---@field FixPlayerSwimHigherThanSurfaceThreshold float
+---@field CharaterMovement UCharacterMovementComponent

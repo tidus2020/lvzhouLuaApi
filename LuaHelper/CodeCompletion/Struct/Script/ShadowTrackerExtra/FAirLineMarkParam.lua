@@ -1,0 +1,4 @@
+---@class FAirLineMarkParam
+---@field RangeType EMarkDispatchRange
+---@field MarkTypeID FAirLineMarkIDs
+---@field PlayerState ASTExtraPlayerState

@@ -1,0 +1,24 @@
+---@class UCommonEntityTypeFuncLib:UBlueprintFunctionLibrary
+---@field ConvertGameplayTagToEntityTypeName fun(EntityTypeTag:FGameplayTag):FName
+---@field ConvertEntityTypeNameToGameplayTag fun(EntityTypeName:FName):FGameplayTag
+---@field GetAllEntityTypesAsGameplayTagContainer fun():FGameplayTagContainer
+---@field OverlapCapsuleByEntityTypeTags fun(WorldContext:UObject,EntityTypeTags:FGameplayTagContainer,Location:FVector,Radius:float,HalfHeight:float,Rotation:FRotator):ULuaArrayHelper
+---@field OverlapCapsuleByEntityTypeTag fun(WorldContext:UObject,EntityTypeTag:FGameplayTag,Location:FVector,Radius:float,HalfHeight:float,Rotation:FRotator):ULuaArrayHelper
+---@field OverlapSphereByEntityTypeTags fun(WorldContext:UObject,EntityTypeTags:FGameplayTagContainer,Location:FVector,Radius:float):ULuaArrayHelper
+---@field OverlapSphereByEntityTypeTag fun(WorldContext:UObject,EntityTypeTag:FGameplayTag,Location:FVector,Radius:float):ULuaArrayHelper
+---@field OverlapBoxByEntityTypeTags fun(WorldContext:UObject,EntityTypeTags:FGameplayTagContainer,Location:FVector,HalfExtent:FVector,Rotation:FRotator):ULuaArrayHelper
+---@field OverlapBoxByEntityTypeTag fun(WorldContext:UObject,EntityTypeTag:FGameplayTag,Location:FVector,HalfExtent:FVector,Rotation:FRotator):ULuaArrayHelper
+---@field GetActorEntityTypesAsGameplayTagContainer fun(Actor:AActor):FGameplayTagContainer
+---@field GetActorEntityTypeAsGameplayTag fun(Actor:AActor):FGameplayTag
+---@field IsActorOfEntityTypeByTags fun(Actor:AActor,EntityTypeTags:FGameplayTagContainer):bool
+---@field IsActorOfEntityTypeByTag fun(Actor:AActor,EntityTypeTag:FGameplayTag):bool
+---@field IsActorOfAnyClassTypes fun(Actor:AActor,ActorClasses:ULuaArrayHelper):bool
+---@field ForceReloadConfig fun()
+---@field SetConfigDataAssetPath fun(ConfigDataAssetPath:FString)
+---@field GetAllEntityTypeNames fun():ULuaArrayHelper
+---@field OverlapCapsuleByEntityType fun(WorldContext:UObject,EntityTypeName:FName,Location:FVector,Radius:float,HalfHeight:float,Rotation:FRotator):ULuaArrayHelper
+---@field OverlapSphereByEntityType fun(WorldContext:UObject,EntityTypeName:FName,Location:FVector,Radius:float):ULuaArrayHelper
+---@field OverlapBoxByEntityType fun(WorldContext:UObject,EntityTypeName:FName,Location:FVector,HalfExtent:FVector,Rotation:FRotator):ULuaArrayHelper
+---@field GetActorEntityTypes fun(Actor:AActor):ULuaArrayHelper
+---@field GetActorEntityType fun(Actor:AActor):FName
+---@field IsActorOfEntityType fun(Actor:AActor,EntityTypeName:FName):bool

@@ -1,0 +1,12 @@
+---@class ASTExtraFloatingVehicleTimeline:ASTExtraFloatingVehicle
+---@field OnBoostingTimelineChanged:fun()
+---@field OnRep_IsBoostingTimeline:fun()
+---@field ServerBoost:fun()
+---@field BoostByPassenger:fun()
+---@field BoostCD float
+---@field BoostLastTime float
+---@field BoostCDServerTolerance float
+---@field BoostSkillModifier float
+---@field bIsBoostingTimeline bool
+---@field BoostCDTimer float
+---@field BoostTimer float

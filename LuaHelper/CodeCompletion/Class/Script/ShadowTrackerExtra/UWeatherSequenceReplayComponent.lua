@@ -1,0 +1,4 @@
+---@class UWeatherSequenceReplayComponent:UActorComponent
+---@field OnRep_ReplicatedPlaybacksForReplay:fun()
+---@field SetReplicatedPlaybacksForReplay:fun(InReplicatedPlaybacksForReplay:ULuaArrayHelper)
+---@field ReplicatedPlaybacksForReplay ULuaArrayHelper

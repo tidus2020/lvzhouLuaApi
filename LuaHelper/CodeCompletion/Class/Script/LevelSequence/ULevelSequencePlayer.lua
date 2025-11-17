@@ -1,0 +1,5 @@
+---@class ULevelSequencePlayer:UMovieSceneSequencePlayer
+---@field GetEventReceivers:fun():ULuaArrayHelper
+---@field CreateLevelSequencePlayer fun(WorldContextObject:UObject,LevelSequence:ULevelSequence,Settings:FMovieSceneSequencePlaybackSettings,OutActor:ALevelSequenceActor):ULevelSequencePlayer,ALevelSequenceActor
+---@field OnCameraCut ULuaMulticastDelegateOnCameraCut
+---@field AdditionalEventReceivers ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UUserDefinedEnum:UEnum
+---@field UniqueNameIndex uint32
+---@field EnumDescription FText
+---@field DisplayNameMap ULuaMapHelper

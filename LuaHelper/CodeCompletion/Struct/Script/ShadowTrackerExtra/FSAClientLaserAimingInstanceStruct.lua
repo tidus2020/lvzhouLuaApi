@@ -1,0 +1,2 @@
+---@class FSAClientLaserAimingInstanceStruct
+---@field ClientAimingActor AClientLaserAimingActor

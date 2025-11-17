@@ -1,0 +1,4 @@
+---@class EGunLocIDToPointType
+---@field Location int32
+---@field FocusPoint int32
+---@field RunAwayPoint int32

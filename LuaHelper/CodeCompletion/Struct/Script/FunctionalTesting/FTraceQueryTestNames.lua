@@ -1,0 +1,4 @@
+---@class FTraceQueryTestNames
+---@field ComponentName FName
+---@field PhysicalMaterialName FName
+---@field ActorName FName

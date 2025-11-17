@@ -1,0 +1,16 @@
+---@class FUGCRankingListData
+---@field ID int32
+---@field PeopleNum int32
+---@field PeriodType ERankListPeriodType
+---@field BeginDate FDateTime
+---@field SettleDate FDateTime
+---@field EndDate FDateTime
+---@field SortPropertyName FString
+---@field SortType ERankListSortType
+---@field RankAward ULuaArrayHelper
+---@field TabName FString
+---@field EnableType ERankListEnableType
+---@field ShowInGame ERankListDisplayType
+---@field ShowInDetails ERankListDisplayType
+---@field Desc FString
+---@field ScoreFormatType ERankListScoreFormatType

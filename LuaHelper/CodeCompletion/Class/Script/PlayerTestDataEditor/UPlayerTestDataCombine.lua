@@ -1,0 +1,4 @@
+---@class UPlayerTestDataCombine:UObject
+---@field GameModePlayerParams FGameModePlayerParams
+---@field SuitSkinData FSuitSkinData
+---@field GameModePlayer_WearInfo FGameModePlayer_WearInfo

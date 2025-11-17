@@ -1,0 +1,7 @@
+---@class UGameplayTask_ShowUI:UUAEGameplayTask
+---@field GetWidget:fun():UUAEUserWidget
+---@field OnAsyncFinishShowUI:fun()
+---@field GameplayTask_ShowUI fun(TaskOwner:UObject,UIName:FName,Character:ACharacter,UIAssociatedDataObject:UObject,bUsePersistRole:bool):UGameplayTask_ShowUI
+---@field OnPlayerControllerBeginPlay:fun(PC:ASTExtraPlayerController)
+---@field UILoadFinishedDelegate__DelegateSignature:fun(Widget:UUAEUserWidget)
+---@field UILoadFinish ULuaMulticastDelegateUILoadFinish

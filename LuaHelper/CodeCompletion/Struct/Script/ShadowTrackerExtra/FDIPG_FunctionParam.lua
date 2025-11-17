@@ -1,0 +1,2 @@
+---@class FDIPG_FunctionParam
+---@field Num int32

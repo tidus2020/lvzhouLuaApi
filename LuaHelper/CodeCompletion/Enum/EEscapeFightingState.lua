@@ -1,0 +1,5 @@
+---@class EEscapeFightingState
+---@field None int32
+---@field Normal int32
+---@field ReadyPlayOff int32
+---@field OnPlayOff int32

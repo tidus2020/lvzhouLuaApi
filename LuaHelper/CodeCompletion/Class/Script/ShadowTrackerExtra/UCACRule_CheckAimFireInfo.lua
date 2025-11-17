@@ -1,0 +1,19 @@
+---@class UCACRule_CheckAimFireInfo:UCheckAimCheatRule
+---@field UploadFireDownRecordData:fun(FireDownCounter:int32)
+---@field UploadFireBtnPosRecordData:fun(UploadData:FUCACRule_UploadFireBtnPosRecordData)
+---@field OnFireBtnRelease:fun()
+---@field XPCallFireInfo:fun()
+---@field CollectShootingUIInfo:fun()
+---@field ShootingUIName FName
+---@field FireBtn_Right FName
+---@field FireBtn_Left FName
+---@field ShootingAimBtn FName
+---@field FireBtnRecordMax int32
+---@field AimBtnRecordMax int32
+---@field CollectBtnInfoInterval float
+---@field XPCallInterval float
+---@field bEnableIrrationalPos bool
+---@field CacheShootingUIPanel UUAEUserWidget
+---@field FireBtnRight UWidget
+---@field FireBtnLeft UWidget
+---@field ShootAimBtn UWidget

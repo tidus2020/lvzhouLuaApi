@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMapRotateAngleSet
+---@field Add:fun(Callback:fun(StaticRotateAngle:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StaticRotateAngle:float),DelegateWrapper:UObject)

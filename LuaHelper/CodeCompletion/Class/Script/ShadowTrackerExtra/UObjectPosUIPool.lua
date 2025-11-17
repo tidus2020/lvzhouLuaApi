@@ -1,0 +1,2 @@
+---@class UObjectPosUIPool:UObject
+---@field PoolList ULuaArrayHelper

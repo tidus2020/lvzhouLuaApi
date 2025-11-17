@@ -1,0 +1,4 @@
+---@class FChipAttachmentConfig
+---@field SlotSocket FSlotSocket
+---@field AttachmentName FText
+---@field SlotWeight int32

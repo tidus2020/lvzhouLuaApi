@@ -1,0 +1,7 @@
+---@class FReplayParser_CarryFlow
+---@field EventTime float
+---@field UID int64
+---@field CarriedUID int64
+---@field CarryPos FVector
+---@field CarriedPos FVector
+---@field CarryState uint8

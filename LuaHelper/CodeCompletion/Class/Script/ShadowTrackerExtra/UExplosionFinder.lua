@@ -1,0 +1,28 @@
+---@class UExplosionFinder:UObject
+---@field GetRadius:fun():float
+---@field GetExtent:fun():FVector
+---@field ApplyLandscapeDeform:fun(InOrigin:FVector)
+---@field Clear:fun(Context:UObject)
+---@field K2_FindAndApplyEffects:fun(InParams:FExplosionFinderParams,Hits:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field K2_Find:fun(InParams:FExplosionFinderParams,OutHits:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field CreateExplosionFinder fun(Outer:UObject,Template:UExplosionFinder):UExplosionFinder
+---@field ShapeCreater UExplosionFinderShape
+---@field FinderParams UFinderParamProvider
+---@field ActorFilters ULuaArrayHelper
+---@field ExplosionBranches ULuaArrayHelper
+---@field ExplosionEffectApplier FExplosionBranches
+---@field bIterateVisibilityTest bool
+---@field bUseSurfaceDetect bool
+---@field LargeBoxEdgeThreshold float
+---@field bDistinguishPhysMaterial bool
+---@field bEnableLandscapeDeform bool
+---@field DeformMaxRadius float
+---@field DeformMaxDepth float
+---@field DeformDelayTime float
+---@field bSameTargetTakeEffectOnce bool
+---@field FinderShape EFinderShape
+---@field Origin FVector
+---@field Direction FVector
+---@field Causer AActor
+---@field Instigator AController
+---@field DataVersion int32

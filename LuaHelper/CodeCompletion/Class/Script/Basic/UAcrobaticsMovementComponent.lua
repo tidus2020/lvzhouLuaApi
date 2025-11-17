@@ -1,0 +1,23 @@
+---@class UAcrobaticsMovementComponent:UMovementComponent
+---@field Reset:fun()
+---@field SetVelocityInLocalSpace:fun(NewVelocity:FVector)
+---@field TestTargetLoc FVector
+---@field bRotationFollowsVelocity uint8
+---@field bFacingToTargetAtEnd uint8
+---@field TargetActor AActor
+---@field OffsetLocation FVector
+---@field TargetLocation FVector
+---@field MoveScale FVector
+---@field TargetType EAttracttedTargetType
+---@field MoveCurveType EMoveCurveType
+---@field Duration float
+---@field RiseScale float
+---@field MaxHeight float
+---@field MinHeight float
+---@field OnReachTargetLocation ULuaMulticastDelegateOnReachTargetLocation
+---@field ActiveOnSpawn bool
+---@field IsReached bool
+---@field DuringTime float
+---@field QuadraticHeight float
+---@field InitLocation FVector
+---@field CurveLocation FVector

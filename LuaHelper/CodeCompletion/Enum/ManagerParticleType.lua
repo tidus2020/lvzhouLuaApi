@@ -1,0 +1,6 @@
+---@class ManagerParticleType
+---@field None int32
+---@field PurpleColor int32
+---@field GoldColor int32
+---@field AirdropColor int32
+---@field Other int32

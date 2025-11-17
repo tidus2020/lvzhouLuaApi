@@ -1,0 +1,91 @@
+---@class UUniversalTaskNode:UObject
+---@field SetSharedBlackboardValueAsRotator:fun(Key:FTaskBlackboardKeySelector,VectorValue:FRotator)
+---@field SetSharedBlackboardValueAsVector:fun(Key:FTaskBlackboardKeySelector,VectorValue:FVector)
+---@field SetSharedBlackboardValueAsName:fun(Key:FTaskBlackboardKeySelector,NameValue:FName)
+---@field SetSharedBlackboardValueAsString:fun(Key:FTaskBlackboardKeySelector,StringValue:FString)
+---@field SetSharedBlackboardValueAsBool:fun(Key:FTaskBlackboardKeySelector,BoolValue:bool)
+---@field SetSharedBlackboardValueAsFloat:fun(Key:FTaskBlackboardKeySelector,FloatValue:float)
+---@field SetSharedBlackboardValueAsInt:fun(Key:FTaskBlackboardKeySelector,IntValue:int32)
+---@field SetSharedBlackboardValueAsEnum:fun(Key:FTaskBlackboardKeySelector,EnumValue:uint8)
+---@field SetSharedBlackboardValueAsClass:fun(Key:FTaskBlackboardKeySelector,ClassValue:UClass)
+---@field SetSharedBlackboardValueAsWeakObject:fun(Key:FTaskBlackboardKeySelector,ObjectValue:UObject)
+---@field SetSharedBlackboardValueAsObject:fun(Key:FTaskBlackboardKeySelector,ObjectValue:UObject)
+---@field GetSharedBlackboardValueAsRotator:fun(Key:FTaskBlackboardKeySelector):FRotator
+---@field GetSharedBlackboardValueAsVector:fun(Key:FTaskBlackboardKeySelector):FVector
+---@field GetSharedBlackboardValueAsName:fun(Key:FTaskBlackboardKeySelector):FName
+---@field GetSharedBlackboardValueAsString:fun(Key:FTaskBlackboardKeySelector):FString
+---@field GetSharedBlackboardValueAsBool:fun(Key:FTaskBlackboardKeySelector):bool
+---@field GetSharedBlackboardValueAsFloat:fun(Key:FTaskBlackboardKeySelector):float
+---@field GetSharedBlackboardValueAsInt:fun(Key:FTaskBlackboardKeySelector):int32
+---@field GetSharedBlackboardValueAsEnum:fun(Key:FTaskBlackboardKeySelector):uint8
+---@field GetSharedBlackboardValueAsClass:fun(Key:FTaskBlackboardKeySelector):UClass
+---@field GetSharedBlackboardValueAsWeakObject:fun(Key:FTaskBlackboardKeySelector):UObject
+---@field GetSharedBlackboardValueAsObject:fun(Key:FTaskBlackboardKeySelector):UObject
+---@field IsBlackboardExistRotator:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistVector:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistName:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistString:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistBool:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistFloat:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistInt:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistEnum:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistClass:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistWeakObject:fun(Key:FTaskBlackboardKeySelector):bool
+---@field IsBlackboardExistObject:fun(Key:FTaskBlackboardKeySelector):bool
+---@field SetBlackboardValueAsRotator:fun(Key:FTaskBlackboardKeySelector,VectorValue:FRotator)
+---@field SetBlackboardValueAsVector:fun(Key:FTaskBlackboardKeySelector,VectorValue:FVector)
+---@field SetBlackboardValueAsName:fun(Key:FTaskBlackboardKeySelector,NameValue:FName)
+---@field SetBlackboardValueAsString:fun(Key:FTaskBlackboardKeySelector,StringValue:FString)
+---@field SetBlackboardValueAsBool:fun(Key:FTaskBlackboardKeySelector,BoolValue:bool)
+---@field SetBlackboardValueAsFloat:fun(Key:FTaskBlackboardKeySelector,FloatValue:float)
+---@field SetBlackboardValueAsInt:fun(Key:FTaskBlackboardKeySelector,IntValue:int32)
+---@field SetBlackboardValueAsEnum:fun(Key:FTaskBlackboardKeySelector,EnumValue:uint8)
+---@field SetBlackboardValueAsClass:fun(Key:FTaskBlackboardKeySelector,ClassValue:UClass)
+---@field SetBlackboardValueAsWeakObject:fun(Key:FTaskBlackboardKeySelector,ObjectValue:UObject)
+---@field SetBlackboardValueAsObject:fun(Key:FTaskBlackboardKeySelector,ObjectValue:UObject)
+---@field GetBlackboardValueAsRotator:fun(Key:FTaskBlackboardKeySelector):FRotator
+---@field GetBlackboardValueAsVector:fun(Key:FTaskBlackboardKeySelector):FVector
+---@field GetBlackboardValueAsName:fun(Key:FTaskBlackboardKeySelector):FName
+---@field GetBlackboardValueAsString:fun(Key:FTaskBlackboardKeySelector):FString
+---@field GetBlackboardValueAsBool:fun(Key:FTaskBlackboardKeySelector):bool
+---@field GetBlackboardValueAsFloat:fun(Key:FTaskBlackboardKeySelector):float
+---@field GetBlackboardValueAsInt:fun(Key:FTaskBlackboardKeySelector):int32
+---@field GetBlackboardValueAsEnum:fun(Key:FTaskBlackboardKeySelector):uint8
+---@field GetBlackboardValueAsClass:fun(Key:FTaskBlackboardKeySelector):UClass
+---@field GetBlackboardValueAsWeakObject:fun(Key:FTaskBlackboardKeySelector):UObject
+---@field GetBlackboardValueAsObject:fun(Key:FTaskBlackboardKeySelector):UObject
+---@field GetTaskBlackboard:fun():UUniversalTaskBlackboard
+---@field IsNodeActive:fun():bool
+---@field GetNodeState:fun():EUniversalTaskNodeState
+---@field SetNodeState:fun(NewState:EUniversalTaskNodeState)
+---@field GetTimeSeconds:fun():float
+---@field IsDedicatedServer:fun():bool
+---@field GetOuterComponent:fun():UActorComponent
+---@field GetOuterActor:fun():AActor
+---@field GetListenActor:fun():AActor
+---@field SetCurrentTaskProgress:fun(Progress:int32)
+---@field GetCurrentTaskProcess:fun():int32
+---@field GetTaskTargetProcess:fun():int32
+---@field GetTaskType:fun():int32
+---@field GetTaskID:fun():int32
+---@field GetOwner:fun():UUniversalTask
+---@field GetRuntimeOutputPinNumber:fun():int32
+---@field GetParentNode:fun():UUniversalTaskNode
+---@field GetFollowNodesByPinIndex:fun(PinIndex:int32):ULuaArrayHelper
+---@field TriggerTaskEvent:fun(EventName:FString)
+---@field OnTaskCompleted:fun()
+---@field GoToNext:fun(PinIndex:int32)
+---@field ExecuteNext:fun(PinIndex:int32)
+---@field OnTick:fun(DeltaSeconds:float)
+---@field NodeGuid FGuid
+---@field OwnerUniversalTask UUniversalTask
+---@field ParentNode UUniversalTaskNode
+---@field OutputPinList ULuaArrayHelper
+---@field CurrentState EUniversalTaskNodeState
+---@field OwnerEventName FString
+---@field CacheOutputPinList ULuaArrayHelper
+---@field CustomNodeColor FLinearColor
+---@field NodeTooltip FString
+---@field bIsHidden bool
+---@field bUGCIsHidden bool
+---@field HiddenProperties ULuaSetHelper

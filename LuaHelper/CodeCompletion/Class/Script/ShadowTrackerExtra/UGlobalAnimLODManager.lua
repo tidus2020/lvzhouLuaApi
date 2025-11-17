@@ -1,0 +1,4 @@
+---@class UGlobalAnimLODManager:UObject
+---@field OnGameStateDestroy:fun(World:UWorld)
+---@field OnPreGameTick:fun(DeltaTime:float)
+---@field GlobalAnimLODCascadeWeakPtrs ULuaArrayHelper

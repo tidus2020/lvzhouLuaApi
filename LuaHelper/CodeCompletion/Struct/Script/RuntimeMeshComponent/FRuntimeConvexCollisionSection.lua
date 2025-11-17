@@ -1,0 +1,3 @@
+---@class FRuntimeConvexCollisionSection
+---@field VertexBuffer ULuaArrayHelper
+---@field BoundingBox FBox

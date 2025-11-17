@@ -1,0 +1,2 @@
+---@class FAttrModifyItemArray
+---@field AttrModifyItemArray ULuaArrayHelper

@@ -1,0 +1,55 @@
+---@class UTransfigurationSkill:UPersistEffectWithState
+---@field SetTickWeaponHidden:fun(bTickHidden:bool)
+---@field SetTickAvatarHidden:fun(bTickHidden:bool)
+---@field IsTransformCanHoldCharacter:fun():bool
+---@field GetScaledConfigCapsuleRadius:fun():float
+---@field GetScaledConfigCapsuleHalfHeight:fun():float
+---@field TryRecordPlayerChangeBackLocation:fun()
+---@field TeleportCharacterToNoStuckLocation:fun(SourceLocation:FVector)
+---@field AdjustValidTransformBackLocation:fun()
+---@field StopSomeMontagesOnUnApply:fun()
+---@field FreshCharacterTransformBackState:fun()
+---@field PostApplyAKEvent:fun()
+---@field SpawnApplyEmitterAttached:fun()
+---@field UndoSetUpUIEffect:fun()
+---@field DoSetUpUIEffect:fun()
+---@field UndoObserverSmoothNetUpdate:fun()
+---@field DoSpeedUpObserverSmoothNetUpdate:fun()
+---@field SetRootCapsuleSize:fun(InHalfHeight:float,InRadius:float)
+---@field GetRestoreRootCapsuleSize:fun(OutHalfHeight:float,OutRadius:float):bool,float,float
+---@field UndoStoreCharacterCapsuleSize:fun()
+---@field DoStoreCharacterCapsuleSize:fun()
+---@field UndoAddCustomCameraModify:fun()
+---@field DoAddCustomCameraModify:fun()
+---@field ForceEndCharacterAnimNotifyStates:fun()
+---@field UndoRegisterTransformSkeletalMesh:fun()
+---@field DoRegisterTransformSkeletalMesh:fun()
+---@field UndoAvatarParam:fun()
+---@field SetWeaponHidden:fun(bIsHidden:bool)
+---@field SetAvatarHidden:fun(bIsHidden:bool)
+---@field OnApplyBP_AfterC:fun()
+---@field DynamicPawnState FGameplayTag
+---@field bTickAvatarHidden bool
+---@field ExcludingAvatarSlot ULuaArrayHelper
+---@field bTickWeaponHidden bool
+---@field TransformMesh USkeletalMesh
+---@field TransformMeshScale float
+---@field TransformPhysicsAsset UPhysicsAsset
+---@field TransformAnimInstanceClass UClass
+---@field MeshHeightOffset float
+---@field MeshTags ULuaArrayHelper
+---@field bEnableCharacterMeshTick bool
+---@field TransformMontage UAnimMontage
+---@field bUseCameraModify bool
+---@field CameraModifyData FCameraOffsetData
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field CheckTransBlockChannels ULuaArrayHelper
+---@field TransformParticleSystem UParticleSystem
+---@field ShowUpFXSocket FName
+---@field TransformAkEvent UAkAudioEvent
+---@field TransformShowUIName FName
+---@field TransformUIStyle UUserWidgetStyle
+---@field CachedSkeletalMesh USkeletalMeshComponent
+---@field CachedHistoryChangeBackLocations ULuaArrayHelper
+---@field RecordHistoryChangeBackLocationTimer FTimerHandle

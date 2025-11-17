@@ -1,0 +1,3 @@
+---@class FUnsymmetryBone
+---@field BoneName FName
+---@field RangeInfo FBoneValueRangeInfo

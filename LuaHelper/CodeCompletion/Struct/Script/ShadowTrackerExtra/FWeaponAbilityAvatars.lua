@@ -1,0 +1,5 @@
+---@class FWeaponAbilityAvatars
+---@field WeaponMain1AbilityDefineIDs ULuaArrayHelper
+---@field WeaponMain2AbilityDefineIDs ULuaArrayHelper
+---@field WeaponPistolAbilityDefineIDs ULuaArrayHelper
+---@field WeaponKnifeAbilityDefineIDs ULuaArrayHelper

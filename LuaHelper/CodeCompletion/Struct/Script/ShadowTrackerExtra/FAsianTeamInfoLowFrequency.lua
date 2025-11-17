@@ -1,0 +1,9 @@
+---@class FAsianTeamInfoLowFrequency
+---@field TeamID int32
+---@field TeamColor EAsianGamesTeamColor
+---@field CountryID int32
+---@field Country FString
+---@field CountryFullName FString
+---@field CountryIconURL FString
+---@field Vehicle ASTExtraVehicleBase
+---@field VehicleSkinID int32

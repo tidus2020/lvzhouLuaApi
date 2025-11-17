@@ -1,0 +1,8 @@
+---@class ETextureCompressionQuality
+---@field TCQ_Default int32
+---@field TCQ_Lowest int32
+---@field TCQ_Low int32
+---@field TCQ_Medium int32
+---@field TCQ_High int32
+---@field TCQ_Highest int32
+---@field TCQ_MAX int32

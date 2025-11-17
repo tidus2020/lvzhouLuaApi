@@ -1,0 +1,17 @@
+---@class ASpecialLocalBulletBase:AActor
+---@field HandleOutOfTime:fun()
+---@field HandleOutOfRange:fun()
+---@field GetDefaultObjectPoolSize:fun():int32
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field Launch:fun(Speed:float,Loc:FVector,Rot:FRotator,InOwningWeapon:ASTExtraShootWeapon)
+---@field LaunchBulletDelegate__DelegateSignature:fun()
+---@field PMComp UBulletMovementComponent
+---@field DefaultPoolSize int32
+---@field LifeTime float
+---@field MaxShootDistance float
+---@field LaunchGravityScale float
+---@field OwningShootWeapon ASTExtraShootWeapon
+---@field OnLaunchBullet ULuaMulticastDelegateOnLaunchBullet
+---@field ClientShootStartTime float
+---@field OriginLoc FVector

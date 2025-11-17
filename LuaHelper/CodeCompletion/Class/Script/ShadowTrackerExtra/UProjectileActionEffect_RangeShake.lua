@@ -1,0 +1,3 @@
+---@class UProjectileActionEffect_RangeShake:UProjectileActionEffect_RangeEffectBase
+---@field ShakeClass UClass
+---@field Scale float

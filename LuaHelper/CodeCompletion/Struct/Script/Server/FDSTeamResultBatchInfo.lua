@@ -1,0 +1,4 @@
+---@class FDSTeamResultBatchInfo
+---@field TeamID int32
+---@field UIDList ULuaArrayHelper
+---@field Result FGameModeTeamBattleResultData

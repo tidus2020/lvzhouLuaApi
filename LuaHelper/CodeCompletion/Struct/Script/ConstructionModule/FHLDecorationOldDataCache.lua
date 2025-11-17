@@ -1,0 +1,4 @@
+---@class FHLDecorationOldDataCache
+---@field DecorationOpr EHLDecorationOperation
+---@field AffectedTileIndex int32
+---@field CachedData FHLDecorationData

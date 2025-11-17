@@ -1,0 +1,8 @@
+---@class UScreenAppearanceProvider_Plane:UScreenAppearanceProvider
+---@field Fade:fun(Duration:float,InFadeParameterName:FName,bFadeInOrOut:bool,bInFadeOutAutoDestroy:bool)
+---@field PlaneComponent UStaticMeshComponent
+---@field MeshTemplate UStaticMesh
+---@field Material UMaterialInterface
+---@field PPPriority float
+---@field DeviceQualityLODs ULuaMapHelper
+---@field DynamicMaterial UMaterialInstanceDynamic

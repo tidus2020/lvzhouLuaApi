@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpectatingSameCampChanged
+---@field Add:fun(Callback:fun(bisInSpecatatingSameCamp:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bisInSpecatatingSameCamp:bool),DelegateWrapper:UObject)

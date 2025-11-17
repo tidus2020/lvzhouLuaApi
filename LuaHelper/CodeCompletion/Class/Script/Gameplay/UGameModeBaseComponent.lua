@@ -1,0 +1,10 @@
+---@class UGameModeBaseComponent:UActorComponent
+---@field IsAssociatedDatasValid:fun():bool
+---@field FinishCreateAssociatedDatas:fun(InSubSystemType:ESubSystemType)
+---@field Update:fun(DeltaTime:float)
+---@field UnInit:fun()
+---@field Init:fun()
+---@field OwnerGameMode AUAEGameMode
+---@field OwnerWorld UWorld
+---@field bHasInitialized bool
+---@field AssociatedDatas ULuaArrayHelper

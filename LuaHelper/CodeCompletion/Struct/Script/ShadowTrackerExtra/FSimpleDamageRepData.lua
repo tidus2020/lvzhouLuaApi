@@ -1,0 +1,7 @@
+---@class FSimpleDamageRepData
+---@field Damage float
+---@field CurrentHeath float
+---@field DamageEventFlags EDamageEventFlags
+---@field DamageInstigatorPawn APawn
+---@field DamageReceiver APawn
+---@field NetCounter int32

@@ -1,0 +1,5 @@
+---@class FBFVehicleInfo
+---@field ftime float
+---@field VehicleID int32
+---@field OperateVehicleState ESOperateVehicle
+---@field VehicleSeatType ESTExtraVehicleSeatType

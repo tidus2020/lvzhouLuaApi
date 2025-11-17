@@ -1,0 +1,4 @@
+---@class FImageDownloaderV3CacheInfo
+---@field Dir FString
+---@field Count int32
+---@field Type int32

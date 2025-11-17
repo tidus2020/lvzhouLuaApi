@@ -1,0 +1,21 @@
+---@class UProjectileMovementPathBase:UProjectileEffectBase
+---@field LocalSetDirection:fun(NewDirection:FVector)
+---@field LocalSetSpeed:fun(InSpeed:float)
+---@field SetGravityScale:fun(NewGravityScale:float)
+---@field SetSpeed:fun(NewSpeed:float)
+---@field SetDirection:fun(NewDirection:FVector)
+---@field GetProjectileMovementComponent:fun():UProjectileMovementComponent
+---@field GetInitialGravityScale:fun():float
+---@field GetInitialSpeed:fun():float
+---@field CheckHitOnGroundWithoutNavSys:fun(ImpactResult:FHitResult):bool
+---@field GetMoveTypeByHitResult:fun(ImpactResult:FHitResult,bClientServerSync:bool):EProjectileMoveType
+---@field ApplyParamsBP:fun(Params:FProjectileParams) @ 动作发射时调用的参数;生效范围：SC;@param Params 发射参数
+---@field CheckTargetIsValid:fun(CurTarget:APawn):bool
+---@field PreOnImpact:fun(ImpactResult:FHitResult)
+---@field OnImpact:fun(ImpactResult:FHitResult)
+---@field End:fun()
+---@field Tick:fun(DeltaSeconds:float)
+---@field Begin:fun()
+---@field TargetProjectile APESkillProjectileBase
+---@field FilterContainer FProjectileFilterContainer
+---@field bRotationFollowsVelocity bool

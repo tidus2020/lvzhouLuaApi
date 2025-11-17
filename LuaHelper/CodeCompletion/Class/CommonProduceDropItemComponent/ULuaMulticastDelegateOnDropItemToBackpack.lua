@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDropItemToBackpack
+---@field Add:fun(Callback:fun(bPickUpDone:bool,PickUpItemData:FPickUpItemData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bPickUpDone:bool,PickUpItemData:FPickUpItemData),DelegateWrapper:UObject)

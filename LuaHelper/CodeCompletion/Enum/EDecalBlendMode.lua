@@ -1,0 +1,14 @@
+---@class EDecalBlendMode
+---@field DBM_Translucent int32
+---@field DBM_Stain int32
+---@field DBM_Normal int32
+---@field DBM_Emissive int32
+---@field DBM_DBuffer_ColorNormalRoughness int32
+---@field DBM_DBuffer_Color int32
+---@field DBM_DBuffer_ColorNormal int32
+---@field DBM_DBuffer_ColorRoughness int32
+---@field DBM_DBuffer_Normal int32
+---@field DBM_DBuffer_NormalRoughness int32
+---@field DBM_DBuffer_Roughness int32
+---@field DBM_Volumetric_DistanceFunction int32
+---@field DBM_MAX int32

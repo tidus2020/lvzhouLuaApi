@@ -1,0 +1,2 @@
+---@class FTriggerEventListenerTrigger
+---@field ListenerTrigger UUAETriggerObject

@@ -1,0 +1,14 @@
+---@class UAutomationBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetDefaultScreenshotOptionsForRendering fun(Tolerance:EComparisonTolerance,Delay:float):FAutomationScreenshotOptions
+---@field GetDefaultScreenshotOptionsForGameplay fun(Tolerance:EComparisonTolerance,Delay:float):FAutomationScreenshotOptions
+---@field AreAutomatedTestsRunning fun():bool
+---@field GetStatCallCount fun(StatName:FName):float
+---@field GetStatExcMax fun(StatName:FName):float
+---@field GetStatExcAverage fun(StatName:FName):float
+---@field GetStatIncMax fun(StatName:FName):float
+---@field GetStatIncAverage fun(StatName:FName):float
+---@field DisableStatGroup fun(WorldContextObject:UObject,GroupName:FName)
+---@field EnableStatGroup fun(WorldContextObject:UObject,GroupName:FName)
+---@field TakeAutomationScreenshotOfUI fun(WorldContextObject:UObject,LatentInfo:FLatentActionInfo,Name:FString,Options:FAutomationScreenshotOptions)
+---@field TakeAutomationScreenshotAtCamera fun(WorldContextObject:UObject,LatentInfo:FLatentActionInfo,Camera:ACameraActor,NameOverride:FString,Options:FAutomationScreenshotOptions)
+---@field TakeAutomationScreenshot fun(WorldContextObject:UObject,LatentInfo:FLatentActionInfo,Name:FString,Options:FAutomationScreenshotOptions)

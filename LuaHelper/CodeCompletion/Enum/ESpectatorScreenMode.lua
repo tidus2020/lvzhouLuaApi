@@ -1,0 +1,9 @@
+---@class ESpectatorScreenMode
+---@field Disabled int32
+---@field SingleEyeLetterboxed int32
+---@field Undistorted int32
+---@field Distorted int32
+---@field SingleEye int32
+---@field SingleEyeCroppedToFill int32
+---@field Texture int32
+---@field TexturePlusEye int32

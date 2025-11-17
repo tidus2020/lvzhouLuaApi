@@ -1,0 +1,12 @@
+---@class UExcellentOperationMeshComponent:USkeletalMeshComponent
+---@field QueryCheckBoxWorldInfo:fun(OutLocation:FVector,OutRotation:FQuat,OutBoxExtent:FVector):FVector:FQuat:FVector
+---@field QueryCheckBoxRelativeInfo:fun(OutLocation:FVector,OutRotation:FQuat,OutBoxExtent:FVector):FVector:FQuat:FVector
+---@field CanPlaceByBoxProxy fun(OwnerActor:AActor,Location:FVector,Rotation:FQuat,BoxExtent:FVector):bool
+---@field GetCheckBoxGroundWorldLoc fun(OwnerActor:AActor,IgnoreActors:ULuaArrayHelper,InLoc:FVector,UpperTraceZ:float,DownTraceZ:float,OutLoc:FVector):bool,FVector
+---@field bSnapToGround bool
+---@field bBoxCheckObstacle bool
+---@field BoxExtentForCheck FVector
+---@field BoxRelativeLocForCheck FVector
+---@field BoxRelativeRotForCheck FRotator
+---@field DebugBox UBoxComponent
+---@field DebugBoxColor FColor

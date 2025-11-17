@@ -1,0 +1,4 @@
+---@class EPasteTo
+---@field PT_OriginalLocation int32
+---@field PT_Here int32
+---@field PT_WorldOrigin int32

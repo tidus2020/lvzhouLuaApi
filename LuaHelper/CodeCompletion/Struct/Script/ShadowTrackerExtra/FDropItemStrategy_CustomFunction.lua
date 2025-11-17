@@ -1,0 +1,1 @@
+---@class FDropItemStrategy_CustomFunction

@@ -1,0 +1,3 @@
+---@class USTStrategyLocation_VisibleSpot:USTStrategyLocation_Spots
+---@field bCheckPlayerSight uint8
+---@field CharacterFOV FVector

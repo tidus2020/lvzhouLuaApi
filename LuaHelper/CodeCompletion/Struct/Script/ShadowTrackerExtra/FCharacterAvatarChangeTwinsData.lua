@@ -1,0 +1,4 @@
+---@class FCharacterAvatarChangeTwinsData
+---@field AvatarActionEffectsDataEffectItem FAvatarActionEffectsDataEffectItem
+---@field AdditionalAvatarActionEffectsDataEffectItem FAvatarActionEffectsDataEffectItem
+---@field AvatarActionEffectsDataAudioItem FAvatarActionEffectsDataAudioItem

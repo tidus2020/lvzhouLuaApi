@@ -1,0 +1,3 @@
+---@class USTExtraAnimFMObj_SubAnimMapReplacer_Weapon:UAnimFunctionModule_ObjInstance
+---@field bSubAnimIsLoading bool
+---@field CurrentWeaponAnimUID FWeaponAnimTypeConfig

@@ -1,0 +1,7 @@
+---@class FSTExtraAnimFM_Monster_FootIK
+---@field EnableExFootIK bool
+---@field ExFootIKComponent UExFootIKComponent
+---@field NameOfFoots ULuaArrayHelper
+---@field CacheIKEffectorOffsets ULuaArrayHelper
+---@field CacheIKEffectorRotations ULuaArrayHelper
+---@field CacheIKEffectorZOffsetMin float

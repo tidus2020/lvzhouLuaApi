@@ -1,0 +1,15 @@
+---@class UAvatarStrategy_Control_Vehicle:UAvatarStrategy
+---@field GetAnimBPPath:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetStaticMesh:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutStaticMesh:UStaticMesh):bool
+---@field GetStaticMeshResRef:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetSkeletalMesh:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetSkeletalMeshResRef:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetMeshResRefByMeshPack:fun(InVAC:UVehicleAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetMeshResRef:fun(InVAC:UVehicleAvatarComponent,InHandleBase:UBattleItemHandleBase,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_GetMeshResRef bool
+---@field bOverride_GetMeshResRefByMeshPack bool
+---@field bOverride_GetSkeletalMeshResRef bool
+---@field bOverride_GetStaticMeshResRef bool
+---@field bOverride_GetAnimBPPath bool

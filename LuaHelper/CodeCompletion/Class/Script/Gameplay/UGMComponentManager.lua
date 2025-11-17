@@ -1,0 +1,7 @@
+---@class UGMComponentManager:UObject
+---@field GetInstance fun():UGMComponentManager
+---@field Components ULuaMapHelper
+---@field OwnerGameMode UObject
+---@field ComponentConfigs ULuaArrayHelper
+---@field GenericComponentConfigs ULuaArrayHelper
+---@field StatCallFunctionNameUniq ULuaArrayHelper

@@ -1,0 +1,15 @@
+---@class UCustomCharacterMovementComponent:USTAntiCheatMovementComponent
+---@field OnRecoverOnServer:fun()
+---@field OnPreReconnectOnServer:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field bUseDSPriorityMovement bool
+---@field AllowablePositionError float
+---@field AdjustDistanceWhenStepUpFailed float
+---@field bForbidJumpInServer bool
+---@field CheckPassWallShapeShrinkScale float
+---@field RadiusScaleWhenCheckPassWall float
+---@field mb_UseVehiclePushUp bool
+---@field AIMovementSimulatePredictTime float
+---@field AIMoveCurveRootMotionCls UClass
+---@field AIMoveCurveRootMotionInstance UAICustomMovementCurveRootMotion

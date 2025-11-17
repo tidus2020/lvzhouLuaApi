@@ -1,0 +1,6 @@
+---@class EAutomationState
+---@field NotRun int32
+---@field InProcess int32
+---@field Fail int32
+---@field Success int32
+---@field NotEnoughParticipants int32

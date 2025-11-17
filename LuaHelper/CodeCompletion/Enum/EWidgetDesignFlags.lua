@@ -1,0 +1,5 @@
+---@class EWidgetDesignFlags
+---@field None int32
+---@field Designing int32
+---@field ShowOutline int32
+---@field ExecutePreConstruct int32

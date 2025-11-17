@@ -1,0 +1,3 @@
+---@class EPawnActionMoveMode
+---@field UsePathfinding int32
+---@field StraightLine int32

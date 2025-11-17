@@ -1,0 +1,4 @@
+---@class FAirControlLimitConfig
+---@field MaxRoll float
+---@field MaxPitch float
+---@field MaxYaw float

@@ -1,0 +1,1 @@
+---@class UItemModifiersGeneratorMethod_LostTomb:UItemModifiersGeneratorMethod_Base

@@ -1,0 +1,3 @@
+---@class FOverlapCullingData
+---@field UpperCullPlane float
+---@field DownerCullPlane float

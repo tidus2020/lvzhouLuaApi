@@ -1,0 +1,3 @@
+---@class FSelectionStateOfLevel
+---@field SelectedActors ULuaArrayHelper
+---@field SelectedComponents ULuaArrayHelper

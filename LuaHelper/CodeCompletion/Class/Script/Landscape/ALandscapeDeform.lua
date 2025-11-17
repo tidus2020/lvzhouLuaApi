@@ -1,0 +1,2 @@
+---@class ALandscapeDeform:AActor
+---@field IsDeformable fun(WorldContextObject:UObject):bool

@@ -1,0 +1,3 @@
+---@class FNewFPPMeshLocationAdditiveInfo
+---@field AdditiveName FName
+---@field DestinAdditive FVector

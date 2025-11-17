@@ -1,0 +1,2 @@
+---@class FVehicleDifferentialNWData
+---@field DrivenWheelIndex ULuaArrayHelper

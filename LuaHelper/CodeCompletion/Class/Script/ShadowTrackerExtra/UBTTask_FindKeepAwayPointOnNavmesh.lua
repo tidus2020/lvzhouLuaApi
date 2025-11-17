@@ -1,0 +1,6 @@
+---@class UBTTask_FindKeepAwayPointOnNavmesh:UBTTaskNode
+---@field KeepAwayDistance float
+---@field SearchRadius float
+---@field bTestTrace bool
+---@field KeepAwayTargetKey FBlackboardKeySelector
+---@field OutPointKey FBlackboardKeySelector

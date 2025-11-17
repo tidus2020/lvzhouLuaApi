@@ -1,0 +1,3 @@
+---@class UAnimationStateMachineGraph:UEdGraph
+---@field EntryNode UAnimStateEntryNode
+---@field OwnerAnimGraphNode UAnimGraphNode_StateMachineBase

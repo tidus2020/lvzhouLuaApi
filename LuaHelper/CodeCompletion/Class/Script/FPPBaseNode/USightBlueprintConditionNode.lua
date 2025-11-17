@@ -1,0 +1,4 @@
+---@class USightBlueprintConditionNode:USightConditionNode
+---@field BP_CalculationResult:fun(NodeOwner:USightScopeMgr,DeltaTime:float):EConditionNodeResult
+---@field bDoConditionSimulate bool
+---@field bDoConditionAutonomous bool

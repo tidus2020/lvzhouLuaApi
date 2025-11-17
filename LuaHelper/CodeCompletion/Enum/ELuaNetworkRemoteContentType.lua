@@ -1,0 +1,4 @@
+---@class ELuaNetworkRemoteContentType
+---@field None int32
+---@field TraditionalRPC int32
+---@field UnrealRPC int32

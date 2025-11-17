@@ -1,0 +1,2 @@
+---@class FHttpRequestInfo
+---@field URL FString

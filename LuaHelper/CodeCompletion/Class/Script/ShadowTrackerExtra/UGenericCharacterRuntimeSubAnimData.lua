@@ -1,0 +1,6 @@
+---@class UGenericCharacterRuntimeSubAnimData:UDataAsset
+---@field MainAnimClass UClass
+---@field SubAnimTagList ULuaArrayHelper
+---@field TagSlotMapData UGenericCharacterSubAnimListData
+---@field EnableAnimSharing bool
+---@field AnimSharingSetup FGenericCharacterAnimationSharingSetup

@@ -1,0 +1,2 @@
+---@class UParticleModuleLocationPrimitiveSphere_Seeded:UParticleModuleLocationPrimitiveSphere
+---@field RandomSeedInfo FParticleRandomSeedInfo

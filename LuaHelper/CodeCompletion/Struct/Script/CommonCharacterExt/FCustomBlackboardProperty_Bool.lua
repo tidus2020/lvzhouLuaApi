@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_Bool
+---@field Value bool

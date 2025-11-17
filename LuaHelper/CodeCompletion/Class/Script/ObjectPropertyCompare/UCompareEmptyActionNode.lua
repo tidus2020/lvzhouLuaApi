@@ -1,0 +1,3 @@
+---@class UCompareEmptyActionNode:UCompareBaseActionNode
+---@field SwitchType EPlayDataReporterSwitchType
+---@field ParamList ULuaArrayHelper

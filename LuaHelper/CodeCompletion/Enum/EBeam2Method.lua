@@ -1,0 +1,5 @@
+---@class EBeam2Method
+---@field PEB2M_Distance int32
+---@field PEB2M_Target int32
+---@field PEB2M_Branch int32
+---@field PEB2M_MAX int32

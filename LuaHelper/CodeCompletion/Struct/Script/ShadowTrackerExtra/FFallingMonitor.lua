@@ -1,0 +1,7 @@
+---@class FFallingMonitor
+---@field bIsOpen bool
+---@field CheckInterval float
+---@field MinFallDist float
+---@field LogTokenInit int32
+---@field CheckStuckRadius float
+---@field MoveDistanceThres float

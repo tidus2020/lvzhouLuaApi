@@ -1,0 +1,17 @@
+---@class FPawnChooserData
+---@field MasterSwitchOn bool
+---@field EnabledGameModeID ULuaArrayHelper
+---@field DetectAngle float
+---@field RotationOffset FRotator
+---@field Classes ULuaArrayHelper
+---@field LocationOffset FVector
+---@field DetectRaduis float
+---@field TickInterval float
+---@field EnableDebugDraw bool
+---@field IsConsideringVehicleBlock bool
+---@field HorizontalTestRatio float
+---@field VerticalCoverRatio float
+---@field DEBUGMODE bool
+---@field isSelectUIShowing bool
+---@field PreChooserInfos ULuaArrayHelper
+---@field isDebugTrainingUIBP bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleLeanOut
+---@field Add:fun(Callback:fun(IsLeanOut:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsLeanOut:bool),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FSTExtraAnimFM_Monster_Turning2
+---@field AnimTurnLeft UAnimMontage
+---@field AnimTurnRight UAnimMontage
+---@field b_IsTurningLeft bool
+---@field b_IsTurningRight bool

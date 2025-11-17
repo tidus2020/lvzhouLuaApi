@@ -1,0 +1,4 @@
+---@class UCompareNotCondition:UCompareBaseCondition
+---@field ConditionInstance FCompareConditionInstance
+---@field ParamList ULuaArrayHelper
+---@field ParamIndexList ULuaArrayHelper

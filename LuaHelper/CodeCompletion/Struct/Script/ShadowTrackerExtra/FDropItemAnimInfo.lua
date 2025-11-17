@@ -1,0 +1,14 @@
+---@class FDropItemAnimInfo
+---@field CurState EDropItemAnimState
+---@field DropDuration float
+---@field StartTime float
+---@field DropStartSpeed float
+---@field DelayDestroyTrailParticleTime float
+---@field DelayDestroyGroundParticleTime float
+---@field StartPos FVector
+---@field EndPos FVector
+---@field TargetActor AActor
+---@field AttachComponent UPrimitiveComponent
+---@field TrailParticleComponent UParticleSystemComponent
+---@field GroundParticleComponent UParticleSystemComponent
+---@field DropAttachedComponent USceneComponent

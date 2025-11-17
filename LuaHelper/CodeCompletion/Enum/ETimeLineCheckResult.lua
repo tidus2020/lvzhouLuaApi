@@ -1,0 +1,5 @@
+---@class ETimeLineCheckResult
+---@field TLCR_NoCheck int32
+---@field TLCR_OK int32
+---@field TLCR_ERR_UP int32
+---@field TLCR_ERR_DN int32

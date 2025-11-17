@@ -1,0 +1,1 @@
+---@class UMaterialExpressionTextureObjectParameter:UMaterialExpressionTextureSampleParameter

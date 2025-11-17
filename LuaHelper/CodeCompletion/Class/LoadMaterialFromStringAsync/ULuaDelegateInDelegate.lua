@@ -1,0 +1,3 @@
+---@class ULuaDelegateInDelegate
+---@field Add:fun(Callback:fun(Material:UMaterialInterface,Mesh:UMeshComponent,ElementIndex:int32,Slot:ESurviveWeaponPropSlot,NeedCheckAngled:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Material:UMaterialInterface,Mesh:UMeshComponent,ElementIndex:int32,Slot:ESurviveWeaponPropSlot,NeedCheckAngled:bool),DelegateWrapper:UObject)

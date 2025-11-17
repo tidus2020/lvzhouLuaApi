@@ -1,0 +1,5 @@
+---@class FVisualFieldFeatureParam_AI
+---@field VisualFieldFeatureClass UClass
+---@field bUseFakeBoneData bool
+---@field FakeEyeBoneName FName
+---@field FakeBoneLocTranslationMap ULuaMapHelper

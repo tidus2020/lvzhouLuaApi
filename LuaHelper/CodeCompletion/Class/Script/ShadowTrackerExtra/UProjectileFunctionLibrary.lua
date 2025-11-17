@@ -1,0 +1,7 @@
+---@class UProjectileFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetWorldPositionByTargetSocketSelector fun(Target:AActor,SocketSelector:FMeshSocketSelector):FVector
+---@field RefreshWeaponOwnerCollision fun(Owner:ASTExtraBaseCharacter)
+---@field ConeOverlapComponents fun(WorldContextObject:UObject,ConePos:FVector,Direction:FVector,ConeRadius:float,ConeAngle:float,ObjectTypes:ULuaArrayHelper,ComponentClassFilter:UClass,ActorsToIgnore:ULuaArrayHelper,OutComponents:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ConeOverlapActors fun(WorldContextObject:UObject,ConePos:FVector,Direction:FVector,ConeRadius:float,ConeAngle:float,ObjectTypes:ULuaArrayHelper,ActorClassFilter:UClass,ActorsToIgnore:ULuaArrayHelper,OutActors:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field BreakPeSkillTargetData fun(TargetData:FPESkillTargetData,TargetActors:ULuaArrayHelper,HitResult:FHitResult,Origin:FVector,EndPoint:FVector,HitPartType:EAvatarDamagePosition):ULuaArrayHelper:FHitResult:FVector:FVector:EAvatarDamagePosition
+---@field MakePESkillTargetData fun(TargetActors:ULuaArrayHelper,HitResult:FHitResult,Origin:FVector,EndPoint:FVector,HitPartType:EAvatarDamagePosition):FPESkillTargetData

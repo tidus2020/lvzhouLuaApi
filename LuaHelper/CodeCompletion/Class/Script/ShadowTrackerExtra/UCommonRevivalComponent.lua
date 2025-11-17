@@ -1,0 +1,47 @@
+---@class UCommonRevivalComponent:UActorComponent
+---@field DoRevive:fun()
+---@field ShowGameTipsWithTipsType:fun(TipsType:ERevivalCardTipsType)
+---@field OnRep_LastTimeUsedRevivalCard:fun()
+---@field OnRep_bInChecker:fun()
+---@field ForceUseRevivalCard:fun(ItemID:int32):bool
+---@field ForceUseAllRevivalCard:fun():bool
+---@field IsRevivalCardCanBePickUp:fun():bool
+---@field OnRep_InRevival:fun()
+---@field OnRep_RevivalCardItemLastTime:fun()
+---@field OnPlayerControllerRespawnedDelegate:fun(PlayerController:AUAEPlayerController)
+---@field OnPlayerEscapeWhenGameEnd:fun(bIsPlayerAlive:bool)
+---@field OnPlayerExitGame:fun()
+---@field LeaveRevivalState:fun(SaviorKey:uint32)
+---@field EnterRevivalState:fun()
+---@field DisableTickComponent:fun()
+---@field EnableTickComponent:fun()
+---@field TickInterval float
+---@field RevivalCardItemLastTime float
+---@field bRevivedByRevivalCard bool
+---@field bInRevival bool
+---@field RevivalCardUsefulTime float
+---@field RevivalType ECommonRevivalTriggerType
+---@field OwningPC ASTExtraPlayerController
+---@field bInChecker bool
+---@field bHasRevivalCard bool
+---@field RevivalItemIDList ULuaArrayHelper
+---@field bCanRevivalMultiTimes bool
+---@field bForceUseWhenTimeOut bool
+---@field bRevivalSingleTimePerTypeCard bool
+---@field RevivalCardValidTime ULuaArrayHelper
+---@field CurRevivalCardTimeIndex int32
+---@field UsedRevivalCardTypeArray ULuaArrayHelper
+---@field LastTimeUsedRevivalCard int32
+---@field NearOverTimeLen int32
+---@field HasRevivaledTipID int32
+---@field NearOverTimeTipID int32
+---@field OverTimeTipID int32
+---@field HasRevivalCardTipID int32
+---@field HasUsedSameTypeCard int32
+---@field UseOutCard int32
+---@field EnableTipsID int32
+---@field DisableTipsID int32
+---@field AutoGiveCardID int32
+---@field bHasSendNearOverTime bool
+---@field bLastInTheme bool
+---@field RevivalPlaneClass UClass

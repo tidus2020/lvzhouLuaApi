@@ -1,0 +1,4 @@
+---@class FRSHTreeLeaf
+---@field Actors ULuaSetHelper
+---@field WaitingActors ULuaSetHelper
+---@field LockedActors ULuaMapHelper

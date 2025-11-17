@@ -1,0 +1,32 @@
+---@class UAtmosphericFogComponent:USceneComponent
+---@field StartPrecompute:fun()
+---@field SetPrecomputeParams:fun(DensityHeight:float,MaxScatteringOrder:int32,InscatterAltitudeSampleNum:int32)
+---@field DisableGroundScattering:fun(NewGroundScattering:bool)
+---@field DisableSunDisk:fun(NewSunDisk:bool)
+---@field SetDistanceOffset:fun(NewDistanceOffset:float)
+---@field SetStartDistance:fun(NewStartDistance:float)
+---@field SetAltitudeScale:fun(NewAltitudeScale:float)
+---@field SetDistanceScale:fun(NewDistanceScale:float)
+---@field SetDensityOffset:fun(NewDensityOffset:float)
+---@field SetDensityMultiplier:fun(NewDensityMultiplier:float)
+---@field SetFogMultiplier:fun(NewFogMultiplier:float)
+---@field SetSunMultiplier:fun(NewSunMultiplier:float)
+---@field SetDefaultLightColor:fun(NewLightColor:FLinearColor)
+---@field SetDefaultBrightness:fun(NewBrightness:float)
+---@field SunMultiplier float
+---@field FogMultiplier float
+---@field DensityMultiplier float
+---@field DensityOffset float
+---@field DistanceScale float
+---@field AltitudeScale float
+---@field DistanceOffset float
+---@field GroundOffset float
+---@field StartDistance float
+---@field SunDiscScale float
+---@field DefaultBrightness float
+---@field DefaultLightColor FColor
+---@field bDisableSunDisk uint8
+---@field bDisableGroundScattering uint8
+---@field PrecomputeParams FAtmospherePrecomputeParameters
+---@field TransmittanceTexture_DEPRECATED UTexture2D
+---@field IrradianceTexture_DEPRECATED UTexture2D

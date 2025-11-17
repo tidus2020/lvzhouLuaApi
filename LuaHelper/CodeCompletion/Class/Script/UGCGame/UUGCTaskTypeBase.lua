@@ -1,0 +1,2 @@
+---@class UUGCTaskTypeBase:UObject
+---@field GetTaskNode:fun():UUGCTaskBase

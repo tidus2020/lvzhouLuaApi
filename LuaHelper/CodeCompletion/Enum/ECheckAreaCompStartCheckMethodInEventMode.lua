@@ -1,0 +1,4 @@
+---@class ECheckAreaCompStartCheckMethodInEventMode
+---@field NoCall int32
+---@field CallOverlapInCheckAreaCompoment int32
+---@field CallOverlapInPrimitiveComponent int32

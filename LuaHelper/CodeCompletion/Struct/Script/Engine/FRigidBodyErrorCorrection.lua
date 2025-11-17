@@ -1,0 +1,8 @@
+---@class FRigidBodyErrorCorrection
+---@field LinearDeltaThresholdSq float
+---@field LinearInterpAlpha float
+---@field LinearRecipFixTime float
+---@field AngularDeltaThreshold float
+---@field AngularInterpAlpha float
+---@field AngularRecipFixTime float
+---@field BodySpeedThresholdSq float

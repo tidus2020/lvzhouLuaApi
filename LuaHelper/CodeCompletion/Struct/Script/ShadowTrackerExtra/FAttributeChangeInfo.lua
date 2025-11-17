@@ -1,0 +1,3 @@
+---@class FAttributeChangeInfo
+---@field Old float
+---@field New float

@@ -1,0 +1,3 @@
+---@class FTranslationTrack
+---@field PosKeys ULuaArrayHelper
+---@field Times ULuaArrayHelper

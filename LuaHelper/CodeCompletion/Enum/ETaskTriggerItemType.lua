@@ -1,0 +1,5 @@
+---@class ETaskTriggerItemType
+---@field ETTIT_DoEmote int32
+---@field ETTIT_DeathBox int32
+---@field ETTIT_PicnicMat int32
+---@field ETTIT_CommonArea int32

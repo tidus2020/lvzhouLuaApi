@@ -1,0 +1,2 @@
+---@class FTTLinearColorTrack
+---@field CurveLinearColor UCurveLinearColor

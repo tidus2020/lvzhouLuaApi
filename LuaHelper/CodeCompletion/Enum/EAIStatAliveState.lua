@@ -1,0 +1,4 @@
+---@class EAIStatAliveState
+---@field ALIVE int32
+---@field DYING int32
+---@field DEAD int32

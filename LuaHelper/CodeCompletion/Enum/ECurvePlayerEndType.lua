@@ -1,0 +1,5 @@
+---@class ECurvePlayerEndType
+---@field NotEnd int32
+---@field EndNormal int32
+---@field EndInterrupt int32
+---@field InterruptNotNormalEnd int32

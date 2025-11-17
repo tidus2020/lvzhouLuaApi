@@ -1,0 +1,4 @@
+---@class ESRePairVehicle
+---@field ESupplyRegionRepair int32
+---@field EMaintenance int32
+---@field EVehicleRecoverSkill int32

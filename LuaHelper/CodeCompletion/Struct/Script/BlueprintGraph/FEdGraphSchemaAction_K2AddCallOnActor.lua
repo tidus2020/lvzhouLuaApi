@@ -1,0 +1,2 @@
+---@class FEdGraphSchemaAction_K2AddCallOnActor
+---@field LevelActors ULuaArrayHelper

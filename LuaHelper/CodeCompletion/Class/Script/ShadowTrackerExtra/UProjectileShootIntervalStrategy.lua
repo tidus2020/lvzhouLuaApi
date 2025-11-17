@@ -1,0 +1,2 @@
+---@class UProjectileShootIntervalStrategy:UEOGStrategyBase
+---@field SpcVertify:fun(InVerifyInfo:FEOGShootProjectileIntervalVerifyInfo,InShootTimeData:FShootTimeData):int32

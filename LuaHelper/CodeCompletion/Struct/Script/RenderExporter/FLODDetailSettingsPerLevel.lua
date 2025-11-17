@@ -1,0 +1,9 @@
+---@class FLODDetailSettingsPerLevel
+---@field bTrainMaterial bool
+---@field bDoubleSideMaterial bool
+---@field BaseLOD int32
+---@field LODTrianglePercent float
+---@field DefaultLODTrianglePercent_Developer float
+---@field LODTriangleNum int32
+---@field bManualMarked bool
+---@field LODScreenSize float

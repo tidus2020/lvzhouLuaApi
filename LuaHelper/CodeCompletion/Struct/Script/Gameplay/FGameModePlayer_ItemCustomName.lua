@@ -1,0 +1,4 @@
+---@class FGameModePlayer_ItemCustomName
+---@field ItemID int32
+---@field CustomName FString
+---@field CustomNum FString

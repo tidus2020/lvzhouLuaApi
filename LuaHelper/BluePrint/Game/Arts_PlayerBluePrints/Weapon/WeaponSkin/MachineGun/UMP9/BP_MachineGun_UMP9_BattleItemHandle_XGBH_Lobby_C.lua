@@ -1,0 +1,1 @@
+---@class BP_MachineGun_UMP9_BattleItemHandle_XGBH_Lobby_C:UBackpackWeaponHandle

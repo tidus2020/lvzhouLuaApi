@@ -1,0 +1,3 @@
+---@class UAnimNotifyState_TimedWeaponEvent:UAnimNotifyState
+---@field WeaponEventName_Active FName
+---@field WeaponEventName_Deactive FName

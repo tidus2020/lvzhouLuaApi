@@ -1,0 +1,4 @@
+---@class ENavDataGatheringMode
+---@field Default int32
+---@field Instant int32
+---@field Lazy int32

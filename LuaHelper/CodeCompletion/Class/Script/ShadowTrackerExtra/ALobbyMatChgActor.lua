@@ -1,0 +1,16 @@
+---@class ALobbyMatChgActor:AActor
+---@field InitCurStMeshByBgMeshTag:fun(MatIndex:int32):UStaticMeshComponent
+---@field OnAsyncLoadBgMat:fun(mat:UMaterialInstance,index:int32,MatIndex:int32,slotToMaterial:ULuaArrayHelper)
+---@field SetBgMeshLocation:fun(InLocation:FVector)
+---@field GetBgMeshLocation:fun():FVector
+---@field SyncChangeMaterialToIdx:fun(idx:int32)
+---@field ChangeMaterialToIdx:fun(idx:int32)
+---@field BgMeshNameV1 FName
+---@field BgMeshNameV2 FName
+---@field BgMeshNameV3 FName
+---@field BgMeshNameV4 FName
+---@field stMesh UStaticMeshComponent
+---@field stMesh02 UStaticMeshComponent
+---@field stMesh03 UStaticMeshComponent
+---@field stMesh_PC UStaticMeshComponent
+---@field matWaitToChangeList ULuaArrayHelper

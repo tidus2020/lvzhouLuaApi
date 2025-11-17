@@ -1,0 +1,5 @@
+---@class UUAESkillAction_SelectMeleeTarget:UUAESkillAction
+---@field SkipAbsorbEventStr FString
+---@field AbsorbDataID int32
+---@field AbsorbMinVerticalSpeed float
+---@field ExecuteCondition UUAESkillCondition

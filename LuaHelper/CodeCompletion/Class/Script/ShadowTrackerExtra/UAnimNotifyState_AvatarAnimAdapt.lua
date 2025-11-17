@@ -1,0 +1,5 @@
+---@class UAnimNotifyState_AvatarAnimAdapt:UAnimNotifyState
+---@field NotifyEnd_NonAnim_AvatarAnimAdapt fun(InTriggerActor:AActor,InAdaptSlot:EAvatarSlotType,InAnimAdaptParam:FAvatarAnimAdaptParam)
+---@field NotifyBegin_NonAnim_AvatarAnimAdapt fun(InTriggerActor:AActor,InAdaptSlot:EAvatarSlotType,InAnimAdaptParam:FAvatarAnimAdaptParam)
+---@field bEnableTickDetect bool
+---@field AvatarAnimAdaptMap ULuaMapHelper

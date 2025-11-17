@@ -1,0 +1,6 @@
+---@class UBattleGenderUI:UWidget
+---@field GetLuaModule:fun():FString
+---@field SetGender:fun(Sex:int32,UID:FString)
+---@field SetRealGender:fun(Gender:int32)
+---@field BoyBrush FSlateBrush
+---@field GirlBrush FSlateBrush

@@ -1,0 +1,3 @@
+---@class UBasicPCReleasePure:UObject
+---@field Reset_BP:fun()
+---@field Init_BP:fun()

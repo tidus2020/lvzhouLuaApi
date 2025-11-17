@@ -1,0 +1,3 @@
+---@class FVehicleCollisionShapeBP
+---@field ShapeType ECollisionShape
+---@field Extent FVector

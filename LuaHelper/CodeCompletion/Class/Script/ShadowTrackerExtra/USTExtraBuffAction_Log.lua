@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_Log:UUTSkillAction
+---@field LogString FString

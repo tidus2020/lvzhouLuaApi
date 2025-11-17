@@ -1,0 +1,3 @@
+---@class FImmediateUI
+---@field UID int32
+---@field UIWidget ULuaArrayHelper

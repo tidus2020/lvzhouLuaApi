@@ -1,0 +1,5 @@
+---@class UParticleModuleAttractorLine:UParticleModuleAttractorBase
+---@field EndPoint0 FVector
+---@field EndPoint1 FVector
+---@field Range FRawDistributionFloat
+---@field Strength FRawDistributionFloat

@@ -1,0 +1,4 @@
+---@class FOBSimpleItemInfo
+---@field ItemID FItemDefineID
+---@field Count int32
+---@field ItemData float

@@ -1,0 +1,19 @@
+---@class UUGCBackpackShootWeaponHandle:UUGCBackpackWeaponHandle
+---@field CopyWeaponAttributeToHandle:fun()
+---@field ShootIntervalFactor float
+---@field RecoilFactor float
+---@field DeviationFactor float
+---@field ReloadTimeFactor float
+---@field SwitchTimeFactor float
+---@field BaseImpactDamage float
+---@field MinimumImpactDamage float
+---@field BulletFireSpeed float
+---@field BulletRange float
+---@field MaxBulletNumInOneClip float
+---@field AutoShootInterval float
+---@field BurstShootCD float
+---@field BurstShootBulletsNum float
+---@field BurstShootInterval float
+---@field MaxBulletNumInBarrel float
+---@field BulletID int32
+---@field PickupBulletNum int32

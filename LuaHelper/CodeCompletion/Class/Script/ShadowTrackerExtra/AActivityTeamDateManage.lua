@@ -1,0 +1,4 @@
+---@class AActivityTeamDateManage:AUAERegionActor
+---@field ClientGetLocalPlayerTeamID:fun():int32
+---@field GetAllTeamIndex:fun():ULuaArrayHelper
+---@field GetAllTeammatesCharacter:fun(index:int32):ULuaArrayHelper

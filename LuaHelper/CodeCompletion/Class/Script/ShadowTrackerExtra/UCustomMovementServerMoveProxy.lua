@@ -1,0 +1,12 @@
+---@class UCustomMovementServerMoveProxy:UObject
+---@field OnCharacterMovementUpdated:fun(DeltaTime:float,OldLocation:FVector,OldVelocity:FVector)
+---@field OnMovementModeChange:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field OnGmMovedCharacter:fun()
+---@field GetToString:fun():FString
+---@field OnPreReconnectOnServer:fun()
+---@field OnClientLostOnServer:fun()
+---@field MovementOwner USTCharacterMovementComponent
+---@field CharacterOwner ASTExtraBaseCharacter
+---@field ClientMoveDataCache ULuaArrayHelper
+---@field bOpenAntiCheat bool
+---@field AntiCheat FMinimalMoveAc

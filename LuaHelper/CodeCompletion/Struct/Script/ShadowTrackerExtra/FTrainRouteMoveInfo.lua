@@ -1,0 +1,5 @@
+---@class FTrainRouteMoveInfo
+---@field MoveType ETrainRouteMoveState
+---@field DistanceValue float
+---@field SpeedValue float
+---@field ServerTime float

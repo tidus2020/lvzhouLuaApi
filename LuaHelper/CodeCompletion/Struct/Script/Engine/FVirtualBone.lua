@@ -1,0 +1,4 @@
+---@class FVirtualBone
+---@field SourceBoneName FName
+---@field TargetBoneName FName
+---@field VirtualBoneName FName

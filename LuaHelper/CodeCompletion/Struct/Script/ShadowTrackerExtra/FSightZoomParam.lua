@@ -1,0 +1,5 @@
+---@class FSightZoomParam
+---@field Offset float
+---@field Fov float
+---@field MeshFov float
+---@field Scale float

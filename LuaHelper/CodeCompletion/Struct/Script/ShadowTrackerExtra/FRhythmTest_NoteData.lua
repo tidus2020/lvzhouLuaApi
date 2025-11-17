@@ -1,0 +1,2 @@
+---@class FRhythmTest_NoteData
+---@field Notes ULuaArrayHelper

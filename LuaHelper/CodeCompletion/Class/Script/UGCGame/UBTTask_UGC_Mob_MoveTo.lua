@@ -1,0 +1,14 @@
+---@class UBTTask_UGC_Mob_MoveTo:UBTTaskNode
+---@field MoveSpeed FCustomBlackboardProperty_Float
+---@field StopMoveRadius FCustomBlackboardProperty_Float
+---@field BlackboardKey FBlackboardKeySelector
+---@field FilterClass UClass
+---@field MaxBlockTime float
+---@field UpdateDestIntervel float
+---@field PredictMovementTime float
+---@field ForceFacingTargetDist float
+---@field UpdateTempLocIntervel float
+---@field TempMoveLocationRadius float
+---@field MaxMineSpeedUsePredict float
+---@field MaxTargetSpeedUsePredict float
+---@field MaxMoveToTempLocDistance float

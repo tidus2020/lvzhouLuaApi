@@ -1,0 +1,3 @@
+---@class FPESkillEventTemplate
+---@field pCurrentEvent UPESkillEventBase
+---@field OnEventActivateDelegate ULuaMulticastDelegateOnEventActivateDelegate

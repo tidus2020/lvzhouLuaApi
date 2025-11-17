@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActivityEventStateChange
+---@field Add:fun(Callback:fun(ActivityEventState:UActivityEventState_NAD),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ActivityEventState:UActivityEventState_NAD),DelegateWrapper:UObject)

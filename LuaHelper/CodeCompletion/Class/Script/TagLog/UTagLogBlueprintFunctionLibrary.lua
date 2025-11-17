@@ -1,0 +1,7 @@
+---@class UTagLogBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field ExtractXmlAttributesToMap fun(InputText:FString):ULuaMapHelper
+---@field PrintUGCLog fun(CategoryName:FName,Verbosity:uint8,InString:FString)
+---@field ConvertStruct fun(InValue:int32):FTagLogStructBinary
+---@field TagLog fun(LogCategory:FString,LogVerbosity:uint8,FormatString:FString,InArgs:ULuaArrayHelper)
+---@field IsEnableTagLogOutput fun():bool
+---@field SetEnableTagLogOutput fun(bEnable:bool)

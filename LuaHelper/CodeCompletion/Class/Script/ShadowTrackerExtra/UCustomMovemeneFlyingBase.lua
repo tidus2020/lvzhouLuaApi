@@ -1,0 +1,8 @@
+---@class UCustomMovemeneFlyingBase:UCustomMovementBase
+---@field ShouldLand:fun():bool
+---@field GetAccelerationZ_BP:fun(DeltaTime:float,AccelerationZ:float):bool,float
+---@field bLandCheckSpot bool
+---@field bLandOnlyFalling bool
+---@field bKeepOnGround bool
+---@field MoveableLandHardTime float
+---@field CanNotLandActorClasses ULuaArrayHelper

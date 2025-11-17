@@ -1,0 +1,5 @@
+---@class ETriggerLevelLoadState
+---@field Loading int32
+---@field Loaded int32
+---@field Unloading int32
+---@field Unloaded int32

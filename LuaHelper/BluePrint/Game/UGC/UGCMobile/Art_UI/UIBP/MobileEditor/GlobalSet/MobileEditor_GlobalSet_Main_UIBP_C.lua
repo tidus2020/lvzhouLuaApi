@@ -1,0 +1,18 @@
+---@class MobileEditor_GlobalSet_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field button_close UNewButton
+---@field Canvas_GlobalPageSlot UCanvasPanel
+---@field CanvasPanel_IPX UCanvasPanel
+---@field CanvasPanel_upload UCanvasPanel
+---@field NewButton_Release UNewButton
+---@field NewButton_ReleaseNo UNewButton
+---@field NewButton_Return UNewButton
+---@field NewButton_upload UNewButton
+---@field ReuseList2_Tab ReuseList2_C
+---@field SetAdvanced_HelpTips_UIBP SetAdvanced_HelpTips_UIBP_C
+---@field TextBlock_ReleaseButton UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UGCM_But04Disable_UIBP UGCM_But04Disable_UIBP_C
+---@field WidgetSwitcher_ReleaseNo UWidgetSwitcher
+---@field CategoryNames ULuaArrayHelper

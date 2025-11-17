@@ -1,0 +1,17 @@
+---@class ASeekAndLockRPGBullet:AExplosionProjectileBullet
+---@field BPOnStartBurstSpeedUp:fun()
+---@field GetMaxBulletFlySpeed:fun():float
+---@field TakeDamage:fun(DamageAmount:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field LaunchOnServer:fun(speed:float,Trans:FTransform,InOwningWeapon:AActor,InInstigator:AActor,_ShootID:uint32):FTransform
+---@field SetSeekAndLockData:fun(Data:FRPGBulletSeekAndLockData)
+---@field MaxHp float
+---@field SpeedAcceleration float
+---@field MaxFlySpeed float
+---@field DelayBurstSpeedUpTime float
+---@field ServerSeekAndLockLaunchParams FSeekAndLockRPGBulletLaunchParams
+---@field SeekAndLockData FRPGBulletSeekAndLockData
+---@field CurFlyTime float
+---@field CurHp float
+---@field CurDelayBurstSpeedUpTime float
+---@field bHasBurstSpeedUp bool
+---@field MaxTurnRadSpeed float

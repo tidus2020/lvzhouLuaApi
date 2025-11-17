@@ -1,0 +1,2 @@
+---@class FLobbyBigPlaneMaterialGroup
+---@field MaterialData ULuaArrayHelper

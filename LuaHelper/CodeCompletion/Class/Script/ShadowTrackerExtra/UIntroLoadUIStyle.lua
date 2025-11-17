@@ -1,0 +1,3 @@
+---@class UIntroLoadUIStyle:UIntroActionBase
+---@field UIStyle UUserWidgetStyle
+---@field IsUnload bool

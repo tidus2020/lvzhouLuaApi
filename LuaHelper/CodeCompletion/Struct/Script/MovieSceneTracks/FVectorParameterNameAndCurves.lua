@@ -1,0 +1,6 @@
+---@class FVectorParameterNameAndCurves
+---@field ParameterName FName
+---@field Index int32
+---@field XCurve FRichCurve
+---@field YCurve FRichCurve
+---@field ZCurve FRichCurve

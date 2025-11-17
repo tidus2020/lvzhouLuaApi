@@ -1,0 +1,7 @@
+---@class FAnimNode_HandIKRetargeting
+---@field RightHandFK FBoneReference
+---@field LeftHandFK FBoneReference
+---@field RightHandIK FBoneReference
+---@field LeftHandIK FBoneReference
+---@field IKBonesToMove ULuaArrayHelper
+---@field HandFKWeight float

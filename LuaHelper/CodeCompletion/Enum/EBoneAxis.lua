@@ -1,0 +1,4 @@
+---@class EBoneAxis
+---@field BA_X int32
+---@field BA_Y int32
+---@field BA_Z int32

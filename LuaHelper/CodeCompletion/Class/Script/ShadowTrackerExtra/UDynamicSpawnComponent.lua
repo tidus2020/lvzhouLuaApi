@@ -1,0 +1,23 @@
+---@class UDynamicSpawnComponent:UGameModeBaseComponent
+---@field ShowDSGameInfoByName:fun():UGMDataSource_SyncGameInfo
+---@field SaveDSGameInfosToIni:fun():FString
+---@field GMGetELevelDirector:fun():AUAELevelDirector
+---@field GetAllActiveTriggersName:fun():ULuaArrayHelper
+---@field AddUDPMessage:fun(InStr:FString):FString
+---@field InitUDPMessageSender:fun(PlayerKey:uint32)
+---@field ForceExitAndDestroyBornLandVehicles:fun()
+---@field InitPickupBoxConfigDataAsset:fun()
+---@field InitGenerator:fun()
+---@field InitAIDataAsset:fun()
+---@field GetIdeaDecalManager:fun():AIdeaDecalManager
+---@field SpawnLevelDirector:fun()
+---@field GetRandomDynamicBlockActor:fun():AActor
+---@field HasAnyDynamicBlockActor:fun():bool
+---@field CanInitDynamicBlocks:fun():bool
+---@field DestroyUnloadableDynamicBlocks:fun()
+---@field InitDynamicBlocks:fun()
+---@field InitDynamicTriggers:fun()
+---@field OnIDIPEnableTriggersEvent__DelegateSignature:fun(EnableTriggersName:ULuaArrayHelper)
+---@field OnIDIPTriggerEnableEvent ULuaMulticastDelegateOnIDIPTriggerEnableEvent
+---@field DataSource_DynamicObject UGMDataSource_DynamicObject
+---@field DataSource_SyncGameInfo UGMDataSource_SyncGameInfo

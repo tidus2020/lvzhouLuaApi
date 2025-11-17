@@ -1,0 +1,11 @@
+---@class FMovePackageStrategy
+---@field bOpen bool
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxVerificationTimeInSeconds float
+---@field MinCheckTimeIntervalWhenExceedMaxTimes float
+---@field MaxMoveDistanceScaleFactor float
+---@field MaxClientSideTimeLagInSeconds float
+---@field MaxClientAndServerSpeedMaxDiff float
+---@field MaxClientAndServerLocationDiff float
+---@field MaxMoveExceedDistance float
+---@field MinMoveExceedTime float

@@ -1,0 +1,3 @@
+---@class FTwistConstraint
+---@field TwistLimitDegrees float
+---@field TwistMotion EAngularConstraintMotion

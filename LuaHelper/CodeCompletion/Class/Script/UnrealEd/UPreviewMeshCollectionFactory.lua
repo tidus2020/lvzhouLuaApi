@@ -1,0 +1,2 @@
+---@class UPreviewMeshCollectionFactory:UFactory
+---@field CurrentSkeleton USkeleton

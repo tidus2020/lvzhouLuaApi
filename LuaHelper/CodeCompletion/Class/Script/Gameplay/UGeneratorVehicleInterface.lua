@@ -1,0 +1,6 @@
+---@class UGeneratorVehicleInterface:UInterface
+---@field GetWheelLocation:fun(arrWheelLocation:ULuaArrayHelper,fWheelRadius:float):ULuaArrayHelper:float
+---@field SetVehcileCreateType:fun(type:int32)
+---@field SetSafeSpawnNew:fun(ab_IsSafeSpawnNew:bool)
+---@field SetSafeSpawn:fun(ab_IsSafeSpawn:bool)
+---@field InitVehicle:fun(FuelPercent:int32,bEngineOn:bool,bInHouse:bool,SpawnByRegonActive:bool)

@@ -1,0 +1,1 @@
+---@class BP_Rifle_Groza_BattleItemHandle_LBG_D_Lobby_C:UBackpackWeaponHandle

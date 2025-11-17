@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_WeaponDrop
+---@field AimBlendSpaceAlpha float

@@ -1,0 +1,3 @@
+---@class FClassPickerDefaults
+---@field ClassName FString
+---@field AssetClass FString

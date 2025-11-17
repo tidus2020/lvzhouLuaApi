@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorHitNew
+---@field Add:fun(Callback:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult),DelegateWrapper:UObject)

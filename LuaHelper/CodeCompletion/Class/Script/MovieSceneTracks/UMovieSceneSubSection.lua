@@ -1,0 +1,9 @@
+---@class UMovieSceneSubSection:UMovieSceneSection
+---@field Parameters FMovieSceneSectionParameters
+---@field StartOffset_DEPRECATED float
+---@field TimeScale_DEPRECATED float
+---@field PrerollTime_DEPRECATED float
+---@field SubSequence UMovieSceneSequence
+---@field ActorToRecord AActor
+---@field TargetSequenceName FString
+---@field TargetPathToRecordTo FDirectoryPath

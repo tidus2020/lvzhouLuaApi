@@ -1,0 +1,6 @@
+---@class FLightspeedPolyMeshSettings
+---@field Comment FString
+---@field NumTriangles int32
+---@field MeshName FName
+---@field State ELightspeedPolyRecipeMeshState
+---@field bHasSkeletal bool

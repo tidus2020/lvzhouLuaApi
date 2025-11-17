@@ -1,0 +1,4 @@
+---@class UGameplayTask_WaitDelayTime:UUAEGameplayTask
+---@field WaitDelayTime fun(TaskOwner:UObject,Time:float):UGameplayTask_WaitDelayTime
+---@field TaskDelayDelegate__DelegateSignature:fun()
+---@field OnFinish ULuaMulticastDelegateOnFinish

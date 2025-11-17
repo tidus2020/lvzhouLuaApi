@@ -1,0 +1,5 @@
+---@class FDepthFieldGlowInfo
+---@field bEnableGlow uint8
+---@field GlowColor FLinearColor
+---@field GlowOuterRadius FVector2D
+---@field GlowInnerRadius FVector2D

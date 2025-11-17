@@ -1,0 +1,1 @@
+---@class UGIFTextureFactory:UFactory

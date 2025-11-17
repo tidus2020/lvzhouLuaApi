@@ -1,0 +1,16 @@
+---@class AHorseToyActor:AActor
+---@field OnTouchStartPoint:fun(force:float)
+---@field GetJumpPadActor:fun():AJumpPad
+---@field GetSpline:fun():USplineComponent
+---@field bIsInKeepCD bool
+---@field FinalJumpLocation FVector
+---@field JumpTime float
+---@field BaseSpeed float
+---@field SpeedDecrement float
+---@field MaxSpeed float
+---@field StartPointTouchTol float
+---@field SoundVelocityMultipl float
+---@field SoundBumpMultipl float
+---@field CurrentVelocity float
+---@field CurrentPositionOnSpline float
+---@field OnHorseDeltaVelocity ULuaMulticastDelegateOnHorseDeltaVelocity

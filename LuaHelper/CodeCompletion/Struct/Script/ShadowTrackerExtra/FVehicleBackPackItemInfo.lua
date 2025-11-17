@@ -1,0 +1,3 @@
+---@class FVehicleBackPackItemInfo
+---@field nHandleItemId int32
+---@field nItemNum int32

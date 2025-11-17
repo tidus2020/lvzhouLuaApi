@@ -1,0 +1,2 @@
+---@class FWorldActorFlagList
+---@field FlagList ULuaArrayHelper

@@ -1,0 +1,1 @@
+---@class BP_WEP_Cowbar_BattleItemHandle_IPNZ_Lobby_C:UBackpackWeaponHandle

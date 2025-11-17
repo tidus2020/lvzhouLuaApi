@@ -1,0 +1,4 @@
+---@class ECheckPakStateType
+---@field NotFound int32
+---@field Found int32
+---@field Mounted int32

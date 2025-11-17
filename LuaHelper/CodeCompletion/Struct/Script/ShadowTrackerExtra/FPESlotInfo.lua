@@ -1,0 +1,3 @@
+---@class FPESlotInfo
+---@field SlotName FGameplayTag
+---@field PEBase UPersistEffectBase

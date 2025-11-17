@@ -1,0 +1,11 @@
+---@class UNewItemGeneratorComponent:USceneComponent
+---@field OnActorPicked:fun()
+---@field ItemGeneratedRuleTableName FString
+---@field ItemPoolTableName FString
+---@field ItemsTableName FString
+---@field RuleId int32
+---@field LineOffsetZ float
+---@field CurItemGeneratedRule FItemGeneratedRule
+---@field CurItemPool FItemPool
+---@field CurItem FItemGenerated
+---@field CurrentGeneratedItem AActor

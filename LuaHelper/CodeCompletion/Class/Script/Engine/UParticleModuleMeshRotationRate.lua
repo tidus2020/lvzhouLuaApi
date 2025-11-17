@@ -1,0 +1,2 @@
+---@class UParticleModuleMeshRotationRate:UParticleModuleRotationRateBase
+---@field StartRotationRate FRawDistributionVector

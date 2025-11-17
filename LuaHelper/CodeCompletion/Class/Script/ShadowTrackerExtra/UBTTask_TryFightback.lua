@@ -1,0 +1,6 @@
+---@class UBTTask_TryFightback:UBTTask_MagicMove
+---@field MaxTraceRadius float
+---@field MaxTraceTime float
+---@field CheckTargetVisableTimeIntervel float
+---@field bIsCheckHasWeapon bool
+---@field MinEnemyInSightTime float

@@ -1,0 +1,33 @@
+---@class UConstructionStatistics:UObject
+---@field IsItemVaild:fun(ItemID:int32):bool
+---@field GetTotalLoadCapacity:fun():int32
+---@field GetGroupBuildingNum:fun(GroupID:int32):int32
+---@field DelGroupBuilding:fun(GroupID:int32)
+---@field AddGroupBuilding:fun(GroupID:int32)
+---@field RefreshItemsCount:fun()
+---@field GetItemCount:fun(BuildingID:int32):int32
+---@field GetConstructNumDetail:fun():ULuaMapHelper
+---@field GetConstructionNum:fun(BuildingID:int32):int32
+---@field GetConstructionHeight:fun():float
+---@field AddConstuctionHeight:fun(ConstructData:FConstructData)
+---@field UpdateConstuctionHeight:fun()
+---@field GetDecorationNum:fun():int32
+---@field RemoveDecoration:fun(RemoveNum:int32)
+---@field AddDecoration:fun(AddNum:int32)
+---@field GetWallpaperNum:fun():int32
+---@field GetStructureNum:fun():int32
+---@field RemoveStructure:fun(RemoveNum:int32)
+---@field AddStructure:fun(AddNum:int32)
+---@field ReplaceConstruction:fun(ConstructData:FConstructData,ReplacedBuildingID:int32)
+---@field ModifyConstruction:fun(ConstructData:FConstructData)
+---@field DelConstruction:fun(ConstructData:FConstructData)
+---@field AddConstruction:fun(ConstructData:FConstructData)
+---@field Init:fun(InHomeID:int64,InHomeType:EHomeInstanceType,InConstructionMgr:UConstructionManager)
+---@field ConstructionMgr UConstructionManager
+---@field HomeID int64
+---@field HomeType EHomeInstanceType
+---@field StructureNum int32
+---@field DecorationNum int32
+---@field ConstructionTotalItemInfo UConstructionTotalItemInfo
+---@field BuildingGroupInfo ULuaMapHelper
+---@field HomeHeight float

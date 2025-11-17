@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnItemListLoaded
+---@field Add:fun(Callback:fun(BattleItemHandles:ULuaArrayHelper,AsyncLoadReqID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BattleItemHandles:ULuaArrayHelper,AsyncLoadReqID:int32),DelegateWrapper:UObject)

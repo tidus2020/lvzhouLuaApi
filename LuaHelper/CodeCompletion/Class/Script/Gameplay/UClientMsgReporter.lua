@@ -1,0 +1,11 @@
+---@class UClientMsgReporter:UActorComponent
+---@field ReportFileToServer:fun(FilePath:FString,InControlMsg:FString)
+---@field ReportDumpFiles:fun(FilePaths:ULuaArrayHelper)
+---@field ReportDeathPlaybackFile:fun(FilePath:FString)
+---@field GetExtraReportMsg:fun(InControlMsg:FString):FString
+---@field ReportMsgToServer:fun(InControlMsg:FString)
+---@field GetExtraClientMsg:fun():FString
+---@field AddClientMsgToReport:fun(InMsg:FString)
+---@field MaxMsgCount int32
+---@field MaxReportMsgBytes int32
+---@field Controller AUAEPlayerController

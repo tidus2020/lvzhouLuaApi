@@ -1,0 +1,3 @@
+---@class FUGCMobileRebuildMapContext
+---@field EnvType EUGCMobileEnvType
+---@field Reason EUGCMobileRebuildMapReason

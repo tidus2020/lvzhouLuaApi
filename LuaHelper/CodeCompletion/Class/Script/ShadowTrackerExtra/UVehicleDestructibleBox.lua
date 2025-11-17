@@ -1,0 +1,27 @@
+---@class UVehicleDestructibleBox:UBoxComponent
+---@field CalculateBoxBounds:fun(GenerateDestructibleTriggerBoxByShapes:bool)
+---@field ResetBoxSize:fun()
+---@field UpdateDestructibleTriggerBoxSizeAndLoc:fun()
+---@field InitDestructibleTriggerBoxState:fun()
+---@field SetOwnerVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field HandleOnHitDestructibleThing:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)
+---@field HandleEndOverlapEvent:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field HandleBeginOverlapEvent:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field RegisterDestructibleBoxEvents:fun()
+---@field ModifyMultiBoxExtent:fun(Increment:FVector,bUpdateOverlaps:bool)
+---@field SetBoxExtent:fun(InBoxExtent:FVector,bUpdateOverlaps:bool)
+---@field UpdateInstanceTransform:fun(InstanceIndex:int32,NewInstanceTransform:FTransform,bWorldSpace:bool,bMarkRenderStateDirty:bool,bTeleport:bool):bool
+---@field bManualEnableUpdateOverlap bool
+---@field CustomBoxDatas ULuaArrayHelper
+---@field bGenerateDestructibleTriggerBoxByShapes bool
+---@field bEnableModifyDestructibleTriggerBoxBySpeed bool
+---@field bEnableMultiBoxOverlap bool
+---@field SpeedThreshHold2ModifyBox FVector
+---@field bDrawBoxInfo bool
+---@field DefaultDestructibleBoxExtent FVector
+---@field DefaultDestructibleBoxOrigin FVector
+---@field ModifiedDestructibleBoxExtent FVector
+---@field ModifiedDestructibleBoxOrigin FVector
+---@field bAutoGenerateBoxBeginPlay bool
+---@field OwnerVehicle ASTExtraVehicleBase

@@ -1,0 +1,3 @@
+---@class FAutoDriveAIDataRow
+---@field BehaviorTreeAsset UBehaviorTree
+---@field BlackboardDataAsset UBlackboardData

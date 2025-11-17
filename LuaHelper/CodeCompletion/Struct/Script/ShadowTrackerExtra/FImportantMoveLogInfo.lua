@@ -1,0 +1,4 @@
+---@class FImportantMoveLogInfo
+---@field Content FString
+---@field Time float
+---@field ShowType EImportantMovelogShowType

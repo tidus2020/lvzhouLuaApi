@@ -1,0 +1,3 @@
+---@class ECommMiniMapItemLayerType
+---@field ItemLayer int32
+---@field MapLayer int32

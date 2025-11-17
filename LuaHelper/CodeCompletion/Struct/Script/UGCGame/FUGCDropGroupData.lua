@@ -1,0 +1,5 @@
+---@class FUGCDropGroupData
+---@field DropGroupID int32
+---@field Description FString
+---@field Type EDropGroupType
+---@field DropGroupItemInfo ULuaArrayHelper

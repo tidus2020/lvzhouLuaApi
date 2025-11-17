@@ -1,0 +1,12 @@
+---@class UUAESkillAction_FaceTarget:UUAESkillAction
+---@field bTurnImmediately bool
+---@field bFaceWithCurve bool
+---@field FaceEndStringEventName FString
+---@field AngleToTimeCurve UCurveFloat
+---@field CurveFinishWaitTime float
+---@field bNeedTickGetTarget bool
+---@field AcceptableAngle float
+---@field TurnSpeed float
+---@field bPickFromTarget bool
+---@field DamagePicker UUAESkillPicker
+---@field LocationPicker UUTSkillLocationPicker

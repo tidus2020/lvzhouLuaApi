@@ -1,0 +1,1 @@
+---@class BattleItemHandle_LZPASS_BP_Eyes_230_C:BattleItemHandle_AvatarBP_C

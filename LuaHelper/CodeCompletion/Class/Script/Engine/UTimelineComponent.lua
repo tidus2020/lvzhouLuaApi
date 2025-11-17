@@ -1,0 +1,26 @@
+---@class UTimelineComponent:UActorComponent
+---@field OnRep_Timeline:fun()
+---@field SetLinearColorCurve:fun(NewLinearColorCurve:UCurveLinearColor,LinearColorTrackName:FName)
+---@field SetVectorCurve:fun(NewVectorCurve:UCurveVector,VectorTrackName:FName)
+---@field SetFloatCurve:fun(NewFloatCurve:UCurveFloat,FloatTrackName:FName)
+---@field GetIgnoreTimeDilation:fun():bool
+---@field SetIgnoreTimeDilation:fun(bNewIgnoreTimeDilation:bool)
+---@field SetTimelineLengthMode:fun(NewLengthMode:ETimelineLengthMode)
+---@field SetTimelineLength:fun(NewLength:float)
+---@field GetTimelineLength:fun():float
+---@field SetNewTime:fun(NewTime:float)
+---@field GetPlayRate:fun():float
+---@field SetPlayRate:fun(NewRate:float)
+---@field IsLooping:fun():bool
+---@field SetLooping:fun(bNewLooping:bool)
+---@field GetPlaybackPosition:fun():float
+---@field SetPlaybackPosition:fun(NewPosition:float,bFireEvents:bool,bFireUpdate:bool)
+---@field IsReversing:fun():bool
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field ReverseFromEnd:fun()
+---@field Reverse:fun()
+---@field PlayFromStart:fun()
+---@field Play:fun()
+---@field TheTimeline FTimeline
+---@field bIgnoreTimeDilation uint8

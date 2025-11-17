@@ -1,0 +1,2 @@
+---@class FSyncHomeBuildingRspDatas
+---@field Datas ULuaArrayHelper

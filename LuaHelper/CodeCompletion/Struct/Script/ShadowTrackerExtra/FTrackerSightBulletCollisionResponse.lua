@@ -1,0 +1,3 @@
+---@class FTrackerSightBulletCollisionResponse
+---@field TestChannel ECollisionChannel
+---@field TestResponse ECollisionResponse

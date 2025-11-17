@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ApplyVehicleWeaponBoard:UUAESkillAction
+---@field DataConfigList ULuaArrayHelper

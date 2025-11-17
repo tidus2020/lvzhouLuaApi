@@ -1,0 +1,2 @@
+---@class UUAESkillAction_SpawnProjectile:UUAESkillAction
+---@field SpawnProjectileData FSkillAction_SpawnProjectileCreateData

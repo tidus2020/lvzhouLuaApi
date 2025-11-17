@@ -1,0 +1,3 @@
+---@class UFormation_Grid:UFormation
+---@field FormationInfo FFormationInfo
+---@field UpdateConnctedTimeInterval float

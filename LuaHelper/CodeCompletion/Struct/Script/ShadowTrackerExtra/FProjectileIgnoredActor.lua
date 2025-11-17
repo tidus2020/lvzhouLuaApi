@@ -1,0 +1,3 @@
+---@class FProjectileIgnoredActor
+---@field TargetActor AActor
+---@field TargetTime float

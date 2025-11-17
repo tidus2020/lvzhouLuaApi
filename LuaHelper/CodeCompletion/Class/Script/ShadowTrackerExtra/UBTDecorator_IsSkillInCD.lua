@@ -1,0 +1,3 @@
+---@class UBTDecorator_IsSkillInCD:UBTDecorator
+---@field SkillIndex int32
+---@field SkillClass UClass

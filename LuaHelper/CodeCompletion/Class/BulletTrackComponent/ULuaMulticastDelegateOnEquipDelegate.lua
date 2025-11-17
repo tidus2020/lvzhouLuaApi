@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEquipDelegate
+---@field Add:fun(Callback:fun(bIsSimulate:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsSimulate:bool),DelegateWrapper:UObject)

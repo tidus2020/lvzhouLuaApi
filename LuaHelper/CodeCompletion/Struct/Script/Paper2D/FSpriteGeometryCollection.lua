@@ -1,0 +1,9 @@
+---@class FSpriteGeometryCollection
+---@field Shapes ULuaArrayHelper
+---@field GeometryType ESpritePolygonMode
+---@field PixelsPerSubdivisionX int32
+---@field PixelsPerSubdivisionY int32
+---@field bAvoidVertexMerging bool
+---@field AlphaThreshold float
+---@field DetailAmount float
+---@field SimplifyEpsilon float

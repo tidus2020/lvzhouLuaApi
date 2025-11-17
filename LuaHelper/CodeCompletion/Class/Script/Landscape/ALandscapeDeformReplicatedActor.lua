@@ -1,0 +1,6 @@
+---@class ALandscapeDeformReplicatedActor:AActor
+---@field OnRep_DeformEvents:fun()
+---@field DeformedEventNumInitial int32
+---@field UsePackedDeformEvents bool
+---@field DeformEvents ULuaArrayHelper
+---@field PackedDeformEvents ULuaArrayHelper

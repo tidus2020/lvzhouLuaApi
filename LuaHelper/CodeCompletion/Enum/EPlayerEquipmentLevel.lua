@@ -1,0 +1,4 @@
+---@class EPlayerEquipmentLevel
+---@field PEL_1 int32
+---@field PEL_2 int32
+---@field PEL_3 int32

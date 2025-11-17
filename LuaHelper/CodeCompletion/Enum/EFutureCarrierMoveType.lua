@@ -1,0 +1,4 @@
+---@class EFutureCarrierMoveType
+---@field Route int32
+---@field Direction int32
+---@field Leave int32

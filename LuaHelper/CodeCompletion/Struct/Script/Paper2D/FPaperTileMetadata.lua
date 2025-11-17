@@ -1,0 +1,4 @@
+---@class FPaperTileMetadata
+---@field UserDataName FName
+---@field CollisionData FSpriteGeometryCollection
+---@field TerrainMembership uint8

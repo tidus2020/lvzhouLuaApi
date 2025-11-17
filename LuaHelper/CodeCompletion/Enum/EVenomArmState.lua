@@ -1,0 +1,5 @@
+---@class EVenomArmState
+---@field Arm_None int32
+---@field Arm_Stretch int32
+---@field Arm_Delay int32
+---@field Arm_Shrink int32

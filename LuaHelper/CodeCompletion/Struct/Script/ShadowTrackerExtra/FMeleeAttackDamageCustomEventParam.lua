@@ -1,0 +1,2 @@
+---@class FMeleeAttackDamageCustomEventParam
+---@field DamageSubmitInfo FMeleeAttackDamageSubmitInfo

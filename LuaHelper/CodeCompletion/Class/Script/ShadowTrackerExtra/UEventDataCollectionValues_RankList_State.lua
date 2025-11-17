@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_RankList_State:UEventDataCollectionValues
+---@field GetOff fun(ReturnValue:FString)
+---@field GetOn fun(ReturnValue:FString)

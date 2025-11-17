@@ -1,0 +1,17 @@
+---@class UCustomCrowdFollowingComponent:UCrowdFollowingComponent
+---@field bEnableAnticipateTurns bool
+---@field bEnableObstacleAvoidance bool
+---@field bEnableSeparation bool
+---@field bEnableOptimizeVisibility bool
+---@field bEnableOptimizeTopology bool
+---@field bEnableSlowdownAtGoal bool
+---@field SeparationWeight float
+---@field CollisionQueryRange float
+---@field PathOptimizationRange float
+---@field AvoidanceRangeMultiplier float
+---@field bEnablePathOffset bool
+---@field bAffectFallingVelocity bool
+---@field bRotateToVelocity bool
+---@field AvoidanceQuality int32
+---@field OverrideAgentRadius float
+---@field OverrideAgentHalfHeight float

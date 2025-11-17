@@ -1,0 +1,10 @@
+---@class UAnchorFlagShouldShow:UUAEUserWidget
+---@field ShowTrumpMarkAnim:fun()
+---@field ShowCorp:fun(_BaseCharacter:ASTExtraBaseCharacter)
+---@field ShowTrumpMark:fun()
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field AnchorShowDistLimit int32
+---@field CorpShowDistLimit int32
+---@field ShowAnimSelf bool
+---@field showAnimCD float
+---@field showAnimDist float

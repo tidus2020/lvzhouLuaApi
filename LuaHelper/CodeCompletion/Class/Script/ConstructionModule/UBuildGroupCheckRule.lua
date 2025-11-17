@@ -1,0 +1,2 @@
+---@class UBuildGroupCheckRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

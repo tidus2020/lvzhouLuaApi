@@ -1,0 +1,3 @@
+---@class ULuaDelegateFireworksAudioDelegate
+---@field Add:fun(Callback:fun(LoadObject:UObject,resID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadObject:UObject,resID:int32),DelegateWrapper:UObject)

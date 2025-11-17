@@ -1,0 +1,12 @@
+---@class FBlockyBrushInfo
+---@field RectName FString
+---@field TexturePath FString
+---@field TextureWidth float
+---@field TextureHeight float
+---@field DrawTypeInt int32
+---@field StartUV FVector2D
+---@field SizeUV FVector2D
+---@field RectMargin FMargin
+---@field CrossDelta int32
+---@field RectAngle float
+---@field RectSize FVector2D

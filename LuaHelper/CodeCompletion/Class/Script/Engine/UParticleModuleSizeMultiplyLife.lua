@@ -1,0 +1,5 @@
+---@class UParticleModuleSizeMultiplyLife:UParticleModuleSizeBase
+---@field LifeMultiplier FRawDistributionVector
+---@field MultiplyX uint8
+---@field MultiplyY uint8
+---@field MultiplyZ uint8

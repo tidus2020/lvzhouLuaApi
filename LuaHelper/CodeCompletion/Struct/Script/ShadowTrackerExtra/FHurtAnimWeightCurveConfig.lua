@@ -1,0 +1,7 @@
+---@class FHurtAnimWeightCurveConfig
+---@field CurveWeight_Stand_Neck_SoftPtr UCurveFloat
+---@field CurveWeight_Stand_Clavicle_SoftPtr UCurveFloat
+---@field CurveWeight_Stand_Thigh_SoftPtr UCurveFloat
+---@field CurveWeight_Crouch_Neck_SoftPtr UCurveFloat
+---@field CurveWeight_Crouch_Clavicle_SoftPtr UCurveFloat
+---@field CurveWeight_Crouch_Thigh_SoftPtr UCurveFloat

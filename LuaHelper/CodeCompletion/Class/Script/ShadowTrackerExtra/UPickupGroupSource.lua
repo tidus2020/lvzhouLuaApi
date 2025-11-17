@@ -1,0 +1,2 @@
+---@class UPickupGroupSource:UObject
+---@field bDropByPlayer bool

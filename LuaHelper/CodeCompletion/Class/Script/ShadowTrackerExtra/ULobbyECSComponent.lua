@@ -1,0 +1,4 @@
+---@class ULobbyECSComponent:USceneComponent
+---@field TriggerActionByTag:fun(Tag:FName,InParam:ULuaArrayHelper):FActionReturnValue
+---@field LobbyEntities ULuaArrayHelper
+---@field RunTimeEntities ULuaArrayHelper

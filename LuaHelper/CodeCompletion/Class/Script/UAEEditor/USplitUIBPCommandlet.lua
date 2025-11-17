@@ -1,0 +1,4 @@
+---@class USplitUIBPCommandlet:UCommandlet
+---@field P4ContentPath FString
+---@field CheckPath ULuaArrayHelper
+---@field CheckPackages ULuaArrayHelper

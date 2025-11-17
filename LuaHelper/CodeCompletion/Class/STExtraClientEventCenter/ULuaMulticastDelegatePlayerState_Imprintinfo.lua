@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerState_Imprintinfo
+---@field Add:fun(Callback:fun(PlayerStateParam:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerStateParam:ASTExtraPlayerState),DelegateWrapper:UObject)

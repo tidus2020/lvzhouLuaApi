@@ -1,0 +1,2 @@
+---@class UAnimationSharingSetup:UObject
+---@field SkeletonSetups ULuaArrayHelper

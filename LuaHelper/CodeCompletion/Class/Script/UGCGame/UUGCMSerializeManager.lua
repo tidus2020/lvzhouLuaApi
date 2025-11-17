@@ -1,0 +1,7 @@
+---@class UUGCMSerializeManager:UObject
+---@field DefaultVersions ULuaArrayHelper
+---@field CurrentVersions ULuaArrayHelper
+---@field VersionMapSerializers ULuaMapHelper
+---@field VersionControl UUGCMSerializationVersionControl
+---@field SerializeHelper UUGCMSerializeHelper
+---@field MapData FUGCMMapData

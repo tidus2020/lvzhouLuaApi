@@ -1,0 +1,3 @@
+---@class FUGCMobileFloatRange
+---@field Min float
+---@field Max float

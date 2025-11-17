@@ -1,0 +1,7 @@
+---@class ELobbyNPCAnimState
+---@field LobbyNPCAnimState_Empty int32
+---@field LobbyNPCAnimState_Idle int32
+---@field LobbyNPCAnimState_DoAnim int32
+---@field LobbyNPCAnimState_TeamUP int32
+---@field LobbyNPCAnimState_FirstLogin int32
+---@field LobbyNPCAnimState_DoAnimRestart int32

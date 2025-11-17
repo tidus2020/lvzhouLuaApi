@@ -1,0 +1,3 @@
+---@class FRecordVideoTime
+---@field starttime float
+---@field endtime float

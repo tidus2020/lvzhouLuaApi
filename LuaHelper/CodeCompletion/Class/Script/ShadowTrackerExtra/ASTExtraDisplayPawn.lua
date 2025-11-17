@@ -1,0 +1,7 @@
+---@class ASTExtraDisplayPawn:ASTExtraLobbyCharacter
+---@field OnAvatarEquiped:fun(SlotType:int32,IsEquipped:bool)
+---@field AttachDisplayWeaponToBackDirectly:fun(Weapon:ASTExtraWeapon,WeaponType:EDisplayWeaponType,BagLevel:int32)
+---@field GetWeaponAttachSocketDirectly:fun(WeaponType:EDisplayWeaponType,Weapon:ASTExtraWeapon,BagLevel:int32):FName
+---@field SwitchLightChannel:fun(Channel:int32)
+---@field WeaponAttachSocketMap ULuaMapHelper
+---@field WeaponAttachSocketMapNoBag ULuaMapHelper

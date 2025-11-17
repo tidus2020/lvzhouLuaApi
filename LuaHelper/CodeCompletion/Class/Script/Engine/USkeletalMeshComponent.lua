@@ -1,0 +1,190 @@
+---@class USkeletalMeshComponent:USkinnedMeshComponent
+---@field ClearInterpolateBoneCache:fun(DurationTime:float)
+---@field AutoBatchSection:fun(LODIdx:int32,BatchIndices:ULuaArrayHelper,IsBatchSection:bool)
+---@field BatchSectionsWithAtlas:fun(LODIdx:int32,IsBatchSection:bool)
+---@field IsSectionBatched:fun(LODIndex:int32):bool
+---@field MarkDynamicBoneScaleFeature:fun(InIsUseDynamicBoneScaleFeature:bool,InIsOverrideScale:bool,InTargetBoneNameList:ULuaArrayHelper,InDynamicScale3D:FVector)
+---@field SingleNodeInstance_OverrideBoneRetargetParam fun(InIsUseRetargetFeature:bool,InIsConsiderMasterPoseRetarget:bool,InIsForeceUseBaseSkeletonAsRetargetSource:bool,InTargetSkelComp:USkeletalMeshComponent)
+---@field SingleNodeInstance_ActiveBoneRetargetFeature fun(InIsActive:bool,InTargetSkelComp:USkeletalMeshComponent)
+---@field GetRetargetBoneRelativeTMInBaseRefPose:fun(InTargetBoneName:FName):FTransform
+---@field GetRawCurveValue:fun(InCurveName:FName):float
+---@field AnimOverrideMeshShiftParam_Stop:fun(InAnimMeshShiftParam:FMeshShiftParam)
+---@field AnimOverrideMeshShiftParam_Start:fun(InAnimMeshShiftParam:FMeshShiftParam)
+---@field MarkMeshShiftCompensation:fun(InMeshShiftCompensationType:EMeshShiftCompensationType,InCompensationBaseSkelComp:USkeletalMeshComponent)
+---@field MarkMeshShiftFeature:fun(InIsUseShiftFeature:bool,InIsOnlyPartOfShiftRefBoneAsRoot:bool,InShiftTransform:FTransform,InShiftRefBone:FName,InAnchorRefBone:FName)
+---@field PauseIMSimulation:fun(InPauseFrameCount:int32)
+---@field GetLastPoseTickFrame_BP:fun():int64
+---@field HandleExistingParallelIMPhysicsEvaluationTask:fun(bBlockOnTask:bool):bool
+---@field HandleExistingParallelEvaluationTask:fun(bBlockOnTask:bool,bPerformPostAnimEvaluation:bool):bool
+---@field GetCurrentJointAngles:fun(InBoneName:FName,Swing1Angle:float,TwistAngle:float,Swing2Angle:float):float:float:float
+---@field SetAngularLimits:fun(InBoneName:FName,Swing1LimitAngle:float,TwistLimitAngle:float,Swing2LimitAngle:float)
+---@field BreakConstraint:fun(Impulse:FVector,HitLocation:FVector,InBoneName:FName)
+---@field FindConstraintBoneName:fun(ConstraintIndex:int32):FName
+---@field SetConstraintProfileForAll:fun(ProfileName:FName,bDefaultIfNotFound:bool)
+---@field SetConstraintProfile:fun(JointName:FName,ProfileName:FName,bDefaultIfNotFound:bool)
+---@field SetAllMotorsAngularDriveParams:fun(InSpring:float,InDamping:float,InForceLimit:float,bSkipCustomPhysicsType:bool)
+---@field SetAllMotorsAngularVelocityDrive:fun(bEnableSwingDrive:bool,bEnableTwistDrive:bool,bSkipCustomPhysicsType:bool)
+---@field SetAllMotorsAngularPositionDrive:fun(bEnableSwingDrive:bool,bEnableTwistDrive:bool,bSkipCustomPhysicsType:bool)
+---@field AccumulateAllBodiesBelowPhysicsBlendWeight:fun(InBoneName:FName,AddPhysicsBlendWeight:float,bSkipCustomPhysicsType:bool)
+---@field SetAllBodiesBelowPhysicsBlendWeight:fun(InBoneName:FName,PhysicsBlendWeight:float,bSkipCustomPhysicsType:bool,bIncludeSelf:bool)
+---@field SetAllBodiesPhysicsBlendWeight:fun(PhysicsBlendWeight:float,bSkipCustomPhysicsType:bool)
+---@field ResetAllBodiesSimulatePhysics:fun()
+---@field SetAllBodiesBelowSimulatePhysics:fun(InBoneName:FName,bNewSimulate:bool,bIncludeSelf:bool)
+---@field SetEnablePhysicsBlending:fun(bNewBlendPhysics:bool)
+---@field SetPhysicsBlendWeight:fun(PhysicsBlendWeight:float)
+---@field SetAllBodiesSimulatePhysics:fun(bNewSimulate:bool)
+---@field IsEnableAnimBoneStateDirtyFeature fun():bool
+---@field AddImpulseToAllBodiesBelow:fun(Impulse:FVector,BoneName:FName,bVelChange:bool,bIncludeSelf:bool)
+---@field AddForceToAllBodiesBelow:fun(Force:FVector,BoneName:FName,bAccelChange:bool,bIncludeSelf:bool)
+---@field GetSkeletalCenterOfMass:fun():FVector
+---@field GetBoneMass:fun(BoneName:FName,bScaleMass:bool):float
+---@field K2_GetClosestPointOnPhysicsAsset:fun(WorldPosition:FVector,ClosestWorldPosition:FVector,Normal:FVector,BoneName:FName,Distance:float):bool,FVector,FVector,FName,float
+---@field SetEnableGravityOnAllBodiesBelow:fun(bEnableGravity:bool,BoneName:FName,bIncludeSelf:bool)
+---@field IsBodyGravityEnabled:fun(BoneName:FName):bool
+---@field SetEnableBodyGravity:fun(bEnableGravity:bool,BoneName:FName)
+---@field SetNotifyRigidBodyCollisionBelow:fun(bNewNotifyRigidBodyCollision:bool,BoneName:FName,bIncludeSelf:bool)
+---@field SetBodyNotifyRigidBodyCollision:fun(bNewNotifyRigidBodyCollision:bool,BoneName:FName)
+---@field SetTeleportDistanceThreshold:fun(Threshold:float)
+---@field GetTeleportDistanceThreshold:fun():float
+---@field SetTeleportRotationThreshold:fun(Threshold:float)
+---@field GetTeleportRotationThreshold:fun():float
+---@field SetAllowedAnimCurvesEvaluation:fun(List:ULuaArrayHelper,bAllow:bool)
+---@field ResetAllowedAnimCurveEvaluation:fun()
+---@field AllowAnimCurveEvaluation:fun(NameOfCurve:FName,bAllow:bool)
+---@field GetAllowedAnimCurveEvaluate:fun():bool
+---@field SetAllowAnimCurveEvaluation:fun(bInAllow:bool)
+---@field GetDisableAnimCurves:fun():bool
+---@field SetDisableAnimCurves:fun(bInDisableAnimCurves:bool)
+---@field SetUpdateAnimationInEditor:fun(NewUpdateState:bool)
+---@field UnbindClothFromMasterPoseComponent:fun(bRestoreSimulationSpace:bool)
+---@field BindClothToMasterPoseComponent:fun()
+---@field ResetClothTeleportMode:fun()
+---@field IsClothingSimulationSuspended:fun():bool
+---@field ResumeClothingSimulation:fun()
+---@field SuspendClothingSimulation:fun()
+---@field ForceClothNextUpdateTeleportAndReset:fun()
+---@field ForceClothNextUpdateTeleport:fun()
+---@field SetClothMaxDistanceScale:fun(Scale:float)
+---@field GetClothMaxDistanceScale:fun():float
+---@field SnapshotPose:fun(Snapshot:FPoseSnapshot)
+---@field GetMorphTarget:fun(MorphTargetName:FName):float
+---@field ClearMorphTargets:fun()
+---@field SetMorphTarget:fun(MorphTargetName:FName,Value:float,bRemoveZeroWeight:bool)
+---@field OverrideAnimationData:fun(InAnimToPlay:UAnimationAsset,bIsLooping:bool,bIsPlaying:bool,Position:float,PlayRate:float)
+---@field GetPlayRate:fun():float
+---@field SetPlayRate:fun(Rate:float)
+---@field GetPosition:fun():float
+---@field SetPosition:fun(InPos:float,bFireNotifies:bool)
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field Play:fun(bLooping:bool)
+---@field SetAnimation:fun(NewAnimToPlay:UAnimationAsset)
+---@field PlayAnimation:fun(NewAnimToPlay:UAnimationAsset,bLooping:bool)
+---@field GetAnimationPosition:fun(Animation:UAnimationAsset):float
+---@field GetAnimationMode:fun():EAnimationMode
+---@field SetAnimationMode:fun(InAnimationMode:EAnimationMode)
+---@field GetPostProcessInstance:fun():UAnimInstance
+---@field AddStopTickSubAnimInstance:fun(NewInstance:UAnimInstance)
+---@field AddDirtySubAnimInstance:fun(NewInstance:UAnimInstance)
+---@field AddNewSubAnimInstance:fun(NewInstance:UAnimInstance)
+---@field GetStopTickSubAnimInstances:fun():ULuaArrayHelper
+---@field GetDirtySubAnimInstances:fun():ULuaArrayHelper
+---@field GetAllSubAnimInstances:fun():ULuaArrayHelper
+---@field GetNewSubAnimInstances:fun():ULuaArrayHelper
+---@field GetSubAnimInstances:fun():ULuaArrayHelper
+---@field GetAnimInstance:fun():UAnimInstance
+---@field GetBoneSpaceTransfromsForCopy:fun(Other:USkeletalMeshComponent):ULuaArrayHelper
+---@field CopyBoneSpaceTransfroms:fun(InputTransforms:ULuaArrayHelper)
+---@field SetAnimInstanceClass:fun(NewClass:UClass)
+---@field AnimationMode EAnimationMode
+---@field AnimationBlueprint_DEPRECATED UAnimBlueprint
+---@field AnimBlueprintGeneratedClass UClass
+---@field AnimClass UClass
+---@field bAutoInitAnimInstance bool
+---@field AnimScriptInstance UAnimInstance
+---@field SubInstances ULuaArrayHelper
+---@field NewSubInstances ULuaArrayHelper
+---@field DirtySubInstances ULuaArrayHelper
+---@field StopTickSubInstances ULuaArrayHelper
+---@field PostProcessAnimInstance UAnimInstance
+---@field AnimationData FSingleAnimationPlayData
+---@field CachedBoneSpaceTransforms ULuaArrayHelper
+---@field CachedComponentSpaceTransforms ULuaArrayHelper
+---@field GlobalAnimRateScale float
+---@field UseAsyncScene EDynamicActorScene
+---@field bHasValidBodies uint8
+---@field KinematicBonesUpdateType EKinematicBonesUpdateToPhysics
+---@field UpdateKinematicBonesRate int32
+---@field PhysicsTransformUpdateMode EPhysicsTransformUpdateMode
+---@field bBlendPhysics uint8
+---@field bEnablePhysicsOnDedicatedServer uint8
+---@field bEnableCreatePhysicsOnDedicatedServer uint8
+---@field bNeedUpdatePhysicsTickRegisteredState bool
+---@field bUpdateJointsFromAnimation uint8
+---@field bDisableClothSimulation uint8
+---@field bAllowAnimCurveEvaluation uint8
+---@field bDisableAnimCurves_DEPRECATED uint8
+---@field DisallowedAnimCurves ULuaArrayHelper
+---@field bCollideWithEnvironment uint8
+---@field bCollideWithAttachedChildren uint8
+---@field bLocalSpaceSimulation uint8
+---@field bClothMorphTarget uint8
+---@field bResetAfterTeleport uint8
+---@field ClothBlendWeight float
+---@field RootBoneTranslation FVector
+---@field bDeferMovementFromSceneQueries uint8
+---@field bNoSkeletonUpdate uint8
+---@field bPauseAnims uint8
+---@field bUseRefPoseOnInitAnim bool
+---@field bEnablePerPolyCollision uint8
+---@field BodySetup UBodySetup
+---@field bForceRefpose bool
+---@field bOnlyAllowAutonomousTickPose uint8
+---@field bIsAutonomousTickPose uint8
+---@field bOldForceRefPose uint8
+---@field bShowPrePhysBones uint8
+---@field bRequiredBonesUpToDate uint8
+---@field bAnimTreeInitialised uint8
+---@field bIncludeComponentLocationIntoBounds uint8
+---@field bEnableLineCheckWithBounds uint8
+---@field bUpdateAnimationInEditor uint8
+---@field CachedAnimCurveUidVersion uint16
+---@field LineCheckBoundsScale FVector
+---@field OnConstraintBroken ULuaMulticastDelegateOnConstraintBroken
+---@field SaveBoneSpaceTransfroms ULuaArrayHelper
+---@field ClothingSimulationFactory UClass
+---@field TeleportDistanceThreshold float
+---@field TeleportRotationThreshold float
+---@field OnAnimInitialized ULuaMulticastDelegateOnAnimInitialized
+---@field OnPreAnimClearScriptInstance ULuaMulticastDelegateOnPreAnimClearScriptInstance
+---@field OnCompletePostAnimationEvaluationEnd ULuaMulticastDelegateOnCompletePostAnimationEvaluationEnd
+---@field DynamicMulticastDelegate_OnFinalizeBoneTransform ULuaMulticastDelegateDynamicMulticastDelegate_OnFinalizeBoneTransform
+---@field SequenceToPlay_DEPRECATED UAnimSequence
+---@field AnimToPlay_DEPRECATED UAnimationAsset
+---@field bDefaultLooping_DEPRECATED uint8
+---@field bDefaultPlaying_DEPRECATED uint8
+---@field DefaultPosition_DEPRECATED float
+---@field DefaultPlayRate_DEPRECATED float
+---@field LastPoseTickFrame uint32
+---@field LastPoseTickTime float
+---@field bNeedsQueuedAnimEventsDispatched bool
+---@field bIsNeedUpdate bool
+---@field OnMeshLODChangeDelegate ULuaMulticastDelegateOnMeshLODChangeDelegate
+---@field bSkeletalMeshDirty bool
+---@field BoneRetargetBaseRefMesh USkeletalMesh
+---@field BoneRetargetSource FName
+---@field MeshShiftTransform FTransform
+---@field MeshShiftRefBone FName
+---@field MeshShiftAnchorRefBone FName
+---@field bUseMeshShiftFeature bool
+---@field bOnlyPartOfShiftRefBoneAsRoot bool
+---@field MeshShiftCompensationType EMeshShiftCompensationType
+---@field MeshShiftCompensationBaseSkelComp USkeletalMeshComponent
+---@field AnimOverrideMeshShiftParam FMeshShiftParam
+---@field DynamicBoneScaleFeature_Scale3D FVector
+---@field DynamicBoneScaleFeature_BoneNameList ULuaArrayHelper
+---@field bUseDynamicBoneScaleFeature bool
+---@field bIsOverrideScale bool
+---@field bIsEnableBatchSection bool
+---@field BatchSectionList ULuaArrayHelper
+---@field OriginalMaterials ULuaArrayHelper

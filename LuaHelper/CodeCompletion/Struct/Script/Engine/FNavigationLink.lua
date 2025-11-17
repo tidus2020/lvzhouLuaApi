@@ -1,0 +1,3 @@
+---@class FNavigationLink
+---@field Left FVector
+---@field Right FVector

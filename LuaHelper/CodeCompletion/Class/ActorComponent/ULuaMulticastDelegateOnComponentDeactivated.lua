@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentDeactivated
+---@field Add:fun(Callback:fun(Component:UActorComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Component:UActorComponent),DelegateWrapper:UObject)

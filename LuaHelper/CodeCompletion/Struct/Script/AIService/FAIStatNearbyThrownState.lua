@@ -1,0 +1,8 @@
+---@class FAIStatNearbyThrownState
+---@field ThrownType EAIStatThrownType
+---@field Position FVector
+---@field RemainTime float
+---@field ExplodeTime float
+---@field bOwner bool
+---@field Radius float
+---@field bHeld bool

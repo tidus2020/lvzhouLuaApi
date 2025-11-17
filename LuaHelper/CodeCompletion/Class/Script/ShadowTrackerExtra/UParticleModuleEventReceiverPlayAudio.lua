@@ -1,0 +1,3 @@
+---@class UParticleModuleEventReceiverPlayAudio:UParticleModuleEventReceiverBase
+---@field bUsePSysLocation uint8
+---@field AkAudioEvent UAkAudioEvent

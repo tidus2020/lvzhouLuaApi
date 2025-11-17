@@ -1,0 +1,12 @@
+---@class ASTExtraRevivalFlareGunBullet:ASTExtraFlareGunBullet
+---@field GetTimeLimitRemainingTime:fun():float
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field RevivalPlayer:fun(PlayerController:ASTExtraPlayerController,RevivalLocation:FVector)
+---@field CheckCanRevival:fun():bool
+---@field TimeOverMsgTipID int32
+---@field FailedCallNoRevivalTargetMsgTipID int32
+---@field FailedCallHeightLimitMsgTipID int32
+---@field FailedCallHeightLimitTlog int32
+---@field SuccCallAirDropTlog int32
+---@field LimitTimeEnd float
+---@field WeaponOwnerCharacter ASTExtraBaseCharacter

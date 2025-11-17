@@ -1,0 +1,13 @@
+---@class Leisure_Generator_SendReceiveGroup_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_Add UCanvasPanel
+---@field CanvasPanel_Slot UCanvasPanel
+---@field Image_ShapIcon UImage
+---@field NewButton_Add UNewButton
+---@field NewButton_Expand UNewButton
+---@field NewButton_ShapIcon UNewButton
+---@field TextBlock_AddText UTextBlock
+---@field TextBlock_EventType UTextBlock
+---@field TextBlock_ShapeName UTextBlock
+---@field VerticalBox_Slot UVerticalBox
+---@field WidgetSwitcher_1 UWidgetSwitcher

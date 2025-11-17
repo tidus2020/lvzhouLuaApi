@@ -1,0 +1,3 @@
+---@class UAiServiceSettings:UDeveloperSettings
+---@field ConfigVersion int32
+---@field EquipValueMap ULuaMapHelper

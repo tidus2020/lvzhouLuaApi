@@ -1,0 +1,4 @@
+---@class EAndroidAudio
+---@field Default int32
+---@field OGG int32
+---@field ADPCM int32

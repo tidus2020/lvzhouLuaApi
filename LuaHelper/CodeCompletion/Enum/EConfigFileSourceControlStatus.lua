@@ -1,0 +1,4 @@
+---@class EConfigFileSourceControlStatus
+---@field CFSCS_Unknown int32
+---@field CFSCS_Writable int32
+---@field CFSCS_Locked int32

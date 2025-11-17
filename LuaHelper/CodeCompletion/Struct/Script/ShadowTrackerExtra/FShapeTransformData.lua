@@ -1,0 +1,10 @@
+---@class FShapeTransformData
+---@field Key int32
+---@field TargetShape UStaticMesh
+---@field CameraSpringLength float
+---@field CameraProbeSize float
+---@field MeshOffsetLocation FVector
+---@field bNeedCapsuleCollision bool
+---@field BoxExtent FVector
+---@field CapsuleRadius float
+---@field CapsuleHeight float

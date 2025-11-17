@@ -1,0 +1,3 @@
+---@class FSuperHumanOptionalData
+---@field Items ULuaArrayHelper
+---@field Index int32

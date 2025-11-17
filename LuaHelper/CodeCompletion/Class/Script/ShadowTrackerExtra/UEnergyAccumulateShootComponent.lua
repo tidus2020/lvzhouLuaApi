@@ -1,0 +1,25 @@
+---@class UEnergyAccumulateShootComponent:UNormalProjectileComponent
+---@field GetEnergyPercentByShootId:fun(ShootId:int32):float
+---@field IsMaxEnergy:fun():bool
+---@field GetAccEnergyPercentForAnim:fun():float
+---@field StartAccMinThreshold float
+---@field ReachMaxAccTime float
+---@field BulletNumPerShoot int32
+---@field BulletImpactDamageEnergy int32
+---@field MaxOffsetShootDegree float
+---@field BulletNumPerShootMaxEnergy int32
+---@field ComsumeBulletNumPerShootMaxEnergy int32
+---@field BulletImpactDamageMaxEnergy int32
+---@field EnergyBulletTemplate UClass
+---@field MaxEnergyBulletTemplate UClass
+---@field PreShootWeaponStateToChange EFreshWeaponStateType
+---@field bSpawnBulletOnSimulateClients bool
+---@field bForceNoRangeAttenuat bool
+---@field CurAccEnergyPercent float
+---@field NormalBulletCacheList ULuaArrayHelper
+---@field EnergyBulletCacheList ULuaArrayHelper
+---@field MaxEnergyBulletCacheList ULuaArrayHelper
+---@field DebugShootDir FRotator
+---@field DebugShootMomentMuzzlePos FVector
+---@field DebugAccEnergyPercent float
+---@field bEnableDebugParam bool

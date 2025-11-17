@@ -1,0 +1,8 @@
+---@class FAIMoveTurnInPlaceConfig
+---@field StartAngle float
+---@field TurnLeftAnimMontageSoftPtr UAnimMontage
+---@field TurnRightAnimMontageSoftPtr UAnimMontage
+---@field TurnAnimLength float
+---@field TurnFinishWaitTime float
+---@field TurnLeftAnimMontagePtr UAnimMontage
+---@field TurnRightAnimMontagePtr UAnimMontage

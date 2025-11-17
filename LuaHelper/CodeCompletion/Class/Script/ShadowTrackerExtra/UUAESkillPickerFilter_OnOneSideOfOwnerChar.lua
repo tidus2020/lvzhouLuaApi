@@ -1,0 +1,3 @@
+---@class UUAESkillPickerFilter_OnOneSideOfOwnerChar:UUTSkillPickerFilter
+---@field bOnLeftOfOwner uint8
+---@field bOnRightOfOwner uint8

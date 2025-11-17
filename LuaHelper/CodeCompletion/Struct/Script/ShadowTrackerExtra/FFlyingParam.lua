@@ -1,0 +1,5 @@
+---@class FFlyingParam
+---@field FlyingSpeed float
+---@field FlyingDirection FVector
+---@field AirPlaneSpawnServerTime float
+---@field AirPlaneSpawnLoc FVector

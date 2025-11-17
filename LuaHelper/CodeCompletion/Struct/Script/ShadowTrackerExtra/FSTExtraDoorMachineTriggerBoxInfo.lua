@@ -1,0 +1,3 @@
+---@class FSTExtraDoorMachineTriggerBoxInfo
+---@field BoxTransform FTransform
+---@field BoxExtent FVector

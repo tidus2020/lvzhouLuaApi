@@ -1,0 +1,2 @@
+---@class UGameTableCheck_WorldCheck:UGameTableCheck_FileExist
+---@field WorldCheckList ULuaArrayHelper

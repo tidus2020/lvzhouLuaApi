@@ -1,0 +1,5 @@
+---@class FCustomMovementSequenceParams
+---@field bEnableSlide bool
+---@field bKeepFloor bool
+---@field MoveModeOnExit EMovementMode
+---@field bShouldSkipReplicateMovement bool

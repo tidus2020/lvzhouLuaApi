@@ -1,0 +1,5 @@
+---@class UMeleeAttackDamageStrategy_ClientCalcPeriodicSamplingTrans:UMeleeAttackDamageStrategy_ClientCalcPeriodicCommon
+---@field SetMeleeAttackExtractDataAsset:fun(InExtractAsset:UMeleeAttackExtractDataAsset)
+---@field SetDamageSampleRate:fun(InDamageSampleRate:float)
+---@field DamageSampleRate float
+---@field CurExtractAsset UMeleeAttackExtractDataAsset

@@ -1,0 +1,6 @@
+---@class EAiModelLogicType
+---@field EAMLT_None int32
+---@field EAMLT_Tdm int32
+---@field EAMLT_TdmBad int32
+---@field EAMLT_Sa int32
+---@field EAMLT_SaBad int32

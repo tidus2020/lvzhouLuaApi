@@ -1,0 +1,16 @@
+---@class UFC_StandByIdleAnim:UFeatureCustomModule
+---@field OnEmoteAnimFinished:fun(EmoteIndex:int32,StopReason:int32)
+---@field HandlePlayerPickUp:fun(SelfRef:ASTExtraBaseCharacter)
+---@field AsyncAnimStandbyCallback:fun(retAsset:UAnimationAsset)
+---@field InterrupteStandbyAnim_AnimListChange:fun(EventMsg:FName)
+---@field InterrupteStandbyAnim_PostDamage:fun(SelfRef:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field InterrupteStandbyAnim:fun(SelfRef:ASTExtraBaseCharacter)
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field StandbyAnimTimeInterval_Config float
+---@field StandbyAnimPawnStateExclusion ULuaArrayHelper
+---@field StandyAnimType ULuaMapHelper
+---@field StandbyGameModeType ULuaArrayHelper
+---@field AllowStandbyAnimWeaponTypes ULuaArrayHelper
+---@field CurMapID int32
+---@field CurStandbyAnimMontage UAnimMontage
+---@field DanceEmoteIdArray ULuaArrayHelper

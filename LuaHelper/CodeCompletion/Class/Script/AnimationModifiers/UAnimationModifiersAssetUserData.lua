@@ -1,0 +1,2 @@
+---@class UAnimationModifiersAssetUserData:UAssetUserData
+---@field AnimationModifierInstances ULuaArrayHelper

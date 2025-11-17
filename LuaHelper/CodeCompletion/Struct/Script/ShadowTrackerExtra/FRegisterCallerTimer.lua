@@ -1,0 +1,4 @@
+---@class FRegisterCallerTimer
+---@field waveIndex int32
+---@field times ULuaArrayHelper
+---@field Caller AActor

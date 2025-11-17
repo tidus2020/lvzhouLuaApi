@@ -1,0 +1,4 @@
+---@class FUGCMSerializeVersionConfig
+---@field Guid FGuid
+---@field Version int32
+---@field FriendlyName FName

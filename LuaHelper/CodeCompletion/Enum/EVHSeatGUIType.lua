@@ -1,0 +1,6 @@
+---@class EVHSeatGUIType
+---@field EVHSeatGUIType_NoSeat int32
+---@field EVHSeatGUIType_Empty int32
+---@field EVHSeatGUIType_Other int32
+---@field EVHSeatGUIType_Self int32
+---@field EVHSeatGUIType_Max int32

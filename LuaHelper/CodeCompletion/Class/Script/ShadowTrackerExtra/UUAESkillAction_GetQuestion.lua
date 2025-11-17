@@ -1,0 +1,1 @@
+---@class UUAESkillAction_GetQuestion:UUAESkillAction

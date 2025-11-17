@@ -1,0 +1,6 @@
+---@class FFlyingSkillLimit
+---@field ImportantMaxSpeed uint32
+---@field SkillMaxDistance uint32
+---@field SkillMaxDistanceBack uint32
+---@field SkillReportDist uint32
+---@field bPullBackWhileReach bool

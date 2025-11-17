@@ -1,0 +1,4 @@
+---@class FMonsterStunAttrModitfyConfig
+---@field ModifyAttr FString
+---@field Op EAttrOperator
+---@field ModifyValue float

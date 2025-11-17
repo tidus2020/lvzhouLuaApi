@@ -1,0 +1,3 @@
+---@class UMovieSceneWidgetMaterialTrack:UMovieSceneMaterialTrack
+---@field BrushPropertyNamePath ULuaArrayHelper
+---@field TrackName FName

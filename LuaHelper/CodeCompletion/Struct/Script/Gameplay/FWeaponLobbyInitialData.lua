@@ -1,0 +1,2 @@
+---@class FWeaponLobbyInitialData
+---@field BulletTrackSkinList ULuaArrayHelper

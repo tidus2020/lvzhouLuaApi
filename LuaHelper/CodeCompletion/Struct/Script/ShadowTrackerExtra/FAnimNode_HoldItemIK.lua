@@ -1,0 +1,6 @@
+---@class FAnimNode_HoldItemIK
+---@field StandardPose FComponentSpacePoseLink
+---@field TargetBone FBoneReference
+---@field ItemBone FBoneReference
+---@field IKRootBone FBoneReference
+---@field FabrikIKNode FAnimNode_Fabrik

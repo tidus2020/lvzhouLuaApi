@@ -1,0 +1,10 @@
+---@class UCharaStatComp:UActorComponent
+---@field GetRecentlySuspectMove:fun():bool
+---@field GetRecentlyPackDelayMove:fun():bool
+---@field PackStatusCon FPackageStatusController
+---@field MovePackageStackStat FMovePackageStackStat
+---@field PackOrderStatusCon FPackgeOrderStatusController
+---@field PackDelayStatusCon FPackDelayStatusController
+---@field CharacterStatMoveDelay FCharacterStatMoveDelay
+---@field MovePackLostRecord FMovePackLostRecord
+---@field MovePackStackRecord FMovePackStackRecord

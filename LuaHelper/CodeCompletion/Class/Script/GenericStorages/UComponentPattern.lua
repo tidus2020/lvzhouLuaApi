@@ -1,0 +1,3 @@
+---@class UComponentPattern:UBlueprintFunctionLibrary
+---@field EachComponent fun(WorldContextObj:UObject,Class:UClass,OnEachComp:ULuaDelegateOnEachComp)
+---@field OnEachComponentAction__DelegateSignature:fun(Comp:UActorComponent)

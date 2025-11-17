@@ -1,0 +1,1 @@
+---@class BP_WEP_TitanSword_AnimList_C:UUAECharacterAnimListComponent

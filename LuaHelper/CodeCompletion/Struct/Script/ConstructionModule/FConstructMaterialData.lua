@@ -1,0 +1,5 @@
+---@class FConstructMaterialData
+---@field AllowedMaterialIDs ULuaSetHelper
+---@field MinNormalAllowence FRotator
+---@field MaxNormalAllowence FRotator
+---@field MaterialIndex int32

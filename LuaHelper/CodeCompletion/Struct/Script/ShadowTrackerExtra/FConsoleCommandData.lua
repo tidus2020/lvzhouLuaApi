@@ -1,0 +1,4 @@
+---@class FConsoleCommandData
+---@field DataName FName
+---@field DataCommand FString
+---@field DataPriority int32

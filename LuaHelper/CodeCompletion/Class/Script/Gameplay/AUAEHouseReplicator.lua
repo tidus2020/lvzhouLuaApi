@@ -1,0 +1,7 @@
+---@class AUAEHouseReplicator:AUAENetActor
+---@field BroadcastWindowRepDataUpdated:fun(InRepData:FUAEWindowRepData)
+---@field WindowLoadDistanceSquared float
+---@field WindowLoadDistanceSquaredOnVeryLowDevice float
+---@field WindowLoadDistanceSquaredOnServer float
+---@field WindowList ULuaArrayHelper
+---@field WindowComponents ULuaMapHelper

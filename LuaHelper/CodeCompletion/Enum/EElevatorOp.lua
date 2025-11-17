@@ -1,0 +1,4 @@
+---@class EElevatorOp
+---@field EElevator_None int32
+---@field EElevator_Up int32
+---@field EElevator_Down int32

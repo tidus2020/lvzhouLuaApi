@@ -1,0 +1,5 @@
+---@class FBlendParameter
+---@field DisplayName FString
+---@field Min float
+---@field Max float
+---@field GridNum int32

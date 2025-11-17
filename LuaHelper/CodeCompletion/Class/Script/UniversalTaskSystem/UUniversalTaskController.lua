@@ -1,0 +1,19 @@
+---@class UUniversalTaskController:UActorComponent
+---@field TriggerTaskEvent:fun(TaskID:int32,EventName:FString)
+---@field TriggerOccupyEvent:fun(TaskID:int32)
+---@field OnTaskDoneNotify:fun(TaskId:int32)
+---@field OnClientReceiveOwnerManager:fun()
+---@field OnRep_OwnerManager:fun()
+---@field OnRep_ReplicatedTaskList:fun()
+---@field HasTask:fun(TaskID:int32):bool
+---@field GetTaskNumber:fun():int32
+---@field AddNewTaskForPlayer:fun(TaskID:int32,TaskTypeID:int32,Progress:int32,TargetProgress:int32,ExtraInfo:FString)
+---@field GetOwnerTaskMgr:fun():AUniversalTaskMgr
+---@field GetTaskBlackboardByTaskID:fun(TaskID:int32):UUniversalTaskBlackboard
+---@field Initialize:fun(TaskMgr:AUniversalTaskMgr)
+---@field OnNotifyTaskInfo ULuaMulticastDelegateOnNotifyTaskInfo
+---@field AutoTriggerEventRecord ULuaMapHelper
+---@field ReplicatedTaskList ULuaArrayHelper
+---@field OwnerManager AUniversalTaskMgr
+---@field TaskBlackboardMap ULuaMapHelper
+---@field TaskProgressRecord ULuaMapHelper

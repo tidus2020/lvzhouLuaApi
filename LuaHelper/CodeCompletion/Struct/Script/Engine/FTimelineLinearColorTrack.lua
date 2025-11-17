@@ -1,0 +1,6 @@
+---@class FTimelineLinearColorTrack
+---@field LinearColorCurve UCurveLinearColor
+---@field InterpFunc ULuaDelegateInterpFunc
+---@field TrackName FName
+---@field LinearColorPropertyName FName
+---@field LinearColorProperty UStructProperty

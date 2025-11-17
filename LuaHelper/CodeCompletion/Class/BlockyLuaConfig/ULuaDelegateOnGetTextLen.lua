@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGetTextLen
+---@field Add:fun(Callback:fun(text:FText,ReturnValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(text:FText,ReturnValue:int32),DelegateWrapper:UObject)

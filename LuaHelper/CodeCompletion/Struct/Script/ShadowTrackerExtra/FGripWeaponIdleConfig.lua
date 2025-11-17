@@ -1,0 +1,3 @@
+---@class FGripWeaponIdleConfig
+---@field GenderType EFlowLightGenderType
+---@field GripWeaponIdle UAnimationAsset

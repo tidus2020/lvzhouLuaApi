@@ -1,0 +1,6 @@
+---@class FPropertyEntry
+---@field Property EMaterialProperty
+---@field bUseCustomSize bool
+---@field CustomSize FIntPoint
+---@field bUseConstantValue bool
+---@field ConstantValue float

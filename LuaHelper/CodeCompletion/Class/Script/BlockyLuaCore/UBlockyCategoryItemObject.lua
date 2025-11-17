@@ -1,0 +1,16 @@
+---@class UBlockyCategoryItemObject:UObject
+---@field GetSelectedIconBrush:fun():FSlateBrush
+---@field GetIconBrush:fun():FSlateBrush
+---@field Name FText
+---@field Type FString
+---@field MenuType FString
+---@field Items ULuaArrayHelper
+---@field AddItems ULuaArrayHelper
+---@field DelItems ULuaArrayHelper
+---@field Presets ULuaArrayHelper
+---@field Visible bool
+---@field ShowNum bool
+---@field Brush UBrushData
+---@field BrushSelected UBrushData
+---@field Blackboard UBlackboardDefiner
+---@field bIsPlayerBlackboard bool

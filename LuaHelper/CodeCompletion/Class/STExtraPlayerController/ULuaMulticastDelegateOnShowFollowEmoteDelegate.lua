@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowFollowEmoteDelegate
+---@field Add:fun(Callback:fun(bIsVisible:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsVisible:bool),DelegateWrapper:UObject)

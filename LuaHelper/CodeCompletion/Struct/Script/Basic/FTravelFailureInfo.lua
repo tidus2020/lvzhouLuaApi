@@ -1,0 +1,3 @@
+---@class FTravelFailureInfo
+---@field World UWorld
+---@field ErrorMessage FString

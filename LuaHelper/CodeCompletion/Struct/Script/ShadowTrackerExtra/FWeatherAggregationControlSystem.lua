@@ -1,0 +1,4 @@
+---@class FWeatherAggregationControlSystem
+---@field AggregationRTList ULuaArrayHelper
+---@field MemberList ULuaArrayHelper
+---@field MaxRunID int32

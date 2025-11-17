@@ -1,0 +1,4 @@
+---@class UMaterialExpressionScalarParameter:UMaterialExpressionParameter
+---@field DefaultValue float
+---@field SliderMin float
+---@field SliderMax float

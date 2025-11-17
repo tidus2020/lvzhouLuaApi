@@ -1,0 +1,1 @@
+---@class UBTTask_FindAndPickItem:UBTTask_MagicMove

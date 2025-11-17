@@ -1,0 +1,4 @@
+---@class FAngledSightRepData
+---@field AngledSightType EAngledSightType
+---@field IsOnlyTurn bool
+---@field WeaponInstanceID int64

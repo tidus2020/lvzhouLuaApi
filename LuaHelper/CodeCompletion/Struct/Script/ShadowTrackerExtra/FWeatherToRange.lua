@@ -1,0 +1,2 @@
+---@class FWeatherToRange
+---@field Ranges ULuaArrayHelper

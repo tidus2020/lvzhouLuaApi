@@ -1,0 +1,45 @@
+---@class UPersistEffectBase:UBasicPersistEffect
+---@field GetWorld:fun():UWorld
+---@field GetOwnerComponent:fun():UPersistBaseComponent @获取PersistEffect所属的组件; 生效范围: 服务器&客户端
+---@field GetOwnerSafety:fun():UPersistBaseComponent
+---@field GetOwnerActor:fun():AActor @获取PersistEffect所属的Actor; 生效范围: 服务器&客户端
+---@field GetNetOwnerActor:fun():AActor
+---@field GetTags:fun(ReturnValue:FGameplayTagContainer)
+---@field GetDebugString_BP:fun():FString
+---@field GetRemainingTime:fun():float @获取剩余时间; @return 剩余时间
+---@field HasTag:fun(Tag:FGameplayTag):bool @检查当前技能或Buff是否有某个类型的Tag; 生效范围SC; @param Tag 要检查的Tag; @return 是否有对应的Tag
+---@field GetSource:fun():UObject
+---@field SetSource:fun(InSource:UObject)
+---@field GetTimeStamp:fun():float @获取当前服务器时间戳; 生效范围: 服务器&客户端
+---@field GetStartTimeStamp:fun():float
+---@field SetStartTimeStamp:fun(Time:float)
+---@field GetApplyTime:fun():float @获取PersistEffect的生效时间; 生效范围: 服务器&客户端
+---@field SetApplyTime:fun(Time:float) @设置PersistEffect的生效时间; 生效范围: 服务器
+---@field CheckFinished:fun():bool
+---@field IsNeedTick:fun():bool
+---@field SetTickEnable:fun(bEnable:bool) @设置PersistEffect是否每帧执行Tick函数，在服务器调用只会开启服务器的Tick，在客户端调用只会开启客户端的Tick; 生效范围: 服务器&客户端
+---@field Cancle:fun(Reason:EPersistEffectUnApplyReason):bool
+---@field Cancel:fun(Reason:EPersistEffectUnApplyReason):bool
+---@field RefreshVaildTime:fun()
+---@field RefreshValidTime:fun() @刷新PersistEffect的生效时间; 生效范围: 服务器
+---@field IsAutonomous:fun(bConsiderObReplay:bool):bool @检查当前对象是否运行在主控客户端; 生效范围: 服务器&客户端; @param bConsiderObReplay 是否包含观战和回放时的主控端; @return 否运行在主控客户端
+---@field HasAuthority:fun():bool @检查当前对象是否运行在服务器端; 生效范围: 服务器&客户端; @return 否运行在服务器端
+---@field SetCustomEffectTickEnabled:fun(bEnabled:bool)
+---@field UseCustomTickFunction:fun():bool
+---@field CanApply:fun(OwnerActor:AActor):bool
+---@field bUseCustomTickFunction bool
+---@field PersistEffectTickFunction FPersistEffectTickFunction
+---@field ApplyTime float
+---@field BuffTags FGameplayTagContainer
+---@field PETags FGameplayTagContainer
+---@field bUseApplyWhitelist bool
+---@field Whitelist_PawnState ULuaArrayHelper
+---@field DelayDestroy bool
+---@field bNetUpdatePostNetReceive bool
+---@field TargetDuringTime float
+---@field Owner UPersistBaseComponent
+---@field Source UObject
+---@field ApplyStartTime float
+---@field ApplyVaildTime float
+---@field OnCanclePersistEffect ULuaMulticastDelegateOnCanclePersistEffect
+---@field OnUnApplyPersistEffectEvent ULuaMulticastDelegateOnUnApplyPersistEffectEvent

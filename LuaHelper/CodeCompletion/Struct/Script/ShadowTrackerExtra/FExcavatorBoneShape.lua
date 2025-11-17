@@ -1,0 +1,6 @@
+---@class FExcavatorBoneShape
+---@field IsWheel bool
+---@field ShapeIndex int32
+---@field OriginRelativeTransformToBone FTransform
+---@field OriginRelativeTransformToRoot FTransform
+---@field RelativeTransformToRoot FTransform

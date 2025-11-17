@@ -1,0 +1,3 @@
+---@class FAxis
+---@field Axis FVector
+---@field bInLocalSpace bool

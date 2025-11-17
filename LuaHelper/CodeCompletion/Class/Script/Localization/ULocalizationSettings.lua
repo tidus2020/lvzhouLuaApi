@@ -1,0 +1,5 @@
+---@class ULocalizationSettings:UObject
+---@field EngineTargetSet ULocalizationTargetSet
+---@field EngineTargetsSettings ULuaArrayHelper
+---@field GameTargetSet ULocalizationTargetSet
+---@field GameTargetsSettings ULuaArrayHelper

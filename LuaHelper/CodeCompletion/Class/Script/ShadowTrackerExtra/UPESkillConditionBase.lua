@@ -1,0 +1,5 @@
+---@class UPESkillConditionBase:UPESkillExtConditionBase
+---@field TriggerEvents:fun(TriggerEvent:UPESkillEventBase)
+---@field ConditionCompareType EPEConditionCompareType
+---@field ConditionResultType EPEConditionResultType
+---@field OwnerSkill UPersistEffectSkill

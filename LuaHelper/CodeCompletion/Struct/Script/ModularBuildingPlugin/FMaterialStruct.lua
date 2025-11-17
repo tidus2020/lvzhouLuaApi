@@ -1,0 +1,3 @@
+---@class FMaterialStruct
+---@field Material UMaterialInterface
+---@field SlotName FString

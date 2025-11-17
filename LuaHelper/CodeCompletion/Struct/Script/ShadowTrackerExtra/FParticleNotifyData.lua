@@ -1,0 +1,5 @@
+---@class FParticleNotifyData
+---@field Loc FVector
+---@field Type ManagerParticleType
+---@field BisActive bool
+---@field ExintTag int32

@@ -1,0 +1,3 @@
+---@class UTrueSightReportAnalysisAntiCheat:UTrueSightReportAnalysisBase
+---@field bIgnoreSingleLineTrace bool
+---@field IgnoreInSingleWallLocations bool

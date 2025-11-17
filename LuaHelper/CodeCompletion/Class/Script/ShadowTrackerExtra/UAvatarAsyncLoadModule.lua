@@ -1,0 +1,3 @@
+---@class UAvatarAsyncLoadModule:UAvatarModule
+---@field GetCallbackDelay:fun(AvatarType:FAsyncCallbackKey):float
+---@field CallbackMaxDelay ULuaMapHelper

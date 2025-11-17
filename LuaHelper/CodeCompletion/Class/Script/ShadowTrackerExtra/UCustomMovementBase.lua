@@ -1,0 +1,90 @@
+---@class UCustomMovementBase:UObject
+---@field IsGetCustomVelocityZDelegateBind:fun():bool
+---@field BindGetCustomVelocityZDelegate:fun(bBind:bool,InObject:UObject,InFunctionName:FName)
+---@field OnExit_BP:fun(NewMovementMode:EMovementMode,NewCustomMode:int32)
+---@field OnEnter_BP:fun(PrevMovementMode:EMovementMode,PrevCustomMode:int32)
+---@field GetCustomMoveFlag:fun():ECustomFlyingMoveFlag
+---@field SetCustomMoveFlag:fun(Flag:ECustomFlyingMoveFlag):bool
+---@field CanBeInterruptByMovemode:fun(ClientMode:EMovementMode,ClientCustomMode:uint8,CompressedMoveFlags:uint8):bool
+---@field GetGravity:fun():float
+---@field SetMaxSpeedScale:fun(ScaleValue:float)
+---@field ShouldLand:fun():bool
+---@field SetSkillID:fun(NewSkillID:int32)
+---@field ShouldForceSkipSimulatePredict:fun():bool
+---@field ShouldForceSimulatePredict:fun():bool
+---@field ShouldSkipReplicateMovement:fun():bool
+---@field CustomGetMaxAcceleration:fun():bool
+---@field CustomCalcVelocity:fun():bool
+---@field CanExceedMaxSpeed:fun():bool
+---@field CanTrustClientMovementMode:fun():bool
+---@field IgnoreWalkSpeedCurve:fun():bool
+---@field IsMovingOnGround:fun():bool
+---@field GetCDInfo:fun(ID:ECustomMovmentModeCD):FCustomMovementCDInfo
+---@field OnRep_CustomMovementSimulateRepData:fun()
+---@field OnRep_CustomMovementRepData:fun()
+---@field DoRepSimulatorMovementData:fun()
+---@field DoRepMovementData:fun()
+---@field ResetCDTime:fun(ID:ECustomMovmentModeCD)
+---@field GetCDPercent:fun(ID:ECustomMovmentModeCD):float
+---@field GetCDTime:fun(ID:ECustomMovmentModeCD):float
+---@field SetCDRemainingTime:fun(ID:ECustomMovmentModeCD,Time:float)
+---@field GetCDRemainingTime:fun(ID:ECustomMovmentModeCD):float
+---@field bDefaultInit bool
+---@field bTickable bool
+---@field bIsMovingOnGround bool
+---@field bIgnoreWalkSpeedCurve bool
+---@field CDReplicateFrequency float
+---@field bCanExceedMaxSpeed bool
+---@field MaxSpeed float
+---@field MaxSpeedScale float
+---@field bRecalcRealVelocity bool
+---@field bCustomCalcVelocity bool
+---@field bCustomGetMaxAcceleration bool
+---@field MaxAcceleration float
+---@field BrakingDecelerationOverride float
+---@field ForcePositionClearAccTime float
+---@field bCanTrustClientMovementMode bool
+---@field bCanBeInterruptByMovemode bool
+---@field SetMoveModeRole ENetRole
+---@field AllowMovemodeNotMatchTime float
+---@field KeepCurrentMoveTime float
+---@field ExitCurrentMoveTime float
+---@field bShouldSkipReplicateMovement bool
+---@field bForceSimulatePredict bool
+---@field bForceSkipSimulatePredict bool
+---@field bShouldLand bool
+---@field bShouldTakeFallingDamage bool
+---@field bCanCombineMove bool
+---@field bCombineNotRevertMove bool
+---@field bEnableDSFastMove bool
+---@field bMoveIgnorePawn bool
+---@field bEnablePawnImpact bool
+---@field ImpactForceZAngle float
+---@field ImpactForce float
+---@field bEnableAnticheatOverride bool
+---@field bEnableAntiCheat bool
+---@field AllowablePositionError float
+---@field CheckPassWallShapeShrinkScale float
+---@field bPassWallAdjustmentAfterMovement bool
+---@field bServerPriorityControl bool
+---@field bCustomServerCheckClientError bool
+---@field bEnableSecondCollision bool
+---@field SecondCollisionComponentClass UClass
+---@field SecondCollisionComponent UPrimitiveComponent
+---@field SecondCollisionOffset FVector
+---@field CDCfgs ULuaArrayHelper
+---@field MainCDID ECustomMovmentModeCD
+---@field SkillID int32
+---@field CustomMovementMode ECustomMovmentMode
+---@field CanEnterMovementDelegate ULuaDelegateCanEnterMovementDelegate
+---@field GetEnterVelocityDelegate ULuaDelegateGetEnterVelocityDelegate
+---@field GetCustomVelocityXYDelegate ULuaDelegateGetCustomVelocityXYDelegate
+---@field GetCustomVelocityZDelegate ULuaDelegateGetCustomVelocityZDelegate
+---@field GetCustomVelocityZModifyDelegate ULuaDelegateGetCustomVelocityZModifyDelegate
+---@field OnMovedDelegate ULuaMulticastDelegateOnMovedDelegate
+---@field OnEnterMovementDelegate ULuaMulticastDelegateOnEnterMovementDelegate
+---@field OnExitMovementDelegate ULuaMulticastDelegateOnExitMovementDelegate
+---@field MovementOwner USTCharacterMovementComponentBase
+---@field CharacterOwner ACharacter
+---@field MoveTime float
+---@field StartMovementRequestParam FCustomMovementRequestParam

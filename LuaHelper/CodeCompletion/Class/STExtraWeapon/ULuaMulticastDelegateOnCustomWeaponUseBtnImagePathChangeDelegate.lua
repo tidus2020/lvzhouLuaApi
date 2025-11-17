@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCustomWeaponUseBtnImagePathChangeDelegate
+---@field Add:fun(Callback:fun(Weapon:ASTExtraWeapon,ImagePath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Weapon:ASTExtraWeapon,ImagePath:FString),DelegateWrapper:UObject)

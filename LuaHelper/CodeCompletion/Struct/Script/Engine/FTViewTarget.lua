@@ -1,0 +1,4 @@
+---@class FTViewTarget
+---@field Target AActor
+---@field POV FMinimalViewInfo
+---@field PlayerState APlayerState

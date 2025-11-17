@@ -1,0 +1,108 @@
+---@class UUserWidget:UWidget
+---@field GetCacheLayerId:fun():int32
+---@field NewWidgetObjectBP fun(Outer:UObject,UserWidgetClass:UClass):UUserWidget
+---@field IsPlayingAnimation:fun():bool
+---@field GetVariableWidgetFromName:fun(Name:FName):UWidget
+---@field GetWidgetFromName:fun(Name:FName):UWidget
+---@field PlaySound:fun(SoundToPlay:USoundBase)
+---@field IsAnimationPlayingForward:fun(InAnimation:UWidgetAnimation):bool
+---@field ReverseAnimation:fun(InAnimation:UWidgetAnimation)
+---@field SetPlaybackSpeed:fun(InAnimation:UWidgetAnimation,PlaybackSpeed:float)
+---@field SetNumLoopsToPlay:fun(InAnimation:UWidgetAnimation,NumLoopsToPlay:int32)
+---@field IsAnyAnimationPlaying:fun():bool
+---@field IsAnimationPlaying:fun(InAnimation:UWidgetAnimation):bool
+---@field GetAnimationCurrentTime:fun(InAnimation:UWidgetAnimation):float
+---@field PauseAnimation:fun(InAnimation:UWidgetAnimation):float
+---@field JumpAnimation:fun(InAnimation:UWidgetAnimation,JumpAtTime:float)
+---@field StopAnimation:fun(InAnimation:UWidgetAnimation)
+---@field PlayAnimationTo:fun(InAnimation:UWidgetAnimation,StartAtTime:float,EndAtTime:float,NumLoopsToPlay:int32,PlayMode:EUMGSequencePlayMode,PlaybackSpeed:float)
+---@field PlayAnimation:fun(InAnimation:UWidgetAnimation,StartAtTime:float,NumLoopsToPlay:int32,PlayMode:EUMGSequencePlayMode,PlaybackSpeed:float)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field SetForegroundColor:fun(InForegroundColor:FSlateColor)
+---@field SetColorAndOpacity:fun(InColorAndOpacity:FLinearColor)
+---@field BindToAnimationEvent:fun(Animation:UWidgetAnimation,Delegate:ULuaDelegateDelegate,AnimationEvent:EWidgetAnimationEvent,UserTag:FName)
+---@field UnbindAllFromAnimationFinished:fun(Animation:UWidgetAnimation)
+---@field UnbindFromAnimationFinished:fun(Animation:UWidgetAnimation,Delegate:ULuaDelegateDelegate)
+---@field BindToAnimationFinished:fun(Animation:UWidgetAnimation,Delegate:ULuaDelegateDelegate)
+---@field UnbindAllFromAnimationStarted:fun(Animation:UWidgetAnimation)
+---@field UnbindFromAnimationStarted:fun(Animation:UWidgetAnimation,Delegate:ULuaDelegateDelegate)
+---@field BindToAnimationStarted:fun(Animation:UWidgetAnimation,Delegate:ULuaDelegateDelegate)
+---@field GetTypedChildrenOfWidget:fun(Parent:UWidget,Type:FString,Children:ULuaArrayHelper):ULuaArrayHelper
+---@field OnMouseCaptureLost:fun()
+---@field OnMotionDetected:fun(MyGeometry:FGeometry,InMotionEvent:FMotionEvent):FEventReply
+---@field OnTouchEnded:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchMoved:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchGesture:fun(MyGeometry:FGeometry,GestureEvent:FPointerEvent):FEventReply
+---@field OnDrop:fun(MyGeometry:FGeometry,PointerEvent:FPointerEvent,Operation:UDragDropOperation):bool
+---@field OnDragOver:fun(MyGeometry:FGeometry,PointerEvent:FPointerEvent,Operation:UDragDropOperation):bool
+---@field OnDragLeave:fun(PointerEvent:FPointerEvent,Operation:UDragDropOperation)
+---@field OnDragEnter:fun(MyGeometry:FGeometry,PointerEvent:FPointerEvent,Operation:UDragDropOperation)
+---@field OnDragCancelled:fun(PointerEvent:FPointerEvent,Operation:UDragDropOperation)
+---@field OnDragDetected:fun(MyGeometry:FGeometry,PointerEvent:FPointerEvent,Operation:UDragDropOperation):UDragDropOperation
+---@field OnMouseButtonDoubleClick:fun(InMyGeometry:FGeometry,InMouseEvent:FPointerEvent):FEventReply
+---@field OnMouseWheel:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnMouseLeave:fun(MouseEvent:FPointerEvent)
+---@field OnMouseEnter:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent)
+---@field OnMouseMove:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnMouseButtonUp:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnPreviewMouseButtonDown:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnMouseButtonDown:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnAnalogValueChanged:fun(MyGeometry:FGeometry,InAnalogInputEvent:FAnalogInputEvent):FEventReply
+---@field OnKeyUp:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field OnKeyDown:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field OnPreviewKeyDown:fun(MyGeometry:FGeometry,InKeyEvent:FKeyEvent):FEventReply
+---@field OnKeyChar:fun(MyGeometry:FGeometry,InCharacterEvent:FCharacterEvent):FEventReply
+---@field OnRemovedFromFocusPath:fun(InFocusEvent:FFocusEvent)
+---@field OnAddedToFocusPath:fun(InFocusEvent:FFocusEvent)
+---@field OnFocusLost:fun(InFocusEvent:FFocusEvent)
+---@field OnFocusReceived:fun(MyGeometry:FGeometry,InFocusEvent:FFocusEvent):FEventReply
+---@field IsInteractable:fun():bool
+---@field OnPaint:fun(Context:FPaintContext)
+---@field Tick:fun(MyGeometry:FGeometry,InDeltaTime:float)
+---@field Destruct:fun()
+---@field Construct:fun()
+---@field PreConstruct:fun(IsDesignTime:bool)
+---@field GetOwningPlayerPawn:fun():APawn
+---@field SetOwningPlayer:fun(LocalPlayerController:APlayerController)
+---@field SetOwningLocalPlayer:fun(LocalPlayer:ULocalPlayer)
+---@field GetOwningLocalPlayer:fun():ULocalPlayer
+---@field IsInViewport:fun():bool
+---@field GetIsVisible:fun():bool
+---@field GetAlignmentInViewport:fun():FVector2D
+---@field GetAnchorsInViewport:fun():FAnchors
+---@field SetAlignmentInViewport:fun(Alignment:FVector2D)
+---@field SetAnchorsInViewport:fun(Anchors:FAnchors)
+---@field SetOffsetsInViewport:fun(Margin:FMargin)
+---@field SetDesiredSizeInViewport:fun(Size:FVector2D)
+---@field SetPositionInViewport:fun(Position:FVector2D,bRemoveDPIScale:bool)
+---@field GetZOrderOfViewportWidget:fun():int32
+---@field RemoveFromViewport:fun()
+---@field AddToPlayerScreen:fun(ZOrder:int32):bool
+---@field AddToViewport:fun(ZOrder:int32)
+---@field ColorAndOpacity FLinearColor
+---@field ColorAndOpacityDelegate ULuaDelegateColorAndOpacityDelegate
+---@field ForegroundColor FSlateColor
+---@field ForegroundColorDelegate ULuaDelegateForegroundColorDelegate
+---@field Padding FMargin
+---@field ActiveSequencePlayers ULuaArrayHelper
+---@field StoppedSequencePlayers ULuaArrayHelper
+---@field NamedSlotBindings ULuaArrayHelper
+---@field WidgetTree UWidgetTree
+---@field bOptimiseAnimation bool
+---@field bNoBubbleUpEvent bool
+---@field DesignTimeSize FVector2D
+---@field DesignSizeMode EDesignPreviewSizeMode
+---@field PaletteCategory FText
+---@field PreviewBackground UTexture2D
+---@field Priority int32
+---@field bSupportsKeyboardFocus_DEPRECATED uint8
+---@field bIsFocusable uint8
+---@field bStopAction uint8
+---@field CanDisableDrag uint8
+---@field bCanEverTick uint8
+---@field bCanEverPaint uint8
+---@field bCookedWidgetTree uint8
+---@field WidgetSkinProxy UObject
+---@field InputComponent UInputComponent
+---@field AnimationCallbacks ULuaArrayHelper

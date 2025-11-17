@@ -1,0 +1,2 @@
+---@class UK2Node_CallFunctionOnMember:UK2Node_CallFunction
+---@field MemberVariableToCallOn FMemberReference

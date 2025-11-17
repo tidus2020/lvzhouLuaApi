@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTailEmission
+---@field Add:fun(Callback:fun(TailSocket:FTransform),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TailSocket:FTransform),DelegateWrapper:UObject)

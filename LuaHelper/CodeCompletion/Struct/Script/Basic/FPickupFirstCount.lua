@@ -1,0 +1,3 @@
+---@class FPickupFirstCount
+---@field pickID int32
+---@field count int32

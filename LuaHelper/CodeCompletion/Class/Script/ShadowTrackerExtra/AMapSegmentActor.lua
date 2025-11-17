@@ -1,0 +1,5 @@
+---@class AMapSegmentActor:AActor
+---@field GetRight:fun():FVector
+---@field GetLeft:fun():FVector
+---@field Length float
+---@field debugDrawHeightOffset float

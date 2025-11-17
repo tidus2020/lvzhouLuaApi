@@ -1,0 +1,6 @@
+---@class FAvatarActionEffectsDataItem
+---@field bInterrupted bool
+---@field bTriggeredByAnimation bool
+---@field AvatarActionEffectsDataEffectItem FAvatarActionEffectsDataEffectItem
+---@field AdditionalAvatarActionEffectsDataEffectItem FAvatarActionEffectsDataEffectItem
+---@field AvatarActionEffectsDataAudioItem FAvatarActionEffectsDataAudioItem

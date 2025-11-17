@@ -1,0 +1,6 @@
+---@class UBTService_FindVehicleHandler:UBTService
+---@field OutVehicle FBlackboardKeySelector
+---@field SenseDistance int32
+---@field CheckBloodPercent float
+---@field bOnlySameCamp bool
+---@field bSkipBrokenVehicle bool

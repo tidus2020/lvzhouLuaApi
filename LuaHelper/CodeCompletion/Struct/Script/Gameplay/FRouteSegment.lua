@@ -1,0 +1,5 @@
+---@class FRouteSegment
+---@field Index int32
+---@field SegmentName FString
+---@field StartRatio float
+---@field EndRatio float

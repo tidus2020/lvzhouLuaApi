@@ -1,0 +1,5 @@
+---@class EUAECharacterRegionSize
+---@field EUAECharacterRegionSize_Small int32
+---@field EUAECharacterRegionSize_Medium int32
+---@field EUAECharacterRegionSize_Large int32
+---@field EUAECharacterRegionSize_SuperLarge int32

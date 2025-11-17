@@ -1,0 +1,3 @@
+---@class FStatusChange
+---@field StatusName UClass
+---@field StatusValue bool

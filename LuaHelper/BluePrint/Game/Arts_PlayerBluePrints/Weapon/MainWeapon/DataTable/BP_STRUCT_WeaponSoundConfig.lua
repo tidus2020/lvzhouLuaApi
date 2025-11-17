@@ -1,0 +1,13 @@
+---@class BP_STRUCT_WeaponSoundConfig
+---@field WeaponName FString
+---@field FiringPinSound UAkAudioEvent
+---@field SoundDataMap ULuaMapHelper
+---@field SilencerShootSound UAkAudioEvent
+---@field LowDurabilityShootSound UAkAudioEvent
+---@field ShellDropLandSoundMap ULuaMapHelper
+---@field ShootSoundLoop UAkAudioEvent
+---@field ShootSoundLoopEnd UAkAudioEvent
+---@field ShootSoundLoopSilencer UAkAudioEvent
+---@field ShootSoundLoopEndSilencer UAkAudioEvent
+---@field ShellDropLandSoundDelayTime float
+---@field ProjectilePrepareSound UAkAudioEvent

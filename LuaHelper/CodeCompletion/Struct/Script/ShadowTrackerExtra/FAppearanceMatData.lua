@@ -1,0 +1,14 @@
+---@class FAppearanceMatData
+---@field AppearanceKey FString
+---@field LifeSpan float
+---@field PeriodParams ULuaArrayHelper
+---@field IgnoreIndoor bool
+---@field SetDiffParamIndoor bool
+---@field IndoorParams ULuaArrayHelper
+---@field LastIndoorState bool
+---@field HideUI bool
+---@field ParentMaterial UMaterialInterface
+---@field AppearanceMat UMaterialInstanceDynamic
+---@field AppearanceMeshComp UStaticMeshComponent
+---@field bHoldMatRef bool
+---@field LoadedMaterial UMaterialInterface

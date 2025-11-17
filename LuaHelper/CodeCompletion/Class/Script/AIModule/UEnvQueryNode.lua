@@ -1,0 +1,2 @@
+---@class UEnvQueryNode:UObject
+---@field VerNum int32

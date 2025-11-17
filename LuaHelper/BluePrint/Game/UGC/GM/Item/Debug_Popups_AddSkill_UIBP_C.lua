@@ -1,0 +1,17 @@
+---@class Debug_Popups_AddSkill_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field Button_Skill UButton
+---@field ComboBox_Group_BP ComboBox_Group_BP_C
+---@field ComboBox_SkillSelect ComboBox_BP_C
+---@field DynaCanvasPanel_Skill UDynaCanvasPanel
+---@field EditableTextBox_Input UEditableTextBox
+---@field NewButton_Cancel UButton
+---@field NewButton_Close UButton
+---@field NewButton_Sure UButton
+---@field Text_Allotment_EquipTitle UTextBlock
+---@field TextBlock_SkillTitle UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UGCM_Message_PopupsBG1_UIBP UGCM_Message_PopupsBG1_UIBP_C
+---@field WidgetSwitcher_Skill UWidgetSwitcher

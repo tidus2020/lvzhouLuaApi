@@ -1,0 +1,22 @@
+---@class UMarkDispatchManager:UActorComponent
+---@field RecircleMarkInstanceID:fun(InstanceID:int32,IsFormLocal:bool)
+---@field UpdateMapMarkData fun(WorldContextObject:UObject,MarkInstanceID:int32,NewLocation:FVector,NewRotation:FRotator)
+---@field DispatchMapMarkData fun(WorldContextObject:UObject,MarkData:FMarkSyncData,ActionType:EMarkDispatchActionType,ActionRange:EMarkDispatchRange):int32
+---@field GenerateNewLocalInstanceID:fun():int32
+---@field GenerateRecircleInstanceID:fun():int32
+---@field GenerateNewInstanceID:fun():int32
+---@field GetMarkDispatchManager fun(WorldContextObject:UObject):UMarkDispatchManager
+---@field DestoryMarkByMarkData:fun(Data:FMarkDispatchAction,NeedPrintLog:bool)
+---@field DispatchMarkDataOwnerOnly:fun(Data:FMarkSyncData,PS:ASTExtraPlayerState)
+---@field DispatchMarkDataArray:fun(DataArray:ULuaArrayHelper)
+---@field DispatchMarkData:fun(Data:FMarkDispatchAction,NeedPrintLog:bool)
+---@field DispatchMarkDataSimple:fun(Data:FMarkSyncData)
+---@field CurrentInstanceCount int32
+---@field CurrentLocalInstanceCount int32
+---@field ActionQueue ULuaArrayHelper
+---@field BatchActionQueue ULuaArrayHelper
+---@field MarkCountProcessed int32
+---@field DSRecircleMarkInstanceIDList ULuaArrayHelper
+---@field ClientRecircleMarkInstanceIDList ULuaArrayHelper
+---@field StaticMarkList ULuaArrayHelper
+---@field LocalActionNeedUpdate bool

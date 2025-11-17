@@ -1,0 +1,4 @@
+---@class FGameModePlayerBattleResultData_GunMaster
+---@field GunMaterialDatas ULuaArrayHelper
+---@field EscapeType int32
+---@field BountyNum int32

@@ -1,0 +1,4 @@
+---@class EPandoraEnv
+---@field PDR_Test int32
+---@field PDR_Product int32
+---@field PDR_Alpha int32

@@ -1,0 +1,3 @@
+---@class FAutoMoveRotPoseDetailInfo
+---@field RotatePose ULuaMapHelper
+---@field AngularSpeed float

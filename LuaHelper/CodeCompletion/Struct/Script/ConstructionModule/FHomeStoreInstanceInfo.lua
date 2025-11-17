@@ -1,0 +1,2 @@
+---@class FHomeStoreInstanceInfo
+---@field HomeStoreGameModeActor AHomeStoreGameModeActor

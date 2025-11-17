@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHandFoldChangeDelegate
+---@field Add:fun(Callback:fun(IsHandFold:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsHandFold:bool),DelegateWrapper:UObject)

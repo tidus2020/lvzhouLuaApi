@@ -1,0 +1,8 @@
+---@class UAvatarExtendPendantAnimInstance:UAvatarPendantAnimInstance
+---@field PlayDefaultAnim:fun()
+---@field RandomPlayNextAnim:fun()
+---@field StopPendantAnimRandomPlay:fun()
+---@field StartPendantAnimRandomPlay:fun()
+---@field C_InPlayPetAnimIndex int32
+---@field RandomPetAnimTimerHandle FTimerHandle
+---@field RandomAnimPlayConfig FExtendPendantAnimPlayConfig

@@ -1,0 +1,4 @@
+---@class UBTTask_SetTagCooldown:UBTTaskNode
+---@field CooldownTag FGameplayTag
+---@field bAddToExistingDuration bool
+---@field CooldownDuration float

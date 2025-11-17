@@ -1,0 +1,10 @@
+---@class eEntityState
+---@field Idle int32
+---@field Moving int32
+---@field Attack int32
+---@field DestinationUnreachable int32
+---@field NearDeath int32
+---@field AttackedByPlayer int32
+---@field Die int32
+---@field StartAttackAnim int32
+---@field Max int32

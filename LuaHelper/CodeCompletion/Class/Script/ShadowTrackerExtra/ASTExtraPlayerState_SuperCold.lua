@@ -1,0 +1,18 @@
+---@class ASTExtraPlayerState_SuperCold:ASTExtraPlayerState
+---@field GetKillAnimalNumByType:fun(AnimalType:int32):int32
+---@field RecordUseKFInfo:fun(KFID:int32)
+---@field RecordUseUAVInfo:fun(UAVID:uint32)
+---@field RecordKillAnimalInfo:fun(Type:uint8,Num:int32)
+---@field MakeFiresNum int32
+---@field DeerBBQNum int32
+---@field ChichenBBQNum int32
+---@field UseKFNum int32
+---@field UseUAVNum int32
+---@field KFUsingTime float
+---@field UAVUsingTime float
+---@field SkateboardUsingCount float
+---@field SkateboardUsingTime float
+---@field SkateboardUsingDistance float
+---@field AnimalKillFlow ULuaArrayHelper
+---@field UAVRecord ULuaSetHelper
+---@field KFRecord ULuaSetHelper

@@ -1,0 +1,11 @@
+---@class UBTService_ChooseEnemy_Escape:UBTService_ChooseEnemyByShape
+---@field ReceivedPlayerTakeDamage:fun(VictimKey:uint32,InstigatorKey:uint32,FinalDamage:float)
+---@field bForceSetTargetEenemyActor bool
+---@field InTargetEnemyActor FBlackboardKeySelector
+---@field RealPlayerBasicScore float
+---@field FakePlayerBasicScore float
+---@field NPCBasicScore float
+---@field DistanceDecayRete float
+---@field TimeDecayRete float
+---@field DamageFixRate float
+---@field VisibleScore float

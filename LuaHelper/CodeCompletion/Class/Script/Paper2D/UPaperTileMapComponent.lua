@@ -1,0 +1,34 @@
+---@class UPaperTileMapComponent:UMeshComponent
+---@field RebuildCollision:fun()
+---@field SetLayerCollision:fun(Layer:int32,bHasCollision:bool,bOverrideThickness:bool,CustomThickness:float,bOverrideOffset:bool,CustomOffset:float,bRebuildCollision:bool)
+---@field SetDefaultCollisionThickness:fun(Thickness:float,bRebuildCollision:bool)
+---@field GetTilePolygon:fun(TileX:int32,TileY:int32,Points:ULuaArrayHelper,LayerIndex:int32,bWorldSpace:bool):ULuaArrayHelper
+---@field GetTileCenterPosition:fun(TileX:int32,TileY:int32,LayerIndex:int32,bWorldSpace:bool):FVector
+---@field GetTileCornerPosition:fun(TileX:int32,TileY:int32,LayerIndex:int32,bWorldSpace:bool):FVector
+---@field MakeTileMapEditable:fun()
+---@field SetLayerColor:fun(NewColor:FLinearColor,Layer:int32)
+---@field GetLayerColor:fun(Layer:int32):FLinearColor
+---@field SetTileMapColor:fun(NewColor:FLinearColor)
+---@field GetTileMapColor:fun():FLinearColor
+---@field AddNewLayer:fun():UPaperTileLayer
+---@field ResizeMap:fun(NewWidthInTiles:int32,NewHeightInTiles:int32)
+---@field SetTile:fun(X:int32,Y:int32,Layer:int32,NewValue:FPaperTileInfo)
+---@field GetTile:fun(X:int32,Y:int32,Layer:int32):FPaperTileInfo
+---@field GetMapSize:fun(MapWidth:int32,MapHeight:int32,NumLayers:int32):int32:int32:int32
+---@field SetTileMap:fun(NewTileMap:UPaperTileMap):bool
+---@field OwnsTileMap:fun():bool
+---@field CreateNewTileMap:fun(MapWidth:int32,MapHeight:int32,TileWidth:int32,TileHeight:int32,PixelsPerUnrealUnit:float,bCreateLayer:bool)
+---@field MapWidth_DEPRECATED int32
+---@field MapHeight_DEPRECATED int32
+---@field TileWidth_DEPRECATED int32
+---@field TileHeight_DEPRECATED int32
+---@field DefaultLayerTileSet_DEPRECATED UPaperTileSet
+---@field Material_DEPRECATED UMaterialInterface
+---@field TileLayers_DEPRECATED ULuaArrayHelper
+---@field TileMapColor FLinearColor
+---@field UseSingleLayerIndex int32
+---@field bUseSingleLayer bool
+---@field TileMap UPaperTileMap
+---@field bShowPerTileGridWhenSelected bool
+---@field bShowPerLayerGridWhenSelected bool
+---@field bShowOutlineWhenUnselected bool

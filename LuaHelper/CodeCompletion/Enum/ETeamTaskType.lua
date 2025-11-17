@@ -1,0 +1,4 @@
+---@class ETeamTaskType
+---@field KillOneTeam int32
+---@field KillInVehicle int32
+---@field KillByMark int32

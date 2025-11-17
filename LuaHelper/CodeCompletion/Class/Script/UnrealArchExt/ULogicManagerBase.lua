@@ -1,0 +1,25 @@
+---@class ULogicManagerBase:UObject
+---@field SetEnableRemoveDynamicWidgets:fun(bEnable:bool)
+---@field IsEnableRemoveDynamicWidgets:fun():bool
+---@field ClearUIMessageCache:fun(UIMessage:FString,Source:UObject,Target:UUAEUserWidget)
+---@field DispatchUIMessage:fun(UIMessage:FString,Source:UObject,Target:UUAEUserWidget)
+---@field UnloadOneWidget:fun(UserWidget:UUAEUserWidget)
+---@field GetSceneCameraBlendTime:fun():int32
+---@field GetDefaultSceneCamera:fun():int32
+---@field GetOwningFrontendHUD:fun():UFrontendHUD
+---@field OwningFrontendHUD UFrontendHUD
+---@field bPersistentUI bool
+---@field bDynamicWidget bool
+---@field bUIMsg bool
+---@field bKeepDynamicWidget bool
+---@field bSaveAfterOverflow bool
+---@field iUIControlState int32
+---@field DefaultSceneCameraIndex int32
+---@field SceneCameraBlendTime int32
+---@field DefaultSceneInfoIdx int32
+---@field GameStatusList ULuaArrayHelper
+---@field WidgetUClassList ULuaArrayHelper
+---@field ReplaceUClassList ULuaMapHelper
+---@field WidgetList ULuaArrayHelper
+---@field WidgetsMap ULuaMapHelper
+---@field SingleWidgetMap ULuaMapHelper

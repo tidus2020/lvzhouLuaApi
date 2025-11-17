@@ -1,0 +1,35 @@
+---@class ULaserSeekAndLockWeaponComponent:USeekAndLockWeaponComponent
+---@field EnterLaserTraceState:fun(bEnter:bool)
+---@field ShowLaserTraceUI:fun(bShow:bool)
+---@field RPC_Server_NotifyChangeLaserTracePosition:fun(SyncData:FLaserTraceServerSyncData)
+---@field OnPostNotifyBulletNearTargetDelegate__DelegateSignature:fun(bIsNear:bool)
+---@field OnPostEnterLaserTraceStateDelegate__DelegateSignature:fun(bEnter:bool)
+---@field UpdateLockTargetListInterval float
+---@field SwitchLaserLockTargetInterval float
+---@field bStopTraceByScopeInOut bool
+---@field LaserLockedByEnemySound UAkAudioEvent
+---@field LaserLockedByEnemySoundStop UAkAudioEvent
+---@field LaserLockSound UAkAudioEvent
+---@field LaserLockNearTargetSound UAkAudioEvent
+---@field LaserLockStopSound UAkAudioEvent
+---@field bAutoTraceTargetInSeekArea bool
+---@field bAutoTraceTargetInSeekArea_Character bool
+---@field bAutoTraceTargetInSeekArea_Vehicle bool
+---@field ForceExitTracePlayerStateList ULuaArrayHelper
+---@field DrawTargetTraceLockSphereRadius float
+---@field DrawTargetTraceLockLifetime float
+---@field BulletExplodeCameraShakeClassOnScope UClass
+---@field BulletExplodeCameraShakeScaleOnScope float
+---@field BulletDisCheckThreshold float
+---@field TracePosPassWallCheckRevThreshold float
+---@field LaserTraceUIStage ELaserTraceUIStage
+---@field OnPostEnterLaserTraceStateDelegate ULuaMulticastDelegateOnPostEnterLaserTraceStateDelegate
+---@field OnPostNotifyBulletNearTargetDelegate ULuaMulticastDelegateOnPostNotifyBulletNearTargetDelegate
+---@field ServerLastSyncTimeStamp float
+---@field SyncLaserTracePosition FVector
+---@field CurLaunchBullet ALaserSeekAndLockRPGBullet
+---@field bIsLaserTracing bool
+---@field CurLockCharacterList ULuaArrayHelper
+---@field CurAutoLockTargetList ULuaArrayHelper
+---@field RepCurLockCharacterList ULuaArrayHelper
+---@field WeaponLaserEffectComponent UWeaponLaserEffectComponent

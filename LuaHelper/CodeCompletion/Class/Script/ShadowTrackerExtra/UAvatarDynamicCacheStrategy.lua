@@ -1,0 +1,8 @@
+---@class UAvatarDynamicCacheStrategy:UObject
+---@field ReleaseCache:fun()
+---@field TryReleaseCacheStrategy:fun(InAvatarCompObj:UObject)
+---@field TryTriggerPostResourceLoadedAction:fun(InAvatarCompObj:UObject,InAsyncLoadID:int32):bool
+---@field TryCacheLoadedResourse:fun(InAvatarCompObj:UObject,InAssetSoftPathList:ULuaArrayHelper,InAsyncLoadID:int32):bool
+---@field TryCacheLoadedHandle:fun(InAvatarCompObj:UObject,InItemResObj:UObject,InAsyncLoadID:int32):bool
+---@field TryDelayLoadItemHandle:fun(InAvatarCompObj:UObject,InSlotID:int32,InItemID:int32,InSyncDataRepCounter:int32):bool
+---@field IsStrategyApplicable:fun(InAvatarCompObj:UObject):bool

@@ -1,0 +1,6 @@
+---@class EDynamicLoadingAnimType
+---@field EDynamicLoadingAnim_StandbyIdle_1 int32
+---@field EDynamicLoadingAnim_StandbyIdle_2 int32
+---@field EDynamicLoadingAnim_ColdStandbyIdle_1 int32
+---@field EDynamicLoadingAnim_ColdStandbyIdle_2 int32
+---@field EDynamicLoadingAnim_Max int32

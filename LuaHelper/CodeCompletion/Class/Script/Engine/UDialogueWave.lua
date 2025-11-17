@@ -1,0 +1,8 @@
+---@class UDialogueWave:UObject
+---@field bMature uint8
+---@field bOverride_SubtitleOverride uint8
+---@field SpokenText FString
+---@field SubtitleOverride FString
+---@field VoiceActorDirection FString
+---@field ContextMappings ULuaArrayHelper
+---@field LocalizationGUID FGuid

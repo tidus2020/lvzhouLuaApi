@@ -1,0 +1,2 @@
+---@class UExplosionFinderShape_Sphere:UExplosionFinderShape
+---@field Radius float

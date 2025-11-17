@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFlyStateChangedDelegate
+---@field Add:fun(Callback:fun(IsFly:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsFly:bool),DelegateWrapper:UObject)

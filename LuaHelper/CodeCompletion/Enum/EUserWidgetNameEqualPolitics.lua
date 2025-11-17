@@ -1,0 +1,4 @@
+---@class EUserWidgetNameEqualPolitics
+---@field Normal int32
+---@field StartsWith int32
+---@field Regex int32

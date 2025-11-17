@@ -1,0 +1,2 @@
+---@class UBTDecorator_WeatherCheck:UBTDecorator
+---@field WeatherStatusType EWeatherStatusType

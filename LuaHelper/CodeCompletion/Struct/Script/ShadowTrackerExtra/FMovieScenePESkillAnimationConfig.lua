@@ -1,0 +1,3 @@
+---@class FMovieScenePESkillAnimationConfig
+---@field RequiredTags FGameplayTagContainer
+---@field Animation UAnimSequenceBase

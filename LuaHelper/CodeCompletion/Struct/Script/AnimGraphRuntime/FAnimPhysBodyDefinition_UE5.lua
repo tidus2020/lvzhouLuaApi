@@ -1,0 +1,7 @@
+---@class FAnimPhysBodyDefinition_UE5
+---@field BoundBone FBoneReference
+---@field BoxExtents FVector
+---@field LocalJointOffset FVector
+---@field ConstraintSetup FAnimPhysConstraintSetup_UE5
+---@field CollisionType AnimPhysCollisionType
+---@field SphereCollisionRadius float

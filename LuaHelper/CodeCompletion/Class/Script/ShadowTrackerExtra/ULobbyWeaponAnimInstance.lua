@@ -1,0 +1,7 @@
+---@class ULobbyWeaponAnimInstance:ULobbyBaseAnimInstance
+---@field GetWeaponIsPlayingMontage:fun():bool
+---@field SetWeaponLegRot:fun(leg:float)
+---@field SetWeaponAnimIdle:fun(idle:UAnimSequence)
+---@field C_IdleAnim UAnimSequence
+---@field IsOffHandWeapon bool
+---@field C_WeaponLegRot float

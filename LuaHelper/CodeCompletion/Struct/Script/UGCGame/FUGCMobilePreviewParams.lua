@@ -1,0 +1,5 @@
+---@class FUGCMobilePreviewParams
+---@field Reason EUGCMobilePreviewReason
+---@field bUseSpecifiedPlayerStart bool
+---@field SpecifiedPlayerStart FTransform
+---@field PreviewEpoch int32

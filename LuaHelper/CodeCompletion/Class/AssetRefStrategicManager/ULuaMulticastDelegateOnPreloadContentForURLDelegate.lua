@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreloadContentForURLDelegate
+---@field Add:fun(Callback:fun(URL:FURL),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(URL:FURL),DelegateWrapper:UObject)

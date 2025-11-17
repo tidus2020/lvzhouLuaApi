@@ -1,0 +1,3 @@
+---@class UWorldDiffEditor:UObject
+---@field StreamingLevels ULuaArrayHelper
+---@field SourceWorld UWorld

@@ -1,0 +1,4 @@
+---@class FHorseReplaceWeaponAnimData
+---@field WeaponReplaceAnim UAnimationAsset
+---@field ReplacedWeaponAnimType ECharWeaponAnimType
+---@field ReplacedPoseType ECharacterPoseType

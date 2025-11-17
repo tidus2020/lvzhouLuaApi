@@ -1,0 +1,5 @@
+---@class FAT_ObjectPC
+---@field PC UObject
+---@field PCIndex int32
+---@field bUsed bool
+---@field Placement FVector

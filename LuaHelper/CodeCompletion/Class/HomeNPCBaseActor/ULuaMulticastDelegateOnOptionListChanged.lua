@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOptionListChanged
+---@field Add:fun(Callback:fun(SourceActor:AHomeNPCBaseActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SourceActor:AHomeNPCBaseActor),DelegateWrapper:UObject)

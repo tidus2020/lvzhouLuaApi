@@ -1,0 +1,3 @@
+---@class ESwordSniperShootMode
+---@field ESwordSniperShootMode_Normal int32
+---@field ESwordSniperShootMode_Super int32

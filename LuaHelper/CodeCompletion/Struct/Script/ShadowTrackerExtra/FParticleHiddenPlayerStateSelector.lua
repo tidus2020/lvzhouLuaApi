@@ -1,0 +1,18 @@
+---@class FParticleHiddenPlayerStateSelector
+---@field ParticleResourceReference UParticleSystem
+---@field ParticleSocketName FName
+---@field bIgnoreParticleScale bool
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field bOnlyMatchRoleAndQuality bool
+---@field bMatchAllCondition bool
+---@field bMatchCameraMode bool
+---@field MatchCameraModeList ULuaArrayHelper
+---@field bHiddenByCameraMode bool
+---@field bMatchBuff bool
+---@field MatchBuffList ULuaArrayHelper
+---@field BuffFastShapeParamMap ULuaMapHelper
+---@field bMatchState bool
+---@field MatchStateList ULuaArrayHelper
+---@field bIsEnterWater bool
+---@field RuntimePSCList ULuaArrayHelper
+---@field PSResRef UParticleSystem

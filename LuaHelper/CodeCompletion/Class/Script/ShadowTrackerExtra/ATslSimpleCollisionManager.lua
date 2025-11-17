@@ -1,0 +1,8 @@
+---@class ATslSimpleCollisionManager:AActor
+---@field AddRandomPersistentCapsules:fun(num:int32,RngRadius:float)
+---@field AddCheckerToBoundingSphere:fun(Collision:FSimpleCollisionCapsule,OwnerTracer:UTslSimpleCollisionReceiver,Receiver:UTslSimpleCollisionReceiver,RebuildSphere:bool):int32
+---@field RegisterBoundingSphere:fun(Origin:FVector,Radius:float,OwnerTracer:UTslSimpleCollisionReceiver)
+---@field RegisterPersistentReceiver:fun(Collision:FSimpleCollisionCapsule,OwnerTracer:UTslSimpleCollisionReceiver,ID:int32)
+---@field PersistentExplosiveItemFields ULuaArrayHelper
+---@field DamageFieldUpdatePeriod float
+---@field DamageFieldPassedTime float

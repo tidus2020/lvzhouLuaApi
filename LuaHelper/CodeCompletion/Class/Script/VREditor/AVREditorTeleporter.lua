@@ -1,0 +1,8 @@
+---@class AVREditorTeleporter:AActor
+---@field VRMode UVREditorMode
+---@field TeleportDirectionMeshComponent UStaticMeshComponent
+---@field HMDMeshComponent UStaticMeshComponent
+---@field LeftMotionControllerMeshComponent UStaticMeshComponent
+---@field RightMotionControllerMeshComponent UStaticMeshComponent
+---@field TeleportMID UMaterialInstanceDynamic
+---@field InteractorTryingTeleport UViewportInteractor

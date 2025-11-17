@@ -1,0 +1,7 @@
+---@class AMeleeAttackDamageShapeDebugActor:AActor
+---@field GetWorldLocsByTime:fun(InCharacter:ACharacter,SampleDataIndex:int32,ExtractedData:FMeleeAttackExtractData,InTime:float):ULuaArrayHelper
+---@field ExportAllAnimData:fun()
+---@field ExtractResult FString
+---@field SampleDataList ULuaArrayHelper
+---@field ExportDataSkMeshPath USkeletalMesh
+---@field MeshRelativeTransform FTransform

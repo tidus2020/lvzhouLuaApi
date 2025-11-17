@@ -1,0 +1,8 @@
+---@class UPawnStateRelationOverrider:UObject
+---@field Init:fun(InApplier:AActor,InOverrideCharacter:ASTExtraCharacter)
+---@field OverrideInterruptStates:fun(StateToEnter:int32):ULuaArrayHelper
+---@field IsValidOverrider:fun(InCharacter:ASTExtraCharacter):bool
+---@field OverrideAllowState:fun(StateToEnter:int32):EOverridePawnStateCheck
+---@field OverrideCharacter ASTExtraCharacter
+---@field bForceOverrideAllowCheck bool
+---@field Applier AActor

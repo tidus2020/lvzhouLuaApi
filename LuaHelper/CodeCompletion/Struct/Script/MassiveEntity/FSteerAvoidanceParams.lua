@@ -1,0 +1,6 @@
+---@class FSteerAvoidanceParams
+---@field IsAvoidDynamicObstacle bool
+---@field AvoidDynamicChannels ULuaArrayHelper
+---@field IsAvoidStaticObstacle bool
+---@field IsAvoidSpecialObject bool
+---@field AvoidanceWeight float

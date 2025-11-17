@@ -1,0 +1,6 @@
+---@class FItemDesc_TabRes
+---@field PCShowDetailText int32
+---@field ItemID int32
+---@field ItemDesc FString
+---@field PickupDesc FString
+---@field StTime int32

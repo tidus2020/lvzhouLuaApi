@@ -1,0 +1,17 @@
+---@class UInterpTrack:UObject
+---@field SubTracks ULuaArrayHelper
+---@field SubTrackGroups ULuaArrayHelper
+---@field SupportedSubTracks ULuaArrayHelper
+---@field TrackInstClass UClass
+---@field ActiveCondition ETrackActiveCondition
+---@field TrackTitle FString
+---@field bOnePerGroup uint8
+---@field bDirGroupOnly uint8
+---@field bDisableTrack uint8
+---@field bIsSelected uint8
+---@field TrackIcon UTexture2D
+---@field bIsAnimControlTrack uint8
+---@field bSubTrackOnly uint8
+---@field bVisible uint8
+---@field bIsRecording uint8
+---@field bIsCollapsed uint8

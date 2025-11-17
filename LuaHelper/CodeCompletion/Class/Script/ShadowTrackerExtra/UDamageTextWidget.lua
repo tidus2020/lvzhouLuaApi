@@ -1,0 +1,4 @@
+---@class UDamageTextWidget:UDamageNumberWidget
+---@field AddDamageText:fun(TargetActor:AActor,DamageStr:FString,bHeadShot:bool,TeamColorInfo:FDamageNumberTeamColorInfo)
+---@field HelmetSocketName FName
+---@field HelmetOffsetZ float

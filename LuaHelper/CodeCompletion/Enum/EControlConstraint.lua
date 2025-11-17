@@ -1,0 +1,4 @@
+---@class EControlConstraint
+---@field Orientation int32
+---@field Translation int32
+---@field MAX int32

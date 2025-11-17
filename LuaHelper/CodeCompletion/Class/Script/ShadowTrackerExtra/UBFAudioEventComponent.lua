@@ -1,0 +1,31 @@
+---@class UBFAudioEventComponent:UActorComponent
+---@field HandleOnVehicleDamage:fun(Vehicle:AActor,Damage:float,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field HandleOnVehicleDieDS:fun(Vehicle:AActor,Damage:float,Instigator:AController,DamageEvent:FDamageEvent,DamageCauser:AActor)
+---@field AddCharacterHandleDamageTime:fun(Character:ASTExtraBaseCharacter)
+---@field CheckCharacterDamageAudioEventCD:fun(Character:ASTExtraBaseCharacter):bool
+---@field HandleOnAddSignMark:fun(MarkInfo:FQuickSignMark)
+---@field HandleOnThrowGrenade:fun(Character:ASTExtraCharacter,GrenadeWeapon:ASTExtraWeapon)
+---@field HandleOnPostTakeDamage:fun(Character:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,DamageInstigator:AController,DamageInstigatorPawn:APawn,IsFatalHealthCost:bool,IsHeadShot:bool)
+---@field BP_TriggerAudioEvent:fun(InCharacter:ASTExtraBaseCharacter,EventName:FString)
+---@field BP_UnRegisterEvent:fun()
+---@field BP_RegisterEvent:fun()
+---@field AudioMutexGrenadeItemID ULuaArrayHelper
+---@field DamageEventCD float
+---@field EventHeadShotKill FString
+---@field EventNormalShotKill FString
+---@field EventHeadShotHitDown FString
+---@field EventNormalShotHitDown FString
+---@field EventGetHitDown FString
+---@field EventGetHitByHelicopter FString
+---@field EventGetHitByGatling FString
+---@field EventGetHitByShoot FString
+---@field EventShootHitTarget FString
+---@field EventThrowGrenade FString
+---@field EventMarkHardPoint FString
+---@field EventVehicleDieTank FString
+---@field EventVehicleDieHeli FString
+---@field EventVehicleDieCommon FString
+---@field EventGetHitBySniper FString
+---@field SniperDamageTypeClass UClass
+---@field EventVehicleDamageByRPG FString
+---@field VehicleByRPGDamageTypeClass UClass

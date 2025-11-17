@@ -1,0 +1,2 @@
+---@class UAnimInstanceUpdateCondition_IsFPP:UAnimInstanceUpdateCondition
+---@field bCheckIsFPP bool

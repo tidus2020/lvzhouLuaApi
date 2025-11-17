@@ -1,0 +1,5 @@
+---@class FSkillV1Config
+---@field SkillActiveCondition EItemGAActiveCondition
+---@field bDefaultActive bool
+---@field bCoverSkill bool
+---@field bSkillAdded bool

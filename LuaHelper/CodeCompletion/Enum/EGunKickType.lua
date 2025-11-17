@@ -1,0 +1,5 @@
+---@class EGunKickType
+---@field GunKickType_StartFire int32
+---@field GunKickType_Fire_Loop int32
+---@field GunKickType_Single_Shot int32
+---@field GunKickType_StopFire int32

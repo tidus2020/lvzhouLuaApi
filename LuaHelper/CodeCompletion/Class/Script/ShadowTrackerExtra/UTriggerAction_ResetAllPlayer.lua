@@ -1,0 +1,2 @@
+---@class UTriggerAction_ResetAllPlayer:UTriggerAction
+---@field IsRespawnDeadPlayer bool

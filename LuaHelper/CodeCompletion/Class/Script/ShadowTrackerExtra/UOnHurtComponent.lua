@@ -1,0 +1,11 @@
+---@class UOnHurtComponent:UActorComponent
+---@field StartHitBack:fun(Direction:FVector,HitBackParam:FOnHurtEffect_HitBack)
+---@field SetOnHurtHitInfo:fun(Info:FOnHurtHitInfo,EffectAsset:UOnHurtEffectsDataAsset)
+---@field InitParams:fun(InDefaultHitBackMontage:UAnimMontage,InDefaultEffect:UOnHurtEffectsDataAsset)
+---@field HitInfoWrapper FOnHurtHitInfoWrapper
+---@field CacheHitBackParam FHitBackParam
+---@field DefaultHitBackMontage UAnimMontage
+---@field DefaultEffect UOnHurtEffectsDataAsset
+---@field OnHitBackStart ULuaMulticastDelegateOnHitBackStart
+---@field OnHitBackEnd ULuaMulticastDelegateOnHitBackEnd
+---@field TempEffectAsset UOnHurtEffectsDataAsset

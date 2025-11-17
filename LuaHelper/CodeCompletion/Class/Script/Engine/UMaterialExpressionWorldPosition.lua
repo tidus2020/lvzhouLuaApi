@@ -1,0 +1,2 @@
+---@class UMaterialExpressionWorldPosition:UMaterialExpression
+---@field WorldPositionShaderOffset EWorldPositionIncludedOffsets

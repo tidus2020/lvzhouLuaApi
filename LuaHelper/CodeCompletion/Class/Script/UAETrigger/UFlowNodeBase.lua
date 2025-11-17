@@ -1,0 +1,6 @@
+---@class UFlowNodeBase:UObject
+---@field NextFlowNode UFlowNodeBase
+---@field RepData FUFlowNodeRepData
+---@field CarriedFlowTree UTriggersFlowTree
+---@field NodeType EFlowNodeType
+---@field TriggerObjects ULuaArrayHelper

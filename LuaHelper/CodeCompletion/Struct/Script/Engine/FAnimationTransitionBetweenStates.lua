@@ -1,0 +1,11 @@
+---@class FAnimationTransitionBetweenStates
+---@field PreviousState int32
+---@field NextState int32
+---@field CrossfadeDuration float
+---@field StartNotify int32
+---@field EndNotify int32
+---@field InterruptNotify int32
+---@field BlendMode EAlphaBlendOption
+---@field CustomCurve UCurveFloat
+---@field BlendProfile UBlendProfile
+---@field LogicType ETransitionLogicType

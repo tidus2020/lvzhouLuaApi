@@ -1,0 +1,2 @@
+---@class FTaskEventCache
+---@field TriggerTimerList ULuaArrayHelper

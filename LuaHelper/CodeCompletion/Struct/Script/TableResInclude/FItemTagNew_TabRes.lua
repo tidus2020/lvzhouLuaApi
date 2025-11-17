@@ -1,0 +1,3 @@
+---@class FItemTagNew_TabRes
+---@field ItemID int32
+---@field TagListIDString_a ULuaArrayHelper

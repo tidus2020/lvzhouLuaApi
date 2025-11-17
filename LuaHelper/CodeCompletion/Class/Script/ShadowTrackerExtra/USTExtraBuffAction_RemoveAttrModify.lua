@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_RemoveAttrModify:USTExtraBuffAction
+---@field AuthorityOnly bool
+---@field ModifyItemNameID FString
+---@field PawnStateListDisableModify ULuaArrayHelper

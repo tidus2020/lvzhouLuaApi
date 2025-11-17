@@ -1,0 +1,3 @@
+---@class UActivityStateTransitionLinkNode:UActivityStateTransitionNode
+---@field ActivityLink FActivityLink_Editor
+---@field OuterCDO UObject

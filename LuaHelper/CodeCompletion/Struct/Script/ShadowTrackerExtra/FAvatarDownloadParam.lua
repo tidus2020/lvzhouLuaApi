@@ -1,0 +1,4 @@
+---@class FAvatarDownloadParam
+---@field AvatarComponent UAvatarComponent
+---@field AvatarDownloadSourceType EAvatarDownloadSourceType
+---@field AvatarDownloadActorType EAvatarDownloadActorType

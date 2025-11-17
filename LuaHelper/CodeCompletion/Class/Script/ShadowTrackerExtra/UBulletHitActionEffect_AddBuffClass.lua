@@ -1,0 +1,4 @@
+---@class UBulletHitActionEffect_AddBuffClass:UBulletHitActionEffectBase
+---@field BuffClass UClass
+---@field OverwriteTime float
+---@field StackNum int32

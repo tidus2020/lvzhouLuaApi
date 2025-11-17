@@ -1,0 +1,7 @@
+---@class EPawnActionAbortState
+---@field NeverStarted int32
+---@field NotBeingAborted int32
+---@field MarkPendingAbort int32
+---@field LatentAbortInProgress int32
+---@field AbortDone int32
+---@field MAX int32

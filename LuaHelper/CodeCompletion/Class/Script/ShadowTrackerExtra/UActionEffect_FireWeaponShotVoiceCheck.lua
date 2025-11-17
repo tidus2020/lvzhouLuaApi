@@ -1,0 +1,2 @@
+---@class UActionEffect_FireWeaponShotVoiceCheck:UActionEffect
+---@field Key_CurCheckShowShootVoiceTime FUAEBlackboardKeySelector

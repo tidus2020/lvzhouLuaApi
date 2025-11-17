@@ -1,0 +1,3 @@
+---@class FMovieSceneToolsFbxSettings
+---@field FbxPropertyName FString
+---@field PropertyPath FMovieSceneToolsPropertyTrackSettings

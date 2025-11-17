@@ -1,0 +1,33 @@
+---@class UCheckAimCheatComponent:UActorComponent
+---@field GetJudgeAimCharacter:fun():ACharacter
+---@field JudgeAimCharacter:fun():bool
+---@field JudgeMoveDirCrossCharacter:fun(MoveDir:FVector2D):bool
+---@field JudgeMoveDirCrossLine:fun(MoveDir:FVector2D,LineA:FVector2D,LineB:FVector2D):bool
+---@field GetAllCharacterScreenInfoInClient:fun():ULuaArrayHelper
+---@field GetAllCharacterInClient:fun():ULuaArrayHelper
+---@field OnTouchMoveEvent:fun(Loc:FVector2D,MoveDir:FVector2D)
+---@field ServerOpenUploadData:fun(OpenUpload:bool)
+---@field OnPlayerSendBattleResult:fun(PlayerKey:uint32,Reason:FString)
+---@field TickConditionCheck:fun(DeltaTime:float):bool
+---@field TLogEventID int32
+---@field Rules ULuaArrayHelper
+---@field DotRates ULuaArrayHelper
+---@field bIsIgnoreTeamMatesAndAI bool
+---@field OwnerController ASTExtraPlayerController
+---@field CACTlog FCheckAimCheatTLog
+---@field bHasServerUploadData bool
+---@field IsServerUploadOpen bool
+---@field IsClientOpenFile bool
+---@field bLastRepServerOpen bool
+---@field bHasInit bool
+---@field UpdateCharacterCacheTime float
+---@field FiltCharacterDotDegree float
+---@field CacheAllCharacter ULuaArrayHelper
+---@field Return_GetAllCharacterInClient ULuaArrayHelper
+---@field Return_GetAllCharacterScreenInfoInClient ULuaArrayHelper
+---@field Return_GetJudgeAimCharacter ACharacter
+---@field OwnerHUD AHUD
+---@field LastDrawDebug bool
+---@field DrawDebug bool
+---@field DrawDebugLineTime float
+---@field DrawDebugLineLengthScale float

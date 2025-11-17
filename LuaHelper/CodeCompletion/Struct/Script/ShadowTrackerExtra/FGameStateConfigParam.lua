@@ -1,0 +1,8 @@
+---@class FGameStateConfigParam
+---@field bDisableShootTarget bool
+---@field bNotShootVehicle bool
+---@field NotShootClass ULuaArrayHelper
+---@field bDisableShootImpact bool
+---@field DisableImpacClass ULuaArrayHelper
+---@field NoShootIconClass ULuaArrayHelper
+---@field DisableShootTipID int32

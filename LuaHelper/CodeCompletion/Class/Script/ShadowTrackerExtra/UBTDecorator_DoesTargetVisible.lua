@@ -1,0 +1,10 @@
+---@class UBTDecorator_DoesTargetVisible:UBTDecorator
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field bTestUseSweep bool
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field QueryMobilityType EOverrideQueryMobilityType
+---@field TestTraceChannel ECollisionChannel
+---@field bTestTraceIgnorePawn bool
+---@field bCustomSrcLoc bool
+---@field SrcBlackboardKey FBlackboardKeySelector

@@ -1,0 +1,18 @@
+---@class UBuoyantMeshComponent:UStaticMeshComponent
+---@field bVerticalForcesOnly bool
+---@field bUseWaterPatch bool
+---@field bUseStaticForces bool
+---@field bUseDynamicForces bool
+---@field OceanManager AOceanManager
+---@field bDrawForceArrows bool
+---@field bDrawWaterline bool
+---@field bDrawVertices bool
+---@field bDrawTriangles bool
+---@field bDrawSubtriangles bool
+---@field ForceArrowSize float
+---@field bOverrideMeshDensity bool
+---@field MeshDensity float
+---@field bOverrideMass bool
+---@field Mass float
+---@field WaterDensity float
+---@field WaterHeightmap UWaterHeightmapComponent

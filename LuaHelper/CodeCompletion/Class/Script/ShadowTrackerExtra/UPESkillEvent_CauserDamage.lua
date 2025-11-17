@@ -1,0 +1,1 @@
+---@class UPESkillEvent_CauserDamage:UPESkillEvent_DamageBase

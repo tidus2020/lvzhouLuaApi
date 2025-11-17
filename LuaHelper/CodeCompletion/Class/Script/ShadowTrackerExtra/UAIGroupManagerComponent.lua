@@ -1,0 +1,3 @@
+---@class UAIGroupManagerComponent:UActorComponent
+---@field AnimalGroupRespawnConfig ULuaArrayHelper
+---@field AIActingComp UAIActingComponent

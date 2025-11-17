@@ -1,0 +1,8 @@
+---@class UBTDecorator_DoesDistanceSatisfy:UBTDecorator
+---@field TestDistanceRange FVector2D
+---@field OnlyCheckZ bool
+---@field OnlyDistance2D bool
+---@field bCustomSrcLoc bool
+---@field bUseFeetLoc bool
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field SrcBlackboardKey FBlackboardKeySelector

@@ -1,0 +1,12 @@
+---@class AUIPreviewerActor:AActor
+---@field HandleWidgetSkinApplied:fun(Skin:UWidgetSkinBlueprint)
+---@field MakeParentVisible:fun()
+---@field HandleAnimationPlayed:fun(Animation:UWidgetAnimation)
+---@field ApplyMountUIInfo:fun(UI:UUAEUserWidget,MountUIName:FName,MountWidgetName:FName,MountAnchorData:FAnchorData,ZOrder:int32,bSizeToContent:bool)
+---@field GetUIMountName:fun(PreviewUIBPPath:FString,PreviewUIName:FName):FName
+---@field ShowPreviewUI:fun()
+---@field MountWidget:fun(Root:UUserWidget,ParentName:FName,Child:UWidget,LayoutData:FAnchorData,ZOrder:int32,bSizeToContent:bool)
+---@field OnUISpawned:fun(UI:UWidget)
+---@field HandleMountInfoApplied:fun(MountUIName:FName,MountWidgetName:FName,MountAnchorData:FAnchorData,ZOrder:int32,bSizeToContent:bool)
+---@field UIPresenter UBattleUIPresenter
+---@field CurrentUI UWidget

@@ -1,0 +1,11 @@
+---@class FUTSkillSyncData_CD
+---@field skillCDIndex int32
+---@field lastActiveTime float
+---@field bIsCDReady bool
+---@field bIsTickFinish bool
+---@field InitEnergy float
+---@field MaxEnergy float
+---@field CurEnergy float
+---@field DeltaEnergy float
+---@field SyncCount float
+---@field TickCountTime float

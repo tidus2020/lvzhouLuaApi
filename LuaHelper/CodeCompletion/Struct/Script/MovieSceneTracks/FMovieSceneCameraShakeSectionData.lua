@@ -1,0 +1,5 @@
+---@class FMovieSceneCameraShakeSectionData
+---@field ShakeClass UClass
+---@field PlayScale float
+---@field PlaySpace ECameraAnimPlaySpace
+---@field UserDefinedPlaySpace FRotator

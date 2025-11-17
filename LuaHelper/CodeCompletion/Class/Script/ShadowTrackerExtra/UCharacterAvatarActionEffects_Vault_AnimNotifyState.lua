@@ -1,0 +1,1 @@
+---@class UCharacterAvatarActionEffects_Vault_AnimNotifyState:UAvatarActionEffects_AnimNotifyState

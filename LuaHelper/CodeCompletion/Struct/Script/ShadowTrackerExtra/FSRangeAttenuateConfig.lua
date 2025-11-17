@@ -1,0 +1,4 @@
+---@class FSRangeAttenuateConfig
+---@field rangeStart int32
+---@field rangeEnd int32
+---@field rangeAttenuateFactor float

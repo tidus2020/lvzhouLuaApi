@@ -1,0 +1,5 @@
+---@class EBuildingType
+---@field EBuilding_Wall int32
+---@field EBuilding_Stairs int32
+---@field EBuilding_Prop int32
+---@field EBuilding_Max int32

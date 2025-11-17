@@ -1,0 +1,3 @@
+---@class FExcavatorBoneRotConfig
+---@field ArmType EMechanicalArmType
+---@field RotType EMachanicalRotType

@@ -1,0 +1,2 @@
+---@class FPufferDownloadLastTaskStatus
+---@field time FDateTime

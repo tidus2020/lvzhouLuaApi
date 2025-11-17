@@ -1,0 +1,14 @@
+---@class ATrampoline:AActor
+---@field OnTrampolineStateChanged:fun(bEnable:bool,EnableLastTime:float)
+---@field EnableTrampolineState:fun(EnableLastTime:float)
+---@field TickPlayer:fun()
+---@field AddPlayer:fun(NewChar:ACharacter,AnimMontage:UAnimMontage)
+---@field SceneRoot USceneComponent
+---@field bTrampolineEnable bool
+---@field bEnableTickPlayer bool
+---@field FlyTime float
+---@field TrampolineIndex int32
+---@field EnableTime float
+---@field LaunchTarget FVector
+---@field JoystickSensitivity float
+---@field LaunchedActors ULuaArrayHelper

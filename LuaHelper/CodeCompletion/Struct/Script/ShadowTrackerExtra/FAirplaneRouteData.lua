@@ -1,0 +1,15 @@
+---@class FAirplaneRouteData
+---@field PlaneFlyingProcess float
+---@field CanJumpLocInMap FVector2D
+---@field ForceJumpLocInMap FVector2D
+---@field CanJumpLocInMapSelf float
+---@field ForceJumpLocInMapSelf float
+---@field RouteWidgetRotateAngle float
+---@field RouteLengthInMap float
+---@field PlaneLocInMap FVector2D
+---@field PlaneRotation float
+---@field AirDropPaths ULuaArrayHelper
+---@field CanJumpLocInMapForCamp FVector2D
+---@field ForceJumpLocInMapForCamp FVector2D
+---@field CampRouteLengthInMap float
+---@field CampRouteWidgetRotateAngle float

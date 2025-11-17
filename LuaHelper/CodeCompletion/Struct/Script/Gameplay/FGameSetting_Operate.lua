@@ -1,0 +1,3 @@
+---@class FGameSetting_Operate
+---@field FireMode int32
+---@field Touch_3D_Switcher bool

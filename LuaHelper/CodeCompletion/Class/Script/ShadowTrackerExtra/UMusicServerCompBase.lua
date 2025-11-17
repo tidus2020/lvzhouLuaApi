@@ -1,0 +1,4 @@
+---@class UMusicServerCompBase:UActorComponent
+---@field SeatList ULuaArrayHelper
+---@field ClientComponentClass UClass
+---@field StartServerTime float

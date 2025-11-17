@@ -1,0 +1,3 @@
+---@class UBackpackCombineModelHandle:UBattleItemHandleBase
+---@field maleSkMesh USkeletalMesh
+---@field SkeletalMeshTranslucentMap ULuaMapHelper

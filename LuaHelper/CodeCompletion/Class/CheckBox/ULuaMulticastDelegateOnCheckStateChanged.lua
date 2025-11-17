@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCheckStateChanged
+---@field Add:fun(Callback:fun(bIsChecked:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsChecked:bool),DelegateWrapper:UObject)

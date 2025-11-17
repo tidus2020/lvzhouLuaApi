@@ -1,0 +1,3 @@
+---@class FRegexPatternBoneSet
+---@field RegexPatternBone1 FString
+---@field RegexPatternBone2 FString

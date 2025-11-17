@@ -1,0 +1,8 @@
+---@class FReplicatedPhysicsTarget
+---@field TargetState FRigidBodyState
+---@field BoneName FName
+---@field ArrivedTimeSeconds float
+---@field AccumulatedErrorSeconds float
+---@field PrevPosTarget FVector
+---@field PrevPos FVector
+---@field bValid bool

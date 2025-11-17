@@ -1,0 +1,4 @@
+---@class FLobbyBigPlaneMaterialData
+---@field SlotName FName
+---@field LobbyMeshMat UMaterialInterface
+---@field LobbyLod00MeshMat UMaterialInterface

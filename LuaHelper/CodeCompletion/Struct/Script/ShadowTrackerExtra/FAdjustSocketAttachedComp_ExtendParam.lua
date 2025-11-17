@@ -1,0 +1,8 @@
+---@class FAdjustSocketAttachedComp_ExtendParam
+---@field CustomParamMatchName FName
+---@field bUseAdjustSocketAttachedCompFeature bool
+---@field bUseCustomAdjustSocketTransform bool
+---@field CustomAdjustSocketTransform FTransform
+---@field OriginalTransform FTransform
+---@field bAdjustFeatureTriggered bool
+---@field bFromParam bool

@@ -1,0 +1,88 @@
+---@class UObjectPositionWidget:UUAEUserWidget
+---@field Event_CrossDistanceThreshold:fun(bOut:bool)
+---@field UpdateDistanceToPlayer:fun()
+---@field GetWeightedDistance:fun():float
+---@field GetDistanceWeight:fun():float
+---@field OnFixLerpDone:fun()
+---@field SetFixStartLerpPosition:fun(StartPos:FVector2D)
+---@field UpdateAlphaAndScaleControlValue:fun()
+---@field SetWidgetScreenPos:fun(InPos:FVector2D)
+---@field GetWidgetScreenPos:fun():FVector2D
+---@field GetIsWidgetNotFullyCovered:fun():bool
+---@field GetIsWidgetNotCulled:fun():bool
+---@field GetWidgetVisible:fun():bool
+---@field GetIsTeammate:fun():bool
+---@field GetDistanceToPlayer:fun():float
+---@field GetDistanceForText:fun():int32
+---@field GetIsSelf:fun():bool
+---@field OnActorRecycled:fun(InRecycledActor:AActor,bPersistentPool:bool)
+---@field SetStateWidgetPanel:fun(InScreenPanel:UWidget,OutScreenPanel:UWidget,InArrowWidget:UWidget,InDistanPanel:UWidget,InDistanText:UTextBlock)
+---@field FreshStateVisibility:fun()
+---@field SetTargetActor:fun(InTarget:AActor)
+---@field GetTargetActor:fun():AActor
+---@field GetObjectLoction:fun():FVector
+---@field SetObjectLoction:fun(InPos:FVector)
+---@field SetIsVisibility:fun(InVisable:bool)
+---@field SetItemInvalid:fun()
+---@field Event_UpdateOutScreen:fun(InIsOutScreen:bool)
+---@field Event_UpdateWidgetVisible:fun()
+---@field Event_FreshTargetActor:fun()
+---@field Event_FreshPosition:fun()
+---@field Event_UpdateDistance:fun(InDistance:int32)
+---@field Event_UpdateVisibility:fun(Loc:FVector)
+---@field Event_CalculationVisable:fun(Loc:FVector):bool
+---@field Event_UpdateTargetPos:fun()
+---@field Event_TickWidgetEnd:fun(InDeltaTime:float)
+---@field Event_TickWidgetBegin:fun(InDeltaTime:float)
+---@field Event_UnInitParam:fun()
+---@field Event_SetExParam:fun(InParam:int32)
+---@field Event_InitParamEnd:fun()
+---@field Event_InitParam:fun(InParam:FWidgetParamInfo,InDestinPos:FVector,InTargetActor:AActor)
+---@field IsTargetActorInSight:fun():bool
+---@field UpdateEventSwitchValue:fun()
+---@field EventSwitch ENativeEventSwitch
+---@field EventSwitchValue uint32
+---@field bEnableFixLerpFeature bool
+---@field FixLerpFeatureSpeed float
+---@field bUseConstantLerp bool
+---@field CurrentLerpPosition FVector2D
+---@field bFixLerpDone bool
+---@field FixLerpFeatureTolerance float
+---@field bIsTargetActorInCenter bool
+---@field bIsBeyondContiousShowDis bool
+---@field OnTargetActorInSightChanged ULuaMulticastDelegateOnTargetActorInSightChanged
+---@field CheckGameModeStateValid bool
+---@field IsSelf bool
+---@field IsTeammate bool
+---@field IsOutScreen bool
+---@field OutScreenAngle float
+---@field IsLerpAlphaByDistanceToCenter bool
+---@field NormalPanelVisible bool
+---@field ArrowPanelVisible bool
+---@field WidgetVisible bool
+---@field IsWidgetNotCulled bool
+---@field IsWidgetNotFullyCovered bool
+---@field DistanceForText int32
+---@field DistanceToPlayer float
+---@field ExParam int32
+---@field ShowRemainingTime float
+---@field ObjectLoction FVector
+---@field ParamInfo FWidgetParamInfo
+---@field DrawInteractionResult bool
+---@field InteractionResult bool
+---@field InteractionDuraction float
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field GameStateBase ASTExtraGameStateBase
+---@field MyCanvasPanelSlot UCanvasPanelSlot
+---@field DistPanelSlot UCanvasPanelSlot
+---@field TextBlockDist UTextBlock
+---@field DistPanel UWidget
+---@field NormalPanel UWidget
+---@field ArrowPanel UWidget
+---@field ArrowWidget UWidget
+---@field TargetActor AActor
+---@field DistanceWeight float
+---@field DistanceThreshold float
+---@field DistanceTolerance float
+---@field bLastOutDistanceThreshold bool
+---@field bEnableAdaptiveZOrder bool

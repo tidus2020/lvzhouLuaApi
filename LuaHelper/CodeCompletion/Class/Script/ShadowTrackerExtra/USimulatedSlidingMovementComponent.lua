@@ -1,0 +1,75 @@
+---@class USimulatedSlidingMovementComponent:USTExtraVehicleMovementComponent4W
+---@field SetCurrentAirStunt:fun(InAirStunt:ESnowBoardAirStunt)
+---@field SuperJump:fun()
+---@field NeartLand:fun():bool
+---@field IsSpeedReachJumpThreshold:fun():bool
+---@field DelaySpeedUpJump:fun()
+---@field EnterOrExitVehicleJump:fun(IsEnter:bool)
+---@field OnExitVehicle:fun()
+---@field OnEnterVehicle:fun(IsSucc:bool)
+---@field ClientSetSnowBoardState:fun(InState:ESnowBoardState,bLandingHeavy:bool)
+---@field ServerSetSnowBoardState:fun(InState:ESnowBoardState,bLandingHeavy:bool)
+---@field OnRep_SnowBoardState:fun()
+---@field IsAirStunt:fun(InState:ESnowBoardState):bool
+---@field IsFly:fun(InState:ESnowBoardState):bool
+---@field ServerDoJump:fun(bIsSuperJump:bool)
+---@field StartBrakeMontageSpeed float
+---@field EndBrakeMontageSpeed float
+---@field SpeedThresholds float
+---@field EnterSnowBoardUpImpulse float
+---@field SpeedUpImpulse float
+---@field JumpImpulse float
+---@field JumpImpulseBig float
+---@field JumpImpulseSuper float
+---@field ImpulseMinusGradeCompensate float
+---@field MaxStayAirTimeUseServerCtr float
+---@field StayAirTimer float
+---@field FallingLandHardThreshold float
+---@field bIsLandingHeavy bool
+---@field JumpRiseBaseTime float
+---@field AutoExitHeightThreshold float
+---@field HitTestToSeaLevelBias float
+---@field bEnableAutoThrottleInput bool
+---@field AutoThrottleInput float
+---@field bAutoThrottleInput bool
+---@field SnowBoardState ESnowBoardState
+---@field OnServerSnowboardSuperJump ULuaMulticastDelegateOnServerSnowboardSuperJump
+---@field FallingEnterTime float
+---@field FlyingEnterTime float
+---@field DisToLand float
+---@field ImpactPoint FVector
+---@field ImpactNormal FVector
+---@field DesiredLandRot FRotator
+---@field HasLandCheckResult bool
+---@field LastSurfaceType EPhysicalSurface
+---@field LastSurfacePhysicalMaterial UPhysicalMaterial
+---@field SpeedUpJumpDelay float
+---@field SpeedUpForwardParm float
+---@field VehiclePhysicalSurfaceDragConfig ULuaMapHelper
+---@field NoMappingLinearDamping float
+---@field AirLinearDamping float
+---@field GravityMaxLandDis float
+---@field NearLandAdjustDis float
+---@field InitPowerTime float
+---@field InitPowerCD float
+---@field InitPowerCurve UCurveFloat
+---@field bAutoInitPowerWhenSlope bool
+---@field SlideThrottleFactor float
+---@field BackoffThrottleFactor float
+---@field ForwardThrottleFactor float
+---@field InitPowerSpeed float
+---@field LandTraceMaxHeight float
+---@field LandTraceForwardOffset float
+---@field SlidingWheelNotInAirMinNum int32
+---@field SlidingSpeedTolerate float
+---@field SlidingSpeedCosAngle float
+---@field MagicFloat1 float
+---@field MagicFloat2 float
+---@field PlayAnimDisToLand float
+---@field InitPowerTimeCounter float
+---@field RepValidInitPower bool
+---@field OnSpeedReachJumpDelegate ULuaMulticastDelegateOnSpeedReachJumpDelegate
+---@field bCanServerSetBoost bool
+---@field AirStuntEnterTime float
+---@field AirStuntAnimTime ULuaMapHelper
+---@field CurrentAirStunt ESnowBoardAirStunt

@@ -1,0 +1,6 @@
+---@class FPenetrateSurfaceResult
+---@field eSurface EPhysicalSurface
+---@field InPoint FVector
+---@field OutPoint FVector
+---@field Normal FVector
+---@field Tags ULuaArrayHelper

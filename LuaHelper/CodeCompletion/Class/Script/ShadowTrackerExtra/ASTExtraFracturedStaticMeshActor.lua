@@ -1,0 +1,8 @@
+---@class ASTExtraFracturedStaticMeshActor:AFracturedStaticMeshActor
+---@field Client_RemoveFragment:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field Server_RemoveFragment:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field bCanBulletHitThrough bool
+---@field DamageTypeWhitelist ULuaArrayHelper
+---@field OnMeshFullyDestroyed ULuaMulticastDelegateOnMeshFullyDestroyed
+---@field LogicAreaID int32
+---@field LogicAreaInstID int32

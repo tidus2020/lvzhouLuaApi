@@ -1,0 +1,3 @@
+---@class UTriggerAction_SetLODOnlyLevel:UTriggerAction
+---@field LevelDirPath FString
+---@field bAdd bool

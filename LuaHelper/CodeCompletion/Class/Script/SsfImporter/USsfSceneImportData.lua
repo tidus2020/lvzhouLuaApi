@@ -1,0 +1,2 @@
+---@class USsfSceneImportData:UObject
+---@field SourceSsfFile FString

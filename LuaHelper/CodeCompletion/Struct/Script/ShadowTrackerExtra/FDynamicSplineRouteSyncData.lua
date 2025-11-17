@@ -1,0 +1,5 @@
+---@class FDynamicSplineRouteSyncData
+---@field RouteType ESplineRouteType
+---@field StartPos FVector
+---@field EndPos FVector
+---@field bClock bool

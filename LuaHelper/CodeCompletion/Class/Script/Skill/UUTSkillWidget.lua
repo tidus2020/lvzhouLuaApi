@@ -1,0 +1,38 @@
+---@class UUTSkillWidget:UUAEUserWidget
+---@field GetLocalPlayerController:fun():APlayerController
+---@field RemoveFromUIManager:fun()
+---@field GetDeltaEnergy:fun(index:int32):float
+---@field GetMaxEnergy:fun(index:int32):float
+---@field GetEnergyThreshold:fun(index:int32):float
+---@field GetEnergyValue:fun(index:int32):float
+---@field GetSkillName:fun():FString
+---@field GetSkillCDProgress:fun():ULuaArrayHelper
+---@field GetSkillCDByType:fun(type:int32):ULuaArrayHelper
+---@field IsTickFinish:fun():bool
+---@field IsTickCDCasting:fun():bool
+---@field GetCurrentCountTime:fun(index:int32):float
+---@field IsCDReady:fun():bool
+---@field GetSkillCDBases:fun():ULuaArrayHelper
+---@field GetSkillManager:fun():UUTSkillManagerComponent
+---@field GetSkillManger:fun():UUTSkillManagerComponent
+---@field SetSkillManager:fun(manager:UUTSkillManagerComponent)
+---@field TriggerPassiveEvent:fun(skillEvent:UTSkillEventType)
+---@field TriggerEvent:fun(skillEvent:UTSkillEventType)
+---@field GetSkillUIID:fun():int32
+---@field SetSkillUIID:fun(id:int32)
+---@field RemoveSkillUI:fun()
+---@field DoRemove:fun()
+---@field GetSkillIndexBySkillComponent:fun(InComponent:UUTSkillManagerComponent):int32
+---@field GetSkillIndex:fun():int32
+---@field GetSkill:fun():AUTSkill
+---@field GetSkillClass:fun():UClass
+---@field SetSkillClass:fun(InSkillClass:UClass)
+---@field OnSkillWidgetInitFinish:fun()
+---@field bConsumeInput bool
+---@field SkillUIAttachPanelName FString
+---@field SkillUIRoot UUAEUserWidget
+---@field SkillUIRootPanel UPanelWidget
+---@field bHideUnlessSkillActive bool
+---@field skillManager UUTSkillManagerComponent
+---@field SkillClass UClass
+---@field SkillUIID int32

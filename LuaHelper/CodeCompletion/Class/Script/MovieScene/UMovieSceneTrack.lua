@@ -1,0 +1,5 @@
+---@class UMovieSceneTrack:UMovieSceneSignedObject
+---@field EvalOptions FMovieSceneTrackEvalOptions
+---@field EvaluationRunSide int32
+---@field SavedTrackTags ULuaArrayHelper
+---@field TrackTint FColor

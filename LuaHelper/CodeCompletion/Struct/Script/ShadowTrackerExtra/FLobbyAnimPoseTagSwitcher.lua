@@ -1,0 +1,3 @@
+---@class FLobbyAnimPoseTagSwitcher
+---@field TagName FName
+---@field IsOpen bool

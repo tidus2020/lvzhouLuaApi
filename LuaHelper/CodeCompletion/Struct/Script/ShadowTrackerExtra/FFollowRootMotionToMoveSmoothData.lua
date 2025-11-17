@@ -1,0 +1,6 @@
+---@class FFollowRootMotionToMoveSmoothData
+---@field RootMotionSmoothTime float
+---@field RootMotionSmoothRotationSpeed float
+---@field RootMotionSmoothLeaveMaxDistance float
+---@field RootMotionSmoothMinTime float
+---@field RootMotionSmoothLeaveAddAngle float

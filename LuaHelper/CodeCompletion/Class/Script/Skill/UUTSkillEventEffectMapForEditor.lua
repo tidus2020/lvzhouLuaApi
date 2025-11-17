@@ -1,0 +1,6 @@
+---@class UUTSkillEventEffectMapForEditor:UUTSkillBaseWidget
+---@field SkillEventType UTSkillEventType
+---@field InterestedOwnerTags ULuaArrayHelper
+---@field SkillEffect UUTSkillEffect
+---@field Conditions ULuaArrayHelper
+---@field TargetConditions ULuaArrayHelper

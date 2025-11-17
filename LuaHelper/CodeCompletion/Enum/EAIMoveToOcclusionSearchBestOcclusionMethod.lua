@@ -1,0 +1,6 @@
+---@class EAIMoveToOcclusionSearchBestOcclusionMethod
+---@field Normal int32
+---@field NearToTarget int32
+---@field FarToTarget int32
+---@field NearToSelf int32
+---@field RandomOfSelf int32

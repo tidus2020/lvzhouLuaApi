@@ -1,0 +1,2 @@
+---@class FActionBindingCluster
+---@field ActionBindingInfos ULuaArrayHelper

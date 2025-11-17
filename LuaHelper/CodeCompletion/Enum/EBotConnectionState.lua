@@ -1,0 +1,5 @@
+---@class EBotConnectionState
+---@field None int32
+---@field Open int32
+---@field Running int32
+---@field Close int32

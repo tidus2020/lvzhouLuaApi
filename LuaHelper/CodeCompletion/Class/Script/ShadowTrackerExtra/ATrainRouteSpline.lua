@@ -1,0 +1,6 @@
+---@class ATrainRouteSpline:AActor
+---@field MainRoute USplineComponent
+---@field ForkRoute USplineComponent
+---@field MainForkStartCrossDistance float
+---@field MainForkEndCrossDistance float
+---@field bSearchAllSplineSegments bool

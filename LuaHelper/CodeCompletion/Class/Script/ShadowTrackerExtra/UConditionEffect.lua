@@ -1,0 +1,4 @@
+---@class UConditionEffect:ULogicEffectBase
+---@field IsOK:fun():bool
+---@field SubConditionEffectListWrapper_True FLogicEffectSequenceWrapper
+---@field SubConditionEffectListWrapper_False FLogicEffectSequenceWrapper

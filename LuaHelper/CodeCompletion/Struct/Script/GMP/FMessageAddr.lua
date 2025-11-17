@@ -1,0 +1,2 @@
+---@class FMessageAddr
+---@field Value uint64

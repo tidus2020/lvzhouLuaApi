@@ -1,0 +1,2 @@
+---@class FProfilerServiceCapture
+---@field bRequestedCaptureState bool

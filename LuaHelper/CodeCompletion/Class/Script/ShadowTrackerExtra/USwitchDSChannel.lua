@@ -1,0 +1,7 @@
+---@class USwitchDSChannel:UObject
+---@field ChannelName FString
+---@field Proxy USwitchDSProxy
+---@field RequestTimeout float
+---@field MaxNumRetransmission int32
+---@field MaxNumOutRequests int32
+---@field NumBytesPerChunk int32

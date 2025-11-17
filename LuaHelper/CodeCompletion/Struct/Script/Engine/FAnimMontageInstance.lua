@@ -1,0 +1,14 @@
+---@class FAnimMontageInstance
+---@field Montage UAnimMontage
+---@field bPlaying bool
+---@field DefaultBlendTimeMultiplier float
+---@field IgnoreNotifyType ULuaArrayHelper
+---@field CustomSectionsPlayInfo ULuaArrayHelper
+---@field NextSections ULuaArrayHelper
+---@field PrevSections ULuaArrayHelper
+---@field ActiveStateBranchingPoints ULuaArrayHelper
+---@field Position float
+---@field PlayRate float
+---@field Blend FAlphaBlend
+---@field DisableRootMotionCount int32
+---@field RandomJumpTimes int32

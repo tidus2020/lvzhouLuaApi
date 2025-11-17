@@ -1,0 +1,16 @@
+---@class AUGCTaskTemplateMgr:AUniversalTaskMgr
+---@field GetTaskLineTypeFormGamePartConfig:fun(TaskLineName:FString):EUGCTaskLineType
+---@field InitTaskConfig:fun(TaskTemplateConfig:UTaskManagerGamePartConfig)
+---@field ComputeAllPercentTaskLineResetTime:fun(TaskLineConfigList:ULuaArrayHelper)
+---@field ComputePercentTaskLineResetTime:fun(TaskLineConfig:FUGCTaskLineConfig):int64
+---@field GetPercentTaskLineResetTime:fun(TaskLineName:FString):int64
+---@field GetTemplatePathByTaskID:fun(TaskID:int32):FString
+---@field GetUGCTaskByTaskID:fun(TaskID:int32):UUGCTaskBase
+---@field GetIsTemplateFormGamePartConfig:fun(TaskID:int32):bool
+---@field GetTargetProgressFormGamePartConfig:fun(TaskID:int32):int32
+---@field GetTaskNameFormGamePartConfig:fun(TaskID:int32):FString
+---@field GetTaskDescFormGamePartConfig:fun(TaskID:int32):FString
+---@field GetTaskTypeFormGamePartConfig:fun(TaskID:int32):int32
+---@field TaskConfigMap ULuaMapHelper
+---@field TaskLineConfigMap ULuaMapHelper
+---@field PercentTaskLineResetTime ULuaMapHelper

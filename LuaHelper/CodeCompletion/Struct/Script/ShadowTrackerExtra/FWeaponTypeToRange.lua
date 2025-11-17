@@ -1,0 +1,3 @@
+---@class FWeaponTypeToRange
+---@field WeaponType EWeaponTypeNew
+---@field Range float

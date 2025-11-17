@@ -1,0 +1,23 @@
+---@class AEmitter:AActor
+---@field SetMaterialParameter:fun(ParameterName:FName,param:UMaterialInterface)
+---@field SetActorParameter:fun(ParameterName:FName,param:AActor)
+---@field SetColorParameter:fun(ParameterName:FName,param:FLinearColor)
+---@field SetVectorParameter:fun(ParameterName:FName,param:FVector)
+---@field SetFloatParameter:fun(ParameterName:FName,param:float)
+---@field SetTemplate:fun(NewTemplate:UParticleSystem)
+---@field IsActive:fun():bool
+---@field ToggleActive:fun()
+---@field Deactivate:fun()
+---@field Activate:fun()
+---@field OnRep_bCurrentlyActive:fun()
+---@field OnParticleSystemFinished:fun(FinishedComponent:UParticleSystemComponent)
+---@field ParticleSystemComponent UParticleSystemComponent
+---@field bDestroyOnSystemFinish uint8
+---@field bPostUpdateTickGroup uint8
+---@field bCurrentlyActive uint8
+---@field OnParticleSpawn ULuaMulticastDelegateOnParticleSpawn
+---@field OnParticleBurst ULuaMulticastDelegateOnParticleBurst
+---@field OnParticleDeath ULuaMulticastDelegateOnParticleDeath
+---@field OnParticleCollide ULuaMulticastDelegateOnParticleCollide
+---@field SpriteComponent UBillboardComponent
+---@field ArrowComponent UArrowComponent

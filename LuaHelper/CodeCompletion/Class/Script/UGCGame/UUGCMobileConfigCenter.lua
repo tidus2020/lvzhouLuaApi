@@ -1,0 +1,9 @@
+---@class UUGCMobileConfigCenter:UObject
+---@field DumpAllProperties:fun()
+---@field GetLuaModule:fun():FString
+---@field BaseInfo FUGCMobileProgramBaseInfo
+---@field ConsoleVariableToValueMap ULuaMapHelper
+---@field ColorRecommendHistory ULuaArrayHelper
+---@field bLockGrid bool
+---@field LockGridLocation FVector
+---@field LockGridRotation FRotator

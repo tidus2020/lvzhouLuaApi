@@ -1,0 +1,13 @@
+---@class FTOD_CloudPBRParameters
+---@field Scale float
+---@field UvPow float
+---@field Speed float
+---@field CloudCover float
+---@field Brightness float
+---@field Cloud_DarkColor FLinearColor
+---@field CloudBlendFactor float
+---@field CloudContrast float
+---@field CloudFadeHeightPower float
+---@field CloudIntensityNightBasic float
+---@field CloudSmoothStepMax float
+---@field NightSkyColorBlend float

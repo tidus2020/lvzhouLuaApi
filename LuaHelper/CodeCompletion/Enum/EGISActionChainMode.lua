@@ -1,0 +1,3 @@
+---@class EGISActionChainMode
+---@field EGISACM_BATCH int32
+---@field EGISACM_SEQUENCE int32

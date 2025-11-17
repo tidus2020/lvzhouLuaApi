@@ -1,0 +1,11 @@
+---@class UAvatarBehaviorFeature_MatPlayerState:UAvatarBehaviorFeature_UtilFuncLayer
+---@field HandleStateChanged:fun(EnteredState:EPawnState)
+---@field MatPlayerStateBehavior FMatPlayerStateBehaviorParam
+---@field bBuffStateDirty bool
+---@field bConcernStateChange bool
+---@field bConcernBuffChange bool
+---@field bIsSwimState bool
+---@field CachedState EPawnState
+---@field bShouldOverlap bool
+---@field TickCounter int32
+---@field FrameMatchIndexList ULuaArrayHelper

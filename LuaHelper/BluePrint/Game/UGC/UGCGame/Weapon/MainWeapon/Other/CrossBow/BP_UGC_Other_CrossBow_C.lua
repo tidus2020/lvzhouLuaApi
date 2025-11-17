@@ -1,0 +1,16 @@
+---@class BP_UGC_Other_CrossBow_C:BP_UGC_ShootWeaponBase_C
+---@field 新建函数_0:fun()
+---@field ResetHitEffect:fun()
+---@field ResetMagMeshMat:fun()
+---@field SetMagMat:fun(LoadObject:UObject)
+---@field SetMagStMesh:fun(LoadObject:UObject)
+---@field SetHitEffectDataAsset:fun(LoadObject:UObject)
+---@field CustomWeaponPartsEquipped:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnArrowShooted:fun()
+---@field UserConstructionScript:fun()
+---@field OnWeaponMagOut:fun()
+---@field OnWeaponMagIn:fun()
+---@field ST_PlayerMag UStaticMeshComponent
+---@field ST_Mag UStaticMeshComponent
+---@field WeaponAnimList_Other_CrossBow WeaponAnimList_Other_CrossBow_C
+---@field bUseIdleAnim_0_0 bool

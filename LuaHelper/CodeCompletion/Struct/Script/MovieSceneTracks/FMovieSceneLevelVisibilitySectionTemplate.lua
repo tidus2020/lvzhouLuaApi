@@ -1,0 +1,3 @@
+---@class FMovieSceneLevelVisibilitySectionTemplate
+---@field Visibility ELevelVisibility
+---@field LevelNames ULuaArrayHelper

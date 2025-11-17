@@ -1,0 +1,3 @@
+---@class FPerspectivePermanentStruct
+---@field PermanentType EPerspectiveTypes
+---@field InstigatorPlayerKeyList ULuaArrayHelper

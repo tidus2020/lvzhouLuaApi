@@ -1,0 +1,35 @@
+---@class UBurstTemperatureComponent:UActorComponent
+---@field SetMaxTemperatureCoolDownCDServer:fun(InMaxTemperatureCoolDownCD:float)
+---@field SetMaxTemperatureServer:fun(InMaxTemperature:float)
+---@field SetTemperature:fun(NewValue:float)
+---@field OnLeaveTemperature:fun()
+---@field OnReachTemperature:fun()
+---@field CheckShootEnviroment:fun():bool
+---@field OnRep_CurTemperature:fun(OldTemperature:float)
+---@field CheckShootState:fun():bool
+---@field OnWeaponShoot:fun()
+---@field HandleGetOwnerActor:fun(OwnerActor:AActor)
+---@field Init:fun(TargetWeapon:ASTExtraShootWeapon)
+---@field OnPostUpdateTempertatureEffect__DelegateSignature:fun(param:float)
+---@field OnLeaveMaxTemperatureDelegate__DelegateSignature:fun()
+---@field OnReachMaxTemperatureDelegate__DelegateSignature:fun()
+---@field MaxTemperature float
+---@field MaxTemperatureCoolDownCD float
+---@field TemperatureUpCurve UCurveFloat
+---@field TemperatureDownCurve UCurveFloat
+---@field bStopFireWhenMaxTemperature bool
+---@field bClearMaxTemperatureWhenCoolDownCDOver bool
+---@field TemperatureEffectMaterialParamRange FVector2D
+---@field bEnableClientAddTemperature bool
+---@field TemperatureTRPCName FString
+---@field bUseTemperatureAKEvent bool
+---@field TemperatureAKEvent UAkAudioEvent
+---@field TemperatureAKEventPlayingID int32
+---@field OnReachMaxTemperatureDelegate ULuaMulticastDelegateOnReachMaxTemperatureDelegate
+---@field OnLeaveMaxTemperatureDelegate ULuaMulticastDelegateOnLeaveMaxTemperatureDelegate
+---@field PostUpdateTempertatureEffect ULuaMulticastDelegatePostUpdateTempertatureEffect
+---@field CurTemperature float
+---@field CurCoolDownCD float
+---@field bHasReachMaxTemperature bool
+---@field CurUsingWeapon ASTExtraShootWeapon
+---@field LastTickTime int64

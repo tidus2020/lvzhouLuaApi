@@ -1,0 +1,5 @@
+---@class ELogTypes
+---@field Default int32
+---@field Record int32
+---@field Warning int32
+---@field Error int32

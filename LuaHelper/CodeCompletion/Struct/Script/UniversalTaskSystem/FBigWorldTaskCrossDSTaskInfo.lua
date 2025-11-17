@@ -1,0 +1,2 @@
+---@class FBigWorldTaskCrossDSTaskInfo
+---@field CrossDSTaskInfo ULuaMapHelper

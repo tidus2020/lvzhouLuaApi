@@ -1,0 +1,3 @@
+---@class UFlipbookEditorSettings:UObject
+---@field BackgroundColor FColor
+---@field bShowGridByDefault bool

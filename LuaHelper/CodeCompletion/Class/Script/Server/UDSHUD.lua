@@ -1,0 +1,23 @@
+---@class UDSHUD:UObject
+---@field UnBindLuaForBigWorld:fun(MountID:FString)
+---@field BindLuaForBigWorld:fun(MountID:FString)
+---@field RefreshGameServer:fun()
+---@field GetConnectionID:fun(ServerID:int32):int32
+---@field GetServerID:fun(ConnectionID:int32):int32
+---@field GetGameInstance:fun():UGameInstance
+---@field Engine UEngine
+---@field GameInstance UGameInstance
+---@field DSUtilsClassName FString
+---@field Utils ULuaMapHelper
+---@field LobbyHost FString
+---@field LobbyPort int32
+---@field DSAgentHost FString
+---@field DSAgentPort int32
+---@field MultiDSHost FString
+---@field MultiDSPort int32
+---@field StartLoadLuaTable ULuaArrayHelper
+---@field PreloadLuaDirList ULuaArrayHelper
+---@field LuaStateWrapper ULuaStateWrapper
+---@field UGCActorLuaManager UUGCActorLuaManager
+---@field MLNetWrapper UDSMLNetWrapper
+---@field UGCNetAdapter UUGCNetAdapter

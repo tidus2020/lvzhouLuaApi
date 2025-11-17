@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTextEndEditTransaction
+---@field Add:fun(Callback:fun(Text:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Text:FText),DelegateWrapper:UObject)

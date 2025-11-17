@@ -1,0 +1,2 @@
+---@class UUAEDataModelInterface:UInterface
+---@field CPF_CustomRepEvent_Implementation:fun(ChangePro:UProperty)

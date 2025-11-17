@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstructionHighLight
+---@field Add:fun(Callback:fun(ConstructionActor:AActor,bIsHighLight:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConstructionActor:AActor,bIsHighLight:bool),DelegateWrapper:UObject)

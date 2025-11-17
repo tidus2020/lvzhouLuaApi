@@ -1,0 +1,6 @@
+---@class FCarRacingGameProgressRepData
+---@field bHasFinished bool
+---@field NumTotalRounds int32
+---@field NumFinishedRounds int32
+---@field bOutsideRoads bool
+---@field bWrongDirection bool

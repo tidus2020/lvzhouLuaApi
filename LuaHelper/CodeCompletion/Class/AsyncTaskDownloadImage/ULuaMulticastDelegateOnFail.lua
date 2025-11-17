@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFail
+---@field Add:fun(Callback:fun(Texture:UTexture2DDynamic),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Texture:UTexture2DDynamic),DelegateWrapper:UObject)

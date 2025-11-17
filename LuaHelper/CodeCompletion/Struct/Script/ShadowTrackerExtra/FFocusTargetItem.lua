@@ -1,0 +1,7 @@
+---@class FFocusTargetItem
+---@field Actor AActor
+---@field Position FVector
+---@field IsStartTurnTarget bool
+---@field TurnTargetVelocity float
+---@field LastActorRotation FRotator
+---@field CurveName FString

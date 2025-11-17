@@ -1,0 +1,4 @@
+---@class UFoliageInstancedStaticMeshComponent:UHierarchicalInstancedStaticMeshComponent
+---@field OnInstanceTakePointDamage ULuaMulticastDelegateOnInstanceTakePointDamage
+---@field OnInstanceTakeRadialDamage ULuaMulticastDelegateOnInstanceTakeRadialDamage
+---@field FoliageHiddenEditorViews uint64

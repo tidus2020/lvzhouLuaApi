@@ -1,0 +1,3 @@
+---@class FCustomFunctionSelector
+---@field CustomFunction FName
+---@field Function UFunction

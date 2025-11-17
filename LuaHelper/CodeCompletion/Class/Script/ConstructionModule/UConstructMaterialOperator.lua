@@ -1,0 +1,37 @@
+---@class UConstructMaterialOperator:UObject
+---@field GetMaterialIndexFromPoint:fun(Component:UPrimitiveComponent,Point:FVector,bAvoidMultiSection:bool):int32
+---@field GetSectionIndexFromPoint:fun(Component:UPrimitiveComponent,Point:FVector,bAvoidMultiSection:bool):int32
+---@field IsPointInSection:fun(StaticMesh:UStaticMesh,LODIndex:int32,SectionIndex:int32,P:FVector):bool
+---@field BroadcastPreviewWallpaperChange:fun(ConstructionActor:AActor,bIsPreview:bool)
+---@field Tick:fun(OwnerPawn:APawn)
+---@field ResetLastHitInfo:fun()
+---@field CheckHitSectionIDChange:fun(HitComponent:UPrimitiveComponent,Point:FVector):bool
+---@field IsValidForSlot:fun(Component:UPrimitiveComponent,InSectionID:int32,InWallpaperID:int32):bool
+---@field ResetPreviewWallPaper:fun()
+---@field GetWallPaperID:fun():int32
+---@field GetFocusActorWallPaperSectionID:fun(Construction:AActor):int32
+---@field RemoveWallPaper:fun()
+---@field HasWallPaper:fun(Construction:AActor):bool
+---@field ResetPreview:fun()
+---@field Confirm:fun():bool
+---@field GetCanOperate:fun():bool
+---@field GetEnabled:fun():bool
+---@field SetEnabled:fun(InWallPaperID:int32)
+---@field SetConstructionComponent:fun(ConstructionComp:UConstructionComponent)
+---@field bEnabled bool
+---@field SectionID int32
+---@field WallPaperID int32
+---@field bCanOperate bool
+---@field MaxTracetDistance float
+---@field WallSoltName FName
+---@field FloorSoltName FName
+---@field RoofSoltName FName
+---@field bDrawDebugLines bool
+---@field IgnoredClasses ULuaArrayHelper
+---@field BlockingChannels ULuaArrayHelper
+---@field SectionFilter ULuaArrayHelper
+---@field LastHitSectionID int32
+---@field LastHitPoint FVector
+---@field PreviewWallPaperActors ULuaArrayHelper
+---@field ConstructionComponent UConstructionComponent
+---@field LastHitComponent UPrimitiveComponent

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionReroute:UMaterialExpression
+---@field Input FExpressionInput

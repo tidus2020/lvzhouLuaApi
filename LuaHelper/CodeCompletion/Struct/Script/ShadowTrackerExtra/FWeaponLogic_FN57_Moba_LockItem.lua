@@ -1,0 +1,5 @@
+---@class FWeaponLogic_FN57_Moba_LockItem
+---@field TargetActor AActor
+---@field bIsHead bool
+---@field SocketName FName
+---@field Location FVector

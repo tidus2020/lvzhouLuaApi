@@ -1,0 +1,11 @@
+---@class FMovieSceneSubSequenceData
+---@field Sequence UMovieSceneSequence
+---@field SequenceKeyObject UObject
+---@field RootToSequenceTransform FMovieSceneSequenceTransform
+---@field SourceSequenceSignature FGuid
+---@field DeterministicSequenceID FMovieSceneSequenceID
+---@field PreRollRange FFloatRange
+---@field PostRollRange FFloatRange
+---@field HierarchicalBias int32
+---@field SectionPath FName
+---@field ValidPlayRange FFloatRange

@@ -1,0 +1,4 @@
+---@class UAnimToTextureInstancePlaybackLibrary:UBlueprintFunctionLibrary
+---@field GetFrameDataFromDataAsset fun(DataAsset:UAnimToTextureDataAsset,AnimationIndex:int32,Time:float,AutoPlayData:FAnimToTextureFrameData,TimeOffset:float,PlayRate:float):bool,FAnimToTextureFrameData
+---@field GetFrame fun(Time:float,StartFrame:float,EndFrame:float,TimeOffset:float,PlayRate:float,SampleRate:float):float
+---@field AnimStateFromDataAsset fun(DataAsset:UAnimToTextureDataAsset,StateIndex:int32,AnimState:FAnimToTextureAnimState):bool,FAnimToTextureAnimState

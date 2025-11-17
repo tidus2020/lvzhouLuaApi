@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillUILoadFinished
+---@field Add:fun(Callback:fun(Widget:UUAEUserWidget,SkillUID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UUAEUserWidget,SkillUID:int32),DelegateWrapper:UObject)

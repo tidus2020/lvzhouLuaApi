@@ -1,0 +1,4 @@
+---@class FMapLineData
+---@field DataIndex int32
+---@field DrawColor FLinearColor
+---@field LinePoints ULuaArrayHelper

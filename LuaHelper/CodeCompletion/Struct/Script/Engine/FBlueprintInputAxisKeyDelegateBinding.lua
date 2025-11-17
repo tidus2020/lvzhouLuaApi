@@ -1,0 +1,3 @@
+---@class FBlueprintInputAxisKeyDelegateBinding
+---@field AxisKey FKey
+---@field FunctionNameToBind FName

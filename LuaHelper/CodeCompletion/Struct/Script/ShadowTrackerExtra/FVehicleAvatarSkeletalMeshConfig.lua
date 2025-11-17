@@ -1,0 +1,2 @@
+---@class FVehicleAvatarSkeletalMeshConfig
+---@field SkeletalMeshRef USkeletalMesh

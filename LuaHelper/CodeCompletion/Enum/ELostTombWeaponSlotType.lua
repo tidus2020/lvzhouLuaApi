@@ -1,0 +1,4 @@
+---@class ELostTombWeaponSlotType
+---@field ELostTombWeaponSlotType_None int32
+---@field ELostTombWeaponSlotType_MainWeapon int32
+---@field ELostTombWeaponSlotType_MeleeWeapon int32

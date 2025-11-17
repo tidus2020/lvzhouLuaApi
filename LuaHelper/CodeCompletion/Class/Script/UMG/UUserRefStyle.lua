@@ -1,0 +1,3 @@
+---@class UUserRefStyle:UDataAsset
+---@field ResetRefStylesInfo:fun()
+---@field RefStylesInfo ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UProjectileActionEffect_RangeKnockback:UProjectileActionEffect_RangeEffectBase
+---@field EffectAsset UOnHurtEffectsDataAsset

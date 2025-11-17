@@ -1,0 +1,3 @@
+---@class FEscRespondSetting
+---@field bIsRespondEsc bool
+---@field HandlerFunctionName FName

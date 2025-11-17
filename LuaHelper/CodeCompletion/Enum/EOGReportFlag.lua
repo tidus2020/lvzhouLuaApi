@@ -1,0 +1,4 @@
+---@class EOGReportFlag
+---@field ReportToSkyNet int32
+---@field ReportToXpCall int32
+---@field WriteToLog int32

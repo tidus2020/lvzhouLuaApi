@@ -1,0 +1,4 @@
+---@class FIDIP_ItemAttributeValue
+---@field AttributeName FString
+---@field Type int32
+---@field Value FString

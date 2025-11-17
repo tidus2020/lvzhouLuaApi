@@ -1,0 +1,56 @@
+---@class UUAECharacterAnimListComponent:UUAECharAnimListCompBase
+---@field ShowHiddenAnimlistProperty:fun()
+---@field ShowAnimListHiddenItem:fun()
+---@field ResetAnimListHiddenState:fun()
+---@field CopyAndCreateAnimlistBP:fun()
+---@field UnlockAnimlistBP:fun()
+---@field OpenAnimlistBP:fun()
+---@field IsAnimInitialized:fun():bool
+---@field GetCharDynamicStateAnim:fun(DynamicState:FGameplayTag,poseType:ECharacterPoseType):UAnimationAsset
+---@field RemoveOneAnimToLayer_Weapon:fun(RemovedAnimAsset:UAnimationAsset,AnimLayer:EAnimLayerType,WeaponAnimType:ECharWeaponAnimType,PoseType:ECharacterPoseType,AnimListOverride:ECharaAnimListType)
+---@field AddOneAnimToLayer_Weapon:fun(NewAnimAsset:UAnimationAsset,AnimLayer:EAnimLayerType,WeaponAnimType:ECharWeaponAnimType,PoseType:ECharacterPoseType,AnimListOverride:ECharaAnimListType)
+---@field RemoveOneAnimFromLayer:fun(RemovedAnimAsset:UAnimationAsset,AnimLayer:EAnimLayerType,ListType:ECharaAnimListType,AnimType:ECharacterAnimType,PoseType:ECharacterPoseType)
+---@field AddOneAnimToLayer:fun(NewAnimAsset:UAnimationAsset,AnimLayer:EAnimLayerType,ListType:ECharaAnimListType,AnimType:ECharacterAnimType,PoseType:ECharacterPoseType)
+---@field OnDynamicAnimAsyncLoadingFinished:fun(LoadPrarm:FDynamicLoadinigAnimAsynLoadParam,TempPath:FSoftObjectPath)
+---@field OnAsyncLoadingFinished:fun(LoadingParam:FAsyncLoadCharAnimParams)
+---@field IsAnimListMapEmpty:fun():bool
+---@field GetStandbyTimeOver:fun():float
+---@field GetEnableStandbyAnimOverride:fun():bool
+---@field GetWeaponSwayParams:fun():FWeaponSwayParams
+---@field GetCharWeaponAnim:fun(AnimType:ECharWeaponAnimType,PoseType:ECharacterPoseType,AnimListOverride:ECharaAnimListType):UAnimationAsset
+---@field GetCharacterJumpAnim_NewFPP:fun(JumpType:ECharacterJumpType):ULuaArrayHelper
+---@field GetCharacterJumpAnim:fun(JumpType:ECharacterJumpType):ULuaArrayHelper
+---@field GetCharacterAnim:fun(AnimType:ECharacterNewFPPAnimType,PoseType:ECharacterPoseType,AnimListOverride:ECharaAnimListType):UAnimationAsset
+---@field AnimModifyByMask:fun(MaskValue:int32)
+---@field InitDefaultDataCallInEditor:fun()
+---@field InitDefaultDataForRuntimeCreate:fun()
+---@field InitDefaultData:fun()
+---@field AnimListEditMap ULuaMapHelper
+---@field WarningTip FString
+---@field CharacterMovementAnimEditList ULuaArrayHelper
+---@field CharacterFPPAnimEditList ULuaArrayHelper
+---@field CharacterNewFPPAnimEditList ULuaArrayHelper
+---@field bShowHiddenAnimListItem bool
+---@field CharacterNewFPPAnimEditList_Editor ULuaArrayHelper
+---@field CharacterJumpEditList ULuaArrayHelper
+---@field CharacterJumpEditListFPP ULuaArrayHelper
+---@field CharacterJumpEditListNewFPP ULuaArrayHelper
+---@field CharWeaponEditList ULuaArrayHelper
+---@field CharWeaponEditListNewFPP ULuaArrayHelper
+---@field FallingIKCurve UCurveFloat
+---@field CharAnimModifyList ULuaArrayHelper
+---@field CharVehAnimModifyList ULuaArrayHelper
+---@field DynamicLoadinigAnimEditList ULuaArrayHelper
+---@field DynamicStateAnimEditList ULuaArrayHelper
+---@field DynamicLoadinigAnimEditListFPP ULuaArrayHelper
+---@field AnimAdditiveTPPMap ULuaMapHelper
+---@field AnimAdditiveFPPMap ULuaMapHelper
+---@field WeaponSwayParams FWeaponSwayParams
+---@field StandbyTimeOver float
+---@field EnableStandbyAnimOverride bool
+---@field CurrentIsTPP bool
+---@field CurrentHoldShield bool
+---@field bNeedRefresh bool
+---@field bIsNoneLoadedAnimAsset bool
+---@field bShowAllAnimList bool
+---@field bAnimListVisibleChanged bool

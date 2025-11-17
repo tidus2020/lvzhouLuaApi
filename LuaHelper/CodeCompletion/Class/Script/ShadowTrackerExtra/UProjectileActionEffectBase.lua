@@ -1,0 +1,8 @@
+---@class UProjectileActionEffectBase:UProjectileEffectBase
+---@field SetDamage:fun(NewDamage:float)
+---@field CanApply:fun(TargetData:FPESkillTargetData):bool
+---@field ApplyParamsBP:fun(Params:FProjectileParams) @ 动作发射时调用的参数;生效范围：SC;@param Params 发射参数
+---@field InitBP:fun(InOwnerActor:AActor) @ 动作初始化接口;生效范围：SC;@param InOwnerActor 抛体
+---@field ApplyActionEffect:fun(TargetData:FPESkillTargetData) @ 执行动作;生效范围：SC;@param TargetData 条件触发时的数据
+---@field ActionTriggerType EActionTriggerType
+---@field FilterContainer FProjectileFilterContainer

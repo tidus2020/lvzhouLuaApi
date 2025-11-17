@@ -1,0 +1,28 @@
+---@class UCanvas:UObject
+---@field K2_TextSize:fun(RenderFont:UFont,RenderText:FString,Scale:FVector2D):FVector2D
+---@field K2_StrLen:fun(RenderFont:UFont,RenderText:FString):FVector2D
+---@field K2_Deproject:fun(ScreenPosition:FVector2D,WorldOrigin:FVector,WorldDirection:FVector):FVector:FVector
+---@field K2_Project:fun(WorldLocation:FVector):FVector
+---@field K2_DrawPolygon:fun(RenderTexture:UTexture,ScreenPosition:FVector2D,Radius:FVector2D,NumberOfSides:int32,RenderColor:FLinearColor)
+---@field K2_DrawMaterialTriangle:fun(RenderMaterial:UMaterialInterface,Triangles:ULuaArrayHelper)
+---@field K2_DrawTriangle:fun(RenderTexture:UTexture,Triangles:ULuaArrayHelper)
+---@field K2_DrawBox:fun(ScreenPosition:FVector2D,ScreenSize:FVector2D,Thickness:float)
+---@field K2_DrawBorder:fun(BorderTexture:UTexture,BackgroundTexture:UTexture,LeftBorderTexture:UTexture,RightBorderTexture:UTexture,TopBorderTexture:UTexture,BottomBorderTexture:UTexture,ScreenPosition:FVector2D,ScreenSize:FVector2D,CoordinatePosition:FVector2D,CoordinateSize:FVector2D,RenderColor:FLinearColor,BorderScale:FVector2D,BackgroundScale:FVector2D,Rotation:float,PivotPoint:FVector2D,CornerSize:FVector2D)
+---@field K2_DrawText:fun(RenderFont:UFont,RenderText:FString,ScreenPosition:FVector2D,RenderColor:FLinearColor,Kerning:float,ShadowColor:FLinearColor,ShadowOffset:FVector2D,bCentreX:bool,bCentreY:bool,bOutlined:bool,OutlineColor:FLinearColor)
+---@field K2_DrawMaterial:fun(RenderMaterial:UMaterialInterface,ScreenPosition:FVector2D,ScreenSize:FVector2D,CoordinatePosition:FVector2D,CoordinateSize:FVector2D,Rotation:float,PivotPoint:FVector2D)
+---@field K2_DrawTexture:fun(RenderTexture:UTexture,ScreenPosition:FVector2D,ScreenSize:FVector2D,CoordinatePosition:FVector2D,CoordinateSize:FVector2D,RenderColor:FLinearColor,BlendMode:EBlendMode,Rotation:float,PivotPoint:FVector2D)
+---@field K2_DrawLine:fun(ScreenPositionA:FVector2D,ScreenPositionB:FVector2D,Thickness:float,RenderColor:FLinearColor)
+---@field OrgX float
+---@field OrgY float
+---@field ClipX float
+---@field ClipY float
+---@field DrawColor FColor
+---@field bCenterX uint8
+---@field bCenterY uint8
+---@field bNoSmooth uint8
+---@field SizeX int32
+---@field SizeY int32
+---@field ColorModulate FPlane
+---@field DefaultTexture UTexture2D
+---@field GradientTexture0 UTexture2D
+---@field ReporterGraph UReporterGraph

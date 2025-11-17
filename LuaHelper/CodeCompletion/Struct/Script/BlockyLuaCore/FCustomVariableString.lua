@@ -1,0 +1,2 @@
+---@class FCustomVariableString
+---@field Name FString

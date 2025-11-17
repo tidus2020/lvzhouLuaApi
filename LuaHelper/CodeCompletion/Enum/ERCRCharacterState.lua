@@ -1,0 +1,11 @@
+---@class ERCRCharacterState
+---@field ERCS_None int32
+---@field ERCS_VH int32
+---@field ERCS_CARRY int32
+---@field ERCS_PLANE int32
+---@field ERCS_PARACHUTE int32
+---@field ERCS_WATER int32
+---@field ERCS_FDEAD int32
+---@field ERCS_GUNADS int32
+---@field ERCS_OUTPOCESS int32
+---@field ERCS_REMOTECONTROL int32

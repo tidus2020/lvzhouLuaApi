@@ -1,0 +1,5 @@
+---@class FClothingUpgradeDatas
+---@field ParentID int32
+---@field SlotType int32
+---@field ID int32
+---@field HandleSlotID int32

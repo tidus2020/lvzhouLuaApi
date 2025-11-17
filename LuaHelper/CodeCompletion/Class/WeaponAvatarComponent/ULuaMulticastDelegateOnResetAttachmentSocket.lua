@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnResetAttachmentSocket
+---@field Add:fun(Callback:fun(WeaponSlotID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponSlotID:int32),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FMapIconInfo
+---@field ID int32
+---@field Location FVector

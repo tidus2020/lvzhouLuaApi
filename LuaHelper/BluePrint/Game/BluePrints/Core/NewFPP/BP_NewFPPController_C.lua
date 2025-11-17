@@ -1,0 +1,1 @@
+---@class BP_NewFPPController_C:UNewFPPControllerComponent

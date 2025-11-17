@@ -1,0 +1,6 @@
+---@class UGameModeStateFightingTeam:UGameModeStateFighting
+---@field HandleEscapeCountingDown:fun()
+---@field FinishEscapeCountingDown:fun()
+---@field StartEscapeCountingDown:fun()
+---@field ShouldWaitingForEscape:fun():bool
+---@field EscapeTime float

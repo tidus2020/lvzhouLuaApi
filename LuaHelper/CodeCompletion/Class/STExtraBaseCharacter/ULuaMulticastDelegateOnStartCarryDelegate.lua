@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnStartCarryDelegate
+---@field Add:fun(Callback:fun(bIsCarrier:bool,Other:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsCarrier:bool,Other:ASTExtraCharacter),DelegateWrapper:UObject)

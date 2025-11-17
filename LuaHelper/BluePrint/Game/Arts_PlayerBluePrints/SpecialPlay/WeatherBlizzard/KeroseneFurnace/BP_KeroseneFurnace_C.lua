@@ -1,0 +1,37 @@
+---@class BP_KeroseneFurnace_C:AWeaponKeroseneFurnace
+---@field DelayDelSpecialAttachActor:fun()
+---@field CheckItemCount:fun():bool
+---@field CheckVehicleEffect:fun()
+---@field InOutVehicle:fun(BIn:bool,Vehicle:ASTExtraVehicleBase)
+---@field StopKeroseneFurnace:fun()
+---@field TryStartKeroseneFurnace:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveDestroyed:fun()
+---@field StopPhysics:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field OnInOutVehicle:fun(BIn:bool,InTargetVehicle:ASTExtraVehicleBase)
+---@field StartUse:fun()
+---@field SetEffectMutex:fun(BMutex:bool)
+---@field Capsule UCapsuleComponent
+---@field ST_Prop_KeroseneFurnace UStaticMeshComponent
+---@field SkeletalMesh USkeletalMeshComponent
+---@field ConsumeAdditionalData UConsumeAdditionalDataComponent
+---@field WeaponAnimList_Grenade WeaponAnimList_Grenade_C
+---@field WeaponEntity UWeaponEntity
+---@field WeaponSpecificHandler UWeaponSpecificHandler
+---@field WeaponStateDefault UWeaponStateDefault
+---@field WeaponStateManager UWeaponStateManager
+---@field BSkilling bool
+---@field NeedRebind bool
+---@field BCurSkilling bool
+---@field BSpectator bool
+---@field MainSkeletaMesh USkeletalMesh
+---@field MainStaticMesh UStaticMesh
+---@field MainSkeletalMaterial UMaterialInterface
+---@field MainStaticMaterial UMaterialInterface
+---@field CheckItemID int32
+---@field NeedStopInState bool
+---@field StartAkEvent UAkAudioEvent
+---@field StopAkevent UAkAudioEvent
+---@field CurVehicle ASTExtraVehicleBase
+---@field SlideVehicle ASTExtraSimulatedSlidingVehicle

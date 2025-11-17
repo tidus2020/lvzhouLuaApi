@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHandleShootDamageDelegate
+---@field Add:fun(Callback:fun(NormalProjectileComponent:UNormalProjectileComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NormalProjectileComponent:UNormalProjectileComponent),DelegateWrapper:UObject)

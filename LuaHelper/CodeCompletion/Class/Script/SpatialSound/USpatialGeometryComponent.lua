@@ -1,0 +1,5 @@
+---@class USpatialGeometryComponent:USceneComponent
+---@field ExportAllChildren bool
+---@field FullExport bool
+---@field NumVertices uint32
+---@field NumTriangles uint32

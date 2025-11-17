@@ -1,0 +1,2 @@
+---@class FMeleeAttackClientComboData
+---@field CachedComboMontage UAnimMontage

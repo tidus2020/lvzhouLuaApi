@@ -1,0 +1,6 @@
+---@class ESTEScopeType
+---@field Normal int32
+---@field ProneMove int32
+---@field InFold int32
+---@field AutoCollapsed int32
+---@field BoltAction int32

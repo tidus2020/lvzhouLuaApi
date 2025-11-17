@@ -1,0 +1,9 @@
+---@class UUAESkillCondition_PropertyLimit:UUAESkillCondition
+---@field PropertyName FString
+---@field OperatorType EOperatorType
+---@field ValueType EValueType
+---@field PropertyValue float
+---@field ShowPrompt bool
+---@field PromptID int32
+---@field CheckType ESkillConditionCheckType
+---@field bCanBeIgnoredByGM bool

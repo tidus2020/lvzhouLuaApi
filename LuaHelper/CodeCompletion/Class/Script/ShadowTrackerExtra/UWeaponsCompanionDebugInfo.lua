@@ -1,0 +1,6 @@
+---@class UWeaponsCompanionDebugInfo:UActorComponent
+---@field VoiceComponent UWeaponsCompanionVoiceComponent
+---@field DrawTextScale float
+---@field DrawTextX int32
+---@field DrawTextY int32
+---@field ServerDebugInfo ULuaArrayHelper

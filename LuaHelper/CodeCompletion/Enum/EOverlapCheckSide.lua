@@ -1,0 +1,4 @@
+---@class EOverlapCheckSide
+---@field OverlapCheckSide_OnlyClient int32
+---@field OverlapCheckSide_OnlyServer int32
+---@field OverlapCheckSide_BothSide int32

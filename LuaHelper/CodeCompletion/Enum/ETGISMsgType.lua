@@ -1,0 +1,4 @@
+---@class ETGISMsgType
+---@field ETGT_START int32
+---@field ETGT_PHASE_END int32
+---@field ETGT_SKILL_END int32

@@ -1,0 +1,2 @@
+---@class UBTDecorator_WeaponTypeCheck:UBTDecorator
+---@field WeaponType EWeaponTypeNew

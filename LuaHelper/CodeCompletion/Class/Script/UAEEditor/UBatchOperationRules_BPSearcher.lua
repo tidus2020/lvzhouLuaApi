@@ -1,0 +1,2 @@
+---@class UBatchOperationRules_BPSearcher:UBatchOperationSearcher
+---@field RunSearch_Action:fun(ProcessingObj:UObject):bool

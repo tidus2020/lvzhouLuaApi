@@ -1,0 +1,21 @@
+---@class UWeaponLogic_FN57_Moba:UObject
+---@field CheckTargetLockVisibility:fun(Target:AActor,OwnerPlayer:ASTExtraBaseCharacter):bool
+---@field CheckTargetLockAvailable:fun(Target:AActor,OwnerPlayer:ASTExtraBaseCharacter):bool
+---@field CalculateLockTargetItem_AI:fun(OutData:FWeaponLogic_FN57_Moba_LockItem):bool,FWeaponLogic_FN57_Moba_LockItem
+---@field CalculateLockTargetItem_Player:fun(OutData:FWeaponLogic_FN57_Moba_LockItem):bool,FWeaponLogic_FN57_Moba_LockItem
+---@field CheckScreenPosInBoxLockArea:fun(ScreenPos:FVector2D,PixelBoxSize:float):bool
+---@field GetTargetBoxLockInfo:fun(TargetActor:AActor,OutLockItem:FWeaponLogic_FN57_Moba_LockItem):int32,FWeaponLogic_FN57_Moba_LockItem
+---@field GetTargetAllAvailableLockItemList:fun(TargetActor:AActor,OutData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field InitParams:fun(InOwnerShootWeapon:ASTExtraShootWeapon,InLockSocket_Head:FName,InLockSocketList_Body:ULuaArrayHelper,InLockSocketList_LeftHand:ULuaArrayHelper,InLockSocketList_RightHand:ULuaArrayHelper,InLockSocketList_LeftLeg:ULuaArrayHelper,InLockSocketList_RightLeg:ULuaArrayHelper,InInnerLockBoxSize:float,InOuterLockBoxSize:float,InMaxLockDistance:float,InTargetClassBlackList:ULuaArrayHelper)
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field LockSocket_Head FName
+---@field LockSocketList_Body ULuaArrayHelper
+---@field LockSocketList_LeftHand ULuaArrayHelper
+---@field LockSocketList_RightHand ULuaArrayHelper
+---@field LockSocketList_LeftLeg ULuaArrayHelper
+---@field LockSocketList_RightLeg ULuaArrayHelper
+---@field InnerLockBoxSize float
+---@field OuterLockBoxSize float
+---@field MaxLockDistance float
+---@field TraceChannel ECollisionChannel
+---@field TargetClassBlackList ULuaArrayHelper

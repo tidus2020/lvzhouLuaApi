@@ -1,0 +1,4 @@
+---@class ENavLinkDirection
+---@field BothWays int32
+---@field LeftToRight int32
+---@field RightToLeft int32

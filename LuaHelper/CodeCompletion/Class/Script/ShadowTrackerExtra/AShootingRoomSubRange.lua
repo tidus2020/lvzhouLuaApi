@@ -1,0 +1,17 @@
+---@class AShootingRoomSubRange:AActivityBaseActor
+---@field OnRep_TrainTime:fun()
+---@field OnRep_BisTraining:fun()
+---@field OnRep_CurTrainTime:fun()
+---@field UpdateBisTraining:fun(bis:bool)
+---@field GetBisTraining:fun():bool
+---@field ResetTraing:fun()
+---@field FinishTrain:fun()
+---@field BeginTrain:fun()
+---@field GetShootingRoom:fun():AGMAShootingRoom
+---@field RangType ERoomRangeType
+---@field TrainTime float
+---@field CurTrainTime float
+---@field BisTraining bool
+---@field LastTrainTime float
+---@field CurShootID uint32
+---@field HitNum int32

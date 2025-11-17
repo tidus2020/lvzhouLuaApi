@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDisPlaySubtitle
+---@field Add:fun(Callback:fun(bShow:bool,Title:FText,Tags:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bShow:bool,Title:FText,Tags:ULuaArrayHelper),DelegateWrapper:UObject)

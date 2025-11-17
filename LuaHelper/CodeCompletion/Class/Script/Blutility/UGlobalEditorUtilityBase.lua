@@ -1,0 +1,18 @@
+---@class UGlobalEditorUtilityBase:UObject
+---@field ExecuteEditorCommand:fun(Command:FString)
+---@field RenameAsset:fun(Asset:UObject,NewName:FString)
+---@field GetSelectionBounds:fun(Origin:FVector,BoxExtent:FVector,SphereRadius:float):FVector:FVector:float
+---@field SetActorSelectionState:fun(Actor:AActor,bShouldBeSelected:bool)
+---@field SelectNothing:fun()
+---@field ClearActorSelectionSet:fun()
+---@field GetEditorUserSettings:fun():UEditorPerProjectUserSettings
+---@field ForEachSelectedAsset:fun()
+---@field ForEachSelectedActor:fun()
+---@field OnDefaultActionClicked:fun()
+---@field GetActorReference:fun(PathToActor:FString):AActor
+---@field GetSelectionSet:fun():ULuaArrayHelper
+---@field HelpText FString
+---@field bDirtiedSelectionSet bool
+---@field bAutoRunDefaultAction bool
+---@field OnEachSelectedActor ULuaMulticastDelegateOnEachSelectedActor
+---@field OnEachSelectedAsset ULuaMulticastDelegateOnEachSelectedAsset

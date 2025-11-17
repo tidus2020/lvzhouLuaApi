@@ -1,0 +1,6 @@
+---@class UModeAvatarFeature_BoxingChampion:UModeAvatarFeature
+---@field DealWithHeadReplace:fun(bReplace:bool)
+---@field DealWithHairReplace:fun(bReplace:bool)
+---@field BoxingChampionModeDefaultID ULuaMapHelper
+---@field bHandleHairBone bool
+---@field FeatureNetMetaData_BoxingChampion FModeAvatarFeatureNetMetaData_BoxingChampion

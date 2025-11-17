@@ -1,0 +1,6 @@
+---@class UFeatureSetCollection:UDeveloperSettings
+---@field EditingClassNames ULuaArrayHelper
+---@field EditingComponentNames ULuaArrayHelper
+---@field EditingTypes ULuaArrayHelper
+---@field FeatureConfigItemList ULuaArrayHelper
+---@field FeatureSetItemList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPakResStateChanged
+---@field Add:fun(Callback:fun(InPakID:ESpecialPakID,InPakOldState:EPakResState,InPakNewState:EPakResState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPakID:ESpecialPakID,InPakOldState:EPakResState,InPakNewState:EPakResState),DelegateWrapper:UObject)

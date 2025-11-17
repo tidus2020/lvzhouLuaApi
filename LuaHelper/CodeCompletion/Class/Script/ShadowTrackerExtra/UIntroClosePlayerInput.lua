@@ -1,0 +1,2 @@
+---@class UIntroClosePlayerInput:UIntroActionBase
+---@field IsClose bool

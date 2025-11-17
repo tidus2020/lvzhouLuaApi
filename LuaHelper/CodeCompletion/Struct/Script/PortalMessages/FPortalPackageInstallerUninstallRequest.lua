@@ -1,0 +1,5 @@
+---@class FPortalPackageInstallerUninstallRequest
+---@field AppName FString
+---@field BuildLabel FString
+---@field InstallationPath FString
+---@field RemoveUserFiles bool

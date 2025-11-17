@@ -1,0 +1,21 @@
+---@class FArcadeVehicleEngineState
+---@field CurMaxTurnAngelVelocity float
+---@field ChassisForce FVector
+---@field ChassisTorque FVector
+---@field LocalLinearVelocity FVector
+---@field LocalAngularVelocity FVector
+---@field SpeedKmH float
+---@field SpeedPercent int32
+---@field CenterOfMass FVector
+---@field GravityForce FVector
+---@field SuspensionHitResults ULuaArrayHelper
+---@field OnGroundWheel ULuaArrayHelper
+---@field OnReverse bool
+---@field PreJounce ULuaArrayHelper
+---@field Jounce ULuaArrayHelper
+---@field SuspensionForces ULuaArrayHelper
+---@field OnGround bool
+---@field DynamicMaxSpeed float
+---@field AdditionAccelerateFactor float
+---@field DeltaTime float
+---@field GravityFactor float

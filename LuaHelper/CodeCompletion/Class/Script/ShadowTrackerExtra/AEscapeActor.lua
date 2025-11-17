@@ -1,0 +1,10 @@
+---@class AEscapeActor:AActivityBaseActor
+---@field MarkActive:fun(InbActive:bool)
+---@field IsRelevantForTeam:fun(InTeamID:int32):bool
+---@field MarkRelevantForTeam:fun(InTeamID:int32)
+---@field ReplicatedTeamID ULuaArrayHelper
+---@field bActive bool
+---@field bIsEscapingHere bool
+---@field bActiveForSpecificTeam bool
+---@field DecalMaterial UMaterialInterface
+---@field DecalScale float

@@ -1,0 +1,5 @@
+---@class UROCToolsHelpers:UBlueprintFunctionLibrary
+---@field GetOccluderOfStaticMesh fun(InputMesh:UStaticMesh,OutputMesh:UStaticMesh,bHasOccluderMesh:bool):UStaticMesh:bool
+---@field ClearOccluderForStaticMeshes fun(InputMeshes:ULuaArrayHelper):ULuaArrayHelper
+---@field EvaluateOccluderForStaticMeshes fun(InputMeshes:ULuaArrayHelper,bForceEvaluateOccluderMesh:bool):bool,ULuaArrayHelper
+---@field GenerateOccluderForStaticMeshes fun(InputMeshes:ULuaArrayHelper,TargetTriangleNum:int32,OffsetDistanceRatio:float,bForceRegenerateOccluderMesh:bool):bool,ULuaArrayHelper

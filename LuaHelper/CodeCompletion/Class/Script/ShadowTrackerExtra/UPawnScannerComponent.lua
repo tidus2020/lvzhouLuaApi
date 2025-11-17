@@ -1,0 +1,27 @@
+---@class UPawnScannerComponent:USceneComponent
+---@field StopScan:fun()
+---@field DoScan:fun()
+---@field StartScan:fun()
+---@field GetMarkCustomState:fun(Owner:AActor,ScannedActor:AActor):int32
+---@field OnPlayerScanned:fun(PlayerPawns:ULuaArrayHelper,OwnerPawn:ASTExtraPlayerCharacter,AntiScannedPawns:ULuaArrayHelper)
+---@field OnStartScan:fun(CenterLocation:FVector,Rad:float)
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter
+---@field GetPlayerState:fun():ASTExtraPlayerState
+---@field TotalLifeTime float
+---@field PerScanCDTime float
+---@field bAutoStart bool
+---@field InitialScanRad float
+---@field ScanRad float
+---@field MapTypeID int32
+---@field PlayerTypeID int32
+---@field PlayerTypeIDDuration float
+---@field PlayerIconRad float
+---@field IgnorePawnClassArray ULuaArrayHelper
+---@field SpecialTypeIDMap ULuaMapHelper
+---@field MonsterMapIconTypeID int32
+---@field MapScanAntiAttributeName FName
+---@field MapScanAntiAttributeValueThreshold float
+---@field bShouldFollowPlayer bool
+---@field ScanRangeMarkRangeType EMarkDispatchRange
+---@field ScannedPlayerMarkRangeType EMarkDispatchRange
+---@field PlayerState ASTExtraPlayerState

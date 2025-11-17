@@ -1,0 +1,6 @@
+---@class UUAEPCSkillSlotManager:UObject
+---@field DoLayoutByListType:fun(ListType:int32,SlotList:FPCPanelSlotList,Delta:FPCSkillSlotDelta)
+---@field OnPairWidgetPanelRebuild:fun(Widget:UWidget,ListType:int32,SlotType:int32,SlotOrder:int32)
+---@field InitPCSkillSlotManager:fun()
+---@field PCPanelSlotDelta ULuaMapHelper
+---@field PCPanelSlotMap ULuaMapHelper

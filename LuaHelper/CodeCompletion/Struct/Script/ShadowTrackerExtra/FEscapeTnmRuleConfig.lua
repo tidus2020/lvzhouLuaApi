@@ -1,0 +1,6 @@
+---@class FEscapeTnmRuleConfig
+---@field PassScore int32
+---@field KillPlayerScore int32
+---@field KillEliteScore int32
+---@field KillSBossScore int32
+---@field KillSSSBossScore int32

@@ -1,0 +1,5 @@
+---@class FPurchaseInfo
+---@field Identifier FString
+---@field DisplayName FString
+---@field DisplayDescription FString
+---@field DisplayPrice FString

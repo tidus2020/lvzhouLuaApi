@@ -1,0 +1,4 @@
+---@class UInterface_MultipleAvatarEntityHandleInstance:UInterface
+---@field GetCloneInstanceSlotIDList:fun():ULuaArrayHelper
+---@field GetMainInstanceSlotID:fun():int32
+---@field IsMultipleEntityHandleInstance:fun():bool

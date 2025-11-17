@@ -1,0 +1,11 @@
+---@class FAIPowerTrainAttrState
+---@field Acc float
+---@field HeadShotRate float
+---@field ThreatRespSpeed float
+---@field SoundRespSpeed float
+---@field EncounterRespSpeed float
+---@field ThrowDodgeRespSpeed float
+---@field ThrowDistProb float
+---@field ThrowDistRange float
+---@field CookedGrenadeDistTime float
+---@field MissRate float

@@ -1,0 +1,2 @@
+---@class USTSpotDataAsset:UDataAsset
+---@field SpotConfig ULuaArrayHelper

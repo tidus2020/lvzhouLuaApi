@@ -1,0 +1,6 @@
+---@class ETextureSizingType
+---@field TextureSizingType_UseSingleTextureSize int32
+---@field TextureSizingType_UseAutomaticBiasedSizes int32
+---@field TextureSizingType_UseManualOverrideTextureSize int32
+---@field TextureSizingType_UseSimplygonAutomaticSizing int32
+---@field TextureSizingType_MAX int32

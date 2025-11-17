@@ -1,0 +1,22 @@
+---@class UGMDataSource_GlobalSettings:UGMDataSource
+---@field EnableOverrideGravity bool
+---@field OverrideGravity float
+---@field FallingDamageModifier float
+---@field bSkipNearDeath bool
+---@field ItemGeneratorClass UClass
+---@field ItemTable UUAEDataTable
+---@field PickupBoxConfigClass UClass
+---@field PickupBoxData UDataTable
+---@field UIModulePrefab FString
+---@field EnableTeamFistDemage bool
+---@field IsShowDeadBox bool
+---@field bDropDeadBoxWrappersToGround bool
+---@field VehicleDataTable UUAEDataTable
+---@field VehicleGeneratorClass UClass
+---@field bDestroyControllerAfterExit bool
+---@field bDestroyCharacterAfterExit bool
+---@field bDestroyControllerAfterExitBeforeStartState bool
+---@field bDestroyCharacterAfterExitBeforeStartState bool
+---@field bAlivePlayerNumEnabled bool
+---@field bEarlierWinTipsEnabled bool
+---@field AliveTeamNumToEarlierWin int32

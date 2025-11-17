@@ -1,0 +1,2 @@
+---@class FWallpaperSectionList
+---@field SectionIDList ULuaArrayHelper

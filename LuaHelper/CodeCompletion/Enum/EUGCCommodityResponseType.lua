@@ -1,0 +1,6 @@
+---@class EUGCCommodityResponseType
+---@field OrderID int32
+---@field CommodityID_Count int32
+---@field RechargeResult int32
+---@field TicketChanged int32
+---@field ActiveCoinChanged int32

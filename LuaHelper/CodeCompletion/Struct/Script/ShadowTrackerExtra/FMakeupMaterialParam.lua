@@ -1,0 +1,5 @@
+---@class FMakeupMaterialParam
+---@field ParamType FString
+---@field ColorValue FLinearColor
+---@field FloatValue float
+---@field TextureId int32

@@ -1,0 +1,9 @@
+---@class UBrainComponent:UActorComponent
+---@field IsPaused:fun():bool
+---@field IsRunning:fun():bool
+---@field ResumeLogic:fun(Reason:FString):EAILogicResuming
+---@field PauseLogic:fun(Reason:FString)
+---@field StopLogic:fun(Reason:FString)
+---@field RestartLogic:fun()
+---@field BlackboardComp UBlackboardComponent
+---@field AIOwner AAIController

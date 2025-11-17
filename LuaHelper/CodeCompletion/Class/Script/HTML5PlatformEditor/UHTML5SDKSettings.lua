@@ -1,0 +1,1 @@
+---@class UHTML5SDKSettings:UObject

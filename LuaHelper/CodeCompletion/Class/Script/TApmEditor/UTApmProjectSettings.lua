@@ -1,0 +1,9 @@
+---@class UTApmProjectSettings:UObject
+---@field Andoird_bEnableTApm bool
+---@field Andoird_AppID FString
+---@field IOS_bEnableTApm bool
+---@field IOS_AppID FString
+---@field Windows_bEnableTApm bool
+---@field Windows_AppID FString
+---@field Harmony_bEnableTApm bool
+---@field Harmony_AppID FString

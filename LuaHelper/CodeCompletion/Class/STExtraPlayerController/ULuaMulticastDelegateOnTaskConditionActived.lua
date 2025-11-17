@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTaskConditionActived
+---@field Add:fun(Callback:fun(TaskConditionType:ETaskConditionType,DataSource:UVariableSet),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskConditionType:ETaskConditionType,DataSource:UVariableSet),DelegateWrapper:UObject)

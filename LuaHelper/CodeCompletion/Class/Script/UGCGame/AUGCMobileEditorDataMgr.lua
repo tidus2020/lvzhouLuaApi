@@ -1,0 +1,5 @@
+---@class AUGCMobileEditorDataMgr:AActor
+---@field GetAllAssetList:fun():ULuaArrayHelper
+---@field OnRep_AssetDepotList:fun()
+---@field GetLuaModule:fun():FString
+---@field AssetDepotList ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FSkinWeightProfileInfo
+---@field Name FName
+---@field DefaultProfile bool
+---@field DefaultProfileFromLODIndex int32
+---@field PerLODSourceFiles ULuaMapHelper

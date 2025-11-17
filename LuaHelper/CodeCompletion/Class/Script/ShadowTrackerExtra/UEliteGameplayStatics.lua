@@ -1,0 +1,14 @@
+---@class UEliteGameplayStatics:UBlueprintFunctionLibrary
+---@field AsyncLoadAvatarAssets fun(AvatarData:FProjectileAvatarData,Delegate:ULuaDelegateDelegate)
+---@field ProjectileAvatarAssetsLoadedDelegate__DelegateSignature:fun(LoadedAssets:ULuaArrayHelper)
+---@field IsActorLocationMarkerValid fun(Marker:FActorLocationMarker):bool
+---@field DestroyActorLocationMarker fun(Marker:FActorLocationMarker)
+---@field CreateActorLocationMarker fun(Marker:FActorLocationMarker,Actor:AActor):UActorPositionWidget
+---@field MakeVoiceCheck fun(VoiceCheck:FProjectileVoiceCheckEvent,ExplodedObject:AActor)
+---@field MakeExplosionNoise fun(ExplosionNoise:FProjectileExplosionNoise,ExplodedObject:AActor,Multiplier:float)
+---@field PlayCameraShake fun(CameraShakeFunction:FExplosionCameraShakeFunction,WorldContextObject:UObject,Origin:FVector)
+---@field DrawDebugDamage fun(RadialDamageFunction:FRadialDamageApplyFunction,WorldContextObject:UObject,Origin:FVector)
+---@field ApplyRadialDamage fun(RadialDamageFunction:FRadialDamageApplyFunction,Hits:ULuaArrayHelper,Origin:FVector,DamageCauser:AActor,InstigatedByController:AController):bool
+---@field ApplyPointDamage fun(PointDamageFunction:FPointDamageApplyFunction,DamagedActor:AActor,HitInfo:FHitResult,Instigator:AController,DamageCauser:AActor):float
+---@field Shutdown fun(BuffApplier:FBuffApplierFunction)
+---@field Apply fun(BuffApplier:FBuffApplierFunction,NewTargets:ULuaArrayHelper,NewLocations:ULuaArrayHelper,Causer:AActor,Instigator:AController,ExpireTimeOverride:float)

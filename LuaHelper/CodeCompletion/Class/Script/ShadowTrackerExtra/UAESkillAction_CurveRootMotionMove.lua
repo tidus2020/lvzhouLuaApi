@@ -1,0 +1,14 @@
+---@class UAESkillAction_CurveRootMotionMove:UUAESkillActionBP
+---@field bUseBlackboardCurveName bool
+---@field CurveAssetName FString
+---@field CurveAssetNameKeyName FUAEBlackboardKeySelector
+---@field MovementBaseKey FUAEBlackboardKeySelector
+---@field bCalcVelocity bool
+---@field MaxSpeedLimit float
+---@field bEnableSlideAlongSurface bool
+---@field bNeedConstraintOnNavMesh bool
+---@field bSyncStartTransform bool
+---@field EnableWarping bool
+---@field MotionWarpingKeyNames ULuaMapHelper
+---@field CurveEndEventName FString
+---@field OnlyTriggerOnLocal bool

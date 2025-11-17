@@ -1,0 +1,5 @@
+---@class FVehicleTranslucentDetailConfig
+---@field TranslucentDepthWriteConfig FVehicleFeatureUsageScene
+---@field TwoPassTranslucentConfig FVehicleFeatureUsageScene
+---@field TwoPassTranslucentepthWriteConfig FVehicleFeatureUsageScene
+---@field TwoPassConfig FVehicleFeatureUsageScene

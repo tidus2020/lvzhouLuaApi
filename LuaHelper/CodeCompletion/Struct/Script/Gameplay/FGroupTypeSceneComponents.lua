@@ -1,0 +1,3 @@
+---@class FGroupTypeSceneComponents
+---@field GroupType int32
+---@field SceneComponents ULuaArrayHelper

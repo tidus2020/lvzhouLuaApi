@@ -1,0 +1,1 @@
+---@class UInt8Property:UNumericProperty

@@ -1,0 +1,4 @@
+---@class FPaintedVertex
+---@field Position FVector
+---@field Normal FPackedNormal
+---@field Color FColor

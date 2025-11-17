@@ -1,0 +1,5 @@
+---@class UCurveBase:UObject
+---@field GetValueRange:fun(MinValue:float,MaxValue:float):float:float
+---@field GetTimeRange:fun(MinTime:float,MaxTime:float):float:float
+---@field AssetImportData UAssetImportData
+---@field ImportPath_DEPRECATED FString

@@ -1,0 +1,7 @@
+---@class FAvatarStaticMeshConfig
+---@field StaticMeshRef UStaticMesh
+---@field OverlayMatRef UMaterialInterface
+---@field OverlayMaterialMaxDrawDistance float
+---@field bCastTranslucentShadow bool
+---@field bOverrideDefaultSlotSocketUse bool
+---@field bForceIgnoreSlotSocket bool

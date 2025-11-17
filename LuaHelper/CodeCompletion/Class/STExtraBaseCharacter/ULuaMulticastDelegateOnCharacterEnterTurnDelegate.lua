@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterEnterTurnDelegate
+---@field Add:fun(Callback:fun(bIsTurnLeft:bool,DeltaTurnYaw:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsTurnLeft:bool,DeltaTurnYaw:float),DelegateWrapper:UObject)

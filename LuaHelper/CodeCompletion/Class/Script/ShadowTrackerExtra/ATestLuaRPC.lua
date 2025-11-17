@@ -1,0 +1,13 @@
+---@class ATestLuaRPC:AActor
+---@field SendLuaRPC:fun(Controller:AController,Pawn:APawn,RPCData:ULuaArrayHelper)
+---@field LuaCppRPC:fun(Controller:AController,Pawn:APawn,RPCData:ULuaArrayHelper)
+---@field DoCppRPC:fun(Controller:AController,Pawn:APawn,RPCData:ULuaArrayHelper)
+---@field IsLuaRPCSame:fun():bool
+---@field CheckLuaRPC:fun()
+---@field TestLuaRPC:fun()
+---@field TestRPCInterval float
+---@field TestRPCArrrayCount int32
+---@field bNeedCheck bool
+---@field bEnableLuaRpcTest bool
+---@field TestRPCData ULuaArrayHelper
+---@field TestRPCDataPool ULuaArrayHelper

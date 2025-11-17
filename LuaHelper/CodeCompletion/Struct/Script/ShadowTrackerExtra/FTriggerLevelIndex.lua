@@ -1,0 +1,3 @@
+---@class FTriggerLevelIndex
+---@field LevelInfoIndex int32
+---@field ActionUID int64

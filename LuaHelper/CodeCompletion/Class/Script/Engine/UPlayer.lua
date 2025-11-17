@@ -1,0 +1,5 @@
+---@class UPlayer:UObject
+---@field PlayerController APlayerController
+---@field CurrentNetSpeed int32
+---@field ConfiguredInternetSpeed int32
+---@field ConfiguredLanSpeed int32

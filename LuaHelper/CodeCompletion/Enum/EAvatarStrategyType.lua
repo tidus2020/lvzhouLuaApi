@@ -1,0 +1,5 @@
+---@class EAvatarStrategyType
+---@field EAST_Logic_Control int32
+---@field EAST_Logic_Entity int32
+---@field EAST_Animation int32
+---@field EAST_Handle int32

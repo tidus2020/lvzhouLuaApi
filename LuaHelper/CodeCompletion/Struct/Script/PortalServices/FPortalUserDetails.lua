@@ -1,0 +1,5 @@
+---@class FPortalUserDetails
+---@field DisplayName FText
+---@field Email FText
+---@field RealName FText
+---@field IsSignedIn bool

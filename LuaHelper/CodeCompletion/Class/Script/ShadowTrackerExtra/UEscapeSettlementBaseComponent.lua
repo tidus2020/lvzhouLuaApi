@@ -1,0 +1,4 @@
+---@class UEscapeSettlementBaseComponent:UGameModeBaseComponent
+---@field SendTeamResult:fun(InTeamID:int32)
+---@field SendGameResult:fun(InPlayerController:ASTExtraPlayerController,InSettleReason:EESPlayerSettleReason)
+---@field CheckItemCountNotZeroWhiteList ULuaArrayHelper

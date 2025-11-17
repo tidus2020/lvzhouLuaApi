@@ -1,0 +1,2 @@
+---@class UParticleModuleAccelerationConstant:UParticleModuleAccelerationBase
+---@field Acceleration FVector

@@ -1,0 +1,8 @@
+---@class BP_Sniper_M1Garand_C:BP_ShootWeaponBase_C
+---@field HandleFireLastBulletInClip:fun()
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Sniper_M1Garand WeaponAnimList_Sniper_M1Garand_C
+---@field Arrow1 UArrowComponent
+---@field bUseIdleAnim_0_0 bool
+---@field MagOutParticle UParticleSystem
+---@field MagOutSound UAkAudioEvent

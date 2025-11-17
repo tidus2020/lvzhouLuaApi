@@ -1,0 +1,2 @@
+---@class FFilePath
+---@field FilePath FString

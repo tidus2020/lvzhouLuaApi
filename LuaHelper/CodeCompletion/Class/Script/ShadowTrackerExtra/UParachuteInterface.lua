@@ -1,0 +1,7 @@
+---@class UParachuteInterface:UInterface
+---@field GetMovementDir:fun():FVector
+---@field GetMovementComp:fun():UPawnMovementComponent
+---@field GetSpringArmComp:fun():USpringArmComponent
+---@field GetParachuteComp:fun():UBaseParachuteComponent
+---@field GetOwnerController:fun():ASTExtraPlayerController
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter

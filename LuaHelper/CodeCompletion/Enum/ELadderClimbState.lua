@@ -1,0 +1,7 @@
+---@class ELadderClimbState
+---@field None int32
+---@field Up int32
+---@field Down int32
+---@field UpVaulted int32
+---@field UpCannotVault int32
+---@field DownJumped int32

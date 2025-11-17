@@ -1,0 +1,2 @@
+---@class ASplineMeshActor:AActor
+---@field SplineMeshComponent USplineMeshComponent

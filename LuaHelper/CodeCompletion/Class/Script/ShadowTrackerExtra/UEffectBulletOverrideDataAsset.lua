@@ -1,0 +1,5 @@
+---@class UEffectBulletOverrideDataAsset:UDataAsset
+---@field OverrideConfigList ULuaArrayHelper
+---@field GlobalOverrideData FEffectBulletOverrideData
+---@field WeaponPathToOverrideDataMap ULuaMapHelper
+---@field InternalAssetNameToOverrideDataMap ULuaMapHelper

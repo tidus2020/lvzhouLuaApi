@@ -1,0 +1,2 @@
+---@class UUGCObjectTemplateSetting:UDataAsset
+---@field UGCObjectTemplateSet ULuaMapHelper

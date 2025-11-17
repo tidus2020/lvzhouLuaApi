@@ -1,0 +1,10 @@
+---@class UExporter:UObject
+---@field SupportedClass UClass
+---@field ExportRootScope UObject
+---@field FormatExtension ULuaArrayHelper
+---@field FormatDescription ULuaArrayHelper
+---@field PreferredFormatIndex int32
+---@field TextIndent int32
+---@field bText uint8
+---@field bSelectedOnly uint8
+---@field bForceFileOperations uint8

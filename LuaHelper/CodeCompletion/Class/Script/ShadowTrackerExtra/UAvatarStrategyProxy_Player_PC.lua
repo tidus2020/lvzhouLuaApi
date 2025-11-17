@@ -1,0 +1,1 @@
+---@class UAvatarStrategyProxy_Player_PC:UAvatarStrategyProxy_Player

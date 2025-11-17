@@ -1,0 +1,16 @@
+---@class FCameraAnimParam
+---@field bStopOtherAnimWhenPlay bool
+---@field bStopOtherAnimImmediately bool
+---@field bKeepLocAndRotWhenFinished bool
+---@field bIgnoreAnimTrackStartTime bool
+---@field KeepLocAndRotReverseToFinishTime float
+---@field Anim UCameraAnim
+---@field Rate float
+---@field Scale float
+---@field BlendInTime float
+---@field BlendOutTime float
+---@field bLoop bool
+---@field bRandomStartTime bool
+---@field Duration float
+---@field PlaySpace ECameraAnimPlaySpace
+---@field UserPlaySpaceRot FRotator

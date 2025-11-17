@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTeamMatchStageChangedDelegate
+---@field Add:fun(Callback:fun(OldStage:FTeamMatchStage,NewStage:FTeamMatchStage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldStage:FTeamMatchStage,NewStage:FTeamMatchStage),DelegateWrapper:UObject)

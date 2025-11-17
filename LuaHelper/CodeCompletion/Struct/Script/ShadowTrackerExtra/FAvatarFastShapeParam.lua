@@ -1,0 +1,7 @@
+---@class FAvatarFastShapeParam
+---@field ShapeTargetClass UClass
+---@field bUseGameConcernObjFeature bool
+---@field AxisRelevantRange float
+---@field ShapeType ECollisionShape
+---@field Radius float
+---@field BoxExtent FVector

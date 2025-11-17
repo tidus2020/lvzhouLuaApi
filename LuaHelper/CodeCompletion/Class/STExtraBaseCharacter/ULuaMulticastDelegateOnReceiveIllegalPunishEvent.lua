@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveIllegalPunishEvent
+---@field Add:fun(Callback:fun(TypeID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TypeID:int32),DelegateWrapper:UObject)

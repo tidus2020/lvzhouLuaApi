@@ -1,0 +1,13 @@
+---@class FDrawTextToTextureRenderTarget2DParams
+---@field Text FText
+---@field OtherParams FOtherParams
+---@field WidgetName FName
+---@field DrawWidth int32
+---@field DrawHeight int32
+---@field OptionalInOutTextureRenderTarget2D UTextureRenderTarget2D
+---@field bMaterialInstanceDynamicCreated bool
+---@field ParentMaterial UMaterialInterface
+---@field TextureParameterName FName
+---@field OptionalInOutMaterialInstanceDynamic UMaterialInstanceDynamic
+---@field Payload FString
+---@field bParamsCached bool

@@ -1,0 +1,21 @@
+---@class UUGCMSerializeFuncLib:UBlueprintFunctionLibrary
+---@field ConditionalRefreshMotionCmp fun(InActor:AActor)
+---@field ConditionalDealwithMotionCmp fun(InActor:AActor,NeedMotionCmp:bool)
+---@field HasMotionCmp fun(InActor:AActor):bool
+---@field HasDataInClipboard fun():bool
+---@field GetClipboardImports fun():ULuaArrayHelper
+---@field PasteMotionItemAppend fun(ImportStr:FString,Target:AActor):bool
+---@field PasteMotionItem fun(Imports:FString,OutData:FUGCMobileMotionConfigData):FUGCMobileMotionConfigData
+---@field CopyMotionItems fun(InDatas:ULuaArrayHelper):ULuaArrayHelper
+---@field PastComponentData fun(InComponent:UActorComponent):bool
+---@field CopyComponentData fun(InComponent:UActorComponent)
+---@field PasteValues fun(Target:UObject)
+---@field ImportNestedProperty fun(InPath:FString,Outer:UObject,InValueText:FString):bool
+---@field ExportNestedProperty fun(InPath:FString,Outer:UObject,OutText:FString):bool,FString
+---@field CopyValues fun(InContainer:UObject,InPathedProps:ULuaArrayHelper)
+---@field GetBaseItemEditableName fun(InActor:AActor):FString
+---@field GetNearestActorOuter fun(InObj:UObject):AActor
+---@field InitReadAndWriteStaticLookup fun():bool
+---@field GetOperateInf fun(OperateKey:int32,Out:FUGCMobileItemOperateTableData):bool,FUGCMobileItemOperateTableData
+---@field InitItemReadStaticLookup fun():bool
+---@field InitItemWriteStaticLookup fun():bool

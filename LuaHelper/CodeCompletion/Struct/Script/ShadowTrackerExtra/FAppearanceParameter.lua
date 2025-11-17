@@ -1,0 +1,3 @@
+---@class FAppearanceParameter
+---@field ParameterName FName
+---@field ControlCurve UCurveBase

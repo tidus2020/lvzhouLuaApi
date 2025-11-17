@@ -1,0 +1,5 @@
+---@class FThumbnailRenderingInfo
+---@field ClassNeedingThumbnailName FString
+---@field ClassNeedingThumbnail UClass
+---@field RendererClassName FString
+---@field Renderer UThumbnailRenderer

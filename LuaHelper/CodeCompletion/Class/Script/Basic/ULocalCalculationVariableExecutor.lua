@@ -1,0 +1,3 @@
+---@class ULocalCalculationVariableExecutor:UObject
+---@field GetValidLocalModifiersDelegate ULuaDelegateGetValidLocalModifiersDelegate
+---@field BindingCalculationClass UClass

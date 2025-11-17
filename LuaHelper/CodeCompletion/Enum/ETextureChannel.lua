@@ -1,0 +1,5 @@
+---@class ETextureChannel
+---@field R int32
+---@field G int32
+---@field B int32
+---@field A int32

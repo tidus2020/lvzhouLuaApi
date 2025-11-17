@@ -1,0 +1,4 @@
+---@class ABaseTransformGizmo:AActor
+---@field SceneComponent USceneComponent
+---@field AllHandleGroups ULuaArrayHelper
+---@field WorldInteraction UViewportWorldInteraction

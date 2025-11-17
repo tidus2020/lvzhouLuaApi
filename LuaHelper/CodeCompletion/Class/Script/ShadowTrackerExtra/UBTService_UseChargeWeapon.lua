@@ -1,0 +1,18 @@
+---@class UBTService_UseChargeWeapon:UBTService
+---@field InTargetBBK FBlackboardKeySelector
+---@field GetChargeTimeType EGetChargeTimeType
+---@field FixedChargeTime float
+---@field DistanceAndChargeTimeMap ULuaMapHelper
+---@field bCheckVisibility bool
+---@field bCheckAngle bool
+---@field ShootingAngleRange FVector2D
+---@field DeviationScale float
+---@field bShootOnCeaseRelevant bool
+---@field MinChargeTimeIfShootOnCeaseRelevant float
+---@field bContinuousShooting bool
+---@field CDTimeConfig FVector2D
+---@field bShootDirectlyOutOfDistance bool
+---@field MaxDistance float
+---@field MinChargeTimeIfOutOfDistance float
+---@field OuIsFinishChargeWeaponShootKey FBlackboardKeySelector
+---@field bRandomHit bool

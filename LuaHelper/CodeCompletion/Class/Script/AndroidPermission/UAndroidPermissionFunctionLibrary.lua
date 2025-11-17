@@ -1,0 +1,3 @@
+---@class UAndroidPermissionFunctionLibrary:UBlueprintFunctionLibrary
+---@field AcquirePermissions fun(permissions:ULuaArrayHelper):UAndroidPermissionCallbackProxy
+---@field CheckPermission fun(permission:FString):bool

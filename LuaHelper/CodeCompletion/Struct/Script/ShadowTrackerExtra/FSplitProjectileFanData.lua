@@ -1,0 +1,2 @@
+---@class FSplitProjectileFanData
+---@field FanAngle float

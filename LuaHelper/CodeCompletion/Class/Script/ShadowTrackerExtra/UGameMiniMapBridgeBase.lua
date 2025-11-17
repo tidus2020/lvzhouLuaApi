@@ -1,0 +1,10 @@
+---@class UGameMiniMapBridgeBase:UCommMiniMapBridge
+---@field HasStandardPointInitialized:fun():bool
+---@field GetMapStandardPointActor:fun():AMiniMapStandardPoint
+---@field GetMiniMapMaxScaleBlueprint:fun(LevelName:FString):float
+---@field GetMiniMapStandardScaleBlueprint:fun(LevelName:FString):float
+---@field GetMiniMapTextureBlueprint:fun(LevelName:FString):UTexture2D
+---@field GetMapStandardPointBlueprint:fun(MiniMapStandardPoint:FMiniMapStandardPointInfo):bool,FMiniMapStandardPointInfo
+---@field OnMiniMapResizeBlueprint:fun()
+---@field GetMiniMapAdaptionSizeBlueprint:fun(OwnerController:ASTExtraPlayerController):float
+---@field StandardPointActorRef AMiniMapStandardPoint

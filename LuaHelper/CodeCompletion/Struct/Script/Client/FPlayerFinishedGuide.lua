@@ -1,0 +1,3 @@
+---@class FPlayerFinishedGuide
+---@field guideID int32
+---@field finishedCounts int32

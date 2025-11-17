@@ -1,0 +1,3 @@
+---@class FSonInfo
+---@field xlevel int32
+---@field xname FString

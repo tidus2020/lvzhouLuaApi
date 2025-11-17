@@ -1,0 +1,2 @@
+---@class FWeaponSkinKillDetail
+---@field kill_counter int32

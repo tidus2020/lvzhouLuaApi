@@ -1,0 +1,17 @@
+---@class UGC_DataCenter_MapDetail_UIBP_C:UUAEUserWidget
+---@field HorizontalBox_Update UHorizontalBox
+---@field Image_73 UImage
+---@field Image_Line UImage
+---@field NewButton_FanHelp UNewButton
+---@field ReuseList2_Days ReuseList2_C
+---@field ReuseList2_GameData ReuseList2_C
+---@field TextBlock_Comment UTextBlock
+---@field TextBlock_CommentNum UTextBlock
+---@field TextBlock_DataTitle UTextBlock
+---@field TextBlock_Name UTextBlock
+---@field TextBlock_NewFanNum UTextBlock
+---@field TextBlock_Point UTextBlock
+---@field TextBlock_PublicTime UTextBlock
+---@field TextBlock_UpdateTime UTextBlock
+---@field UGC_DataCenter_Chart UGC_DataCenter_Chart_UIBP_C
+---@field WidgetSwitcher_score UWidgetSwitcher

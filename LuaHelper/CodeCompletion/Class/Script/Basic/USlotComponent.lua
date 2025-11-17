@@ -1,0 +1,6 @@
+---@class USlotComponent:UActorComponent
+---@field OnSlotUpdate__DelegateSignature:fun(SlotUpdate:FSlotUpdate)
+---@field AllSockets ULuaArrayHelper
+---@field bUseCsvIntallableSpecificID bool
+---@field InstallableTypeSpecificIDs ULuaArrayHelper
+---@field OnSlotUpdate ULuaMulticastDelegateOnSlotUpdate

@@ -1,0 +1,2 @@
+---@class UAssetViewerSettings:UObject
+---@field Profiles ULuaArrayHelper

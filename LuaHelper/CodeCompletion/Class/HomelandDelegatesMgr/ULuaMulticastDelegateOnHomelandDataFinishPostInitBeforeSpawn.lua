@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandDataFinishPostInitBeforeSpawn
+---@field Add:fun(Callback:fun(HomeData:UHomelandData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeData:UHomelandData),DelegateWrapper:UObject)

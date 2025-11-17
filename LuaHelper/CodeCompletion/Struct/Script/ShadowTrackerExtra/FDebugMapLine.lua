@@ -1,0 +1,3 @@
+---@class FDebugMapLine
+---@field Start FVector
+---@field End FVector

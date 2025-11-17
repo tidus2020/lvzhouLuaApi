@@ -1,0 +1,3 @@
+---@class FUGCGameplayTagAnimTypeData
+---@field GameplayTagAnimType FGameplayTag
+---@field AnimAssetType FName

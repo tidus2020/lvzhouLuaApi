@@ -1,0 +1,6 @@
+---@class UCustomSphereCollisionComponent:USphereComponent
+---@field bEnableTracing bool
+---@field bGenerateEventWhileGenerateEventIsOff bool
+---@field ShouldDoPlanCulling bool
+---@field OverlapCullingData FOverlapCullingData
+---@field bEnableTickInClient bool

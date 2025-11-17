@@ -1,0 +1,16 @@
+---@class UBTTask_PxgFindFlyPatrolPosition:UBTTaskNode
+---@field SearchRadius float
+---@field RelativeCenterType EFlyPatrolRelativeCenterType
+---@field CustomCenterBlackboardKey FBlackboardKeySelector
+---@field TargetLocHeightSetType EFlyTargetLocHeightSetType
+---@field TargetLocRelativeHeight float
+---@field MaxFindLocTimes uint8
+---@field bDoNavmeshProjectTest bool
+---@field FilterClass UClass
+---@field InTraceFloorChannel ECollisionChannel
+---@field InFindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field InFindFloorIgnoreCollisionChannels ULuaArrayHelper
+---@field InTraceHeightUp float
+---@field InTraceHeightDown float
+---@field OutputTargetLocation FBlackboardKeySelector
+---@field bDebugDrawTargetLoc bool

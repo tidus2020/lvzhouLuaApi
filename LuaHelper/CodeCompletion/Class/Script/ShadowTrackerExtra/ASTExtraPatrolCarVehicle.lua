@@ -1,0 +1,2 @@
+---@class ASTExtraPatrolCarVehicle:ASTExtraWheeledNWVehicle
+---@field CachedEscapePatrolCarComp USTExtraEscapePatrolCarComp

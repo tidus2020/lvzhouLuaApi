@@ -1,0 +1,2 @@
+---@class UPESkillEvent_SequenceEnd:UPESkillEventBase
+---@field bOnlyFinished bool

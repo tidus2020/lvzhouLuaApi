@@ -1,0 +1,4 @@
+---@class FShowcaseConfig
+---@field AvatarShowcaseActor_WorldLocation FVector
+---@field AvatarShowcaseActor_WorldRotator FRotator
+---@field AvatarShowcaseActor_Spawned AAvatarShowcaseLevelActor

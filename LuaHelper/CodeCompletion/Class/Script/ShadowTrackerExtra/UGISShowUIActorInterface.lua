@@ -1,0 +1,2 @@
+---@class UGISShowUIActorInterface:UInterface
+---@field OnUICreated:fun(Widget:UUserWidget)

@@ -1,0 +1,3 @@
+---@class FLODSettingsPerLevel
+---@field LODIndex int32
+---@field Details FLODDetailSettingsPerLevel

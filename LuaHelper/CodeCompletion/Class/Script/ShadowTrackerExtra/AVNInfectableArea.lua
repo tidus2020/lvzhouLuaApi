@@ -1,0 +1,25 @@
+---@class AVNInfectableArea:AActor
+---@field OnActorOverlapEnd:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnActorOverlapBegin:fun(OverlappedActor:AActor,Other:AActor)
+---@field GetCanBePicked:fun():bool
+---@field OnDamageBP:fun(DamagedTarget:AActor)
+---@field MultiOnDamage:fun(DamagedTarget:AActor)
+---@field OnDamage:fun(DamagedTarget:AActor)
+---@field bRemoveOnEndOverlap bool
+---@field bForceUpdateOverlap bool
+---@field bAuthortyOnly bool
+---@field bEnableTrace bool
+---@field bUseCullingPlanes bool
+---@field InfactableActors ULuaArrayHelper
+---@field DebugPlanSize float
+---@field UpperClipPlane float
+---@field DonwerClipPlane float
+---@field bDrawDebugClipPlan bool
+---@field selfIntigator bool
+---@field bCanBePickedBySkill bool
+---@field MaxOverlappingLimit int32
+---@field AttachComponentTemplate UClass
+---@field TargetTagList ULuaArrayHelper
+---@field CompPool ULuaArrayHelper
+---@field OverlappingQueueData ULuaArrayHelper
+---@field TotalOverlappedActorCount int32

@@ -1,0 +1,3 @@
+---@class ESimplygonLODType
+---@field Reduction int32
+---@field Remeshing int32

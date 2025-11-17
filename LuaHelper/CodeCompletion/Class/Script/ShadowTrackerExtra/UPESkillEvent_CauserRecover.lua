@@ -1,0 +1,1 @@
+---@class UPESkillEvent_CauserRecover:UPESkillEvent_RecoverBase

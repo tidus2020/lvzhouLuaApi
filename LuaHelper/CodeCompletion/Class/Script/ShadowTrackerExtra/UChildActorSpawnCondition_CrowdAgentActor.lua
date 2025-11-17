@@ -1,0 +1,1 @@
+---@class UChildActorSpawnCondition_CrowdAgentActor:UChildActorSpawnCondition

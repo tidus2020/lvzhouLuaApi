@@ -1,0 +1,5 @@
+---@class EMeshScreenAlignment
+---@field PSMA_MeshFaceCameraWithRoll int32
+---@field PSMA_MeshFaceCameraWithSpin int32
+---@field PSMA_MeshFaceCameraWithLockedAxis int32
+---@field PSMA_MAX int32

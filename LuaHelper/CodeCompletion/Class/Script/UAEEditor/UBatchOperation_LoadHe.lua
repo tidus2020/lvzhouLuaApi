@@ -1,0 +1,5 @@
+---@class UBatchOperation_LoadHe:UBatchOperationCommandlet
+---@field RootPath FString
+---@field ReimportRootPath FString
+---@field TmplatePath FString
+---@field FilePostfix FString

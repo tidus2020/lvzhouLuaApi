@@ -1,0 +1,8 @@
+---@class FRequestUGCCommodityExecuteCommand
+---@field CommandType uint8
+---@field UID uint64
+---@field OrderID uint64
+---@field CommodityID uint64
+---@field Count int32
+---@field SellingPriceAfterDiscount int32
+---@field bPlayerPrivilegeNeedChecked bool

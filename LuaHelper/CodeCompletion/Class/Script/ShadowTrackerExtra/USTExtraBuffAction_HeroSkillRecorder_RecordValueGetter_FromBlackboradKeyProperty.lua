@@ -1,0 +1,5 @@
+---@class USTExtraBuffAction_HeroSkillRecorder_RecordValueGetter_FromBlackboradKeyProperty:USTExtraBuffAction_HeroSkillRecorder_RecordValueGetter
+---@field GetRecordValue_Implementation:fun(STExtraBuffAction_HeroSkillRecorder:USTExtraBuffAction_HeroSkillRecorder):int32
+---@field PropertyName FName
+---@field KeySelector FUAEBlackboardKeySelector
+---@field KeyType EUAEBlackboardType

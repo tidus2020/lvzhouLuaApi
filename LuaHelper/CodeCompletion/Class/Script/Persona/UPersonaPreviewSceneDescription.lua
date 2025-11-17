@@ -1,0 +1,7 @@
+---@class UPersonaPreviewSceneDescription:UObject
+---@field PreviewController UClass
+---@field PreviewControllerInstance UPersonaPreviewSceneController
+---@field PreviewControllerInstances ULuaArrayHelper
+---@field PreviewMesh USkeletalMesh
+---@field AdditionalMeshes UDataAsset
+---@field DefaultAdditionalMeshes UPreviewMeshCollection

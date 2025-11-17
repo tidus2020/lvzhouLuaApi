@@ -1,0 +1,23 @@
+---@class EBlockyVariableType
+---@field Var_BLIT_None int32
+---@field Var_BLIT_DefineFunc int32
+---@field Var_BLIT_Executeable int32
+---@field Var_BLIT_Bool int32
+---@field Var_BLIT_Int int32
+---@field Var_BLIT_Float int32
+---@field Var_BLIT_String int32
+---@field Var_BLIT_Array int32
+---@field Var_BLIT_Class int32
+---@field Var_BLIT_CodeType int32
+---@field Var_BLIT_Enum int32
+---@field Var_BLIT_UInt int32
+---@field Var_BLIT_Vector int32
+---@field Var_BLIT_Rotator int32
+---@field Var_BLIT_Color int32
+---@field Var_BLIT_Integer int32
+---@field Var_BLIT_Number int32
+---@field Var_BLIT_PODType int32
+---@field Var_BLIT_ToStringAll int32
+---@field Var_BLIT_ArrayElementAll int32
+---@field Var_BLIT_ArrayAll int32
+---@field Var_BLIT_ALL int32

@@ -1,0 +1,9 @@
+---@class FPIERHIOverrideState
+---@field MaxShadowDepthBufferSizeX int32
+---@field MaxShadowDepthBufferSizeY int32
+---@field MaxTextureDimensions int32
+---@field MaxCubeTextureDimensions int32
+---@field SupportsRenderTargetFormat_PF_G8 bool
+---@field SupportsRenderTargetFormat_PF_FloatRGBA bool
+---@field SupportsMultipleRenderTargets bool
+---@field SupportsInstancing bool

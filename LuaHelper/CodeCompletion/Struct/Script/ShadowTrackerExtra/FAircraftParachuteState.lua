@@ -1,0 +1,4 @@
+---@class FAircraftParachuteState
+---@field ThrottleInput float
+---@field SteerInput float
+---@field ControlRotation FRotator

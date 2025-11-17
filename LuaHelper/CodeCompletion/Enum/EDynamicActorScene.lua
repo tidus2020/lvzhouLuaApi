@@ -1,0 +1,4 @@
+---@class EDynamicActorScene
+---@field Default int32
+---@field UseSyncScene int32
+---@field UseAsyncScene int32

@@ -1,0 +1,5 @@
+---@class WatchGame_Chicken_EnergyLocation_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field WatchGame_Chicken_Energy_JiWatch WatchGame_Chicken_Energy_UIBP_C
+---@field WatchGame_Chicken_Energy_WatchMain WatchGame_Chicken_Energy_UIBP_C
+---@field WidgetSwitcher_Location UWidgetSwitcher

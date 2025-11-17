@@ -1,0 +1,9 @@
+---@class UCampToolWidget:UUAEUserWidget
+---@field NotifyRefreshUI:fun()
+---@field NotifyRefreshTeamInfo:fun()
+---@field NotifyExtendToolsCloseUI:fun()
+---@field NotifyExtendToolsOpenUI:fun():bool
+---@field NotifyChangeVertLineCheckBox:fun()
+---@field NotifyAirLineDisappear:fun()
+---@field NotifyWidgetBeginPlay:fun()
+---@field pEntiremapExMgr UEntiremapExMgr

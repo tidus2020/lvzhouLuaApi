@@ -1,0 +1,2 @@
+---@class UAISenseConfig_Blueprint:UAISenseConfig
+---@field Implementation UClass

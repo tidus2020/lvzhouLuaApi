@@ -1,0 +1,1 @@
+---@class FSoundCueGraphSchemaAction_NewComment

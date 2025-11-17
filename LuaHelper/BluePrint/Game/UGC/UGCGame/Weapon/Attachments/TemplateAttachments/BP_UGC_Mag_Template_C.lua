@@ -1,0 +1,2 @@
+---@class BP_UGC_Mag_Template_C:BP_UGC_BattleItemHandle_WeapAttachment_C
+---@field UGC_TemplateSaveItemID:fun():int32

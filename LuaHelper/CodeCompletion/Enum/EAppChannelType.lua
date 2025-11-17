@@ -1,0 +1,3 @@
+---@class EAppChannelType
+---@field EAppChannelType_None int32
+---@field EAppChannelType_Weishi int32

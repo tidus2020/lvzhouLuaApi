@@ -1,0 +1,11 @@
+---@class UMobaCharFMObj_Hurt:UAnimFunctionModule_ObjInstance
+---@field HandleInitHurtDetails:fun(InitDamageValue:float,InitHurtDir:FVector,InitHurtBodyType:EAvatarDamagePosition,InitHurtDamageType:EDamageType,HurtDamageDistance:float)
+---@field DefaultHurtResetTime float
+---@field HurtCurveWeight_DamageValue UCurveFloat
+---@field b_Hurting bool
+---@field bs_HitBlendSpace UBlendSpace
+---@field f_HurtingProgress float
+---@field HurtResetTime float
+---@field v_HurtDir FVector
+---@field HurtWeight_DamageValue float
+---@field HurtDamageType EDamageType

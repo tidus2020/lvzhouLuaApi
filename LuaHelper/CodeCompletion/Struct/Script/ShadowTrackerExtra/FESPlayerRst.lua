@@ -1,0 +1,9 @@
+---@class FESPlayerRst
+---@field LobbyItems ULuaArrayHelper
+---@field War_equips ULuaArrayHelper
+---@field Drop_equips ULuaArrayHelper
+---@field Insure_equips ULuaArrayHelper
+---@field Talent_equips ULuaArrayHelper
+---@field Drop_shadow_itemids ULuaArrayHelper
+---@field IsLuckyClothing bool
+---@field bValidData bool

@@ -1,0 +1,4 @@
+---@class FMeshUVChannelInfo
+---@field bInitialized bool
+---@field bOverrideDensities bool
+---@field LocalUVDensities float

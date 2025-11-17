@@ -1,0 +1,9 @@
+---@class UInfectionTDM3_MeleeHitEffectDataAsset:UDataAsset
+---@field BluntFX UParticleSystem
+---@field FistFX UParticleSystem
+---@field BladeFX UParticleSystem
+---@field ClawFX UParticleSystem
+---@field BluntEvent UAkAudioEvent
+---@field FistEvent UAkAudioEvent
+---@field BladeEvent UAkAudioEvent
+---@field ClawEvent UAkAudioEvent

@@ -1,0 +1,15 @@
+---@class FUTSkillPicker_FanCreateData
+---@field Radius float
+---@field Angle float
+---@field Offset FVector
+---@field bApplyRotationOffset bool
+---@field RotationOffset FRotator
+---@field Random bool
+---@field IsCheckHeadshot bool
+---@field IsShowDebugFan bool
+---@field bAllowedNonCharacter bool
+---@field bPickUpMonsters bool
+---@field FreeRadiusRatio float
+---@field bBlockByShield bool
+---@field DebugObjectSpawnForLocation UClass
+---@field SpecificActorClass UClass

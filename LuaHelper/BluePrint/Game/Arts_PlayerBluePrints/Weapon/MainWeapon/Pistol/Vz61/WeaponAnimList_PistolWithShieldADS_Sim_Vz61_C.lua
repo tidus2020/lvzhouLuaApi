@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShieldADS_Sim_Vz61_C:UUAECharacterAnimListComponent

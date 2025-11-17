@@ -1,0 +1,2 @@
+---@class USoundGroups:UObject
+---@field SoundGroupProfiles ULuaArrayHelper

@@ -1,0 +1,17 @@
+---@class FPlayerStageBattleRecord
+---@field TotalHurt float
+---@field MaxSegmentLevel int32
+---@field TeamLiked int32
+---@field TotalKD float
+---@field TotalAssist int32
+---@field MaxHurt int32
+---@field MaxKill int32
+---@field TotalKill int32
+---@field MaxPeakSegmentLevel int32
+---@field SeasonSize int32
+---@field TotalWin int32
+---@field TotalPlayTime int32
+---@field TotalGameNum int32
+---@field FriendNum int32
+---@field FirstKingGetTime int64
+---@field TimeFromRegister int64

@@ -1,0 +1,2 @@
+---@class UBTTask_PxgAddEquipment:UBTTaskNode
+---@field AIEquipSpawnGroup FAIEquipSpawnGroupDataBase

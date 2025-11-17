@@ -1,0 +1,5 @@
+---@class EDepthOfFieldMethod
+---@field DOFM_BokehDOF int32
+---@field DOFM_Gaussian int32
+---@field DOFM_CircleDOF int32
+---@field DOFM_MAX int32

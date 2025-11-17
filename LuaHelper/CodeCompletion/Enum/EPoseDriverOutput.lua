@@ -1,0 +1,3 @@
+---@class EPoseDriverOutput
+---@field DrivePoses int32
+---@field DriveCurves int32

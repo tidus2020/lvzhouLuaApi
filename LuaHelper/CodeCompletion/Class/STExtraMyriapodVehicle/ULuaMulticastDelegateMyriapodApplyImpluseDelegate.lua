@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMyriapodApplyImpluseDelegate
+---@field Add:fun(Callback:fun(Dir:EHitDir),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Dir:EHitDir),DelegateWrapper:UObject)

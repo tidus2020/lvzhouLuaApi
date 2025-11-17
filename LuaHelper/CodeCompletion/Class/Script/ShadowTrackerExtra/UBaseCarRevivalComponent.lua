@@ -1,0 +1,13 @@
+---@class UBaseCarRevivalComponent:USuperPeopleRevivalComponent
+---@field ModifyRevivalLocationTarget:fun(Target:AActor)
+---@field OnRevivalCountDown__DelegateSignature:fun(CountDown:int32)
+---@field DefaultRevivalCountDown int32
+---@field MaxRevivalTime int32
+---@field PunishRevivalTime int32
+---@field TimeRevivalTimeBias ULuaMapHelper
+---@field CustomRevivalPoint FVector
+---@field RevivalTips int32
+---@field RevivalCountDown int32
+---@field RevivalHandle FTimerHandle
+---@field RevivalLocationTarget AActor
+---@field OnRevivalCountDown ULuaMulticastDelegateOnRevivalCountDown

@@ -1,0 +1,5 @@
+---@class UStatementBase:UBlueprintFunctionLibrary
+---@field SetNextExpr fun(ptr:FBlockyLuaHandle,nextExpr:FBlockyLuaHandle)
+---@field GetNextExpr fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field ReleaseExpression fun(ptr:FBlockyLuaHandle)
+---@field CreateStatementBase fun():FBlockyLuaHandle

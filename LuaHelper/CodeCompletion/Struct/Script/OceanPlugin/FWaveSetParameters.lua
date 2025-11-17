@@ -1,0 +1,9 @@
+---@class FWaveSetParameters
+---@field Wave01 FWaveParameter
+---@field Wave02 FWaveParameter
+---@field Wave03 FWaveParameter
+---@field Wave04 FWaveParameter
+---@field Wave05 FWaveParameter
+---@field Wave06 FWaveParameter
+---@field Wave07 FWaveParameter
+---@field Wave08 FWaveParameter

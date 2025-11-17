@@ -1,0 +1,13 @@
+---@class UMaterialExpressionNoise:UMaterialExpression
+---@field Position FExpressionInput
+---@field FilterWidth FExpressionInput
+---@field Scale float
+---@field Quality int32
+---@field NoiseFunction ENoiseFunction
+---@field bTurbulence uint8
+---@field Levels int32
+---@field OutputMin float
+---@field OutputMax float
+---@field LevelScale float
+---@field bTiling uint8
+---@field RepeatSize uint32

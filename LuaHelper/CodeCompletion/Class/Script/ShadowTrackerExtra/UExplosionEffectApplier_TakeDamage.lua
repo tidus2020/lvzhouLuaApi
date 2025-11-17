@@ -1,0 +1,3 @@
+---@class UExplosionEffectApplier_TakeDamage:UExplosionEffectApplier
+---@field RadialDamageFunction FRadialDamageApplyFunction
+---@field ActorsCanBeDamaged ULuaArrayHelper

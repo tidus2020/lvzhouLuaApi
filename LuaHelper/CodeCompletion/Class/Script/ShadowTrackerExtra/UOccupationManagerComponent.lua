@@ -1,0 +1,14 @@
+---@class UOccupationManagerComponent:UActorComponent
+---@field RecordReduceMedicalCastTime:fun()
+---@field RecordSavePersonAccelateData:fun()
+---@field RecordSavePersonAddHealthData:fun()
+---@field OnSkillActive:fun(Index:int32,bActive:bool)
+---@field OnRep_WeakSkillManagerPtr:fun()
+---@field OnRep_OccupationLevel:fun(OldOccupationLevelValue:uint8)
+---@field ModifyOccupationLevel:fun(DiffValue:int32)
+---@field WeakSkillManagerPtr UUAESkillManagerComponent
+---@field OccupationLevel uint8
+---@field OldOccupationLevel uint8
+---@field OccupationID int32
+---@field OccupationSkillsConfig ULuaArrayHelper
+---@field TipTimeInterval int32

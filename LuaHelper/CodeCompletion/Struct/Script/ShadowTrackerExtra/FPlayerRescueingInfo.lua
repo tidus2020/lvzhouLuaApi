@@ -1,0 +1,6 @@
+---@class FPlayerRescueingInfo
+---@field IsRescueing bool
+---@field IsSelfRescueing bool
+---@field TotalSeconds float
+---@field ServerStartTime float
+---@field ReduceSeconds float

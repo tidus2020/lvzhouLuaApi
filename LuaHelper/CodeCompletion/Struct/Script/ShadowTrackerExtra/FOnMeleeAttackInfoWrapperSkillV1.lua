@@ -1,0 +1,5 @@
+---@class FOnMeleeAttackInfoWrapperSkillV1
+---@field SkillUID int32
+---@field PhaseID int32
+---@field TimeSeconds int32
+---@field AttackInfos ULuaArrayHelper

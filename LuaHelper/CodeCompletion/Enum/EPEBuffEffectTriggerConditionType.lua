@@ -1,0 +1,3 @@
+---@class EPEBuffEffectTriggerConditionType
+---@field PEBuffEffectTriggerConditionType_None int32
+---@field PEBuffEffectTriggerConditionType_Layers int32

@@ -1,0 +1,4 @@
+---@class UDynamicMergeSkeletalRenderFactory:UObject
+---@field OnWorldDestroyEvent:fun(world:UWorld)
+---@field OnWorldAddEvent:fun(world:UWorld)
+---@field DynamicMergeSkeletalGroups ULuaArrayHelper

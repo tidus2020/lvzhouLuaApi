@@ -1,0 +1,6 @@
+---@class UBTTask_SwitchHorseWalkType:UBTTaskNode
+---@field bRideHorse bool
+---@field bGetWalkTypeWithBBK bool
+---@field WalkType EWalkType
+---@field bSaveValue bool
+---@field HorseWalkTypeBlackBoardKey FBlackboardKeySelector

@@ -1,0 +1,2 @@
+---@class FEmotionalMemoryData
+---@field MemoryData ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class FCachedBoneParamInfo
+---@field CachedBoneName FName
+---@field CachedBoneFlag FName

@@ -1,0 +1,5 @@
+---@class FSplinePickerParams
+---@field OffsetType ESplinePickerOffsetType
+---@field Offset FTransform
+---@field GravityScale float
+---@field ProjectileSpeed float

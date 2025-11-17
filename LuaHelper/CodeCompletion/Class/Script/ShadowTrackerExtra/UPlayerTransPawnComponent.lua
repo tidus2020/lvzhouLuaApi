@@ -1,0 +1,47 @@
+---@class UPlayerTransPawnComponent:UActorComponent
+---@field TransformPawnCachedItemsUntilRecover:fun(InParams:FTransPawnCacheItemTypes)
+---@field HideTargetUI_Internal:fun(RepExtendUIWidget:UClass,RepTargetUIStyle:UUserWidgetStyle)
+---@field ShowTargetUI_Internal:fun(RepExtendUIWidget:UClass,RepTargetUIStyle:UUserWidgetStyle)
+---@field HideTargetUI:fun(RepExtendUIWidget:UClass,RepTargetUIStyle:UUserWidgetStyle)
+---@field ShowTargetUI:fun(RepExtendUIWidget:UClass,RepTargetUIStyle:UUserWidgetStyle)
+---@field SpawnFX_TransToOrigin_Internal:fun(RepFXClass_TransformToOrigin:UClass)
+---@field SpawnFX_TransToTarget_Internal:fun(RepFXClass_TransformToTarget:UClass)
+---@field SpawnFX_TransToOrigin:fun(RepFXClass_TransformToOrigin:UClass)
+---@field SpawnFX_TransToTarget:fun(RepFXClass_TransformToTarget:UClass)
+---@field RecoverDataBeforeTrans:fun()
+---@field RecordDataBeforeTrans:fun()
+---@field CopyPawnData_Process_BP:fun(fromChar:ASTExtraBaseCharacter,toChar:ASTExtraBaseCharacter)
+---@field CopyPawnData_Process:fun(fromChar:ASTExtraBaseCharacter,toChar:ASTExtraBaseCharacter)
+---@field CopyPawnData:fun()
+---@field RemoveSkills:fun()
+---@field AddSkills:fun()
+---@field TransformPawn:fun()
+---@field TransformToOriginPawn_Internal:fun()
+---@field TransformToOriginPawn:fun()
+---@field TransformToTargetPawn_Internal:fun()
+---@field TransformToTargetPawn:fun()
+---@field SetTargetPawn:fun(TargetPawn:UClass)
+---@field bHasTranToTarget bool
+---@field OriginPawn UClass
+---@field TransTargetPawn UClass
+---@field TargetUIStyle UUserWidgetStyle
+---@field ExtendUIWidget UClass
+---@field SkillTemplateClasses ULuaArrayHelper
+---@field DataBefore FRecordDataBeforeTrans
+---@field Delay_TransformToTarget float
+---@field Delay_TransformToOrigin float
+---@field FXClass_TransformToTarget UClass
+---@field FXClass_TransformToOrigin UClass
+---@field FX_Delay_TransformToTarget float
+---@field FX_Delay_TransformToOrigin float
+---@field BlackTransToPawnStates ULuaArrayHelper
+---@field OldBaseCharacter ASTExtraBaseCharacter
+---@field OldTargetBaseCharacter ASTExtraBaseCharacter
+---@field OnTransPawnBefore ULuaMulticastDelegateOnTransPawnBefore
+---@field OnTransPawnFinish ULuaMulticastDelegateOnTransPawnFinish
+---@field OnTransPawnShowUIFinish ULuaMulticastDelegateOnTransPawnShowUIFinish
+---@field TimeHandle_TransToTarget FTimerHandle
+---@field TimeHandle_TransToOrigin FTimerHandle
+---@field TimeHandle_FX_TransToTarget FTimerHandle
+---@field TimeHandle_FX_TransToOrigin FTimerHandle
+---@field TargetNewUIWidgetUI UUAEUserWidget

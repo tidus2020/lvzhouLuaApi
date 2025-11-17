@@ -1,0 +1,3 @@
+---@class USTDamageCameraShake:UCameraShake
+---@field DamageShakeScale float
+---@field ShouldScaleWithDamageValue bool

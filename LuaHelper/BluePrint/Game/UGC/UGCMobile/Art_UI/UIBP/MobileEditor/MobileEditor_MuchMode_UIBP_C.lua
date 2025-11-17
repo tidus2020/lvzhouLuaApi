@@ -1,0 +1,17 @@
+---@class MobileEditor_MuchMode_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnMouseWheel:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field Canvas_ObjectPreview UCanvasPanel
+---@field CanvasPanel_Delete UCanvasPanel
+---@field CanvasPanel_ItemColumn UCanvasPanel
+---@field NewButton_AddTo UNewButton
+---@field NewButton_Confirm UNewButton
+---@field NewButton_Delete UNewButton
+---@field NewButton_NoSelected UNewButton
+---@field NewButton_PutAway UNewButton
+---@field Panel_ItemColumn_Unfold UCanvasPanel
+---@field ReuseList2_Item ReuseList2_C
+---@field TextBlock_Quantity UTextBlock
+---@field WidgetSwitcher_Confirm UWidgetSwitcher
+---@field WidgetSwitcher_Delete UWidgetSwitcher
+---@field WidgetSwitcher_PutAway UWidgetSwitcher

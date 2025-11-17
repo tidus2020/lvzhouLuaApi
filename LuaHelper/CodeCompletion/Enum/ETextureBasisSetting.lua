@@ -1,0 +1,4 @@
+---@class ETextureBasisSetting
+---@field TCS_BasisDefault int32
+---@field TCS_EnableBasisCompression int32
+---@field TCS_DisableBasisCompression int32

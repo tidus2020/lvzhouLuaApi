@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientReportPeerVisualFieldAcotrList
+---@field Add:fun(Callback:fun(CampID:int32,PeerVisualFieldActorList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CampID:int32,PeerVisualFieldActorList:ULuaArrayHelper),DelegateWrapper:UObject)

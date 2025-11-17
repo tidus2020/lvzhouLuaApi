@@ -1,0 +1,3 @@
+---@class EDropType
+---@field Probability int32
+---@field Weight int32

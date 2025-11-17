@@ -1,0 +1,7 @@
+---@class UClothPainterSettings:UMeshPaintSettings
+---@field ViewMin float
+---@field ViewMax float
+---@field ClothingAssets ULuaArrayHelper
+---@field bFlipNormal bool
+---@field bCullBackface bool
+---@field Opacity float

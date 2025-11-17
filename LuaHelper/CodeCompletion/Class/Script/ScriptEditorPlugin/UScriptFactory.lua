@@ -1,0 +1,3 @@
+---@class UScriptFactory:UFactory
+---@field OriginalScript UScriptBlueprint
+---@field ParentClass UClass

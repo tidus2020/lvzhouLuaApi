@@ -1,0 +1,4 @@
+---@class EThumbnailQuality
+---@field Draft int32
+---@field Normal int32
+---@field Best int32

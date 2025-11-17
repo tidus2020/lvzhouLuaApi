@@ -1,0 +1,171 @@
+---@class UVehicleAccelerateComponent:UVehicleComponent
+---@field TickRaceVehicleTranslucent:fun(DeltaTime:float)
+---@field ResetTranslucentMatToNormal:fun()
+---@field SwitchTranslucentMat:fun()
+---@field TickOutsideRoadDampingVelocity:fun(DeltaTime:float)
+---@field CheckVehicleOutSide:fun():bool
+---@field TickVehicleWakeEffect:fun(DeltaTime:float)
+---@field TickRaceVehicleBurnTire:fun(DeltaTime:float)
+---@field ReleasePressStartVehicleBtn:fun(EndValue:float)
+---@field SyncPressStartVehicleBtn:fun(CurValue:float)
+---@field ReqPressStartVehicleBtn:fun(StartValue:float)
+---@field OnRep_EnableRaceVehicleBurnTire:fun()
+---@field OnRep_StartVehicleAccelerationValue:fun()
+---@field LoadRaceOverLapMat:fun()
+---@field SetRaceVehicleBurnTire:fun(NewValue:bool)
+---@field CustomComputeTireForce:fun(Wheel:UVehicleWheel,tireFriction:float,longSlip:float,latSlip:float,camber:float,wheelOmega:float,wheelRadius:float,recipWheelRadius:float,restTireLoad:float,normalisedTireLoad:float,tireLoad:float,gravity:float,recipGravity:float,wheelTorque:float,tireLongForceMag:float,tireLatForceMag:float,tireAlignMoment:float):float:float:float:float
+---@field OnVehicleUpdateFinish:fun(DeltaTime:float)
+---@field GMMulticastCalcAcc:fun(AcceleratedPercent:float)
+---@field ProcessStopDrift:fun()
+---@field InDriftState:fun():bool
+---@field OnDriftStartEvent:fun()
+---@field OnDriftStopEvent:fun()
+---@field GetDeltaAngel:fun(Vehicle:ASTExtraVehicleBase):float
+---@field ProcessMinSpeed:fun(Speed:float)
+---@field AddForceAtDrift:fun(Speed:float)
+---@field GetLateralForceDir:fun(Vehicle:ASTExtraWheeledVehicle):FVector
+---@field AddLateralForceAtWheel:fun(Speed:float)
+---@field VehicleCanDrift:fun():bool
+---@field SendDriftStateToServer:fun(ClientState:FDriftInput)
+---@field SendDriftInputToServer:fun(bDrift:bool,InputDriftRate:float,ClientDriftState:EVehicleDriftState,ClientSpeed:float)
+---@field ProcessTargetSlipAngel:fun(DeltaTime:float)
+---@field CalculateDriftScore:fun(DeltaTime:float)
+---@field OnDriftEffect:fun()
+---@field OnRep_DriftBtnState:fun()
+---@field OnRep_ServerDriftState:fun()
+---@field StopVehicleDrift:fun()
+---@field StartVehicleDrift:fun(InputRate:float)
+---@field Jump:fun(UpSpeed:float)
+---@field DoAccelerateFunc:fun(AcceleratePercent:float,MaxSpeed:float,MinSpeed:float,AccelerateType:EVehicleAcclerateType)
+---@field OnRep_VehicleAccelerateEffectTags:fun()
+---@field OnRep_ExtraEngineBoostFactor:fun()
+---@field PlayAccelerateCameraEffect fun(Vehicle:ASTExtraVehicleBase,Enable:bool,BC:ASTExtraBaseCharacter,CameraEffectName:FName)
+---@field ProcessCameraEffect:fun(Enable:bool,BC:ASTExtraBaseCharacter)
+---@field OnDisableVehicleAccelerateEffect:fun()
+---@field OnEnableVehicleAccelerateEffect:fun(AcceleratePercent:float,AccelerateEffecTime:float)
+---@field NotifyStopVehicleAccelerate:fun()
+---@field StopVehicleAccelerate:fun()
+---@field NotifyVehicleAccelerate:fun(AcceleratePercent:float,ThisAccelerateTime:float,AccelerateType:EVehicleAcclerateType)
+---@field StartVehicleAccelerate:fun(AcceleratePercent:float,ThisAccelerateTime:float,EngineBoostFactor:float,AccelerateType:EVehicleAcclerateType):bool
+---@field DoRspVehicleAccelerateByType:fun(bSuccess:bool,AccType:EVehicleAcclerateType)
+---@field RspVehicleAccelerateByType:fun(bSuccess:bool,AccType:EVehicleAcclerateType)
+---@field ReqVehicleAccelerateByType:fun(Acctype:EVehicleAcclerateType)
+---@field ReqVehicleAccelerate:fun(percent:float,time:float,factor:float)
+---@field TestStopVehicleAccelerate:fun()
+---@field TestStartVehicleAccelerate:fun(percent:float,time:float,factor:float)
+---@field VehicleAccelerateCameraEffectName FName
+---@field AccelerateEffectElapseTime float
+---@field MaxAccelerateEffecTime float
+---@field DefaultMaxAccelerateEffecTime float
+---@field ExtraEngineBoostFactor float
+---@field MaxAccelerateSpeed float
+---@field MinAccelerateSpeed float
+---@field MinDecelerateSpeed float
+---@field AccelerateEffectTag FVehicleAccelerateEffectTag
+---@field AccelerateEffectTagDelegate ULuaMulticastDelegateAccelerateEffectTagDelegate
+---@field WheelDamageFallOff float
+---@field AccelerateTips int32
+---@field CanNotPassDoorAccelerateTips int32
+---@field UsePassDoorAccelerateThreshold float
+---@field UsePassDoorAccelerateThrottleThreshold float
+---@field Sfx_Accelerate UAkAudioEvent
+---@field OpenVehicleDrift bool
+---@field DriftForce2Velocity UCurveFloat
+---@field FowardDirDotVelocityDirFactor UCurveFloat
+---@field SlipAngleCurve UCurveFloat
+---@field CurSlipAngel float
+---@field SlipAngelShowTrailMark float
+---@field DriftForwardForce2Velocity UCurveFloat
+---@field DriftForceLocations ULuaArrayHelper
+---@field InputFalloffCurve UCurveFloat
+---@field MergeVelocityToForwardSpeed float
+---@field InputFalloffTime float
+---@field CurDeltaTime float
+---@field LastDriftSteerInput float
+---@field CanShowSmallAccelerate bool
+---@field ShowSmallAccelerateMaxTime float
+---@field SmallAcceleratePercent float
+---@field SmallAccelerateTime float
+---@field LastAcceleratePercent float
+---@field LastAcceleratedSpeed float
+---@field CurDriftInput float
+---@field DriftBtnState bool
+---@field CurDriftState EVehicleDriftState
+---@field ServerDriftState EVehicleDriftState
+---@field RepDriftInputState FDriftInput
+---@field CurrentDriftInputState FDriftInput
+---@field MinDriftSpeedPercent float
+---@field MinSpeedOnDrift float
+---@field DriftWithDirInputFalloff float
+---@field OppositeInputVelocityMergeMaxTime float
+---@field CurOppositeInputMergeTime float
+---@field DriftTime float
+---@field DriftScore float
+---@field SingleBoostNeedScore float
+---@field CurTargetSlipAngel float
+---@field PressDriftBtnAndInputTime float
+---@field PressDriftBtnTimeToSlipAngel UCurveFloat
+---@field PressDriftBtnTimeToZAngularVelocity UCurveFloat
+---@field ProcessTargetSlipAngelAtTick bool
+---@field TargetDriftAngel float
+---@field LastDeltaAngel float
+---@field CurDeltaAngel float
+---@field DriftForceDamping float
+---@field DrawDebugDrift bool
+---@field DrawDriftLateralForce bool
+---@field StopDriftSlipAngel float
+---@field bGMOpen bool
+---@field CurFrameTargetRot FRotator
+---@field CurFrameTargetVector FVector
+---@field EnableClampVelocityDir bool
+---@field PostPhysxComponentTick FVehicleAcceleratePostPhysxTick
+---@field AccelerateTime float
+---@field SlipAngelToLat UCurveFloat
+---@field bEnableModifyVelocity bool
+---@field bEnableAddLateralForce bool
+---@field bPostProcessLinearVelocity bool
+---@field bPostProcessSetAngularVelocity bool
+---@field bPostProcessLinearVelocityByRotation bool
+---@field MaxSlipAngelAtDrift float
+---@field MaxSlipAngelAtDragDrift float
+---@field DriftToNormalInterpFactor float
+---@field DriftSlipAngelSpeed float
+---@field DragDriftSlipAngelSpeed float
+---@field SlipAngleOnVehicleSimulateFinish float
+---@field RotOnOnVehicleSimulateFinish FRotator
+---@field StartVehicleAccelerationValueRiseRate float
+---@field StartVehicleAccelerationValueDownRate float
+---@field StartVehicleAccelerationValue float
+---@field bEnableRaceVehicleBurnTire bool
+---@field bPressStartVehicleBtn bool
+---@field StartVehicleAccelerationCurve UCurveFloat
+---@field MaxStartVehicleAccelerateSpeed float
+---@field LowStartVehicleAcceleratePercentBar float
+---@field HighStartVehicleAcceleratePercentBar float
+---@field bNeedChangeMatWhenCrossWithVehicle bool
+---@field bForceEnableChangeMatWhenCrossWithVehicle bool
+---@field bUseSameMatWhenCrossWithVehicle bool
+---@field ChangeMatIndex int32
+---@field OldMatInstanceMap ULuaMapHelper
+---@field NewMatInstance UMaterialInterface
+---@field NewMatWhenOverlap UMaterialInterface
+---@field NewMatWhenOverlapInstance UMaterialInterface
+---@field bLoadedNewMatWhenOverlapAsset bool
+---@field TranslucentCheckDistance float
+---@field bCheckBoundsBox bool
+---@field bOpenWakeEffect bool
+---@field MinVehicleVelocityEnableWakeEffect float
+---@field SelfMinVehicleVelocityEnableWakeEffect float
+---@field VehicleWakeEffectBoxConfig FVector
+---@field VehicleWakeEffectOffset FVector
+---@field VehicleWakeEffectValidTime float
+---@field VehicleWakeEffectAcceleratePercent float
+---@field VehicleWakeEffectAccelerateCameraTime float
+---@field VehicleWakeEffectContinueTime float
+---@field bOutsideRoads bool
+---@field bUsePhysXMaterialCheckOutsideRoads bool
+---@field ValidRoadSurfaceType int32
+---@field OutsideRoadsDampingVelocityFactor float
+---@field MinOutsideRoadDampingVelocity float
+---@field CurWakeEffectVehicleUID int32
+---@field TranslucentVehicleList ULuaArrayHelper

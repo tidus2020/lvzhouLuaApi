@@ -1,0 +1,7 @@
+---@class UBTTask_Mob_FindNextPatrolPosition:UBTTaskNode
+---@field SearchDistanceFromSpawnPoint float
+---@field FilterClass UClass
+---@field MaxSearchTime float
+---@field bIgnorePointInBuilding bool
+---@field TraceHeightOffset float
+---@field bDebugDraw bool

@@ -1,0 +1,10 @@
+---@class ETexAlign
+---@field TEXALIGN_None int32
+---@field TEXALIGN_Default int32
+---@field TEXALIGN_Box int32
+---@field TEXALIGN_Planar int32
+---@field TEXALIGN_Fit int32
+---@field TEXALIGN_PlanarAuto int32
+---@field TEXALIGN_PlanarWall int32
+---@field TEXALIGN_PlanarFloor int32
+---@field TEXALIGN_MAX int32

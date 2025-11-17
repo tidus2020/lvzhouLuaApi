@@ -1,0 +1,4 @@
+---@class FTofRTXMsgParams
+---@field DomainURL FString
+---@field Token FString
+---@field PaasID FString

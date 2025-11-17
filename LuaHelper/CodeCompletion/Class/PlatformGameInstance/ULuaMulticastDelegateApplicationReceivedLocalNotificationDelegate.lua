@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateApplicationReceivedLocalNotificationDelegate
+---@field Add:fun(Callback:fun(inString:FString,inInt:int32,inAppState:EApplicationState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(inString:FString,inInt:int32,inAppState:EApplicationState),DelegateWrapper:UObject)

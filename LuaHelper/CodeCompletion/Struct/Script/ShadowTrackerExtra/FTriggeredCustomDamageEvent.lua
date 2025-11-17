@@ -1,0 +1,3 @@
+---@class FTriggeredCustomDamageEvent
+---@field Event FCustomDamageEventRow
+---@field TimeTriggered float

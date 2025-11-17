@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateARModeTeamMaxPlayerChangedDelegate
+---@field Add:fun(Callback:fun(iTeamID:int32,PlayerUID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(iTeamID:int32,PlayerUID:FString),DelegateWrapper:UObject)

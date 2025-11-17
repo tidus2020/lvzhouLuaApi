@@ -1,0 +1,10 @@
+---@class UParticleModuleAttractorParticle:UParticleModuleAttractorBase
+---@field EmitterName FName
+---@field Range FRawDistributionFloat
+---@field bStrengthByDistance uint8
+---@field Strength FRawDistributionFloat
+---@field bAffectBaseVelocity uint8
+---@field SelectionMethod EAttractorParticleSelectionMethod
+---@field bRenewSource uint8
+---@field bInheritSourceVel uint8
+---@field LastSelIndex int32

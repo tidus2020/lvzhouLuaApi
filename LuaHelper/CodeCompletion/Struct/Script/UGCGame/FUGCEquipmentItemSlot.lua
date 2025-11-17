@@ -1,0 +1,8 @@
+---@class FUGCEquipmentItemSlot
+---@field SlotName FGameplayTag
+---@field DisplayName FName
+---@field AllowTypes ULuaArrayHelper
+---@field AllowTags FGameplayTagContainer
+---@field bAvailable bool
+---@field SlotState ESlotDisableShowType
+---@field LockTips FString

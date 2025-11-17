@@ -1,0 +1,4 @@
+---@class FGameSetting_Sensibility_FreeCam
+---@field VehicleEye float
+---@field ParachuteEye float
+---@field CamFpFreeEye float

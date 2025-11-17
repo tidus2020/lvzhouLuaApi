@@ -1,0 +1,6 @@
+---@class ELostTombPlayerSettleReason
+---@field None int32
+---@field Success int32
+---@field Dead int32
+---@field Timeout int32
+---@field Exit int32

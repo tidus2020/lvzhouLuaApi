@@ -1,0 +1,4 @@
+---@class UTetrahedronBuilder:UEditorBrushBuilder
+---@field Radius float
+---@field SphereExtrapolation int32
+---@field GroupName FName

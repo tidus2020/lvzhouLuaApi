@@ -1,0 +1,3 @@
+---@class EARKitTextureType
+---@field TextureY int32
+---@field TextureCbCr int32

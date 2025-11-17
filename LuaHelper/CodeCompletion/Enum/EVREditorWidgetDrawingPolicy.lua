@@ -1,0 +1,3 @@
+---@class EVREditorWidgetDrawingPolicy
+---@field Always int32
+---@field Hovering int32

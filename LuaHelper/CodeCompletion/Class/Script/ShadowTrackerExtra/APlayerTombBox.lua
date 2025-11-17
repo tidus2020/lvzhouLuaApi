@@ -1,0 +1,117 @@
+---@class APlayerTombBox:AActor
+---@field OnTombBoxOpenedDelegate__DelegateSignature:fun(OpenBoxCharacter:ASTExtraBaseCharacter)
+---@field OnDeadBoxPuttingDown:fun(CarryBoxCharacter:ASTExtraPlayerCharacter)
+---@field OnDeadBoxPuttingUp:fun(CarryBoxCharacter:ASTExtraPlayerCharacter)
+---@field HideMapMark:fun()
+---@field ShowMapMark:fun(TargetPlayerState:ASTExtraPlayerState,bAutoHide:bool):bool
+---@field GetCanCarriedCDTime:fun(CrarryCharacter:ASTExtraBaseCharacter):float
+---@field HasCarriedCDTime:fun(CrarryCharacter:ASTExtraBaseCharacter):bool
+---@field CheckCanBeCarried:fun(CrarryCharacter:ASTExtraBaseCharacter):bool
+---@field GenerateInteractBehaviorUIInfo:fun()
+---@field BP_LifeSpanExpired:fun()
+---@field CheckTombBoxInfoIsValid:fun():bool
+---@field SetCanSearch:fun(bInCanSearch:bool)
+---@field SetBeenCarried:fun(bInBeenCarried:bool)
+---@field SetPlayerStateBoxLocation:fun(InLocation:FVector)
+---@field SetRepLocation:fun(InRepLocation:FVector)
+---@field SetDropLocation:fun(bUseCurve:bool,GroupID:int32,StartLoc:FVector,EndLoc:FVector)
+---@field RegisterToCurveAnimComponent:fun()
+---@field ClearNotAllowPlayerKey:fun()
+---@field RemoveNotAllowPlayerKey:fun(PlayerKey:int64)
+---@field AddNotAllowPlayerKey:fun(PlayerKey:int64)
+---@field RegisterModifyItems:fun()
+---@field HandleGetClientPlayerType:fun(InPlayerKey:FString):EAttrClientPlayerType
+---@field OnAttrModify:fun(AttrName:FName,CurValue:float)
+---@field OnTombBoxResLoaded:fun(ReqID:int32,ResName:FString)
+---@field OnOwnerPawnDead:fun(DeadCharacter:ASTExtraCharacter,InKiller:AController,DamageCaster:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field PlayTombBoxParticle:fun()
+---@field GetUniqueInstanceID:fun():int32
+---@field AddPickUpDataListOnServer:fun(DataList:ULuaArrayHelper)
+---@field ApplyTombSkin:fun(SkinType:int32)
+---@field SetVisible:fun(isVisible:bool)
+---@field GetBoxPickupWrapperActor:fun():APickUpListWrapperActor
+---@field BPRecoverCollision:fun()
+---@field SetTombName:fun(inTombName:FString)
+---@field RecoverCollision:fun()
+---@field GetTombboxLifespan:fun():int32
+---@field HideDeadTombApparence:fun()
+---@field SwitchToDeadTombBox:fun()
+---@field GenerateBoxWrappersByItemsData:fun(ItemsData:ULuaArrayHelper,BoxName:FName)
+---@field GenerateBoxWrappersByPickUpItemDataList:fun(DataList:ULuaArrayHelper,BoxName:FName)
+---@field OnPlayerBackpackWrapperSpawnFinish:fun(WrapperActor:APickUpListWrapperActor)
+---@field GenerateTreasureBoxWrappers:fun(DataList:ULuaArrayHelper,AirBoxName:FName)
+---@field GenerateAirDropBoxWrappers:fun(DataList:ULuaArrayHelper,AirBoxName:FName,AirDropBoxID:int32,StaticEvtID:int32)
+---@field GeneratePlayerBackpackWrappersToGround:fun()
+---@field GeneratePlayerBackpackWrappers:fun()
+---@field OnRep_AttachmentReplication:fun()
+---@field OnRep_ReplicatedMovement:fun()
+---@field OnFinishInit:fun()
+---@field BPOnRecycled:fun()
+---@field BPOnRespawned:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field ListWrapperTemplate UClass
+---@field DefaultObjectPoolSize int32
+---@field OnPickUpListWrapperDataEmptyDelegate ULuaMulticastDelegateOnPickUpListWrapperDataEmptyDelegate
+---@field CustomPickUpRadius float
+---@field CustomPickUpZLimit float
+---@field TombName FName
+---@field TombNameString FString
+---@field TombOverrideName FString
+---@field HideTombNameSuffix bool
+---@field TombSuffixOverrideName FString
+---@field TeamID int32
+---@field bOverrideListWrapperNetCullDistance bool
+---@field UITipsPostNameInfoID_TheBox int32
+---@field UITipsPostNameInfoID_PickUp int32
+---@field TeamPlayerIDs ULuaArrayHelper
+---@field TargetPlayer ASTExtraBaseCharacter
+---@field TombPlayerUID FString
+---@field DamageCauser ASTExtraBaseCharacter
+---@field CauserTeamId int32
+---@field DeadTime int32
+---@field BoxLifeSpan int32
+---@field bDisableCollision bool
+---@field HandleCollisionDelay float
+---@field AttachedActor AActor
+---@field bIsLastDiedInTeam bool
+---@field BoxType EPickUpBoxType
+---@field OwnerUniqueID uint32
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType
+---@field SkinResList ULuaArrayHelper
+---@field bBoxVisibility bool
+---@field BoxOwner ACharacter
+---@field bApplyPickUpTrace bool
+---@field BoxPickupWrapperActor APickUpListWrapperActor
+---@field PickupListWrapper APickUpListWrapperActor
+---@field AirDropWrapperInner APickUpListWrapperActor
+---@field AttrValueChangedDelegate ULuaDelegateAttrValueChangedDelegate
+---@field TombBoxSkinAnimPlayDelay float
+---@field ShowTombBoxPanel bool
+---@field BisDamageCauserIsNormal bool
+---@field BisUseDropItemProtect bool
+---@field TombBoxProtect FTombBoxDropProtect
+---@field NotAllowPlayerKey ULuaArrayHelper
+---@field TombBoxSkinList FTombboxDeadEffect
+---@field TombBoxSkinTable FString
+---@field TlogID int32
+---@field bRecordAllPlayerPickUpData bool
+---@field bUseDropCurve bool
+---@field DropGroupID int32
+---@field DropStartLocation FVector
+---@field RepLocation FVector
+---@field bBeenCarried bool
+---@field bCanSearch bool
+---@field CollisionCache ULuaMapHelper
+---@field WrapperInner APickUpListWrapperActor
+---@field PickUpAction FInteractBehaviorWrapper
+---@field bCheckHasInteractiveMesh bool
+---@field bForceDisableTheBoxSuffix bool
+---@field bForceEnableTheBoxSuffix bool
+---@field MapMarkTypeID int32
+---@field MapMarkShowTime float
+---@field MapMarkInstanceID int32
+---@field TimerHdl_HideMapMark FTimerHandle
+---@field CacheMapMarkTargetPS ASTExtraPlayerState
+---@field OnDeadBoxCarryStateChange ULuaMulticastDelegateOnDeadBoxCarryStateChange
+---@field OnTombBoxOpened ULuaMulticastDelegateOnTombBoxOpened

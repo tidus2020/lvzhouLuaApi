@@ -1,0 +1,14 @@
+---@class UUAESkillAction_PlayMontage_WeaponState:USTExtraBuffAction
+---@field StopPrevMontage bool
+---@field bUseValue bool
+---@field PlayRate float
+---@field EstimatedTimeKey FUAEBlackboardKeySelector
+---@field PlayRateDeviation float
+---@field PlayTimeDeviation float
+---@field emptyHand FWeaponStateToAnimPair
+---@field handWeapon FWeaponStateToAnimPair
+---@field WeaponTypes ULuaArrayHelper
+---@field bAdditionalWeaponUseDifferentMontage bool
+---@field AdditionalWeapon FWeaponStateToAnimPair
+---@field StopAnimAfterAction bool
+---@field UpdateAnimAfterChange bool

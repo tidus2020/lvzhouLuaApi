@@ -1,0 +1,6 @@
+---@class UAkAudioPlayEventByNameReport:UAkAudioErrorReportBase
+---@field TickIntervel float
+---@field FrameReportTime int32
+---@field WhiteListDir FString
+---@field StackStr FString
+---@field Whitelist ULuaArrayHelper

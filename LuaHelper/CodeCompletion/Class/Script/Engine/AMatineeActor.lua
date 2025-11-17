@@ -1,0 +1,44 @@
+---@class AMatineeActor:AActor
+---@field EnableGroupByName:fun(GroupName:FString,bEnable:bool)
+---@field SetLoopingState:fun(bNewLooping:bool)
+---@field ChangePlaybackDirection:fun()
+---@field SetPosition:fun(NewPosition:float,bJump:bool)
+---@field Pause:fun()
+---@field Reverse:fun()
+---@field Stop:fun()
+---@field Play:fun()
+---@field MatineeData UInterpData
+---@field MatineeControllerName FName
+---@field PlayRate float
+---@field bPlayOnLevelLoad uint8
+---@field bForceStartPos uint8
+---@field ForceStartPosition float
+---@field bLooping uint8
+---@field bRewindOnPlay uint8
+---@field bNoResetOnRewind uint8
+---@field bRewindIfAlreadyPlaying uint8
+---@field bDisableRadioFilter uint8
+---@field bClientSideOnly uint8
+---@field bSkipUpdateIfNotVisible uint8
+---@field bIsSkippable uint8
+---@field PreferredSplitScreenNum int32
+---@field bDisableMovementInput uint8
+---@field bDisableLookAtInput uint8
+---@field bHidePlayer uint8
+---@field bHideHud uint8
+---@field GroupActorInfos ULuaArrayHelper
+---@field bShouldShowGore uint8
+---@field GroupInst ULuaArrayHelper
+---@field CameraCuts ULuaArrayHelper
+---@field SpriteComponent UBillboardComponent
+---@field bIsBeingEdited uint8
+---@field bIsScrubbing uint8
+---@field bIsPlaying uint8
+---@field bReversePlayback uint8
+---@field bPaused uint8
+---@field bPendingStop uint8
+---@field InterpPosition float
+---@field ReplicationForceIsPlaying uint8
+---@field OnPlay ULuaMulticastDelegateOnPlay
+---@field OnStop ULuaMulticastDelegateOnStop
+---@field OnPause ULuaMulticastDelegateOnPause

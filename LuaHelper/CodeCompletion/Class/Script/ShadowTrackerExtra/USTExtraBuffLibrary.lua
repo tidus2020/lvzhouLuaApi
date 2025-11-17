@@ -1,0 +1,4 @@
+---@class USTExtraBuffLibrary:UBlueprintFunctionLibrary
+---@field GetBuffActions fun(Buff:USTBaseBuff,BuffActions:ULuaArrayHelper):ULuaArrayHelper
+---@field GetBuffLayer fun(Buff:USTBaseBuff):int32
+---@field GetBuffByName fun(BuffOwner:AActor,Name:FName):USTBaseBuff

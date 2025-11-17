@@ -1,0 +1,4 @@
+---@class UInteractiveProbComponent:UActorComponent
+---@field CostInteractiveProbItem:fun(ItemID:int32,DirectUse:int32)
+---@field InitializeOwner:fun(TempPawn:APawn)
+---@field PawnOwner ASTExtraBaseCharacter

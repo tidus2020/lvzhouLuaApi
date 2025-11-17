@@ -1,0 +1,11 @@
+---@class UHLBuildingDataInTile:UHLBuildingDataBase
+---@field GetData:fun():ULuaMapHelper
+---@field ExtractComponents_S:fun(InComponents:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RemoveComponent_S:fun(ToRemove:UHLComponent):bool
+---@field AddComponent_S:fun(ToAdd:UHLComponent):bool
+---@field CollectAllValidCollectionKeys_S:fun(OutCollectionKeys:ULuaArrayHelper,Result:bool):bool,ULuaArrayHelper,bool
+---@field IsSame_S:fun(Other:UHLBuildingDataBase,Result:bool):bool,bool
+---@field IsCollectionAllDataPendingKill_S:fun(InTileIndex:int32,Result:bool):bool,bool
+---@field IsCollectionContainValidData_S:fun(InTileIndex:int32,Result:bool):bool,bool
+---@field Release_S:fun():bool
+---@field GData ULuaMapHelper

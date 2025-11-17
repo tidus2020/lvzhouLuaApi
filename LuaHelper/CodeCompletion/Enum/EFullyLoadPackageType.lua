@@ -1,0 +1,7 @@
+---@class EFullyLoadPackageType
+---@field FULLYLOAD_Map int32
+---@field FULLYLOAD_Game_PreLoadClass int32
+---@field FULLYLOAD_Game_PostLoadClass int32
+---@field FULLYLOAD_Always int32
+---@field FULLYLOAD_Mutator int32
+---@field FULLYLOAD_MAX int32

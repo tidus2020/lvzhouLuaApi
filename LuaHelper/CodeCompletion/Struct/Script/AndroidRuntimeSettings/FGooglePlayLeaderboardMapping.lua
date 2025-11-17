@@ -1,0 +1,3 @@
+---@class FGooglePlayLeaderboardMapping
+---@field Name FString
+---@field LeaderboardID FString

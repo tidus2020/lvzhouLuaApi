@@ -1,0 +1,5 @@
+---@class UUAESkillAction_JumpToRandomPhase:UUAESkillAction
+---@field StartIndex int32
+---@field EndIndex int32
+---@field IsCanBeCurIndex bool
+---@field JumpCondtion UUAESkillCondition

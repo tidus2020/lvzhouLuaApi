@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLocalCharacterSignalHPRemaingingTimeDelegate
+---@field Add:fun(Callback:fun(RemainingTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RemainingTime:float),DelegateWrapper:UObject)

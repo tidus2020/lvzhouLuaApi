@@ -1,0 +1,4 @@
+---@class APVECommonPlayerState:ASTExtraPlayerState
+---@field OnRep_PVETotalScore:fun()
+---@field OnAddScoreByPVE:fun(TempScore:int32)
+---@field PVETotalScore int32

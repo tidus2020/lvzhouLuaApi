@@ -1,0 +1,6 @@
+---@class UBlockyPresetWidget:UUAEUserWidget
+---@field BindCommitCallbackFunc:fun(Hostwidget:UUserWidget,CallBackFuncName:FString)
+---@field SetResult:fun(Value:UPresetDesc)
+---@field SetPresets:fun(Presets:ULuaArrayHelper,InDefaultValue:FString)
+---@field LinkedSlotHost UBlockBase
+---@field Editor UBlockyEditor

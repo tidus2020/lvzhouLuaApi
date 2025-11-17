@@ -1,0 +1,1 @@
+---@class BP_Sniper_SLR_BattleItemHandle_GothicC_Lobby_C:UBackpackWeaponHandle

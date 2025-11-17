@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInitTaskData
+---@field Add:fun(Callback:fun(TaskID:int32,Process:int32,Ext_Info:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskID:int32,Process:int32,Ext_Info:FString),DelegateWrapper:UObject)

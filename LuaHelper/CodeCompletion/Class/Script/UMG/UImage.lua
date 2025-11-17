@@ -1,0 +1,31 @@
+---@class UImage:UWidget
+---@field ImageChangeDelegate__DelegateSignature:fun(BrushChanged:FSlateBrush)
+---@field OnAsyncLoadAssetComplete:fun()
+---@field OnAsyncLoadImageAssetComplete:fun()
+---@field SetDisablePaint:fun(InDisablePaint:bool)
+---@field GetDynamicMaterial:fun():UMaterialInstanceDynamic
+---@field SetBrushFromMaterial:fun(Material:UMaterialInterface)
+---@field SetBrushFromTextureDynamic:fun(Texture:UTexture2DDynamic,bMatchSize:bool)
+---@field SetBrushFromTexture:fun(Texture:UTexture2D,bMatchSize:bool)
+---@field SetBrushFromAsset:fun(Asset:USlateBrushAsset)
+---@field SetBrush:fun(InBrush:FSlateBrush)
+---@field SetOpacity:fun(InOpacity:float)
+---@field SetBrushImageReferenceWithColor:fun(AssetReference:FSoftObjectPath,Color:FLinearColor,bMatchSize:bool)
+---@field SetBrushImageReferenceWithMatchSize:fun(AssetReference:FSoftObjectPath,bMatchSize:bool)
+---@field SetBrushImageReference:fun(AssetReference:FSoftObjectPath)
+---@field SetColorRGBStr:fun(HexString:FString)
+---@field SetColorAndOpacity:fun(InColorAndOpacity:FLinearColor)
+---@field GetBrush:fun():FSlateBrush
+---@field Image_DEPRECATED USlateBrushAsset
+---@field BrushImage UObject
+---@field bIsEnhancedImage bool
+---@field BrushAssetReference FSoftObjectPath
+---@field Brush FSlateBrush
+---@field BrushMaterialParamNames FString
+---@field BrushDelegate ULuaDelegateBrushDelegate
+---@field ColorAndOpacity FLinearColor
+---@field ColorAndOpacityDelegate ULuaDelegateColorAndOpacityDelegate
+---@field bIsUseEnhancedHitTest bool
+---@field HitTestAreaRadius float
+---@field OnMouseButtonDownEvent ULuaDelegateOnMouseButtonDownEvent
+---@field OnImageChangeDelegate ULuaMulticastDelegateOnImageChangeDelegate

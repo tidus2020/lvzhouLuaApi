@@ -1,0 +1,3 @@
+---@class FAvatarPendantConfig_SpecialParam
+---@field SpecialUseExplanation FName
+---@field AdditionalTransform2SocketRelativeTransform FTransform

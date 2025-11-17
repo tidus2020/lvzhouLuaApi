@@ -1,0 +1,4 @@
+---@class FSnowballLaunchState
+---@field State ESnowballLaunchState
+---@field StateTime float
+---@field NextState ESnowballLaunchState

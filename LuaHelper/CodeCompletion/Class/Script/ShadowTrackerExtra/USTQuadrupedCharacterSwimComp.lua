@@ -1,0 +1,24 @@
+---@class USTQuadrupedCharacterSwimComp:UActorComponent
+---@field CheckCanExitSwimWithWaterActor:fun():bool
+---@field LeaveWater:fun(WaterObject:AWaterSwimActor)
+---@field EnterWater:fun(WaterObject:AWaterSwimActor,bForce:bool)
+---@field GetWaterObject:fun():AWaterSwimActor
+---@field OnPlayerTouchWater ULuaMulticastDelegateOnPlayerTouchWater
+---@field SwimWaterSufaceOffset float
+---@field OnVehicleWaterSufaceOffset float
+---@field DistoVolume float
+---@field DrowningHurtHight float
+---@field MaxSpeedScaleHeightOffset float
+---@field MinSpeedScale float
+---@field MaxCrouchWaterHeight float
+---@field MaxProneWaterHeight float
+---@field DeadInWaterLocZOffset float
+---@field FloatMovementInputScale float
+---@field bUpdateWaterHeightBBK bool
+---@field MaxWaterHeightToUpdateBBK float
+---@field WaterHeightBBK FName
+---@field bSwimWithVolume bool
+---@field StartSwimMinDepthWithWater float
+---@field SurfaceMinDepthWithWater float
+---@field ExitSwimDepthWithWater float
+---@field CharaterMovement UCharacterMovementComponent

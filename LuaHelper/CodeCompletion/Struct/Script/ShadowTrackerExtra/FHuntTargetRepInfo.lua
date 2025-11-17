@@ -1,0 +1,7 @@
+---@class FHuntTargetRepInfo
+---@field TargetState ASTExtraPlayerState
+---@field MarkInstID int32
+---@field MarkCircleCenter FVector
+---@field MarkCircleRadius float
+---@field RotationAngle float
+---@field PlayerKey FString

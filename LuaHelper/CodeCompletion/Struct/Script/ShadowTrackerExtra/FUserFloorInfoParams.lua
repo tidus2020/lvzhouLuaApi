@@ -1,0 +1,6 @@
+---@class FUserFloorInfoParams
+---@field bValidData bool
+---@field ImpactPoint FVector_NetQuantize100
+---@field ImpactNormal FVector
+---@field HitActor AActor
+---@field HitComponent UPrimitiveComponent

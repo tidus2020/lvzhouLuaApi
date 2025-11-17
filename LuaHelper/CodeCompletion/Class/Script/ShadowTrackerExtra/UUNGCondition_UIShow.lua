@@ -1,0 +1,3 @@
+---@class UUNGCondition_UIShow:USTNewbieGuideConditionBase
+---@field OnUAEUserWdigetNativeConstruct:fun(Widget:UUAEUserWidget,InWorld:UWorld)
+---@field ConditionUI FUIVisibleCondition

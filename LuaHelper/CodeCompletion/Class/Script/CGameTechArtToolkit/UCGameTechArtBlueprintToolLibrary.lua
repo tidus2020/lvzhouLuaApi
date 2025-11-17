@@ -1,0 +1,10 @@
+---@class UCGameTechArtBlueprintToolLibrary:UBlueprintFunctionLibrary
+---@field CheckSubLevelVisibilityInEditor fun(Level:ULevel):bool
+---@field RemoveLevelFromMainLevel fun(LevelPackageName:FString)
+---@field AddLevelToMainLevel fun(LevelPackageNames:FString)
+---@field MergeMeshForLodChain fun(MeshPC:UStaticMesh,MeshMobile:UStaticMesh,SavePath:FString,AssetName:FString,bCreateNewMesh:bool,OverrideMeshTarget:EOverrideMeshTarget)
+---@field ForceRunActorConstructor fun(Actor:AActor)
+---@field GetPickPathString fun():FString
+---@field EjectPilotMode fun(ViewportIndex:int32,FOV:float)
+---@field PilotViewPortToActor fun(actor:AActor,ViewportIndex:int32,FOV:float)
+---@field TATESTPrintString fun(text:FString)

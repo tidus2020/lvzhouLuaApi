@@ -1,0 +1,36 @@
+---@class UCustomMovementFlying:UCustomMovemeneFlyingBase
+---@field CanTrustClientLoc:fun(ClientMovementMode:uint8,ClientLoc:FVector):bool
+---@field GetMoveMode:fun():ECustomFlyingMoveMode
+---@field GetMoveFlag:fun():ECustomFlyingMoveFlag
+---@field ShouldCheckAdjustment:fun():bool
+---@field TrySetMoveMode:fun(NewMoveMode:ECustomFlyingMoveMode,NewMoveFlag:ECustomFlyingMoveFlag,bTestSet:bool):bool
+---@field GetCustomFlag1:fun():bool
+---@field GetCustomFlag0:fun():bool
+---@field GetMaxSpeed:fun():float
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field IsInServerPriorityControl:fun():bool
+---@field ApplyVelocityZBraking:fun(DeltaTime:float,Friction:float)
+---@field FallingProtect:fun()
+---@field SetMoveMode:fun(NewMoveMode:ECustomFlyingMoveMode,NewMoveFlag:ECustomFlyingMoveFlag,ResetFlagEnterTime:bool)
+---@field SetMoveFlag:fun(Flag:uint8):bool
+---@field SetFlyingMoveFlag:fun(MoveFlag:ECustomFlyingMoveFlag,ResetFlagEnterTime:bool):bool
+---@field GetFlyingVelocity:fun(InitialVelocity:FVector,Gravity:FVector,DeltaTime:float):FVector
+---@field GetGravity:fun():float
+---@field GetHorizontalAccLockTime:fun():float
+---@field GetAccelerationZ:fun(DeltaTime:float):float
+---@field GetMaxHorizontalSpeed:fun():float
+---@field GetLateralFriction:fun():float
+---@field GetMaxDownSpeed:fun():float
+---@field GetMaxUpSpeed:fun():float
+---@field GetFlyingMoveFlag fun(Flags:uint8):ECustomFlyingMoveFlag
+---@field Params ULuaArrayHelper
+---@field TrustClientDist float
+---@field TrustClientDistTimeInterval float
+---@field TrustClientMaxCount int32
+---@field MaxFlyHeight float
+---@field DesentVelocityZWhenTooHigh float
+---@field MoveMode ECustomFlyingMoveMode
+---@field MoveFlyingFlag ECustomFlyingMoveFlag
+---@field StartMoveMode ECustomFlyingMoveMode
+---@field Contexts ULuaArrayHelper
+---@field OnResetTimeElasped ULuaMulticastDelegateOnResetTimeElasped

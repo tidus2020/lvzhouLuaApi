@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanCarryDeadBoxChange
+---@field Add:fun(Callback:fun(OwnerPawn:ACharacter,CarriedDeadBox:APlayerTombBox,IsTurnInto:bool,SwitcherIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerPawn:ACharacter,CarriedDeadBox:APlayerTombBox,IsTurnInto:bool,SwitcherIndex:int32),DelegateWrapper:UObject)

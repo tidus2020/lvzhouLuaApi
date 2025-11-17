@@ -1,0 +1,8 @@
+---@class UWidgetDesignerSettings:UDeveloperSettings
+---@field GridSnapEnabled uint8
+---@field GridSnapSize int32
+---@field bLockToPanelOnDragByDefault bool
+---@field bShowOutlines bool
+---@field bExecutePreConstructEvent bool
+---@field bRespectLocks bool
+---@field bCircularlySelectWidget bool

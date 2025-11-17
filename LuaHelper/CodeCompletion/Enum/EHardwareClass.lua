@@ -1,0 +1,4 @@
+---@class EHardwareClass
+---@field Unspecified int32
+---@field Desktop int32
+---@field Mobile int32

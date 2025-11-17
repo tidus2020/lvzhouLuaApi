@@ -1,0 +1,29 @@
+---@class UAvatarModule_DualWeapon:UAvatarModule
+---@field ClearAllFPPCache:fun()
+---@field ClearTPPCache:fun(SlotID:int32)
+---@field ClearFPPCache:fun(SlotID:int32)
+---@field InSwitchWeaponMeshForFPP:fun(bIsFPP:bool,AvatarEntity:UAvatarEntity)
+---@field InitCacheWeaponStaticComp:fun(bIsFPP:bool,WeaponStMesh:UStaticMesh,SlotID:int32)
+---@field SwitchPersonPerspectiveWeaponSkMesh:fun(bIsFPP:bool)
+---@field ApplyStaticMeshWithOtherPP:fun(slot:int32,pSM:UStaticMesh,handle:UBattleItemHandleBase):bool
+---@field ApplySkeletalMeshWithOtherPP:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field InitCacheWeaponSkeletalMeshComp:fun(bIsFPP:bool,WeaponSkMesh:USkeletalMesh,SlotID:int32)
+---@field ResetAttachmentParent:fun()
+---@field ApplyStaticMeshByID:fun(slot:int32,pSM:UStaticMesh,handle:UBattleItemHandleBase):bool
+---@field SetMeshRelativeTransform:fun(NewTransform:FTransform,SlotID:int32)
+---@field ApplySkeletalMeshByID:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field SetPendantSocketType:fun(SocketType:EWeaponPendantSocketType)
+---@field SetAvatarVisibility:fun(slotType:EAvatarSlotType,visible:bool,isForce:bool,MaskValue:uint8)
+---@field SetWeaponEntityVisable:fun(socketType:EWeaponAttachmentSocketType,isVisable:bool)
+---@field GetAvatarEntity:fun(SlotID:int32,Option:FName,SubSlotID:int32):UAvatarEntity
+---@field GetMeshComponentBySlotID:fun(slotID:int32):UMeshComponent
+---@field InitMasterComponent:fun(MasterComp:UMeshComponent)
+---@field MasterBoneComponent UMeshComponent
+---@field meshComponentList ULuaMapHelper
+---@field AvatarEntityList ULuaMapHelper
+---@field WeaponAniminstanceCache UAnimInstance
+---@field WeaponMeshCompForSlot ULuaMapHelper
+---@field FPPWeaponSkeletalMeshComp_Cache UMeshComponent
+---@field FPPWeaponSkeletalMeshCompForSlot ULuaMapHelper
+---@field FPPToTPPComp USkeletalMeshComponent
+---@field TPPComp USkeletalMeshComponent

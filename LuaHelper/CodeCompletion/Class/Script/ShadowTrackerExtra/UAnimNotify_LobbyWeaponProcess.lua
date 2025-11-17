@@ -1,0 +1,3 @@
+---@class UAnimNotify_LobbyWeaponProcess:UAnimNotify
+---@field bUseForReloadStart bool
+---@field bUseForReloadEnd bool

@@ -1,0 +1,7 @@
+---@class UCheckPointBase:UObject
+---@field KeyName FName
+---@field bEnable bool
+---@field bHasInit bool
+---@field bStrategyExecuteByPriority bool
+---@field bHasSort bool
+---@field RegedStrategys ULuaArrayHelper

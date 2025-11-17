@@ -1,0 +1,3 @@
+---@class UCheatCommand_CameraFreeMove:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):bool
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InIsCameraFreeMove:int32):FCheatCommandInfo

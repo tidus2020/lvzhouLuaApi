@@ -1,0 +1,3 @@
+---@class ERotationGridMode
+---@field GridMode_DivisionsOf360 int32
+---@field GridMode_Common int32

@@ -1,0 +1,1 @@
+---@class UGameplayTagsK2Node_MultiCompareGameplayTagContainerSingleTags:UGameplayTagsK2Node_MultiCompareBase

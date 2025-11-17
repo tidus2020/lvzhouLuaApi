@@ -1,0 +1,1 @@
+---@class WeaponAnimList_EspecMachete_C:UUAECharacterAnimListComponent

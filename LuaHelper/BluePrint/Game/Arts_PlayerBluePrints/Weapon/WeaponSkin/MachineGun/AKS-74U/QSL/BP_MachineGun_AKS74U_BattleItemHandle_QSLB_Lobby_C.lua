@@ -1,0 +1,1 @@
+---@class BP_MachineGun_AKS74U_BattleItemHandle_QSLB_Lobby_C:UBackpackWeaponHandle

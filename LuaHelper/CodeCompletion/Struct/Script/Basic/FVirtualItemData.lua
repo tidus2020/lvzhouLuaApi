@@ -1,0 +1,2 @@
+---@class FVirtualItemData
+---@field CustomData UObject

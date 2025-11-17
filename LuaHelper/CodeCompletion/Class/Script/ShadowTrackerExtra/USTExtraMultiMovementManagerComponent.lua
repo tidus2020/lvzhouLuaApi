@@ -1,0 +1,19 @@
+---@class USTExtraMultiMovementManagerComponent:UVehicleComponent
+---@field MulticastChangeToNewState:fun(NewVehicleMoveCompType:EVehicleMoveCompType,ChangeReason:EVehicleMultiMoveStateChangeReason)
+---@field RspChangeToNewState:fun(NewVehicleMoveCompType:EVehicleMoveCompType,ChangeReason:EVehicleMultiMoveStateChangeReason)
+---@field ReqChangeToNewState:fun(NewVehicleMoveCompType:EVehicleMoveCompType,ChangeReason:EVehicleMultiMoveStateChangeReason)
+---@field CanChangeToState:fun(NewStateType:EVehicleMoveCompType):bool
+---@field ChangeToState:fun(NewStateType:EVehicleMoveCompType):bool
+---@field AddMovementState:fun(InVehicleMoveCompType:EVehicleMoveCompType,MovementState:UVehicleMultiMoveStateBase)
+---@field GetPreviousState:fun():UVehicleMultiMoveStateBase
+---@field GetCurrentState:fun():UVehicleMultiMoveStateBase
+---@field SetCurrentState:fun(InState:UVehicleMultiMoveStateBase)
+---@field GetMovementStateInfoByType:fun(InVehicleMoveCompType:EVehicleMoveCompType,OutVehicleMovementStateInfo:FVehicleMovementStateInfo):FVehicleMovementStateInfo
+---@field RemoveAllMoveState:fun()
+---@field InitAllMoveState:fun()
+---@field VehicleMoveStateInitConfigs ULuaMapHelper
+---@field VehicleMoveStates ULuaMapHelper
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field PreviousState UVehicleMultiMoveStateBase
+---@field CurrentState UVehicleMultiMoveStateBase
+---@field DefaultState UVehicleMultiMoveStateBase

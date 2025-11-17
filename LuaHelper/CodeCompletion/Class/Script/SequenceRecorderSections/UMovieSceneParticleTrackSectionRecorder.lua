@@ -1,0 +1,2 @@
+---@class UMovieSceneParticleTrackSectionRecorder:UObject
+---@field OnTriggered:fun(Component:UParticleSystemComponent,bActivating:bool)

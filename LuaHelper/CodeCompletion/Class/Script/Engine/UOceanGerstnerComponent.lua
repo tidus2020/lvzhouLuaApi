@@ -1,0 +1,3 @@
+---@class UOceanGerstnerComponent:UGerstnerWaves
+---@field GerstnerWaveGenerators ULuaArrayHelper
+---@field MaxWaveHeight float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnZombieWaveListChange
+---@field Add:fun(Callback:fun(CurZombieWaveInfoList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurZombieWaveInfoList:ULuaArrayHelper),DelegateWrapper:UObject)

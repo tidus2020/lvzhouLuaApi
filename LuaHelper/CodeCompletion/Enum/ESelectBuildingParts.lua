@@ -1,0 +1,6 @@
+---@class ESelectBuildingParts
+---@field Floor int32
+---@field Wall int32
+---@field WallAndFloor int32
+---@field Grid int32
+---@field All int32

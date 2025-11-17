@@ -1,0 +1,7 @@
+---@class ACarRacingGameMode:ASTExtraGameFramework
+---@field SetupGameModeLevels:fun()
+---@field GetGameDurationTimeSeconds:fun():float
+---@field SetGameDurationTimeSeconds:fun(NewGameDurationTimeSeconds:float)
+---@field RoadManager UCarRacingRoadManager
+---@field CRGameState ACarRacingGameState
+---@field GameDurationTimeSeconds float

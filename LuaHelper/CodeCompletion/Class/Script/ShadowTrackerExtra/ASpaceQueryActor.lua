@@ -1,0 +1,4 @@
+---@class ASpaceQueryActor:AActor
+---@field DrawDebugStuff:fun(bPass:bool)
+---@field GetAllOverlappingActors:fun():ULuaArrayHelper
+---@field QueryPassed:fun():bool

@@ -1,0 +1,6 @@
+---@class EHomeInstanceType
+---@field Invalid int32
+---@field Common int32
+---@field Construction int32
+---@field Store int32
+---@field BlueprintPreview int32

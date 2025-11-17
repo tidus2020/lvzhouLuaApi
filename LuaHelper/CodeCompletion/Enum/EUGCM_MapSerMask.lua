@@ -1,0 +1,7 @@
+---@class EUGCM_MapSerMask
+---@field ObjData int32
+---@field NameTable int32
+---@field CustomVersion int32
+---@field PropTagTable int32
+---@field FullMapData int32
+---@field DataHashToItemId int32

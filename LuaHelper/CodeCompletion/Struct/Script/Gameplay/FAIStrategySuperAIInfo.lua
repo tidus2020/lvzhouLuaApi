@@ -1,0 +1,3 @@
+---@class FAIStrategySuperAIInfo
+---@field aiInfo ULuaArrayHelper
+---@field AILoc ULuaArrayHelper

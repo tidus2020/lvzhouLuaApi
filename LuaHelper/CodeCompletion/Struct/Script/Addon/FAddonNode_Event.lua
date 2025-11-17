@@ -1,0 +1,3 @@
+---@class FAddonNode_Event
+---@field ActionIDs ULuaArrayHelper
+---@field DelegateFuncName FName

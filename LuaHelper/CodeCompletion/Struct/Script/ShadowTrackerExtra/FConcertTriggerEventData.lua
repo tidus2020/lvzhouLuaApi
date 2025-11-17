@@ -1,0 +1,3 @@
+---@class FConcertTriggerEventData
+---@field EventType ENewYearActivityEventType
+---@field SequenceTime float

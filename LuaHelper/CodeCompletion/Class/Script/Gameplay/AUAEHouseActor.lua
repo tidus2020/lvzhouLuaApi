@@ -1,0 +1,18 @@
+---@class AUAEHouseActor:AUAENetActor
+---@field ProcessWindowCreateList fun()
+---@field GetWindowsPoolActor:fun():AComponentPoolActor
+---@field OnRep_PreciseScale:fun()
+---@field OnRep_PreciseLocation:fun()
+---@field BroadcastWindowRepDataUpdated:fun(InRepData:FUAEWindowRepData)
+---@field OnPawnDestroyed:fun(DestroyedActor:AActor)
+---@field PreciseLocation FVector
+---@field PreciseScale FVector
+---@field TestCleanWindows bool
+---@field WindowHideDistanceSquared float
+---@field WindowLoadDistanceSquared float
+---@field WindowLoadDistanceSquaredOnVeryLowDevice float
+---@field WindowLoadDistanceSquaredOnServer float
+---@field bDestroyChildActor bool
+---@field WindowList ULuaArrayHelper
+---@field WindowComponents ULuaMapHelper
+---@field bEnableWindow bool

@@ -1,0 +1,23 @@
+---@class UBlockyLuaLoopScrollBase:UScrollBox
+---@field AutoSize:fun(bAutoSize:bool)
+---@field OnChangeData__DelegateSignature:fun(Item:UWidget,Index:int32,Key:FString)
+---@field OnItemCreated__DelegateSignature:fun(Item:UWidget,Index:int32)
+---@field OnRefreshItem__DelegateSignature:fun(Item:UWidget,Index:int32)
+---@field ChangeData:fun(Index:int32,Key:FString):bool
+---@field RefreshAllItems:fun()
+---@field RefreshItem:fun(Index:int32):bool
+---@field RemoveItem:fun(Index:int32)
+---@field InsertItem:fun(Index:int32)
+---@field Pop:fun()
+---@field Push:fun()
+---@field GetItemCount:fun():int32
+---@field SetItemCount:fun(Count:int32):bool
+---@field SetItemType:fun(_ItemType:UClass)
+---@field bDelayLoad bool
+---@field BlockyLuaEdgePadding float
+---@field DesignItemCount int32
+---@field OnRefreshItem ULuaMulticastDelegateOnRefreshItem
+---@field OnItemCreated ULuaMulticastDelegateOnItemCreated
+---@field OnChangeData ULuaMulticastDelegateOnChangeData
+---@field ItemType UClass
+---@field CanvasPanel UCanvasPanel

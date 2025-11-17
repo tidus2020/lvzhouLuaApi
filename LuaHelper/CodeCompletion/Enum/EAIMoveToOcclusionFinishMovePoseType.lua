@@ -1,0 +1,3 @@
+---@class EAIMoveToOcclusionFinishMovePoseType
+---@field FinishMovePoseType_Normal int32
+---@field FinishMovePoseType_CrouchIfACrouchOcclusion int32

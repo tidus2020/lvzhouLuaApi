@@ -1,0 +1,4 @@
+---@class UTaskAction_CacheChanged:UTaskAction_Base
+---@field param UTaskParamBase
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field ObjectCacheChildPropertyType ETaskParamType

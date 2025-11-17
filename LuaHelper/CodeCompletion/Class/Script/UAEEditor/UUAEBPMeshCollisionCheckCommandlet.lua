@@ -1,0 +1,2 @@
+---@class UUAEBPMeshCollisionCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

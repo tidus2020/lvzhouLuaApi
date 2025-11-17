@@ -1,0 +1,10 @@
+---@class FConstructActorData
+---@field BuildingID int32
+---@field InstanceID int32
+---@field HomeID int64
+---@field ParentInstanceID int32
+---@field InteractState uint8
+---@field bIsMirror bool
+---@field bHasEave bool
+---@field WallPapers ULuaArrayHelper
+---@field HomeType EHomeInstanceType

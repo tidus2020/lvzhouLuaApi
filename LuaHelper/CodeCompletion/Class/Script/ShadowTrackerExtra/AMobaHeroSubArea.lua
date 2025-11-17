@@ -1,0 +1,12 @@
+---@class AMobaHeroSubArea:AActor
+---@field GetInAreaPlayers:fun():ULuaArrayHelper
+---@field OnPlayerDeathInBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnBoxCollisionEndOverlap:fun(OverlappedComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnBoxCollisionBeginOverlap:fun(OverlappedComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field OnPlayerLeaveBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnterBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field BoxCollision UBoxComponent
+---@field SceneCom USceneComponent
+---@field Type EMobaHeroSubAreaType
+---@field AIWayPointDepth int32
+---@field InBoxCollisionPlayers ULuaArrayHelper

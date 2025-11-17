@@ -1,0 +1,6 @@
+---@class FCJFootPlacemenLegDefinition
+---@field FKFootBone FBoneReference
+---@field IKFootBone FBoneReference
+---@field BallBone FBoneReference
+---@field NumBonesInLimb int32
+---@field SpeedCurveName FName

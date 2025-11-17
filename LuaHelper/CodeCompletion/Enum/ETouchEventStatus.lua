@@ -1,0 +1,4 @@
+---@class ETouchEventStatus
+---@field Listen int32
+---@field Record int32
+---@field Replay int32

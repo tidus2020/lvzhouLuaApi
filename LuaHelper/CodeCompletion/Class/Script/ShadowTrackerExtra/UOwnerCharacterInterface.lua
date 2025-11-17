@@ -1,0 +1,3 @@
+---@class UOwnerCharacterInterface:UInterface
+---@field SetOwnerCharacter:fun(InPlayerCharacter:ASTExtraPlayerCharacter)
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter

@@ -1,0 +1,1 @@
+---@class UWTMapInterface2:UInterface

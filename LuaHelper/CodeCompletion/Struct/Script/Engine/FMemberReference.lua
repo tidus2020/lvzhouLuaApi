@@ -1,0 +1,7 @@
+---@class FMemberReference
+---@field MemberParent UObject
+---@field MemberScope FString
+---@field MemberName FName
+---@field MemberGuid FGuid
+---@field bSelfContext bool
+---@field bWasDeprecated bool

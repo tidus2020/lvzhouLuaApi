@@ -1,0 +1,2 @@
+---@class FAvatarSlotConfig
+---@field AvatarSlotList ULuaArrayHelper

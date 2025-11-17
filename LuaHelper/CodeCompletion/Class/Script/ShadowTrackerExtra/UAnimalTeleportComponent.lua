@@ -1,0 +1,13 @@
+---@class UAnimalTeleportComponent:UActorComponent
+---@field ChickDeliverConfig ULuaArrayHelper
+---@field DeerDeliverConfig ULuaArrayHelper
+---@field GoblinDeliverConfig ULuaArrayHelper
+---@field IceDeliverConfig ULuaArrayHelper
+---@field DeliveryAreaLimit ULuaArrayHelper
+---@field AIActingComp UAIActingComponent
+---@field AIGroupMgrComp UAIGroupManagerComponent
+---@field GoblinDeliverConfiguration UAnimalDeliverConfiguration
+---@field IceDeliverConfiguration UAnimalDeliverConfiguration
+---@field DeliveredGoblinPlayers ULuaSetHelper
+---@field DeliveredIcePlayers ULuaSetHelper
+---@field DeleverCountPerWave ULuaMapHelper

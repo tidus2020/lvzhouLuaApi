@@ -1,0 +1,3 @@
+---@class FModuleMenuMapper
+---@field ObjName FString
+---@field InvalidObjNames ULuaArrayHelper

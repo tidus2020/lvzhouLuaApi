@@ -1,0 +1,11 @@
+---@class UBTService_CarRacingVehicleStateCheck:UBTService
+---@field GiveWayDistanceDiff float
+---@field GiveWayProbability_Level ULuaArrayHelper
+---@field GiveWayProbability_Default int32
+---@field GiveWayDuration_Level ULuaArrayHelper
+---@field GiveWayDuration_Default float
+---@field GiveWaySuccessCoolDown_Level ULuaArrayHelper
+---@field GiveWaySuccessCoolDown_Default float
+---@field GiveWayFailCoolDown_Level ULuaArrayHelper
+---@field GiveWayFailCoolDown_Default float
+---@field OutShouldGiveWayBBKey FBlackboardKeySelector

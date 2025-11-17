@@ -1,0 +1,7 @@
+---@class UTweenBase:UBlueprintAsyncActionBase
+---@field GetAllTween fun():ULuaArrayHelper
+---@field IsTweenExist fun(TweenName:FString):bool
+---@field TweenPause fun(TweenName:FString):bool
+---@field TweenPlay fun(TweenName:FString):bool
+---@field TweenReset fun(TweenName:FString):bool
+---@field TweenStop fun(TweenName:FString):bool

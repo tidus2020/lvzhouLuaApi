@@ -1,0 +1,3 @@
+---@class FTriggerEventListenerLua
+---@field ListenerLua UObject
+---@field CallbackFuncName FString

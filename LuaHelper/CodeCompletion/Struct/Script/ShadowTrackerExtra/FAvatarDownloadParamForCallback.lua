@@ -1,0 +1,9 @@
+---@class FAvatarDownloadParamForCallback
+---@field UID uint64
+---@field PlayerKey int64
+---@field DownloadingTasksNum int32
+---@field AvatarDownloadSourceType EAvatarDownloadSourceType
+---@field AvatarDownloadActorType EAvatarDownloadActorType
+---@field GalleryAvatarType EGalleryAvatarType
+---@field FinishedDownloadList ULuaArrayHelper
+---@field AvatarDownloaderPriority int32

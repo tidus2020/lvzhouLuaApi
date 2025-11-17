@@ -1,0 +1,22 @@
+---@class UGameModeActorMgrCustomLogin:UGameModeActorMgr
+---@field InitAIParams:fun(AIName:FString,InCharacter:AUAECharacter,InController:AAIController,ItemList:ULuaArrayHelper)
+---@field GetNoPawnController:fun():AAIController
+---@field MoveToTransform:fun(DestinTrans:FTransform,PC:ASTExtraPlayerController)
+---@field FindGameModeActor:fun(Controller:APlayerController):AGameModeActor
+---@field FindPlayerStartTransformCustom:fun(Actor:AGameModeActor,Trans:FTransform,Controller:APlayerController):bool,FTransform
+---@field SetCanAddPlayerToScean:fun(InValue:bool)
+---@field RemoveEmptyInfo:fun()
+---@field RemoveAllPlayer:fun()
+---@field AddDelayRemoveAGameModeActor:fun(GameModeActor:AGameModeActor)
+---@field RemoveAGameModeActor:fun(GameModeActor:AGameModeActor)
+---@field RemovePlayerFromScene:fun(Controller:APlayerController)
+---@field AddPlayerToScene:fun(Controller:APlayerController):EAddPlayerToSceneResult
+---@field bCanRemoveEmptyInfo bool
+---@field bVerticalSpawnActor bool
+---@field bRemoveGameModeActorUseLifeTime bool
+---@field AIKeyStartID int32
+---@field GameModeActorUseLifeTime float
+---@field SceanOffset FVector
+---@field DelayRemoveAGameModeActorList ULuaArrayHelper
+---@field AIControllerList ULuaArrayHelper
+---@field AIControllerClass UClass

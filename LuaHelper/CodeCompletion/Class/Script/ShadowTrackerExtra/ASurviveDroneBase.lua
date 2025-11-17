@@ -1,0 +1,16 @@
+---@class ASurviveDroneBase:ACharacter
+---@field SetFlyTarget:fun(TargetLoc:FVector)
+---@field DetachFromDrone:fun()
+---@field PutDownAirDrop:fun()
+---@field GoToState:fun(NewState:EDroneState)
+---@field FlytoDestinaiton_BP:fun()
+---@field OnRep_DronSate:fun(preState:EDroneState)
+---@field FlytoDestinaiton:fun(TargetLoc:FVector)
+---@field DronState EDroneState
+---@field Speed float
+---@field FlyToTargetLoc FVector
+---@field FlyDirection FVector
+---@field ForeverDistance float
+---@field OffsetZ float
+---@field HoverHeight float
+---@field HoverTime float

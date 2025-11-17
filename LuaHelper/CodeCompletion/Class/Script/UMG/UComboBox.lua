@@ -1,0 +1,4 @@
+---@class UComboBox:UWidget
+---@field Items ULuaArrayHelper
+---@field OnGenerateWidgetEvent ULuaDelegateOnGenerateWidgetEvent
+---@field bIsFocusable bool

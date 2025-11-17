@@ -1,0 +1,3 @@
+---@class EGameplayTagMatchType
+---@field Explicit int32
+---@field IncludeParentTags int32

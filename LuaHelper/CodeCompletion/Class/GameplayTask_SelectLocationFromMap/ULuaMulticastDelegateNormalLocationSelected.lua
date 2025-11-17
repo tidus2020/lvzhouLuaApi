@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNormalLocationSelected
+---@field Add:fun(Callback:fun(ExpectedLocationIndex:int32,NormalLocation:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ExpectedLocationIndex:int32,NormalLocation:FVector2D),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class ULevelStats:UObject
+---@field LevelObject UObject
+---@field LandedStreamingDis float
+---@field LandedStreamingDisLow float
+---@field LodNum int32
+---@field LOD1Distance float
+---@field LOD2Distance float
+---@field LevelBounds FVector

@@ -1,0 +1,17 @@
+---@class USceneCaptureComponent2D:USceneCaptureComponent
+---@field CaptureScene:fun()
+---@field AddOrUpdateBlendable:fun(InBlendableObject:TScriptInterface,InWeight:float)
+---@field ProjectionType ECameraProjectionMode
+---@field FOVAngle float
+---@field OrthoWidth float
+---@field TextureTarget UTextureRenderTarget2D
+---@field CaptureSource ESceneCaptureSource
+---@field CompositeMode ESceneCaptureCompositeMode
+---@field PostProcessSettings FPostProcessSettings
+---@field PostProcessBlendWeight float
+---@field bUseCustomProjectionMatrix bool
+---@field CustomProjectionMatrix FMatrix
+---@field bEnableClipPlane bool
+---@field ClipPlaneBase FVector
+---@field ClipPlaneNormal FVector
+---@field bCameraCutThisFrame uint8

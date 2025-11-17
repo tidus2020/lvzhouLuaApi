@@ -1,0 +1,3 @@
+---@class FWeaponTypeInfo
+---@field TypeName FString
+---@field WeaponIdArray ULuaArrayHelper

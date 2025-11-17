@@ -1,0 +1,6 @@
+---@class EAIWayPointEventResult
+---@field Succeeded int32
+---@field Failed int32
+---@field Aborted int32
+---@field InProgress int32
+---@field None int32

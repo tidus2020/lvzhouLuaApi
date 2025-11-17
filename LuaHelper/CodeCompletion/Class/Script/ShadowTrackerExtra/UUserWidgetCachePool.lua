@@ -1,0 +1,10 @@
+---@class UUserWidgetCachePool:UObject
+---@field ClearRecycleWidgets:fun()
+---@field ClearRecycleClassWidgets:fun(WidgetClass:UClass)
+---@field RequestRecycleWidget:fun(Widget:UUserWidget):bool
+---@field GetOrCreateWidgetByPathAsync:fun(WidgetClassPath:FString,OnAsyncLoadWidgetCompleteDelegate:ULuaDelegateOnAsyncLoadWidgetCompleteDelegate):bool
+---@field GetOrCreateWidgetSync:fun(WidgetClass:UClass):UUserWidget
+---@field OnAsyncLoadWidgetCompleteDelegate__DelegateSignature:fun(Widget:UUserWidget,WidgetClass:UClass)
+---@field GetLuaModule:fun():FString
+---@field RecycleUselessWidgets ULuaMapHelper
+---@field MaxNumWidgetsPerClass int32

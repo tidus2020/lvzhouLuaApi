@@ -1,0 +1,5 @@
+---@class FPropertyEditorTestSubStruct
+---@field FirstProperty int32
+---@field SecondProperty int32
+---@field CustomizedStructInsideUncustomizedStruct FLinearColor
+---@field CustomizedStructInsideUncustomizedStruct2 FSoftObjectPath

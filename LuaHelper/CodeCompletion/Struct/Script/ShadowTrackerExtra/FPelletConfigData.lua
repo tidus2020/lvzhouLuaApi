@@ -1,0 +1,4 @@
+---@class FPelletConfigData
+---@field SpreadCenterOffsetDegree float
+---@field SpreadCenterRotateDegree float
+---@field SpreadModifyParam float

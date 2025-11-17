@@ -1,0 +1,7 @@
+---@class EAiModelEventType
+---@field EAET_None int32
+---@field EAET_Start int32
+---@field EAET_NoShoot int32
+---@field EAET_Still int32
+---@field EAET_AbnormalStat int32
+---@field EAET_FallBack int32

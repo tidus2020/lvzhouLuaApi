@@ -1,0 +1,11 @@
+---@class USkeletalMeshComponentBudgeted:USkeletalMeshComponent
+---@field SetBudgetedEnable:fun(bEnable:bool)
+---@field SetAvatarMeshComponent:fun(AvatarComponents:ULuaArrayHelper,AvatarIDs:ULuaArrayHelper)
+---@field SetAutoRegisterWithBudgetAllocator:fun(bInAutoRegisterWithBudgetAllocator:bool)
+---@field bEnableBudgeted bool
+---@field AvatarComponentsCache ULuaArrayHelper
+---@field OnChildAttachedDelegate ULuaMulticastDelegateOnChildAttachedDelegate
+---@field OnChildDetachedDelegate ULuaMulticastDelegateOnChildDetachedDelegate
+---@field bAutoRegisterWithBudgetAllocator uint8
+---@field bAutoCalculateSignificance uint8
+---@field bShouldUseActorRenderedFlag uint8

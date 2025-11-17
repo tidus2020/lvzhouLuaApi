@@ -1,0 +1,5 @@
+---@class AAnimTestCharacter:ACharacter
+---@field RecordAnimPathToFile:fun(FilePath:FString,AnimPath:FString)
+---@field LoadAnimPathFile:fun(FilePath:FString):ULuaArrayHelper
+---@field GetFileSavePath:fun():FString
+---@field SetCurAnimSeqTime:fun(time:float)

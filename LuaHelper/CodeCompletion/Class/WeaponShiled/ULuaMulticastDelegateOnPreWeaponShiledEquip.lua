@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreWeaponShiledEquip
+---@field Add:fun(Callback:fun(bIsEquip:bool,Weapon:ASTExtraWeapon),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsEquip:bool,Weapon:ASTExtraWeapon),DelegateWrapper:UObject)

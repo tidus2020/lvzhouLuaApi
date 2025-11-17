@@ -1,0 +1,5 @@
+---@class EReportPolicy
+---@field ERP_Invalid int32
+---@field ERP_BulletBackAcc int32
+---@field ERP_HitBoneInfo int32
+---@field ERP_CriticalVerify int32

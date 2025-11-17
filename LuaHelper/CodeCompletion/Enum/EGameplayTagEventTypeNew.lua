@@ -1,0 +1,3 @@
+---@class EGameplayTagEventTypeNew
+---@field NewOrRemoved int32
+---@field AnyCountChange int32

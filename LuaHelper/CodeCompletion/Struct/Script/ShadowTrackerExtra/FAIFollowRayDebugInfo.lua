@@ -1,0 +1,5 @@
+---@class FAIFollowRayDebugInfo
+---@field StartLocation FVector
+---@field EndLocation FVector
+---@field bHit bool
+---@field HitLocation FVector

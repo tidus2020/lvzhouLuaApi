@@ -1,0 +1,2 @@
+---@class UDEditorStaticSwitchParameterValue:UDEditorParameterValue
+---@field ParameterValue uint8

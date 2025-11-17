@@ -1,0 +1,4 @@
+---@class UBTTask_FindVehicle:UBTTaskNode
+---@field OutVehicle FBlackboardKeySelector
+---@field SenseDistance float
+---@field CheckBloodPercent float

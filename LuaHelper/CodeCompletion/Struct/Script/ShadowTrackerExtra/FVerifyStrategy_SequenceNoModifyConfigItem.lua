@@ -1,0 +1,3 @@
+---@class FVerifyStrategy_SequenceNoModifyConfigItem
+---@field RecordTagList_Vector ULuaArrayHelper
+---@field RecordTagList_Rotator ULuaArrayHelper

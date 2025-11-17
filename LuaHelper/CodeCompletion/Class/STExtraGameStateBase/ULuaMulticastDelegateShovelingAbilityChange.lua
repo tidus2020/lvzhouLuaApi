@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateShovelingAbilityChange
+---@field Add:fun(Callback:fun(bNewShovelingAbility:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bNewShovelingAbility:bool),DelegateWrapper:UObject)

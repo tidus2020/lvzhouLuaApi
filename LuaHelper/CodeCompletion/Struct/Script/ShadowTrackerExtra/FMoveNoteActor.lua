@@ -1,0 +1,2 @@
+---@class FMoveNoteActor
+---@field NoteActor AActor

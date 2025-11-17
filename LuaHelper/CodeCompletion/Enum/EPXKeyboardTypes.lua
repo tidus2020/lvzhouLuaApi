@@ -1,0 +1,5 @@
+---@class EPxKeyboardTypes
+---@field Default int32
+---@field Number int32
+---@field Password int32
+---@field MultiLine int32

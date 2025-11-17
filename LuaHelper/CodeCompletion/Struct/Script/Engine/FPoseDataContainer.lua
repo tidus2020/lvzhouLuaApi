@@ -1,0 +1,6 @@
+---@class FPoseDataContainer
+---@field PoseNames ULuaArrayHelper
+---@field Poses ULuaArrayHelper
+---@field Tracks ULuaArrayHelper
+---@field TrackMap ULuaMapHelper
+---@field Curves ULuaArrayHelper

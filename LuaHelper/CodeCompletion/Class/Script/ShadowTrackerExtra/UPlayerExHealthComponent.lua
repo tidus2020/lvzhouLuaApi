@@ -1,0 +1,10 @@
+---@class UPlayerExHealthComponent:UActorComponent
+---@field OnExHealthEmpty:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float):float
+---@field OnTakeDamageModify:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float):float
+---@field OnUnPossessPawn:fun(PossessedPawn:APawn)
+---@field OnPossessPawn:fun(PossessedPawn:APawn)
+---@field ExHealth float
+---@field MaxExHealth float
+---@field bRecoverHealth bool
+---@field WaitRecoverTime float
+---@field RecoverValue float

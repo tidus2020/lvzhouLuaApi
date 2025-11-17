@@ -1,0 +1,3 @@
+---@class FAkAudioPerfInfo
+---@field PerfRatio float
+---@field PerfIndex int32

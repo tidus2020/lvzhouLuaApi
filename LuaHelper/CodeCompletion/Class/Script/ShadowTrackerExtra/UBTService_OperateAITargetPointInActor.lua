@@ -1,0 +1,6 @@
+---@class UBTService_OperateAITargetPointInActor:UBTService
+---@field InActorBlackboardKey FBlackboardKeySelector
+---@field InPointType FString
+---@field InOperatorBlackboardKey FBlackboardKeySelector
+---@field bSelectNextPoint bool
+---@field OutPointBlackboardKey FBlackboardKeySelector

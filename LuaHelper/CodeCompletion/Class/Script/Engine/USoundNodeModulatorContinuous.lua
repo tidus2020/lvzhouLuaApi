@@ -1,0 +1,3 @@
+---@class USoundNodeModulatorContinuous:USoundNode
+---@field PitchModulationParams FModulatorContinuousParams
+---@field VolumeModulationParams FModulatorContinuousParams

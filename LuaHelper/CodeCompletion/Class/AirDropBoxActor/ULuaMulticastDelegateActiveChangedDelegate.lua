@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateActiveChangedDelegate
+---@field Add:fun(Callback:fun(bEnter:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bEnter:bool),DelegateWrapper:UObject)

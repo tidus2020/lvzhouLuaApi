@@ -1,0 +1,17 @@
+---@class FSlotMoveInfo
+---@field ToPanelName FName
+---@field MountAnchor FString
+---@field MountMargin FString
+---@field MountAlignment FString
+---@field NewZOrder int32
+---@field NewChildIndex int32
+---@field bNewSizeToContent bool
+---@field FromPanelName FName
+---@field RevertAnchor FString
+---@field RevertMargin FString
+---@field RevertAlignment FString
+---@field RevertZOrder int32
+---@field bRevertSizeToContent bool
+---@field RevertChildIndex int32
+---@field MovedUserWidgets ULuaSetHelper
+---@field ReplacedWidgetCacheMap ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class UGSListener_EnterVehicle:USTNewbieGuideSuccessListenerBase
+---@field VehicleType ESTExtraVehicleType
+---@field CheckIsEnterByJoystick bool

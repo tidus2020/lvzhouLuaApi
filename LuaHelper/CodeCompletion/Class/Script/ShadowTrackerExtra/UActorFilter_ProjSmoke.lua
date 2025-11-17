@@ -1,0 +1,2 @@
+---@class UActorFilter_ProjSmoke:UActorFilter
+---@field SmokeHeight float

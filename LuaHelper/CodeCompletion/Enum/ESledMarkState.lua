@@ -1,0 +1,4 @@
+---@class ESledMarkState
+---@field ENormal int32
+---@field EStartStation int32
+---@field EHasBeChosen int32

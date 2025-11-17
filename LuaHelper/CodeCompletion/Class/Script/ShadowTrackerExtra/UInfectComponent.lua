@@ -1,0 +1,6 @@
+---@class UInfectComponent:UActorComponent
+---@field Infect:fun(Targets:ULuaArrayHelper)
+---@field BuffName FName
+---@field MaxCount int32
+---@field Cooldown float
+---@field InfectedTargets ULuaArrayHelper

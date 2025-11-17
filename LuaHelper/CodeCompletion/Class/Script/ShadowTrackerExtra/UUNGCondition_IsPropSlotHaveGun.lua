@@ -1,0 +1,2 @@
+---@class UUNGCondition_IsPropSlotHaveGun:USTNewbieGuideConditionBase
+---@field CheckSlotType ESurviveWeaponPropSlot

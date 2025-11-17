@@ -1,0 +1,5 @@
+---@class EAKEventDisableType
+---@field DisableType_MuteAll int32
+---@field DisableType_AutonomosOnly int32
+---@field DisableType_SimulatedProxyOnly int32
+---@field DisableType_All int32

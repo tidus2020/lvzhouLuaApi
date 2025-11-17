@@ -1,0 +1,11 @@
+---@class UPopKartRacePointWidget:UUAEUserWidget
+---@field ShowHideAllRacePointUI:fun(isFreeCameraInOB:bool)
+---@field DisText UTextBlock
+---@field ArrowImage UCanvasPanel
+---@field Border_SideDistanceNative UBorder
+---@field CanvasPanel UCanvasPanel
+---@field MinShowPopkartTipsDistance int32
+---@field MinShowPanelDistance int32
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field ChangeFactors ULuaArrayHelper

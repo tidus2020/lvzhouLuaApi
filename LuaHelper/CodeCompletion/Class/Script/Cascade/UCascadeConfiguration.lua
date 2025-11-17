@@ -1,0 +1,4 @@
+---@class UCascadeConfiguration:UObject
+---@field ModuleMenu_TypeDataToBaseModuleRejections ULuaArrayHelper
+---@field ModuleMenu_TypeDataToSpecificModuleRejections ULuaArrayHelper
+---@field ModuleMenu_ModuleRejections ULuaArrayHelper

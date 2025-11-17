@@ -1,0 +1,3 @@
+---@class FAIStatProgressBarState
+---@field AIProgressType EAIStatProgressType
+---@field RemainTime float

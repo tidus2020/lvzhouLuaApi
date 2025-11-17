@@ -1,0 +1,2 @@
+---@class UUGCGetDynamicConfigInterface:UInterface
+---@field GetEnableUGCGMInfo:fun():bool

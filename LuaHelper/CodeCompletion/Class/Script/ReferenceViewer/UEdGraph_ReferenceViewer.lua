@@ -1,0 +1,6 @@
+---@class UEdGraph_ReferenceViewer:UEdGraph
+---@field BlackListAssetNodeColor FLinearColor
+---@field TestAssetNodeColor FLinearColor
+---@field CrossModeAssetNodeColor FLinearColor
+---@field ArtsCommerceCrossThemeAssetNodeColor FLinearColor
+---@field SplitPakAssetNodeColor FLinearColor

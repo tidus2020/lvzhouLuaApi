@@ -1,0 +1,4 @@
+---@class ASkySphereBase:AActor
+---@field SetSkyMaterialInstance:fun(NewSkyMaterialInst:UMaterialInterface)
+---@field GetSkyMaterialInstance:fun():UMaterialInterface
+---@field bNameStable bool

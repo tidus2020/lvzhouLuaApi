@@ -1,0 +1,3 @@
+---@class ESplinePickerOffsetType
+---@field FSplinePickerOffsetType_Pawn int32
+---@field FSplinePickerOffsetType_Muzzle int32

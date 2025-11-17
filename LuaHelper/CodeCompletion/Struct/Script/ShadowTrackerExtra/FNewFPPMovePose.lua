@@ -1,0 +1,27 @@
+---@class FNewFPPMovePose
+---@field IdleAnim UAnimSequence
+---@field WalkAnim UAnimSequence
+---@field RunAnim UAnimSequence
+---@field SprintAnim UAnimSequence
+---@field IdleAnim_Loop UAnimSequence
+---@field WalkAnim_Loop UAnimSequence
+---@field RunAnim_Loop UAnimSequence
+---@field SprintAnim_Loop UAnimSequence
+---@field BSAnim_Loop UBlendSpace
+---@field IdleToWalkAnim UAnimSequence
+---@field IdleToRunAnim UAnimSequence
+---@field IdleToSprintAnim UAnimSequence
+---@field WalkToIdleAnim UAnimSequence
+---@field WalkToRunAnim UAnimSequence
+---@field WalkToSprintAnim UAnimSequence
+---@field RunToIdleAnim UAnimSequence
+---@field RunToWalkAnim UAnimSequence
+---@field RunToSprintAnim UAnimSequence
+---@field SprintToIdleAnim UAnimSequence
+---@field SprintToWalkAnim UAnimSequence
+---@field SprintToRunAnim UAnimSequence
+---@field IdleToMoveAnim UBlendSpace
+---@field MoveToIdleAnim UAnimSequence
+---@field WallPoseOffsetAnim UAnimSequence
+---@field RunPoseOffsetAnim UAnimSequence
+---@field SprintPoseOffsetAnim UAnimSequence

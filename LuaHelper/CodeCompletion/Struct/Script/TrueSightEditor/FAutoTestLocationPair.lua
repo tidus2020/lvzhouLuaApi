@@ -1,0 +1,4 @@
+---@class FAutoTestLocationPair
+---@field StartLocation FVector
+---@field EndLocation FVector
+---@field LineTraceCnt int32

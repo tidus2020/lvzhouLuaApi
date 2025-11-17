@@ -1,0 +1,17 @@
+---@class UMobaHealthManagerComponent:UActorComponent
+---@field GM_PauseRecovery:fun(bPause:bool)
+---@field LogStealHealthRecoveryInfo:fun(Damage:float,IsAD:bool,HealthStealFactor:float,HealthStealValue:float)
+---@field LogAutoHealthRecoveryInfo:fun(DeltaSeconds:float,Level:int32,BaseRecoveryValue:float,RecoveryUpgrade:float,RecoveryAddition:float,FinalRecovery:float)
+---@field DeferredRefreshHealthAfterRelatedAttrChanged:fun(OldHealth:float,OldHealthMax:float)
+---@field OnEvent_HealthMaxRelatedAttrValueChange:fun(ChangedAttrName:FName,ChangedAttrValue:float)
+---@field OnPocessCharacterChanged:fun(OldCharacter:ASTExtraCharacter,NewCharacter:ASTExtraCharacter)
+---@field HealthRecoverAttrSet UMobaHealthRecoverAttrSetDataAsset
+---@field DoAutoHealthRecoveryInterval float
+---@field LogCategory FName
+---@field HealthMaxRelatedAttrList ULuaArrayHelper
+---@field NotZeroRefreshHealthMaxAttrNameList ULuaArrayHelper
+---@field HealthAutoRecoverTags ULuaArrayHelper
+---@field HealthStealRecoverTags ULuaArrayHelper
+---@field LowHealthScreenAppearanceCheckRate float
+---@field LowHealthScreenAppearancePercent float
+---@field LowHealthScreenAppearanceName FName

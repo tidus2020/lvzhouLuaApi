@@ -1,0 +1,4 @@
+---@class ESkyLightSourceType
+---@field SLS_CapturedScene int32
+---@field SLS_SpecifiedCubemap int32
+---@field SLS_MAX int32

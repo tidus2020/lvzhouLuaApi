@@ -1,0 +1,5 @@
+---@class EBeastType
+---@field BT_Qinglong int32
+---@field BT_BaiHu int32
+---@field BT_ZhuQue int32
+---@field BT_XuanWu int32

@@ -1,0 +1,9 @@
+---@class AShrinkCircleActor:AActor
+---@field OnRep_ShrinkLocation:fun()
+---@field OnRep_ShrinkRadius:fun()
+---@field CylinderMesh UStaticMeshComponent
+---@field CylinderMeshBase UStaticMeshComponent
+---@field DynamicMat UMaterialInstanceDynamic
+---@field DynamicMatBase UMaterialInstanceDynamic
+---@field ShrinkRadius float
+---@field ShrinkLocation FVector

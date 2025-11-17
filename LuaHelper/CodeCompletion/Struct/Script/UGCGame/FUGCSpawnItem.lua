@@ -1,0 +1,3 @@
+---@class FUGCSpawnItem
+---@field ItemID int32
+---@field Count int32

@@ -1,0 +1,3 @@
+---@class ATargetPoint:AActor
+---@field SpriteComponent UBillboardComponent
+---@field ArrowComponent UArrowComponent

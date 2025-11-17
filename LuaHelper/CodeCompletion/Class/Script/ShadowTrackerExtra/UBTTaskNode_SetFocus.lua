@@ -1,0 +1,3 @@
+---@class UBTTaskNode_SetFocus:UBTTaskNode
+---@field FocusPriority EAINewFocusPriority
+---@field FocusTarget FBlackboardKeySelector

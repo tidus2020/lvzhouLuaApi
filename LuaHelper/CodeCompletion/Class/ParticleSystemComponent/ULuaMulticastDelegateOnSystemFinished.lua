@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSystemFinished
+---@field Add:fun(Callback:fun(PSystem:UParticleSystemComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PSystem:UParticleSystemComponent),DelegateWrapper:UObject)

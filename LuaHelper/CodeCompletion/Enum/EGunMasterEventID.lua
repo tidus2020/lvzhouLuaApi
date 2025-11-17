@@ -1,0 +1,10 @@
+---@class EGunMasterEventID
+---@field EGME_None int32
+---@field EGME_OpenBunker int32
+---@field EGME_PayTaxi int32
+---@field EGME_HeliComing int32
+---@field EGME_StartKarakinMiner int32
+---@field EGME_StartTramcar int32
+---@field EGME_BreakDestructibleWall int32
+---@field EGME_Purchase int32
+---@field EGME_GainBounty int32

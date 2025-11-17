@@ -1,0 +1,22 @@
+---@class UBTTask_FindHoldLocation:UBTTaskNode
+---@field HoldTargetKey FBlackboardKeySelector
+---@field CenterTargetKey FBlackboardKeySelector
+---@field HoldLocationKey FBlackboardKeySelector
+---@field HoldLocationVisibleKey FBlackboardKeySelector
+---@field HoldLocationOnNavmeshKey FBlackboardKeySelector
+---@field HoldRadius float
+---@field HoldHalfHeight float
+---@field CheckHeightOffset float
+---@field HoldHeightOffset float
+---@field TraceDistance FVector2D
+---@field TraceChannel ECollisionChannel
+---@field bVisibleCheck bool
+---@field bNavmeshCheck bool
+---@field AngleRange ULuaArrayHelper
+---@field RandomAngle float
+---@field StepAngle float
+---@field NavmeshRange FVector2D
+---@field NavmeshTryMaxNum int32
+---@field bNotWater bool
+---@field bNotHouse bool
+---@field bLog bool

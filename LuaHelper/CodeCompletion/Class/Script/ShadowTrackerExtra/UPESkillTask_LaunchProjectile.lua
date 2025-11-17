@@ -1,0 +1,22 @@
+---@class UPESkillTask_LaunchProjectile:UPESkillTaskPeriod
+---@field RPC_Server_NotifyClientShootWeaponMuzzlePosAndTargetAimPos:fun(MuzzlePos:FVector,TargetAimPos:FVector)
+---@field ProjectileClass UClass
+---@field Dir EPESkillLaunchProjectileDir
+---@field LaunchStartPos FPESkillTransformOffset
+---@field LaunchParams FPESkillLaunchParams
+---@field RotatorMin FRotator
+---@field RotatorMax FRotator
+---@field MoveDirectionRandomAngleLimit float
+---@field SpawnLocationRandomRange FVector
+---@field ProjectileCount FIntGetter
+---@field CacheClientMuzzlePos FVector
+---@field CacheClientShootDir FVector
+---@field ClientDataVerifyConfig FPersistEffectSkillClientDataVerifyConfig
+---@field ProjectileList FArraySetter
+---@field SplineIndicator FPESkillIndicator_Spline
+---@field CacheMuzzleLaunchParamList ULuaArrayHelper
+---@field CircleActor2 AEmitter
+---@field ArrowActor AEmitter
+---@field LineActor AEmitter
+---@field ConeActor AEmitter
+---@field ProjectileActors ULuaArrayHelper

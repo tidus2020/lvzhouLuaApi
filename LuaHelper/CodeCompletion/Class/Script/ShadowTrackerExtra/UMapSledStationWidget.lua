@@ -1,0 +1,16 @@
+---@class UMapSledStationWidget:UMapUIMarkBaseWidget
+---@field SledMarkReplay:fun()
+---@field SetClickedEnable:fun(_isenable:bool)
+---@field SetRouteVisible:fun(isvisi:bool,isend:bool)
+---@field UpdateRoute:fun(v1:FVector2D,v2:FVector2D)
+---@field GetTheShorestPath:fun()
+---@field SetMarkState:fun(state:ESledMarkState)
+---@field InstanceID int32
+---@field MarkState ESledMarkState
+---@field isEnable bool
+---@field isTheEnd bool
+---@field isMiniMap bool
+---@field manager ASledStationMarkManager
+---@field CurDistance float
+---@field Midpoint FVector2D
+---@field CurAngle float

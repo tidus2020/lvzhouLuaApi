@@ -1,0 +1,13 @@
+---@class FResponseUGCCommodityCommand
+---@field ResponseType uint8
+---@field CommandType uint8
+---@field Result uint64
+---@field UID uint64
+---@field OldOrderID uint64
+---@field NewOrderID uint64
+---@field CommodityID uint64
+---@field Count int32
+---@field Ticket uint64
+---@field ActiveCoin uint64
+---@field ProductID uint64
+---@field UGCProductDatas ULuaArrayHelper

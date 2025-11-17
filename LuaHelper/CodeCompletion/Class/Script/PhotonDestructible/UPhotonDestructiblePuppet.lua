@@ -1,0 +1,3 @@
+---@class UPhotonDestructiblePuppet:USceneComponent
+---@field TriggerPuppetEvent:fun(EventID:int32)
+---@field TargetPuppetGUID FGuid

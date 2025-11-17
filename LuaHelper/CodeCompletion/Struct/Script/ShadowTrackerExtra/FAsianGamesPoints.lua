@@ -1,0 +1,2 @@
+---@class FAsianGamesPoints
+---@field PlayerKey FString

@@ -1,0 +1,11 @@
+---@class AUGCMobileBlockyItem:AUGCMobileBaseActor
+---@field GetEditorGraphData:fun():UBlockyGraphData
+---@field GetGeneratedCodeStrs:fun():ULuaArrayHelper
+---@field LoadGraphAndGenerateCodes:fun()
+---@field GetDescFromSelectedItem:fun(InUGCMBaseActor:AUGCMobileBaseActor):UPresetDesc
+---@field ReceiveObjectFromCustomSelection:fun(Item:AUGCMobileBaseActor)
+---@field GetBlockyLuaConfig:fun():UBlockyLuaConfig
+---@field ServerCachedGraphData UBlockyGraphData
+---@field ProgramBin ULuaArrayHelper
+---@field GlobalVarBin ULuaArrayHelper
+---@field CompiledLuaStrs ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FSkillAction_HideUIData
+---@field bBroadToOtherPlayer bool

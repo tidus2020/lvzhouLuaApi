@@ -1,0 +1,2 @@
+---@class UAnimationMotionCurveComponent:UActorComponent
+---@field MotionCurveDataAsset UAnimationMotionCurveDataAsset

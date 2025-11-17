@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHittedActor
+---@field Add:fun(Callback:fun(HittedActorList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HittedActorList:ULuaArrayHelper),DelegateWrapper:UObject)

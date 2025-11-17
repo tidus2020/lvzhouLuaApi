@@ -1,0 +1,5 @@
+---@class UBTDecorator_Once:UBTDecorator
+---@field AllowTimes int32
+---@field bNoCountWhenSubNodeFailed bool
+---@field bUseDifficultyLevel bool
+---@field DifficultyAllowTimesCfg ULuaMapHelper

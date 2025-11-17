@@ -1,0 +1,3 @@
+---@class EUGCMobileSplinePointMode
+---@field NONE int32
+---@field PARTICLE int32

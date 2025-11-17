@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMovedDelegate
+---@field Add:fun(Callback:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,OldLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,OldLocation:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,20 @@
+---@class EEscapeSupplyBoxType
+---@field NONE int32
+---@field AI_BOX int32
+---@field DRIEF_CASE int32
+---@field FILE_CABINETS int32
+---@field JERRICANCAN_BARREL int32
+---@field MEDICAL int32
+---@field PASSWORD int32
+---@field RINGKEY_BOX int32
+---@field SAFE_BOX int32
+---@field SPE_EFFECT int32
+---@field SUPPLY_BOX int32
+---@field TASK int32
+---@field TREASURE_BOX int32
+---@field WEAPON int32
+---@field WOOD int32
+---@field TRASH int32
+---@field TOOL_BOX int32
+---@field LOCKERS int32
+---@field RADIATION_BOX int32

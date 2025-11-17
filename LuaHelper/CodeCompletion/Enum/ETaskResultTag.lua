@@ -1,0 +1,20 @@
+---@class ETaskResultTag
+---@field LOD0 int32
+---@field LOD1 int32
+---@field LOD2 int32
+---@field LOD3 int32
+---@field LOD4 int32
+---@field LOD5 int32
+---@field LOD6 int32
+---@field LOD7 int32
+---@field UCX int32
+---@field TEXTURES int32
+---@field HLOD0 int32
+---@field HLOD1 int32
+---@field HLOD2 int32
+---@field HLOD3 int32
+---@field HLOD4 int32
+---@field HLOD5 int32
+---@field HLOD6 int32
+---@field HLOD7 int32
+---@field Count int32

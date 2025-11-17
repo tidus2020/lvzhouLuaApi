@@ -1,0 +1,7 @@
+---@class FGenericCharacterAnimSharingStateEntry
+---@field State EGenericCharacterAnimSharingState
+---@field bOnDemand bool
+---@field bAdditive bool
+---@field Animations ULuaArrayHelper
+---@field NumInstances int32
+---@field BlendTime float

@@ -1,0 +1,7 @@
+---@class ASimpleProjectileBox:AUAERegionActor
+---@field OnRep_AttachmentReplication:fun()
+---@field GenerateItems:fun(LifeSpan:float)
+---@field bHasUpdateload bool
+---@field DropIdList ULuaArrayHelper
+---@field ItemBoxZ float
+---@field PickUpBoxType EPickUpBoxType

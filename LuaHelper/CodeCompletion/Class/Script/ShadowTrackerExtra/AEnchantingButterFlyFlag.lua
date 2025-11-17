@@ -1,0 +1,2 @@
+---@class AEnchantingButterFlyFlag:AUAERegionActor
+---@field bCanBePicked bool

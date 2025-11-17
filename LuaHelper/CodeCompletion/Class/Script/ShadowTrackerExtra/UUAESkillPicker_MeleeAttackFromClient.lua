@@ -1,0 +1,1 @@
+---@class UUAESkillPicker_MeleeAttackFromClient:UUAESkillPicker

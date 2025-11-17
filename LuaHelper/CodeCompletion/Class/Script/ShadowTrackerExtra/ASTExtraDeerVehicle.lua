@@ -1,0 +1,2 @@
+---@class ASTExtraDeerVehicle:ASTExtraMyriapodVehicle
+---@field DeerMovement USTExtraDeerVehMovementCom

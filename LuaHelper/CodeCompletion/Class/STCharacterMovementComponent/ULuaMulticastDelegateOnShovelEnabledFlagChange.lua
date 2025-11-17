@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShovelEnabledFlagChange
+---@field Add:fun(Callback:fun(NewEnabledFlag:EShovelEnabledFlags),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewEnabledFlag:EShovelEnabledFlags),DelegateWrapper:UObject)

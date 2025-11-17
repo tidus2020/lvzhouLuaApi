@@ -1,0 +1,3 @@
+---@class UTagLogInfoInterface:UInterface
+---@field GetProperty:fun(TagName:FString):ULuaMapHelper
+---@field GetLogText:fun(TagName:FString):FString

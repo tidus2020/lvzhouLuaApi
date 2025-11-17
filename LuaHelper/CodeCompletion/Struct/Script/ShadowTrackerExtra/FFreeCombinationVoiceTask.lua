@@ -1,0 +1,3 @@
+---@class FFreeCombinationVoiceTask
+---@field VoiceID int32
+---@field Priority int32

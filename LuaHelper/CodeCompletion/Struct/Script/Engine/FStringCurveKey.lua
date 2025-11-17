@@ -1,0 +1,3 @@
+---@class FStringCurveKey
+---@field Time float
+---@field Value FString

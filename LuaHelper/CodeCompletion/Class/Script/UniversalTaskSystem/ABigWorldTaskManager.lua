@@ -1,0 +1,10 @@
+---@class ABigWorldTaskManager:AUniversalTaskMgr
+---@field GetControllerListByWeakArray:fun(WeakArray:FBigWorldTaskWeakControllerArray):ULuaArrayHelper
+---@field RegisterUGCTaskMap:fun(UGCTaskConfig:ULuaMapHelper)
+---@field CreateBWTask:fun(TaskID:int32,Listener:UBigWorldTaskController):UBigWorldTask
+---@field GetBigWorldTaskByTaskID:fun(TaskID:int32):UBigWorldTask
+---@field RemoveTaskFromPlayer:fun(TaskID:int32,Listener:UBigWorldTaskController)
+---@field CreateTaskForPlayer:fun(TaskID:int32,PhaseInfo:FBigWorldTaskInfo,Listener:UBigWorldTaskController)
+---@field TaskListenerCounter ULuaMapHelper
+---@field UGCTaskMap ULuaMapHelper
+---@field UGCTaskForCreateMap ULuaMapHelper

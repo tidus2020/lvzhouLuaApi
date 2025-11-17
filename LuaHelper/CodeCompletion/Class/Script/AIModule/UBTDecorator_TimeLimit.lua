@@ -1,0 +1,2 @@
+---@class UBTDecorator_TimeLimit:UBTDecorator
+---@field TimeLimit float

@@ -1,0 +1,7 @@
+---@class ULandscapeLayerInfoObject:UObject
+---@field LayerName FName
+---@field PhysMaterial UPhysicalMaterial
+---@field Hardness float
+---@field bNoWeightBlend uint8
+---@field IsReferencedFromLoadedData bool
+---@field LayerUsageDebugColor FLinearColor

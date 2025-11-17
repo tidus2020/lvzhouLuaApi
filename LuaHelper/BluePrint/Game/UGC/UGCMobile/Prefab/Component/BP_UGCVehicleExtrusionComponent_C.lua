@@ -1,0 +1,5 @@
+---@class BP_UGCVehicleExtrusionComponent_C:UUGCVehicleExtrusionComponent
+---@field GetLuaModule:fun():FString
+---@field SqueezeOutVehicle:fun()
+---@field ExtrusionDirection EUGCVehicleExtrusionDirection
+---@field VehicleResponse EUGCVehicleExtrusionResponse

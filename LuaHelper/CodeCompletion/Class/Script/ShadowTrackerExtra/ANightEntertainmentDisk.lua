@@ -1,0 +1,9 @@
+---@class ANightEntertainmentDisk:ANightEnterainmentActor
+---@field PostRotateRepYaw:fun(Yaw:float)
+---@field IdeRotateSpeed float
+---@field SimRotateSpeed float
+---@field IdeStateName FName
+---@field ControlStateName FName
+---@field PostRate float
+---@field RotateRepYaw float
+---@field bClientTouchControled bool

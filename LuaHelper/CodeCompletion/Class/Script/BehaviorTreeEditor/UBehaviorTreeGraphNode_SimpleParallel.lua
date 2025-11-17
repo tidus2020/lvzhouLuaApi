@@ -1,0 +1,1 @@
+---@class UBehaviorTreeGraphNode_SimpleParallel:UBehaviorTreeGraphNode_Composite

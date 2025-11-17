@@ -1,0 +1,63 @@
+---@class UAttachPlayerToComponent:UActorComponent
+---@field OnSkeletalAnimationSyncData:fun(InSkeletalAnimationSyncData:FAPTCSkeletalAnimationSyncData)
+---@field GetAttachedPlayers:fun(ReturnValue:ULuaArrayHelper)
+---@field GetAttachedPlayerNumber:fun():int32
+---@field OnRep_AttachedPlayers:fun()
+---@field OnSkeletalAnimationStateChanged:fun(AttachedComponent:USceneComponent,bShouldStartAnimation:bool)
+---@field OnRep_AttachedNumber:fun()
+---@field OnPlayerNumberChanged:fun(Number:int32)
+---@field OnPlayerDetached:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent)
+---@field OnPlayerAttached:fun(AttachedPlayer:AActor,AttachedComponent:USceneComponent)
+---@field OnRep_SkeletalAnimationSyncData:fun()
+---@field GetIsPlayerAttached:fun(InController:APlayerController):bool
+---@field DetachAllPlayerFromSockets:fun(bStopMontage:bool)
+---@field AttachPlayerToSocketsBySocketName:fun(InActor:AActor,SocketName:FString)
+---@field DetachPlayerFromSockets:fun(InActor:AActor,bStopMontage:bool)
+---@field AttachPlayerToSockets:fun(InActor:AActor,bPlayMontage:bool)
+---@field OccupiedSockets ULuaArrayHelper
+---@field SocketNames ULuaArrayHelper
+---@field AutoStopOrStartPlayMontage bool
+---@field AttachedNumber int32
+---@field bUseSkinWeightProfile bool
+---@field SkeletalMeshAttachCounter ULuaMapHelper
+---@field SkeletalAnimationSyncData ULuaArrayHelper
+---@field PrevSkeletalAnimationSyncData ULuaArrayHelper
+---@field DropOffLocations ULuaArrayHelper
+---@field DropOffLocationType FAPTCDropOffLocationType
+---@field bDropOffRelativeUseLocationOffset bool
+---@field bUseActorAttachOffset bool
+---@field bIsFaceToSocket bool
+---@field bUseCtrlRotation bool
+---@field bUseRandomMontage bool
+---@field RandomAnimMontages ULuaArrayHelper
+---@field AttachedPlayers ULuaArrayHelper
+---@field PrevAttachedPlayers ULuaArrayHelper
+---@field SocketBaseTags FName
+---@field AttachDetachCondName FName
+---@field DisableGunValidation bool
+---@field bDropToOverridedLocation bool
+---@field bDropToActorLocation bool
+---@field debugDuration float
+---@field sphererad float
+---@field OverrideLocation FVector
+---@field AttachRotationOffset FRotator
+---@field AttachLocationOffset FVector
+---@field bKickFromNearestLocation bool
+---@field AttachSocket FName
+---@field bSetViewTargetIfPossible bool
+---@field TransitionParams FViewTargetTransitionParams
+---@field DetachLocationPredictRad float
+---@field DetachTraceStartingHeightOffset float
+---@field DetachLandHeightOffset float
+---@field DetachTraceDepth float
+---@field bDoTraceWhenDetach bool
+---@field bDebugOverrideLocation bool
+---@field bDetachWithNoCheck bool
+---@field bDrawDebugLines bool
+---@field bSetViewTargetIfPossble bool
+---@field bUseRelativeOverrideLocation bool
+---@field bIsClearAttachInfo bool
+---@field OnSkelAnimSyncDataChanged ULuaMulticastDelegateOnSkelAnimSyncDataChanged
+---@field EventOnPlayerNumberChanged ULuaMulticastDelegateEventOnPlayerNumberChanged
+---@field OnPlayerAttach ULuaMulticastDelegateOnPlayerAttach
+---@field OnAttachedPlayersChanged ULuaMulticastDelegateOnAttachedPlayersChanged

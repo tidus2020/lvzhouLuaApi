@@ -1,0 +1,3 @@
+---@class EFracturedMeshDestructibleAction
+---@field FracturedDAction_Hide int32
+---@field FracturedDAction_Detach int32

@@ -1,0 +1,4 @@
+---@class EPSkillEventWeaponHitPartType
+---@field EPSkillEventWeaponHitPartType_All int32
+---@field EPSkillEventWeaponHitPartType_Head int32
+---@field EPSkillEventWeaponHitPartType_Body int32

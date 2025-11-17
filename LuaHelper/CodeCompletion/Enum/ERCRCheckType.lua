@@ -1,0 +1,6 @@
+---@class ERCRCheckType
+---@field InnerGap int32
+---@field OuterGap int32
+---@field Embedded int32
+---@field Box int32
+---@field All int32

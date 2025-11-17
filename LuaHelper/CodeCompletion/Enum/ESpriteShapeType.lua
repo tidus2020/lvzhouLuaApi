@@ -1,0 +1,4 @@
+---@class ESpriteShapeType
+---@field Box int32
+---@field Circle int32
+---@field Polygon int32

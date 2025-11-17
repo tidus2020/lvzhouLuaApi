@@ -1,0 +1,3 @@
+---@class UMeleeAttackSocketAnimCurveTools:UObject
+---@field ExportMeleeAttackCurveData:fun()
+---@field Montage UAnimMontage

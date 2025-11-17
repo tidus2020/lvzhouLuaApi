@@ -1,0 +1,3 @@
+---@class FBuildPermissionInfo
+---@field PlayerUID int64
+---@field LastTime int64

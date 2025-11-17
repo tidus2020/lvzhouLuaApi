@@ -1,0 +1,4 @@
+---@class FBlueprintComponentDelegateBinding
+---@field ComponentPropertyName FName
+---@field DelegatePropertyName FName
+---@field FunctionNameToBind FName

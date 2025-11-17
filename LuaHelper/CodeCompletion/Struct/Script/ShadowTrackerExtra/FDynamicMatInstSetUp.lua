@@ -1,0 +1,4 @@
+---@class FDynamicMatInstSetUp
+---@field DynamicMatInst UMaterialInstanceDynamic
+---@field OriginalCurveFloatValue float
+---@field OriginalCurveLinearColor FLinearColor

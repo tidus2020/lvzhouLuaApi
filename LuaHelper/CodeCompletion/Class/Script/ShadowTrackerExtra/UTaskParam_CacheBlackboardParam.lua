@@ -1,0 +1,2 @@
+---@class UTaskParam_CacheBlackboardParam:UTaskParamBase
+---@field BBKeySelector FTaskBlackboardKeySelector

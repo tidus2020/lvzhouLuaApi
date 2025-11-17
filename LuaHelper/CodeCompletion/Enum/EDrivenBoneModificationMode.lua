@@ -1,0 +1,4 @@
+---@class EDrivenBoneModificationMode
+---@field AddToInput int32
+---@field ReplaceComponent int32
+---@field AddToRefPose int32

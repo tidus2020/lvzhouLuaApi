@@ -1,0 +1,4 @@
+---@class FMatDeviceRoleSelector
+---@field MatResourceReference UMaterialInterface
+---@field MatSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector

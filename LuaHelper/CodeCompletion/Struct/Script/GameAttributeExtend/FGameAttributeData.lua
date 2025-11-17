@@ -1,0 +1,3 @@
+---@class FGameAttributeData
+---@field GameAttributeName FName
+---@field CurrentValue float

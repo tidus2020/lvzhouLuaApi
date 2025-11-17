@@ -1,0 +1,2 @@
+---@class FCheatCommandExecuteRecord
+---@field CommandTriggerObj UObject

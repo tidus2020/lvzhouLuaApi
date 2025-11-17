@@ -1,0 +1,8 @@
+---@class FSpinBoxStyle
+---@field BackgroundBrush FSlateBrush
+---@field HoveredBackgroundBrush FSlateBrush
+---@field ActiveFillBrush FSlateBrush
+---@field InactiveFillBrush FSlateBrush
+---@field ArrowsImage FSlateBrush
+---@field ForegroundColor FSlateColor
+---@field TextPadding FMargin

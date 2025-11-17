@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCompleted
+---@field Add:fun(Callback:fun(NotifyName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NotifyName:FName),DelegateWrapper:UObject)

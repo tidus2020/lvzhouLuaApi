@@ -1,0 +1,11 @@
+---@class UUGCMobilePropertyWidget:UUserWidget
+---@field GetOwningPropertyEditor:fun():UUGCMobilePropertyEditor
+---@field SetOwningDetailView:fun(InOwningDetailView:UUGCMobileDetailViewWidget)
+---@field GetOwningDetailView:fun():UUGCMobileDetailViewWidget
+---@field SetPropertyHandle:fun(InPropertyHandle:FUGCMobileBPPropertyHandle,bForceRefresh:bool)
+---@field PropertyHandle FUGCMobileBPPropertyHandle
+---@field OwningDetailView UUGCMobileDetailViewWidget
+---@field OwningPropertyEditor UUGCMobilePropertyEditor
+---@field bRequestRecyleOnDestruct bool
+---@field bCustomizeHeaderRequested bool
+---@field bCustomizeChildrenRequested bool

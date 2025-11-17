@@ -1,0 +1,7 @@
+---@class FPEBuffScreenParticleConfig
+---@field ParticleType EScreenParticleType
+---@field LinearFadeParameter FScreenAppearanceLinearFadeParameter
+---@field BreathFadeParameter FScreenAppearanceBreathFadeParameter
+---@field BreathRotationParameter FScreenAppearanceBreathRotationParameter
+---@field VerticalFlowParameter FScreenAppearanceVerticalFlowParameter
+---@field DestroyOnTaskEnd bool

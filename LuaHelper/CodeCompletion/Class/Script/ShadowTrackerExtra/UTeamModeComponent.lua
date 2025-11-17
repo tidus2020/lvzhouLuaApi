@@ -1,0 +1,34 @@
+---@class UTeamModeComponent:UGameModeBaseComponent
+---@field UGCInit:fun(InputTeamNum:int32)
+---@field mult_team_change_notify:fun(uid:uint64,sub_mode:int32,instance_id:uint64,notify_msg:FSceneTeamChangeNotifyMsg)
+---@field scene_team_change_notify:fun(uid:uint64,sub_mode:int32,instance_id:uint64,notify_msg:FSceneTeamChangeNotifyMsg)
+---@field NotifyPlayersWhenRandomRoute:fun(TeamID:int32,SegmentID:int32):int32:int32
+---@field UpdateSegmentList:fun(TeamID:int32,SegmentsList:ULuaArrayHelper)
+---@field HandleClubTeamInfo:fun()
+---@field SetTestUniformDistribution:fun(InTestUniformDistribution:bool)
+---@field SetTestTeamNum:fun(InTestTeamNum:int32)
+---@field GetAITeamIDCache:fun(PlayerKey:uint32,bDeleteIfGet:bool):int32
+---@field SetAITeamIDCache:fun(PlayerKey:uint32,TeamID:int32)
+---@field GetDefaultTeamID:fun():int32
+---@field InitDefaultTeamID:fun(InPlayerState:ASTExtraPlayerState)
+---@field AssignNewTeamId:fun():int32
+---@field GetTeammateIndex:fun(PlayerState:ASTExtraPlayerState):int32
+---@field AutoGroupAllParachuteTeams:fun(bForceFollowTogether:bool)
+---@field RefreshTeammap:fun(ExistPlayerCharacter:ULuaSetHelper)
+---@field GetRealTeamNum:fun():int32
+---@field GetTeamIDs:fun():ULuaArrayHelper
+---@field GetTeamAIPlayerKeys:fun(TeamID:int32):ULuaArrayHelper
+---@field GetTeamPlayerKeys:fun(TeamID:int32):ULuaArrayHelper
+---@field GetTeamates:fun(TeamId:int32):ULuaArrayHelper
+---@field RefreshWatchTeammates:fun(InController:AUAEPlayerController,InTeamID:int32,IsAITeam:bool)
+---@field GetTeamSizeById:fun(TeamId:int32):int32
+---@field GetTeamSize:fun():int32
+---@field IsTeamIDValid:fun(TeamID:int32):bool
+---@field ResetTeamMap:fun()
+---@field RemoveTeam:fun(TeamID:int32)
+---@field ChangePlayerTeamID:fun(PlayerState:ASTExtraPlayerState,NewTeamID:int32)
+---@field RemoveFromTeamMap:fun(PlayerState:ASTExtraPlayerState)
+---@field AddToTeamMap:fun(PlayerState:ASTExtraPlayerState)
+---@field IsPlayerExisted:fun(InPlayerState:ASTExtraPlayerState):bool
+---@field bUseLoginOptions bool
+---@field DataSource UGMDataSource_Team

@@ -1,0 +1,14 @@
+---@class ETaskParamType
+---@field EPT_Invalid int32
+---@field EPT_Object int32
+---@field EPT_Class int32
+---@field EPT_Enum int32
+---@field EPT_Int int32
+---@field EPT_UInt int32
+---@field EPT_Float int32
+---@field EPT_Bool int32
+---@field EPT_String int32
+---@field EPT_Name int32
+---@field EPT_Vector int32
+---@field EPT_Rotator int32
+---@field EPT_PlayerKey int32

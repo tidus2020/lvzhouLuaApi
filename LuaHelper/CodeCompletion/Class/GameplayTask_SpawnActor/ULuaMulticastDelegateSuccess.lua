@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSuccess
+---@field Add:fun(Callback:fun(SpawnedActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnedActor:AActor),DelegateWrapper:UObject)

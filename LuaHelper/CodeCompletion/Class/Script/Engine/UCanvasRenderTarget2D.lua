@@ -1,0 +1,8 @@
+---@class UCanvasRenderTarget2D:UTextureRenderTarget2D
+---@field GetSize:fun(Width:int32,Height:int32):int32:int32
+---@field ReceiveUpdate:fun(Canvas:UCanvas,Width:int32,Height:int32)
+---@field CreateCanvasRenderTarget2D fun(WorldContextObject:UObject,CanvasRenderTarget2DClass:UClass,Width:int32,Height:int32):UCanvasRenderTarget2D
+---@field UpdateResource:fun()
+---@field OnCanvasRenderTargetUpdate ULuaMulticastDelegateOnCanvasRenderTargetUpdate
+---@field World UWorld
+---@field bShouldClearRenderTargetOnReceiveUpdate bool

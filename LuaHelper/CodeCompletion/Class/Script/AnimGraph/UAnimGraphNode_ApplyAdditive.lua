@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ApplyAdditive:UAnimGraphNode_Base
+---@field Node FAnimNode_ApplyAdditive

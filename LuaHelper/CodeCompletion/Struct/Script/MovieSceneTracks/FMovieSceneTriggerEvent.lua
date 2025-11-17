@@ -1,0 +1,3 @@
+---@class FMovieSceneTriggerEvent
+---@field Event FMovieSceneEvent
+---@field TriggerTime float

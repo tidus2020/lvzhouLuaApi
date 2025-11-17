@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_Climbing:UEventDataCollectionKeys
+---@field GetTargetActorType fun(ReturnValue:FString)
+---@field GetTargetActorName fun(ReturnValue:FString)

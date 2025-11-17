@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAsianGamesTeamMatchStageScoreChanged
+---@field Add:fun(Callback:fun(Stage:int32,CheckPointID:uint8,TeamID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Stage:int32,CheckPointID:uint8,TeamID:int32),DelegateWrapper:UObject)

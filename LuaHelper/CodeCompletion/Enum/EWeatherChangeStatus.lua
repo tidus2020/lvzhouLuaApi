@@ -1,0 +1,4 @@
+---@class EWeatherChangeStatus
+---@field EWeatherChangeStatus_StartEnter int32
+---@field EWeatherChangeStatus_Duration int32
+---@field EWeatherChangeStatus_StartQuit int32

@@ -1,0 +1,15 @@
+---@class FEquipmentData
+---@field HelmetID int32
+---@field ArmorID int32
+---@field BackPackID int32
+---@field MainWeapon1ID int32
+---@field MainWeapon1AttachmentsID ULuaArrayHelper
+---@field MainWeapon2ID int32
+---@field MainWeapon2AttachmentsID ULuaArrayHelper
+---@field ViceWeaponID int32
+---@field ViceWeaponAttachmentsID ULuaArrayHelper
+---@field CloseWeaponID int32
+---@field ThrowWeaponsID ULuaArrayHelper
+---@field IsLuckyClothing int8
+---@field MainWeapon1InstanceId uint64
+---@field MainWeapon2InstanceId uint64

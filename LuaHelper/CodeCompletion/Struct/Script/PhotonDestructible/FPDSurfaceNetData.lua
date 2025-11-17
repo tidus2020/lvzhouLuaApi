@@ -1,0 +1,3 @@
+---@class FPDSurfaceNetData
+---@field SurfaceHitData ULuaArrayHelper
+---@field HitDataCount int32

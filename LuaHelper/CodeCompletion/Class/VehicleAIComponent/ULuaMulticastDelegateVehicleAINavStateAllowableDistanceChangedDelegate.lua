@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleAINavStateAllowableDistanceChangedDelegate
+---@field Add:fun(Callback:fun(AllowableDistance:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AllowableDistance:int32),DelegateWrapper:UObject)

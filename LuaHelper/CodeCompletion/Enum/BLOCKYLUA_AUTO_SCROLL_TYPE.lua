@@ -1,0 +1,3 @@
+---@class BLOCKYLUA_AUTO_SCROLL_TYPE
+---@field LEFT_RIGHT int32
+---@field PING_PONG int32

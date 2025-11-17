@@ -1,0 +1,37 @@
+---@class UMovementComponent:UActorComponent
+---@field SnapUpdatedComponentToPlane:fun()
+---@field ConstrainNormalToPlane:fun(Normal:FVector):FVector
+---@field ConstrainLocationToPlane:fun(Location:FVector):FVector
+---@field ConstrainDirectionToPlane:fun(Direction:FVector):FVector
+---@field GetPlaneConstraintOrigin:fun(ReturnValue:FVector)
+---@field GetPlaneConstraintNormal:fun(ReturnValue:FVector)
+---@field SetPlaneConstraintEnabled:fun(bEnabled:bool)
+---@field SetPlaneConstraintOrigin:fun(PlaneOrigin:FVector)
+---@field SetPlaneConstraintFromVectors:fun(Forward:FVector,Up:FVector)
+---@field SetPlaneConstraintNormal:fun(PlaneNormal:FVector)
+---@field GetPlaneConstraintAxisSetting:fun():EPlaneConstraintAxisSetting
+---@field SetPlaneConstraintAxisSetting:fun(NewAxisSetting:EPlaneConstraintAxisSetting)
+---@field K2_MoveUpdatedComponent:fun(Delta:FVector,NewRotation:FRotator,OutHit:FHitResult,bSweep:bool,bTeleport:bool):bool,FHitResult
+---@field SetUpdatedComponent:fun(NewUpdatedComponent:USceneComponent)
+---@field PhysicsVolumeChanged:fun(NewVolume:APhysicsVolume)
+---@field GetPhysicsVolume:fun():APhysicsVolume
+---@field StopMovementImmediately:fun()
+---@field IsExceedingMaxSpeed:fun(MaxSpeed:float):bool
+---@field K2_GetModifiedMaxSpeed:fun():float
+---@field K2_GetMaxSpeedModifier:fun():float
+---@field GetMaxSpeed:fun():float
+---@field GetGravityZ:fun():float
+---@field UpdatedComponent USceneComponent
+---@field UpdatedPrimitive UPrimitiveComponent
+---@field Velocity FVector
+---@field PlaneConstraintNormal FVector
+---@field PlaneConstraintOrigin FVector
+---@field bUpdateOnlyIfRendered uint8
+---@field bAutoUpdateTickRegistration uint8
+---@field bTickBeforeOwner uint8
+---@field bAutoRegisterUpdatedComponent uint8
+---@field bConstrainToPlane uint8
+---@field bSnapToPlaneAtStart uint8
+---@field bAutoRegisterPhysicsVolumeUpdates uint8
+---@field bComponentShouldUpdatePhysicsVolume uint8
+---@field PlaneConstraintAxisSetting EPlaneConstraintAxisSetting

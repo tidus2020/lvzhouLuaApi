@@ -1,0 +1,12 @@
+---@class FWeaponEffectConfig
+---@field ParticleSystemItem UParticleSystem
+---@field SoundItem UAkAudioEvent
+---@field ParticleSystemTransform FTransform
+---@field SocketName FName
+---@field PCM_Normal_ParticleSystemItem UParticleSystem
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field ActivateEventName FName
+---@field DeactivateEventName FName
+---@field bAttachToHeadMesh bool
+---@field ParticleSystemObject UParticleSystem
+---@field SoundObject UAkAudioEvent

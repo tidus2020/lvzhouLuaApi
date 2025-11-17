@@ -1,0 +1,13 @@
+---@class FObjectPosUIData
+---@field IsClientUseActor bool
+---@field IsVisable bool
+---@field ActorNetGUID uint32
+---@field ActorDemoNetGUID uint32
+---@field InstanceID int32
+---@field TeamID int32
+---@field TemplateID int32
+---@field ExParam int32
+---@field TargetPos FVector
+---@field TargetActor AActor
+---@field TargetUIInfo FString
+---@field TargetTempParam FString

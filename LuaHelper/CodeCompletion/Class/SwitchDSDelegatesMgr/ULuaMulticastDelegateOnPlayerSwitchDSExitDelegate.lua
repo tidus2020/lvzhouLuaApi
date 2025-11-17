@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerSwitchDSExitDelegate
+---@field Add:fun(Callback:fun(PlayerController:AUAEPlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:AUAEPlayerController),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAirDropLandGroundDelegate
+---@field Add:fun(Callback:fun(AirDropBoxActor:AActor,IsInWater:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AirDropBoxActor:AActor,IsInWater:bool),DelegateWrapper:UObject)

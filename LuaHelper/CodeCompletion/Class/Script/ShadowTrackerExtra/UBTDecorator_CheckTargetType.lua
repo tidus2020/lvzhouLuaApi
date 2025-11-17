@@ -1,0 +1,2 @@
+---@class UBTDecorator_CheckTargetType:UBTDecorator
+---@field TargetEnemyTypes ULuaArrayHelper

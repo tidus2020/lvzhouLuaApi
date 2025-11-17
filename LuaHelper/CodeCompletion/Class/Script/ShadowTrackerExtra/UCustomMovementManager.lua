@@ -1,0 +1,25 @@
+---@class UCustomMovementManager:UObject
+---@field OnRep_CustomCurveRootMotionData:fun(InRepData:FCurveRootMotionRepData)
+---@field OnRep_GamePlayTagCustomMovementModePair:fun()
+---@field OnRep_CustomMovementSimulateRepData:fun()
+---@field OnRep_CustomMovementOnwerRepData:fun()
+---@field GetFreeSkillMovementMode:fun():uint8
+---@field GetCustomMovementModeByFlyingMode:fun(FlyingMode:ECustomFlyingMoveMode):ECustomMovmentMode
+---@field UnRegisterCustomMovementByTag:fun(Tag:FGameplayTag)
+---@field RegisterCustomMovementByTag:fun(Tag:FGameplayTag,CustomMovementCls:UClass,SkillID:int32):bool
+---@field UnRegisterCustomMovement:fun(CustomMovementMode:ECustomMovmentMode)
+---@field RegisterCustomMovement:fun(CustomMovementMode:ECustomMovmentMode,CustomMovementCls:UClass,SkillID:int32)
+---@field UpdateMovementOwner:fun(_MovementOwner:USTCharacterMovementComponentBase)
+---@field GetMovementClass:fun(CustomMovementMode:ECustomMovmentMode):UClass
+---@field GetMovementInstanceByFlyingMode:fun(FlyingMode:ECustomFlyingMoveMode):UCustomMovementBase
+---@field GetMovementInstanceByTag:fun(Tag:FGameplayTag):UCustomMovementBase
+---@field GetMovementInstance:fun(CustomMovementMode:ECustomMovmentMode):UCustomMovementBase
+---@field OnRecycled:fun()
+---@field OnRespawned:fun()
+---@field GetToString:fun():FString
+---@field CustomMovementClsMap ULuaMapHelper
+---@field CustomMovementMap ULuaMapHelper
+---@field FlyingMode2Mode ULuaMapHelper
+---@field MovementOwner USTCharacterMovementComponentBase
+---@field CharacterOwner ACharacter
+---@field WaitingForRegisters ULuaArrayHelper

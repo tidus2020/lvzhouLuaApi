@@ -1,0 +1,8 @@
+---@class EMediaPlayerTrack
+---@field Audio int32
+---@field Caption int32
+---@field Metadata int32
+---@field Script int32
+---@field Subtitle int32
+---@field Text int32
+---@field Video int32

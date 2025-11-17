@@ -1,0 +1,4 @@
+---@class FActorSequenceObjectReference
+---@field Type EActorSequenceObjectReferenceType
+---@field ActorId FGuid
+---@field PathToComponent FString

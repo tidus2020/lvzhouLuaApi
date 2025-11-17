@@ -1,0 +1,11 @@
+---@class EObserveFlowState
+---@field Default int32
+---@field ExitWithoutEnter int32
+---@field ExitInObserving int32
+---@field ImmediateEnterResult int32
+---@field Continue_SingleResult int32
+---@field Continue_MVP int32
+---@field ReserveOperation1 int32
+---@field ReserveOperation2 int32
+---@field ReserveOperation3 int32
+---@field ReserveOperation4 int32

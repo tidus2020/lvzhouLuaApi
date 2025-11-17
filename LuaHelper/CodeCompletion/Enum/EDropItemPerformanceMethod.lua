@@ -1,0 +1,4 @@
+---@class EDropItemPerformanceMethod
+---@field DropItemPerformance_Parabola int32
+---@field DropItemPerformance_CustomFunction int32
+---@field DropItemPerformance_None int32

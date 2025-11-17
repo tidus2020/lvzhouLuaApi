@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPeerVisualFieldMetaUpdated
+---@field Add:fun(Callback:fun(PlayerUIDList:ULuaArrayHelper,MinionIDList:ULuaArrayHelper,MonsterIDList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerUIDList:ULuaArrayHelper,MinionIDList:ULuaArrayHelper,MonsterIDList:ULuaArrayHelper),DelegateWrapper:UObject)

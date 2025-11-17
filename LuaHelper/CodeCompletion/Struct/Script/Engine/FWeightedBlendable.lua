@@ -1,0 +1,3 @@
+---@class FWeightedBlendable
+---@field Weight float
+---@field Object UObject

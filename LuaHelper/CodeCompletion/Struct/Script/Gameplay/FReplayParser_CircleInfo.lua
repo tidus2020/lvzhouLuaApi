@@ -1,0 +1,7 @@
+---@class FReplayParser_CircleInfo
+---@field Index int32
+---@field BlueCircle FVector
+---@field WhiteCircle FVector
+---@field AppearTime int32
+---@field DelayTime int32
+---@field LastTime int32

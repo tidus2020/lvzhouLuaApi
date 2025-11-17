@@ -1,0 +1,5 @@
+---@class UAIOrder_MoveToTarget:UAIOrder
+---@field TargetPawn AActor
+---@field RedirectTime float
+---@field AcceptDist float
+---@field MaxTime float

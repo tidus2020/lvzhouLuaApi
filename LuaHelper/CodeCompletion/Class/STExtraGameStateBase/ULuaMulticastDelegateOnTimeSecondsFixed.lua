@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTimeSecondsFixed
+---@field Add:fun(Callback:fun(bFixed:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bFixed:bool),DelegateWrapper:UObject)

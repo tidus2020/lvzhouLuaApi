@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMiniMapSwitched
+---@field Add:fun(Callback:fun(InstanceID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:uint64),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FAnimNode_ResetBoneTransform
+---@field BonesToModify ULuaArrayHelper
+---@field ReferenceParentBone FBoneReference
+---@field ReferenceRootBone FBoneReference

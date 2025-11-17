@@ -1,0 +1,3 @@
+---@class ULuaDelegatePCCustom_OnDragEnterEvent
+---@field Add:fun(Callback:fun(Widget:UUAEUserWidget,MyGeometry:FGeometry,PointerEvent:FPointerEvent,DragDropOperation:UDragDropOperation,ReturnValue:FEventReply),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UUAEUserWidget,MyGeometry:FGeometry,PointerEvent:FPointerEvent,DragDropOperation:UDragDropOperation,ReturnValue:FEventReply),DelegateWrapper:UObject)

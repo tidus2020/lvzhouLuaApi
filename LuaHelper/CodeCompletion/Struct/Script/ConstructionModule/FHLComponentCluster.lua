@@ -1,0 +1,2 @@
+---@class FHLComponentCluster
+---@field Components ULuaArrayHelper

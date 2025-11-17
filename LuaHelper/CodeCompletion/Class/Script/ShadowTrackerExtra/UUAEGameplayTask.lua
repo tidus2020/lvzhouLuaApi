@@ -1,0 +1,5 @@
+---@class UUAEGameplayTask:UGameplayTask
+---@field SetAutoEndTaskType:fun(InAutoEndTaskType:EAutoEndTaskType)
+---@field SetTaskGlobal:fun(bIsGlobal:bool)
+---@field EndUAETaskByDeactivateSkill:fun(Reason:uint8)
+---@field EndUAETask:fun(LeaveState:FName,EnterState:FName)

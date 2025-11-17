@@ -1,0 +1,50 @@
+---@class UBlockyEditor:UUAEUserWidget
+---@field LoadMaterialInterface:fun(AnimationPath:FString):UMaterialInterface
+---@field ResetAsyncWidgetHandleMap:fun()
+---@field AddChildBluckyWidget:fun(Widget:UUserWidget)
+---@field LoadWidgetAsync:fun(WidgetName:FString,WidgetPath:FString,Delegate:ULuaDelegateDelegate)
+---@field GetSaveCooldownDuration:fun():float
+---@field GetLocaleString:fun(KeyString:FString):FString
+---@field GetCurrentMenuItem:fun():UBlockyMenuItemObject
+---@field SelectCategory:fun(CategoryItemWidget:UBlockyCategoryItemWidget):bool
+---@field SelectMenu:fun(MenuItemWidget:UBlockyMenuItemWidget):bool
+---@field SetBlockLogWidget:fun(Widget:UBlockyLogWidget)
+---@field SetBlockListWidget:fun(Widget:UBlockyBlockWindowWidget)
+---@field SetCategoryWidget:fun(Widget:UBlockyCategoryWidget)
+---@field SetMenuWidget:fun(Widget:UBlockyMenuWidget)
+---@field TryBackToVariableOrCustomPanel:fun():bool
+---@field CollectListItem:fun(bCollect:bool)
+---@field ResetMenuItems:fun()
+---@field OnCallFuncParamChanged:fun(host:UBlockBase,Desc:UPresetDesc,DisplayName:FString)
+---@field IsShowExplain:fun(bFlag:bool)
+---@field IsCloseComment:fun(bFlag:bool)
+---@field SetWidgetBPToShow:fun(widget:UUserWidget,HideCategory:bool)
+---@field UpdateTriggerGroups:fun()
+---@field OnShowTips:fun(Tips:FText)
+---@field OnUpdateUndoRedoState:fun(HasUndoCommands:bool,HasRedoCommands:bool)
+---@field BP_OnShowTools:fun(ButtonTypes:ULuaArrayHelper)
+---@field GraphData UBlockyGraphData
+---@field MainPanel UWidget
+---@field EnumWidget UBlockyEnumWidget
+---@field StringWidget UBlockyStringWidget
+---@field BooleanWidget UBlockyBooleanWidget
+---@field ColorWidget UBlockyColorPickerWidget
+---@field PresetWidget UBlockyPresetWidget
+---@field NumberWidget UBlockyNumberWidget
+---@field SelectFromSceneWidget UBlockySelectFromSceneWidget
+---@field CurrentMenuItems ULuaArrayHelper
+---@field CurrentSerchMenuItem UBlockyMenuItemObject
+---@field ListItemSerchAtPoint UBlockyBlockListItemObject
+---@field AnimateMaterial UMaterial
+---@field DeleteUIDockingMaterial UMaterialInstance
+---@field DeleteRangeUIDockingMaterial UMaterialInstance
+---@field DeleteUIBgDockingMaterial UMaterialInstance
+---@field MenuWidget UBlockyMenuWidget
+---@field CategoryWidget UBlockyCategoryWidget
+---@field BlockWindowWidget UBlockyBlockWindowWidget
+---@field BlockyLogWidget UBlockyLogWidget
+---@field BlockyInputWidget UBlockyInputWidget
+---@field CurrentMenuItemWidget UBlockyMenuItemWidget
+---@field TypeFilterItems ULuaMapHelper
+---@field TypeFilterArrayItems ULuaMapHelper
+---@field TypeFilterMenus ULuaArrayHelper

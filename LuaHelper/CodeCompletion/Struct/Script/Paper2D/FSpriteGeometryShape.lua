@@ -1,0 +1,7 @@
+---@class FSpriteGeometryShape
+---@field ShapeType ESpriteShapeType
+---@field Vertices ULuaArrayHelper
+---@field BoxSize FVector2D
+---@field BoxPosition FVector2D
+---@field Rotation float
+---@field bNegativeWinding bool

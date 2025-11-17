@@ -1,0 +1,4 @@
+---@class FInt8RangeNetSerializerConfig
+---@field LowerBound int8
+---@field UpperBound int8
+---@field BitCount uint8

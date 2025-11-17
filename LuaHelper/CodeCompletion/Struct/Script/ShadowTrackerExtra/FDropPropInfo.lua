@@ -1,0 +1,4 @@
+---@class FDropPropInfo
+---@field DropSeqIdx int32
+---@field PendingPropData ULuaArrayHelper
+---@field SpawnedWrapper ULuaArrayHelper

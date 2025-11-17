@@ -1,0 +1,7 @@
+---@class UBatchOperationRules_WeaponAnimListCreateAsset:UBatchOperationCommandlet
+---@field IncludeC_Default bool
+---@field IncludeSCNode bool
+---@field bDuplicateAsset bool
+---@field bAutoFillWeaponDynamicAnimListMgrConfig bool
+---@field AnimListGroupName FString
+---@field NeedFillCompoonentTags ULuaArrayHelper

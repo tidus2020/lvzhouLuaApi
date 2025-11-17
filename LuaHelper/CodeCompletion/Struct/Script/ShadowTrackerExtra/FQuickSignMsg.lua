@@ -1,0 +1,17 @@
+---@class FQuickSignMsg
+---@field MsgID FString
+---@field PlayerName FString
+---@field HitPos FVector
+---@field HitActor AActor
+---@field ConfigKey FString
+---@field audioID int32
+---@field ParamString FString
+---@field ParamArr ULuaArrayHelper
+---@field BindActorGUID int32
+---@field HitPosDirect float
+---@field Playerkey uint32
+---@field MiniMapIconTypeId int32
+---@field InputSignType uint8
+---@field AuidoTextId uint32
+---@field AttachedActor AActor
+---@field AttachOffset FVector

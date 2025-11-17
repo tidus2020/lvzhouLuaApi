@@ -1,0 +1,11 @@
+---@class FWorldContext
+---@field LastURL FURL
+---@field LastRemoteURL FURL
+---@field PendingNetGame UPendingNetGame
+---@field PackagesToFullyLoad ULuaArrayHelper
+---@field LoadedLevelsForPendingMapChange ULuaArrayHelper
+---@field ObjectReferencers ULuaArrayHelper
+---@field PendingLevelStreamingStatusUpdates ULuaArrayHelper
+---@field GameViewport UGameViewportClient
+---@field OwningGameInstance UGameInstance
+---@field ActiveNetDrivers ULuaArrayHelper

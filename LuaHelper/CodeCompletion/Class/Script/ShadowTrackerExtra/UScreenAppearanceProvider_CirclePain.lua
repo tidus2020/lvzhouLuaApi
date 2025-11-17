@@ -1,0 +1,13 @@
+---@class UScreenAppearanceProvider_CirclePain:UScreenAppearanceProvider_Plane
+---@field UnderWaterMaterialSoftPtr UMaterialInterface
+---@field SnowStormMaterialSoftPtr UMaterialInterface
+---@field SandStormMaterialSoftPtr UMaterialInterface
+---@field NoHoleMeshSoftPtr UStaticMesh
+---@field CurrentActiveMesh UStaticMesh
+---@field HoleMesh UStaticMesh
+---@field NoHoleMesh UStaticMesh
+---@field CurrentActiveMaterial UMaterialInterface
+---@field DefaultMaterial UMaterialInterface
+---@field UnderWaterMaterial UMaterialInterface
+---@field SnowStormMaterial UMaterialInterface
+---@field SandStormMaterial UMaterialInterface

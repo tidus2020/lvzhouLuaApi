@@ -1,0 +1,3 @@
+---@class FCorpsKillInfo
+---@field ID int32
+---@field KilledNum int32

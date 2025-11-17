@@ -1,0 +1,13 @@
+---@class ABrush:AActor
+---@field BrushType EBrushType
+---@field BrushColor FColor
+---@field PolyFlags int32
+---@field bColored uint8
+---@field bSolidWhenSelected uint8
+---@field bPlaceableFromClassBrowser uint8
+---@field bNotForClientOrServer uint8
+---@field Brush UModel
+---@field BrushComponent UBrushComponent
+---@field BrushBuilder UBrushBuilder
+---@field bInManipulation uint8
+---@field SavedSelections ULuaArrayHelper

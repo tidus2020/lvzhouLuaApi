@@ -1,0 +1,5 @@
+---@class ESettingsDOF
+---@field Full3D int32
+---@field YZPlane int32
+---@field XZPlane int32
+---@field XYPlane int32

@@ -1,0 +1,3 @@
+---@class FClipAmmoData
+---@field AmmoOrderDataList ULuaArrayHelper
+---@field AmmoTypeData ULuaMapHelper

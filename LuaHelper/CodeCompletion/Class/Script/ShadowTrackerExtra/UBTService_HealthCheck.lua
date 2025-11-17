@@ -1,0 +1,3 @@
+---@class UBTService_HealthCheck:UBTService
+---@field HealthChangeVaule float
+---@field HealthChangeBlackBoardKey FBlackboardKeySelector

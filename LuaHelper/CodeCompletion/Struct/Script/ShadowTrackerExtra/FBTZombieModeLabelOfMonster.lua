@@ -1,0 +1,5 @@
+---@class FBTZombieModeLabelOfMonster
+---@field ID int32
+---@field Weight int32
+---@field Label int32
+---@field MonsterID int32

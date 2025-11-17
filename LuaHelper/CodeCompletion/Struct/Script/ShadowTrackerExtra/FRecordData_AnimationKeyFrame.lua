@@ -1,0 +1,5 @@
+---@class FRecordData_AnimationKeyFrame
+---@field time float
+---@field CurrentFrame int32
+---@field BonLocation ULuaArrayHelper
+---@field DebugFrame FRecordData_AnimationDebugFrame

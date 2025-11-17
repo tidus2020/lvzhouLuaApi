@@ -1,0 +1,2 @@
+---@class FCachedBoneTransformInfo
+---@field BoneTransformMap ULuaMapHelper

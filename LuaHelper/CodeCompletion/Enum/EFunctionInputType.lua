@@ -1,0 +1,10 @@
+---@class EFunctionInputType
+---@field FunctionInput_Scalar int32
+---@field FunctionInput_Vector2 int32
+---@field FunctionInput_Vector3 int32
+---@field FunctionInput_Vector4 int32
+---@field FunctionInput_Texture2D int32
+---@field FunctionInput_TextureCube int32
+---@field FunctionInput_StaticBool int32
+---@field FunctionInput_MaterialAttributes int32
+---@field FunctionInput_MAX int32

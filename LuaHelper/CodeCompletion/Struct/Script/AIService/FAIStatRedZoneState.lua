@@ -1,0 +1,5 @@
+---@class FAIStatRedZoneState
+---@field Center FVector
+---@field Radius float
+---@field RemainTime float
+---@field StartTime float

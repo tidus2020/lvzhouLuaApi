@@ -1,0 +1,6 @@
+---@class EWeaponsCompanionVoiceEvent
+---@field Tick int32
+---@field FirstDead int32
+---@field OnWeaponEquipOrUnEquip int32
+---@field OnAddRuleActiveCount int32
+---@field OnChangeUsingWeapon int32

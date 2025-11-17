@@ -1,0 +1,4 @@
+---@class FGeneralRandLocationRetryRule
+---@field AngleRangeMin float
+---@field AngleRangeMax float
+---@field ScanStep float

@@ -1,0 +1,2 @@
+---@class UTriggerAction_TeamResultBatch:UTriggerAction
+---@field HandleTeamBattleResultBatch:fun(TeamIDList:ULuaArrayHelper)

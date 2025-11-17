@@ -1,0 +1,13 @@
+---@class FSTExtraAnimFM_InfectedManJump
+---@field b_UseJumpStartFlip bool
+---@field b_IsJumping bool
+---@field b_JumpStartFlip bool
+---@field b_WalkToRifleJumpStationStart bool
+---@field bLastWalkToRifleJumpStationStart bool
+---@field e_JumpType ECharacterJumpType
+---@field e_JumpTypeFlip ECharacterJumpType
+---@field JumpStartJumpTypeCache ECharacterJumpType
+---@field b_HardLanding bool
+---@field b_NormalLanding bool
+---@field as_JumpStart UAnimSequence
+---@field as_JumpStartFlip UAnimSequence

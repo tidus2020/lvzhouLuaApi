@@ -1,0 +1,3 @@
+---@class FArtInsightLevelInfo
+---@field LevelInfoSourceList ULuaArrayHelper
+---@field LevelTriggerInfoSourceList ULuaArrayHelper

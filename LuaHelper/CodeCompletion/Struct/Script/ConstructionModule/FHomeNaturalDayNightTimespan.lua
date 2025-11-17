@@ -1,0 +1,4 @@
+---@class FHomeNaturalDayNightTimespan
+---@field WeatherID int32
+---@field BeginHours float
+---@field EndHours float

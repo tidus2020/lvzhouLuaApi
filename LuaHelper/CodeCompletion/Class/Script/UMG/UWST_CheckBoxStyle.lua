@@ -1,0 +1,2 @@
+---@class UWST_CheckBoxStyle:UWigetSkinType
+---@field Value FCheckBoxStyle

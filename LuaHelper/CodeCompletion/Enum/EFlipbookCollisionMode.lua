@@ -1,0 +1,4 @@
+---@class EFlipbookCollisionMode
+---@field NoCollision int32
+---@field FirstFrameCollision int32
+---@field EachFrameCollision int32

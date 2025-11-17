@@ -1,0 +1,5 @@
+---@class EPlayerRangeType
+---@field EPRT_INRANGE int32
+---@field EPRT_OUTRANGE int32
+---@field EPRT_BEGINPLAY int32
+---@field EPRT_ENDPLAY int32

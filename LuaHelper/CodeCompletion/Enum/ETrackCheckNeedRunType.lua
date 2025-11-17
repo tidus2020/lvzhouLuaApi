@@ -1,0 +1,3 @@
+---@class ETrackCheckNeedRunType
+---@field ETrackCheckNeedRunType_Once int32
+---@field ETrackCheckNeedRunType_PerFrame int32

@@ -1,0 +1,2 @@
+---@class UGCM_ComonPopupBG_UIBP_C:UUAEUserWidget
+---@field NewButton_Mask UNewButton

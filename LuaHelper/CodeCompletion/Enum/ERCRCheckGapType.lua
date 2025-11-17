@@ -1,0 +1,7 @@
+---@class ERCRCheckGapType
+---@field Up int32
+---@field Down int32
+---@field Left int32
+---@field Right int32
+---@field Forward int32
+---@field Back int32

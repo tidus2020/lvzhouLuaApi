@@ -1,0 +1,101 @@
+---@class UAvatarEntity:UObject
+---@field HandleNearClipPlane:fun()
+---@field RefreshForAvatarVisibilityFreature:fun(InTargetVisibility:bool)
+---@field GetAdditionalDataByName:fun(Name:FName):FSyncAdditionData
+---@field ContainsAdditionalData:fun(Name:FName):bool
+---@field RemoveAdditionalData:fun(Name:FName)
+---@field AddAdditionalData:fun(Data:FSyncAdditionData)
+---@field GetOriginPart:fun(ParticleComp:UParticleSystemComponent,Template:UParticleSystem,InParticleSocket:FName):bool
+---@field Apply3DUI:fun()
+---@field Clear3DUI:fun()
+---@field DestoryRenderRes:fun(CurrSlotID:int32)
+---@field SetParentDefineID:fun(ParentID:FItemDefineID)
+---@field DrawOutline:fun(bEnable:bool)
+---@field RevertEntityMeshData:fun()
+---@field GetMeshData:fun():FMeshData
+---@field GetLoadedHandle:fun():UBattleItemHandleBase
+---@field SetAdditionalData:fun(SyncData:FSyncAdditionDataArray)
+---@field GetAdditionalData:fun():FSyncAdditionDataArray
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field GetDefineID:fun():FItemDefineID
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field ExtractLODDynamicMaskForSkeletalMesh:fun(InSkeletalMesh:USkeletalMesh,InIsLobby:bool,InIsAutonomous:bool):ULuaArrayHelper
+---@field PreMeshCompDestroy:fun(InTargetSlotID:int32)
+---@field ClearEquipedMeshWhenRepeatPutOn:fun():bool
+---@field IsVisibility:fun():bool
+---@field SetAvatarEntityParticleVisibility:fun(visibie:bool)
+---@field ParseAdditionalItem:fun(AddData:FSyncAdditionDataArray)
+---@field TickEntity:fun(DeltaTime:float)
+---@field OnPostRender:fun()
+---@field OnPreRender:fun()
+---@field UpdateVisibility:fun()
+---@field SetAvatarVisibility:fun(InTargetSlotID:int32,visibie:bool,isForce:bool,MaskValue:uint8)
+---@field EnterRenderPipeline:fun()
+---@field ApplyAnimation:fun()
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field RefreshEntityRender:fun(SoftPath:FSoftObjectPath)
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field CollectAbilityHandleResource:fun(OutVariantResList:ULuaArrayHelper):ULuaArrayHelper
+---@field AvatarAppearanceGenderDirty:fun(InOldAppearanceGender:int32)
+---@field CollectAvatarBodyTypeVariantResource:fun(OutVariantResList:ULuaArrayHelper):ULuaArrayHelper
+---@field AvatarBodyTypeDirty:fun(InOldBodyType:int32)
+---@field ReleaseAvatarBodyTypeVariant:fun()
+---@field InitAvatarBodyTypeVariant:fun()
+---@field NotifyBehaviorFeatureMeshVisibilityChange:fun()
+---@field CollectAvatarBehaviorFeatureResource:fun(OutBehaviorFeatureResList:ULuaArrayHelper):ULuaArrayHelper
+---@field ReleaseAvatarBehaviorFeature:fun()
+---@field InitAvatarBehaviorFeature:fun()
+---@field RefreshEntityLogicDataForKeySlotDirty:fun(InDirtySlot:int32,InIsPuton:bool)
+---@field UnRegisterTick:fun()
+---@field RegisterTick:fun()
+---@field IsForceIgnoreSlotSocket:fun():bool
+---@field SetSocketName:fun()
+---@field IsEntityAvailable:fun(VisibilityType:EAvatarVisiblityType,InSlotID:int32):bool
+---@field PutOnFallbackItem:fun(InFallbackSlot:EAvatarSlotType,InOldItemHandle:UBattleItemHandleBase):bool
+---@field PutOnDefaultEquipment:fun(SlotType:EAvatarSlotType)
+---@field ClearEquipmentRenderData:fun(CurrSlotID:int32,PutDefault:bool)
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field EnterLogicPipeline:fun()
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field UpdateRenderQualityApply:fun()
+---@field IsAnimHiddenByLODEnable:fun():bool
+---@field IsAnimHiddenByLOD:fun():bool
+---@field GetRigidBodyAnimOverridePhysicsAsset:fun(InGender:int32):UPhysicsAsset
+---@field InitWidgetComponent:fun(WidgetClass:UClass,WidgetName:FName):UCustomWidgetComponent
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ClearEntity:fun(ForceClear:bool)
+---@field Init:fun(SlotID:int32,SubSlotID:int32,AvatarComponent:UAvatarComponent)
+---@field SlotID int32
+---@field SubSlotID int32
+---@field LoadedHandle UBattleItemHandleBase
+---@field CachedLoadedHandle UBattleItemHandleBase
+---@field DelayRenderCachedLoadedHandle UBattleItemHandleBase
+---@field AvatarComponent UAvatarComponent
+---@field MeshComponent UMeshComponent
+---@field EntityMeshData FMeshData
+---@field CachedEntityMeshData FMeshData
+---@field DelayRenderDirtyFlag bool
+---@field RenderDirtyFlag bool
+---@field bAppearanceGenderDirty bool
+---@field InnerVisibility bool
+---@field OuterVisibility bool
+---@field IsDrawOutline bool
+---@field CachedAnimClass UClass
+---@field SocketName FName
+---@field SavedAddData FSyncAdditionDataArray
+---@field bIsLobbySoloShow bool
+---@field ParticleComponents ULuaArrayHelper
+---@field AkComponents ULuaArrayHelper
+---@field WithModelParticleComponents ULuaSetHelper
+---@field MeshAssetPath FSoftObjectPath
+---@field ParentDefineID FItemDefineID
+---@field SubEntityList ULuaMapHelper
+---@field DynamicAvatarBehaviorFeatureList ULuaArrayHelper
+---@field TickAvatarBehaviorFeatureList ULuaArrayHelper
+---@field bTickTriggerByAvatarBehavior bool
+---@field BodyTypeVariant UAvatarBodyTypeVariant
+---@field bBodyTypeDirty bool
+---@field BehaviorPartMap ULuaMapHelper
+---@field HardObjectReference ULuaSetHelper
+---@field LastUseMeshPath FSoftObjectPath

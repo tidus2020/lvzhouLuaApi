@@ -1,0 +1,2 @@
+---@class UInteractionCondition_Distance:UInteractionCondition
+---@field InteractionRadius float

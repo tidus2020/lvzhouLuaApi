@@ -1,0 +1,2 @@
+---@class FMovieScenePESkillAnimTemplate
+---@field Params FMovieScenePESkillAnimationSectionTemplateParameters

@@ -1,0 +1,14 @@
+---@class ANewWorldRegionChecker:AUAERegionActor
+---@field CheckPlayerInRegion fun(BackpackComp:UBackpackComponent,Interface:TScriptInterface):bool
+---@field GetCheckerID:fun():FName
+---@field Index int32
+---@field PickIDList ULuaMapHelper
+---@field DropIDList ULuaArrayHelper
+---@field OverlapComponentClass UClass
+---@field UniqueID FName
+---@field OverlapComponent UPrimitiveComponent
+---@field OverlapCheckAreaComponent UOverlapCheckAreaComponent
+---@field EnterTlogID int32
+---@field LeaveTlogID int32
+---@field OwnerSubWorldID FString
+---@field CommonDropTipsID int32

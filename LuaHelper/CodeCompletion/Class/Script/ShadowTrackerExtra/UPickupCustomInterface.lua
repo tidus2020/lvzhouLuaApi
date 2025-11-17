@@ -1,0 +1,6 @@
+---@class UPickupCustomInterface:UInterface
+---@field ResetPickupRegData:fun()
+---@field UnRegisterToPlayerPickUpList:fun()
+---@field RegisterToPlayerPickUpList:fun()
+---@field GetCustomPickUpZLimit:fun():float
+---@field GetCustomPickUpRadius:fun():float

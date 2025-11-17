@@ -1,0 +1,3 @@
+---@class FCAM_ActorItemList
+---@field ActorItemList ULuaArrayHelper
+---@field ExternalActorItemList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EReuseListJumpStyle
+---@field Middle int32
+---@field Begin int32
+---@field End int32

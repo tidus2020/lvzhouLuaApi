@@ -1,0 +1,5 @@
+---@class FObserverHostDynamicEventCDInfo
+---@field WaveIndex int32
+---@field EventType int32
+---@field CD int32
+---@field CurSelect FName

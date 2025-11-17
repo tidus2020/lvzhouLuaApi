@@ -1,0 +1,116 @@
+---@class UHoverVehicleMovementComponent:UPawnMovementComponent
+---@field ShouldDSControl:fun():bool
+---@field ProcessViewRotationEvent:fun(DeltaTime:float,CurTrans:FTransform,EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState,OutAngularVelocity:FVector):FHoverVehicleEngineState:FHoverVehicleReplicatedState:FVector
+---@field ProcessViewRotation:fun(DeltaTime:float,CurTrans:FTransform,EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState,OutAngularVelocity:FVector):FHoverVehicleEngineState:FHoverVehicleReplicatedState:FVector
+---@field CanRotViewEvent:fun(CurTrans:FTransform,EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState):bool
+---@field CanRotView:fun(CurTrans:FTransform,EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState):bool
+---@field AddLateralAccelerate:fun(EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState,DynamicChassisForce:FVector,DynamicChassisTorque:FVector):FHoverVehicleEngineState:FHoverVehicleReplicatedState:FVector:FVector
+---@field ConfirmFinalVel:fun(EngineState:FHoverVehicleEngineState,ReplicatedState:FHoverVehicleReplicatedState,LinearVel:FVector,AngularVel:FVector):FHoverVehicleEngineState:FHoverVehicleReplicatedState:FVector:FVector
+---@field SendInputToServerWithMass:fun(Right:float,Forward:float,Brake:float,Mass:float,Gravity:float)
+---@field SendInputToServer:fun(Right:float,Forward:float,Brake:float)
+---@field OnGroundNum:fun():int32
+---@field IsTotallyOnGround:fun():bool
+---@field IsOnGround:fun():bool
+---@field PostPhysxComponentTick FHoverVehiclePostPhysxTick
+---@field _mass float
+---@field InertiaTensorScale FVector
+---@field _gravityScale float
+---@field _maxSpeed int32
+---@field bClampMaxSpeed bool
+---@field _acceleration float
+---@field SpeedRatioPow float
+---@field AccelerateForceCurveBySpeed UCurveFloat
+---@field _deceleration float
+---@field BrakeForceFactor float
+---@field EngineDampingForceCurveOnNoAccelerate UCurveFloat
+---@field EngineDampingShouldOnlyOnGround bool
+---@field AcelerateForceCurveBySlopeAngle UCurveFloat
+---@field WheelConfig ULuaArrayHelper
+---@field SprungMasses ULuaArrayHelper
+---@field SuspensionTravelDir FVector
+---@field bUseSprungMassCalcSuspensionForce bool
+---@field CenterHitOffset float
+---@field ClearZVelocityThreshold float
+---@field ClearZDistanceThreshold float
+---@field bUseTraceChannel bool
+---@field bUseMutliTraceChannel bool
+---@field bUseCenterTraceChannel bool
+---@field LandTraceChannel ECollisionChannel
+---@field bSuspensionForceUseFixPoint bool
+---@field bSuspensionForceUseSuspensionDir bool
+---@field bSuspensionForceConsiderSlope bool
+---@field _adherence float
+---@field DampingAngularVelocitySpeedAdherence float
+---@field DampingAngularVelocitySpeedAdherence_LowSpeed float
+---@field DampingAngularShouldOnlyOnGround bool
+---@field DampingAngularOnGroundWheelNum float
+---@field AdherenceForceShouldOnlyOnGround bool
+---@field ShouldAutoReturn_Roll bool
+---@field AutoReturn_MaxRoll float
+---@field AutoReturnTorqueMassScale_Roll float
+---@field AutoReturnTorqueMassScale_RollPow float
+---@field ShouldAutoReturn_Pitch bool
+---@field AutoReturn_MaxPitch float
+---@field AutoReturnTorqueMassScale_Pitch float
+---@field AutoReturnTorqueMassScale_PitchPow float
+---@field DragCoefficient float
+---@field DebugDragMagnitude float
+---@field ChassisWidth float
+---@field ChassisHeight float
+---@field CheckStopVehicleSpeed float
+---@field CheckStopVehicleAngularSpeed float
+---@field CheckStopVehicleTime float
+---@field MinTurnSpeed float
+---@field _turningForce float
+---@field MaxYawSpeed float
+---@field _turningForceCurve UCurveFloat
+---@field MaxRoll float
+---@field OpenDamping bool
+---@field bOpenSleep bool
+---@field bUseLocalSpaceKinematics bool
+---@field _root UPrimitiveComponent
+---@field VehicleSkeletalMesh USkeletalMeshComponent
+---@field RightInput float
+---@field ForwardInput float
+---@field BrakeInput float
+---@field ReplicatedRightInput float
+---@field ReplicatedForwardInput float
+---@field ReplicatedBrakeInput float
+---@field CurEngineState FHoverVehicleEngineState
+---@field CurReplicatedState FHoverVehicleReplicatedState
+---@field InputConfig FHoverInputConfig
+---@field bEnableAcceleration bool
+---@field bEnableTurn bool
+---@field bEnableAdherence bool
+---@field bEnableSuspensionForceTotally bool
+---@field bEnableSuspensionForceTorque bool
+---@field bEnableSuspensionForce bool
+---@field bEnableAutoReturn bool
+---@field bEnableCalcSuspensionAngularAcc bool
+---@field bEnableClampMaxRoll bool
+---@field bEnableThunderboltMove bool
+---@field bEnableFollowControlView bool
+---@field bFollowControlViewFirst bool
+---@field bInWaterDontCalcSuspension bool
+---@field bEnableConfirmFinalVel bool
+---@field MaxZVelocity float
+---@field CheckServerAuthTime float
+---@field bEnableCanRotViewEvent bool
+---@field bEnableProcessViewRotationEvent bool
+---@field LateralForceAccCurve UCurveFloat
+---@field TurnViewCurve UCurveFloat
+---@field SteerViewSpeed float
+---@field TurnViewYawValidThreshold float
+---@field CanTurnViewGroundViewNum int32
+---@field MaxValidPitchCanRot float
+---@field TargetViewRot FRotator
+---@field bTurningBodyYaw bool
+---@field bUsePredictLocToOverlap bool
+---@field bUseTorqueRotBody bool
+---@field MaxRotPowerAngel float
+---@field MaxRotTorquePower float
+---@field bOverlapIgnoreVehicle bool
+---@field BoxOverlapCheckRotValid ULuaArrayHelper
+---@field IgnoreProcessViewTag FName
+---@field OffsetOverlapCheckRotValid ULuaArrayHelper
+---@field OverlapCheckRotValidIgnoreChannel ULuaArrayHelper

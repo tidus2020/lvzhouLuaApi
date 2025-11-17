@@ -1,0 +1,6 @@
+---@class UCustomFbxExportOption:UCustomBaseExportOption
+---@field FbxExportCompatibility ECustomFbxExportCompatibility
+---@field bForceFrontXAxis uint8
+---@field WeldedVertices uint8
+---@field VertexColor uint8
+---@field Collision uint8

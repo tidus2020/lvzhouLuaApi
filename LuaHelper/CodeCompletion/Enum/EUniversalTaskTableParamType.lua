@@ -1,0 +1,14 @@
+---@class EUniversalTaskTableParamType
+---@field ETT_ParamNone int32
+---@field ETT_IntParamFirst int32
+---@field ETT_IntParamSecond int32
+---@field ETT_IntParamThird int32
+---@field ETT_IntParamFourth int32
+---@field ETT_IntParamFiveth int32
+---@field ETT_IntParamSixth int32
+---@field ETT_StrParamFirst int32
+---@field ETT_StrParamSecond int32
+---@field ETT_StrParamThird int32
+---@field ETT_StrParamFourth int32
+---@field ETT_StrParamFiveth int32
+---@field ETT_StrParamSixth int32

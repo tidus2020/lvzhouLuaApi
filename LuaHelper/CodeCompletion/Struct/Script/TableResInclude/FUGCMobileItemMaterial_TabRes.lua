@@ -1,0 +1,10 @@
+---@class FUGCMobileItemMaterial_TabRes
+---@field ID int32
+---@field ObjectItemID int32
+---@field MaterialName FString
+---@field MaterialCost int32
+---@field MaterialPath FString
+---@field Order int32
+---@field PhysicalMaterialPath FString
+---@field ThumbnailPath FString
+---@field ChanageColorsNum int32

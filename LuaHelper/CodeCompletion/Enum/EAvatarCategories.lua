@@ -1,0 +1,4 @@
+---@class EAvatarCategories
+---@field Character int32
+---@field Weapon int32
+---@field Vehicle int32

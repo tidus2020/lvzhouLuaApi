@@ -1,0 +1,3 @@
+---@class FRoaringTimeRange
+---@field BeginSeconds float
+---@field EndSeconds float

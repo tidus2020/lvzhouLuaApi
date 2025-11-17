@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeatherSequenceChanged
+---@field Add:fun(Callback:fun(NewSequence:UWeatherSequence),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewSequence:UWeatherSequence),DelegateWrapper:UObject)

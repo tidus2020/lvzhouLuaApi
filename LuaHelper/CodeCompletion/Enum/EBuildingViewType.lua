@@ -1,0 +1,6 @@
+---@class EBuildingViewType
+---@field EBVT_Invalid int32
+---@field EBVT_UseController int32
+---@field EBVT_UseCamera int32
+---@field EBVT_UseControllerRot int32
+---@field EBVT_Max int32

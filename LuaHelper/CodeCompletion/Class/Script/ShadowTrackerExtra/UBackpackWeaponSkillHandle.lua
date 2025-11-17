@@ -1,0 +1,7 @@
+---@class UBackpackWeaponSkillHandle:UBackpackWeaponHandle
+---@field CheckWeaponCreateSucceed:fun(STBC:ASTExtraBaseCharacter):bool
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field SkillsConfig ULuaArrayHelper
+---@field SpecificSkillsConfig ULuaMapHelper
+---@field AutoTriggerSkillInUseHandle bool
+---@field EnableCheckWeaponCreate bool

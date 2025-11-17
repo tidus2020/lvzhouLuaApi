@@ -1,0 +1,2 @@
+---@class UBlockyMenuItemObject_Search:UBlockyMenuItemObject
+---@field SearchStr FString

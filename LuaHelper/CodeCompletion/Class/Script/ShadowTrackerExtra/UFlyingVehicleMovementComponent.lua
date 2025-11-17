@@ -1,0 +1,44 @@
+---@class UFlyingVehicleMovementComponent:UPawnMovementComponent
+---@field SetWalkableFloorZ:fun(InWalkableFloorZ:float)
+---@field SetWalkableFloorAngle:fun(InWalkableFloorAngle:float)
+---@field GetMovementBase:fun():UPrimitiveComponent
+---@field ClientVeryShortAdjustPosition:fun(TimeStamp:float,NewLoc:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAdjustPosition:fun(TimeStamp:float,NewLoc:FVector,NewVel:FVector,NewBase:UPrimitiveComponent,NewBaseBoneName:FName,bHasBase:bool,bBaseRelativePosition:bool,ServerMovementMode:uint8)
+---@field ClientAckGoodMove:fun(TimeStamp:float)
+---@field ServerMoveOld:fun(OldTimeStamp:float,OldAccel:FVector_NetQuantize10,OldMoveFlags:uint8)
+---@field ServerMoveDual:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field ServerMove:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field IsWalkable:fun(Hit:FHitResult):bool
+---@field GetMinAnalogSpeed:fun():float
+---@field GetMaxAcceleration:fun():float
+---@field CalcVelocity:fun(DeltaTime:float,Friction:float,bFluid:bool,BrakingDeceleration:float)
+---@field bEnableScopedMovementUpdates uint8
+---@field MaxFlySpeed float
+---@field BrakingDecelerationFlying float
+---@field MaxAcceleration float
+---@field MinAnalogWalkSpeed float
+---@field BrakingFrictionFactor float
+---@field BrakingFriction float
+---@field MaxStepHeight float
+---@field bUseSeparateBrakingFriction uint8
+---@field bJustTeleported uint8
+---@field bForceMaxAccel uint8
+---@field bMaintainHorizontalGroundVelocity uint8
+---@field MinTimeBetweenTimeStampResets float
+---@field CurrentFloor FFindFloorResult
+---@field NetworkMaxSmoothUpdateDistance float
+---@field NetworkNoSmoothUpdateDistance float
+---@field NetworkSmoothingMode ENetworkSmoothingMode
+---@field NetworkSimulatedSmoothLocationTime float
+---@field NetworkSimulatedSmoothRotationTime float
+---@field bIgnoreBaseRotation uint8
+---@field PostPhysicsTickFunction FVehicleMovementComponentPostPhysicsTickFunction
+---@field VehicleOwner ASTExtraFlyingVehicle
+---@field Acceleration FVector
+---@field LastUpdateLocation FVector
+---@field LastUpdateRotation FQuat
+---@field LastUpdateVelocity FVector
+---@field AnalogInputModifier float
+---@field ServerLastTransformUpdateTimeStamp float
+---@field WalkableFloorAngle float
+---@field WalkableFloorZ float

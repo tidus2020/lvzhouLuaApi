@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDebugEvent
+---@field Add:fun(Callback:fun(DebugData:FPSCDebugEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DebugData:FPSCDebugEvent),DelegateWrapper:UObject)

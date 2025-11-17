@@ -1,0 +1,4 @@
+---@class UMaterialExpressionTransformPosition:UMaterialExpression
+---@field Input FExpressionInput
+---@field TransformSourceType EMaterialPositionTransformSource
+---@field TransformType EMaterialPositionTransformSource

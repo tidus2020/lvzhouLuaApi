@@ -1,0 +1,4 @@
+---@class FDynamicGenerateTargetNavigation
+---@field TargetLocation FVector
+---@field GenerateRadiusMin float
+---@field GenerateRadiusMax float

@@ -1,0 +1,5 @@
+---@class UTcpMessagingSettings:UObject
+---@field EnableTransport bool
+---@field ListenEndpoint FString
+---@field ConnectToEndpoints ULuaArrayHelper
+---@field ConnectionRetryDelay int32

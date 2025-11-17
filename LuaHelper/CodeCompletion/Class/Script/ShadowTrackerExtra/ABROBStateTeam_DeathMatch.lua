@@ -1,0 +1,8 @@
+---@class ABROBStateTeam_DeathMatch:ASTExtraOBState
+---@field ServerRPC_RequestSyncDeathMatchBattleData:fun()
+---@field DMServer_OnGlobalAudio:fun(KillerKey:uint32,VictimKey:uint32,GlobalAudioReason:EDeathMatchGlobalAudioType)
+---@field DMServer_OnGlobalNotify:fun(KillerKey:uint32,VictimKey:uint32,GlobalNotifyReason:EDeathMatchGlobalNotifyReason)
+---@field DMServer_OnPlayerKillEnd:fun(KiilerKey:uint32,VictimKey:uint32)
+---@field DMServer_OnPlayerKill:fun(KiilerKey:uint32,VictimKey:uint32,AssisterKeys:ULuaArrayHelper,DamageEvent:FDamageEvent)
+---@field DMServer_OnRemovePlayerStateData:fun(InPlayerKey:uint32)
+---@field DMServer_OnAddPlayerStateData:fun(PlayerStateData:FDeathMatchPlayerStateData)

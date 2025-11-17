@@ -1,0 +1,3 @@
+---@class FAddonNodeLink
+---@field LinkedNodeId int32
+---@field bOutput bool

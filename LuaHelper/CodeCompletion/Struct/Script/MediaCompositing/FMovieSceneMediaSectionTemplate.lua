@@ -1,0 +1,3 @@
+---@class FMovieSceneMediaSectionTemplate
+---@field PropertyData FMovieScenePropertySectionData
+---@field Params FMovieSceneMediaSectionParams

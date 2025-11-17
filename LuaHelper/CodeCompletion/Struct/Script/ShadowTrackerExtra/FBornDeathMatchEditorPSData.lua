@@ -1,0 +1,3 @@
+---@class FBornDeathMatchEditorPSData
+---@field BornID int32
+---@field EditorPSInfos ULuaArrayHelper

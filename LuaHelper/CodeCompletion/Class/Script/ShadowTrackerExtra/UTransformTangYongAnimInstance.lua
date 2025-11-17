@@ -1,0 +1,20 @@
+---@class UTransformTangYongAnimInstance:UAnimInstance
+---@field OnLeaveIdleState:fun()
+---@field OnEnterIdleState:fun()
+---@field UpdateIdleState:fun()
+---@field GetOwnerSkill:fun():UTransformTangYongSkill
+---@field bIsMove bool
+---@field bIsJump bool
+---@field bIsFalling bool
+---@field bWalkToFalling bool
+---@field bIsStackOn bool
+---@field bIsStackJump bool
+---@field bIsStackFalling bool
+---@field bIsStackMove bool
+---@field bIsStackBase bool
+---@field bIsPreparingLaunch bool
+---@field bIsProjectileMoving bool
+---@field bIsIdleState bool
+---@field bIsStackIdleState bool
+---@field OwnerMoveVelocity FVector
+---@field OwnerSkill UTransformTangYongSkill

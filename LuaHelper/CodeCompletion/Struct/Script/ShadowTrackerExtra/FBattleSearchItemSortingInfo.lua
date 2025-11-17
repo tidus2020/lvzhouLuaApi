@@ -1,0 +1,4 @@
+---@class FBattleSearchItemSortingInfo
+---@field SearchItemResult FSearchedPickUpItemResult
+---@field bHighPriority bool
+---@field pickCount int32

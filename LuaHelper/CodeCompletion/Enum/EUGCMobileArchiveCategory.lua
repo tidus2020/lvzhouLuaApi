@@ -1,0 +1,5 @@
+---@class EUGCMobileArchiveCategory
+---@field None int32
+---@field Auto int32
+---@field Manual int32
+---@field Immediate int32

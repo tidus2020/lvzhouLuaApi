@@ -1,0 +1,21 @@
+---@class FSTExtraAnimFM_Character_EyeWatch
+---@field NeckTurnSpeed float
+---@field NeckNotTurnAngle float
+---@field NeckTurnUILeftAngle float
+---@field NeckTurnUIRightAngle float
+---@field NeckTurnUIUPAngle float
+---@field NeckTurnUIDownAngle float
+---@field NeckMapAngleUp float
+---@field NeckMapAngleDown float
+---@field NeckMapCrouchAngleUp float
+---@field NeckMapCrouchAngleDown float
+---@field NeckMapAngleDefault_Horizon float
+---@field NeckMapAngleDefault_Portrait float
+---@field NeckMapCrouchAngleDefault_Horizon float
+---@field NeckMapCrouchAngleDefault_Portrait float
+---@field NeckMapAngleLeft float
+---@field NeckMapAngleRight float
+---@field NeckMapCrouchAngleLeft float
+---@field NeckMapCrouchAngleRight float
+---@field b_ApplyTurnAroundAnim bool
+---@field r_HeadRotOffset FRotator

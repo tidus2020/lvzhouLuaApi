@@ -1,0 +1,13 @@
+---@class FAnimForShovel
+---@field bs1_ShovelAnim UBlendSpace1D
+---@field bs_ShovelAnim_Floor UBlendSpace
+---@field bs1_ShovelAnim_Pitch UBlendSpace1D
+---@field bs1_ShovelAnim_Unarm UBlendSpace1D
+---@field bs_ShovelAnim_Unarm_Floor UBlendSpace
+---@field se_ShovelAnim_F UAnimSequence
+---@field bs1_Shovel UAnimationAsset
+---@field bs_Shovel_Floor UAnimationAsset
+---@field bs1_Shovel_Pitch UAnimationAsset
+---@field bs1_Shovel_Unarm UAnimationAsset
+---@field bs_Shovel_Unarm_Floor UAnimationAsset
+---@field se_Shovel_F UAnimationAsset

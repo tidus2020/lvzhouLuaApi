@@ -1,0 +1,4 @@
+---@class FPESkillActionContainer
+---@field Actions ULuaArrayHelper
+---@field OwnerSkill UPersistEffectSkill
+---@field TaskContext FPESkillTaskContext

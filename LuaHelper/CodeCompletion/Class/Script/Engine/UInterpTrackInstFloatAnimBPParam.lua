@@ -1,0 +1,3 @@
+---@class UInterpTrackInstFloatAnimBPParam:UInterpTrackInst
+---@field AnimScriptInstance UAnimInstance
+---@field ResetFloat float

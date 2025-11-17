@@ -1,0 +1,4 @@
+---@class UGameplayTask_UseControlRot:UUAEGameplayTask
+---@field GameplayTask_UseControlRot fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,UseControlRotData:FGameplayTask_UseControlRot_Data):UGameplayTask_UseControlRot
+---@field UseControlRot_Data FGameplayTask_UseControlRot_Data
+---@field OwnerCharacter ASTExtraBaseCharacter

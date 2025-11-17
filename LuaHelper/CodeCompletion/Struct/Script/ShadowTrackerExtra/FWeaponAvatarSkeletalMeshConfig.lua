@@ -1,0 +1,2 @@
+---@class FWeaponAvatarSkeletalMeshConfig
+---@field SkeletalMeshRef USkeletalMesh

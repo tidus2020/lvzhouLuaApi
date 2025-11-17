@@ -1,0 +1,4 @@
+---@class ESTVehicleWeaponControlMode
+---@field EVehicleInvalidControl int32
+---@field EVehicleClassicControl int32
+---@field EVehicleSeparateControl int32

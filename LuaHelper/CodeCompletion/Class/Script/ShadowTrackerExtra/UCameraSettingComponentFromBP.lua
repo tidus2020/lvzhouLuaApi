@@ -1,0 +1,3 @@
+---@class UCameraSettingComponentFromBP:UActorComponent
+---@field SaveCurCameraSetting:fun(SpringArm:USpringArmComponent)
+---@field LerpCameraSettings:fun(LerpAlpha:float,CameraSetting:FCameraSettings,SpringArm:USpringArmComponent):FCameraSettings

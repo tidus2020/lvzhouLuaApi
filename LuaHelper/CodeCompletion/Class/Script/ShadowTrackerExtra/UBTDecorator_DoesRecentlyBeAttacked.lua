@@ -1,0 +1,2 @@
+---@class UBTDecorator_DoesRecentlyBeAttacked:UBTDecorator
+---@field InValidAttackTime float

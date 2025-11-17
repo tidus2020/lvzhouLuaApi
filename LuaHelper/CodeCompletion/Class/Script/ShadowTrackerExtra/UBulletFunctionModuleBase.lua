@@ -1,0 +1,10 @@
+---@class UBulletFunctionModuleBase:UObject
+---@field EndPlay:fun()
+---@field Tick:fun(DeltaTime:float)
+---@field OnOwnerBulletLaunch:fun(InOwnerWeapon:ASTExtraShootWeapon)
+---@field Init:fun(InOwnerBullet:ASTExtraShootWeaponBulletBase)
+---@field bServerAvailable bool
+---@field bClientAvailable bool
+---@field bEnableTick bool
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field OwnerBullet ASTExtraShootWeaponBulletBase

@@ -1,0 +1,3 @@
+---@class APhysAssetCheckTool:AActor
+---@field CaluPhysAssetCom:fun()
+---@field ArrayPhysicsAsset ULuaArrayHelper

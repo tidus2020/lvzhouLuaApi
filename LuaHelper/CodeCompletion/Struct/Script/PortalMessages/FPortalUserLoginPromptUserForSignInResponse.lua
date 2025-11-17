@@ -1,0 +1,2 @@
+---@class FPortalUserLoginPromptUserForSignInResponse
+---@field Result bool

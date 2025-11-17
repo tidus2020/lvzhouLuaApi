@@ -1,0 +1,3 @@
+---@class EUGCDropItemListGeneratorType
+---@field DropItemListGeneratorType_ItemTable int32 @ 掉落物数据来源
+---@field DropItemListGeneratorType_BluePrint int32 @ 掉落物数据来源

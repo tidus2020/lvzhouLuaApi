@@ -1,0 +1,20 @@
+---@class UActionEffect_PlayMontage:UActionEffect
+---@field AnimMontage UAnimMontage
+---@field AnimMontageFPP UAnimMontage
+---@field AnimMontageNewFPP UAnimMontage
+---@field bAnimDiffByVehicle bool
+---@field AnimMontageVehicleTPP UAnimMontage
+---@field AnimMontageVehicleFPP UAnimMontage
+---@field AnimMontageVehicleNewFPP UAnimMontage
+---@field bAnimDiffByPose bool
+---@field PoseMontageDataTPP FActionEffect_PoseMontageData
+---@field PoseMontageDataFPP FActionEffect_PoseMontageData
+---@field PoseMontageDataNewFPP FActionEffect_PoseMontageData
+---@field StopPrevMontage bool
+---@field bUnApplyStopAnim bool
+---@field bOnlySimulation bool
+---@field StartPosition float
+---@field StartSectionName FName
+---@field CachePlayingAnimMontageTPP UAnimMontage
+---@field CachePlayingAnimMontageFPP UAnimMontage
+---@field CachePlayingAnimMontageNewFPP UAnimMontage

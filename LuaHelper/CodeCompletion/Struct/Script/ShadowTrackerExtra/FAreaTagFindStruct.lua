@@ -1,0 +1,4 @@
+---@class FAreaTagFindStruct
+---@field ActorClass UClass
+---@field FindComponent ULuaArrayHelper
+---@field Type EAreaTagPossessorType

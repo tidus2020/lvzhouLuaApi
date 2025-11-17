@@ -1,0 +1,4 @@
+---@class UGalleryShowManagerComponent:UActorComponent
+---@field CheckPlatforms:fun()
+---@field CheckDistanceIsValid:fun(InActor:AActor):bool
+---@field MaxCheckDistance float

@@ -1,0 +1,2 @@
+---@class UUAEWidgetSkinStyle:UDataAsset
+---@field SkinInfoMap ULuaMapHelper

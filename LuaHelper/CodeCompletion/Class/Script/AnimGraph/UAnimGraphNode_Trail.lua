@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_Trail:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_Trail

@@ -1,0 +1,13 @@
+---@class ABonfireActor:AUAEBuffApplierActor
+---@field RecordBonFireSuccess:fun()
+---@field CastMsg_Implementation:fun(msg:FString):FString
+---@field IsBurnOutChanged:fun()
+---@field RemingLifeTimeChanged:fun(previousRemaining:float)
+---@field OnRep_CurRoastMeat:fun()
+---@field OnRep_RemainingLifeTime:fun(previousRemaining:float)
+---@field OnRep_HasBurnOut:fun()
+---@field OnRep_HasBeenLit:fun()
+---@field RemainingLifeTime float
+---@field bHasBeenLit bool
+---@field bHasBurnOut bool
+---@field curRoastMeat ARoastMeatActor

@@ -1,0 +1,4 @@
+---@class EAllowThrowMode
+---@field Any int32
+---@field High int32
+---@field Low int32

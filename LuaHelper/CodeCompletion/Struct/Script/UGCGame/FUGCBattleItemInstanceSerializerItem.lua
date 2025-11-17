@@ -1,0 +1,3 @@
+---@class FUGCBattleItemInstanceSerializerItem
+---@field InstanceID FItemDefineID
+---@field InstanceData FUGCBattleItemInstanceData

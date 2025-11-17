@@ -1,0 +1,3 @@
+---@class FAvatarDisplayAnimData
+---@field WeaponID int32
+---@field DisplayAnimList ULuaArrayHelper

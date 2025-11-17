@@ -1,0 +1,15 @@
+---@class EMoveFRRSerializeMask
+---@field EFRR_NONE int32
+---@field EFRR_TARGETACTOR_NGUID int32
+---@field EFRR_CPXSTATE int32
+---@field EFRR_BASEMOVEHEADER int32
+---@field EFRR_LOC int32
+---@field EFRR_ROT int32
+---@field EFRR_VEL int32
+---@field EFRR_MOVEMODE int32
+---@field EFRR_BASEINF int32
+---@field EFRR_MOVEINPUTSTATE int32
+---@field EFRR_MELEEINF int32
+---@field EFRR_ROEMTEVIEWPITCH int32
+---@field EFRR_TOTALEND int32
+---@field EFRR_ALL int32

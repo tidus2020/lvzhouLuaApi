@@ -1,0 +1,27 @@
+---@class ASTExtraBombDrone:ASTExtraUAVVehicle
+---@field OnRep_ReplicatedIsAiming:fun()
+---@field SendIsAimingToServer:fun(NewIsAiming:bool)
+---@field SetBombCount:fun(NewBombCount:int32)
+---@field SetIsAiming:fun(NewIsAiming:bool)
+---@field IsAiming:fun():bool
+---@field OnRep_CurrentBombCount:fun()
+---@field GetUIPredictOffset:fun(OutPosition:FVector2D,OutScale:FVector2D):FVector2D:FVector2D
+---@field RspLaunchBomb:fun()
+---@field ReqLaunchBomb:fun()
+---@field TryLaunchBomb:fun()
+---@field ClientOnVehicleHealthStateChangedNativeEvent:fun(HealthState:ESTExtraVehicleHealthState)
+---@field ExplosionRadius float
+---@field UIDefaultRadius float
+---@field BombProjectileClass UClass
+---@field SpawnOffsetZ float
+---@field SpawnRotation FRotator
+---@field MaxBombCount int32
+---@field LaunchBombInterval float
+---@field BombSpawnBones ULuaArrayHelper
+---@field LaunchCompleteDestroySelfTime float
+---@field Sfx_DropBomb_Self UAkAudioEvent
+---@field Sfx_DropBomb_Other UAkAudioEvent
+---@field CurrentBombCount int32
+---@field LaunchBombTimer float
+---@field LaunchBombTimerPercent float
+---@field ReplicatedIsAiming bool

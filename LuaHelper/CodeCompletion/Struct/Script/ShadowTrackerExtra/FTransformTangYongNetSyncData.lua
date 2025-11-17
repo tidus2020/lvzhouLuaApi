@@ -1,0 +1,7 @@
+---@class FTransformTangYongNetSyncData
+---@field StackHeight int32
+---@field SelfIndex int32
+---@field MeshID int32
+---@field bIsInLaunchCD bool
+---@field LaunchCDTotalTime float
+---@field LaunchCDFinishedTime float

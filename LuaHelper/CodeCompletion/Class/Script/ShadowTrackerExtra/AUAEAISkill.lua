@@ -1,0 +1,3 @@
+---@class AUAEAISkill:AUAEBaseSkill
+---@field MaxCastDistance float
+---@field MinCastDistance float

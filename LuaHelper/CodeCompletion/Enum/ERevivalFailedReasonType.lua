@@ -1,0 +1,8 @@
+---@class ERevivalFailedReasonType
+---@field ERFRT_Succeed int32
+---@field ERFRT_PlayerDead int32
+---@field ERFRT_Cancel int32
+---@field ERFRT_IDCardDestroyed int32
+---@field ERFRT_Interrupt int32
+---@field ERFRT_BeHit int32
+---@field ERFRT_Max_DoNothing int32

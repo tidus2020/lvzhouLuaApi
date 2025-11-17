@@ -1,0 +1,3 @@
+---@class URecordDataInstance_Pickup:URecordDataInstance
+---@field PickData URecordData_Pickup
+---@field OldPickData URecordData_Pickup

@@ -1,0 +1,3 @@
+---@class FHealthChangeRecordItem
+---@field Health float
+---@field DSTimestamp float

@@ -1,0 +1,3 @@
+---@class FMeleeAttackSocketAnimCurveDebugRepData
+---@field CurveSyncData FSocketAnimCurveSyncData
+---@field AttackBoxData FMeleeAttackBoxConfigWithSocket

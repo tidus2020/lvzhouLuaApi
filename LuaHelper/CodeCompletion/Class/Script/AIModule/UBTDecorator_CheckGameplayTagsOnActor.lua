@@ -1,0 +1,5 @@
+---@class UBTDecorator_CheckGameplayTagsOnActor:UBTDecorator
+---@field ActorToCheck FBlackboardKeySelector
+---@field TagsToMatch EGameplayContainerMatchType
+---@field GameplayTags FGameplayTagContainer
+---@field CachedDescription FString

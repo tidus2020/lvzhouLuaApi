@@ -1,0 +1,4 @@
+---@class EAngleRotationDirectionType
+---@field EAutoMinAngle int32
+---@field ERight int32
+---@field ELeft int32

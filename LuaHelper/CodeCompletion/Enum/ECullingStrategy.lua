@@ -1,0 +1,4 @@
+---@class ECullingStrategy
+---@field CullOnEntry int32
+---@field CullOnExit int32
+---@field OnlyReservedOnEntry int32

@@ -1,0 +1,2 @@
+---@class UK2Node_EaseFunction:UK2Node
+---@field EaseFunctionName FString

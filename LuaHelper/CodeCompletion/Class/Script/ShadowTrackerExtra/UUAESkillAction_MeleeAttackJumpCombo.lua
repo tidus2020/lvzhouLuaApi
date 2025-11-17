@@ -1,0 +1,4 @@
+---@class UUAESkillAction_MeleeAttackJumpCombo:UUAESkillAction
+---@field NextComboPhaseID int32
+---@field bJumpByClickingButton bool
+---@field JumpCondition UUAESkillCondition

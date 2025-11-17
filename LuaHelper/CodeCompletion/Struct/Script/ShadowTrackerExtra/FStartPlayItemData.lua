@@ -1,0 +1,3 @@
+---@class FStartPlayItemData
+---@field ID int32
+---@field Count int32

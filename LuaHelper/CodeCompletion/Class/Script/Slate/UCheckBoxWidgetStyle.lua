@@ -1,0 +1,2 @@
+---@class UCheckBoxWidgetStyle:USlateWidgetStyleContainerBase
+---@field CheckBoxStyle FCheckBoxStyle

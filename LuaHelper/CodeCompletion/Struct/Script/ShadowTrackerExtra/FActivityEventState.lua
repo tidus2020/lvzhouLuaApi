@@ -1,0 +1,5 @@
+---@class FActivityEventState
+---@field StateName FName
+---@field NextStateName FName
+---@field StatePeriod float
+---@field EventStateNames ULuaArrayHelper

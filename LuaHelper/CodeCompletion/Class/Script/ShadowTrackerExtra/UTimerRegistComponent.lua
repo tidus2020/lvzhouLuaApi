@@ -1,0 +1,10 @@
+---@class UTimerRegistComponent:UGameModeBaseComponent
+---@field SetEndTimerWhenGameFinish:fun(bEndTimer:bool)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field EndTimer:fun()
+---@field StartTimer:fun()
+---@field bEnable bool
+---@field TimerRegister ULuaArrayHelper
+---@field TimerName FString
+---@field bEndTimerWhenGameFinish bool

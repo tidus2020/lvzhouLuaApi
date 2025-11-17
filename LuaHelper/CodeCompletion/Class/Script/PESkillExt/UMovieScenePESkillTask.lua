@@ -1,0 +1,3 @@
+---@class UMovieScenePESkillTask:UObject
+---@field TemplateDirtyProperties ULuaArrayHelper
+---@field bDirtyPropertiesValid_Version_1 bool

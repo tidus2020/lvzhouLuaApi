@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateClientPlayerNorMoneyUpdateWithReason
+---@field Add:fun(Callback:fun(Money:int32,UpdateType:int32,ExFlag:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Money:int32,UpdateType:int32,ExFlag:int32),DelegateWrapper:UObject)

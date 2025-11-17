@@ -1,0 +1,5 @@
+---@class UParticleModuleLocationPrimitiveCylinder:UParticleModuleLocationPrimitiveBase
+---@field RadialVelocity uint8
+---@field StartRadius FRawDistributionFloat
+---@field StartHeight FRawDistributionFloat
+---@field HeightAxis CylinderHeightAxis

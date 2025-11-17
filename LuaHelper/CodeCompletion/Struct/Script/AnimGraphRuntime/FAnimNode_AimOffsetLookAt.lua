@@ -1,0 +1,13 @@
+---@class FAnimNode_AimOffsetLookAt
+---@field BasePose FPoseLink
+---@field LODThreshold int32
+---@field bIsLODEnabled bool
+---@field LookAtLocation FVector
+---@field SourceSocketName FName
+---@field PivotSocketName FName
+---@field SocketAxis FVector
+---@field Alpha float
+---@field SocketBoneReference FBoneReference
+---@field SocketLocalTransform FTransform
+---@field PivotSocketBoneReference FBoneReference
+---@field PivotSocketLocalTransform FTransform

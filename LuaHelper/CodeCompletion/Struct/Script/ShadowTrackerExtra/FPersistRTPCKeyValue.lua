@@ -1,0 +1,4 @@
+---@class FPersistRTPCKeyValue
+---@field RTPCKey FName
+---@field RTPCValue float
+---@field Actor AActor

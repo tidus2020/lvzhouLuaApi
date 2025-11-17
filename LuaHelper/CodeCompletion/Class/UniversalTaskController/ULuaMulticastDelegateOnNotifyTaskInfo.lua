@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNotifyTaskInfo
+---@field Add:fun(Callback:fun(TaskInfos:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskInfos:ULuaArrayHelper),DelegateWrapper:UObject)

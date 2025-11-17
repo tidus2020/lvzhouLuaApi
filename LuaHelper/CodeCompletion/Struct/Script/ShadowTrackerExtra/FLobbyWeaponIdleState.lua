@@ -1,0 +1,3 @@
+---@class FLobbyWeaponIdleState
+---@field StateAnim UAnimationAsset
+---@field StateLength float

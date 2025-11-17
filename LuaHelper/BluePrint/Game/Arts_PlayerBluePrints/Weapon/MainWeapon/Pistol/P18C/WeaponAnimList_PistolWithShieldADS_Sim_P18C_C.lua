@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShieldADS_Sim_P18C_C:UUAECharacterAnimListComponent

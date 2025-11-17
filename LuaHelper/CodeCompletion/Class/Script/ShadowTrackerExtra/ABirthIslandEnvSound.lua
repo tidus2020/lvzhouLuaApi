@@ -1,0 +1,3 @@
+---@class ABirthIslandEnvSound:AActor
+---@field SetLifeSpan:fun(InLifespan:float)
+---@field SoundComponent UAkComponent

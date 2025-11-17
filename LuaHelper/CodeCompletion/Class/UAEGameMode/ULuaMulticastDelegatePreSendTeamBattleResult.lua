@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePreSendTeamBattleResult
+---@field Add:fun(Callback:fun(TeamID:int32,Reason:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TeamID:int32,Reason:FString),DelegateWrapper:UObject)

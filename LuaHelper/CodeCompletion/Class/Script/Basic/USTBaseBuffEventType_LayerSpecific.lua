@@ -1,0 +1,2 @@
+---@class USTBaseBuffEventType_LayerSpecific:USTBaseBuffEventType
+---@field LayerCountParam int32

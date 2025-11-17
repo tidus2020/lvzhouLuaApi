@@ -1,0 +1,3 @@
+---@class FAT_RegionalObject
+---@field AreaIndex int32
+---@field Class2Objects ULuaMapHelper

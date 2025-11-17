@@ -1,0 +1,10 @@
+---@class ETaskPlayerConditionStateType
+---@field ETPC_None int32
+---@field ETPC_RankingFirst int32
+---@field ETPC_DeadFirst int32
+---@field ETPC_DeadByHeadShot int32
+---@field ETPC_NoProtection int32
+---@field ETPC_SelfLastOne int32
+---@field ETPC_InHardPoint int32
+---@field ETPC_AliveGoDown int32
+---@field ETPC_Alive int32

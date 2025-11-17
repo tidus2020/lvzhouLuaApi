@@ -1,0 +1,3 @@
+---@class ATriggerBase:AActor
+---@field CollisionComponent UShapeComponent
+---@field SpriteComponent UBillboardComponent

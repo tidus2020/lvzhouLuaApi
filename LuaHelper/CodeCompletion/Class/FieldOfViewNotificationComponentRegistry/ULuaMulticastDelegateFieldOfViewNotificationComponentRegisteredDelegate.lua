@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateFieldOfViewNotificationComponentRegisteredDelegate
+---@field Add:fun(Callback:fun(Sender:UFieldOfViewNotificationComponentRegistry,FieldOfViewNotificationComponent:UFieldOfViewNotificationComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UFieldOfViewNotificationComponentRegistry,FieldOfViewNotificationComponent:UFieldOfViewNotificationComponent),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FClientWeaponShootReportItemData
+---@field ShootRange int32
+---@field HitHeadNum int32
+---@field HitBodyNum int32
+---@field HitOtherNum int32
+---@field ShootNum int32
+---@field WeaponShootTypeDataList ULuaArrayHelper

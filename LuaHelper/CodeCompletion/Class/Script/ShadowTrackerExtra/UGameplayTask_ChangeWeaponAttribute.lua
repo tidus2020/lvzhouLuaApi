@@ -1,0 +1,5 @@
+---@class UGameplayTask_ChangeWeaponAttribute:UUAEGameplayTask
+---@field GameplayTask_ChangeWeaponAttribute fun(TaskOwner:UObject,InBaseCharacter:ACharacter,InAttrItems:ULuaArrayHelper,InRecoverWhenDeactivate:bool):UGameplayTask_ChangeWeaponAttribute
+---@field AttrItems ULuaArrayHelper
+---@field WeaponManagerComponent UWeaponManagerComponent
+---@field CachedWeaponRef AActor

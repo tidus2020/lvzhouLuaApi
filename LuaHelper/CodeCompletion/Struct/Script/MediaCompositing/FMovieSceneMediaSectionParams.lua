@@ -1,0 +1,4 @@
+---@class FMovieSceneMediaSectionParams
+---@field SectionStartTime float
+---@field Source UMediaSource
+---@field Proxy FString

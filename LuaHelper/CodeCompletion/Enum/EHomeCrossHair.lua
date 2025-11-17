@@ -1,0 +1,7 @@
+---@class EHomeCrossHair
+---@field ECH_UnValid int32
+---@field ECH_Fouce int32
+---@field ECH_Valid int32
+---@field ECH_Common int32
+---@field ECH_Hidden int32
+---@field ECH_None int32

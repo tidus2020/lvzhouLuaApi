@@ -1,0 +1,3 @@
+---@class FTrigger_GenerateCustomItemInfo
+---@field ItemHandleClass UClass
+---@field Count int32

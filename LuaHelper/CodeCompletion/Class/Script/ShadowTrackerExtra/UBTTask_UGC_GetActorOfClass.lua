@@ -1,0 +1,5 @@
+---@class UBTTask_UGC_GetActorOfClass:UBTTaskNode
+---@field ActorClass UClass
+---@field FindRadius int32
+---@field ChooseStrategy UGetActorStrategy
+---@field OutActorBlackboardKey FBlackboardKeySelector

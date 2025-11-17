@@ -1,0 +1,3 @@
+---@class FHuntPickerItem
+---@field DistToTaskPicker float
+---@field PlayerState ASTExtraPlayerState

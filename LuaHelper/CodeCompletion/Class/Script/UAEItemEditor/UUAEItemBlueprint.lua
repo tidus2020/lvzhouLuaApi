@@ -1,0 +1,4 @@
+---@class UUAEItemBlueprint:UBlueprint
+---@field ClassTag FString
+---@field KeyInItemDB FString
+---@field TemplateName FString

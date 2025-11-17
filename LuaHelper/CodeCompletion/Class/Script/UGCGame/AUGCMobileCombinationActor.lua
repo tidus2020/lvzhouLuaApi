@@ -1,0 +1,76 @@
+---@class AUGCMobileCombinationActor:AUGCMobileBaseActor
+---@field OnActorBindStateChanged:fun(BindStateAble:bool)
+---@field OnChildActorSelected:fun(Self:AActor,bIsSelected:bool)
+---@field LoadCombinationFromJson:fun()
+---@field SaveCombinationToJson:fun()
+---@field LoadCombinationFromAIGCJson:fun()
+---@field SaveCombinationToAIGCJson:fun()
+---@field SaveCombinationToAsset:fun()
+---@field OnCombinationActorUnSelected:fun()
+---@field OnCombinationChildSelected:fun()
+---@field OnCombinationActorSelected:fun()
+---@field GetBoundForceShow:fun():bool
+---@field SetBoundForceShow:fun(InForceShow:bool)
+---@field GetBoundForceHide:fun():bool
+---@field SetBoundForceHide:fun(InForceHide:bool)
+---@field GetCombineActors:fun(OutActors:ULuaArrayHelper,InRTEActorCache:UUGCMobile_RTEActorCache,InCludeChildCombinationActor:bool,InCludeCombineActor:bool):ULuaArrayHelper
+---@field GetCombinActorList:fun(ReturnValue:ULuaArrayHelper)
+---@field ResetCombineName:fun(InCombineName:FName)
+---@field GetCombineName:fun():FName
+---@field SetCombineActorState:fun(IsSetState:bool)
+---@field HandLoadRelife:fun(InRTEActorCache:UUGCMobile_RTEActorCache)
+---@field HandLoadFromLevel:fun(InRTEActorCache:UUGCMobile_RTEActorCache)
+---@field HasLink:fun(InRTEActorCache:UUGCMobile_RTEActorCache):bool
+---@field BreakUpCombineActors:fun()
+---@field SetCombineActors:fun(InCombineName:FName,InActors:ULuaArrayHelper,InRTEActorCache:UUGCMobile_RTEActorCache)
+---@field FreeCombineActors:fun()
+---@field LinkCombineActors:fun()
+---@field OnHandRemoveActor:fun(InActor:AActor,InstanceID:int32)
+---@field OnHandCreateActor:fun(InActor:AActor,IsRelife:bool,InstanceID:int32)
+---@field UnInitCombinationActor:fun(InRTEManager:UUGCMobile_RTEManager)
+---@field InitCombinationActor:fun(InRTEManager:UUGCMobile_RTEManager)
+---@field CalcCombinationBound:fun(UpdateLocation:bool)
+---@field SetBoundVisible:fun(InVisible:bool)
+---@field SetBoundColor:fun(InColor:FLinearColor)
+---@field UpdateBoundScale:fun(InUpdateComScale:bool)
+---@field UpdateBoundVisible:fun()
+---@field SetBoundDynamicScale:fun(InScale:FVector,InPosition:FVector)
+---@field InitBoundComponent:fun(InBoundComponent:UPrimitiveComponent,InMaterialIndex:int32)
+---@field GetChildUGCMobileBaseActorList:fun():ULuaArrayHelper
+---@field GetMergeState:fun():int32
+---@field RTEMergeResult:fun(InHasMergedActor:ULuaArrayHelper,InResultComponent:ULuaArrayHelper)
+---@field RevertMergeChildActorInRTEMap:fun(bIsSave:bool)
+---@field MergeChildActorInRTEMap:fun(bIsSave:bool)
+---@field MergeResult:fun(InHasMergedActor:ULuaArrayHelper,InResultComponent:ULuaArrayHelper)
+---@field MergeChildActorInPlayMap:fun(MaterialMgr:UUGCMobileMaterialManager)
+---@field OnAllMaterialLoadedInRTEMap:fun()
+---@field OnAllMaterialLoaded:fun()
+---@field AddChildActorToList:fun(OutChildActorList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllAttachedChildActor:fun():ULuaArrayHelper
+---@field GetChildActorList:fun():ULuaArrayHelper
+---@field Event_EndPlayMap:fun(EnvType:EUGCMobileEnvType)
+---@field Event_BeginPlayMap:fun(EnvType:EUGCMobileEnvType)
+---@field SaveInternalActors ULuaArrayHelper
+---@field RTEMergedComponent ULuaArrayHelper
+---@field RTEMergeState int32
+---@field TargetAsset UUGCMobileCombinationPersistentDataAsset
+---@field CombinationActorRawOccupancy int32
+---@field bSharedCombination bool
+---@field SharedInfo FCombinationSharedInfo
+---@field bCanMergeInPlayMap bool
+---@field bForceHide bool
+---@field bForceShow bool
+---@field IsFreeChild bool
+---@field IsInit bool
+---@field IsHandrelife bool
+---@field HasBindChildStateFlag bool
+---@field CombineName FName
+---@field CombinActorList ULuaArrayHelper
+---@field TempCombinActorList ULuaArrayHelper
+---@field CombinInstanceList ULuaArrayHelper
+---@field BoundExtern FVector
+---@field BoundOriginScale FVector
+---@field BoundDynamicScale FVector
+---@field BoundComponent UPrimitiveComponent
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field RuntimeChildren ULuaArrayHelper

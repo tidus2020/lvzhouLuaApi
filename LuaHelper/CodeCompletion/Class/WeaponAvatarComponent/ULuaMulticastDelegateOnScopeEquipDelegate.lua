@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnScopeEquipDelegate
+---@field Add:fun(Callback:fun(AttachmentSocketTypeD:EWeaponAttachmentSocketType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttachmentSocketTypeD:EWeaponAttachmentSocketType),DelegateWrapper:UObject)

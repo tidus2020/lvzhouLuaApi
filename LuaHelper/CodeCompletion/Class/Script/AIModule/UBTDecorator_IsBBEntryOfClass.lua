@@ -1,0 +1,2 @@
+---@class UBTDecorator_IsBBEntryOfClass:UBTDecorator_BlackboardBase
+---@field TestClass UClass

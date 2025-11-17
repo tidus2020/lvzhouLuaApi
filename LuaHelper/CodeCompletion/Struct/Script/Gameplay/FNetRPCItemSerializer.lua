@@ -1,0 +1,5 @@
+---@class FNetRPCItemSerializer
+---@field NetItemNew FNetArrayUnitNew
+---@field NetItemOld FNetArrayUnitNew
+---@field ChangeFlag uint16
+---@field bFirstRep bool

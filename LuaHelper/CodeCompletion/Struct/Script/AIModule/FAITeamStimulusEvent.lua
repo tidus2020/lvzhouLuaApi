@@ -1,0 +1,3 @@
+---@class FAITeamStimulusEvent
+---@field Broadcaster AActor
+---@field Enemy AActor

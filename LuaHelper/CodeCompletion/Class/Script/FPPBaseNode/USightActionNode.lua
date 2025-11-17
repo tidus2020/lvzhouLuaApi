@@ -1,0 +1,12 @@
+---@class USightActionNode:USightExecutionNode
+---@field BP_LeaveActionNode:fun(NodeOwner:USightScopeMgr)
+---@field BP_EnterActionNode:fun(NodeOwner:USightScopeMgr)
+---@field GetNodeIsFadingOut:fun():bool
+---@field GetNodeIsRunning:fun():bool
+---@field GetNeedTickNode:fun():bool
+---@field NodeState EActionNodeState
+---@field bNeedBlueprintEvent bool
+---@field bNeedTickNode bool
+---@field bNodeIsRunning bool
+---@field bIsFadingOut bool
+---@field bNeedFadeOut bool

@@ -1,0 +1,5 @@
+---@class FAIDynamicDamageBasedLevel
+---@field LevelPercentLeft float
+---@field LevelPercentRight float
+---@field FireHitRate float
+---@field DamageScale float

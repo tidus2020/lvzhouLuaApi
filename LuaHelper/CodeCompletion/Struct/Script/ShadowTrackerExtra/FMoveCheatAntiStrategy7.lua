@@ -1,0 +1,9 @@
+---@class FMoveCheatAntiStrategy7
+---@field bIsOpen uint32
+---@field MaxAllowClientSideTimeLag float
+---@field CheckTimeSpeedIntervel float
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxMoveDistanceScaleFactor float
+---@field MaxPublishForbidMoveTime float
+---@field MaxMoveSpeedValue float
+---@field MaxSpeedSplitNum int32

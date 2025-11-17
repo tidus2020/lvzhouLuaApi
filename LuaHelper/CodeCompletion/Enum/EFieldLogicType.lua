@@ -1,0 +1,5 @@
+---@class EFieldLogicType
+---@field EField_None int32
+---@field EField_Int32 int32
+---@field EField_Float int32
+---@field EField_FVector int32

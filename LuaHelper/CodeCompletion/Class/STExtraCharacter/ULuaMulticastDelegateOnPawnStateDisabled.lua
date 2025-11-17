@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPawnStateDisabled
+---@field Add:fun(Callback:fun(state:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(state:EPawnState),DelegateWrapper:UObject)

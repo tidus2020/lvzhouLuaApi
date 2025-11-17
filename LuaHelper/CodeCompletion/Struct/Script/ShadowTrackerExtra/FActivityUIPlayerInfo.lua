@@ -1,0 +1,5 @@
+---@class FActivityUIPlayerInfo
+---@field PC ASTExtraPlayerController
+---@field bAddUIStyle bool
+---@field UIStyleIndex ULuaArrayHelper
+---@field ShowUIInfo ULuaArrayHelper

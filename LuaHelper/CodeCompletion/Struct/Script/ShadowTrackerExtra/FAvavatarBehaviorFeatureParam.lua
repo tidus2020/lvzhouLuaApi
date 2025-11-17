@@ -1,0 +1,16 @@
+---@class FAvavatarBehaviorFeatureParam
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field BehaviorFeatureClass UClass
+---@field MatDeviceRoleBehaviorParam FMatDeviceRoleBehaviorParam
+---@field MatPlayerStateBehaviorParam FMatPlayerStateBehaviorParam
+---@field MatDynamicBehaviorParam FAvatarMatDynamicBehaviorParam
+---@field ParticleHiddenBehaviorParam FParticleHiddenBehaviorParam
+---@field ParticleMatDeviceRoleBehaviorParam FParticleMatDeviceRoleBehaviorParam
+---@field ParticleReplaceDeviceRoleBehaviorParam FParticleReplaceDeviceRoleBehaviorParam
+---@field ExtraPartBehaviorParam FAvatarExtraPartBehaviorParam
+---@field FlyBoardBehaviorParam FFlyBoardBehaviorParam
+---@field TranslucentBehaviorParam FAvatarTranslucentBehaviorParam
+---@field EasterEggBehaviorParam FEasterEggBehaviorParam
+---@field OpenParachuteParticlesParam FOpenParachuteParticlesParam
+---@field PlayClothEffectBehaviorParam FPlayClothEffectBehaviorParam
+---@field ModifyAllMatBehaviorParam FModifyAllMatBehaviorFeatureParam

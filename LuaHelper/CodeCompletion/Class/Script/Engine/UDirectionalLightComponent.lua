@@ -1,0 +1,66 @@
+---@class UDirectionalLightComponent:ULightComponent
+---@field SetCloudShadowWinSpeed:fun(InWinSpeed:FVector2D)
+---@field SetCloudShadowDensity:fun(InDensity:float)
+---@field SetCloudShadowTileSize:fun(InValue:float)
+---@field SetCloudShadowTexture:fun(InTexture:UTexture)
+---@field SetCastsCloudShadow:fun(InValue:bool)
+---@field SetLightShaftOverrideDirection:fun(NewValue:FVector)
+---@field SetOcclusionMaskDarkness:fun(NewValue:float)
+---@field SetEnableLightShaftOcclusion:fun(bNewValue:bool)
+---@field SetForwardShadingPriority:fun(NewValue:int32)
+---@field SetShadowDistanceFadeoutFraction:fun(NewValue:float)
+---@field SetCascadeTransitionFraction:fun(NewValue:float)
+---@field SetCascadeDistributionExponent:fun(NewValue:float)
+---@field SetDynamicShadowCascades:fun(NewValue:int32)
+---@field SetDynamicShadowDistanceStationaryLight:fun(NewValue:float)
+---@field SetDynamicShadowDistanceMovableLight:fun(NewValue:float)
+---@field SetCastPhotonPerObjectShadow:fun(InValue:bool)
+---@field bEnableLightShaftOcclusion uint8
+---@field OcclusionMaskDarkness float
+---@field OcclusionDepthRange float
+---@field LightShaftOverrideDirection FVector
+---@field WholeSceneDynamicShadowRadius_DEPRECATED float
+---@field DynamicShadowDistanceMovableLight float
+---@field DynamicShadowDistanceStationaryLight float
+---@field DynamicShadowCascades int32
+---@field CascadeDistributionExponent float
+---@field CascadeTransitionFraction float
+---@field ShadowDistanceFadeoutFraction float
+---@field bUseIndependentShadowBound uint8
+---@field ShadowCenterOffset float
+---@field ShadowIndependentRadius float
+---@field bUseInsetShadowsForMovableObjects uint8
+---@field FarShadowCascadeCount int32
+---@field FarShadowDistance float
+---@field DistanceFieldShadowDistance float
+---@field ForwardShadingPriority int32
+---@field LightSourceAngle float
+---@field TraceDistance float
+---@field LightmassSettings FLightmassDirectionalLightSettings
+---@field bCastModulatedShadows uint8
+---@field bCastsLandscapeShadow uint8
+---@field LandscapeShadowColor float
+---@field LandscapeShadowOffset float
+---@field LandscapeShadowSoftHeight float
+---@field LandscapeShadowPixelPrecision float
+---@field LandscapeGeometry ULandscapeGeometryAsset
+---@field bCastPhotonShadow uint8
+---@field bCastPhotonPerObjectShadow uint8
+---@field SoftShadowSoftness float
+---@field ShadowBlendFactor float
+---@field BoundsScale float
+---@field NearPlaneOffset float
+---@field FarPlaneOffset float
+---@field SplitNearOffset float
+---@field SplitFarOffset float
+---@field ShadowMapResolution float
+---@field ModulatedShadowColor FColor
+---@field ACESParameters ULuaArrayHelper
+---@field bUsedAsAtmosphereSunLight uint8
+---@field bCastsCloudShadow uint8
+---@field CloudShadowTexture UTexture
+---@field CloudShadowTileSize float
+---@field CloudShadowDensity float
+---@field CloudShadowWinSpeed FVector2D
+---@field bUseGridShadow uint8
+---@field GridShadowSplitSettings ULuaArrayHelper

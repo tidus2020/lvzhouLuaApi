@@ -1,0 +1,4 @@
+---@class FSpriteDrawCallRecord
+---@field Destination FVector
+---@field BaseTexture UTexture
+---@field Color FColor

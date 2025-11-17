@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGenerateSpawnLocationDelegate
+---@field Add:fun(Callback:fun(Requester:AActor,Count:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Requester:AActor,Count:int32),DelegateWrapper:UObject)

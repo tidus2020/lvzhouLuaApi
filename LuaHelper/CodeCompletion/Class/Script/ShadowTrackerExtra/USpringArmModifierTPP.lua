@@ -1,0 +1,9 @@
+---@class USpringArmModifierTPP:USpringArmModifier
+---@field UpdateCurCameraDataTPPBlueprint:fun(DeltaTime:float):bool
+---@field UpdateCurCameraData:fun(DeltaTime:float)
+---@field SetCameraDataEnableBlueprint:fun(CameraDataType:ECameraDataType,IsEnable:bool):bool
+---@field SetCameraDataEnable:fun(CameraDataType:ECameraDataType,IsEnable:bool)
+---@field AdditionalSocketOffetZMax float
+---@field AdditionalSocketOffetZPitch FVector2D
+---@field PoseStateNameMap ULuaMapHelper
+---@field CurrentAdditionalSocketOffetZ float

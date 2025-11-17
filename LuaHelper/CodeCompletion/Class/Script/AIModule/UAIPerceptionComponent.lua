@@ -1,0 +1,14 @@
+---@class UAIPerceptionComponent:UActorComponent
+---@field SetSenseEnabled:fun(SenseClass:UClass,bEnable:bool)
+---@field GetActorsPerception:fun(Actor:AActor,Info:FActorPerceptionBlueprintInfo):bool,FActorPerceptionBlueprintInfo
+---@field GetPerceivedActors:fun(SenseToUse:UClass,OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field GetKnownPerceivedActors:fun(SenseToUse:UClass,OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCurrentlyPerceivedActors:fun(SenseToUse:UClass,OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field GetPerceivedHostileActors:fun(OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field RequestStimuliListenerUpdate:fun()
+---@field OnOwnerEndPlay:fun(Actor:AActor,EndPlayReason:EEndPlayReason)
+---@field SensesConfig ULuaArrayHelper
+---@field DominantSense UClass
+---@field AIOwner AAIController
+---@field OnPerceptionUpdated ULuaMulticastDelegateOnPerceptionUpdated
+---@field OnTargetPerceptionUpdated ULuaMulticastDelegateOnTargetPerceptionUpdated

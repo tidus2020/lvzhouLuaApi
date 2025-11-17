@@ -1,0 +1,60 @@
+---@class UCharacterFlyingComponent:UActorComponent
+---@field SetMaxRightSpeed:fun(MaxRightSpeed:float)
+---@field SetMaxForwardSpeed:fun(MaxForwardSpeed:float)
+---@field OnPreReconnectOnServer:fun()
+---@field UpdateFlyingAccurateMoveComponent:fun(DeltaTime:float)
+---@field ServerPauseFlying:fun():bool
+---@field ServerStartFlying:fun(FallingTime:float,DestPosition:FVector):bool
+---@field OnPlayerExitParachute:fun(Character:ASTExtraPlayerCharacter)
+---@field ServerEnterFlyingState:fun(bEnter:bool,bSetParachuteAnim:bool)
+---@field PostNetReceiveNewState:fun()
+---@field GetReplicatedRightInput:fun():float
+---@field GetReplicatedForwardInput:fun():float
+---@field UpdateRotation:fun(DeltaTime:float,ThrottleInput:float,SteerInput:float,ControlRotation:FRotator)
+---@field UpdateFlyingMoveState:fun(DeltaTime:float,ThrottleInput:float,SteerInput:float,ControlRotation:FRotator)
+---@field IsFlying:fun():bool
+---@field ModifyFlyingDisabledState:fun(bMergeOrRemove:bool,PawnStateList:ULuaArrayHelper)
+---@field PlayerAddForce:fun(bAdd:bool,Force:FVector)
+---@field PlayerAddImpulse:fun(Impulse:FVector,bVelocityChange:bool)
+---@field NotifyPlayerSimulateUpdown:fun(bUpdown:bool,DeltaZOffset:float,DeltaZOffsetMax:float)
+---@field NotifyPlayerFlyingMove:fun(bMove:bool,Velocity:FVector,bIgnoreWhenConflictInput:bool)
+---@field NotifyPlayerEnterFlying:fun(bEnter:bool,FlyingJoystickSensitivity:float)
+---@field UpdateFlyingJoystickSensitivity:fun(FlyingJoystickSensitivity:float)
+---@field AddForceWeaken float
+---@field bFlyingSimulateUpdown bool
+---@field UpdownDeltaZOffset float
+---@field UpdownDeltaZOffsetMax float
+---@field EnterNotAllowedStateList ULuaArrayHelper
+---@field FlyingNotAllowedStateList ULuaArrayHelper
+---@field bFlyingStart bool
+---@field bFlyingMove bool
+---@field FlyingMoveVelocity FVector_NetQuantize100
+---@field bIgnoreMoveWhenConflictInput bool
+---@field bAddforceUpOrDown int32
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field HorizontalSpeedModifier float
+---@field VerticalSpeedModifier float
+---@field OnFlyingMoveEnd ULuaMulticastDelegateOnFlyingMoveEnd
+---@field bSimulateCheckWall bool
+---@field bSimulateMoveSmooth bool
+---@field bAllowSmoothCorrection bool
+---@field bAllowSmoothInterp bool
+---@field SmoothNetUpdateTime float
+---@field SmoothNetUpdateRotationTime float
+---@field MaxAllowPositionDistanceSqAtAutonomousClient float
+---@field MaxAllowPositionToleranceAtSimulateClient float
+---@field MaxAllowRotationToleranceAtSimulateClient float
+---@field FreeFall_InputTriggerThreshold float
+---@field FreeFall_AcceForward float
+---@field FreeFall_MaxForwardSpeed float
+---@field FreeFall_MaxForwardExtraFallSpeed float
+---@field FreeFall_AcceRight float
+---@field FreeFall_MaxRightSpeed float
+---@field FreeFall_MaxRightExtraFallSpeed float
+---@field FreeFall_MaxPitchForwardAngle float
+---@field FreeFall_MaxPitchBackAngle float
+---@field FreeFall_RotationYawInterpSpeed float
+---@field FreeFall_RotationPitchInterpSpeed float
+---@field DifferencePitchBetweenCharcterAndCamera float
+---@field bOpenSimulateTick bool
+---@field STReplicateFlyingMoveState FSTFlyingMoveState

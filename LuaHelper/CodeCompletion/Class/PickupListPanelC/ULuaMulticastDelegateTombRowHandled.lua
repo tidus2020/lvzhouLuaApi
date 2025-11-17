@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTombRowHandled
+---@field Add:fun(Callback:fun(Sender:UUAEUserWidget,TombBox:APlayerTombBox,PickupListItemRowBP:UUAEUserWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UUAEUserWidget,TombBox:APlayerTombBox,PickupListItemRowBP:UUAEUserWidget),DelegateWrapper:UObject)

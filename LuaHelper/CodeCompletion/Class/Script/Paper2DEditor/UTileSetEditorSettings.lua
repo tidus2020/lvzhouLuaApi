@@ -1,0 +1,6 @@
+---@class UTileSetEditorSettings:UObject
+---@field DefaultBackgroundColor FColor
+---@field bShowGridByDefault bool
+---@field ExtrusionAmount int32
+---@field bPadToPowerOf2 bool
+---@field bFillWithTransparentBlack bool

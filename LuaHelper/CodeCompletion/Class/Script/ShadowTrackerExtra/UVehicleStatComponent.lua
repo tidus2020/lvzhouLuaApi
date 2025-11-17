@@ -1,0 +1,11 @@
+---@class UVehicleStatComponent:UVehicleComponent
+---@field StopRecord:fun()
+---@field BeginRecord:fun()
+---@field ClearStats:fun()
+---@field RollCount int32
+---@field RollDegrees float
+---@field InAirTime float
+---@field AirControlFTime float
+---@field AirControlBTime float
+---@field bIsRecording bool
+---@field ReachGroundTime float

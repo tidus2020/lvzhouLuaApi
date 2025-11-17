@@ -1,0 +1,3 @@
+---@class FEventGraphFastCallPair
+---@field FunctionToPatch UFunction
+---@field EventGraphCallOffset int32

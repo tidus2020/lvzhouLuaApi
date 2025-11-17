@@ -1,0 +1,4 @@
+---@class UMovableNavGridBoundComponent:UPrimitiveComponent
+---@field Extent FVector
+---@field CellSize float
+---@field NavGridDataAsset UMovableNavGridDataAsset

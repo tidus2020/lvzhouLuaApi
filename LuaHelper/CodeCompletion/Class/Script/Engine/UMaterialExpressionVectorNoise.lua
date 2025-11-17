@@ -1,0 +1,6 @@
+---@class UMaterialExpressionVectorNoise:UMaterialExpression
+---@field Position FExpressionInput
+---@field NoiseFunction EVectorNoiseFunction
+---@field Quality int32
+---@field bTiling uint8
+---@field TileSize uint32

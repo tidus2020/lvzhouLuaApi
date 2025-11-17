@@ -1,0 +1,5 @@
+---@class FAnimCurveValueFeature
+---@field bEnableCurveValueCheck bool
+---@field bUseRawCurveValue bool
+---@field CurveName FName
+---@field ValidCurveValue float

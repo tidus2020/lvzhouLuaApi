@@ -1,0 +1,4 @@
+---@class FInitialPersistEffect
+---@field PEClass UClass
+---@field InitialSlot FGameplayTag
+---@field bShowSlot bool

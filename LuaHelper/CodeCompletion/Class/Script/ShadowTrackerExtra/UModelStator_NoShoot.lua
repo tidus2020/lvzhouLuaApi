@@ -1,0 +1,3 @@
+---@class UModelStator_NoShoot:UModelStatorBase
+---@field DecideNoShootTime float
+---@field bReportTlog bool

@@ -1,0 +1,6 @@
+---@class EWeaponCustomMeshType
+---@field GunPoint int32
+---@field Grip int32
+---@field Magazine int32
+---@field Gunstock int32
+---@field OpticalSight int32

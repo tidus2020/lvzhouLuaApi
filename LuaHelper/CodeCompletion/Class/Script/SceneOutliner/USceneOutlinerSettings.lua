@@ -1,0 +1,4 @@
+---@class USceneOutlinerSettings:UObject
+---@field bHideTemporaryActors uint8
+---@field bShowOnlyActorsInCurrentLevel uint8
+---@field bShowOnlySelectedActors uint8

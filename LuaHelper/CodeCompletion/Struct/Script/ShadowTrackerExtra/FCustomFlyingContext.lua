@@ -1,0 +1,5 @@
+---@class FCustomFlyingContext
+---@field EnterFlagTime float
+---@field FirstEnterFlagHorizontalAcc FVector
+---@field HorizontalAccSetted bool
+---@field FlagTimeElasped float

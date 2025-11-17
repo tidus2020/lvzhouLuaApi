@@ -1,0 +1,1 @@
+---@class BP_Mag_Groza_FGXC_C_C:BP_Mag_Groza_C

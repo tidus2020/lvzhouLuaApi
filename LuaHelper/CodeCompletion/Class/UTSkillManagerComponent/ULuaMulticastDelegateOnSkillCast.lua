@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillCast
+---@field Add:fun(Callback:fun(SkillUID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillUID:int32),DelegateWrapper:UObject)

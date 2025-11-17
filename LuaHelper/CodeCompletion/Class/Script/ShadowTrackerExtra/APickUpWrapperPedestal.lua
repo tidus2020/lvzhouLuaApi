@@ -1,0 +1,12 @@
+---@class APickUpWrapperPedestal:AActor
+---@field NotifyPickupDestroy:fun()
+---@field NotifyPickupShow:fun()
+---@field NotifyPickupHide:fun(InRefreshTimeStamp:float)
+---@field BPHideRefreshCD:fun()
+---@field BPShowRefreshCD:fun(percent:float)
+---@field HideMiniMapMark:fun()
+---@field UpdateMiniMapMark:fun()
+---@field ShowMiniMapMark:fun()
+---@field MiniMapData FPickUpPedestalMiniMapData
+---@field PickUpCD float
+---@field RefreshTimeStamp float

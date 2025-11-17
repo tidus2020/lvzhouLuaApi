@@ -1,0 +1,8 @@
+---@class UGameplayTask_StateArea:UUAEGameplayTask
+---@field RegistStateArea fun(TaskOwner:UObject,AreaStateSet:ULuaSetHelper):UGameplayTask_StateArea
+---@field StateAreaDelegate__DelegateSignature:fun()
+---@field OnEnterArea ULuaMulticastDelegateOnEnterArea
+---@field OnLeaveArea ULuaMulticastDelegateOnLeaveArea
+---@field bInArea bool
+---@field AreaStateSet ULuaSetHelper
+---@field StateInterface TScriptInterface

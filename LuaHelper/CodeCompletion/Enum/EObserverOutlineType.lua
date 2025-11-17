@@ -1,0 +1,7 @@
+---@class EObserverOutlineType
+---@field SpectatedCharacter int32
+---@field SpectatedCharacterTeam int32
+---@field SpectatedCharacterEnemy int32
+---@field NoSpectatedCharacter int32
+---@field CampModeBlue int32
+---@field CampModeRed int32

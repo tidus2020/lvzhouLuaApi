@@ -1,0 +1,4 @@
+---@class FLabelInfo
+---@field AvatarLabelArray ULuaArrayHelper
+---@field WeaponLabelArray ULuaArrayHelper
+---@field UGCMLabelArray ULuaArrayHelper

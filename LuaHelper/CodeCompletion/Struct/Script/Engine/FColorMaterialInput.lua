@@ -1,0 +1,3 @@
+---@class FColorMaterialInput
+---@field UseConstant uint8
+---@field Constant FColor

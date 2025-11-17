@@ -1,0 +1,8 @@
+---@class FHomeItemSubType_TabRes
+---@field SceneID int32
+---@field ItemType int32
+---@field PreviewSlotName FString
+---@field PreviewAssetPath FString
+---@field ItemSubType int32
+---@field ItemSubTypeName FString
+---@field IconPath FString

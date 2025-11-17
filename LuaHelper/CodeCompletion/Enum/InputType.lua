@@ -1,0 +1,4 @@
+---@class InputType
+---@field Add int32
+---@field Override int32
+---@field SetWhenEmpty int32

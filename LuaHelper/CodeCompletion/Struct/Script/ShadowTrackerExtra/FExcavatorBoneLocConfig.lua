@@ -1,0 +1,3 @@
+---@class FExcavatorBoneLocConfig
+---@field ArmType EMechanicalArmType
+---@field LocType EMachanicalAxisType

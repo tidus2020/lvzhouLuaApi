@@ -1,0 +1,7 @@
+---@class EAutoAimType
+---@field FullTime int32
+---@field OnlyFire int32
+---@field OnlyTouch int32
+---@field OnlyNotTouch int32
+---@field TouchOrFire int32
+---@field None int32

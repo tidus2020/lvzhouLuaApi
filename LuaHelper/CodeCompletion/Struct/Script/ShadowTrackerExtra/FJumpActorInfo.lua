@@ -1,0 +1,5 @@
+---@class FJumpActorInfo
+---@field JumpActor AActor
+---@field JumpTarget FVector
+---@field FlightTime float
+---@field FinishedTimeHandle FTimerHandle

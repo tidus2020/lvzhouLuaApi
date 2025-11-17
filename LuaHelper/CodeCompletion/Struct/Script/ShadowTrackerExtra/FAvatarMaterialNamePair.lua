@@ -1,0 +1,5 @@
+---@class FAvatarMaterialNamePair
+---@field SlotName FName
+---@field ParamName FName
+---@field AvatarMaterialParamType EAvatarMaterialParamType
+---@field AvatarExtraPartType EABF_AvatarExtraPartType

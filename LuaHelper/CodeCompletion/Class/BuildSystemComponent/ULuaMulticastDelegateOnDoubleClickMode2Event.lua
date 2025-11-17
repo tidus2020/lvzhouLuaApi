@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDoubleClickMode2Event
+---@field Add:fun(Callback:fun(isStart:bool,pos:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(isStart:bool,pos:FVector2D),DelegateWrapper:UObject)

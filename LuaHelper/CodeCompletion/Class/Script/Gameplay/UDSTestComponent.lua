@@ -1,0 +1,3 @@
+---@class UDSTestComponent:UActorComponent
+---@field SpawnPlayer:fun(Count:int32)
+---@field GameMode AUAEGameMode

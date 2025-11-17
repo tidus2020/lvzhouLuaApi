@@ -1,0 +1,113 @@
+---@class UBackpackComponentV2:UCommonBackpackComponent
+---@field GetSuitableItemAttachSlot:fun(ItemID:int32,TargetItem:FItemDefineID,TargetSlot:FName):FItemDefineID:FName
+---@field IsCurrency:fun(ItemID:int32):bool
+---@field GetCurrencyIDList:fun():ULuaArrayHelper
+---@field HandleExceedCellCapacity:fun(ItemDefineID:FItemDefineID,Count:int32) @处理超过格子容量的物品; 普通情况下，背包内容量已满时，无法添加物品。; 但存在特殊情况，背包满容量时依然成功添加物品、原本不占格子的物品变为占用格子、背包容量发生变化。; 超容量物品会被直接移除，移除后在此函数处理保底逻辑; 默认保底逻辑为丢弃到地上; 重写此事件时，请不要将超容量物品在此处重新添加到背包里;; 可重载并自定义; DS 被调用;; @param ItemDefineID超过容量的物品ID
+---@field IsCellCapacityFull:fun():bool
+---@field GetAllCellItemDefineIDsV2:fun():ULuaArrayHelper
+---@field AddWarehouseCellCapacity:fun(AddCount:int32):bool
+---@field GetWarehouseMaxCellCapacity:fun():int32
+---@field GetReleaseWarehouseCellCapacity:fun():int32
+---@field GetWarehouseCellCapacity:fun():int32
+---@field RemoveMaxCellCapacity:fun(RemoveCount:int32,bPersist:bool):bool
+---@field AddMaxCellCapacity:fun(AddCount:int32,bPersist:bool):bool
+---@field RemoveCellCapacity:fun(RemoveCount:int32):bool
+---@field AddCellCapacity:fun(AddCount:int32):bool
+---@field GetMaxCellCapacity:fun():int32
+---@field GetPersistMaxCapacity:fun():int32
+---@field GetReleaseCapacity:fun():int32
+---@field GetCellCapacity:fun():int32
+---@field GetCellItemCount:fun():int32
+---@field ExecuteTransfer_Implementation:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper)
+---@field CheckCanTransfer_Implementation:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper):FUGCItemTransferResult
+---@field GetUGCCommonAllItemDefineIDs:fun():ULuaArrayHelper
+---@field GetWarehouseItemRemoveDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field GetWarehouseItemUpdateDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field GetWarehouseItemAddDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field GetWarehouseItemChangeDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field WarehouseCheckCanTransfer:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper):FUGCItemTransferResult
+---@field TrySortOutWarehouseItem:fun()
+---@field AddItemToWarehouse:fun(ItemDefineID:FItemDefineID,ItemCount:int32)
+---@field BatchTakeOutWarehouse:fun(ItemDatas:ULuaArrayHelper):FUGCItemTransferResult
+---@field BatchPutInWarehouse:fun(ItemDatas:ULuaArrayHelper):FUGCItemTransferResult
+---@field TakeOutWarehouse:fun(ItemDefineID:FItemDefineID,TakeOutCount:int32):FUGCItemTransferResult
+---@field PutInWarehouse:fun(ItemDefineID:FItemDefineID,PutOnCount:int32):FUGCItemTransferResult
+---@field GetAllCellWarehouseItemDefineIDsV2:fun():ULuaArrayHelper
+---@field GetAllWarehouseItemDefineIDs:fun():ULuaArrayHelper
+---@field GetWarehouseItemCountByDefineID:fun(ItemDefineID:FItemDefineID):int32
+---@field GetItemAttachParentChangeDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field CanAutoEquip:fun(ItemDefineID:FItemDefineID):bool @物品能否自动装备; 当配置了自动装备的物品尝试自动装备时触发;; DS 被调用;; 开发者能通过此事件，阻止物品自动装备到背包或Attach到其它物品上。; 手动装备或主动调用装备时，不受此函数影响。;; @param SlotName槽位名称; @param ItemDefineID即将装备在此槽位的物品
+---@field OnDetachBySlot_Implementation:fun(SlotName:FName,ItemDefineID:FItemDefineID) @当物品成功从背包槽位卸下时触发;; DS 被调用;; @param SlotName槽位名称; @param ItemDefineID已从此槽位卸下的物品
+---@field OnAttachToSlot_Implementation:fun(SlotName:FName,ItemDefineID:FItemDefineID) @当其它物品装备到此槽位; 当物品成功装备在背包槽位时触发;; DS 被调用;; @param SlotName槽位名称; @param ItemDefineID已装备在此槽位的物品
+---@field CanAttachToSlot_Implementation:fun(SlotName:FName,ItemDefineID:FItemDefineID):bool @其它物品是否能装备到此槽位; 当物品尝试装备在背包槽位时触发;; DS 被调用;; 开发者能通过此事件，决定调用 EquipItemV2 时，是否允许装备。; 即使此事件允许装备物品，也可能因为其它限制因素导致物品装备失败。; 部分强制装备物品的情形，会跳过此事件。;; @param SlotName槽位名称; @param ItemDefineID即将装备在此槽位的物品
+---@field ValidAllEquipment:fun()
+---@field InvalidAllEquipment:fun()
+---@field DetachEquipmentToTargetItem:fun(TargetItem:FItemDefineID,SlotName:FName):bool
+---@field AttachEquipmentToTargetItem:fun(Equipment:FItemDefineID,TargetItem:FItemDefineID,SlotName:FName):bool
+---@field SwapEquipSlotV2:fun(SlotNameA:FName,SlotNameB:FName):bool
+---@field EquipItemToAnySlotV2:fun(DefineID:FItemDefineID):bool
+---@field UnEquipItemV2:fun(SlotName:FName):bool
+---@field EquipItemV2:fun(SlotName:FName,DefineID:FItemDefineID):bool
+---@field GetSlotEnable:fun(SlotName:FName):bool
+---@field SetSlotEnable:fun(SlotName:FName,bEnable:bool)
+---@field GetEquippedItemBySlotName:fun(SlotName:FName):FItemDefineID
+---@field GetSlotDisplayName:fun(SlotName:FName):FName
+---@field GetEquipSlots:fun():ULuaArrayHelper
+---@field GetItemInstanceDataChangeDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemRemoveDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemUpdateDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemAddDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemChangeDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetAllItemsV2:fun():ULuaArrayHelper
+---@field GetItemV2:fun(ItemDefineID:FItemDefineID):TScriptInterface
+---@field GetAllItemDefineIDsV2:fun():ULuaArrayHelper
+---@field GetItemDefineIDsByTagV2:fun(Tag:FName):ULuaArrayHelper
+---@field GetItemDefineIDsByIDV2:fun(ItemID:int32):ULuaArrayHelper
+---@field OnDisuseItemV2:fun(ItemDefineID:FItemDefineID) @当物品触发 DisUseItem 完成后回调; 可重载并自定义; DS 被调用;; @param ItemDefineID物品DefineID
+---@field DisuseItemV2:fun(ItemDefineID:FItemDefineID)
+---@field OnUseItemV2:fun(ItemDefineID:FItemDefineID) @当物品触发使用后回调; 可重载并自定义; DS 被调用;; @param ItemDefineID物品DefineID
+---@field CanUseItemV2:fun(ItemDefineID:FItemDefineID):bool @能否使用物品; 可重载并自定义; DS、Client 被调用;; DS 触发使用物品时，会触发并判断能否使用。; 即使此事件允许使用物品，也可能因为其它限制因素导致使用失败。; 部分情形下会跳过此事件。;; Client 背包UI选中物品时，会触发并判断是否显示使用按钮。;; @param ItemDefineID物品DefineID; @return物品是否能够被使用
+---@field UseItemV2:fun(ItemDefineID:FItemDefineID):bool
+---@field GetItemCountByDefineIDV2:fun(ItemDefineID:FItemDefineID):int32
+---@field GetItemCountV2:fun(ItemID:int32):int32
+---@field TrySortOutItemV2:fun()
+---@field OnDropItemV2:fun(ItemDefineID:FItemDefineID,Count:int32) @当丢弃物品后回调; 可重载并自定义; DS 被调用;; 当物品被成功丢弃时，触发此事件。; 此接口针对具体实例，调用DropItemV2、调用DropItemByDefineIDV2等情形都可能触发此事件。; 单次 DropItemV2 可能触发多次针对不同实例的 OnDropItemV2 事件（单个堆叠数量不足时）。;; @param ItemDefineID物品DefineID，丢弃后可能已不存在于背包; @param Count 已丢弃的物品数量
+---@field CanDropItemV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32 @能否丢弃物品，能丢弃多少物品; 可重载并自定义; DS、Client 被调用;; 能通过此事件，决定多少物品能被丢弃。; 此接口针对具体实例，调用DropItemV2、调用DropItemByDefineIDV2等情形都可能触发此事件。; 单次 调用 DropItemV2 可能触发多次针对不同实例的 CanDropItemV2 判断（单个堆叠数量不足时）。; 即使此事件允许丢弃物品，也可能因为其它限制因素导致丢弃数量减少或丢弃失败。; 部分情形下会跳过此事件。;; @param ItemDefineID物品DefineID; @param Count 需要丢弃的物品数量; @return允许丢弃的物品数量，如果等于 Count 表示允许丢弃所有需要的物品
+---@field DropItemByDefineIDV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32
+---@field DropItemV2:fun(ItemID:int32,Count:int32):int32
+---@field OnRemoveItemV2:fun(ItemDefineID:FItemDefineID,Count:int32) @当移除物品后回调; 可重载并自定义; DS 被调用;; 此接口针对具体实例，调用RemoveItemV2、调用RemoveItemByDefineIDV2、物品转移等情形都可能触发此事件。; 单次 RemoveItemV2 可能触发多次针对不同实例的 OnRemoveItemV2 事件（单个堆叠数量不足时）。;; @param ItemDefineID物品DefineID，移除后可能已不存在于背包; @param Count 已移除的物品数量
+---@field CanRemoveItemV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32 @能否移除物品，能移除多少物品; 可重载并自定义; DS、Client 被调用;; 能通过此事件，决定多少物品能被移除。; 此接口针对具体实例，调用RemoveItemV2、调用RemoveItemByDefineIDV2、物品转移等情形都可能触发此事件。; 单次 RemoveItemV2 可能触发多次针对不同实例的 CanRemoveItemV2 判断（单个堆叠数量不足时）。; 即使此事件允许移除物品，也可能因为其它限制因素导致移除数量减少或移除失败。; 部分情形下会跳过此事件。;; @param ItemDefineID物品DefineID; @param Count 需要移除的物品数量; @return允许移除的物品数量，如果等于 Count 表示允许移除所有需要的物品
+---@field RemoveItemByDefineIDV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32
+---@field RemoveItemV2:fun(ItemID:int32,Count:int32):int32
+---@field OnMergeItemV2:fun(ItemDefineID:FItemDefineID,OldCount:int32,MergeCount:int32) @当合并物品后回调(将新增的物品叠加到已有格子上); 可重载并自定义; DS 被调用;; 此接口针对具体实例，调用AddItemV2、调用AddItemByDefineIDV2、物品转移等情形都可能触发此事件。; 单次 AddItemV2 可能触发多次针对不同实例的 OnMergeItemV2 事件（向多个堆叠合并时）。;; @param ItemDefineID物品DefineID; @param OldCount合并前的物品数量; @param MergeCount此次合并操作新增的物品数量
+---@field CanMergeItemV2:fun(ItemDefineID:FItemDefineID,CountNow:int32,MergeCount:int32):int32 @能否合并物品(将新增的物品叠加到已有格子上); 可重载并自定义; DS 被调用;; 能通过此事件，决定多少物品能堆叠到已有堆叠（ItemDefineID）上。; 此接口针对具体实例，调用AddItemV2、调用AddItemByDefineIDV2、物品转移等情形都可能触发此事件。; 单次 AddItemV2 可能触发多次针对不同实例的 CanMergeItem 判断（向多个堆叠合并时）。; 即使此事件允许堆叠物品，也可能因为其它限制因素导致物品堆叠数量减少或堆叠失败。; 部分情形下会跳过此事件。;; @param ItemDefineID物品DefineID; @param CountNow当前实例的物品数量; @param MergeCount即将合并到此实例，新增的物品数量; @return允许合并到格子的物品数量，如果等于 Count 表示允许合并所有需要的物品
+---@field OnAddItemV2:fun(ItemDefineID:FItemDefineID,Count:int32) @当添加物品实例后回调; 可重载并自定义; DS 被调用;; 当物品实例被成功添加时触发此事件。; 单次 AddItemV2 可能触发多次针对不同实例的 OnAddItem 调用（生成多个堆叠的情况）。; 如果物品触发了自动装备，可能装备相关事件会先于 OnAddItemV2 被触发。;; @param ItemDefineID物品DefineID; @param Count 已添加的物品数量
+---@field CanAddItemByDefineIDV2:fun(DefineID:FItemDefineID,Count:int32):int32 @能否添加物品，能添加多少物品; 可重载并自定义; DS 被调用;; 能通过此事件，决定添加某个实例物品时，允许添加多少物品。; 此接口针对具体实例，调用AddItemV2、调用AddItemByDefineIDV2、物品转移等情形都可能触发此事件。; 单次调用 AddItemV2 可能触发多次针对不同实例的 CanAddItemByDefineIDV2 判断。; 即使此事件允许添加物品，也可能因为其它限制因素导致物品添加数量减少或添加失败。; 部分强制添加物品的情形，会跳过此事件。;; @param ItemID物品ID; @param Count 需要添加的物品数量; @return允许添加的物品数量，如果等于 Count 表示允许添加所有需要的物品
+---@field CanAddItemV2:fun(ItemID:int32,Count:int32):int32 @能否添加物品，能添加多少物品; 可重载并自定义; DS 被调用;; 能通过此事件，决定调用 AddItemV2 时，允许添加多少物品。; 即使此事件允许添加物品，也可能因为其它限制因素导致物品添加数量减少或添加失败。; 部分强制添加物品的情形，会跳过此事件。;; @param ItemID物品ID; @param Count 需要添加的物品数量; @return允许添加的物品数量，如果等于 Count 表示允许添加所有需要的物品
+---@field AddItemByDefineIDV2:fun(DefineID:FItemDefineID,Count:int32,AllowMerge:bool):int32
+---@field AddItemV2:fun(ItemID:int32,Count:int32,NewItemDefineIDs:ULuaArrayHelper,AllowMerge:bool):int32,ULuaArrayHelper
+---@field EquipSlotsConfig ULuaArrayHelper
+---@field OnCellCapacityChange ULuaMulticastDelegateOnCellCapacityChange @当背包格子容量改变时广播; 广播范围：服务端 & 客户端
+---@field OnMaxCellCapacityChange ULuaMulticastDelegateOnMaxCellCapacityChange @当背包格子容量上限改变时广播; 广播范围：服务端 & 客户端
+---@field OnWarehouseCellCapacityChange ULuaMulticastDelegateOnWarehouseCellCapacityChange @当仓库格子容量改变时广播; 广播范围：服务端 & 客户端
+---@field ItemChangeDelegateV2 ULuaMulticastDelegateItemChangeDelegateV2 @当物品实例数据发生改变时广播; 广播范围：服务端 & 客户端
+---@field ItemAddDelegateV2 ULuaMulticastDelegateItemAddDelegateV2 @当新增物品实例时广播; 广播范围：服务端 & 客户端
+---@field ItemUpdateDelegateV2 ULuaMulticastDelegateItemUpdateDelegateV2 @当物品实例数据更新时广播; 广播范围：服务端 & 客户端
+---@field ItemRemoveDelegateV2 ULuaMulticastDelegateItemRemoveDelegateV2 @当移除物品实例时广播; 广播范围：服务端 & 客户端
+---@field ItemInstanceDataChangeV2 ULuaMulticastDelegateItemInstanceDataChangeV2 @当背包物品实例化数据发生改变时广播; 广播范围：客户端
+---@field ItemAttachParentChangeDelegateV2 ULuaMulticastDelegateItemAttachParentChangeDelegateV2 @当物品附加的Parent发生改变时广播; 广播范围：服务端 & 客户端;; ItemDefineID: 哪个物品的 Parent 发生了改变; OldAttachItem: 改变之前物品的 Parent; OldAttachSlotName: 改变之前物品所在的槽位; NewAttachItem: 改变之后物品的 Parent; NewAttachSlotName: 改变之后物品所在的槽位; 如果物品是直接装备在背包上，AttachItem 将为空物品 ( TypeSpecificID 为 0 ) ，AttachSlotName 为背包槽位名称。
+---@field ItemOperationInfoDelegateV2 ULuaMulticastDelegateItemOperationInfoDelegateV2 @当对物品操作成功后广播; 广播范围：服务端
+---@field InstanceDataRepProxy UUGCBattleItemInstanceDataRepProxy_Backpack
+---@field Warehouse UUGCItemWarehouse_Backpack @仓库对象; 基类：UUGCItemWarehouseBase
+---@field DefaultCellCapacity int32
+---@field DefaultMaxCellCapacity int32
+---@field DefaultWarehouseCapacity int32
+---@field MaxWarehouseCapacity int32
+---@field V2ItemTypeList ULuaSetHelper
+---@field CellCapacity int32
+---@field MaxCellCapacity int32
+---@field ReleaseCapacity int32
+---@field PersistMaxCapacity int32
+---@field ReleaseWarehouseCapacity int32
+---@field CurrencyItemList ULuaArrayHelper
+---@field OperateDepth int32

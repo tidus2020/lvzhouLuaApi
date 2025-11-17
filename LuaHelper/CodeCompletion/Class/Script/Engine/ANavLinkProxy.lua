@@ -1,0 +1,13 @@
+---@class ANavLinkProxy:AActor
+---@field HasMovingAgents:fun():bool
+---@field SetSmartLinkEnabled:fun(bEnabled:bool)
+---@field IsSmartLinkEnabled:fun():bool
+---@field ResumePathFollowing:fun(Agent:AActor)
+---@field ReceiveSmartLinkReached:fun(Agent:AActor,Destination:FVector)
+---@field PointLinks ULuaArrayHelper
+---@field SegmentLinks ULuaArrayHelper
+---@field SmartLinkComp UNavLinkCustomComponent
+---@field bSmartLinkIsRelevant bool
+---@field EdRenderComp UNavLinkRenderingComponent
+---@field SpriteComponent UBillboardComponent
+---@field OnSmartLinkReached ULuaMulticastDelegateOnSmartLinkReached

@@ -1,0 +1,14 @@
+---@class UWeaponSlotBase:UObject
+---@field IsLocked:fun():bool
+---@field CheckAndOverrideTargetLogicSocket:fun(TargetLogicSocket:FName,InWeaponMgr:UWeaponManagerComponent):FName
+---@field GetWeaponAnimTypeBySlot:fun(StateType:EFreshWeaponStateType,Slot:ESurviveWeaponPropSlot):EMonsterPoseType
+---@field SlotUIType int32
+---@field bCanDisuse bool
+---@field bUpdateLastUseDiffSlotWeaponSlotWhenSwitchToThisSlot bool
+---@field bUpdateLastUseNoneGrenadeWeaponSlotWhenSwitchToThisSlot bool
+---@field bNeedCreateWhenCanNotEquip bool
+---@field bNeedSwitchWhenCreateAndUseSameSlotWeapon bool
+---@field bHideWeaponAfterDisuse bool
+---@field bResetIsPressingFireBtnWhenSwitch bool
+---@field bForceSwitchWhenUseAfterSpawn bool
+---@field SwitchAnimType int32

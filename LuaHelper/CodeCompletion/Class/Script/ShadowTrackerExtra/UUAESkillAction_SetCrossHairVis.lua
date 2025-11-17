@@ -1,0 +1,3 @@
+---@class UUAESkillAction_SetCrossHairVis:UUAESkillAction
+---@field CrossHairVis bool
+---@field bResetToVis bool

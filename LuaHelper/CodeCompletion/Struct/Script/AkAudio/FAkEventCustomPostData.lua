@@ -1,0 +1,6 @@
+---@class FAkEventCustomPostData
+---@field bUseCustomSetting bool
+---@field CustomClippingRadius float
+---@field bLoop bool
+---@field CustomMaxInstanceCount int32
+---@field CustomAttenuationScale float

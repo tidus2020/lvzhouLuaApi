@@ -1,0 +1,2 @@
+---@class FNetArrayUnUsePool
+---@field ArrayPool ULuaArrayHelper

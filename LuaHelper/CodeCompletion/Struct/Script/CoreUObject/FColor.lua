@@ -1,0 +1,5 @@
+---@class FColor
+---@field B uint8
+---@field G uint8
+---@field R uint8
+---@field A uint8

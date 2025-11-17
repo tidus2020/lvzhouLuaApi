@@ -1,0 +1,16 @@
+---@class UAnimNotify_PlayParticleEffect:UAnimNotify
+---@field PSTemplate UParticleSystem
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field RotationOffsetDisable uint8
+---@field ScaleDisable uint8
+---@field Scale FVector
+---@field bPlayOnce bool
+---@field bDestroyAtEnd bool
+---@field SimulatedActivationOfQualityLevel int32
+---@field PSCInstace UParticleSystemComponent
+---@field PreviousPSTemplates ULuaArrayHelper
+---@field PreviousSocketNames ULuaArrayHelper
+---@field Attached uint8
+---@field SocketName FName
+---@field UpdateWithoutBone uint8

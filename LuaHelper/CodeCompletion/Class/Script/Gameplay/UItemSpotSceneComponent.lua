@@ -1,0 +1,11 @@
+---@class UItemSpotSceneComponent:USpotSceneComponent
+---@field DoPickUp:fun(ItemValue:FString,ItemCategory:FString)
+---@field GenerateSpot:fun():bool
+---@field RepeatSpotProperty:fun(Property:FSpotTypeProperty)
+---@field SetSpotProperty:fun(CompositionID:int32,GroupType:ESpotGroupType,Generator:UItemGeneratorComponent,Property:FSpotTypeProperty,Component:UGroupSpotSceneComponent,RepeatGenerateItem:bool)
+---@field AIGroupID int32
+---@field AllItems ULuaArrayHelper
+---@field SpotGroupType ESpotGroupType
+---@field ItemGenerator UItemGeneratorComponent
+---@field GroupSpotSceneComponent UGroupSpotSceneComponent
+---@field CacheItemValeCategory ULuaMapHelper

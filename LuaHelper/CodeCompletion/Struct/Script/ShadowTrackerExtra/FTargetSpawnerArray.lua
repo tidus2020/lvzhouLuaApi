@@ -1,0 +1,2 @@
+---@class FTargetSpawnerArray
+---@field SpawnerArray ULuaArrayHelper

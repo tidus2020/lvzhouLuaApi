@@ -1,0 +1,4 @@
+---@class UUNGCondition_OnAddSkill:USTNewbieGuideConditionBase
+---@field OnActiveSkill:fun(SkillIndex:int32,bActive:bool)
+---@field TargetSkillClassName FString
+---@field bCheckActive bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSimplePostTakePointDamage
+---@field Add:fun(Callback:fun(Victim:AActor,Damage:float,HitResult:FHitResult,EventInstigator:AController,DamageCauser:AActor,DamageHitPosition:EAvatarDamagePosition),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Victim:AActor,Damage:float,HitResult:FHitResult,EventInstigator:AController,DamageCauser:AActor,DamageHitPosition:EAvatarDamagePosition),DelegateWrapper:UObject)

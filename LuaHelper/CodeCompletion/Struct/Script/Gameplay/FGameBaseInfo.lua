@@ -1,0 +1,12 @@
+---@class FGameBaseInfo
+---@field GameSvrId FString
+---@field GameAppID FString
+---@field OpenID FString
+---@field AreaID int8
+---@field PlatID int8
+---@field ZoneID FString
+---@field BattleID uint64
+---@field UserName FString
+---@field RoleID uint64
+---@field RoleType int8
+---@field PicUrl FString

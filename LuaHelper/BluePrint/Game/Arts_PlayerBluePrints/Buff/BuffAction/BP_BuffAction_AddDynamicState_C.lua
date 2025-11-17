@@ -1,0 +1,4 @@
+---@class BP_BuffAction_AddDynamicState_C:USTExtraBuffAction
+---@field OnRealDoAction:fun():bool
+---@field OnUndoAction:fun()
+---@field DynamicState FGameplayTag

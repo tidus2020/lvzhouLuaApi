@@ -1,0 +1,2 @@
+---@class FWorldGridData
+---@field GridSize FVector

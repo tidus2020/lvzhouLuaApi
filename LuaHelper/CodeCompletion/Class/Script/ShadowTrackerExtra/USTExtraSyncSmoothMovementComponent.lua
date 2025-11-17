@@ -1,0 +1,48 @@
+---@class USTExtraSyncSmoothMovementComponent:UActorComponent
+---@field UpdatePredictTransform:fun(NewLoc:FVector,NewRot:FRotator)
+---@field UpdateCurrentTransform:fun(NewLoc:FVector,NewRot:FRotator)
+---@field UpdateCurrentState:fun(NewLoc:FVector,NewRot:FRotator,NewVel:FVector)
+---@field FindFloor:fun(InLocation:FVector):FVector
+---@field StopPredict:fun()
+---@field OnRep_Snapshot:fun()
+---@field SetEnable:fun(bInEnable:bool,bForceReinit:bool)
+---@field GetEnable:fun():bool
+---@field TeleportNextSync:fun()
+---@field SetAngularVelocity:fun(PitchSpeed:float,YawSpeed:float,RollSpeed:float)
+---@field GetVelocity:fun():FVector
+---@field SetVelocity:fun(Velocity:FVector)
+---@field RepSnapshot FVehicleRepSnapshot
+---@field Snapshot FVehicleRepSnapshot
+---@field TolerateLocationDiffSqAtServer float
+---@field TolerateRotationInDegreeAtServer float
+---@field TolerateLinearVelocityDiffSqAtServer float
+---@field TolerateAngularVelocityDiffSqAtServer float
+---@field ForceUpdateLocationDiffSqAtServer float
+---@field ForceUpdateLinearVelocityDiffSqAtServer float
+---@field FindFloorUpOffset float
+---@field FindFloorDownOffset float
+---@field CapsuleHalfHeight float
+---@field bUseFindFloor bool
+---@field CurrentDeviceLevel int32
+---@field FindFloorDeviceLevel int32
+---@field bForceRepSnapshot bool
+---@field OnSnapshotPreReplicate ULuaMulticastDelegateOnSnapshotPreReplicate
+---@field bHasDriver bool
+---@field bEnable bool
+---@field SimulateSyncSmooth FVehicleSimulateSyncSmooth
+---@field bOpenDebugDraw bool
+---@field bOpenServerForceUpdate bool
+---@field bNoPredict bool
+---@field bOnlyUpdateRotation bool
+---@field bAutonomousProxyEnable bool
+---@field bIsReplayRecording bool
+---@field OnActorTeleportFinish ULuaMulticastDelegateOnActorTeleportFinish
+---@field OnVehicleRepSnapshot ULuaMulticastDelegateOnVehicleRepSnapshot
+---@field OnVehicleSmoothTick ULuaMulticastDelegateOnVehicleSmoothTick
+---@field bEnableTurnAnimationNew bool
+---@field FlipTurnRightFlag bool
+---@field MoveMaxSpeedWhenTuring float
+---@field bAutoUpdateVelocity bool
+---@field TurnThreshold float
+---@field TurnTimeCurve UCurveFloat
+---@field TurnSpeed float

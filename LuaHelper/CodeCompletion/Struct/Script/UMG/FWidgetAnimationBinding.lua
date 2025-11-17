@@ -1,0 +1,5 @@
+---@class FWidgetAnimationBinding
+---@field WidgetName FName
+---@field SlotWidgetName FName
+---@field AnimationGuid FGuid
+---@field bIsRootWidget bool

@@ -1,0 +1,3 @@
+---@class FClick_Param
+---@field PlayerController ASTExtraPlayerController
+---@field Message FString

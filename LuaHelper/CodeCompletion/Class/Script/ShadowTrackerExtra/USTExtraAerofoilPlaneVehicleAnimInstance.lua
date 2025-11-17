@@ -1,0 +1,16 @@
+---@class USTExtraAerofoilPlaneVehicleAnimInstance:USTVehicleAnimInstance
+---@field OnWheelVisibleChange:fun()
+---@field OwnerVehicle ASTExtraAerofoilPlaneVehicle
+---@field HeightToShowWheel float
+---@field bCurWheelVisible bool
+---@field SuspensionExtendSpeed float
+---@field MaxWingRot float
+---@field CurWingRot float
+---@field MaxRudderRot float
+---@field CurRudderRot float
+---@field MaxElevatorRot float
+---@field CurElevatorRot float
+---@field WingRotateBackDelayTime float
+---@field RotateBackDelayTimer float
+---@field RotateBackInterpSpeed float
+---@field IncreaseData FMappedData

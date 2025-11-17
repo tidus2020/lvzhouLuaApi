@@ -1,0 +1,4 @@
+---@class FHomeDayNightScheduleItem
+---@field StartLinuxTimeStamp int64
+---@field EndLinuxTimeStamp int64
+---@field Aggregation FWeatherSequenceAggregation

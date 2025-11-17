@@ -1,0 +1,4 @@
+---@class EPlayNetMode
+---@field PIE_Standalone int32
+---@field PIE_ListenServer int32
+---@field PIE_Client int32

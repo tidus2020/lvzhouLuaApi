@@ -1,0 +1,8 @@
+---@class UTrueSightAntiCheatStragetyComponent:UTrueSightBaseStragetyComponent
+---@field ChangeBaseCharacterVelocityBuff float
+---@field VisibleBuffTime int32
+---@field VisibleBuffDistance float
+---@field PredictRadius float
+---@field OpponentPredictRadius float
+---@field PredictBuffDist float
+---@field bCheckBorder bool

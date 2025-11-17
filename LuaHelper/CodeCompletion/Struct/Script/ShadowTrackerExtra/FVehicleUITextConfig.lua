@@ -1,0 +1,3 @@
+---@class FVehicleUITextConfig
+---@field WidgetNames ULuaArrayHelper
+---@field Text FString

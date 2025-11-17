@@ -1,0 +1,4 @@
+---@class FPointDamageEvent
+---@field Damage float
+---@field ShotDirection FVector_NetQuantizeNormal
+---@field HitInfo FHitResult

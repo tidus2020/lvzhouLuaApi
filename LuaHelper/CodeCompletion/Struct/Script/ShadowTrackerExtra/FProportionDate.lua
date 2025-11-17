@@ -1,0 +1,2 @@
+---@class FProportionDate
+---@field Prop float

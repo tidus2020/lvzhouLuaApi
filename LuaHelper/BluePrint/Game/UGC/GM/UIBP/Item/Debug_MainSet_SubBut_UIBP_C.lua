@@ -1,0 +1,6 @@
+---@class Debug_MainSet_SubBut_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_SubBut UButton
+---@field Switcher_Subbut UWidgetSwitcher
+---@field Text_ButName UTextBlock
+---@field Text_ButNameSelect UTextBlock

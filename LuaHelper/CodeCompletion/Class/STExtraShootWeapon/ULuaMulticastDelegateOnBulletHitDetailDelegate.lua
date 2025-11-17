@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBulletHitDetailDelegate
+---@field Add:fun(Callback:fun(Bullet:ASTExtraShootWeaponBulletBase,HitData:FBulletHitInfoUploadData,ShootHitData:FLocalShootHitData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Bullet:ASTExtraShootWeaponBulletBase,HitData:FBulletHitInfoUploadData,ShootHitData:FLocalShootHitData),DelegateWrapper:UObject)

@@ -1,0 +1,34 @@
+---@class UPaperFlipbookComponent:UMeshComponent
+---@field GetFlipbookFramerate:fun():float
+---@field GetFlipbookLengthInFrames:fun():int32
+---@field GetFlipbookLength:fun():float
+---@field SetNewTime:fun(NewTime:float)
+---@field GetPlayRate:fun():float
+---@field SetPlayRate:fun(NewRate:float)
+---@field IsLooping:fun():bool
+---@field SetLooping:fun(bNewLooping:bool)
+---@field GetPlaybackPosition:fun():float
+---@field SetPlaybackPosition:fun(NewPosition:float,bFireEvents:bool)
+---@field GetPlaybackPositionInFrames:fun():int32
+---@field SetPlaybackPositionInFrames:fun(NewFramePosition:int32,bFireEvents:bool)
+---@field IsReversing:fun():bool
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field ReverseFromEnd:fun()
+---@field Reverse:fun()
+---@field PlayFromStart:fun()
+---@field Play:fun()
+---@field SetSpriteColor:fun(NewColor:FLinearColor)
+---@field GetFlipbook:fun():UPaperFlipbook
+---@field SetFlipbook:fun(NewFlipbook:UPaperFlipbook):bool
+---@field SourceFlipbook UPaperFlipbook
+---@field Material_DEPRECATED UMaterialInterface
+---@field PlayRate float
+---@field bLooping uint8
+---@field bReversePlayback uint8
+---@field bPlaying uint8
+---@field AccumulatedTime float
+---@field CachedFrameIndex int32
+---@field SpriteColor FLinearColor
+---@field CachedBodySetup UBodySetup
+---@field OnFinishedPlaying ULuaMulticastDelegateOnFinishedPlaying

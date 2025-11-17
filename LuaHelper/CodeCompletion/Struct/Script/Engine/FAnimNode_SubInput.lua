@@ -1,0 +1,2 @@
+---@class FAnimNode_SubInput
+---@field Index int32

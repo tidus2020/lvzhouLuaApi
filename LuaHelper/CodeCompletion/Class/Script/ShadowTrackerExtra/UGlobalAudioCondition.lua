@@ -1,0 +1,2 @@
+---@class UGlobalAudioCondition:UAudioCondition
+---@field OwnerGameState AGameState

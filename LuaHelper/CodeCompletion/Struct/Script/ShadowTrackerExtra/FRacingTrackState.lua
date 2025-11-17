@@ -1,0 +1,6 @@
+---@class FRacingTrackState
+---@field bIsMoving bool
+---@field bIsStopping bool
+---@field LocSplineDist float
+---@field ServerRefreshTime float
+---@field VelHetInfo FRacingVelocityHeightInfo

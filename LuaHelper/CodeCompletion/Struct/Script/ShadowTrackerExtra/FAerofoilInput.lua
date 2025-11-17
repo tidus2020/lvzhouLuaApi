@@ -1,0 +1,15 @@
+---@class FAerofoilInput
+---@field ControlInput FVector
+---@field ThrottleInput float
+---@field LocalThrottleInput float
+---@field bCanRotateBack bool
+---@field bCanRotateBackPitch bool
+---@field RollNotZeroInputTime float
+---@field PitchNotZeroInputTime float
+---@field YawNotZeroInputTime float
+---@field CheckOnFire bool
+---@field OnFireInput bool
+---@field BeforeFireBtnViewRot FRotator
+---@field ControlViewRot FRotator
+---@field bNeedResetAutonomousProxy bool
+---@field bLostSpeedCorrectState bool

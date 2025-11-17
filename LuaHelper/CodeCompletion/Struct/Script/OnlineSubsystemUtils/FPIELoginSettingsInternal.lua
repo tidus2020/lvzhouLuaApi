@@ -1,0 +1,5 @@
+---@class FPIELoginSettingsInternal
+---@field Id FString
+---@field Token FString
+---@field Type FString
+---@field TokenBytes ULuaArrayHelper

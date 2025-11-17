@@ -1,0 +1,2 @@
+---@class FConstraintDescriptor
+---@field Type EConstraintType

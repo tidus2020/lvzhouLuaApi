@@ -1,0 +1,2 @@
+---@class BP_PreciseInteractionComp_C:UPreciseInteractionComponent
+---@field GetLuaModule:fun():FString

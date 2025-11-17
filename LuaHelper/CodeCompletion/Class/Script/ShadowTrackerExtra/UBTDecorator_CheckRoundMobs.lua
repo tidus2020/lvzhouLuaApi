@@ -1,0 +1,5 @@
+---@class UBTDecorator_CheckRoundMobs:UBTDecorator
+---@field CheckRange float
+---@field CheckNum int32
+---@field bIncludeSelf bool
+---@field bIncludeSameType bool

@@ -1,0 +1,2 @@
+---@class UPlatformInterfaceBase:UObject
+---@field AllDelegates ULuaArrayHelper

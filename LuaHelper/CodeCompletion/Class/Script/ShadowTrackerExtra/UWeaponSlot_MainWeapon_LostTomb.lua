@@ -1,0 +1,1 @@
+---@class UWeaponSlot_MainWeapon_LostTomb:UWeaponSlot_MainWeapon

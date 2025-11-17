@@ -1,0 +1,5 @@
+---@class FUTBuffAttachment
+---@field Component USceneComponent
+---@field ComponentEnemy USceneComponent
+---@field SocketName FName
+---@field bShowOnlyFirstPersonView bool

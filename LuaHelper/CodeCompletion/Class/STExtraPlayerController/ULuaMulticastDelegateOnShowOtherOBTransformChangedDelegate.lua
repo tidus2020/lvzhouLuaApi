@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowOtherOBTransformChangedDelegate
+---@field Add:fun(Callback:fun(bEnable:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bEnable:bool),DelegateWrapper:UObject)

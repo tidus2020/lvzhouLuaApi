@@ -1,0 +1,3 @@
+---@class FAIPatrolPointDataMap
+---@field PatrolPointDataMap ULuaMapHelper
+---@field StartPoints ULuaArrayHelper

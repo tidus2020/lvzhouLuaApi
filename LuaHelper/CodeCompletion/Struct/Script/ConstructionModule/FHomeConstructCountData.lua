@@ -1,0 +1,4 @@
+---@class FHomeConstructCountData
+---@field HomeID uint64
+---@field StructureCount uint32
+---@field DecorationCount uint32

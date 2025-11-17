@@ -1,0 +1,2 @@
+---@class UWaypointParam_Evacuate:UWaypointParamBase
+---@field SkillIndex int32

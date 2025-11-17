@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEndSliderMovement
+---@field Add:fun(Callback:fun(InValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InValue:float),DelegateWrapper:UObject)

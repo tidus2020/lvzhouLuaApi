@@ -1,0 +1,2 @@
+---@class ULevelActorContainer:UObject
+---@field Actors ULuaArrayHelper

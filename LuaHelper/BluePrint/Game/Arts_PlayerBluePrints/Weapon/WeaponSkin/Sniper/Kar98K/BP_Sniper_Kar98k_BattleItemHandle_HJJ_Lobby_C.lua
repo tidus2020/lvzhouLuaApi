@@ -1,0 +1,1 @@
+---@class BP_Sniper_Kar98k_BattleItemHandle_HJJ_Lobby_C:UBackpackWeaponHandle

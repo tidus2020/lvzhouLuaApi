@@ -1,0 +1,5 @@
+---@class FLostTomb_PathLimit
+---@field X int32
+---@field Y int32
+---@field Z int32
+---@field W int32

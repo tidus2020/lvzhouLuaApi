@@ -1,0 +1,5 @@
+---@class ETwitterRequestMethod
+---@field TRM_Get int32
+---@field TRM_Post int32
+---@field TRM_Delete int32
+---@field TRM_MAX int32

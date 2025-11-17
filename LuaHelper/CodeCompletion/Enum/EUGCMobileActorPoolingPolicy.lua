@@ -1,0 +1,3 @@
+---@class EUGCMobileActorPoolingPolicy
+---@field None int32
+---@field Policy1 int32

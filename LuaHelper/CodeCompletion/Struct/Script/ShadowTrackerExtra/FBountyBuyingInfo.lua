@@ -1,0 +1,3 @@
+---@class FBountyBuyingInfo
+---@field ItemID int32
+---@field BuyingCount int32

@@ -1,0 +1,3 @@
+---@class UInterpTrackFloatBase:UInterpTrack
+---@field FloatTrack FInterpCurveFloat
+---@field CurveTension float

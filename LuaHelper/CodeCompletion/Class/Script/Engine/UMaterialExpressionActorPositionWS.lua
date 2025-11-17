@@ -1,0 +1,1 @@
+---@class UMaterialExpressionActorPositionWS:UMaterialExpression

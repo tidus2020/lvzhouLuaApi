@@ -1,0 +1,3 @@
+---@class FPickUpGlobalDAndWrapperTableRow
+---@field ID int32
+---@field Template UClass

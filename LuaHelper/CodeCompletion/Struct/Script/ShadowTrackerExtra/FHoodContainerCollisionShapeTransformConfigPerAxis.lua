@@ -1,0 +1,3 @@
+---@class FHoodContainerCollisionShapeTransformConfigPerAxis
+---@field RotateAxis EContainerCollisionRotationAxisType
+---@field RotatePointLocation FVector

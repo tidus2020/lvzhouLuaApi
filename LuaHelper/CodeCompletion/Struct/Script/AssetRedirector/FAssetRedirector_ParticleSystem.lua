@@ -1,0 +1,3 @@
+---@class FAssetRedirector_ParticleSystem
+---@field OriginalObject UParticleSystem
+---@field RedirectedObject UParticleSystem

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPerceptionUpdated
+---@field Add:fun(Callback:fun(UpdatedActors:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UpdatedActors:ULuaArrayHelper),DelegateWrapper:UObject)

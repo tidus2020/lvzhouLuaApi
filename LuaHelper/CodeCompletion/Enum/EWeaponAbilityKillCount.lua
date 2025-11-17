@@ -1,0 +1,4 @@
+---@class EWeaponAbilityKillCount
+---@field CurGameTotalKills int32
+---@field CurGameWeaponKills int32
+---@field HistoryWeaponKills int32

@@ -1,0 +1,3 @@
+---@class EAreaCleanupActorType
+---@field PlayerCharacter int32
+---@field Vehicle int32

@@ -1,0 +1,3 @@
+---@class UMaterialExpressionFeatureLevelSwitch:UMaterialExpression
+---@field Default FExpressionInput
+---@field Inputs FExpressionInput

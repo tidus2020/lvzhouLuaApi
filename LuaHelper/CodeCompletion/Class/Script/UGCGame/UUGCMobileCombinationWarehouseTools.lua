@@ -1,0 +1,4 @@
+---@class UUGCMobileCombinationWarehouseTools:UBlueprintFunctionLibrary
+---@field GetCombinationAssetCatalog fun():ULuaArrayHelper
+---@field LoadAndApplyCombinationPersistentData fun(WorldContext:UObject,SourceAsset:UUGCMobileCombinationPersistentDataAsset)
+---@field MakeAndSaveCombinationPersistentData fun(DestinationAsset:UUGCMobileCombinationPersistentDataAsset,InActor:AUGCMobileCombinationActor)

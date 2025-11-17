@@ -1,0 +1,4 @@
+---@class FUIBtnDetail
+---@field Type int32
+---@field AbsolutePos FVector2D
+---@field AbsoluteSize FVector2D

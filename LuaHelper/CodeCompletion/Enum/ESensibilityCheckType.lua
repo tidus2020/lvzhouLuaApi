@@ -1,0 +1,6 @@
+---@class ESensibilityCheckType
+---@field Int int32
+---@field Float int32
+---@field Boolean int32
+---@field Object int32
+---@field Struct int32

@@ -1,0 +1,3 @@
+---@class FBTAICheckMaxDistanceFromSpawnPointMemory
+---@field SpawnLocation FVector
+---@field MaxMoveDistanceVolumeBox FBox

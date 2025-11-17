@@ -1,0 +1,4 @@
+---@class FScenePayloadBase
+---@field ReadData ULuaArrayHelper
+---@field WriteData ULuaArrayHelper
+---@field bHasError bool

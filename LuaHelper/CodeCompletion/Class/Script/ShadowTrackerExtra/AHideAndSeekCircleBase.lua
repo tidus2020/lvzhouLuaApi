@@ -1,0 +1,7 @@
+---@class AHideAndSeekCircleBase:AActor
+---@field CheckActorInCircle:fun(Character:ASTExtraPlayerCharacter,Radius:float):bool
+---@field BPOnRecycled:fun()
+---@field BPOnRespawned:fun()
+---@field DefaultObjectPoolSize int32
+---@field SpecificActorClass UClass
+---@field ZCheckRange int32

@@ -1,0 +1,7 @@
+---@class ASTExtraOBState:AUAEOBState
+---@field OnRep_RefereeOBState:fun()
+---@field ReportGameBaseInfo:fun(BaseInfo:FGameBaseInfo)
+---@field ServerRPC_SetClientFOV:fun(InFOV:float)
+---@field ServerRPC_SetClientOBState:fun(inRefereeClientState:ERefereeClientState,bGotoState:bool)
+---@field ServerRPC_SetObserveTarget:fun(inNewPlayerUID:uint64)
+---@field RefereeOBState FRefereeObserveState

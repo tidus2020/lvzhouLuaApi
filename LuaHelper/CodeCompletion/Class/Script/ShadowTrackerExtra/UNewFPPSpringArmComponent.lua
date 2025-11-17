@@ -1,0 +1,112 @@
+---@class UNewFPPSpringArmComponent:USpringArmComponent
+---@field UpdateCheckMontageEnd:fun()
+---@field OnAllMontageInstancesEnded:fun()
+---@field OnMontageEndProcess:fun(Montage:UAnimMontage,bInterrupted:bool)
+---@field OnMontageStartProcess:fun(Montage:UAnimMontage)
+---@field ChangeFPPUpperBodyBoneName:fun(NewFPPUpperBodyBoneName:FName)
+---@field SetDisableUpperMeshOffset:fun(bDisable:bool)
+---@field SetUpperMeshFollowCamera_Interp:fun(FollowCameraInterpValue:float,bReset:bool)
+---@field SetForceNeedContainHorizontal:fun(bIsForce:bool)
+---@field RemoveMeshLocationAdditiveInfoByName:fun(InInfoName:FName,InImmediate:bool)
+---@field RemoveMeshLocationAdditiveInfo:fun(InInfo:FNewFPPMeshLocationAdditiveInfo,InImmediate:bool)
+---@field AddMeshLocationAdditiveInfo:fun(InInfo:FNewFPPMeshLocationAdditiveInfo,InImmediate:bool)
+---@field UpdateCurrentMeshLocationAddtive:fun(InDelta:float,InImmediate:bool)
+---@field ForceUpdateCurrentMeshLocationAddtive:fun()
+---@field UpdateDestinMeshLocationAddtive:fun()
+---@field SetEnableMeshLocationAddtive:fun(InEnable:bool,InImmediate:bool)
+---@field SetEnableMeshLocationAddtiveApply:fun(InEnableApply:bool)
+---@field GetMeshAdditiveList:fun(ReturnValue:ULuaArrayHelper)
+---@field GetCurrentMeshLocationAddtive:fun():FVector
+---@field UpdateMeshOffsetInViewPortVector:fun(InForce:bool)
+---@field SetMeshOffsetInViewPortCurve:fun(InOffsetCurve:UCurveVector,InEnableLeaveOffset:bool)
+---@field GetCacheSpringArmTransform:fun(TransformSpace:ERelativeTransformSpace):FTransform
+---@field SetAnimOffsetScale:fun(InLocationScale:float,InRotationScale:float)
+---@field SetMeshesOffsetEnabled:fun(bEnabled:bool)
+---@field GetLowerBodyMesh:fun():USkeletalMeshComponent
+---@field GetUpperBodyMesh:fun():USkeletalMeshComponent
+---@field InitializeWhenBeginPlay:fun()
+---@field PostInitProperties:fun()
+---@field HandleOnAnimInitialized:fun()
+---@field BeginPlay:fun()
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field UpperBodyMeshTag FName
+---@field FPPCameraAnimBoneName FName
+---@field FPPUpperBodyBoneName FName
+---@field AnimRootBoneName FName
+---@field BeforePeekFlagName FName
+---@field AfterPeekFlagName FName
+---@field FPPBoneName_spine_01 FName
+---@field EnableMeshesOffset bool
+---@field EnableLimitUpperMeshRotator bool
+---@field EnableAnimOffset bool
+---@field UpperMeshMaxPitch_Prone float
+---@field UpperMeshMinPitch_Prone float
+---@field UpperMeshPitch_ProneMoveBlendTime float
+---@field UpperMeshPitch_EnterLeaveProneBlendTime float
+---@field UpperMeshPitch_CacheTargetPitchLerpSpeed float
+---@field UseWorldSpaceCalculationTime float
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field NewFPPCamera UNewFPPCameraComponent
+---@field OriginMeshToCameraTransform FTransform
+---@field CacheMeshToCameraTransform FTransform
+---@field bMeshesOffsetEnabled bool
+---@field bLockMeshesRotationEnabled bool
+---@field DelayUnLockMeshesRotationTime float
+---@field DelayUnLockMeshesRotationTime_Counter float
+---@field LowerMeshesOffsetCurve FRuntimeFloatCurve
+---@field LowerMeshesOffsetCurve_Swim FRuntimeFloatCurve
+---@field PitchRotateInterpSpeed float
+---@field LowerMeshesRenderInBasePassMaxPitch float
+---@field bEnableFixSpineForwardCovered bool
+---@field ForwardCoveredCheckBoneName FName
+---@field ForwardCoveredCheckThreshold float
+---@field bIsLowerMeshesRenderInBasePass bool
+---@field ViewRotator FRotator
+---@field SpringArmOffset_RelativeLocation FVector
+---@field AnimPoseSocket_Location FVector
+---@field AnimOffset_Location FVector
+---@field AnimOffset_Rotation FRotator
+---@field NotEffectADS_AnimOffset_Rotation FRotator
+---@field ProneCameraOffset_CacheTargetOffset float
+---@field ProneCameraOffset_EnterLeaveProneBlendTimeCounter float
+---@field StandCameraOffset_CacheTargetOffset float
+---@field StandCameraOffset_EnterLeaveStandBlendTimeCounter float
+---@field UpperMeshPitch_CacheTargetPitch float
+---@field UpperMeshPitch_ProneMoveBlendTimeCounter float
+---@field UpperMeshPitch_EnterLeaveProneBlendTimeCounter float
+---@field bDisableUpperMeshOffset bool
+---@field bEnableAdditivePeekOffset bool
+---@field bForceNeedContainHorizontal bool
+---@field CacheUpperMeshFollowCameraInterpValue float
+---@field CacheUpperMeshRelativePitch float
+---@field CacheUpperMeshRelativeLoc FVector
+---@field EnableUpdateAnimArm bool
+---@field StopUpdateAnimArm int32
+---@field UpdateAnimArmRotScale FVector
+---@field EnableUpdateProneCameraOffset bool
+---@field ProneCameraOffsetCurve UCurveFloat
+---@field ProneCameraOffset_LerpSpeed float
+---@field ProneCameraOffset_EnterLeaveProneBlendTime float
+---@field EnableUpdateStandCameraOffset bool
+---@field StandCameraOffsetCurve UCurveFloat
+---@field StandCameraOffset_LerpSpeed float
+---@field StandCameraOffset_EnterLeaveStandBlendTime float
+---@field CacheRelativeSocketLocation FVector
+---@field CacheRelativeSocketRotation FQuat
+---@field Location_AnimOffsetScale float
+---@field Rotation_AnimOffsetScale float
+---@field MeshOffsetInViewPortCurve UCurveVector
+---@field EnalbeScopeLeaveOffset bool
+---@field MeshOffsetInViewPortVector FVector
+---@field CurrentMeshOffsetInViewPortVector FVector
+---@field MeshOffsetInViewPortVectorSpeed float
+---@field bEnableMeshLocationAddtiveApply bool
+---@field bEnableMeshLocationAddtive bool
+---@field bMeshLocationAddtiveLerpping bool
+---@field MeshLocationAddtiveSpeed float
+---@field CurrentMeshLocationAddtive FVector
+---@field DestinMeshLocationAddtive FVector
+---@field MeshAdditiveList ULuaArrayHelper
+---@field CameraRotatorOffset FRotator
+---@field bActiveCameraRotatorOffset bool
+---@field SpringArmMaxZHeight_Vault float

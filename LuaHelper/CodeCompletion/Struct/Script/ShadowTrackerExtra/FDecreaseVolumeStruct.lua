@@ -1,0 +1,2 @@
+---@class FDecreaseVolumeStruct
+---@field ModifiedAkComps ULuaArrayHelper

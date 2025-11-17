@@ -1,0 +1,2 @@
+---@class UUAESkillAction_DisablePickup:UUAESkillAction
+---@field ActName FString

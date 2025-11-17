@@ -1,0 +1,1 @@
+---@class UBTTaskNode_StopShooting:UBTTaskNode

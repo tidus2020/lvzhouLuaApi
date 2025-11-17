@@ -1,0 +1,3 @@
+---@class EPDRBFSolverType
+---@field Additive int32
+---@field Interpolative int32

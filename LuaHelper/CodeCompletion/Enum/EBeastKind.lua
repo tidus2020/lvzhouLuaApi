@@ -1,0 +1,5 @@
+---@class EBeastKind
+---@field ECT_Normal int32
+---@field ECT_ConsumablesBeast int32
+---@field ECT_WeaponBeast int32
+---@field ECT_EquipmentBeast int32

@@ -1,0 +1,5 @@
+---@class UUAEGMDelegatesMgr:UBlueprintFunctionLibrary
+---@field ReleaseInstance fun()
+---@field GetInstance fun():UUAEGMDelegatesMgr
+---@field InitGameModeProbeDelegate ULuaMulticastDelegateInitGameModeProbeDelegate
+---@field UninitGameModeProbeDelegate ULuaMulticastDelegateUninitGameModeProbeDelegate

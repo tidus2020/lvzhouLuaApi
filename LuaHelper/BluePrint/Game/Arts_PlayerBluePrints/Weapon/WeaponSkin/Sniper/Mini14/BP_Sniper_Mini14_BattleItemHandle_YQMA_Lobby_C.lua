@@ -1,0 +1,1 @@
+---@class BP_Sniper_Mini14_BattleItemHandle_YQMA_Lobby_C:UBackpackWeaponHandle

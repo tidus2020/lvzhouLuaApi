@@ -1,0 +1,4 @@
+---@class USTExtraSCA_SightOffset:USightActionNode
+---@field UpdateSightOffset:fun(NodeOwner:USTextraSightScopeMgr,IsAngle:bool,IsReset:bool)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)

@@ -1,0 +1,2 @@
+---@class UOnHurtEffectHandler:UObject
+---@field ExecuteHurtEffects:fun(Infos:FOnHurtHitInfo,OwnerActor:AActor)

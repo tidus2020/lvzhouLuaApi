@@ -1,0 +1,3 @@
+---@class FExtraHatredConditionItem
+---@field ConditionType EExtraHatredConditionType
+---@field ExtraHatredValue float

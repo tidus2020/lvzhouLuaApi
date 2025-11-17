@@ -1,0 +1,4 @@
+---@class ABattleFieldConfigManager:AActor
+---@field BTFAudioConfigClass UClass
+---@field BTFScoreConfigClass UClass
+---@field BTFVehicleConfigClass UClass

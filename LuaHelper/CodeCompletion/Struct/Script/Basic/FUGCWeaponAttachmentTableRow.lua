@@ -1,0 +1,11 @@
+---@class FUGCWeaponAttachmentTableRow
+---@field KeyID int32
+---@field Muzzle_a ULuaArrayHelper
+---@field Upper_a ULuaArrayHelper
+---@field Stock_a ULuaArrayHelper
+---@field Magazine_a ULuaArrayHelper
+---@field Lower_a ULuaArrayHelper
+---@field UpperSide_a ULuaArrayHelper
+---@field Bullet_a ULuaArrayHelper
+---@field ProposeBulletNum int32
+---@field SlotDatas ULuaArrayHelper

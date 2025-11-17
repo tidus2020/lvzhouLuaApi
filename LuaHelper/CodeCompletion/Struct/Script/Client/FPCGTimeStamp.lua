@@ -1,0 +1,8 @@
+---@class FPCGTimeStamp
+---@field index int32
+---@field clipID int32
+---@field title FString
+---@field priority int32
+---@field startTime int64
+---@field endTime int64
+---@field storyId int32

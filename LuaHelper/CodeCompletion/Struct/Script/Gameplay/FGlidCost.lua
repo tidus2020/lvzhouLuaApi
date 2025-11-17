@@ -1,0 +1,4 @@
+---@class FGlidCost
+---@field cost_item_id int32
+---@field cost_count int32
+---@field own_count int32

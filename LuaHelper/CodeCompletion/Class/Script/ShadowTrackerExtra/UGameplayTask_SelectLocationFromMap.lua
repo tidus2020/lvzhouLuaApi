@@ -1,0 +1,11 @@
+---@class UGameplayTask_SelectLocationFromMap:UUAEGameplayTask
+---@field GetLuaModule:fun():FString
+---@field GamplayTaskCancelSelectLocatioDelegate__DelegateSignature:fun()
+---@field GamplayTaskSelectNormalLocationDelegate__DelegateSignature:fun(ExpectedLocationIndex:int32,NormalLocation:FVector2D)
+---@field GameplayTaskSelectExpectedLocationDelegate__DelegateSignature:fun(ExpectedLocationIndex:int32,NormalLocation:FVector2D)
+---@field ExpectedLocationSelected ULuaMulticastDelegateExpectedLocationSelected
+---@field NormalLocationSelected ULuaMulticastDelegateNormalLocationSelected
+---@field Canceled ULuaMulticastDelegateCanceled
+---@field MarkIconPath FString
+---@field SelectedIconPath FString
+---@field ExpectedLocations ULuaArrayHelper

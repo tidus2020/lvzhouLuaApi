@@ -1,0 +1,24 @@
+---@class ATransportAircraft:AFlightVehicle
+---@field GetFirstDroppingLoc:fun():FVector
+---@field GetDropStrategyArray:fun():ULuaArrayHelper
+---@field GetDropStrategy:fun():UDropStuffStrategy
+---@field SetDropStrategy:fun(Strategy:UDropStuffStrategy)
+---@field OnRep_AirDropOrder:fun()
+---@field OnRep_FlyingParams:fun()
+---@field SetOrder:fun(Order:FAirDropOrder)
+---@field FlyingParam FFlyingParam
+---@field OverrideFlyingSpeed float
+---@field DroppingStuffLocation FVector
+---@field DroppingSpeed float
+---@field LifeSpanAfterDrop float
+---@field LifeSpanDrawAirDropPath float
+---@field AirDropIconID int32
+---@field AirDropMarkDistance int32
+---@field ArriveAirdropLoc ULuaMulticastDelegateArriveAirdropLoc
+---@field Flyaway ULuaMulticastDelegateFlyaway
+---@field AirDropOrder FAirDropOrder
+---@field DropStrategyArray ULuaArrayHelper
+---@field DropStrategy UDropStuffStrategy
+---@field PMComp UProjectileMovementComponent
+---@field GSB AGameStateBase
+---@field AirDropMarkIds ULuaArrayHelper

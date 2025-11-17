@@ -1,0 +1,2 @@
+---@class FEOGShootProjectileIntervalVerifyInfo
+---@field ShootWeapon ASTExtraShootWeapon

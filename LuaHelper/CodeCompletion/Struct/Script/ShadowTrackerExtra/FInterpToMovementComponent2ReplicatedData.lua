@@ -1,0 +1,5 @@
+---@class FInterpToMovementComponent2ReplicatedData
+---@field ReplicatedBehaviourType EInterpToBehaviourType
+---@field ReplicatedCurrentTime float
+---@field ReplicatedTimeMultiplier float
+---@field ReplicatedCurrentDirection float

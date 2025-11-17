@@ -1,0 +1,4 @@
+---@class EMovieSceneBlendType
+---@field Absolute int32
+---@field Additive int32
+---@field Relative int32

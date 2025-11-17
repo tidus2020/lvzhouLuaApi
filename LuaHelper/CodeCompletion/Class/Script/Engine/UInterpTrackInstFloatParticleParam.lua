@@ -1,0 +1,2 @@
+---@class UInterpTrackInstFloatParticleParam:UInterpTrackInst
+---@field ResetFloat float

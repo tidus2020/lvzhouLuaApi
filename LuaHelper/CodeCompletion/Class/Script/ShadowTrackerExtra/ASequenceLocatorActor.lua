@@ -1,0 +1,9 @@
+---@class ASequenceLocatorActor:AActor
+---@field GetNearestPosition:fun(Actor:AActor):float
+---@field StepCount int32
+---@field MaxBoxSide float
+---@field MinBoxSide float
+---@field bCircular bool
+---@field CollisionProfileName FName
+---@field SequenceBinding FActivityLevelSequenceBinding
+---@field LookUpLocator ULuaArrayHelper

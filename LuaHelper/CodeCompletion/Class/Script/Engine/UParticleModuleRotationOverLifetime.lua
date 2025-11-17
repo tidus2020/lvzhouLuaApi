@@ -1,0 +1,3 @@
+---@class UParticleModuleRotationOverLifetime:UParticleModuleRotationBase
+---@field RotationOverLife FRawDistributionFloat
+---@field Scale uint8

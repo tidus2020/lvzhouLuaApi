@@ -1,0 +1,3 @@
+---@class UMovieSceneSkeletalAnimationTrack:UMovieSceneNameableTrack
+---@field AnimationSections ULuaArrayHelper
+---@field bUseLegacySectionIndexBlend bool

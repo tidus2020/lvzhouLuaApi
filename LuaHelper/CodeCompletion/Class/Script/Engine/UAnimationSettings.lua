@@ -1,0 +1,24 @@
+---@class UAnimationSettings:UDeveloperSettings
+---@field CompressCommandletVersion int32
+---@field KeyEndEffectorsMatchNameArray ULuaArrayHelper
+---@field DefaultCompressionAlgorithm UClass
+---@field RotationCompressionFormat AnimationCompressionFormat
+---@field TranslationCompressionFormat AnimationCompressionFormat
+---@field MaxCurveError float
+---@field AlternativeCompressionThreshold float
+---@field ForceRecompression bool
+---@field bOnlyCheckForMissingSkeletalMeshes bool
+---@field bForceBelowThreshold bool
+---@field bFirstRecompressUsingCurrentOrDefault bool
+---@field bRaiseMaxErrorToExisting bool
+---@field bTryFixedBitwiseCompression bool
+---@field bTryPerTrackBitwiseCompression bool
+---@field bTryLinearKeyRemovalCompression bool
+---@field bTryIntervalKeyRemoval bool
+---@field bEnablePerformanceLog bool
+---@field bStripAnimationDataOnDedicatedServer bool
+---@field AnimUpdateRateDistanceFactorThesholdsBelow60FPS ULuaArrayHelper
+---@field AnimUpdateRateDistanceFactorThesholdsIn60FPS ULuaArrayHelper
+---@field AnimUpdateRateDistanceFactorThesholdsIn90FPS ULuaArrayHelper
+---@field AnimUpdateRateDistanceFactorThesholdsIn120FPS ULuaArrayHelper
+---@field AnimUpdateRateDistanceFactorThesholdsInPC ULuaArrayHelper

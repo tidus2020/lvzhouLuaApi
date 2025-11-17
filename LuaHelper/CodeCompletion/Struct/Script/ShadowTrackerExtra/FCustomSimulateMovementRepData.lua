@@ -1,0 +1,11 @@
+---@class FCustomSimulateMovementRepData
+---@field bIsFlyBoardOnWater bool
+---@field JumpedCount uint8
+---@field CustomMoveFlag uint8
+---@field CurveTime float
+---@field CurveIdx int32
+---@field BaseLocation FVector
+---@field BaseRotation FRotator
+---@field CurveRelativeYaw float
+---@field MovementBase UPrimitiveComponent
+---@field BoneName FName

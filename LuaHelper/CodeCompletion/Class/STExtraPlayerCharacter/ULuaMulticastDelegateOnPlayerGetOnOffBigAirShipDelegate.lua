@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerGetOnOffBigAirShipDelegate
+---@field Add:fun(Callback:fun(Ship:AActor,bOn:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Ship:AActor,bOn:bool),DelegateWrapper:UObject)

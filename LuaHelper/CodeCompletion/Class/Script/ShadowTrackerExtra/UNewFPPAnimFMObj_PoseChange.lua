@@ -1,0 +1,33 @@
+---@class UNewFPPAnimFMObj_PoseChange:USTExtraAnimFMObj_MoveState
+---@field OnPerspectiveChangeEvent:fun(isFPP:bool)
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field NewFPPSprintCom UNewFPPSpringArmComponent
+---@field ChangeState FNewFPPPoseChange
+---@field ChangeState_Scope FNewFPPPoseChange
+---@field StandOffset FTransform
+---@field CrouchOffset FTransform
+---@field ProneOffset FTransform
+---@field Spine_StandOffset FTransform
+---@field Spine_CrouchOffset FTransform
+---@field Spine_ProneOffset FTransform
+---@field StandToCrouchCurve UCurveFloat
+---@field StandToProneCurve UCurveFloat
+---@field CrouchToStandCurve UCurveFloat
+---@field CrouchToProneCurve UCurveFloat
+---@field ProneToStandCurve UCurveFloat
+---@field ProneToCrouchCurve UCurveFloat
+---@field bIsInForceNewFPPMode bool
+---@field OldStandOffset FTransform
+---@field OldCrouchOffset FTransform
+---@field OldProneOffset FTransform
+---@field b_SwitchingPoseTransform bool
+---@field InterpOffsetSpeed_Switching float
+---@field InterpOffsetSpeed_Immidiately float
+---@field SwitchingPoseLocationFactor float
+---@field FinalOffset_Location FVector
+---@field FinalOffset_Rotator FRotator
+---@field SpineOffset_Location FVector
+---@field SpineOffset_Rotator FRotator
+---@field SwitchOffsetTimeCounter float
+---@field SwitchOffsetStartPoseType ECharacterPoseType
+---@field SwitchOffsetEndPoseType ECharacterPoseType

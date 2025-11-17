@@ -1,0 +1,11 @@
+---@class UPESkillTask_CameraShake:UPESkillTaskBase
+---@field CameraShakeType EPESkillCameraShakeType
+---@field CustomShakeClass UClass
+---@field CameraShakeScale float
+---@field TargetType EPESkillCameraShakeTargetType
+---@field ApplyDistance float
+---@field CameraShakeRandom FSoftClassPath
+---@field CameraShakeAxisX FSoftClassPath
+---@field CameraShakeAxisY FSoftClassPath
+---@field ShakeControllers ULuaArrayHelper
+---@field ShakeClass UClass

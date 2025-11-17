@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTextBlockTextChangeDelegate
+---@field Add:fun(Callback:fun(TextChanged:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TextChanged:FText),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UActorLocationGetterInterface:UInterface
+---@field GetActorLocation:fun(Actor:AActor):FVector

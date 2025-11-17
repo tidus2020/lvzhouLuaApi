@@ -1,0 +1,3 @@
+---@class UPEBuffWeaponAttributeModify:UPEBuffEffectBase
+---@field AttributeModify FPESkillAttributeItem
+---@field ChangeWeaponAttrTasks ULuaArrayHelper

@@ -1,0 +1,15 @@
+---@class UVACTask_NewAcceleration:UVehicleAntiCheatTask
+---@field HandleCheckFail:fun(DSFail:bool,InDSTime:float):bool
+---@field DSRecordVel:fun(InDSTime:float)
+---@field DSRecordMove:fun(InDSTime:float)
+---@field OnClientMove:fun(InClientTime:float,InClientPos:FVector,InClientVelocity:FVector,InClientAngularVelocity:FVector)
+---@field OnDriverChanged:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter)
+---@field StratageIndex int32
+---@field MaxAccelerationSpeed float
+---@field CheckInterval float
+---@field DSRecordInterval float
+---@field BothTimeCheckTimeThreshold float
+---@field VehicleNewAccelerationNoActorHitInLastFewSeconds float
+---@field VehicleNewAccelerationClearClientStateNoUploadDataThreshold float
+---@field BaseWheeledMovementComponent USTExtraBaseWheeledMovementComponent
+---@field MyVehicleOwner ASTExtraVehicleBase

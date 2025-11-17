@@ -1,0 +1,4 @@
+---@class ESlateEventType
+---@field HandleMouseButtonDownEvent int32
+---@field HandleMouseButtonUpEvent int32
+---@field HandleMouseMoveEvent int32

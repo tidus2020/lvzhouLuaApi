@@ -1,0 +1,10 @@
+---@class USsfSceneImportOptionsStaticMesh:UObject
+---@field StaticMeshLODGroup FName
+---@field bAutoGenerateCollision uint8
+---@field bRemoveDegenerates uint8
+---@field bBuildAdjacencyBuffer uint8
+---@field bBuildReversedIndexBuffer uint8
+---@field bGenerateLightmapUVs uint8
+---@field bUseHighPrecisionTangentBasis uint8
+---@field NormalImportMethod ESsfNormalImportMethod
+---@field NormalGenerationMethod ESsfNormalGenerationMethod

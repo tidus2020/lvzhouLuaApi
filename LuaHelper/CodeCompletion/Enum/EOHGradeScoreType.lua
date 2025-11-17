@@ -1,0 +1,6 @@
+---@class EOHGradeScoreType
+---@field OHGST_GPU int32
+---@field OHGST_Memory int32
+---@field OHGST_CPUCore int32
+---@field OHGST_CPUFreq int32
+---@field OHGST_MAX int32

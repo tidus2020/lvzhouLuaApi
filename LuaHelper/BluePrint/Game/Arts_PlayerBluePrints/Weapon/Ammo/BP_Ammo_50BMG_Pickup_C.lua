@@ -1,0 +1,3 @@
+---@class BP_Ammo_50BMG_Pickup_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field SM_Ammo_50BMG UStaticMeshComponent

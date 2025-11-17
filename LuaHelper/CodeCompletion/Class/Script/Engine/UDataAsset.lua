@@ -1,0 +1,2 @@
+---@class UDataAsset:UObject
+---@field NativeClass UClass

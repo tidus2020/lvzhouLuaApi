@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVoiceCheckShowGlassImage
+---@field Add:fun(Callback:fun(Pos:FVector,Alpha:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Pos:FVector,Alpha:float),DelegateWrapper:UObject)

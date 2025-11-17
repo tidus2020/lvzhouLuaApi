@@ -1,0 +1,6 @@
+---@class UFeatureCustomModuleBP:UFeatureCustomModule
+---@field Tick_Internal_BP:fun(DeltaTime:float)
+---@field OnRecycled_BP:fun(Owner:AActor)
+---@field OnRespawned_BP:fun(Owner:AActor)
+---@field OnDestroyed_BP:fun(Owner:AActor)
+---@field Init_BP:fun(Owner:AActor)

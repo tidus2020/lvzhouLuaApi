@@ -1,0 +1,6 @@
+---@class ULaserSeekAndLockCrossHairComponent:USeekAndLockCrossHairComponent
+---@field LocalDrawWeaponCrosshair:fun(InCrossHairData:ULuaArrayHelper,WeaponHudWidget:UHUDWidgetBase,DeltaTime:float):ULuaArrayHelper
+---@field DrawHUD:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas)
+---@field CrossHairDataStage2 ULuaArrayHelper
+---@field CrossHairDataStage3 ULuaArrayHelper
+---@field LaserSeekAndLockComp ULaserSeekAndLockWeaponComponent

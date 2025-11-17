@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_QuickSign:UEventDataCollectionKeys
+---@field GetPosition fun(ReturnValue:FString)
+---@field GetValue fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

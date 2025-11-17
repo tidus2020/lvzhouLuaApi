@@ -1,0 +1,3 @@
+---@class FSledBoxServerSavedMoves
+---@field BoxLocation FVector
+---@field SledLocation FVector

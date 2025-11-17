@@ -1,0 +1,27 @@
+---@class UActivityFakePossessMultiplyComponent:UActorComponent
+---@field OnRep_CurrentPossessHandleComp:fun()
+---@field OnRep_CurrentPossessHandleActor:fun()
+---@field ForwardOnUnPossessWithReason:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason)
+---@field ForwardOnUnPossess:fun(PC:ASTExtraPlayerController)
+---@field ForwardOnPossess:fun(PC:ASTExtraPlayerController)
+---@field HasAuthority:fun():bool
+---@field GetPossessComp:fun(Character:ASTExtraBaseCharacter):UActivityFakePossessComponent
+---@field GetPossessActor:fun(Character:ASTExtraBaseCharacter):AActor
+---@field AddPossessActor:fun(PossessActor:AActor)
+---@field FakeUnPossessWithDettach:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason)
+---@field FakePossessWithAttach:fun(PC:ASTExtraPlayerController,AttachScene:USceneComponent,SocketName:FName,bMulticastToClient:bool,SpecifyPossess:UObject):bool
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter,SpecifyPossess:UObject):bool
+---@field FakeUnPossess:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason)
+---@field FakePossess:fun(PC:ASTExtraPlayerController,SpecifyPossess:UObject):bool
+---@field OnPossess ULuaMulticastDelegateOnPossess
+---@field OnUnPossess ULuaMulticastDelegateOnUnPossess
+---@field OnUnPossessWithReason ULuaMulticastDelegateOnUnPossessWithReason
+---@field CurrentPossessHandleActor ULuaArrayHelper
+---@field PlayerKey2PossessActerCache ULuaMapHelper
+---@field CurrentPossessHandleComp ULuaArrayHelper
+---@field DefaultObjectPool int32
+---@field PossessMode EPossessMode
+---@field PossessHandleActorClass UClass
+---@field bNeedAttachToOwner bool
+---@field PossessHandleCompClass UClass
+---@field CustomNetRelevantClass UClass

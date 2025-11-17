@@ -1,0 +1,4 @@
+---@class FLandscapeSplineSegmentConnection
+---@field ControlPoint ULandscapeSplineControlPoint
+---@field TangentLen float
+---@field SocketName FName

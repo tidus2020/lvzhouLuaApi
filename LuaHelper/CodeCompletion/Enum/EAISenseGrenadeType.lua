@@ -1,0 +1,6 @@
+---@class EAISenseGrenadeType
+---@field ExplosionGrenade int32
+---@field BurningGrenade int32
+---@field SmokingGrenade int32
+---@field FlashBomb int32
+---@field Grenade_MaxNum int32

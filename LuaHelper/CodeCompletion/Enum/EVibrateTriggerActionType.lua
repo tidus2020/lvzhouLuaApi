@@ -1,0 +1,5 @@
+---@class EVibrateTriggerActionType
+---@field EVibrateTriggerActionType_None int32
+---@field EVibrateTriggerActionType_Onece int32
+---@field EVibrateTriggerActionType_Start int32
+---@field EVibrateTriggerActionType_Stop int32

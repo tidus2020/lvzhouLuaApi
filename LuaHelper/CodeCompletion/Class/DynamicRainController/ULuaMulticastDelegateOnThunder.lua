@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnThunder
+---@field Add:fun(Callback:fun(angle:float,distance:float,OnlySound:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(angle:float,distance:float,OnlySound:bool),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FSimpleSpherePersistentChecker
+---@field TargetComponent UPrimitiveComponent
+---@field Sphere FSimpleCollisionSphere
+---@field PassedTime float

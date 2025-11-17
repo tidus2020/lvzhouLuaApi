@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnedPercent
+---@field Add:fun(Callback:fun(SpawnedPercent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnedPercent:float),DelegateWrapper:UObject)

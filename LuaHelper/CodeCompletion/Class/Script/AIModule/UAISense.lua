@@ -1,0 +1,6 @@
+---@class UAISense:UObject
+---@field DefaultExpirationAge float
+---@field NotifyType EAISenseNotifyType
+---@field bWantsNewPawnNotification uint8
+---@field bAutoRegisterAllPawnsAsSources uint8
+---@field PerceptionSystemInstance UAIPerceptionSystem

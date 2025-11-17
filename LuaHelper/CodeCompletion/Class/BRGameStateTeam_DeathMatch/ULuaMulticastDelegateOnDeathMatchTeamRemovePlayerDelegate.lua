@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeathMatchTeamRemovePlayerDelegate
+---@field Add:fun(Callback:fun(PlayerKey:uint32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:uint32),DelegateWrapper:UObject)

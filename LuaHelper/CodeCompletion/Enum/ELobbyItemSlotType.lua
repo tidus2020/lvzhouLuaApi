@@ -1,0 +1,13 @@
+---@class ELobbyItemSlotType
+---@field DefaultSlot int32
+---@field ShipHead_socket int32
+---@field ShipTail_socket int32
+---@field ShipBothSides_socket int32
+---@field ShipWake_socket int32
+---@field VehicleWheel_socket int32
+---@field VehicleTail_socket int32
+---@field VehicleBumper_socket int32
+---@field VehicleEmitter_socket int32
+---@field VehicleTattoo_socket int32
+---@field FrontPlate_socket int32
+---@field BackPlate_socket int32

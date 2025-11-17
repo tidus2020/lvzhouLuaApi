@@ -1,0 +1,2 @@
+---@class UUAEAddPickUpWrapperPCCollisionCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

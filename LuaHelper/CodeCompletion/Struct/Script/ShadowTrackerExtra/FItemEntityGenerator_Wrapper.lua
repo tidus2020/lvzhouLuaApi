@@ -1,0 +1,6 @@
+---@class FItemEntityGenerator_Wrapper
+---@field bApplyPickUpTrace bool
+---@field IsForceNotTrainingMode bool
+---@field WrapperItemLifeSpan float
+---@field WrapperNetCullDistanceSquared float
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType

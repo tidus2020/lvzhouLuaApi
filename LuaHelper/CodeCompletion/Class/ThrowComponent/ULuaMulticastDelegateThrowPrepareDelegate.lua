@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateThrowPrepareDelegate
+---@field Add:fun(Callback:fun(ThrowComponent:UThrowComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ThrowComponent:UThrowComponent),DelegateWrapper:UObject)

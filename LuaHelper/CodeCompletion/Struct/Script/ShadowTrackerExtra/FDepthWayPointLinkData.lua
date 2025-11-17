@@ -1,0 +1,3 @@
+---@class FDepthWayPointLinkData
+---@field LinkTag FName
+---@field Weight int32

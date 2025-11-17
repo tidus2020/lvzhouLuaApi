@@ -1,0 +1,1 @@
+---@class BattleItemHandle_ZGSJ_BP_Hair_1170_KONE_C:BattleItemHandle_AvatarBP_C

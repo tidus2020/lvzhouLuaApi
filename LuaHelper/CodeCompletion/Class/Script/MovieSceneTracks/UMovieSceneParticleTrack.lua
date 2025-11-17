@@ -1,0 +1,2 @@
+---@class UMovieSceneParticleTrack:UMovieSceneNameableTrack
+---@field ParticleSections ULuaArrayHelper

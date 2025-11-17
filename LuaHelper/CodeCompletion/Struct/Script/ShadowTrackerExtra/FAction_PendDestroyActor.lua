@@ -1,0 +1,2 @@
+---@class FAction_PendDestroyActor
+---@field DestroyActor AActor

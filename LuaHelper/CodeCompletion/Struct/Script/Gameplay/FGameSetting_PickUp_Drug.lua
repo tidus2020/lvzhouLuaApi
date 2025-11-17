@@ -1,0 +1,7 @@
+---@class FGameSetting_PickUp_Drug
+---@field MedicalTreatment int32
+---@field Bandage int32
+---@field PainKiller int32
+---@field Adrenaline int32
+---@field EnergyDrink int32
+---@field FirstAidKit int32

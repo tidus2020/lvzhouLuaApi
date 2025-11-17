@@ -1,0 +1,4 @@
+---@class FRecentFlyDirTrend
+---@field Direction FVector2D
+---@field PersistTime FVector2D
+---@field ActiveDirCnt float

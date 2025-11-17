@@ -1,0 +1,8 @@
+---@class FSwimFlipperNetSyncData
+---@field bIsWearingFlipper bool
+---@field bIsInJumpCD bool
+---@field JumpCDTotalTime float
+---@field JumpCDFinishedTime float
+---@field bIsInDashCD bool
+---@field DashCDTotalTime float
+---@field DashCDFinishedTime float

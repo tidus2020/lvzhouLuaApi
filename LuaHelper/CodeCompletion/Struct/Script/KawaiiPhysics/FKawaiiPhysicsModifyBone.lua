@@ -1,0 +1,16 @@
+---@class FKawaiiPhysicsModifyBone
+---@field BoneRef FBoneReference
+---@field ParentIndex int32
+---@field ChildIndexs ULuaArrayHelper
+---@field PhysicsSettings FKawaiiPhysicsSettings
+---@field Location FVector
+---@field PrevLocation FVector
+---@field PrevRotation FQuat
+---@field PoseLocation FVector
+---@field PoseRotation FQuat
+---@field PoseScale FVector
+---@field PrevPoseLocation FVector
+---@field PrevPoseRotation FQuat
+---@field LengthFromRoot float
+---@field bDummy bool
+---@field bSkipSimulate bool

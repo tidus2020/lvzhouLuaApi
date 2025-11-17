@@ -1,0 +1,60 @@
+---@class BP_EagleWatchPlayerSeal_C:AActor
+---@field PlayerOutOfView:fun(InPlayerKey:FString,InCenter:FVector)
+---@field CheckCanDrop:fun(NewParam:ASTExtraPlayerController):bool
+---@field RenameEagleName:fun(NewParam:FString):FString
+---@field CheckCanDancer:fun(NewParam1:ASTExtraPlayerController):bool
+---@field FindOtherPawnIn:fun(NewParam1:ASTExtraPlayerController):bool
+---@field DelayTransfromIllegalPlayer:fun()
+---@field ClearAlawysLoaded:fun()
+---@field SetTranserEnable:fun()
+---@field CheckCanTransfer:fun(NewParam:ASTExtraPlayerController):bool
+---@field SetTransferIllegalPlayerLocation:fun(NewParam:ASTExtraPlayerController,illegalKey:FString):bool
+---@field EmptyShowingMapMarkList:fun()
+---@field EmptyAllMarkList:fun()
+---@field NoEaglePlayerHideBigMapExplain:fun()
+---@field CheckPlayerIllegalList:fun()
+---@field ShowBigMapExplain:fun()
+---@field ServeProcessData:fun(PC:AActor,Param:FUAEBlackboardParameter)
+---@field RecordIlegalPlayer:fun(InPlayerKey:FString)
+---@field EmptyMarkList:fun()
+---@field ShowMarkMap:fun(IlegalPlayer:ASTExtraBaseCharacter)
+---@field HideMarkMap:fun(IlegalPlayer:ASTExtraBaseCharacter)
+---@field CheckIlegalPlayer:fun(Key:FString)
+---@field CountDistance:fun(player1:ASTExtraBaseCharacter,player2:ASTExtraBaseCharacter):float
+---@field GetIlegalPlayer:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field DropItemFailed__DelegateSignature:fun(NewParam:FString)
+---@field DropItemSucceed__DelegateSignature:fun()
+---@field RayDancerFailed__DelegateSignature:fun(RequireID:FString)
+---@field DefaultSceneRoot USceneComponent
+---@field MinDistance float
+---@field CurMapInstanceID int32
+---@field MapTypeID int32
+---@field DispatchList ULuaArrayHelper
+---@field IntipsPlayerMap ULuaArrayHelper
+---@field UIName FName
+---@field IlegalHandle FTimerHandle
+---@field PlayerIllegalKey ULuaArrayHelper
+---@field MapmarkList ULuaMapHelper
+---@field willDestroy bool
+---@field ExtraUIName FName
+---@field OBExtraUIName FName
+---@field IsShowBigMapMark bool
+---@field IsShowMark bool
+---@field IsShowOBMark bool
+---@field ShowingMapMarkList ULuaArrayHelper
+---@field EagleAirAttack AActor
+---@field EagleAirAttackTips int32
+---@field MaxTraceNum int32
+---@field TransferCD float
+---@field CanTransfer bool
+---@field TransforLocation FVector
+---@field TransferInfo FString
+---@field RayDancerFailed ULuaMulticastDelegate
+---@field ReplayUIName FName
+---@field CurReplayPawn ASTExtraPlayerCharacter
+---@field DropItemSucceed ULuaMulticastDelegate
+---@field DropItemFailed ULuaMulticastDelegate
+---@field PlayerDetail ULuaArrayHelper

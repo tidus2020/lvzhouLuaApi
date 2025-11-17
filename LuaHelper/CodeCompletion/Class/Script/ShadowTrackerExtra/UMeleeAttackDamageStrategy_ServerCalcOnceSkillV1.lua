@@ -1,0 +1,1 @@
+---@class UMeleeAttackDamageStrategy_ServerCalcOnceSkillV1:UMeleeAttackDamageStrategyBase

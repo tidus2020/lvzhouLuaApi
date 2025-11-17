@@ -1,0 +1,8 @@
+---@class UProjectileActionEffect_Particle:UProjectileActionEffectBase
+---@field ParticleTemplate UParticleSystem
+---@field bAdjustParticleScale bool
+---@field ParticleScale FVector
+---@field bAttachToHitActor bool
+---@field DestroyTime float
+---@field RotateType EParticleRotateType
+---@field ParticleCustomRotation FRotator

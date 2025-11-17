@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerSendBattleResult
+---@field Add:fun(Callback:fun(Reason:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Reason:FString),DelegateWrapper:UObject)

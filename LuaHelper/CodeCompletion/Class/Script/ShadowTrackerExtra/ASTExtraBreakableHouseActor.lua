@@ -1,0 +1,15 @@
+---@class ASTExtraBreakableHouseActor:ASTExtraHouseActor
+---@field ClearRCR:fun()
+---@field HouseExplosionClientSimulate:fun()
+---@field HouseExplosion:fun()
+---@field OnRep_IsBroken:fun(prevIsBroken:bool)
+---@field SendBrokenNetMulticastRPC:fun()
+---@field RegisterAsRegionObject:fun()
+---@field NetCullDIstanceMeters float
+---@field AirAttackPos FVector
+---@field BrokenMesh UStaticMesh
+---@field TraceHeight float
+---@field bMarked bool
+---@field bIsBroken bool
+---@field OnHouseBroken ULuaMulticastDelegateOnHouseBroken
+---@field OnHouseBrokenClient ULuaMulticastDelegateOnHouseBrokenClient

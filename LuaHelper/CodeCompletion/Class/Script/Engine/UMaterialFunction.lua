@@ -1,0 +1,15 @@
+---@class UMaterialFunction:UObject
+---@field StateId FGuid
+---@field ParentFunction UMaterialFunction
+---@field Description FString
+---@field bExposeToLibrary uint8
+---@field bUseFullPrecision uint8
+---@field LibraryCategories_DEPRECATED ULuaArrayHelper
+---@field LibraryCategoriesText ULuaArrayHelper
+---@field FunctionExpressions ULuaArrayHelper
+---@field FunctionEditorComments ULuaArrayHelper
+---@field PreViewMaterial UMaterial
+---@field bReentrantFlag uint8
+---@field CombinedInputTypes uint32
+---@field CombinedOutputTypes uint32
+---@field ThumbnailInfo UThumbnailInfo

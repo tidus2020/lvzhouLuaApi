@@ -1,0 +1,8 @@
+---@class FAnimNode_TwistCorrectiveNode
+---@field BaseFrame FReferenceBoneFrame
+---@field TwistFrame FReferenceBoneFrame
+---@field TwistPlaneNormalAxis FAxis
+---@field RangeMax float
+---@field RemappedMin float
+---@field RemappedMax float
+---@field Curve FAnimCurveParam

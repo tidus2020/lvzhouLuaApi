@@ -1,0 +1,1 @@
+---@class BP_Sniper_Mk14_BattleItemHandle_SSJHB_Lobby_C:UBackpackWeaponHandle

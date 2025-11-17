@@ -1,0 +1,6 @@
+---@class FUGCDropItemStrategyBase
+---@field DropItemListGeneratorSelector FUGCDropItemListGeneratorSelector
+---@field DropItemPositionGeneratorSelector FUGCDropItemPositionGeneratorSelector
+---@field DropItemEntityGeneratorSelector FUGCDropItemEntityGeneratorSelector
+---@field DropTraceMethodSelector FUGCDropTraceMethodSelector
+---@field DropItemPerformanceSelector FUGCDropItemPerformanceSelector

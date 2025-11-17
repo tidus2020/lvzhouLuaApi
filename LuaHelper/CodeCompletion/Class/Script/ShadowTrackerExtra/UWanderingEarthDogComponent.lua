@@ -1,0 +1,12 @@
+---@class UWanderingEarthDogComponent:UActorComponent
+---@field TryOperatePetDog:fun(InUIOperateType:int32)
+---@field OnRep_DogChange:fun()
+---@field GetPetDog:fun():ACharacter
+---@field HavePetDog:fun():bool
+---@field SetPetDog:fun(InPetDog:ACharacter)
+---@field SetDogIconVisibility:fun(bShow:bool)
+---@field ServerSetDogIconVisibility:fun(bShow:bool)
+---@field ServerTryOperatePetDog:fun(InUIOperateType:int32)
+---@field bHaveDog bool
+---@field PetDog ACharacter
+---@field DogLocation FVector

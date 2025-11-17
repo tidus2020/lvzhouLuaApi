@@ -1,0 +1,3 @@
+---@class USpriteText:UDataAsset
+---@field Texts ULuaArrayHelper
+---@field UniformScale float

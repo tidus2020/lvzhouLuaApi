@@ -1,0 +1,6 @@
+---@class EPlayerMoveState
+---@field Default int32
+---@field ByFlyingVehicle int32
+---@field ByFloatVehicle int32
+---@field ByLandVehicle int32
+---@field OnFoot int32

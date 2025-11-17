@@ -1,0 +1,24 @@
+---@class APetCapture:AActor
+---@field SetSceneCaptureState:fun(bIsOpen:bool)
+---@field ShowCat:fun()
+---@field HideCat:fun()
+---@field AddCurMeshRotator:fun(Step:float)
+---@field StopPlayAnim:fun()
+---@field AsyncLoadAnimCb:fun(AsyncIndex:int32,bLooping:bool)
+---@field PlayPetAnim:fun(AnimIndex:int32,bLooping:bool)
+---@field AsyncLoadMatCb:fun(AsyncIndex:int32)
+---@field AsyncLoadMeshCb:fun(AsyncIndex:int32)
+---@field ChangePetMat:fun(Path:FString)
+---@field ChangePetMesh:fun(Path:FString)
+---@field AsynLoadResCallback:fun()
+---@field Capture2D USceneCaptureComponent2D
+---@field SkMesh USkeletalMeshComponent
+---@field StMesh UStaticMeshComponent
+---@field TextureTarget UTextureRenderTarget2D
+---@field AsyncMeshIndex int32
+---@field AsyncAnimIndex int32
+---@field AsyncMatIndex int32
+---@field AnimPath FSoftObjectPath
+---@field MeshPath FSoftObjectPath
+---@field MatPath FSoftObjectPath
+---@field PetMatPath FString

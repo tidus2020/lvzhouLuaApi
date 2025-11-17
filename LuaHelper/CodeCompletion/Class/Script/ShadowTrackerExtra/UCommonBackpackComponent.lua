@@ -1,0 +1,26 @@
+---@class UCommonBackpackComponent:UBaseBackpackComponent
+---@field OnMergeItem:fun(ItemDefineID:FItemDefineID,OldCount:int32,MergeCount:int32)
+---@field CanMergeItem:fun(ItemDefineID:FItemDefineID,CountNow:int32,MergeCount:int32):int32
+---@field IsItemUnique:fun(TypeSpecificID:int32):bool
+---@field IsItemCanMerge:fun(TypeSpecificID:int32):bool
+---@field IsShowInBackpack:fun(TypeSpecificID:int32):bool
+---@field GetBackpackType:fun():EBackpackType
+---@field TickReplicateItems:fun()
+---@field ServerTellBackpackIsReplicated:fun()
+---@field OnRep_SlotAdditionalData:fun()
+---@field OnRep_BackpackComponent:fun()
+---@field OnInitBackpack:fun()
+---@field GetItemEquipingSlot:fun(DefineID:FItemDefineID):FName
+---@field GetDisableEquipSlots:fun():ULuaArrayHelper
+---@field SetEquipSlotEnable:fun(SlotName:FName,bEnable:bool)
+---@field ItemCanEquipToSlot:fun(TypeSpecificID:int32,SlotName:FName):bool
+---@field CommonUnEquipItem:fun(SlotName:FName,bForce:bool):bool
+---@field CommonEquipItem:fun(SlotName:FName,DefineID:FItemDefineID):bool
+---@field CommonCanUseItem:fun(DefineID:FItemDefineID,Reason:EBattleItemUseReason):bool
+---@field ItemOperationInfoDelegate ULuaMulticastDelegateItemOperationInfoDelegate
+---@field BackpackSlotDisableChangeDelegate ULuaMulticastDelegateBackpackSlotDisableChangeDelegate
+---@field BackpackCommonBattleItem UBackpackCommonBattleItem
+---@field bHasBeenInitialized bool
+---@field BackpackComponent UBackpackComponent
+---@field SlotAdditionalData FItemEquipSlots_AdditionalData
+---@field OldSlotAdditionalData FItemEquipSlots_AdditionalData

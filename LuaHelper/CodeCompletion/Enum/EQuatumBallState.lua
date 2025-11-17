@@ -1,0 +1,5 @@
+---@class EQuatumBallState
+---@field QBS_Move int32
+---@field QBS_Virtual int32
+---@field QBS_Block int32
+---@field QBS_Stop int32

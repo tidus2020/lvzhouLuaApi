@@ -1,0 +1,3 @@
+---@class FClick_ExcuteFunctionName
+---@field CustomFunctionName FName
+---@field LocalFunction UFunction

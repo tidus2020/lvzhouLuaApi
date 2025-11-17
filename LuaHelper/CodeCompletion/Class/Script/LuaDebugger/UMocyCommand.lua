@@ -1,0 +1,5 @@
+---@class UMocyCommand:UBlueprintFunctionLibrary
+---@field CheckLuaReflectHash fun(InPaths:ULuaArrayHelper)
+---@field CheckBPClass fun(InPaths:ULuaArrayHelper,bCheckName:bool,bCheckField:bool)
+---@field CheckTexture fun(InPaths:ULuaArrayHelper)
+---@field ListWidgetCount fun(InPaths:ULuaArrayHelper,bPercent:bool)

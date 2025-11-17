@@ -1,0 +1,4 @@
+---@class EConsoleForGamepadLabels
+---@field None int32
+---@field XBoxOne int32
+---@field PS4 int32

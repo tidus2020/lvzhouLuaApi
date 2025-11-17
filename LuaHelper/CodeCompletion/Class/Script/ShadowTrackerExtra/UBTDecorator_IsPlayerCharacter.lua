@@ -1,0 +1,2 @@
+---@class UBTDecorator_IsPlayerCharacter:UBTDecorator
+---@field BlackBoardKey FBlackboardKeySelector

@@ -1,0 +1,6 @@
+---@class FFractureMaterial
+---@field UVScale FVector2D
+---@field UVOffset FVector2D
+---@field Tangent FVector
+---@field UAngle float
+---@field InteriorElementIndex int32

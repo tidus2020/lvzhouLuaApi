@@ -1,0 +1,13 @@
+---@class FAnimVehParamList
+---@field IsLeanOut bool
+---@field IsDriver bool
+---@field IsSwitchingSeat bool
+---@field IsIdleAnimReplaced bool
+---@field VacateHight float
+---@field IsVehicleMotorbike bool
+---@field VehViewRotation FRotator
+---@field VehMoveVelocity FVector
+---@field SeatWeaponHoldType EVHSeatWeaponHoldType
+---@field SeatSpecialType EVHSeatSpecialType
+---@field VehicleType ESTExtraVehicleType
+---@field LeanOutPercentage float

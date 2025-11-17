@@ -1,0 +1,7 @@
+---@class FUTSkillHitEnvInfo
+---@field ToPawn ULuaArrayHelper
+---@field FromPawn AActor
+---@field SkillID int32
+---@field SkillPhaseID int32
+---@field HitSurfaceType EPhysicalSurface
+---@field HitEnvLocation FVector

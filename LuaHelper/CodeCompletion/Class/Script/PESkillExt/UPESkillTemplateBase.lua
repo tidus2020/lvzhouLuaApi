@@ -1,0 +1,2 @@
+---@class UPESkillTemplateBase:UObject
+---@field GetTemplatePtr:fun():FPESkillTemplatePtr

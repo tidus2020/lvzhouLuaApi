@@ -1,0 +1,2 @@
+---@class USkeletalMeshReductionSettings:UObject
+---@field Settings ULuaArrayHelper

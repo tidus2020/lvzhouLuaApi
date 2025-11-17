@@ -1,0 +1,2 @@
+---@class USharedBlackboardAsset:UDataAsset
+---@field SharedBlackboardParameters ULuaMapHelper

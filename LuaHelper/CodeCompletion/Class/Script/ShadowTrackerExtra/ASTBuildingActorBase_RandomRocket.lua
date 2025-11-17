@@ -1,0 +1,15 @@
+---@class ASTBuildingActorBase_RandomRocket:ASTBuildingActorBase
+---@field OnRocketExploded ULuaMulticastDelegateOnRocketExploded
+---@field HasLaunched bool
+---@field HasExploded bool
+---@field DestroyType ERandomRocketExplosionType
+---@field PreLaunchTime float
+---@field PreBombarmentTime float
+---@field FlyingTime float
+---@field LaunchSpeed float
+---@field LaunchAcceleration float
+---@field bShouldPlayDestroyAnimationUpHeight bool
+---@field CheapCollisionSphere UCustomSphereCollisionComponent
+---@field IgnoreExplosionList ULuaArrayHelper
+---@field PreLaunchTimeHandle FTimerHandle
+---@field FlyingTimeHandle FTimerHandle

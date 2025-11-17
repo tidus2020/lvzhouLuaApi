@@ -1,0 +1,7 @@
+---@class EDamageEventFlags
+---@field None int32
+---@field Headshot int32
+---@field FallDown int32
+---@field Dead int32
+---@field KillAll int32
+---@field DirectlyDead int32

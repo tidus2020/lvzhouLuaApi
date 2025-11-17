@@ -1,0 +1,5 @@
+---@class CylinderHeightAxis
+---@field PMLPC_HEIGHTAXIS_X int32
+---@field PMLPC_HEIGHTAXIS_Y int32
+---@field PMLPC_HEIGHTAXIS_Z int32
+---@field PMLPC_HEIGHTAXIS_MAX int32

@@ -1,0 +1,5 @@
+---@class FEscapeSpecialItemExtLibrary_TabRes
+---@field RandomPropertiesDesc FString
+---@field ItemID int32
+---@field RandomModifyProperties_a ULuaArrayHelper
+---@field SpecialModifyProperties_a ULuaArrayHelper

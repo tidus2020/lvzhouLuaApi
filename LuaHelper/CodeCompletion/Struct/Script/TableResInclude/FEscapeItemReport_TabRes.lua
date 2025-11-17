@@ -1,0 +1,4 @@
+---@class FEscapeItemReport_TabRes
+---@field ItemID int32
+---@field Desc FString
+---@field Active int32

@@ -1,0 +1,13 @@
+---@class UPESkillPickerBase:UObject
+---@field SetProgress:fun(InProgress:float)
+---@field GetOwnerSkill:fun():UPersistEffectSkill
+---@field DeactivatePicker:fun()
+---@field ActivatePicker:fun()
+---@field InitPicker:fun(InOwnerSkill:UPersistEffectSkill)
+---@field Color FLinearColor
+---@field bProgressRevers bool
+---@field IndicatorVisiable EPESkillIndicatorVisiable
+---@field IndicatorType EPESkillIndicatorType
+---@field OwnerSkill UPersistEffectSkill
+---@field Progress float
+---@field EmptyProgress float

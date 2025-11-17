@@ -1,0 +1,9 @@
+---@class FVehicleBasedMovementInfo
+---@field MovementBase UPrimitiveComponent
+---@field MovementBaseActor AActor
+---@field Location FVector_NetQuantize100
+---@field Rotation FRotator
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field bSimulatedPhysicSleep uint8
+---@field bRepPhysics uint8

@@ -1,0 +1,3 @@
+---@class FFunctionBoneModifyData
+---@field BoneName FName
+---@field CSTransform FTransform

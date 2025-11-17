@@ -1,0 +1,16 @@
+---@class UCustomMovemeneSimpleFlying:UCustomMovemeneFlyingBase
+---@field GetAccelerationZ:fun(DeltaTime:float):float
+---@field MaxSpeedCurve UCurveFloat
+---@field VelocityZCurve UCurveFloat
+---@field bClearVelocityOnExit bool
+---@field SpecifyDir FVector
+---@field InitVelocity FVector
+---@field bOverrideXYVelocity bool
+---@field bOverrideZVelocity bool
+---@field AirControl float
+---@field FluidFriction float
+---@field GravityZ float
+---@field HorizonalAccFactor float
+---@field DirType ECustomSimpleFlyingDirType
+---@field AssetConfigs ULuaMapHelper
+---@field SpecifyLocation FVector

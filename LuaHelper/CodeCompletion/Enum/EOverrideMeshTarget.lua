@@ -1,0 +1,3 @@
+---@class EOverrideMeshTarget
+---@field OverrideMeshPC int32
+---@field OverrideMeshMobile int32

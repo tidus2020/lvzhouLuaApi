@@ -1,0 +1,14 @@
+---@class FDebugTextInfo
+---@field SrcActor AActor
+---@field SrcActorOffset FVector
+---@field SrcActorDesiredOffset FVector
+---@field DebugText FString
+---@field TimeRemaining float
+---@field Duration float
+---@field TextColor FColor
+---@field bAbsoluteLocation uint8
+---@field bKeepAttachedToActor uint8
+---@field bDrawShadow uint8
+---@field OrigActorLocation FVector
+---@field Font UFont
+---@field FontScale float

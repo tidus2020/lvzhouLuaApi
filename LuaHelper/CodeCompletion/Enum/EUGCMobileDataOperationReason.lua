@@ -1,0 +1,3 @@
+---@class EUGCMobileDataOperationReason
+---@field None int32
+---@field Preview int32

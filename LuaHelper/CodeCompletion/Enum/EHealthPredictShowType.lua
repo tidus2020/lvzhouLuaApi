@@ -1,0 +1,4 @@
+---@class EHealthPredictShowType
+---@field EHealthPredict_Add int32
+---@field EHealthPredict_Set int32
+---@field EHealthPredict_Max int32

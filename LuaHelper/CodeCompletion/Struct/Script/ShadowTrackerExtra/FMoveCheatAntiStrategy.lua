@@ -1,0 +1,21 @@
+---@class FMoveCheatAntiStrategy
+---@field bIsOpen uint32
+---@field bIsOpenDeltailLog uint32
+---@field bIsForbidServerCallPing2Client uint32
+---@field MaxAllowClientSideTimeLag float
+---@field CheckTimeSpeedIntervel float
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxMoveDistanceScaleFactor float
+---@field MaxPublishForbidMoveTime float
+---@field ServerSendPingIntervel float
+---@field MaxMoveSpeedValue float
+---@field MaxSpeedSplitNum int32
+---@field MaxContinuousCheatMoveTimes int32
+---@field MaxAllowDelaySecondsRecvPingFromClient float
+---@field MaxAllowDelaySecondsRecvMovePacketFromClient float
+---@field bIsOpenNoPingPublish uint32
+---@field MaxAllowNoPingTimes int32
+---@field NoPingPulishForbidMoveTime float
+---@field bPunishVeirfyLost bool
+---@field VerifyLostPunishTime float
+---@field AllowNoVerifyTime float

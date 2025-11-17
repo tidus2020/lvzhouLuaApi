@@ -1,0 +1,8 @@
+---@class UUAESkillPicker_Distance:UUAESkillPicker
+---@field DistMax float
+---@field DistMin float
+---@field TargetClass UClass
+---@field bIsTeamate bool
+---@field bIncludeSelf bool
+---@field bEnemyOnly bool
+---@field HasEffectWhenNearDeath bool

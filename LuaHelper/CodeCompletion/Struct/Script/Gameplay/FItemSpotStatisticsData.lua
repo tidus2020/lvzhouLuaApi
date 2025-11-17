@@ -1,0 +1,4 @@
+---@class FItemSpotStatisticsData
+---@field SpotType ESpotType
+---@field AllSpotCount int32
+---@field AllValidSpotCount int32

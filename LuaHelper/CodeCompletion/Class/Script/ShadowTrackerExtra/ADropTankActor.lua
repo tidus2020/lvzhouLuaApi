@@ -1,0 +1,6 @@
+---@class ADropTankActor:AActor
+---@field PlayFXInClientEvent_BP:fun()
+---@field PlayFXInClientEvent:fun()
+---@field OnSpawnMonsterEvent:fun()
+---@field ChangeNetCullDistance:fun(Distance:float)
+---@field triggerAction UObject

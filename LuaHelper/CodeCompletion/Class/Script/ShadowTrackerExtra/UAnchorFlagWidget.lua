@@ -1,0 +1,19 @@
+---@class UAnchorFlagWidget:UUAEUserWidget
+---@field SetBaseCharacter:fun(BC:ASTExtraBaseCharacter)
+---@field Limit FVector4
+---@field LocOffset FVector
+---@field UIOffset FVector2D
+---@field UITeamOffset FVector2D
+---@field AnchorShowDistLimit int32
+---@field CorpShowDistLimit int32
+---@field rightPlus int32
+---@field opacityFactor float
+---@field CanvasPanel UCanvasPanelSlot
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field heightPlus int32
+---@field NameGridPanel UGridPanel
+---@field AnchorCanvas UCanvasPanel
+---@field CorpCanvas UCanvasPanel
+---@field HideOrCollapsed UImage
+---@field CorpName UTextBlock

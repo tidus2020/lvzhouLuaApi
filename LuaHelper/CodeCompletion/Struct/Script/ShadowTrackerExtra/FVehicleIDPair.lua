@@ -1,0 +1,3 @@
+---@class FVehicleIDPair
+---@field Vehicle ASTExtraVehicleBase
+---@field VehicleUID int32

@@ -1,0 +1,8 @@
+---@class FAnchorIconRes_TabRes
+---@field PlatType int32
+---@field PlatParm FString
+---@field Background FString
+---@field PlatLevel int32
+---@field PlatResID int32
+---@field Prefix FString
+---@field PlatResPath FString

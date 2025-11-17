@@ -1,0 +1,144 @@
+---@class UBigWorldTaskController:UUniversalTaskController
+---@field BP_OnSaveWhenRestore:fun(Task:UUniversalTask):bool
+---@field BP_OnSaveWhenCreate:fun(Task:UUniversalTask):bool
+---@field BP_OnRunTask:fun(Task:UUniversalTask):bool
+---@field BP_OnTickTask:fun(Task:UUniversalTask):bool
+---@field BP_OnStopTrace:fun(Task:UUniversalTask):bool
+---@field BP_OnTraceTask:fun(Task:UUniversalTask):bool
+---@field BP_OnRestoreTask:fun(Task:UUniversalTask):bool
+---@field BP_OnInitTaskNodeState:fun(Task:UUniversalTask):bool
+---@field NetPackage_AddNewTagToBindata:fun(TaskID:int32)
+---@field NetPackage_RequestTaskFinishedState:fun(TaskID:int32)
+---@field NetPackage_GetAwardWithEmptyList:fun(TaskID:int32,NodeIdx:int32)
+---@field NetPackage_GetAwardByIDList:fun(TaskID:int32,NodeIdx:int32,IDList:ULuaArrayHelper)
+---@field NetPackage_UpdateTask:fun(TaskID:int32,bReset:bool)
+---@field NetPackage_GetAward:fun(TaskID:int32,NodeIdx:int32,RewardList:ULuaArrayHelper)
+---@field NetPackage_FinishTheTask:fun(TaskIDList:ULuaArrayHelper)
+---@field NetPackage_AbortTheTask:fun(TaskIDList:ULuaArrayHelper)
+---@field NetPackage_TakeTheTask:fun(TaskIDList:ULuaArrayHelper)
+---@field RspSendBlackboardInfo:fun(TaskID:int32,NodeID:int32,InBlackboard:ULuaArrayHelper)
+---@field S2C_SendBlackboardInfo:fun(TaskID:int32,NodeID:int32,InBlackboard:ULuaArrayHelper)
+---@field ReqGetBlackboardInfo:fun(TaskID:int32,NodeID:int32)
+---@field C2S_GetBlackboardInfo:fun(TaskID:int32,NodeID:int32)
+---@field ReqAcceptTaskByTaskID:fun(TaskID:int32,bIsDS:bool)
+---@field C2S_AcceptTaskByTaskID:fun(TaskID:int32,bIsDS:bool)
+---@field AcceptTaskByTaskID:fun(TaskID:int32,bIsDS:bool,bReset:bool)
+---@field AddToNewTaskIDList:fun(TaskID:int32)
+---@field AddToNewPendingTaskIDList:fun(TaskIDList:ULuaArrayHelper)
+---@field S2C_AddToNewPendingTaskIDList:fun(TaskIDList:ULuaArrayHelper)
+---@field RemoveTaskFromNew:fun(TaskID:int32)
+---@field C2S_RemoveTaskFromNew:fun(TaskID:int32)
+---@field RspDelTaskByTaskID:fun(TaskID:int32,bReset:bool)
+---@field S2C_DelTaskByTaskID:fun(TaskID:int32,bReset:bool)
+---@field RspResponseTaskFinishedState:fun(TaskID:int32,bFinished:bool)
+---@field S2C_ResponseTaskFinishedState:fun(TaskID:int32,bFinished:bool)
+---@field ReqRequestTaskFinishedState:fun(TaskID:int32)
+---@field C2S_RequestTaskListFinishedState:fun(TaskIDList:ULuaArrayHelper)
+---@field C2S_RequestTaskFinishedState:fun(TaskID:int32)
+---@field ReqChangeTaskCreateState:fun(TaskID:int32)
+---@field C2S_ChangeTaskCreateState:fun(TaskID:int32)
+---@field RspChangeTaskActiveState:fun(TaskID:int32,bActive:bool)
+---@field S2C_ChangeTaskActiveState:fun(TaskID:int32,bActive:bool)
+---@field ReqChangeTraceTask:fun(TaskID:int32,bTrace:bool)
+---@field C2S_ChangeTraceTask:fun(TaskID:int32,bTrace:bool)
+---@field RspSendVerificationMsg:fun(Result:bool,TaskID:int32,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field S2C_SendVerificationMsg:fun(Result:bool,TaskID:int32,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field ReqUpdateMsg:fun(TaskID:int32,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field C2S_UpdateMsg:fun(TaskID:int32,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field GetBigWorldTaskController fun(WorldContent:UObject):UBigWorldTaskController
+---@field BWTaskDoRepOnce:fun()
+---@field LuaChangeTaskMementoByPropType:fun(TaskID:int32,NodeID:int32,InValue:int32,PropType:EBigWorldTaskInfoPropertyType)
+---@field LuaInitTaskMementoInfo:fun(TaskID:int32)
+---@field ChangeGlobalTaskProgress:fun(TaskID:int32,InValue:int32,OperType:EBigWorldTaskOperType)
+---@field RequestTaskFinishedStateByIDList:fun(TaskIDList:ULuaArrayHelper):bool
+---@field RequestTaskFinishedState:fun(TaskID:int32):bool
+---@field RemoveReadyFinishTask:fun(TaskID:int32,MsgID:int32)
+---@field OnTaskReadyFinish:fun(TaskID:int32,MsgID:int32)
+---@field UnBindCommonEventByEventID:fun(EventID:int32,EventDelegate:ULuaDelegateEventDelegate)
+---@field BindCommonEventByEventID:fun(EventID:int32,EventDelegate:ULuaDelegateEventDelegate)
+---@field NotifyCommonEvent:fun(EventID:int32,ParamsInt:ULuaArrayHelper,ParamString:FString)
+---@field UnBindAllEventByTaskID:fun(TaskID:int32)
+---@field UnBindAllEventByObject:fun(TaskID:int32,obj:UObject)
+---@field UnBindEventByTaskID:fun(TaskID:int32,EventDelegate:ULuaDelegateEventDelegate)
+---@field BindEventByTaskID:fun(TaskID:int32,EventDelegate:ULuaDelegateEventDelegate)
+---@field UpdateMsgProgress:fun(TaskID:int32,MsgID:int32,InValue:int32,OperType:EBigWorldTaskOperType)
+---@field AddMsgToTaskData:fun(TaskID:int32,Msg:FBigWorldTaskNodeInfo)
+---@field StopTrace:fun(TaskID:int32):bool
+---@field TraceTask:fun(TaskID:int32):bool
+---@field ActiveTask:fun(TaskID:int32):bool
+---@field PauseTask:fun(TaskID:int32):bool
+---@field GetIsDSTask:fun(TaskID:int32):bool
+---@field SetTaskInitState:fun(TaskID:int32,InState:EBigWorldTaskInitState)
+---@field GetTaskInitState:fun(TaskID:int32):EBigWorldTaskInitState
+---@field GetMsgProgressByMsgID:fun(TaskID:int32,MsgID:int32):int32
+---@field GetMsgStateByMsgID:fun(TaskID:int32,MsgID:int32):EBigWorldTaskNodeState
+---@field GetTaskState:fun(TaskID:int32,MsgID:int32):EUniversalTaskState
+---@field GetBigWorldTaskByTaskID:fun(TaskID:int32):UBigWorldTask
+---@field CheckTaskMarkForDelete:fun(TaskID:int32):bool
+---@field NotifyTaskStateChanged:fun(TaskID:int32,MsgID:int32)
+---@field GetTaskBlackboard:fun():UUniversalTaskBlackboard
+---@field OnAsyncFinished:fun(obj:UObject,TaskID:int32)
+---@field AsycLoadObjectWithID:fun(Path:FString,TaskID:int32)
+---@field OnRep_TaskPhaseInfo:fun()
+---@field BroadcastOnTaskStateChanged:fun(TaskID:int32,TaskState:EUniversalTaskState)
+---@field OnTaskFinish:fun(TaskID:int32)
+---@field OnTaskDelete:fun(TaskID:int32)
+---@field OnTaskCreate:fun(TaskID:int32)
+---@field LuaResetTask:fun(TaskID:int32)
+---@field ResetTask:fun(TaskID:int32,IsDSTask:bool)
+---@field DelTask:fun(TaskID:int32)
+---@field AbortTask:fun(TaskID:int32)
+---@field FinishTask:fun(TaskID:int32)
+---@field CreateTaskByPhaseInfo:fun(TaskID:int32,PhaseInfo:FBigWorldTaskInfo)
+---@field StoreTaskInfoOnce:fun(TaskID:int32)
+---@field ChangeTaskMementoByPropType:fun(TaskID:int32,NodeID:int32,InValue:int32,PropType:EBigWorldTaskInfoPropertyType)
+---@field GetCrossDSInfoByCrossTaskID:fun(TaskID:int32,CrossTaskID:int32):int32
+---@field PhaseDataConversion:fun(InInfo:FBigWorldTaskInfo,IsDSTask:bool)
+---@field CreateTask:fun(TaskID:int32)
+---@field RestoreTask:fun(TaskID:int32,InInfo:FBigWorldTaskInfo)
+---@field StoreNodeInfo:fun(TaskID:int32,NodeID:int32,IsInit:bool)
+---@field DelPhaseInfo:fun(TaskID:int32)
+---@field StorePhaseInfo:fun(TaskID:int32,InInfo:FBigWorldTaskInfo)
+---@field RemoveTaskByTaskID:fun(TaskID:int32):bool
+---@field AddTaskWithTaskID:fun(TaskID:int32,InTask:UBigWorldTask):bool
+---@field InitOwnerTaskManager:fun()
+---@field AutoTaskTrace:fun(TaskID:int32)
+---@field CreateAutoTestTask:fun()
+---@field RegisterUGCTaskMap:fun(UGCTaskConfig:ULuaMapHelper)
+---@field FetchTaskPath:fun(TaskID:int32,Path:FString,IsFind:bool):FString:bool
+---@field GetTaskPathFormDataTable:fun(TaskID:int32,Path:FString,IsFind:bool):FString:bool
+---@field AddToPendingTaskList:fun(TaskID:int32,TaskInfo:FBigWorldTaskInfo)
+---@field SyncTaskFrameCreation:fun()
+---@field LoadFromSyncData:fun()
+---@field OnInitBPDelegate:fun()
+---@field OnPostRecover:fun()
+---@field BPOnPreBackup:fun()
+---@field OnPreBackup:fun()
+---@field SyncCreateHandle FTimerHandle
+---@field SyncEnterData ULuaMapHelper
+---@field PendingTaskList ULuaMapHelper
+---@field FrameTaskIDList ULuaArrayHelper
+---@field bIsStartFrame bool
+---@field EachFrameCreateCount int32
+---@field EachFrameCreateTime float
+---@field FrameCreateTime float
+---@field FrameCreateLeftTime float
+---@field TopPropLen int32
+---@field TaskPropLen int32
+---@field NodePropLen int32
+---@field DSTaskMap ULuaMapHelper
+---@field CrossDSRunTimeInfo ULuaMapHelper
+---@field GlobalTaskProgressInfo ULuaMapHelper
+---@field OnlyDSBlackBoardInfo FPackBlackboard
+---@field OnlyDSTaskPhaseInfo ULuaArrayHelper
+---@field TaskPhaseInfo ULuaArrayHelper
+---@field ClientTaskPhaseMap ULuaMapHelper
+---@field ClientTaskMap ULuaMapHelper
+---@field ClientUGCTaskMap ULuaMapHelper
+---@field ClientUGCTaskForCreateMap ULuaArrayHelper
+---@field OnTaskStateChanged ULuaMulticastDelegateOnTaskStateChanged
+---@field BWTaskBlackboard UUniversalTaskBlackboard
+---@field TraceTaskID int32
+---@field CacheTaskData ULuaMapHelper
+---@field CacheEventData ULuaMapHelper
+---@field HasFinishedTaskList ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class FCustomSpawnSpotInfo
+---@field Desc FString
+---@field AttrID int32
+---@field UnitInitConfig ULuaArrayHelper
+---@field ExtraParamMap ULuaMapHelper

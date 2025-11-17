@@ -1,0 +1,8 @@
+---@class FProjectileCreateParams
+---@field ProjectileClass UClass
+---@field Location FVector
+---@field Direction FVector
+---@field bDrop bool
+---@field ExplosionDelay float
+---@field ServerInstanceID int32
+---@field ClientInstanceID int32

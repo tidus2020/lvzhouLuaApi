@@ -1,0 +1,6 @@
+---@class UPersistSkillEdGraph:UEdGraph
+---@field AllEventNames ULuaArrayHelper
+---@field GraphExitNode UPersistSkillEdGraphExitNode
+---@field OwnerSkill UPersistEffectSkill
+---@field LayoutStrategy UAutoLayoutStrategy
+---@field TransitionsMaxIdx int32

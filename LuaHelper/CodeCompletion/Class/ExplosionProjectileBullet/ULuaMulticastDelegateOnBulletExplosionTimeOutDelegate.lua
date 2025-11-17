@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBulletExplosionTimeOutDelegate
+---@field Add:fun(Callback:fun(Location:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Location:FVector),DelegateWrapper:UObject)

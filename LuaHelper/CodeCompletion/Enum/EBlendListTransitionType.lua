@@ -1,0 +1,3 @@
+---@class EBlendListTransitionType
+---@field StandardBlend int32
+---@field Inertialization int32

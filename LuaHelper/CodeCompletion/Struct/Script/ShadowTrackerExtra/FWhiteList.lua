@@ -1,0 +1,2 @@
+---@class FWhiteList
+---@field IDList ULuaArrayHelper

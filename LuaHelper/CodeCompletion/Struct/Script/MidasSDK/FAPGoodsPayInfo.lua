@@ -1,0 +1,15 @@
+---@class FAPGoodsPayInfo
+---@field offerID FString
+---@field pf FString
+---@field pfKey FString
+---@field zoneID FString
+---@field goodsZoneID FString
+---@field payItem int32
+---@field saveValue int32
+---@field productID FString
+---@field openID FString
+---@field openKey FString
+---@field sessionID FString
+---@field sessionType FString
+---@field reserv FString
+---@field appExtends FString

@@ -1,0 +1,2 @@
+---@class UObjectChekerLogics:UObject
+---@field ExecuteCheck fun(Param:FOCLParameterData)

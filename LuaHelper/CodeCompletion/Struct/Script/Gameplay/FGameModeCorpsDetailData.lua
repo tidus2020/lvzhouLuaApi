@@ -1,0 +1,9 @@
+---@class FGameModeCorpsDetailData
+---@field Name FString
+---@field CorpsHeadIcon int32
+---@field KilledNum int32
+---@field SegmentLevel int32
+---@field RealtimeRank int32
+---@field DefeatPlayerNum int32
+---@field TotalDamage float
+---@field SurvivalTime float

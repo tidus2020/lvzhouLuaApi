@@ -1,0 +1,1 @@
+---@class BP_Rifle_VAL_BattleItemHandle_JSCF1_Lobby_C:UBackpackWeaponHandle

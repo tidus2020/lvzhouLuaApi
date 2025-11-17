@@ -1,0 +1,5 @@
+---@class UPCAutoHideComponent:UActorComponent
+---@field IsChildWidget:fun(Root:UUAEUserWidget,UserWidget:UUAEUserWidget):bool
+---@field OnFocusChangingEvent:fun(OldUserWidget:UUAEUserWidget,NewUserWidget:UUAEUserWidget)
+---@field AutoHideUIMap ULuaMapHelper
+---@field MaxSearchDepth int32

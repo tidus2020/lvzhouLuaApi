@@ -1,0 +1,19 @@
+---@class FAnimNode_TwoBoneIK
+---@field IKBone FBoneReference
+---@field bAllowStretching uint8
+---@field StartStretchRatio float
+---@field MaxStretchScale float
+---@field StretchLimits_DEPRECATED FVector2D
+---@field bTakeRotationFromEffectorSpace uint8
+---@field bMaintainEffectorRelRot uint8
+---@field EffectorLocationSpace EBoneControlSpace
+---@field EffectorSpaceBoneName_DEPRECATED FName
+---@field EffectorLocation FVector
+---@field EffectorTarget FBoneSocketTarget
+---@field JointTargetLocationSpace EBoneControlSpace
+---@field JointTargetLocation FVector
+---@field JointTargetSpaceBoneName_DEPRECATED FName
+---@field JointTarget FBoneSocketTarget
+---@field bAllowTwist bool
+---@field TwistAxis FAxis
+---@field bNoTwist_DEPRECATED bool

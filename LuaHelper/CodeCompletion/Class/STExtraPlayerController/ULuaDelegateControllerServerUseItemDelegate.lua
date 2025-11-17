@@ -1,0 +1,3 @@
+---@class ULuaDelegateControllerServerUseItemDelegate
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,player:ASTExtraCharacter,Reason:EBattleItemUseReason,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,player:ASTExtraCharacter,Reason:EBattleItemUseReason,ReturnValue:bool),DelegateWrapper:UObject)

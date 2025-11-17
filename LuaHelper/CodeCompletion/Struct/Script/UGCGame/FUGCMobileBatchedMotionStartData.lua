@@ -1,0 +1,4 @@
+---@class FUGCMobileBatchedMotionStartData
+---@field SyncIDs ULuaArrayHelper
+---@field MotionStartTime float
+---@field WaitHandleEvent uint8

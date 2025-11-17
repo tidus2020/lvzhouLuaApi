@@ -1,0 +1,7 @@
+---@class UPlayerTriggerShapeComponent:UBoxComponent
+---@field PlayerLeave:fun(InCha:ASTExtraBaseCharacter)
+---@field PlayerEnter:fun(InCha:ASTExtraBaseCharacter)
+---@field bIgnoreBlueCircle bool
+---@field bDamageFree bool
+---@field BuffNameArray ULuaArrayHelper
+---@field RelatedPlayers ULuaArrayHelper

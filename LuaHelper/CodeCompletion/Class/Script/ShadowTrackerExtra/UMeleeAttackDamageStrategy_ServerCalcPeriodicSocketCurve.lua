@@ -1,0 +1,2 @@
+---@class UMeleeAttackDamageStrategy_ServerCalcPeriodicSocketCurve:UMeleeAttackDamageStrategy_ServerCalcPeriodicCommon
+---@field SocketAnimCurveContext FSocketAnimCurveContext

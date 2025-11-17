@@ -1,0 +1,3 @@
+---@class FUGCMItemCachedTableData
+---@field ItemId int32
+---@field OperateMode int32

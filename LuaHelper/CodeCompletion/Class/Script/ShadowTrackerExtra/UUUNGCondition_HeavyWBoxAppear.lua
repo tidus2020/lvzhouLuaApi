@@ -1,0 +1,1 @@
+---@class UUUNGCondition_HeavyWBoxAppear:USTNewbieGuideConditionBase

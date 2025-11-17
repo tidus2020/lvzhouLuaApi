@@ -1,0 +1,5 @@
+---@class USTExtraBuffAction_DrowningDamage:USTExtraBuffAction
+---@field IntervalTime float
+---@field DotValue float
+---@field BreathAmountThrehold float
+---@field DamageTypeClass UClass

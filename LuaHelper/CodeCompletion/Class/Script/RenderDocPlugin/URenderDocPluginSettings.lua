@@ -1,0 +1,8 @@
+---@class URenderDocPluginSettings:UDeveloperSettings
+---@field bCaptureAllActivity uint8
+---@field bCaptureAllCallstacks uint8
+---@field bReferenceAllResources uint8
+---@field bSaveAllInitials uint8
+---@field bShowHelpOnStartup uint8
+---@field bEnableRenderDocCrashHandler uint8
+---@field RenderDocBinaryPath FString

@@ -1,0 +1,3 @@
+---@class EConditionOperator
+---@field EAFMCondition_And int32
+---@field EAFMCondition_Or int32

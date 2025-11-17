@@ -1,0 +1,9 @@
+---@class UHomePawnAnimManager:UActorComponent
+---@field SwitchToClassicAnim:fun(eNewState:EHomePawnState)
+---@field SwitchToFlyAnim:fun(eNewState:EHomePawnState)
+---@field SwitchToBuildGroundAnim:fun(eNewState:EHomePawnState)
+---@field BaseMovementAnim UClass
+---@field HomeMovementAnim UClass
+---@field BaseFallingAnim UClass
+---@field HomeFallingAnim UClass
+---@field OnSwitchToNewPawnStateAnim ULuaMulticastDelegateOnSwitchToNewPawnStateAnim

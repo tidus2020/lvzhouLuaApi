@@ -1,0 +1,3 @@
+---@class UUAESkillAction:UUTSkillAction
+---@field UndoAction:fun(InstanceNodeContainer:UObject)
+---@field RealDoAction:fun(InstanceNodeContainer:UObject):bool

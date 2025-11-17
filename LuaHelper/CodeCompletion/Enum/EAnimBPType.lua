@@ -1,0 +1,7 @@
+---@class EAnimBPType
+---@field EAnimBP_None int32
+---@field EAnimBP_Vehicle int32
+---@field EAnimBP_TPP int32
+---@field EAnimBP_FPP int32
+---@field EAnimBP_NewFPP int32
+---@field EAnimBP_Max int32

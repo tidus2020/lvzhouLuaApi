@@ -1,0 +1,2 @@
+---@class UUAEHairOrnamentCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

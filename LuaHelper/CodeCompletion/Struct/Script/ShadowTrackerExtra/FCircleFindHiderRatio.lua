@@ -1,0 +1,2 @@
+---@class FCircleFindHiderRatio
+---@field CircleFindRatio ULuaMapHelper

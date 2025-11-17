@@ -1,0 +1,9 @@
+---@class FLobbyAircraftHatchLevelSequenceData
+---@field LevelSequencePtr ULevelSequence
+---@field ItemShowActorSocketName FName
+---@field LobbyPlayerSocketName FName
+---@field LevelSequenceStopPosition float
+---@field SocketNameToIdleAnimAssetMap ULuaMapHelper
+---@field bActivateAllParticleWhenStopped bool
+---@field bActivateParticleInConfigWhenStopped bool
+---@field ActivateParticleSocketNames ULuaArrayHelper

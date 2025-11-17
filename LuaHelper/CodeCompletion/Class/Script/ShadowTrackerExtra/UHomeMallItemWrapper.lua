@@ -1,0 +1,2 @@
+---@class UHomeMallItemWrapper:UObject
+---@field SetItemData:fun(MallItemData:FHomeMallItemData)

@@ -1,0 +1,2 @@
+---@class UBlueprintBoundEventNodeSpawner:UBlueprintEventNodeSpawner
+---@field EventDelegate UMulticastDelegateProperty

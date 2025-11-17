@@ -1,0 +1,3 @@
+---@class FHomeFishInfo
+---@field FishID int64
+---@field FishCount int32

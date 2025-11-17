@@ -1,0 +1,4 @@
+---@class EUGCMobilityType
+---@field Any int32
+---@field StaticAndStationary int32
+---@field Moveable int32

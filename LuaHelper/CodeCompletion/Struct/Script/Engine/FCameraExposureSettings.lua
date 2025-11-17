@@ -1,0 +1,11 @@
+---@class FCameraExposureSettings
+---@field Method EAutoExposureMethod
+---@field LowPercent float
+---@field HighPercent float
+---@field MinBrightness float
+---@field MaxBrightness float
+---@field SpeedUp float
+---@field SpeedDown float
+---@field Bias float
+---@field HistogramLogMin float
+---@field HistogramLogMax float

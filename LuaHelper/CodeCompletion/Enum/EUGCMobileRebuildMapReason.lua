@@ -1,0 +1,3 @@
+---@class EUGCMobileRebuildMapReason
+---@field Init int32
+---@field Update int32

@@ -1,0 +1,8 @@
+---@class ESpeedTreeWindType
+---@field STW_None int32
+---@field STW_Fastest int32
+---@field STW_Fast int32
+---@field STW_Better int32
+---@field STW_Best int32
+---@field STW_Palm int32
+---@field STW_BestPlus int32

@@ -1,0 +1,4 @@
+---@class BP_UGC_MobPawn_Generic_Boss_Mage_C:BP_UGC_GenericMobPawn_Base_C
+---@field UserConstructionScript:fun()
+---@field HitBox UCapsuleComponent
+---@field SK_CH_UGC_ZombieMage_w UStaticMeshComponent

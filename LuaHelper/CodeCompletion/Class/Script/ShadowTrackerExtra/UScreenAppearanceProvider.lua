@@ -1,0 +1,31 @@
+---@class UScreenAppearanceProvider:UObject
+---@field GetAppearanceOwner:fun():AActor
+---@field GetCauser:fun():AActor
+---@field AddMaterialParameterCurve:fun(ParameterName:FName,ControlCurve:UCurveBase)
+---@field GetTextureParameter:fun(ParameterName:FName):UTexture
+---@field GetColorParameter:fun(ParameterName:FName):FLinearColor
+---@field GetVectorParameter:fun(ParameterName:FName):FVector
+---@field GetFloatParameter:fun(ParameterName:FName):float
+---@field SetTextureParameter:fun(ParameterName:FName,param:UTexture)
+---@field SetColorParameter:fun(ParameterName:FName,param:FLinearColor)
+---@field SetVectorParameter:fun(ParameterName:FName,param:FVector)
+---@field SetFloatParameter:fun(ParameterName:FName,param:float)
+---@field SetLifeSpan:fun(NewLifeSpan:float)
+---@field SetAsset:fun(Asset:UObject)
+---@field GetMaterial:fun():UMaterialInterface
+---@field GetUniqueName:fun():FName
+---@field AppearanceName FName
+---@field bCanEverTick uint8
+---@field bTickEnabled uint8
+---@field TickInterval float
+---@field MaterialParameterCurve ULuaArrayHelper
+---@field LifeSpan float
+---@field RelativeTransform FTransform
+---@field AppearanceScalarParamters ULuaArrayHelper
+---@field AppearanceColorParameters ULuaArrayHelper
+---@field AppearanceTextureParameters ULuaArrayHelper
+---@field OwnerAppearance AScreenAppearanceActor
+---@field OwnerActor AActor
+---@field Causer AActor
+---@field LoadedAssets ULuaArrayHelper
+---@field SpeedScale float

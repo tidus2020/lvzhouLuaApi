@@ -1,0 +1,5 @@
+---@class FUGCDropItemData
+---@field Parameter int32
+---@field ItemID int32
+---@field ItemNumMin int32
+---@field ItemNumMax int32

@@ -1,0 +1,2 @@
+---@class FSubAnimTypeConfig
+---@field SubAnimType ESubAnimType

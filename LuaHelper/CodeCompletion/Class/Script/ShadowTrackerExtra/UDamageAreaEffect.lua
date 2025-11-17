@@ -1,0 +1,4 @@
+---@class UDamageAreaEffect:UAreaEffectBase
+---@field DamageAmount float
+---@field DamageType UClass
+---@field DamageInterval float

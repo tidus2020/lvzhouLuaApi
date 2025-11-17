@@ -1,0 +1,8 @@
+---@class FTextSizingParameters
+---@field DrawX float
+---@field DrawY float
+---@field DrawXL float
+---@field DrawYL float
+---@field Scaling FVector2D
+---@field DrawFont UFont
+---@field SpacingAdjust FVector2D

@@ -1,0 +1,32 @@
+---@class USTExtraMyriapodVehicleAnimInstance:USTExtraVehicleAnimInstance
+---@field HandleBrakePerform:fun(BrakeVelocity:float,bIsStopPlay:bool)
+---@field OwnerMyriapodVehicle ASTExtraMyriapodVehicle
+---@field MyriapodVehicleMovement USTExtraMyriapodVehMovementCom
+---@field Speed float
+---@field VelocityXY float
+---@field VelocityZ float
+---@field AngularSpeed float
+---@field bLerpAngularSpeed bool
+---@field AngularSpeedLerpFactor float
+---@field MoveRight float
+---@field MoveForward float
+---@field MoveMode EMovementMode
+---@field bIsInAir bool
+---@field bIsSwimming bool
+---@field bSeriousInjury bool
+---@field bIsLowSpeed bool
+---@field bIsMoveRightZero bool
+---@field bIsSpeedAndMoveRightNoZero bool
+---@field bIsMovementToJumpFalling bool
+---@field bMovementToTurnStart bool
+---@field bMovementToTurn bool
+---@field bTurnToTurnEnd bool
+---@field bIsJumping bool
+---@field MoveRight_InAir float
+---@field MoveRight_InAir_ScaleValue float
+---@field MoveRight_InAir_Lerp float
+---@field MoveRight_Landing_Lerp float
+---@field MoveRight_InAir_Scale float
+---@field bForceCheckFollowAnimInstance bool
+---@field TurnAnimSpeedThreshold float
+---@field TurnAnimAngularSpeedThreshold float

@@ -1,0 +1,4 @@
+---@class UUNGCondition_OnTransPawn:USTNewbieGuideConditionBase
+---@field OnRepOnePawn:fun(NewPawn:APawn)
+---@field OnTransPawnShowUIFinish:fun()
+---@field TargetPawnClassName FString

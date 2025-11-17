@@ -1,0 +1,3 @@
+---@class FAT_TestExampleConfig
+---@field ConfigID int32
+---@field ExampleClass FString

@@ -1,0 +1,6 @@
+---@class UUGCMallManager:UObject
+---@field GetItemSource:fun(Type:int32,SubType:int32,ReturnValue:ULuaArrayHelper)
+---@field LoadTable:fun(TableName:FString)
+---@field DeleteInstance fun()
+---@field GetInstance fun():UUGCMallManager
+---@field UGCItemTypeMap ULuaMapHelper

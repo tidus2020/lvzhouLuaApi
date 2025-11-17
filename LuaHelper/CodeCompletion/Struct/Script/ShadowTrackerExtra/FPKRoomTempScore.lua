@@ -1,0 +1,3 @@
+---@class FPKRoomTempScore
+---@field Score float
+---@field UIShowText FString

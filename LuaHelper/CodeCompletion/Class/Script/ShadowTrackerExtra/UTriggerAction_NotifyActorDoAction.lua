@@ -1,0 +1,3 @@
+---@class UTriggerAction_NotifyActorDoAction:UTriggerAction
+---@field ActorCache ULuaArrayHelper
+---@field ActorClass UClass

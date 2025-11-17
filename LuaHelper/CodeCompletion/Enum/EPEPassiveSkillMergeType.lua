@@ -1,0 +1,3 @@
+---@class EPEPassiveSkillMergeType
+---@field EPEPassiveSkillMergeType_TheOne int32
+---@field EPEPassiveSkillMergeType_NoMerge int32

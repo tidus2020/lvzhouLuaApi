@@ -1,0 +1,5 @@
+---@class ETextureObjectSets
+---@field TextureObjectSet_CurrentStreamingLevel int32
+---@field TextureObjectSet_AllStreamingLevels int32
+---@field TextureObjectSet_SelectedActors int32
+---@field TextureObjectSet_SelectedMaterials int32

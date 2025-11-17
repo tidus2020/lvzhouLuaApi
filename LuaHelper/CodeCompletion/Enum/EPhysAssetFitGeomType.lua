@@ -1,0 +1,6 @@
+---@class EPhysAssetFitGeomType
+---@field EFG_Box int32
+---@field EFG_Sphyl int32
+---@field EFG_Sphere int32
+---@field EFG_SingleConvexHull int32
+---@field EFG_MultiConvexHull int32

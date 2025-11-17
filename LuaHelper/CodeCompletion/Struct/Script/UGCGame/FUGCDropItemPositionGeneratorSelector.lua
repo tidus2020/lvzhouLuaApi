@@ -1,0 +1,2 @@
+---@class FUGCDropItemPositionGeneratorSelector
+---@field DropItemPositionGenerator_RandomCircle FUGCDropItemPositionGenerator_RandomCircle

@@ -1,0 +1,1 @@
+---@class BP_MachineGun_TommyGun_BattleItemHandle_Skin27_Lobby_C:UBackpackWeaponHandle

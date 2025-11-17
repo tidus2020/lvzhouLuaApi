@@ -1,0 +1,2 @@
+---@class UEditableTextWidgetStyle:USlateWidgetStyleContainerBase
+---@field EditableTextStyle FEditableTextStyle

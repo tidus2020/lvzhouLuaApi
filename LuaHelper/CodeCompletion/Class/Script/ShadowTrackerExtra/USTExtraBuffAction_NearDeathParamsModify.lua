@@ -1,0 +1,9 @@
+---@class USTExtraBuffAction_NearDeathParamsModify:USTExtraBuffAction
+---@field bUseRescueOtherDuration bool
+---@field RescueOtherDuration float
+---@field ReduceTimeDelta float
+---@field TargetHealthAddtiveDelta float
+---@field bNeedCrouchWhenRescuing bool
+---@field RescuingDelayTimeDelta float
+---@field ActivityCountdownUIName FName
+---@field CurveLayeredDeathInterval UCurveFloat

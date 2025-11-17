@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_RenderQuality_UltraHDR:UAssetRedirectorCondition_RenderQuality

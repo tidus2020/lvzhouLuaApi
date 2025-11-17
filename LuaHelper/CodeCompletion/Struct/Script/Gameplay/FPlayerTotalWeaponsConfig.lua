@@ -1,0 +1,3 @@
+---@class FPlayerTotalWeaponsConfig
+---@field DefaultSelectedIndex int32
+---@field WeaponsConfigList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FMovieSceneStringPropertySectionTemplate
+---@field StringCurve FStringCurve

@@ -1,0 +1,54 @@
+---@class UWatchingInBattleComponent:UActorComponent
+---@field HandleHiderComponentState:fun(Pawn:APawn)
+---@field ToggleFreeView_Server:fun(bFreeShow:bool)
+---@field GetWatchPlayerList fun(PlayerController:ASTExtraPlayerController,OutPlayers:ULuaArrayHelper,ExcludeMyself:bool):ULuaArrayHelper
+---@field IsCanEnterWatching fun(InOwnerPlayerController:ASTExtraPlayerController):bool
+---@field GetCurrentSkillTimeBySkillClass:fun(SkillClass:UClass):float
+---@field GetCurrentSkillPercentBySkillClass:fun(SkillClass:UClass):float
+---@field OnRepIsSpectating:fun(flag:bool)
+---@field ResetToDefaultCharacter_Server:fun()
+---@field SwitchWatchingTeammate_Server:fun(teammateIndex:int32)
+---@field ToggleWatchingUI_Server:fun(bShow:bool)
+---@field HandleExitFreeView_Server:fun()
+---@field HandleEnterFreeView_Server:fun()
+---@field HandleExitFreeView_Client:fun()
+---@field HandleEnterFreeView_Client:fun()
+---@field OnPlayerQuitSpectating:fun(PlayerKey:uint32)
+---@field HandleExitWatching_Server:fun()
+---@field HandleEnterWatching_Server:fun()
+---@field HandleExitWatching_Client:fun()
+---@field HandleEnterWatching_Client:fun()
+---@field WatchingIsValid:fun():bool
+---@field OnHiderLockChange:fun(HiderCom:UHiderTransComponent)
+---@field OnSkillCDChange:fun()
+---@field OnControllerViewTargetChange:fun(NewTarget:AActor,PrevTarget:AActor)
+---@field OnCharacterPossess_Client:fun(newPawn:APawn)
+---@field OnCharacterPossess_Server:fun(newPawn:APawn)
+---@field OnRep_SyncSkillCDDatas:fun()
+---@field OnRep_WatchingCharacterInfo:fun()
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field WatchingWidgetRef UClass
+---@field OwnerPanelName FString
+---@field OwnerPanelOuterName FString
+---@field WidgetDelayQuaryTime float
+---@field WatchingWidgetTimerHandle FTimerHandle
+---@field WatchingWidgetIns UUAEUserWidget
+---@field WatchingCharacterInfo FWatchingInBattleCharacterInfo
+---@field LastWatchingCharacterInfo FWatchingInBattleCharacterInfo
+---@field SyncSkillCDDatas ULuaArrayHelper
+---@field SkillCDDatas ULuaArrayHelper
+---@field RefreshInfoTime float
+---@field FreeViewWidgetRef UClass
+---@field FreeViewOwnerPanelName FString
+---@field FreeViewOwnerPanelOuterName FString
+---@field FreeViewWidgetIns UUAEUserWidget
+---@field FreeViewWidgetTimerHandle FTimerHandle
+---@field LastRefreshPlayerState ASTExtraPlayerState
+---@field OnRep_WatchingCharacterInfo_Event ULuaMulticastDelegateOnRep_WatchingCharacterInfo_Event
+---@field OnRep_SyncSkillCDDatas_Event ULuaMulticastDelegateOnRep_SyncSkillCDDatas_Event
+---@field OnEnterWatchingEvent_Client ULuaMulticastDelegateOnEnterWatchingEvent_Client
+---@field OnExitWatchingEvent_Client ULuaMulticastDelegateOnExitWatchingEvent_Client
+---@field OnSwitchWatchingTarget_Client ULuaMulticastDelegateOnSwitchWatchingTarget_Client
+---@field OnEnterWatchingEvent_Server ULuaMulticastDelegateOnEnterWatchingEvent_Server
+---@field OnExitWatchingEvent_Server ULuaMulticastDelegateOnExitWatchingEvent_Server
+---@field OnSwitchWatchingTarget_Server ULuaMulticastDelegateOnSwitchWatchingTarget_Server

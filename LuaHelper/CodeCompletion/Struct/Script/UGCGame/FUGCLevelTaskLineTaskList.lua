@@ -1,0 +1,2 @@
+---@class FUGCLevelTaskLineTaskList
+---@field LevelTaskList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FBlockyLuaHandle
+---@field Low uint32
+---@field High uint32

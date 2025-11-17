@@ -1,0 +1,3 @@
+---@class FUAEWindowPackageData
+---@field HouseActor AUAEHouseActor
+---@field WindowData FUAEWindowRepData

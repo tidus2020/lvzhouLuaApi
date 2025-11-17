@@ -1,0 +1,3 @@
+---@class UParticleModuleVectorFieldRotation:UParticleModuleVectorFieldBase
+---@field MinInitialRotation FVector
+---@field MaxInitialRotation FVector

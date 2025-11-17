@@ -1,0 +1,1 @@
+---@class UCheatCommand_SetGlobalTimeDilation:UCheatCommand

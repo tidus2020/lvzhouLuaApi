@@ -1,0 +1,4 @@
+---@class AAvatarSendTLogIDIP:AActor
+---@field SendTLogWhenHandleUse:fun(InCharacter:ASTExtraPlayerCharacter,OriginHandle:UBackpackAvatarHandle,CurrentHandle:UBackpackAvatarHandle)
+---@field SendTLogWhenHandleUseIDList ULuaArrayHelper
+---@field TLogID int32

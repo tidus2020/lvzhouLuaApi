@@ -1,0 +1,70 @@
+---@class UAvatarDownloadManager:UObject
+---@field RegisterDownloadTypeAndDelegate:fun(InAvatarDownloadSourceType:EAvatarDownloadSourceType,InOnGetDownloadListDelegate:ULuaDelegateInOnGetDownloadListDelegate)
+---@field SetCurrentGalleryAvatarType:fun(InCurrentGalleryAvatarType:EGalleryAvatarType)
+---@field GetNextNeedDownloadResources:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType,InCurrentGalleryAvatarType:EGalleryAvatarType,bFirstCall:bool):FAvatarDownloadParam
+---@field CheckIsDisplayActor:fun(InAvatarComponent:UAvatarComponent):bool
+---@field RefreshCharacter:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType)
+---@field GetNextCharacterNeedDownloadResources:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):FAvatarDownloadParam
+---@field GetNeedDownloadOtherResources:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):FAvatarDownloadParam
+---@field GetNextEnemy:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):FAvatarDownloadParam
+---@field GetNextTeammate:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):FAvatarDownloadParam
+---@field SetForceDownload:fun(NewForceDownload:bool)
+---@field FilterNeedDownloadList:fun(InAvatarComponent:UAvatarComponent)
+---@field ResetPriorityFinishedMap:fun(bIsGallery:bool)
+---@field CheckPriorityFinishedMap:fun():bool
+---@field DoSendTLog:fun(InAvatarComponent:UAvatarComponent)
+---@field SendTLog:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,bBeforeDownload:bool)
+---@field AvatarSourceDownloadFinished:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field CheckConfigItem:fun(InSwitchValue:int32):bool
+---@field CheckDownloadingTasksNum:fun(InAvatarComponent:UAvatarComponent):bool
+---@field CheckHasActiveWifi:fun():bool
+---@field GetSystemFreeSpace:fun():int32
+---@field CheckIsValidData:fun(InAvatarComponent:UAvatarComponent,InData:ULuaArrayHelper):bool
+---@field CollectDownloadList:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):ULuaArrayHelper
+---@field LogPriorityFinishedMap:fun()
+---@field CheckCurrentPriorityCanDownload:fun(InAvatarDownloadType:EAvatarDownloadSourceType,InAvatarComponent:UAvatarComponent):bool
+---@field SetCurrentPriorityFinished:fun(InAvatarDownloadType:EAvatarDownloadSourceType,bFinished:bool)
+---@field IsCurrentPriorityFinished:fun(InAvatarDownloadType:EAvatarDownloadSourceType):bool
+---@field SetIsDownloading:fun(InAvatarComponent:UAvatarComponent,InIsDownloading:bool)
+---@field IsDownloading:fun(InAvatarComponent:UAvatarComponent):bool
+---@field CheckCanDownload:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType):bool
+---@field InitConfig:fun()
+---@field CheckNeedDownloadListChange:fun(InAvatarComponent:UAvatarComponent):bool
+---@field CheckInteractiveActorCanDownloadCallback:fun(InAvatarComponent:UAvatarComponent):bool
+---@field CheckInteractiveActorCanDownload:fun(InAvatarComponent:UAvatarComponent):bool
+---@field IsCurGameModeSupported:fun(InAvatarComponent:UAvatarComponent):bool
+---@field UnRegisterLuaEvent:fun(InObject:UObject)
+---@field RegisterLuaEvent:fun(InObject:UObject)
+---@field GetLuaModule:fun():FString
+---@field PostLuaEvent:fun(InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field CanRegisterLuaEvent:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadActorType:EAvatarDownloadActorType):bool
+---@field SuspensionDownload:fun(InAvatarComponent:UAvatarComponent)
+---@field StopDownload:fun(InAvatarComponent:UAvatarComponent)
+---@field StartDownload:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadSourceType:EAvatarDownloadSourceType,InAvatarDownloadActorType:EAvatarDownloadActorType)
+---@field PriorityFinishedMap ULuaMapHelper
+---@field DownloadingTasksNum int32
+---@field bIsDownloading bool
+---@field bIsDownloadingForGallery bool
+---@field NeedDownloadList ULuaArrayHelper
+---@field LastNeedDownloadList ULuaArrayHelper
+---@field GameModeIDBlackList ULuaArrayHelper
+---@field FinalDownloadList ULuaArrayHelper
+---@field FinalDownloadListForGallery ULuaArrayHelper
+---@field MaxDownloadNum int32
+---@field MaxDownloadNumForGallery int32
+---@field NeedDownloadListDebug ULuaArrayHelper
+---@field DownloadTLogID int32
+---@field bOnlyWIFICanDownload bool
+---@field bOnlyInBirthIslandCanDownload bool
+---@field bCannotDownloadInPlane bool
+---@field bOpenGameModeIDBlackList bool
+---@field SystemFreeSpaceCanDownload int32
+---@field TLogString FString
+---@field bForceDownload bool
+---@field AlreadyDownloadedCharacter ULuaMapHelper
+---@field ClientModeIDWhiteList ULuaArrayHelper
+---@field GameModeIDWhiteList ULuaArrayHelper
+---@field CurrentGalleryAvatarType EGalleryAvatarType
+---@field bDosendTLogBeforeDownload bool
+---@field OnGetDownloadListDelegate ULuaDelegateOnGetDownloadListDelegate
+---@field DownloadTypeToDelegate ULuaMapHelper

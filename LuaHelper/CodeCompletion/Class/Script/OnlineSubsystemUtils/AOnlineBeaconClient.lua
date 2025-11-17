@@ -1,0 +1,4 @@
+---@class AOnlineBeaconClient:AOnlineBeacon
+---@field BeaconOwner AOnlineBeaconHostObject
+---@field BeaconConnection UNetConnection
+---@field ConnectionState EBeaconConnectionState

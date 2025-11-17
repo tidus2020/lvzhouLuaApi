@@ -1,0 +1,5 @@
+---@class USceneInteractionComponent:UActorComponent
+---@field ServerTriggerInteraction:fun(InteractionActor:ASceneInteractionActor,InController:ASTExtraPlayerController,InParamID:int32)
+---@field RPC_ToServerTriggerInteraction:fun(InParamID:int32)
+---@field TriggerInteraction:fun(InteractionActor:ASceneInteractionActor)
+---@field CurrentInteractionActor ASceneInteractionActor

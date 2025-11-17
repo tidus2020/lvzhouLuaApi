@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenCommentPopup
+---@field Add:fun(Callback:fun(CommentPos:FVector2D,BlockSizeY:float,Description:FString,bCollect:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CommentPos:FVector2D,BlockSizeY:float,Description:FString,bCollect:bool),DelegateWrapper:UObject)

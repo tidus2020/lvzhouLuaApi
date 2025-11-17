@@ -1,0 +1,6 @@
+---@class FItemEmotionRefer_TabRes
+---@field ItemID int32
+---@field EmotionID int32
+---@field ExclusiveEmoteID int32
+---@field IdleEmoteID int32
+---@field LobbyShowEmoteID int32

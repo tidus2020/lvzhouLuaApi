@@ -1,0 +1,5 @@
+---@class FStopCurveRotationConfig
+---@field StopDistance float
+---@field bEnableBreak bool
+---@field BreakTime float
+---@field RootMotionConfig FAICurveRotationConfig

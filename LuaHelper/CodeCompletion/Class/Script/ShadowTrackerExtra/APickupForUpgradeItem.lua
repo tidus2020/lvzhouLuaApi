@@ -1,0 +1,10 @@
+---@class APickupForUpgradeItem:AUAERegionActor
+---@field RPC_Broadcast_NotifyAllClientsHideActorForSomeTime:fun()
+---@field FinishPickedUp:fun()
+---@field ShowActor:fun()
+---@field CanBePicked:fun():bool
+---@field OnReceiveRecycled:fun()
+---@field OnReceiveRespawned:fun()
+---@field bPicked bool
+---@field PedestalClassPath FString
+---@field TrainingModePickUpColdCD float

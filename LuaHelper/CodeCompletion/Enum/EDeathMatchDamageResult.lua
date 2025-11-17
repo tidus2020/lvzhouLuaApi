@@ -1,0 +1,4 @@
+---@class EDeathMatchDamageResult
+---@field None int32
+---@field Assist int32
+---@field Kill int32

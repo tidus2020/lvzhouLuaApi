@@ -1,0 +1,4 @@
+---@class APaperTerrainActor:AActor
+---@field DummyRoot USceneComponent
+---@field SplineComponent UPaperTerrainSplineComponent
+---@field RenderComponent UPaperTerrainComponent

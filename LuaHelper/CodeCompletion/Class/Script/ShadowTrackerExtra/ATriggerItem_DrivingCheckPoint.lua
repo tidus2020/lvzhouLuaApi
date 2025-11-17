@@ -1,0 +1,10 @@
+---@class ATriggerItem_DrivingCheckPoint:ATriggerBox
+---@field OnRep_ChangeShow:fun()
+---@field OnTriggerExit:fun(OverlappedActor:AActor,other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field IsActive:fun():bool
+---@field Deactivate:fun()
+---@field Activate:fun()
+---@field ExtraMsgInfo FString
+---@field CheckPointState EDrivingCheckPointState
+---@field bIsActive bool

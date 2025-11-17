@@ -1,0 +1,5 @@
+---@class ESortStrategy
+---@field ESortStrategy_Max int32
+---@field ESortStrategy_Min int32
+---@field ESortStrategy_Average int32
+---@field ESortStrategy_Total int32

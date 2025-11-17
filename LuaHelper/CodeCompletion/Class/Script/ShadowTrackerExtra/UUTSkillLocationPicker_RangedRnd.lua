@@ -1,0 +1,3 @@
+---@class UUTSkillLocationPicker_RangedRnd:UUTSkillLocationPicker
+---@field RangeBox FBox
+---@field bUseOwnerAsCenter bool

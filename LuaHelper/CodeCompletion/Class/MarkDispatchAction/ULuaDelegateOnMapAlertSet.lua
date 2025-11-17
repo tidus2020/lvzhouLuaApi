@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnMapAlertSet
+---@field Add:fun(Callback:fun(ExtraPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ExtraPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)

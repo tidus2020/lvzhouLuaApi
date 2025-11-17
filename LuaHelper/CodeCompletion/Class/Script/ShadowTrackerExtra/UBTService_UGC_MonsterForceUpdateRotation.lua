@@ -1,0 +1,1 @@
+---@class UBTService_UGC_MonsterForceUpdateRotation:UBTService

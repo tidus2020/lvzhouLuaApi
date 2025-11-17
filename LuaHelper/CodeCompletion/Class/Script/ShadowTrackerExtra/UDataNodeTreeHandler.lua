@@ -1,0 +1,24 @@
+---@class UDataNodeTreeHandler:UObject
+---@field GetAllNodeShowingInfos:fun(OutInfos:ULuaArrayHelper,bSkipDefaultItem:bool,bIncludeChildren:bool):ULuaArrayHelper
+---@field GetNodeChildrenShowingInfos:fun(OutInfos:ULuaArrayHelper,InNodeFullTag:FName,bSkipDefaultItem:bool,bIncludeChildren:bool):ULuaArrayHelper
+---@field GetNodeShowingInfo:fun(OutInfo:FNodeShowingInfo,InNodeFullTag:FName,bIncludeChildren:bool):FNodeShowingInfo
+---@field AddDebugSkipCheckNodeTag:fun(InNodeFullTag:FName)
+---@field GetNodeDataString:fun(InNodeFullTag:FName,bIncludeChildren:bool,OutStr:FString):bool,FString
+---@field SetDataToNodeByString:fun(InNodeFullTag:FName,DataString:FString):bool
+---@field GetFloatDataInNode:fun(InNodeFullTag:FName,bIncludeChildren:bool):float
+---@field GetInt32DataInNode:fun(InNodeFullTag:FName,bIncludeChildren:bool):int32
+---@field SetFloatDataToNode:fun(InNodeFullTag:FName,NewValue:float):bool
+---@field SetInt32DataToNode:fun(InNodeFullTag:FName,NewValue:int32):bool
+---@field AddFloatDataToNode:fun(InNodeFullTag:FName,AddValue:float):bool
+---@field AddInt32DataToNode:fun(InNodeFullTag:FName,AddValue:int32):bool
+---@field AddNewNode:fun(NodeFullTag:FName,NodeValueType:ENodeDataValueType,TagConfigID:int32)
+---@field BP_OnLoadTreeData:fun()
+---@field ReleaseTreeData:fun()
+---@field LoadTreeData:fun()
+---@field DestroyTreeHandler:fun()
+---@field InitTreeHandler:fun(InOwnerActor:AActor)
+---@field NodeTreeRootTag FName
+---@field NodeTreeDesc FString
+---@field bIsTreeCreated bool
+---@field NodeTree FDataNodeTree
+---@field OwnerActor AActor

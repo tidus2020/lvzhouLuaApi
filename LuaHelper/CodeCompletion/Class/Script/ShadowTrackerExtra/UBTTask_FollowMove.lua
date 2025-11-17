@@ -1,0 +1,19 @@
+---@class UBTTask_FollowMove:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field TargetDirectlyPathOffset FVector
+---@field AcceptableRadius float
+---@field bReachTestIncludesAgentRadius uint8
+---@field bReachTestIncludesGoalRadius uint8
+---@field bUseDirectlyTowardPath uint8
+---@field bUsePathfinding uint8
+---@field FilterClass UClass
+---@field bAllowPartialPath uint8
+---@field bSetBlockedWhenRequestMoveFailed uint8
+---@field bSetBlockedWhenOnMessageFailed uint8
+---@field OutIsBlockedKey FBlackboardKeySelector
+---@field bObserveBlackboardValue uint8
+---@field TrackGoalTetherDistance float
+---@field TrackGoalTimeInterval float
+---@field ObservedBlackboardValueTolerance float
+---@field bAsyncExecuteTask bool
+---@field AnimalMoveType EAIMovePose

@@ -1,0 +1,5 @@
+---@class EUGCMobileArchiveReturnCode
+---@field Ok int32
+---@field AsyncWait int32
+---@field WrongDelta int32
+---@field Fail int32

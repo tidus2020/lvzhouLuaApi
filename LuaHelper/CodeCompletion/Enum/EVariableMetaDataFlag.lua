@@ -1,0 +1,6 @@
+---@class EVariableMetaDataFlag
+---@field Default int32
+---@field ArrayInner int32
+---@field SetElem int32
+---@field MapKey int32
+---@field MapValue int32

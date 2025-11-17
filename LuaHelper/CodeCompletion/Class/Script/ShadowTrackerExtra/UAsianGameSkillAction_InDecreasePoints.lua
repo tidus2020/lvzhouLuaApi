@@ -1,0 +1,2 @@
+---@class UAsianGameSkillAction_InDecreasePoints:UUTSkillAction
+---@field Points int32

@@ -1,0 +1,15 @@
+---@class ULandscapeOccluderSettings:UObject
+---@field MeshMaterial UMaterialInterface
+---@field TargetRatio float
+---@field ExtraMoveDownDistance float
+---@field SimplifyMethod int32
+---@field ThresholdFaces int32
+---@field HeightErrorRatio float
+---@field LineTraceLength int32
+---@field bNeedWelding bool
+---@field bUseSmoothing bool
+---@field bPreservedBoundary bool
+---@field bExpandHole bool
+---@field bFlattenHole bool
+---@field BoundaryErrorRatio float
+---@field HoleErrorRatio float

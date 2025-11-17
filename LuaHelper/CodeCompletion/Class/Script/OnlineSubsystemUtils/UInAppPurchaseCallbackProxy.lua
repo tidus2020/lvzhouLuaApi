@@ -1,0 +1,4 @@
+---@class UInAppPurchaseCallbackProxy:UObject
+---@field CreateProxyObjectForInAppPurchase fun(PlayerController:APlayerController,ProductRequest:FInAppPurchaseProductRequest):UInAppPurchaseCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

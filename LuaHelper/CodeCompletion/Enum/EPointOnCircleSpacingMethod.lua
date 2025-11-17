@@ -1,0 +1,3 @@
+---@class EPointOnCircleSpacingMethod
+---@field BySpaceBetween int32
+---@field ByNumberOfPoints int32

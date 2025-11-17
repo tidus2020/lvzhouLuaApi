@@ -1,0 +1,21 @@
+---@class AGameMode:AGameModeBase
+---@field SetBandwidthLimit:fun(AsyncIOBandwidthLimit:float)
+---@field Say:fun(Msg:FString)
+---@field AbortMatch:fun()
+---@field RestartGame:fun()
+---@field EndMatch:fun()
+---@field StartMatch:fun()
+---@field HasMatchEnded:fun():bool
+---@field IsMatchInProgress:fun():bool
+---@field GetMatchState:fun():FName
+---@field MatchState FName
+---@field bDelayedStart uint8
+---@field NumSpectators int32
+---@field NumPlayers int32
+---@field NumBots int32
+---@field MinRespawnDelay float
+---@field NumTravellingPlayers int32
+---@field EngineMessageClass UClass
+---@field InactivePlayerArray ULuaArrayHelper
+---@field InactivePlayerStateLifeSpan float
+---@field bHandleDedicatedServerReplays bool

@@ -1,0 +1,2 @@
+---@class FSceneTeamChangeNotifyMsg
+---@field team_id int32

@@ -1,0 +1,15 @@
+---@class UMoveControlComponent:UActorComponent
+---@field ChangeMoveStrategy:fun(NewStrategy:UMoveStrategyBase)
+---@field MoveTag FGameplayTag
+---@field MoveStrategy UMoveStrategyBase
+---@field DefaultAvoidanceGroup EGenericAvoidanceGroup
+---@field AvoidanceGroupID FNavAvoidanceMask
+---@field MaxSpeedAttrName FString
+---@field DefaultMaxSpeed float
+---@field bUseStateSpeed bool
+---@field SmoothClassType UClass
+---@field MoveGoalActor AMoveTarget
+---@field TurnAroundComponent UTurnAroundViewComponent
+---@field TurningTag FGameplayTag
+---@field MinAngleForInterpTurnAround float
+---@field DefaultTimeForInterpTurnAround float

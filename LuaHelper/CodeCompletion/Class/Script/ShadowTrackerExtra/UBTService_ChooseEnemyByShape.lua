@@ -1,0 +1,4 @@
+---@class UBTService_ChooseEnemyByShape:UBTService_ChooseEnemyByShapeBase
+---@field WeaponTypeToRangeWithPawnStates ULuaArrayHelper
+---@field bUseVisibilityTrace bool
+---@field bJudgeDistWhenValidateCurrentEnemy bool

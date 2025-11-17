@@ -1,0 +1,6 @@
+---@class FBlackboardKeySelector
+---@field AllowedTypes ULuaArrayHelper
+---@field SelectedKeyName FName
+---@field SelectedKeyType UClass
+---@field SelectedKeyID uint8
+---@field bNoneIsAllowedValue uint8

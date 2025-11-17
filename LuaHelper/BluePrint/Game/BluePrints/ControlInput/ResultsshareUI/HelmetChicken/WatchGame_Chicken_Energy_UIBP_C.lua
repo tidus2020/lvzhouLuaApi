@@ -1,0 +1,15 @@
+---@class WatchGame_Chicken_Energy_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field DX_Loop UWidgetAnimation
+---@field Button_BG UButton
+---@field CanvasPanel_Help UCanvasPanel
+---@field CanvasPanel_Main UCanvasPanel
+---@field CustomScrollBox_HelpList UCustomScrollBox
+---@field TextBlock_Current UTextBlock
+---@field TextBlock_Limit UTextBlock
+---@field TextBlock_Max UTextBlock
+---@field WidgetSwitcher_Gift UWidgetSwitcher
+---@field WidgetSwitcher_Text UWidgetSwitcher
+---@field EnergyFullAudio UAkAudioEvent
+---@field AkEventID int32

@@ -1,0 +1,18 @@
+---@class UFbxSceneImportOptionsSkeletalMesh:UObject
+---@field bUpdateSkeletonReferencePose uint8
+---@field bCreatePhysicsAsset uint8
+---@field bUseT0AsRefPose uint8
+---@field bPreserveSmoothingGroups uint8
+---@field bImportMeshesInBoneHierarchy uint8
+---@field bImportMorphTargets uint8
+---@field ThresholdPosition float
+---@field ThresholdTangentNormal float
+---@field ThresholdUV float
+---@field bIgnoreTriangleOrderOptimization uint8
+---@field bImportAnimations uint8
+---@field AnimationLength EFBXAnimationLengthImportType
+---@field FrameImportRange FInt32Interval
+---@field bUseDefaultSampleRate bool
+---@field bImportCustomAttribute bool
+---@field bPreserveLocalTransform bool
+---@field bDeleteExistingMorphTargetCurves bool

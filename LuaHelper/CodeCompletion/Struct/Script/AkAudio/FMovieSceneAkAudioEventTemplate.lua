@@ -1,0 +1,2 @@
+---@class FMovieSceneAkAudioEventTemplate
+---@field Section UMovieSceneAkAudioEventSection

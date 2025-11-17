@@ -1,0 +1,20 @@
+---@class FMeshBuildSettings
+---@field bUseMikkTSpace bool
+---@field bRecomputeNormals bool
+---@field bRecomputeTangents bool
+---@field bRemoveDegenerates bool
+---@field bBuildAdjacencyBuffer bool
+---@field bBuildReversedIndexBuffer bool
+---@field bIgnoreTriangleOrderOptimization bool
+---@field bUseHighPrecisionTangentBasis bool
+---@field bUseFullPrecisionUVs bool
+---@field bGenerateLightmapUVs bool
+---@field MinLightmapResolution int32
+---@field SrcLightmapIndex int32
+---@field DstLightmapIndex int32
+---@field BuildScale_DEPRECATED float
+---@field BuildScale3D FVector
+---@field DistanceFieldResolutionScale float
+---@field bGenerateDistanceFieldAsIfTwoSided bool
+---@field DistanceFieldBias_DEPRECATED float
+---@field DistanceFieldReplacementMesh UStaticMesh

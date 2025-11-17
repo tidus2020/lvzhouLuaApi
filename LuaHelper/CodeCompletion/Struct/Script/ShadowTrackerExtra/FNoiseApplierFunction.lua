@@ -1,0 +1,3 @@
+---@class FNoiseApplierFunction
+---@field ExplosionNoise FProjectileExplosionNoise
+---@field Multiplier float

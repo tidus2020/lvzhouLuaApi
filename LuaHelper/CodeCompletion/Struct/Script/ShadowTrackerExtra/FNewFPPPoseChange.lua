@@ -1,0 +1,25 @@
+---@class FNewFPPPoseChange
+---@field StandToCrouch_Idle UAnimSequence
+---@field StandToCrouch_Walk UAnimSequence
+---@field StandToCrouch_Run UAnimSequence
+---@field StandToCrouch_Sprint UAnimSequence
+---@field StandToProne_Idle UAnimSequence
+---@field StandToProne_Walk UAnimSequence
+---@field StandToProne_Run UAnimSequence
+---@field StandToProne_Sprint UAnimSequence
+---@field CrouchToStand_Idle UAnimSequence
+---@field CrouchToStand_Walk UAnimSequence
+---@field CrouchToStand_Run UAnimSequence
+---@field CrouchToStand_Sprint UAnimSequence
+---@field CrouchToProne_Idle UAnimSequence
+---@field CrouchToProne_Walk UAnimSequence
+---@field CrouchToProne_Run UAnimSequence
+---@field CrouchToProne_Sprint UAnimSequence
+---@field ProneToStand_Idle UAnimSequence
+---@field ProneToStand_Walk UAnimSequence
+---@field ProneToStand_Run UAnimSequence
+---@field ProneToStand_Sprint UAnimSequence
+---@field ProneToCrouch_Idle UAnimSequence
+---@field ProneToCrouch_Walk UAnimSequence
+---@field ProneToCrouch_Run UAnimSequence
+---@field ProneToCrouch_Sprint UAnimSequence

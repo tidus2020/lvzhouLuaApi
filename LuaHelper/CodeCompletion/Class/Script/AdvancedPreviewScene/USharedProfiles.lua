@@ -1,0 +1,2 @@
+---@class USharedProfiles:UObject
+---@field Profiles ULuaArrayHelper

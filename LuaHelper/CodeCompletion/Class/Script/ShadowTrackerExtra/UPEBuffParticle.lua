@@ -1,0 +1,4 @@
+---@class UPEBuffParticle:UPEBuffEffectBase
+---@field ParticleConfig FPEBuffParticleConfig
+---@field ParticleActor AActor
+---@field ParticleActors ULuaArrayHelper

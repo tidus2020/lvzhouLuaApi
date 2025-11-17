@@ -1,0 +1,3 @@
+---@class UActivityStateNode:UActivityStateNodeBase
+---@field ActivityState FActivityState_Editor
+---@field OuterCDO UObject

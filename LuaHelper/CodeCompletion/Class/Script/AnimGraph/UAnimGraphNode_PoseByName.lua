@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_PoseByName:UAnimGraphNode_AssetPlayerBase
+---@field Node FAnimNode_PoseByName

@@ -1,0 +1,3 @@
+---@class EProjectileMatchType
+---@field EProjectileMatchType_All int32
+---@field EProjectileMatchType_Any int32

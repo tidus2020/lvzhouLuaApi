@@ -1,0 +1,6 @@
+---@class FFPSMonitorConfigSwitch
+---@field bFPSMonitor bool
+---@field FPSCollectInternal float
+---@field FPSCollectCountForGroup int32
+---@field FPSThreshold float
+---@field FPSLowActionType int32

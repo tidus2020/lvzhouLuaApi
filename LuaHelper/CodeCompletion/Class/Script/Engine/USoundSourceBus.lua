@@ -1,0 +1,4 @@
+---@class USoundSourceBus:USoundWave
+---@field SourceBusChannels ESourceBusChannels
+---@field SourceBusDuration float
+---@field bAutoDeactivateWhenSilent uint8

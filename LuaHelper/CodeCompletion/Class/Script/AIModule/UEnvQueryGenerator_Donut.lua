@@ -1,0 +1,10 @@
+---@class UEnvQueryGenerator_Donut:UEnvQueryGenerator_ProjectedPoints
+---@field InnerRadius FAIDataProviderFloatValue
+---@field OuterRadius FAIDataProviderFloatValue
+---@field NumberOfRings FAIDataProviderIntValue
+---@field PointsPerRing FAIDataProviderIntValue
+---@field ArcDirection FEnvDirection
+---@field ArcAngle FAIDataProviderFloatValue
+---@field bUseSpiralPattern bool
+---@field Center UClass
+---@field bDefineArc uint8

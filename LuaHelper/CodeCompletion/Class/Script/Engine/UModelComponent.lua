@@ -1,0 +1,2 @@
+---@class UModelComponent:UPrimitiveComponent
+---@field ModelBodySetup UBodySetup

@@ -1,0 +1,3 @@
+---@class APhysicsThruster:ARigidBodyBase
+---@field ThrusterComponent UPhysicsThrusterComponent
+---@field ArrowComponent UArrowComponent

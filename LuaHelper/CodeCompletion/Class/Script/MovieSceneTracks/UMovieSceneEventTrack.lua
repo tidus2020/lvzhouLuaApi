@@ -1,0 +1,6 @@
+---@class UMovieSceneEventTrack:UMovieSceneNameableTrack
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8
+---@field EventPosition EFireEventsAtPosition
+---@field EventReceivers ULuaArrayHelper
+---@field Sections ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UImmediateUIManager:UObject
+---@field AllStyleInstance ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UUGCVehicleExtrusionComponent:UActorComponent
+---@field OverlapComponentSelector FActorComponentSelector
+---@field OverlapComponent UActorComponent

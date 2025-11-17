@@ -1,0 +1,15 @@
+---@class FQueuedDrawDebugItem
+---@field ItemType EDrawDebugItemType
+---@field StartLoc FVector
+---@field EndLoc FVector
+---@field Center FVector
+---@field Rotation FRotator
+---@field Radius float
+---@field Size float
+---@field Segments int32
+---@field Color FColor
+---@field bPersistentLines bool
+---@field LifeTime float
+---@field Thickness float
+---@field Message FString
+---@field TextScale FVector2D

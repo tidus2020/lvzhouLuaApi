@@ -1,0 +1,40 @@
+---@class USTExtraAnimFMObj_Jump:UAnimFunctionModule_ObjInstance
+---@field RefreshJumpAnimAsset:fun()
+---@field OnPawnStateEnter:fun(state:EPawnState)
+---@field OnSwitchPersonPerspective:fun(bIsFPP:bool)
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field f_FallingVelocityZFactor float
+---@field f_FallingSpeedInScoping_UnLockIK float
+---@field b_JumpKeepJumpStartType bool
+---@field v_MoveVelocityInWorldSpace FVector
+---@field MoveVelocityLength2D float
+---@field b_MovingOnGround bool
+---@field b_MovingOnGroundAndMovbale bool
+---@field b_IsJumping bool
+---@field e_JumpType ECharacterJumpType
+---@field b_IsSprinting bool
+---@field b_MovementUpBodyOverrideIsValid bool
+---@field b_EnableMovementUpBodyOverride bool
+---@field b_WalkAdditiveAlpha float
+---@field b_WalkToUnarmedFalling bool
+---@field b_WalkToRifleJumpStationStart bool
+---@field bLastWalkToRifleJumpStationStart bool
+---@field JumpStartJumpType ECharacterJumpType
+---@field b_IsFallingReload bool
+---@field f_MoveVelocity_X_Spector_InterlepSpeed float
+---@field f_MoveVelocity_X_FallingZFactor float
+---@field f_MoveVelocity_X_FallingZFactor_Cache float
+---@field b_Move_PistolOrRifleGun bool
+---@field b_LastMovementMode_NEQ_Falling bool
+---@field b_MovementMode_NEQ_Falling bool
+---@field b_UnarmedFallingToRifleFallLandingHard bool
+---@field b_UnarmedFallingToRifleCombatFallLanding bool
+---@field f_MaxFallingSpeed float
+---@field bTriggerLandingEvent bool
+---@field bs_MovementUpBodyOverride UBlendSpace1D
+---@field bs_FallingBS UBlendSpace1D
+---@field as_JumpStart UAnimSequence
+---@field as_LandLight UAnimSequence
+---@field as_LandHeavy UAnimSequence
+---@field C_FallingIKCurve UCurveFloat
+---@field OwnerCharacter ASTExtraBaseCharacter

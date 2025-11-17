@@ -1,0 +1,10 @@
+---@class URuntimeToolkit:UObject
+---@field HideAudioRegion:fun()
+---@field ShowAudioRegion:fun()
+---@field LoadAudioRegion:fun()
+---@field SaveAudioRegion:fun():bool
+---@field AddAudioPoint:fun()
+---@field CreateAudioRegion:fun(RegionValue:uint16)
+---@field Get fun():URuntimeToolkit
+---@field PreviousPoint AAudioTargetPoint
+---@field MeshMgr UAudioRegionMeshMgr

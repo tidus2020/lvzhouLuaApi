@@ -1,0 +1,6 @@
+---@class EIOSMetalShaderStandard
+---@field IOSMetalSLStandard_1_0 int32
+---@field IOSMetalSLStandard_1_1 int32
+---@field IOSMetalSLStandard_1_2 int32
+---@field IOSMetalSLStandard_2_0 int32
+---@field IOSMetalSLStandard_2_1 int32

@@ -1,0 +1,4 @@
+---@class FAsianCountryGopherInfo
+---@field CountryID int32
+---@field TotalKilledGopherNum int32
+---@field ArrivedSortIndex int32

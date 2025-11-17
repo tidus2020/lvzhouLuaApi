@@ -1,0 +1,5 @@
+---@class FAvatarAnimAdaptParam
+---@field AdaptWingType EAvatarAnimAdapt_WingType
+---@field bAdaptSkirtPose bool
+---@field AdaptSkirtPoseType ESkirtPoseType
+---@field InverseBoneRetargetIgnoreBoneList ULuaArrayHelper

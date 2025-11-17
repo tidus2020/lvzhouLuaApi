@@ -1,0 +1,4 @@
+---@class UAnimGraphNode_SubInstance:UAnimGraphNode_Base
+---@field Node FAnimNode_SubInstance
+---@field KnownExposableProperties ULuaArrayHelper
+---@field ExposedPropertyNames ULuaArrayHelper

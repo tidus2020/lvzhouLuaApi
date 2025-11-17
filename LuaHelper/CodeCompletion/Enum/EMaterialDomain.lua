@@ -1,0 +1,8 @@
+---@class EMaterialDomain
+---@field MD_Surface int32
+---@field MD_DeferredDecal int32
+---@field MD_LightFunction int32
+---@field MD_Volume int32
+---@field MD_PostProcess int32
+---@field MD_UI int32
+---@field MD_MAX int32

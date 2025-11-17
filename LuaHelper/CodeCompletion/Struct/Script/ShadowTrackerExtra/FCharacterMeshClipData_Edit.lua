@@ -1,0 +1,10 @@
+---@class FCharacterMeshClipData_Edit
+---@field CopyData bool
+---@field ShowDebug bool
+---@field ShowColor FLinearColor
+---@field ClipType ECharacterMeshClipType
+---@field PlaneDistance float
+---@field PlaneRotator FRotator
+---@field SphereCenter FVector
+---@field SphereRadius float
+---@field Plane FPlane

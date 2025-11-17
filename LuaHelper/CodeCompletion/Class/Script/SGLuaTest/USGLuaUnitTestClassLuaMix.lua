@@ -1,0 +1,3 @@
+---@class USGLuaUnitTestClassLuaMix:USGLuaUnitTestClass
+---@field GetClassName:fun():FString
+---@field GetLuaModule:fun():FString

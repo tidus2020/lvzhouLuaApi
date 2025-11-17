@@ -1,0 +1,3 @@
+---@class UParticleModuleVelocityBase:UParticleModule
+---@field bInWorldSpace uint8
+---@field bApplyOwnerScale uint8

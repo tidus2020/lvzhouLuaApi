@@ -1,0 +1,3 @@
+---@class UEvaluateSequenceAnimInstance:UAnimInstance
+---@field SequenceToEvaluate UAnimSequence
+---@field TimeToEvaluate float

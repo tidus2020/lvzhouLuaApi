@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemOperationFailedDelegate
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,OperationType:EBattleItemOperationType,OperationFailedReason:EBattleItemOperationFailedReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,OperationType:EBattleItemOperationType,OperationFailedReason:EBattleItemOperationFailedReason),DelegateWrapper:UObject)

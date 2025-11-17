@@ -1,0 +1,5 @@
+---@class ECustomEquipItemReason
+---@field Bag int32
+---@field SafetyBox int32
+---@field Ground int32
+---@field OtherWeapon int32

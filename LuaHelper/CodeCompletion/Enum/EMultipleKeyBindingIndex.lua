@@ -1,0 +1,4 @@
+---@class EMultipleKeyBindingIndex
+---@field Primary int32
+---@field Secondary int32
+---@field NumChords int32

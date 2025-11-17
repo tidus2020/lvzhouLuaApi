@@ -1,0 +1,3 @@
+---@class FTaskActionRepData
+---@field ID int32
+---@field Progress int32

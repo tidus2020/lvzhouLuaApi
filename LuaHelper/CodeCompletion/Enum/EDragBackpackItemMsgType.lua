@@ -1,0 +1,4 @@
+---@class EDragBackpackItemMsgType
+---@field EDBIMT_DragBegin int32
+---@field EDBIMT_DragDrop int32
+---@field EDBIMT_DragCancelled int32

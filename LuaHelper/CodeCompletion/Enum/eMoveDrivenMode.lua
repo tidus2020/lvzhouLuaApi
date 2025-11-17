@@ -1,0 +1,3 @@
+---@class eMoveDrivenMode
+---@field Velocity int32
+---@field Acceleration int32

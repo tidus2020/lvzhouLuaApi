@@ -1,0 +1,6 @@
+---@class USkillGlobalUIDDataAsset:UDataAsset
+---@field ReGenerate:fun()
+---@field ExportToCSV:fun()
+---@field AllSkillUIDMap ULuaMapHelper
+---@field DebugSkillPathMap ULuaMapHelper
+---@field VersionMD5Code FString

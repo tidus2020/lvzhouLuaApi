@@ -1,0 +1,5 @@
+---@class FExchangeConfigDataEx
+---@field TargetItemID int32
+---@field DropProduceID int32
+---@field ActivityEventFlowType int32
+---@field ContentInfo FExchangeContentInfoEx

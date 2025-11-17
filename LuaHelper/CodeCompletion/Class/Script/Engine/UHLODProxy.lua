@@ -1,0 +1,3 @@
+---@class UHLODProxy:UObject
+---@field OwningMap UWorld
+---@field ProxyMeshes ULuaArrayHelper

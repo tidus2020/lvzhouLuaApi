@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLevelSettlement
+---@field Add:fun(Callback:fun(InstanceID:uint64,IsFinish:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:uint64,IsFinish:bool),DelegateWrapper:UObject)

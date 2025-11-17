@@ -1,0 +1,3 @@
+---@class UUGCMobileMotion_Spline:UUGCMobileMotionBase
+---@field PointsData ULuaArrayHelper
+---@field SplineCurves FSplineCurves

@@ -1,0 +1,71 @@
+---@class UReplayWidgetComplete:UReplayWidgetBase
+---@field OnCharacterWeaponShooting:fun()
+---@field OnPlayerWeaponRecordChanged:fun(newRecord:FWeaponRecord)
+---@field OnBulletNumChanged:fun()
+---@field OnSimulatedWeaponChanged:fun()
+---@field UpdateMinimapPlayerItems:fun(bShouldRefreshUIState:bool)
+---@field ResetPlayerInfoWidget:fun(ViewedPlayerPawn:APawn)
+---@field SwitchLogoUI:fun(LogoIndex:EReplayWidgetLogoMode)
+---@field SetPlayerInfoWidgetVisible:fun(bIsShow:bool,TargetIndex:uint8)
+---@field SetSkillPromptVisible:fun(bIsShow:bool)
+---@field SetSignalReceivingAreaTipsVisible:fun(bIsShow:bool)
+---@field ScaleEntireMap:fun(fFactor:float)
+---@field CloseEntireMap:fun()
+---@field OpenEntireMap:fun()
+---@field MoveMapCenterOnPoint:fun(TargetPoint:FVector2D)
+---@field RefreshHeadMarkData:fun(PlayerList:ULuaArrayHelper)
+---@field SetRenderTargetForUI:fun(RenderTarget:UTextureRenderTarget2D)
+---@field RefershOBUI:fun()
+---@field CreateOBUI:fun()
+---@field ReceiveUseWeseeStyle:fun()
+---@field SetUIGroupState:fun(inUIGroupIndex:EReplayUIGroupType,bIsShow:bool)
+---@field RefreshAllList_BP:fun()
+---@field RefreshNearByList_BP:fun()
+---@field GetViewPlayerState:fun():ASTExtraPlayerState
+---@field OnViewCharaterChangedVechileSeat:fun()
+---@field OnViewCharacterDetachedFromVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnViewCharacterAttachedToVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnSelectPlayerList:fun(isNearBy:bool)
+---@field OnChoosePlayerList:fun(isOpen:bool)
+---@field AntiCheatUIManager FAntiCheatUIManager
+---@field ReplayWidgetStyleList ULuaArrayHelper
+---@field TickRate_PlayerList float
+---@field bUseWeseeStyle bool
+---@field RecordTargetUID FString
+---@field RecordTargetTeamID int32
+---@field PlayerHeadList UOBModePlayerHeadList
+---@field WidgetStyleHideAll UUserWidgetStyle
+---@field WidgetStyleHideFightingInfo UUserWidgetStyle
+---@field WidgetStyleHideKillNum UUserWidgetStyle
+---@field WidgetStyleHideMapInfo UUserWidgetStyle
+---@field WidgetStyleHideNoUseInfo UUserWidgetStyle
+---@field WidgetStyleHidePlayerHP UUserWidgetStyle
+---@field WidgetStyleHideTeamLevel UUserWidgetStyle
+---@field WidgetStyleHideLogo UUserWidgetStyle
+---@field WidgetStyleTimeliness UUserWidgetStyle
+---@field AntiCheatStyle UUserWidgetStyle
+---@field ReplayUIStyleGroup ULuaMapHelper
+---@field PlayerInfoWidget UUAEUserWidget
+---@field TeamEnemyUIInfoMap ULuaMapHelper
+---@field ResetEnemyUICDTime float
+---@field GetAllPlayersCDTime float
+---@field FirstGetAllPlayersDelay float
+---@field ResetEnemyUICDTimeOverride float
+---@field UIRoot_EnemyDistanceUI UCanvasPanel
+---@field EnemyDistanceUIPath FString
+---@field UIRoot_MinimapMarks UCanvasPanel
+---@field UIRoot_EntiremapMarks UCanvasPanel
+---@field EntireMapRef UMapWidgetBase
+---@field MiniMapRef UMapWidgetBase
+---@field PlayerItemZOrder int32
+---@field PlayerItemRefreshInterval float
+---@field TeamPlayerStateMap ULuaMapHelper
+---@field AllPlayerStatesBP ULuaArrayHelper
+---@field NearByPlayerStatesBP ULuaArrayHelper
+---@field ShootingBodyUIPtr UShootingBodyUI
+---@field CanvasPanel_ShootingBody UCanvasPanel
+---@field TimeToHideShootingBodyUI float
+---@field bIsShowingBodyUI bool
+---@field LastReplicatedRecord FWeaponRecord
+---@field ScreenMovePathToDraw ULuaArrayHelper
+---@field ReplayCollectInst AReplayCollectActor

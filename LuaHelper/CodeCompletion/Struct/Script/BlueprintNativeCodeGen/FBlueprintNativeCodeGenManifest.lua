@@ -1,0 +1,8 @@
+---@class FBlueprintNativeCodeGenManifest
+---@field ManifestChunkId int32
+---@field PluginName FString
+---@field OutputDir FString
+---@field ModuleDependencies ULuaArrayHelper
+---@field ConvertedAssets ULuaMapHelper
+---@field UnconvertedDependencies ULuaMapHelper
+---@field NativizationOptions FCompilerNativizationOptions

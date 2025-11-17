@@ -1,0 +1,4 @@
+---@class FVectorParameterValue
+---@field ParameterName FName
+---@field ParameterValue FLinearColor
+---@field ExpressionGUID FGuid

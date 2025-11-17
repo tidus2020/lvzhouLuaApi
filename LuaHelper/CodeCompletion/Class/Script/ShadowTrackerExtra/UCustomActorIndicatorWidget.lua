@@ -1,0 +1,33 @@
+---@class UCustomActorIndicatorWidget:UUAEUserWidget
+---@field EnableUpdateLocation:fun(bEnable:bool)
+---@field UpdateTargetActorLocation:fun(Loc:FVector)
+---@field OnRefreshTeamAssemblePlayerInfo:fun(PlayerInfo:FTeamAssembleAvatarDisplayInfo,ItemIndex:int32)
+---@field OnRefreshCharmPlayerInfo:fun(PlayerInfo:FPlayerDetailInfo,ItemIndex:int32)
+---@field OnSwitchWidgetVisibility:fun(IsVisible:bool)
+---@field OnWidgetDestroyed:fun()
+---@field OnWidgetCreated:fun()
+---@field UpdateAll:fun()
+---@field IsFixLocation bool
+---@field IsUseCameraLocation bool
+---@field IsEnableDistanceCheck bool
+---@field MyCanvasPanelSlot UCanvasPanelSlot
+---@field MyCanvasPanel UCanvasPanel
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field LocOffset FVector
+---@field MarkCanvasPanelSlot UCanvasPanelSlot
+---@field MarkUIOffset FVector2D
+---@field MarkLocOffset FVector
+---@field ScaleBegin float
+---@field ScaleEnd float
+---@field ScaleStep float
+---@field ScaleBeginDistance float
+---@field ScaleEndDistance float
+---@field MaxShowDistance float
+---@field UpdateDistanceTolerance float
+---@field TargetDistance int32
+---@field LastPlayerLocation FVector
+---@field LastPlayerRotation FRotator
+---@field LastActorLocation FVector
+---@field LastWidgetPosition FVector2D
+---@field STExtraPlayerController ASTExtraPlayerController

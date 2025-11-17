@@ -1,0 +1,12 @@
+---@class URadialForceComponent:USceneComponent
+---@field RemoveObjectTypeToAffect:fun(ObjectType:EObjectTypeQuery)
+---@field AddObjectTypeToAffect:fun(ObjectType:EObjectTypeQuery)
+---@field FireImpulse:fun()
+---@field Radius float
+---@field Falloff ERadialImpulseFalloff
+---@field ImpulseStrength float
+---@field bImpulseVelChange uint8
+---@field bIgnoreOwningActor uint8
+---@field ForceStrength float
+---@field DestructibleDamage float
+---@field ObjectTypesToAffect ULuaArrayHelper

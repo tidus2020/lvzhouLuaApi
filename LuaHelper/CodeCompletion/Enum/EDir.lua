@@ -1,0 +1,6 @@
+---@class EDir
+---@field EDir_Origin int32
+---@field EDir_Forward int32
+---@field EDir_Backward int32
+---@field EDir_Right int32
+---@field EDir_Left int32

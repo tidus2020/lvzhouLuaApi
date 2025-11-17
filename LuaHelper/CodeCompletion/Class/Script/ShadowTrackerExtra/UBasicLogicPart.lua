@@ -1,0 +1,2 @@
+---@class UBasicLogicPart:UObject
+---@field TickIntervelInSeconds float

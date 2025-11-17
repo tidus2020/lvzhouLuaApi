@@ -1,0 +1,5 @@
+---@class FPESkillBaseEvent
+---@field EventName FName
+---@field StateName FName
+---@field SkillEvent FPESkillEventContainer
+---@field bIsInitialized bool

@@ -1,0 +1,3 @@
+---@class AWeatherFogTransitionBoundary:AUAERegionActor
+---@field SavedDynamicFogCustomParamMap ULuaMapHelper
+---@field SavedDynamicFogPriorityMap ULuaMapHelper

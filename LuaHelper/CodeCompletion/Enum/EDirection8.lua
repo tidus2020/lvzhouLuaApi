@@ -1,0 +1,10 @@
+---@class EDirection8
+---@field Center int32
+---@field F int32
+---@field RF int32
+---@field R int32
+---@field RB int32
+---@field B int32
+---@field LB int32
+---@field L int32
+---@field LF int32

@@ -1,0 +1,5 @@
+---@class ENetworkSmoothingMode
+---@field Disabled int32
+---@field Linear int32
+---@field Exponential int32
+---@field Replay int32

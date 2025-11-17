@@ -1,0 +1,4 @@
+---@class FBlockParam
+---@field Name FString
+---@field DisplayName FText
+---@field bIsEnabled bool

@@ -1,0 +1,14 @@
+---@class UModeAvatarFeature_BountyHunter:UModeAvatarFeature
+---@field InitWholeBodyMeshClothCache:fun()
+---@field IsWholeBodyMeshCloth:fun(InClothID:int32):bool
+---@field DealHeadWhenResourceNotDownload:fun():int32
+---@field CheckCanClearSlot:fun(InAvatarHandle:UBackpackAvatarHandle):bool
+---@field DealWithUltraManHead:fun(bReplace:bool)
+---@field DealWithSpecialHairReplace:fun(bReplace:bool)
+---@field EVACloths ULuaArrayHelper
+---@field HunterModeDefaultID ULuaMapHelper
+---@field UltramanHeadID int32
+---@field bHandleHairBone bool
+---@field FeatureNetMetaData_BountyHunter FModeAvatarFeatureNetMetaData_BountyHunter
+---@field bUseClothCheckOpt bool
+---@field WholeBodyMeshClothesSet ULuaSetHelper

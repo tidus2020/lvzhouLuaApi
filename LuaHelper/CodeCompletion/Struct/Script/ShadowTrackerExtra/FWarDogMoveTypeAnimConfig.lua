@@ -1,0 +1,4 @@
+---@class FWarDogMoveTypeAnimConfig
+---@field AnimSpeed float
+---@field MinSpeed float
+---@field MaxSpeed float

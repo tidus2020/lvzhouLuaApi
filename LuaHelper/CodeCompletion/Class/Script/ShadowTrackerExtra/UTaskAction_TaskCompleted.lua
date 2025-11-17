@@ -1,0 +1,5 @@
+---@class UTaskAction_TaskCompleted:UTaskAction_Base
+---@field bRepeatTask bool
+---@field bCalculateActivityEvent bool
+---@field EventID int32
+---@field EventSubID int32

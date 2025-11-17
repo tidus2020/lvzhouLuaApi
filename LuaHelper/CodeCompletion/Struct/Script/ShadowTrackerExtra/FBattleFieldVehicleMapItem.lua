@@ -1,0 +1,8 @@
+---@class FBattleFieldVehicleMapItem
+---@field bFullStrength uint8
+---@field bHasAnyCampPlayer uint8
+---@field VehicleType uint8
+---@field RotationYaw float
+---@field UID int32
+---@field VehicleHealthState ESTExtraVehicleHealthState
+---@field STExtraVehicleBase ASTExtraVehicleBase

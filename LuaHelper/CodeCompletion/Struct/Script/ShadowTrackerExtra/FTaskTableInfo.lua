@@ -1,0 +1,5 @@
+---@class FTaskTableInfo
+---@field TaskType int32
+---@field TargetProcess int32
+---@field TaskParam1 FString
+---@field TaskParam2 FString

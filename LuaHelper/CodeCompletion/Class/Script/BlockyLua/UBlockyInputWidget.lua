@@ -1,0 +1,8 @@
+---@class UBlockyInputWidget:UUAEUserWidget
+---@field CreateCategoryItem:fun():UBlockyCategoryItemObject
+---@field CreateMenuItemBp:fun():UBlockyMenuItemObject_BP
+---@field SetSlotStringValue:fun(InValue:FString,InType:EBlockyListItemType)
+---@field SetUpDynamicInput:fun(InType:int32,DefaultValue:FString,InLinkedSlotHost:UBlockBase,InMenus:ULuaArrayHelper):ULuaArrayHelper
+---@field LinkedSlotHost UBlockBase
+---@field GraphData UBlockyGraphData
+---@field SupportInputTypes ULuaArrayHelper

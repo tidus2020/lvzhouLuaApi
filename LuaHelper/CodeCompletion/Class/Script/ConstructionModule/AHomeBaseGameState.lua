@@ -1,0 +1,20 @@
+---@class AHomeBaseGameState:ASTExtraGameStateBase
+---@field ConsumeAllAddActorTasks:fun(GameModeActor:AHomeGameModeActor)
+---@field ProduceAddActorTask:fun(AddActorTask:FHomelandSpawnedButNotAddedActorParams)
+---@field HomeLandscapeDestroyedDelegate__DelegateSignature:fun(LandscapeLocation:FVector)
+---@field HomeLandscapeCreatedDelegate__DelegateSignature:fun(LandscapeLocation:FVector)
+---@field IsEnableCurrentWeaponMeshVisibleCheck:fun():bool
+---@field HideAllPlayerCharacters:fun(IsHide:bool)
+---@field GetConstructionManager:fun():UConstructionManager
+---@field GetHomelandDataManager:fun():UHomelandDataManager
+---@field NPCHeadUITemplateID int32
+---@field HomelandDataManager UHomelandDataManager
+---@field ConstructionManagerObject UConstructionManager
+---@field ConstructionManagerClass UClass
+---@field NPC_HeadUIInstanceMap ULuaMapHelper
+---@field ClientNPCList ULuaMapHelper
+---@field OnNPCPostNetInitDelegate ULuaMulticastDelegateOnNPCPostNetInitDelegate
+---@field IsHideAllPlayer bool
+---@field OnHomeLandscapeCreated ULuaMulticastDelegateOnHomeLandscapeCreated
+---@field OnHomeLandscapeDestroyed ULuaMulticastDelegateOnHomeLandscapeDestroyed
+---@field PendingAddActorTasks ULuaArrayHelper

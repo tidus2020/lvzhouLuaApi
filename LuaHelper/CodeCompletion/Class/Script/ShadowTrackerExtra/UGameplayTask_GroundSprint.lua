@@ -1,0 +1,14 @@
+---@class UGameplayTask_GroundSprint:UUAEGameplayTask
+---@field GameplayTask_GroundSprint fun(TaskOwner:UObject,Character:ACharacter,SpeedCurve:UCurveFloat,LaunchDuration:float,InitDirection:FVector,InGroundSprintMode:EGroundSprintMode,GroundSprintData:FGameplayTask_GroundSprint_Data,bAutoRepToClient:bool):UGameplayTask_GroundSprint
+---@field GetCustomDashDirection:fun():FVector
+---@field SetCustomDashDirection:fun(CustomDashDir:FVector)
+---@field OwnerCharacter ACharacter
+---@field GroundSprint_Data FGameplayTask_GroundSprint_Data
+---@field LaunchSpeedCurve UCurveFloat
+---@field GroundSprintMode EGroundSprintMode
+---@field CustomDashDirection FVector
+---@field CharacterMovement USTCharacterMovementComponentBase
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field BaseControllerSafety ASTExtraPlayerController
+---@field OriginJoystickInputState FVector
+---@field OnMoveBlockDelegate ULuaMulticastDelegateOnMoveBlockDelegate

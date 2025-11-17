@@ -1,0 +1,12 @@
+---@class UTssAntiDataSingletonBase:UObject
+---@field OnCallAntiData:fun(FireCall:bool,HeartbeatCall:bool,IsSpectator:bool)
+---@field SetCode:fun(Code:uint8,ResetData:bool)
+---@field QueryData:fun()
+---@field TSSAntiDataLenMax int32
+---@field TssSdkAntiData ULuaArrayHelper
+---@field TssSdkAntiDataCRC int64
+---@field UseTssSdkAntiData bool
+---@field UseFireTssAntiData bool
+---@field UseHeartbeatOBTssAntiData bool
+---@field UseHeartbeatTssAntiData bool
+---@field RetCode int32

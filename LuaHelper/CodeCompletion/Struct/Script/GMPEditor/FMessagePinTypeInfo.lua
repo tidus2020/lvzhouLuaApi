@@ -1,0 +1,6 @@
+---@class FMessagePinTypeInfo
+---@field InnerVer int32
+---@field PinIndex int32
+---@field PinFriendlyName FName
+---@field PinType FEdGraphPinType
+---@field PinDefaultValue FString

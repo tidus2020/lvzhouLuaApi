@@ -1,0 +1,2 @@
+---@class UDropItemPerformanceInterface:UInterface
+---@field SetPerformanceInfo:fun(InPerformanceInfo:FDropItemPerformanceInfo)

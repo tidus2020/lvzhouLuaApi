@@ -1,0 +1,3 @@
+---@class FGMPFrameItemsInfo
+---@field FrameGMPMsgList ULuaArrayHelper
+---@field CurFrameNum uint64

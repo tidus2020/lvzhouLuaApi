@@ -1,0 +1,8 @@
+---@class ERecoverOBType
+---@field Default int32
+---@field Reconnect int32
+---@field TooFar int32
+---@field ObserverNext int32
+---@field FocusPlayerLostConnect int32
+---@field SelfPlayerLostConnect int32
+---@field TransformPawnInvalid int32

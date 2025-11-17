@@ -1,0 +1,1 @@
+---@class BP_Pistol_Vz61_BattleItemHandle_XZFC_Lobby_C:UBackpackWeaponHandle

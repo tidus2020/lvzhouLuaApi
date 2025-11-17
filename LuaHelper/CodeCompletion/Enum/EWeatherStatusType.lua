@@ -1,0 +1,19 @@
+---@class EWeatherStatusType
+---@field EWeatherStatusType_None int32
+---@field EWeatherStatusType_SunnyDay int32
+---@field EWeatherStatusType_Night int32
+---@field EWeatherStatusType_Fog int32
+---@field EWeatherStatusType_Rain int32
+---@field EWeatherStatusType_Snow int32
+---@field EWeatherStatusType_Blizzard int32
+---@field EWeatherStatusType_PVEDaytime int32
+---@field EWeatherStatusType_PVEEvening int32
+---@field EWeatherStatusType_PVENight int32
+---@field EWeatherStatusType_MidAutumnDaytime int32
+---@field EWeatherStatusType_MidAutumnEve int32
+---@field EWeatherStatusType_MidAutumnNight int32
+---@field EWeatherStatusType_Aurora int32
+---@field EWeatherStatusType_SpringFestivalNight int32
+---@field EWeatherStatusType_DesertSunny int32
+---@field EWeatherStatusType_DustStorm int32
+---@field EWeatherStatusType_SolarEclipse int32

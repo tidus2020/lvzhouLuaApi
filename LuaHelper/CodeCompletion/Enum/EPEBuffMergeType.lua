@@ -1,0 +1,4 @@
+---@class EPEBuffMergeType
+---@field PEBuffMergeType_Refresh int32
+---@field PEBuffMergeType_AppendDuration int32
+---@field PEBuffMergeType_Stack int32

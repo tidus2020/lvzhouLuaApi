@@ -1,0 +1,3 @@
+---@class EValueType
+---@field EValueType_Percentage int32
+---@field EValueType_Absolute int32

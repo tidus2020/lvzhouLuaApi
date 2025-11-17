@@ -1,0 +1,340 @@
+---@class ASTExtraPlayerCharacter:ASTExtraBaseCharacter
+---@field CheckDamageCauserUnVisible:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field ShouldEnterWaterSwitchWeaponNone:fun():bool
+---@field ShouldExitWaterSwitchWeaponBack:fun():bool
+---@field RegisterAndCheckSelfToGameConcernObjCollection:fun():bool
+---@field TriggerFlowLightEvent:fun(InEventName:FString,InAvatarSlotType:EAvatarSlotType)
+---@field OnAsyncLoadParachuteSubAnim:fun(SubAnimFSoftObjectPath:FSoftObjectPath,InAsyncLoadID:int32)
+---@field HandleCharacterParachuteSubAnim:fun()
+---@field CheckCanSwitchTwins:fun():bool
+---@field ServerPutOnForTwins:fun()
+---@field PutOnForTwins:fun():bool
+---@field AutoTestNetFlow:fun(bEnable:bool,bForceFlushNet:bool,Type:int32,ConstArraySize:int32,ConstArrayInitNum:int32,IncrementArrayNum:int32,TimeDelta:float,ClearTimeDelta:float)
+---@field TestMessageBox:fun()
+---@field AutoTestAvgPing:fun(bActive:bool,InDeltaTime:float)
+---@field OnceTestAvgPing:fun(InType:uint8,InArraySize:int32,InDeltaTime:float)
+---@field GetLuaModule:fun():FString
+---@field HasProjectilesNearby:fun(ProjectileNames:ULuaArrayHelper,Radius:float,bUseCache:bool):bool
+---@field EnterParachuteState_BigWorld:fun(NewParachuteState:EParachuteState,CurParachuteState:EParachuteState)
+---@field IsSuitGenderEnable_Implementation:fun():bool
+---@field GetAvatarSuitGender:fun():ECharacterGender
+---@field ServerRPC_UpdateLockSightData:fun(InLockState:int32,InLockTarget:ASTExtraCharacter)
+---@field OnRep_LockSightData:fun()
+---@field MoveIgnoreVehicle:fun(bWantsIgnore:bool,bIgnoreTeammate:bool,bIgnoreEnemy:bool)
+---@field MoveIgnoreCharacter:fun(bWantsIgnore:bool,bIgnoreTeammate:bool,bIgnoreEnemy:bool)
+---@field ServerMoveIgnoreCharacter:fun()
+---@field OnFollowStateChange:fun()
+---@field OnRep_ReplayOPState:fun()
+---@field ServerRPC_UploadPersionalOp:fun(NewPersonalOP:FSyncPersionalOPInfo)
+---@field CalculateExtraLaunchVelocity:fun(ExpectDuration:float,OutRealLaunchTime:float):FVector,float
+---@field SetupExtraLaunch_Stop:fun(bClearVelocity:bool)
+---@field SetupExtraLaunch:fun(InTargetLocation:FVector,Duration:float)
+---@field ExtraLaunchCharacter_ServerForceStop:fun(bClearVelocity:bool)
+---@field S2C_ExtraLaunchCharacter_ServerForceStop:fun(bClearVelocity:bool)
+---@field ExtraLaunchCharacter_Stop:fun(bClearVelocity:bool)
+---@field ExtraLaunchCharacter:fun(InTargetLocation:FVector,Duration:float)
+---@field C2S_ExtraLaunchCharacter_Stop:fun(bClearVelocity:bool)
+---@field CanPerformExtraLaunch:fun(InTargetLocation:FVector):bool
+---@field ServerPreSetExtraJump:fun(InTargetLocation:FVector,InStartLocationLocation:FVector,InAllowLaunch:bool)
+---@field C2S_ExtraLaunchCharacter:fun(InTargetLocation:FVector,Duration:float)
+---@field IsHoldAimButton:fun():bool
+---@field HandlePlayerGetOnOffBigAirShip:fun(Ship:AActor,bOn:bool)
+---@field ShouldSetRotation:fun():bool
+---@field OnRep_IsEnablePickup:fun()
+---@field EnablePickUp:fun(IsEnable:bool)
+---@field GetPlayerCurWearDefineIDList:fun(IncludeHiddenAvatar:bool):ULuaArrayHelper
+---@field GetPlayerCurWearIDList:fun(IncludeHiddenAvatar:bool):ULuaArrayHelper
+---@field TryGetBoneRetargetObj:fun(InSourceObj:UObject):UObject
+---@field TryGetBackWeaponAdaptRelativeTransform:fun(InWeaponSlot:ESurviveWeaponPropSlot,InWeaponID:int32,InLevel:int32,InSideType:int32,OutAdaptTransform:FTransform):bool
+---@field RefreshBackWeaponAttachForBoneRetarget:fun(InAdaptWeaponSlot:ESurviveWeaponPropSlot)
+---@field GetWeaponAttachCompForBoneRetargetAdapt:fun(InWeaponSlot:ESurviveWeaponPropSlot):USceneComponent
+---@field RefreshAllAvatarVisibilityForBeObservedFinish:fun()
+---@field RefreshAllAvatarVisibilityForBeObserved:fun()
+---@field GetAngledSightRotator:fun(NewParam:ASTExtraShootWeapon):FRotator
+---@field TryRemoveDMAMark:fun()
+---@field AddIllegalBuff:fun(bIllegal:bool)
+---@field OnRep_bHasIllegal:fun()
+---@field SetHasIllegal:fun(bIllegal:bool)
+---@field InitForEagleWatch:fun(bCreate:bool)
+---@field OnRepPlayerState:fun(InPlayerState:ASTExtraPlayerState)
+---@field InitFootMarkColor:fun()
+---@field ShowFootMark:fun(InVehicle:ASTExtraVehicleBase)
+---@field HideFootMark:fun(InVehicle:ASTExtraVehicleBase)
+---@field ReplayCreateEnemyFrameUI:fun():bool
+---@field SetActorMoveable:fun(bMoveable:bool)
+---@field GetDisallowedStates:fun(ActivityID:int32):ULuaArrayHelper
+---@field OnPartyDanceAnimationLoaded:fun(InMontage:UAnimMontage)
+---@field OnRep_PlayerPartyDanceState:fun()
+---@field DisableFallingDamageForPerioud:fun(Duration:float)
+---@field MulticastSetShoulderCameraMode:fun(bShoulderMode:bool)
+---@field ReqSetShoulderCameraMode:fun(bShoulderMode:bool)
+---@field RefreshActivityAnimation:fun()
+---@field OnRep_ActivityAnimationRepData:fun()
+---@field IsSelectedMetCondition:fun(SelectedActor:AActor):bool
+---@field OnActorSelected:fun(SelectedActorInfos:ULuaArrayHelper)
+---@field InitPawnChooser:fun()
+---@field OnRep_ChangePlatformGameFootEffect:fun()
+---@field GetSkillIndexByActivityID:fun():int32
+---@field AllowTriggerActivities:fun(bCheckCanReceive:bool):bool
+---@field MiniTreeTriggerServerLogic_Multicast:fun()
+---@field OnMiniTreeTriggerServerLogicCPP:fun(ExMsg:FString)
+---@field OnBPStateCheckIn:fun()
+---@field ClientHUDStateCheck:fun(DeltaTime:float)
+---@field IsSwitchCoolingDownFinish:fun():bool
+---@field StartSwitchColdDown:fun(SwitchColdDownTime:float)
+---@field IsUpdateAngleActiving:fun():bool
+---@field StopAngleSightAngle:fun(NeedSetCrossHair:bool)
+---@field UpdateAngleSightAngle:fun(InDeltaTime:float,InDuration:float)
+---@field BeginUpdateAngleSightAngle:fun()
+---@field OnRep_AngleSightStateChanged:fun()
+---@field SwitchSightAngledServer:fun(type:EAngledSightType,IsOnlyTurn:bool,InstanceID:int64)
+---@field SwitchSightAngledLocal:fun(type:EAngledSightType,IsOnlyTurn:bool)
+---@field SwitchSightAngled:fun(type:EAngledSightType,IsOnlyTurn:bool)
+---@field HideNightVisionFrame:fun()
+---@field ShowNightVisionFrame:fun()
+---@field OnAvatarEquippedSucc:fun(SlotType:int32,isEquipped:bool)
+---@field ProneWithTerrain:fun(CharacterRotation:FRotator,isMoving:bool,offset:float,deap:float)
+---@field OnPlayerControllerStateChanged:fun(TargetStateType:EStateType)
+---@field SetRainyEffectParam:fun(EffectType:EScreenParticleEffectType,InRainyEffectParam:float)
+---@field SetRainyEffectEnable:fun(EffectType:EScreenParticleEffectType,InEnable:bool,InRainyEffectParam:float)
+---@field IsWeatherEffectEnabled:fun(EffectType:EScreenParticleEffectType):bool
+---@field CanAnimInstanceCacheParachuteAnim:fun(MyAnimInstance:USTExtraAnimInstance):bool
+---@field DumpCharacterAnimBPVars:fun()
+---@field OnLoadParachuteAnimCompleted:fun()
+---@field RequestLoadParachuteAnim:fun()
+---@field ParachuteAnimSubInstanceNeedSwitch:fun(bParam:bool)
+---@field HandleParachuteAnimChanged:fun(TargetStateType:EStateType)
+---@field GetPlayerParachuteMultiAnimByAnimType:fun(AnimType:ECharacterParachuteAnimType,SeatType:EParachuteMultiAnimSeatType):UAnimationAsset
+---@field GetPlayerParachuteAnimByAnimType:fun(AnimType:ECharacterParachuteAnimType):UAnimationAsset
+---@field ServerSetIndoorState:fun(isIndoor:bool,ClientLoc:FVector_NetQuantize,MoveBase:UPrimitiveComponent)
+---@field IsLocalControlOrView:fun():bool
+---@field HandleAIInstigateBulletOverlap:fun(InstigatorCharacter:ASTExtraBaseCharacter,HitResult:FHitResult,HitResults:ULuaArrayHelper)
+---@field HandleBulletOverlap:fun(BulletActor:AActor,HitResult:FHitResult,HitResults:ULuaArrayHelper)
+---@field IsGrenadeEmpty:fun():bool
+---@field IsReplayViewTarget:fun():bool
+---@field GetPlayerControllerSafety:fun():ASTExtraPlayerController
+---@field ShouldDropBagItem:fun(SkillItemID:FItemDefineID):bool
+---@field ShouldTriggerEntryEvent:fun(EntryEvent:EUTSkillEntry):bool
+---@field TouchCancelSkillLock:fun()
+---@field SyncDeadTombBoxToController:fun(_DeadTombBox:APlayerTombBox)
+---@field OnRep_STPlayerController:fun()
+---@field XmasStarHitMulti:fun(Name:FString)
+---@field XmasStarHitServer:fun(NewParam:FString)
+---@field ClientPlayEarSound:fun(InstigateWeapon:ASTExtraShootWeapon,FlySoundPos:FVector)
+---@field ServerSetBulletFlySoundData:fun(PlayerCharacter:ASTExtraPlayerCharacter,InstigateWeapon:ASTExtraShootWeapon,FlySoundPos:FVector)
+---@field SetPitchViewAngle:fun(MinPitch:float,MaxPitch:float)
+---@field ChangeParachuteCharacterPitchTPPUpdate:fun(alpha:float)
+---@field ChangeParachuteCharacterPitchBeginPlay:fun()
+---@field SwitchSpringArmFromParachuteOpeningToTPPUpdate:fun(alpha:float)
+---@field FinishUpdatingParachuteFallingCameraDistance:fun(nearPlaneDistance:int32)
+---@field UpdateParachuteFallingCameraDistance:fun(alpha:float)
+---@field StartUpdatingParachuteFallingCameraDistance:fun(nearPlaneDistance:int32)
+---@field SwitchCameraToParachuteFalling:fun()
+---@field SwitchCameraToParachuteOpening:fun()
+---@field SwitchCameraFromParachuteOpeningToTPPFinish:fun()
+---@field SwitchCameraFromParachuteOpeningToTPPUpdate:fun(alpha:float)
+---@field SwitchCameraFromParachuteOpeningToTPPStop:fun()
+---@field SwitchCameraFromParachuteOpeningToTPPBeginPlay:fun()
+---@field SwitchCameraToNormal:fun()
+---@field FreeFallShakeCam:fun()
+---@field StartCamShake:fun()
+---@field StopCamShake:fun()
+---@field ParachutePlaySound:fun(LocalAkEvent:UAkAudioEvent,RemoteAkEvent:UAkAudioEvent)
+---@field DelayResetParachuteAnimSubInstance:fun()
+---@field LaunchParachute:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field EnterParachuteLanding:fun()
+---@field EnterParachuteNone:fun()
+---@field RefreshParachuteStateMeshUpdateFlag:fun()
+---@field SetParachuteState:fun(state:EParachuteState)
+---@field OnRep_ParachuteState:fun(state:EParachuteState)
+---@field IsIndoor:fun():bool
+---@field GetSwimRotateX_Ex:fun():float
+---@field SetSwimRotateX_Ex:fun(NewSwimRotateX:float)
+---@field ClearFRRUserData:fun(FRRIndex:int32)
+---@field SetFRRUserData:fun(FRRindex:int32,InUserData:ULuaArrayHelper)
+---@field DynamicCreateComponents:fun()
+---@field GetBonePos:fun(boneName:FName):FVector
+---@field OnRank:fun(Kills:int32,Rank:int32)
+---@field ReleaseTrigger:fun(Hand:EControllerHand)
+---@field PushTrigger:fun(Hand:EControllerHand)
+---@field ClearHPUI:fun()
+---@field UserCancelSuicide:fun():bool
+---@field SyncLatestPlayerStatus:fun(LatestParachuteState:EParachuteState)
+---@field ServerOnApplicationactivated:fun(bActive:bool)
+---@field PossessedBy:fun(NewController:AController)
+---@field InitAirAttackLocatorComponent:fun()
+---@field OnScopeInAction:fun(InActionStart:bool)
+---@field OnScopeOutAction:fun(InActionStart:bool)
+---@field OnChangeSecMarkTypeDelegate__DelegateSignature:fun(InSecMarkType:uint8)
+---@field OnChangebHasIllegalDelegate__DelegateSignature:fun(bHasIllegal:bool)
+---@field OnPlayerGetOnOffBigAirShipDelegate__DelegateSignature:fun(Ship:AActor,bOn:bool)
+---@field OnApplicationactivatedDelegate__DelegateSignature:fun(bIsActive:bool)
+---@field OnSelectedActorDelegate__DelegateSignature:fun(ChooserInfos:ULuaArrayHelper)
+---@field GetOnVehicleDelegate__DelegateSignature:fun()
+---@field OnChatacterPreScopeStateChangeDelegate__DelegateSignature:fun(bIsScope:bool)
+---@field OnScopeOutDelegate__DelegateSignature:fun(bIsBegin:bool)
+---@field OnScopeInDelegate__DelegateSignature:fun(bIsBegin:bool)
+---@field OnSkillFinishedDelegate__DelegateSignature:fun(StopReason:UTSkillStopReason,SkillID:int32,HasThrownGrenade:bool)
+---@field OnSkillStartDelegate__DelegateSignature:fun(SkillUID:int32)
+---@field OnHasTombBoxesAvailableChanged__DelegateSignature:fun(bIsAvailable:bool)
+---@field OnHasPickupPropsAvailableChanged__DelegateSignature:fun(bIsAvailable:bool)
+---@field OnHasPickupPropsAvailableChanged ULuaMulticastDelegateOnHasPickupPropsAvailableChanged
+---@field OnHasTombBoxesAvailableChanged ULuaMulticastDelegateOnHasTombBoxesAvailableChanged
+---@field OnSkillFinishedDelegate ULuaMulticastDelegateOnSkillFinishedDelegate
+---@field OnSkillStartDelegate ULuaMulticastDelegateOnSkillStartDelegate
+---@field OnScopeOutDelegate ULuaMulticastDelegateOnScopeOutDelegate
+---@field OnScopeInDelegate ULuaMulticastDelegateOnScopeInDelegate
+---@field OnChatacterPreScopeStateChangeDelegate ULuaMulticastDelegateOnChatacterPreScopeStateChangeDelegate
+---@field OnPlayerGetOnOffBigAirShipDelegate ULuaMulticastDelegateOnPlayerGetOnOffBigAirShipDelegate
+---@field OnGetOnVehicleDelegate ULuaMulticastDelegateOnGetOnVehicleDelegate
+---@field ScreenAppearanceComp USTScreenAppearanceComponent
+---@field NightVisionComponent UNightVisionComponent
+---@field NightVisionComponentClass UClass
+---@field AirAttackLocatorComponent UAirAttackLocatorComponent
+---@field IndoorCheckDistance float
+---@field IndoorCheckTime float
+---@field IndoorLowerCameraHeight float
+---@field OnPlayerIndoorStateChangedEvent ULuaMulticastDelegateOnPlayerIndoorStateChangedEvent
+---@field OnPlayerIndoorLowerStateChangedEvent ULuaMulticastDelegateOnPlayerIndoorLowerStateChangedEvent
+---@field ParachuteState EParachuteState
+---@field LastParachuteState EParachuteState
+---@field HaveToOpenHeightToGround float
+---@field SwimZDir float
+---@field AISimulatedIndoorData FSimulatedIndoorData
+---@field SwimRotateX_Ex float
+---@field bNeedUpdateSwimRotateX_Ex bool
+---@field bParachuteChangeMeshUpdateFlag bool
+---@field ParachuteOpeningMeshUpdateFlag EMeshComponentUpdateFlag
+---@field EnterParachuteJump_PitchLimit FName
+---@field EnterParachuteOpen_PitchLimit FName
+---@field OnParachuteStateChangedDelegate ULuaMulticastDelegateOnParachuteStateChangedDelegate
+---@field OnPreParachuteStateChangedDelegate ULuaMulticastDelegateOnPreParachuteStateChangedDelegate
+---@field OnParachuteAnimSubInstanceNeedSwitch ULuaMulticastDelegateOnParachuteAnimSubInstanceNeedSwitch
+---@field OnRefreshParachuteAnimDelegate ULuaMulticastDelegateOnRefreshParachuteAnimDelegate
+---@field DelayResetParachuteAnimSubInstanceTime float
+---@field DelayResetParachuteAnimSubInstanceTimer FTimerHandle
+---@field PS_CloudFast UCustomParticleSystemComponent
+---@field PS_CloudSlow UCustomParticleSystemComponent
+---@field ParachuteCloudAssestList ULuaArrayHelper
+---@field PS_CloudFastAsset UParticleSystem
+---@field PS_CloudSlowAsset UParticleSystem
+---@field AK_StartFallingLocal UAkAudioEvent
+---@field AK_ParachuteLocal UAkAudioEvent
+---@field AK_ParachuteRemote UAkAudioEvent
+---@field AK_LandingLocal UAkAudioEvent
+---@field AK_LandingRemotel UAkAudioEvent
+---@field FreeFallSpringArmParam FSpringArmParams
+---@field OpeningSpringArmParam FSpringArmParams
+---@field TPPSpringArmParam FSpringArmParams
+---@field FreeFallCamShake UClass
+---@field ParachuteClosePitch float
+---@field ParachuteCloseRoll float
+---@field bDisableSimulateCamera bool
+---@field VehicleForwardInputRate float
+---@field VehicleRightInputRate float
+---@field bDrawBoxEarBulletOverlapRay bool
+---@field bHasSendBulletFlyPassEarRPC bool
+---@field STPlayerController ASTExtraPlayerController
+---@field WeatherEffectEnabled ULuaMapHelper
+---@field bHasPickupPropsAvailable bool
+---@field bHasTombBoxesAvailable bool
+---@field LastPickUpUICheckTime float
+---@field bHasCheckPickUpUI float
+---@field bIsParachuteAnimBeingAsyncLoading bool
+---@field OnSwitchSightAngled ULuaMulticastDelegateOnSwitchSightAngled
+---@field IsLocalActuallyAngledSight bool
+---@field IsLocalActuallyScopeIn bool
+---@field AngledSightRepData FAngledSightRepData
+---@field AngledSightClient FAngledSightRepData
+---@field bDelayUpdateAngleSightAngle bool
+---@field OnPlayerHasPossessed ULuaMulticastDelegateOnPlayerHasPossessed
+---@field fSmallTickTimeOffset float
+---@field fUpdateAngleSightTime float
+---@field UpdateAngleSightCurve UCurveFloat
+---@field CurUpdateAngleSightCurve UCurveFloat
+---@field TrySightCorrectionTime int32
+---@field SightCorrectionDelay float
+---@field IsStartObserverMainSightCorrection bool
+---@field IsStartObserverAngleSightCorrection bool
+---@field CurrentSightCorrectionTimes int32
+---@field isRecommendBattery bool
+---@field ShowDebugAnimNodeTypeList ULuaArrayHelper
+---@field ClientHUDStateCheckFrequency float
+---@field CheckForActivityRange bool
+---@field PreConfiguredActivityDisallowedData ULuaArrayHelper
+---@field CurrentActivityID int32
+---@field CurrentActivityIndex int32
+---@field MiniTreeRef AWarteringAreaCPP
+---@field bOpenPlatformGameFootEffect bool
+---@field PawnChooserData FPawnChooserData
+---@field OnSelectedActorDelegate ULuaMulticastDelegateOnSelectedActorDelegate
+---@field ActivityAnimationRepData FActivityAnimationRepData
+---@field PrevActivityAnimationRepData FActivityAnimationRepData
+---@field PlayerPartyDanceState FPartyDanceStateData
+---@field PartyDancingMontageMap ULuaMapHelper
+---@field DancePartyItemSubType int32
+---@field CurrentPlayingPartyDanceAnimation ULuaArrayHelper
+---@field OtherDancingPartner ASTExtraPlayerCharacter
+---@field DanceParticleMap ULuaMapHelper
+---@field DanceParticleMapOffset ULuaMapHelper
+---@field DanceParticleInstances ULuaMapHelper
+---@field WeaponManagerUsedPlayerRoleCacheFrameData FPlayerRoleCacheFrameData
+---@field PlayerSecurityInfoCollector UPlayerSecurityInfoCollector
+---@field OnApplicationactivatedDelegate ULuaMulticastDelegateOnApplicationactivatedDelegate
+---@field ReplayEnemyFrameUI UMaterialBillboardComponent
+---@field FootMarkComponent UStaticMeshComponent
+---@field ThresholdHeight float
+---@field FootMarkScaling float
+---@field GreenMarkTexture UTexture
+---@field BlueMarkTexture UTexture
+---@field RedMarkTexture UTexture
+---@field FootMarkMaterialInstance UMaterialInstance
+---@field GreenMarkPath FSoftObjectPath
+---@field BlueMarkPath FSoftObjectPath
+---@field RedMarkPath FSoftObjectPath
+---@field FootMarkMaterialPath FSoftObjectPath
+---@field bHasIllegal bool
+---@field IllegalTime float
+---@field OnChangebHasIllegalDegelate ULuaMulticastDelegateOnChangebHasIllegalDegelate
+---@field OnChangeSecMarkTypeDegelate ULuaMulticastDelegateOnChangeSecMarkTypeDegelate
+---@field DMATemplateID int32
+---@field DMAWidgetPos FVector
+---@field AreaCheckTime float
+---@field AreaEventID int32
+---@field AreaCheckDis float
+---@field ReachAreaSet ULuaSetHelper
+---@field bIsBeginAreaCheck bool
+---@field bIgonreWeatherEffect bool
+---@field CustomVoiceChannel FCustomVoiceGroup
+---@field bIsEnablePickup bool
+---@field OnActivityAnimationChanged ULuaMulticastDelegateOnActivityAnimationChanged
+---@field bIsOnBigAirShip bool
+---@field bFlyingUseFreeFalling bool
+---@field FlyingComponent UCharacterFlyingComponent
+---@field OnPlayerExitParachute ULuaMulticastDelegateOnPlayerExitParachute
+---@field bEnterDeferredPlaneAlive bool
+---@field bAllowLaunch bool
+---@field ExtraLauncherTargetLocationForValidation FVector
+---@field ExtraLauncherStartLocationForValidation FVector
+---@field ExtraTargetDist float
+---@field ExtraLaunchalidRange float
+---@field ExtraLaunchAnimMontage UAnimMontage
+---@field bExtraLaunching bool
+---@field ExtraLaunchTargetLocation FVector
+---@field ExtraLaunchDuration float
+---@field ExtraLaunchFallingDamageFactor float
+---@field ExtraLaunchLengthValidator float
+---@field TargetStateTypeCacheForReplay EStateType
+---@field ReplayOPState FSyncPersionalOPInfo
+---@field LockSightData FLockSightData
+---@field LockSightDataChange ULuaMulticastDelegateLockSightDataChange
+---@field TestAvgPingData_RPC FTestAvgPingData
+---@field TestAvgPingData_Replicated FTestAvgPingData
+---@field TestNetOpenActor ANetTestActor
+---@field TestNetArray ULuaArrayHelper
+---@field OutOfOrderArray ULuaArrayHelper
+---@field AvatarSendTLogIDIPActor AActor
+---@field CharacterParachuteSubAnimMap ULuaMapHelper
+---@field ConsumableData FConsumableData
+---@field CheckDamageCauserUnVisibleIgnoreStates FGameplayTagContainer
+---@field bHasReportUnVisibleException bool

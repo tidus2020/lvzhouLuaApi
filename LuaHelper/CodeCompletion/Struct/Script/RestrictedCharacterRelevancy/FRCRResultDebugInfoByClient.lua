@@ -1,0 +1,4 @@
+---@class FRCRResultDebugInfoByClient
+---@field ViewerLoc FVector_NetQuantize100
+---@field ViewerCameraLoc0 FVector_NetQuantize100
+---@field TargetLoc FVector_NetQuantize100

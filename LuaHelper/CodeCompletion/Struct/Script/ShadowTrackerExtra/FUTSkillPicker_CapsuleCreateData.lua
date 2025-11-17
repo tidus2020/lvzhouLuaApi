@@ -1,0 +1,18 @@
+---@class FUTSkillPicker_CapsuleCreateData
+---@field Radius float
+---@field HalfHeight float
+---@field MinCosValue float
+---@field ActionRotationOffset FRotator
+---@field Offset FVector
+---@field HorizonOffset float
+---@field VerticalOffset float
+---@field bOffsetUseActorLocalAxis bool
+---@field bOffsetUseViewRotation bool
+---@field IsShowDebugFan bool
+---@field bIsBoneCheck bool
+---@field bPickUpMonsters bool
+---@field bApplyFullOverlapResult bool
+---@field bIncludeHiddenTarget bool
+---@field bUseSweepTrace bool
+---@field bIgnoreSameCamp bool
+---@field bIgnoreSameTeam bool

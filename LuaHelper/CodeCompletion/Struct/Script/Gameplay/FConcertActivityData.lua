@@ -1,0 +1,5 @@
+---@class FConcertActivityData
+---@field star_list ULuaArrayHelper
+---@field is_escape int32
+---@field SpecialCollectionList ULuaArrayHelper
+---@field ActivityEventRecordList ULuaArrayHelper

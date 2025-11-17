@@ -1,0 +1,2 @@
+---@class FSkillRecordData
+---@field RecordList ULuaMapHelper

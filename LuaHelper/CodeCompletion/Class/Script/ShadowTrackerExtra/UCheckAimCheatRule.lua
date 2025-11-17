@@ -1,0 +1,6 @@
+---@class UCheckAimCheatRule:UObject
+---@field UploadTLog:fun(TLog:FString)
+---@field OnTouchMoveEvent:fun(Loc:FVector2D,MoveDir:FVector2D)
+---@field Enable bool
+---@field OwnerCheckAimCheatCom UCheckAimCheatComponent
+---@field OwnerController ASTExtraPlayerController

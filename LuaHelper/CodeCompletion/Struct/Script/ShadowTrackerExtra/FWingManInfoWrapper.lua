@@ -1,0 +1,7 @@
+---@class FWingManInfoWrapper
+---@field CharmValue int32
+---@field PlayerKey uint32
+---@field PlayerKeyString FString
+---@field WingManInfo FWingManInfo
+---@field PassengerPlayerKeys ULuaArrayHelper
+---@field PassengerPlayerKeysString ULuaArrayHelper

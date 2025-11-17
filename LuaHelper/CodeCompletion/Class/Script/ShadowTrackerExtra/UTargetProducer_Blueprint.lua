@@ -1,0 +1,2 @@
+---@class UTargetProducer_Blueprint:UTargetProducer
+---@field bRespondToTakeDamage bool

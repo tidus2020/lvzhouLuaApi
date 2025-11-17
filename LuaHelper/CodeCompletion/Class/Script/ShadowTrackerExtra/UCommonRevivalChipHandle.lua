@@ -1,0 +1,14 @@
+---@class UCommonRevivalChipHandle:UBattleItemHandleBase
+---@field HasChipAdditionalData:fun(AdditionalDatas:ULuaArrayHelper,OutData:FBattleItemAdditionalData):bool,ULuaArrayHelper,FBattleItemAdditionalData
+---@field SpawnWrapperOnGround:fun():APickUpWrapperActor
+---@field ConditionDropCheck:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field BackpackComp UBackpackComponent
+---@field WrapperClass UClass
+---@field RevivalComponentClass UClass
+---@field AdditionalDataName FName
+---@field bFallingIntoDeathBox bool
+---@field bDestoryAfterRevival bool
+---@field bPermitPickupByOtherTeam bool
+---@field bPermitDropTeammatesChip bool

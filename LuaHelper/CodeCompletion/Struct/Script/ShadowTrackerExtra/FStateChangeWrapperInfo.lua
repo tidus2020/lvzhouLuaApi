@@ -1,0 +1,9 @@
+---@class FStateChangeWrapperInfo
+---@field StaticLoadType EWrapperMeshLoadType
+---@field StaticMesh UStaticMesh
+---@field SoftStaticMesh FSoftObjectPath
+---@field DuringTime float
+---@field SkinID int32
+---@field LinkID int32
+---@field NeedChangeWrapperID bool
+---@field DefineID FItemDefineID

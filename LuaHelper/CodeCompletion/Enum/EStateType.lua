@@ -1,0 +1,10 @@
+---@class EStateType
+---@field State_None int32
+---@field State_Initial int32
+---@field State_Fight int32
+---@field State_InPlane int32
+---@field State_InExPlane int32
+---@field State_ParachuteJump int32
+---@field State_ParachuteOpen int32
+---@field State_Dead int32
+---@field State_Finish int32

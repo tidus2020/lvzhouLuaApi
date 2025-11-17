@@ -1,0 +1,18 @@
+---@class UHomeAICatAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field UpdateCuteAnim:fun()
+---@field CacheAnimState:fun(DeltaSeconds:float)
+---@field IsShowCuteIdleAnim bool
+---@field IdleCuteAnim UAnimSequence
+---@field NoMoveCuteAnimTime float
+---@field CurrentNoMoveTime float
+---@field MoveVelocity FVector
+---@field ScaledMoveVelocity FVector
+---@field MoveSpeed float
+---@field SpeedAnimInterpRate float
+---@field CurrentCuteAnimPlayLength float
+---@field bShowMoveStop bool
+---@field LastRealMoveSpeed float
+---@field RealMoveSpeed float
+---@field MoveStopTime float
+---@field ShowMoveStopSpeedLimit float
+---@field LocomotionMoveStopAnim UAnimSequence

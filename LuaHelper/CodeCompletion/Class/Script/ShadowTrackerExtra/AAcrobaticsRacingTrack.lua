@@ -1,0 +1,8 @@
+---@class AAcrobaticsRacingTrack:ARacingTrack
+---@field FactorK int32
+---@field MultiDVMax int32
+---@field FactorA int32
+---@field FactorB int32
+---@field FactorJ float
+---@field FactorC int32
+---@field BonusPow float

@@ -1,0 +1,2 @@
+---@class UVREditorAutoScaler:UObject
+---@field VRMode UVREditorMode

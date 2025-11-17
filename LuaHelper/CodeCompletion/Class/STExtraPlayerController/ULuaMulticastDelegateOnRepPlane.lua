@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepPlane
+---@field Add:fun(Callback:fun(Plane:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Plane:AActor),DelegateWrapper:UObject)

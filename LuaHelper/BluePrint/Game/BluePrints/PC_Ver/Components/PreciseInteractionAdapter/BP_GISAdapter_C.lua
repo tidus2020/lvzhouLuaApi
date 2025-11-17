@@ -1,0 +1,1 @@
+---@class BP_GISAdapter_C:UPreciseInteractionGisAdapter

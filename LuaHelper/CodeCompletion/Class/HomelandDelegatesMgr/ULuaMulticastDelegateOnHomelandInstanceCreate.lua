@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandInstanceCreate
+---@field Add:fun(Callback:fun(HomeID:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:int64),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class USplitTypes:UObject
+---@field ExcluedObjectSize float
+---@field MinSplitLevelSize float
+---@field MinSplitLevelCount int32

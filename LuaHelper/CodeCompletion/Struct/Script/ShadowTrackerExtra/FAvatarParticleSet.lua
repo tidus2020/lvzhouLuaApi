@@ -1,0 +1,4 @@
+---@class FAvatarParticleSet
+---@field Particle UParticleSystem
+---@field SocketName FName
+---@field Transform FTransform

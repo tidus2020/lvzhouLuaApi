@@ -1,0 +1,10 @@
+---@class EDeathMatchGlobalNotifyReason
+---@field FirstKill int32
+---@field SuperGod int32
+---@field LastStraw int32
+---@field Slaughter int32
+---@field GameComingEnd_KillNum int32
+---@field GameComingEnd_RemainTime int32
+---@field HardPointHalfTime int32
+---@field HardPointComingEnd_Score int32
+---@field HardPointComingEnd_RemainTime int32

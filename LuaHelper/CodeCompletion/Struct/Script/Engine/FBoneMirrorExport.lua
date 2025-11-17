@@ -1,0 +1,4 @@
+---@class FBoneMirrorExport
+---@field BoneName FName
+---@field SourceBoneName FName
+---@field BoneFlipAxis EAxis

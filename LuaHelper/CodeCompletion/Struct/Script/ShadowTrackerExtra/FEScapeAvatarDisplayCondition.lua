@@ -1,0 +1,4 @@
+---@class FEScapeAvatarDisplayCondition
+---@field BackpackDisplayCondition int32
+---@field ArmorDisplayCondition int32
+---@field HelmetDisplayCondition int32

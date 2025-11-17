@@ -1,0 +1,6 @@
+---@class FClientFieldOfViewData
+---@field FieldOfViewNotificationComponent UFieldOfViewNotificationComponent
+---@field MinimalScreenLocation FVector2D
+---@field MaximumScreenLocation FVector2D
+---@field OldFieldOfViewNotificationStatus EFieldOfViewNotificationStatus
+---@field CurrentFieldOfViewNotificationStatus EFieldOfViewNotificationStatus

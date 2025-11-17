@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnObservedPlayerAssistChanged
+---@field Add:fun(Callback:fun(Assists:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Assists:int32),DelegateWrapper:UObject)

@@ -1,0 +1,16 @@
+---@class FObjectPosUIInfo
+---@field SizeAutoContent bool
+---@field ShowSelf bool
+---@field ShowType EPosUIShowType
+---@field MaxShowNum int32
+---@field MemPoolCount int32
+---@field LuaClassPath FString
+---@field CompareUesContains bool
+---@field MountName FString
+---@field OuterName FString
+---@field LayoutData FAnchorData
+---@field ZOrder int32
+---@field LogicNames FName
+---@field PlaybackTypeFilter ULuaArrayHelper
+---@field WidgetParamInfo FWidgetParamInfo
+---@field UIClassTempPath FString

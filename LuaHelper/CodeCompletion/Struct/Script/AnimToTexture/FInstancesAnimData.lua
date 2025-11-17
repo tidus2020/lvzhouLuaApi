@@ -1,0 +1,10 @@
+---@class FInstancesAnimData
+---@field SumTime float
+---@field BlendAlpha float
+---@field StartFrame float
+---@field EndFrame float
+---@field PreFrame float
+---@field PlayingIndex int32
+---@field StartWorldTime float
+---@field bLoop bool
+---@field TimeOffset float

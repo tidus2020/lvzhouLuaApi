@@ -1,0 +1,3 @@
+---@class FAlphaValueAndFrame
+---@field AlphaValue float
+---@field FrameNumber int32

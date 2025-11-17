@@ -1,0 +1,2 @@
+---@class UFEdgeData:UObject
+---@field EdgeData ULuaArrayHelper

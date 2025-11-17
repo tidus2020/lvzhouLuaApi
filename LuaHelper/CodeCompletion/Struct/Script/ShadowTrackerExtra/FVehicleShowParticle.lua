@@ -1,0 +1,3 @@
+---@class FVehicleShowParticle
+---@field ShowParticleList ULuaArrayHelper
+---@field ShowParticleAudio UAkAudioEvent

@@ -1,0 +1,5 @@
+---@class UConditionEffect_OwnerGameplayState:UConditionEffect
+---@field OwnerStateFatalList ULuaArrayHelper
+---@field OwnerStateAtLeastNeedList ULuaArrayHelper
+---@field OwnerWeaponStateFatalList ULuaArrayHelper
+---@field OwnerWeaponStateAtLeastNeedList ULuaArrayHelper

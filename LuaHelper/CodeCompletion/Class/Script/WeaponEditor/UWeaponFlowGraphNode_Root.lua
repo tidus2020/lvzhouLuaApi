@@ -1,0 +1,11 @@
+---@class UWeaponFlowGraphNode_Root:UWeaponFlowGraphNode_State
+---@field WeaponAsset UClass
+---@field AllWeaponStateList ULuaArrayHelper
+---@field WeaponCategory FString
+---@field bEnableDebug bool
+---@field RoleToDebug ENetRole
+---@field StateCircle FVector
+---@field BaseTaskAsset UWeaponFlow
+---@field WeaponID int32
+---@field LastWeaponAsset AActor
+---@field LastBaseTaskAsset UWeaponFlow

@@ -1,0 +1,9 @@
+---@class UButtonRecorder:UObject
+---@field TriggerEvent:fun(Event:FInputButtonEvent)
+---@field StopPlay:fun()
+---@field StartPlay:fun()
+---@field StopRecoder:fun()
+---@field StartRecoder:fun()
+---@field OnEventTrigger ULuaMulticastDelegateOnEventTrigger
+---@field BindingButton UButton
+---@field Owner URecoderData_Input

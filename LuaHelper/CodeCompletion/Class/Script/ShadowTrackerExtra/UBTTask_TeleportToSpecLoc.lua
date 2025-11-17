@@ -1,0 +1,10 @@
+---@class UBTTask_TeleportToSpecLoc:UBTTask_BlackboardBase
+---@field bDefaultUseNewAI bool
+---@field TraceHeight float
+---@field RangeMin float
+---@field RangeMax float
+---@field OriginCheckSquare float
+---@field DestCheckSquare float
+---@field bForMLAI bool
+---@field OnlyTeleportToLand bool
+---@field bForceSuccess bool

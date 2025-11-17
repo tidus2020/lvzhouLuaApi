@@ -1,0 +1,3 @@
+---@class UBTDecorator_CheckInArea:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field Tag FName

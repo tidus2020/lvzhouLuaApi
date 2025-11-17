@@ -1,0 +1,4 @@
+---@class FGameplayTask_DisablePawnState_Data
+---@field State EPawnState
+---@field bNewDisable bool
+---@field bResetOnEnable bool

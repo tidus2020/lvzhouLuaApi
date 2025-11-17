@@ -1,0 +1,1 @@
+---@class BP_Pistol_TMP_BattleItemHandle_FGXC_Lobby_C:UBackpackWeaponHandle

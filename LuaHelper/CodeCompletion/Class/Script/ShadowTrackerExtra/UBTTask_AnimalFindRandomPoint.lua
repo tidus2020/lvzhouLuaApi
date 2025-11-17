@@ -1,0 +1,22 @@
+---@class UBTTask_AnimalFindRandomPoint:UBTTaskNode
+---@field SearchRadiusRange FVector2D
+---@field TraceHeightOffset float
+---@field TryFindLocNum uint32
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bCheckPath bool
+---@field bLimitPathLength bool
+---@field PathMaxLength float
+---@field bAllowPartialPath bool
+---@field ReachableTolerance float
+---@field bDoOnlyStaticTrace bool
+---@field bDoWaterTest bool
+---@field bDoLimitFindPointArea bool
+---@field CollisionExcludeAngle float
+---@field bLimitResultInForwardAngle bool
+---@field LimitInForwardAngle float
+---@field ValidDistanceOffsetToOwner float
+---@field CenterBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

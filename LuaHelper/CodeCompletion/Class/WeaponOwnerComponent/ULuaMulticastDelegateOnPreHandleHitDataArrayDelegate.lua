@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreHandleHitDataArrayDelegate
+---@field Add:fun(Callback:fun(InHitDataArr:ULuaArrayHelper,InShootHitData:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InHitDataArr:ULuaArrayHelper,InShootHitData:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FBlockCode
+---@field Code FString
+---@field Order ELuaOrder

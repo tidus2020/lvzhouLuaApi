@@ -1,0 +1,2 @@
+---@class UUNGCondition_ColdModeExitParachute:USTNewbieGuideConditionBase
+---@field OnPlayerColdModeExitParachute:fun()

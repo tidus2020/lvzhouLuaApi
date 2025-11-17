@@ -1,0 +1,11 @@
+---@class UUTSkillAppearance_AddBulletParticle:UUTSkillAction
+---@field ImpactActorTemplate UClass
+---@field OverrideHitEffectDataAsset UHitEffectDataAsset
+---@field bNeedAttackDirRot bool
+---@field AttackDirRotOffset FRotator
+---@field HitEffectTag FName
+---@field VictimOriginOffset FVector
+---@field AttackerOriginOffset FVector
+---@field LocOffset float
+---@field VictimSocketName FName
+---@field AttackerSocketName FName

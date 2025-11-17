@@ -1,0 +1,5 @@
+---@class EDisplayQuality
+---@field Low int32
+---@field Middle int32
+---@field High int32
+---@field Invalid int32

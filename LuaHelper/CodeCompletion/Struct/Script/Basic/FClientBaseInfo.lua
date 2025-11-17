@@ -1,0 +1,26 @@
+---@class FClientBaseInfo
+---@field OpenID FString
+---@field RoleID uint64
+---@field GameSvrId FString
+---@field GameAppID FString
+---@field AreaID int8
+---@field PlatID int8
+---@field ZoneID FString
+---@field BattleID uint64
+---@field GameId uint64
+---@field BattleServerIP FString
+---@field BattleServerPort uint32
+---@field UserName FString
+---@field PicUrl FString
+---@field PlayerKey uint32
+---@field PlayerName FString
+---@field SubModeId int64
+---@field PacketKey FString
+---@field AuthKey FString
+---@field WeatherID int8
+---@field WeatherLevelName FString
+---@field PCWeatherID int8
+---@field PCWeatherLevelName FString
+---@field WeatherTime float
+---@field MrpcsData ULuaArrayHelper
+---@field loginChannel uint32

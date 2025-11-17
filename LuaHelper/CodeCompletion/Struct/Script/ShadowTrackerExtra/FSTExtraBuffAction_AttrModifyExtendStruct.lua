@@ -1,0 +1,2 @@
+---@class FSTExtraBuffAction_AttrModifyExtendStruct
+---@field EnabledAttrModifyItemIDList ULuaArrayHelper

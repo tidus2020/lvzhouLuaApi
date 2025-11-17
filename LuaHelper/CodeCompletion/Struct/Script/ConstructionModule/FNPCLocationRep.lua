@@ -1,0 +1,3 @@
+---@class FNPCLocationRep
+---@field NPC_ID int32
+---@field Location FVector

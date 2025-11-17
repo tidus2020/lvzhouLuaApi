@@ -1,0 +1,4 @@
+---@class FEditorScriptingJoinStaticMeshActorsOptions
+---@field bDestroySourceActors bool
+---@field NewActorLabel FString
+---@field bRenameComponentsFromSource bool

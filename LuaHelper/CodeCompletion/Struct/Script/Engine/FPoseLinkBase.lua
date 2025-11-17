@@ -1,0 +1,3 @@
+---@class FPoseLinkBase
+---@field LinkID int32
+---@field SourceLinkID int32

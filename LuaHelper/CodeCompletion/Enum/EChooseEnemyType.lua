@@ -1,0 +1,6 @@
+---@class EChooseEnemyType
+---@field EnemyType_Player int32
+---@field EnemyType_YearBeast int32
+---@field EnemyType_Animal int32
+---@field EnemyType_Zombie int32
+---@field EnemyType_UAV int32

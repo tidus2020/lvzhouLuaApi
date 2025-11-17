@@ -1,0 +1,3 @@
+---@class UBTDecorator_BBProbability:UBTDecorator
+---@field InProbabilityBlackboardKey FBlackboardKeySelector
+---@field DefaultProbability float

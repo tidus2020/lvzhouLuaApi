@@ -1,0 +1,5 @@
+---@class FAIStatSoundState
+---@field Type int32
+---@field Location FVector
+---@field PlayerKey uint32
+---@field PlayerType int32

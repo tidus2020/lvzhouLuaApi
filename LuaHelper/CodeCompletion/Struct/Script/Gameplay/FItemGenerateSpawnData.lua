@@ -1,0 +1,13 @@
+---@class FItemGenerateSpawnData
+---@field KeyID int32
+---@field ItemValue FString
+---@field ItemCategory FString
+---@field ItemSubCategory FString
+---@field ItemWeight int32
+---@field ItemPath FString
+---@field ItemStackCount int32
+---@field ItemTogetherPath FString
+---@field ItemTogetherStackCount int32
+---@field ItemTogetherCountMin int32
+---@field ItemTogetherCountMax int32
+---@field MetaData FString

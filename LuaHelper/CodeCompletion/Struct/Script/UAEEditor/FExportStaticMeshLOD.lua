@@ -1,0 +1,5 @@
+---@class FExportStaticMeshLOD
+---@field StaticName FString
+---@field BoundSphereRadius float
+---@field BoxExtend FVector
+---@field LODScreenSizes ULuaArrayHelper

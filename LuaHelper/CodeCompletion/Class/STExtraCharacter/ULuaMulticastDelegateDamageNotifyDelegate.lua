@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDamageNotifyDelegate
+---@field Add:fun(Callback:fun(DamageInfo:FDamageInfoCollection),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageInfo:FDamageInfoCollection),DelegateWrapper:UObject)

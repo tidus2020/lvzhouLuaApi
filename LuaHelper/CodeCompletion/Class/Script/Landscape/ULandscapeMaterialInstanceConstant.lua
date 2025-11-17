@@ -1,0 +1,3 @@
+---@class ULandscapeMaterialInstanceConstant:UMaterialInstanceConstant
+---@field bIsLayerThumbnail uint8
+---@field bDisableTessellation uint8

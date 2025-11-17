@@ -1,0 +1,5 @@
+---@class ECircleStatus
+---@field ECircleReset int32
+---@field EShowCircle int32
+---@field ECircleRun int32
+---@field ECircleRunOver int32

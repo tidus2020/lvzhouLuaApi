@@ -1,0 +1,11 @@
+---@class UGameAttributeGroup:UObject
+---@field IsDerivedAttributeEnabled:fun(InAttrName:FName):bool
+---@field OnDestroyGroup:fun()
+---@field OnInitGroup:fun()
+---@field GetGroupOwner:fun():AActor
+---@field AttributeGroupName FName
+---@field AttributeGroupCategory EGameAttributeCategory
+---@field NewGameAttributeDefinitions ULuaArrayHelper
+---@field OwnerAttrComp UActorComponent
+---@field DerivedGameAttributeNames ULuaSetHelper
+---@field DerivedGameAttributeFuncs ULuaMapHelper

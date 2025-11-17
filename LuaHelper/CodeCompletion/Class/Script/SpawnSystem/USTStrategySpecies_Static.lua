@@ -1,0 +1,7 @@
+---@class USTStrategySpecies_Static:USTStrategySpecies
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field HowDataRead EReadSpeciesData
+---@field GroupIndex int32
+---@field SquadIndex int32
+---@field UnitIndex int32

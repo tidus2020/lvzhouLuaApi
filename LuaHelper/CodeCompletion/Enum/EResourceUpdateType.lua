@@ -1,0 +1,4 @@
+---@class EResourceUpdateType
+---@field None int32
+---@field BinDiff int32
+---@field Full int32

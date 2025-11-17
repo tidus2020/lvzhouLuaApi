@@ -1,0 +1,2 @@
+---@class UOnlyActorComponent:UActorComponent
+---@field bCanEverUpdate uint8

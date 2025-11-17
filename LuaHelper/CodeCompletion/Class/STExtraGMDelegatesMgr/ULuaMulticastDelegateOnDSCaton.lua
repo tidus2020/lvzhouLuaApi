@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDSCaton
+---@field Add:fun(Callback:fun(CurTimeStamp:int64,CatonDelta:float,TickIndex:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurTimeStamp:int64,CatonDelta:float,TickIndex:uint64),DelegateWrapper:UObject)

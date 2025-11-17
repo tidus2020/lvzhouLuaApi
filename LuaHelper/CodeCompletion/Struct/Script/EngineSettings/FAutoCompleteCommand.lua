@@ -1,0 +1,3 @@
+---@class FAutoCompleteCommand
+---@field Command FString
+---@field Desc FString

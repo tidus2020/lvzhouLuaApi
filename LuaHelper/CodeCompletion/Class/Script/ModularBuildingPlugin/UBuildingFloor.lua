@@ -1,0 +1,3 @@
+---@class UBuildingFloor:UBuildingPart
+---@field BuildingFloorHeight int32
+---@field bTurnCeiling bool

@@ -1,0 +1,5 @@
+---@class UTPickerTargetType
+---@field PTT_FRIEND int32
+---@field PTT_ENEMY int32
+---@field PTT_ALL int32
+---@field PTT_Self int32

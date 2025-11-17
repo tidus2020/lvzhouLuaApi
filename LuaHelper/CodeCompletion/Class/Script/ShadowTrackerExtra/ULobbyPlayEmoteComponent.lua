@@ -1,0 +1,157 @@
+---@class ULobbyPlayEmoteComponent:UActorComponent
+---@field GetSpecialEmoteId:fun(GenericEmoteId:int32):int32
+---@field ClearCurrentCinaCameraActor:fun()
+---@field GetCurrentCinaCameraActor:fun():ACineCameraActor
+---@field EndNotifyStateWhenStopEmote:fun()
+---@field LevelSeqAnimIsStop:fun()
+---@field ReceiveStartPlayEmote:fun()
+---@field ReceiveOnPlayEmote:fun()
+---@field StopCurrentEmote:fun()
+---@field SetAKEvenCppNotify:fun(Montage:UAnimMontage,TempAkEvent:UAkAudioEvent)
+---@field SetParticleEffectNotify:fun(Montage:UAnimMontage,TempParticleSystem:UParticleSystem,SocketName:FName)
+---@field SetTimedLobbyActorNotify:fun(Montage:UAnimMontage,TempStMesh:UStaticMesh,TempAttachSocket:FName,TempMaterial:UMaterialInterface)
+---@field DestroyAircraftActor:fun(isShowWeapon:bool)
+---@field GenerateAircraftAnim:fun(AirCraftId:int32)
+---@field SetAdditionalMontage:fun()
+---@field StopAdditionalMontage:fun()
+---@field ClearTimedLobbyNotifyData:fun()
+---@field SetAdditionData:fun(additional:ULuaMapHelper)
+---@field GetAdditionData:fun():ULuaMapHelper
+---@field StopPlayWingAnim:fun()
+---@field StopPlayWeaponEmote:fun()
+---@field DoPlayWeaponAnim:fun()
+---@field SetWeaponParticle:fun(montage:UAnimMontage,particle:UParticleSystem)
+---@field IsWeaponEmote:fun():bool
+---@field BroadCastAnimInstanceMontageSlotNameChangeDelegate:fun(CurMontage:UAnimMontage)
+---@field CheckIsInLobby:fun():bool
+---@field ClearMatChangeData:fun()
+---@field SetUpCurMatParamArray:fun()
+---@field FillMagicEmoteResPath:fun(softPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field SetCurMontageInstIgnoreNotifies:fun(actorPlaying:ACharacter,curMontage:UAnimMontage)
+---@field SetIgnoreNotifies:fun(IgnoreNotifies:ULuaArrayHelper)
+---@field CleanUpAnimSeqEffect:fun()
+---@field StopPlaySkillEmote:fun()
+---@field PlaySkillEmote:fun():bool
+---@field OnLoadedSkillEmote:fun()
+---@field OnLoadedEmotePS:fun()
+---@field OnStopEmotePS:fun()
+---@field OnPlayEmotePS:fun():bool
+---@field PlayEmoteInterruptSound:fun()
+---@field PlayEmoteSound:fun()
+---@field JumpToEmoteSection:fun(SectionName:FName)
+---@field GetSeqAsset:fun():ULevelSequence
+---@field GetMasterCameraAnimAsset:fun():UCameraAnim
+---@field GetMasterAnimAsset:fun():UAnimationAsset
+---@field OnEmoteAnimEnd:fun()
+---@field ResetAllClothAlpha:fun(alpha:float)
+---@field IsLoadedEmoteValid:fun(emoteKey:FString):bool
+---@field InitLinkEmotePara:fun(EmoteId:int32)
+---@field NeedPlayLinkEmotes:fun(EmoteIndex:int32):bool
+---@field GetCurrentEmoteId:fun():int32
+---@field DoesEmoteStop:fun():bool
+---@field EmotePlayNormalFinished:fun()
+---@field EmoteAnimFinishedSuccessfully:fun():bool
+---@field PlayEmoteSection:fun(sectionId:int32):bool
+---@field CheckAnimStatus:fun(DeltaTime:float)
+---@field ClearMultiEmoteCharacters:fun()
+---@field SetSlotAnimVisible:fun()
+---@field ShowAirCraft:fun()
+---@field HideAirCraft:fun()
+---@field ShowAllCharacters:fun()
+---@field HideAllCharacters:fun()
+---@field GetMultiAnimDatas:fun():ULuaArrayHelper
+---@field SetBackOwnerTeleport:fun()
+---@field DelaySetAvatarAnimDynamicAlpha:fun()
+---@field GetSoftRefObj:fun(AssetRef:FSoftObjectPath):UObject,FSoftObjectPath
+---@field GetCurrentAvatarEmoteState:fun():int32
+---@field CheckAvatarNeedPlayMontage:fun(SlotKey:int32,AvatarId:int32):bool
+---@field DoPlayExtraPartMontage:fun()
+---@field PlayAvatarMontage:fun()
+---@field StopMontageParticle:fun(montage:UAnimMontage,SlotName:FName)
+---@field ClearSpawnedActor:fun(montage:UAnimMontage)
+---@field StopLastEmoteParticle:fun()
+---@field DoPlayEveryMultiAnim:fun():bool
+---@field TurnLights:fun(isOn:bool)
+---@field DoPlaySlotAnim:fun()
+---@field SetCurMontageInstanceLoop:fun(character:ACharacter,montage:UAnimMontage)
+---@field OnAsyncLoadEmoteAnimList:fun(index:int32)
+---@field LoadAnimSoftPtrListFromIndex:fun():bool
+---@field DoPlayCameraAnim:fun()
+---@field ForceOpenLobbyReset:fun()
+---@field IsOpenLobbyReset:fun():bool
+---@field OnInterruptEmote:fun()
+---@field StopPlayAvatarEmote:fun()
+---@field ForceStopAnimMontage:fun(Character:ACharacter)
+---@field StopPlayEmoteWithoutStopBondage:fun()
+---@field StopPlayEmoteInterruptBlend:fun()
+---@field StopPlayEmote:fun()
+---@field PauseEmoteAll:fun()
+---@field PlayEmoteAtSpecificTime:fun(EmoteId:int32,Time:float,needIgnore:bool,isLoop:bool):bool
+---@field ReceiveLevelSeqCallBack:fun()
+---@field ReceiveBindingSomeThing:fun()
+---@field LevelSeqCallBack:fun()
+---@field BindingSomeThing:fun()
+---@field DoPlaySeq:fun()
+---@field DoPlayMainRoleAnim:fun()
+---@field StartPlayEmote:fun()
+---@field PreLoadEmoteResource fun(HandlePath:FString)
+---@field SetAllAnimationPosition:fun(InPosition:float)
+---@field StartPlayEmoteAfterLoadAllAnimRes:fun()
+---@field OnAsyncLoadAllAnimRes:fun(InAsyncLoadIndex:int32)
+---@field LoadCurHandleRes:fun(EmoteId:int32,handle:UBackpackEmoteHandle):UAnimationAsset
+---@field PlayEmoteByCurHandle:fun(InNeedIgnore:bool,bIsLoop:bool):bool
+---@field OnPlayEmote:fun(InEmoteId:int32,InNeedIgnore:bool,bIsLoop:bool):bool
+---@field GetClothAnimInstance:fun():ULuaMapHelper
+---@field GetMultiEmoteHandleMap:fun(ItemID:int32):ULuaMapHelper
+---@field SetEmoteHandle:fun(InEmoteID:int32,InEmoteHandle:UBackpackEmoteHandle):bool
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackEmoteHandle
+---@field OwnerCharacter ASTExtraLobbyCharacter
+---@field MyAvatarCom UCharacterAvatarComponent
+---@field OwnerCharacterPSC UParticleSystemComponent
+---@field SkillEmotePSC UParticleSystemComponent
+---@field ShouldFaceFrontWhenPlayEmote bool
+---@field bPlayEmoteImmediatelyAfterLoadAllAnimRes bool
+---@field bForceStopMontage bool
+---@field bForceOpenLobbyReset bool
+---@field bIsMontageNeedLoop bool
+---@field bNeedIgnore bool
+---@field DelaySetClothAlphaTimerHandle FTimerHandle
+---@field ResolveDragArtifactTimer FTimerHandle
+---@field NeedDelaySetSlots ULuaArrayHelper
+---@field LevelSeqLastTime float
+---@field EmoteAnimLastTime float
+---@field MultiAnimLastTime float
+---@field CurEmoteAnimListLastTime float
+---@field curEmoteSection int32
+---@field curEmotePlaySection int32
+---@field MultiAnimNum int32
+---@field AsyncLoadIndex int32
+---@field CharacterList ULuaArrayHelper
+---@field CurEmotePathList ULuaArrayHelper
+---@field CurEmoteAnimList ULuaArrayHelper
+---@field EmoteNameTags ULuaArrayHelper
+---@field PreTransform FTransform
+---@field DefaultBoundScale float
+---@field MemberTimerHandle FTimerHandle
+---@field loadedEmoteMontageMap ULuaMapHelper
+---@field OriginalEmoteIndex int32
+---@field CurrentEmoteIndex int32
+---@field CurrentLoadedEmoteMontage UAnimMontage
+---@field curHandle UBackpackEmoteHandle
+---@field lastHandle UBackpackEmoteHandle
+---@field emoteSound_Comp UAkComponent
+---@field RuntimeIgnoreNotifies ULuaArrayHelper
+---@field PresetIgnoreNotifies ULuaArrayHelper
+---@field CurEmoteRes FCurEmoteRes
+---@field CurDeviceLevel int32
+---@field bIsInterrupt bool
+---@field CurMainPlayerMontageForNotify UAnimMontage
+---@field bEnableTickMatChange bool
+---@field CurAnimLengthForMatChange float
+---@field MatChangeTime float
+---@field CurEmoteAvatarMatParamArray ULuaArrayHelper
+---@field MeshAnimConfigs ULuaMapHelper
+---@field AirCraftTimerHandle FTimerHandle
+---@field AirCraft ALobbyAirCraftActor
+---@field AdditionData ULuaMapHelper
+---@field CurrentCineCameraActor ACineCameraActor

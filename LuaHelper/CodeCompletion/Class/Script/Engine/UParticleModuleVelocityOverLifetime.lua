@@ -1,0 +1,3 @@
+---@class UParticleModuleVelocityOverLifetime:UParticleModuleVelocityBase
+---@field VelOverLife FRawDistributionVector
+---@field Absolute uint8

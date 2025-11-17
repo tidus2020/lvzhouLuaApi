@@ -1,0 +1,3 @@
+---@class FItemSpawnClass
+---@field ItemClass UClass
+---@field ItemCount int32

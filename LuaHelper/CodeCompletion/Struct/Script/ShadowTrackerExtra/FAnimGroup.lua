@@ -1,0 +1,5 @@
+---@class FAnimGroup
+---@field probability float
+---@field StartPosition FString
+---@field AnimationPairs ULuaArrayHelper
+---@field SoundDistanceSquared float

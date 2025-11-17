@@ -1,0 +1,5 @@
+---@class FMovieScenePossessable
+---@field Guid FGuid
+---@field Name FString
+---@field PossessedObjectClass UClass
+---@field ParentGuid FGuid

@@ -1,0 +1,6 @@
+---@class FUGCCampPlayerStartInfo
+---@field CampID int32
+---@field CampSpawnPointType EUGCCampSpawnPointSelectionMethod
+---@field CampDesignatedSpawnLocation FVector
+---@field CampPlayerStartID uint16
+---@field bIsRandomCampPlayerStartIDWithMultiChoise bool

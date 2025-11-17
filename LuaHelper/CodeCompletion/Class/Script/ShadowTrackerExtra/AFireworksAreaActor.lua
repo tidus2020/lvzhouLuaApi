@@ -1,0 +1,35 @@
+---@class AFireworksAreaActor:AActor
+---@field BPEndFireworks:fun()
+---@field AdjustRotattion:fun()
+---@field OnLoadFireworksAudioSuccess:fun(LoadObject:UObject,resID:int32)
+---@field OnLoadFireworksParticleSuccess:fun(LoadObject:UObject,resID:int32)
+---@field UnspawnFireworksActor:fun(Actor:AFireworksActor)
+---@field SetPlayTime:fun(Time:float)
+---@field AreaTotalTime int32
+---@field FireworksEffectClass UClass
+---@field BReadTable bool
+---@field BAudioReadTable bool
+---@field FireworksTable FString
+---@field BlurprintTable FString
+---@field FireworksDataMinID int32
+---@field FireworksDataMaxID int32
+---@field ExplosionOffset FVector
+---@field PlayDimension ULuaArrayHelper
+---@field FireworksCfg ULuaArrayHelper
+---@field FireworksAudio ULuaArrayHelper
+---@field BUpdateScaleUsually bool
+---@field DistanceToSizeCurve UCurveFloat
+---@field DistanceToOffsetCurve UCurveFloat
+---@field EffectRefreshInterval float
+---@field EffectRefreshIntervalTime float
+---@field BLoadAssetAsync bool
+---@field BReplayAsset bool
+---@field FireworksReplayArray ULuaArrayHelper
+---@field LimitTickDeviceLevel int32
+---@field LimitTickInterval float
+---@field FireworksParticleDelegate ULuaDelegateFireworksParticleDelegate
+---@field FireworksAudioDelegate ULuaDelegateFireworksAudioDelegate
+---@field ReadyFireworks ULuaArrayHelper
+---@field UsingFireworks ULuaArrayHelper
+---@field FireworksParticleSystemMap ULuaMapHelper
+---@field FireworksAkAudioEventmMap ULuaMapHelper

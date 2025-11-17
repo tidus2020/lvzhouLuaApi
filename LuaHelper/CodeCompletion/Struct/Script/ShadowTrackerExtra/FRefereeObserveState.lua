@@ -1,0 +1,8 @@
+---@class FRefereeObserveState
+---@field CurObserveUID uint64
+---@field RefereeClientState ERefereeClientState
+---@field Location FVector
+---@field Rotation FRotator
+---@field FOV float
+---@field TimeSeconds float
+---@field TimeStamp uint64

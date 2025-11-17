@@ -1,0 +1,3 @@
+---@class FAnimListData
+---@field LayerID int32
+---@field Animation UAnimationAsset

@@ -1,0 +1,3 @@
+---@class FCustomInput
+---@field InputName FString
+---@field Input FExpressionInput

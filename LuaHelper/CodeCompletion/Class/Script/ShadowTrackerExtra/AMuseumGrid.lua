@@ -1,0 +1,17 @@
+---@class AMuseumGrid:AActivityBaseActor
+---@field TriggerRotateGrid:fun()
+---@field EnterRotating:fun()
+---@field UpdateRotatingHalf:fun(time:float)
+---@field UpdateCollisionState:fun(bEnable:bool)
+---@field SetFactoryActor:fun(Target:AMuseumGridFactory,index:int32,bSolid:bool)
+---@field IsRotatingEnd:fun():bool
+---@field UpdateRotatingState:fun(DeltaTime:float)
+---@field IsCollidedPlayer:fun():bool
+---@field SceneRoot USceneComponent
+---@field bSolidGrid bool
+---@field bRotateHalf bool
+---@field bRotating bool
+---@field RotatingTime float
+---@field RotatingDegree float
+---@field BornIndex int32
+---@field FactoryActor AMuseumGridFactory

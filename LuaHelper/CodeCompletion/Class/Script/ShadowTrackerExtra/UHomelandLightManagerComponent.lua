@@ -1,0 +1,33 @@
+---@class UHomelandLightManagerComponent:UActorComponent
+---@field PrintLightsRank:fun()
+---@field CheckAsyncPSO:fun()
+---@field OnPlayerStateInitialized:fun(InPlayerState:ASTExtraPlayerState)
+---@field SetValid:fun(bValid:bool)
+---@field UpdateLightsIntensity:fun(DeltaTime:float)
+---@field DetectPointLights:fun()
+---@field PlayerTurnOff:fun(Light:AActor)
+---@field PlayerTurnOn:fun(Light:AActor)
+---@field UnRegisterLight:fun(Light:AActor)
+---@field RegisterLight:fun(Light:AActor,Type:HomeLightType)
+---@field PlayerRadius float
+---@field PointLightMaxNum int32
+---@field Weight float
+---@field Bias float
+---@field TurnOnTime float
+---@field bIsValid bool
+---@field WeightR float
+---@field WeightG float
+---@field WeightB float
+---@field WeightAttenuation float
+---@field WeightInternal float
+---@field PlayerController ASTExtraPlayerController
+---@field Lights ULuaMapHelper
+---@field LightedLightingLamps ULuaSetHelper
+---@field LightedAtmosphereLamps ULuaSetHelper
+---@field LightedLightingLampInRange ULuaSetHelper
+---@field LightedAtmosphereLampInRange ULuaSetHelper
+---@field TurnOningLights ULuaSetHelper
+---@field TurnOffingLights ULuaSetHelper
+---@field CurrentLightNum int32
+---@field bAsyncPSOPause bool
+---@field OriginalAsyncPSOValue int32

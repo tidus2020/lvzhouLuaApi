@@ -1,0 +1,21 @@
+---@class UNavArea:UObject
+---@field DefaultCost float
+---@field FixedAreaEnteringCost float
+---@field DrawColor FColor
+---@field SupportedAgents FNavAgentSelector
+---@field bSupportsAgent0 uint8
+---@field bSupportsAgent1 uint8
+---@field bSupportsAgent2 uint8
+---@field bSupportsAgent3 uint8
+---@field bSupportsAgent4 uint8
+---@field bSupportsAgent5 uint8
+---@field bSupportsAgent6 uint8
+---@field bSupportsAgent7 uint8
+---@field bSupportsAgent8 uint8
+---@field bSupportsAgent9 uint8
+---@field bSupportsAgent10 uint8
+---@field bSupportsAgent11 uint8
+---@field bSupportsAgent12 uint8
+---@field bSupportsAgent13 uint8
+---@field bSupportsAgent14 uint8
+---@field bSupportsAgent15 uint8

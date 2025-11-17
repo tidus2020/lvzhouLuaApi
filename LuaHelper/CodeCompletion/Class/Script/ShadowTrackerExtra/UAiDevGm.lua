@@ -1,0 +1,34 @@
+---@class UAiDevGm:UUserWidget
+---@field LaunchWikiUrl:fun()
+---@field OnGmCategory:fun(InTag:FString)
+---@field OnBtnShowPlayerInfo:fun()
+---@field OnBtnShowPlayerList:fun()
+---@field OnBtnShowDetail:fun()
+---@field OnGotoManual:fun()
+---@field OnPageChangeDown:fun()
+---@field OnPageChangeUp:fun()
+---@field OnGmSelected:fun(InIdx:int32)
+---@field DoClose:fun()
+---@field DoCommand:fun(InCmd:FString)
+---@field GmStr UTextBlock
+---@field Text_GM_Input UMultiLineEditableTextBox
+---@field CategoryList UVerticalBox
+---@field BtnPageUp UButton
+---@field BtnPageDown UButton
+---@field BtnShowPlayerList UButton
+---@field BtnShowPlayerInfo UButton
+---@field ButtonHelp UButton
+---@field BtnManual UButton
+---@field GmShowDetail UButton
+---@field VersionInfos UTextBlock
+---@field PageInfo UTextBlock
+---@field PlayerInfos UAiGmPlayerPanel
+---@field CurPlayerInfo UAiGmPlayerInfoPanel
+---@field LinesFeedBack UMultiLineEditableText
+---@field FeedBackScroll UScrollBox
+---@field ParamContainer UAiGmParamContainer
+---@field PageSize int32
+---@field CategoryWidClass UClass
+---@field ConfigList ULuaArrayHelper
+---@field GmBtns ULuaArrayHelper
+---@field CategoryBtns ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class UPriorityChooseTargetConfig:UObject
+---@field PCTT EPriorityChooseTargetType

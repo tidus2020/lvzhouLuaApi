@@ -1,0 +1,25 @@
+---@class USpineWidgetSlot:UPanelSlot
+---@field GetAutoSize:fun():bool
+---@field SetAutoSize:fun(InAutoSize:bool)
+---@field GetHeight:fun():float
+---@field SetHeight:fun(InHeight:float)
+---@field GetWidth:fun():float
+---@field SetWidth:fun(InWidth:float)
+---@field GetOffsetY:fun():float
+---@field SetOffsetY:fun(InOffsetY:float)
+---@field GetOffsetX:fun():float
+---@field SetOffsetX:fun(InOffsetX:float)
+---@field GetAnchors:fun():FVector2D
+---@field SetAnchors:fun(InAnchors:FVector2D)
+---@field GetZOrder:fun():int32
+---@field SetZOrder:fun(InZOrder:int32)
+---@field GetBoneName:fun():FString
+---@field SetBoneName:fun(InBoneName:FString)
+---@field BoneName FString
+---@field ZOrder int32
+---@field Anchors FVector2D
+---@field OffsetX float
+---@field OffsetY float
+---@field Width float
+---@field Height float
+---@field AutoSize bool

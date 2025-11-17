@@ -1,0 +1,3 @@
+---@class FVehicleAttachedToInfo
+---@field Attached bool
+---@field VehicleAttachTo ASTExtraVehicleBase

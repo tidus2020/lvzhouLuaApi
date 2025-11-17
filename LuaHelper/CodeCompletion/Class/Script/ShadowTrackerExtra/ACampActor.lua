@@ -1,0 +1,32 @@
+---@class ACampActor:ACampActorBase
+---@field ForceRemoveLogoutPlayer:fun():bool
+---@field IndexValid:fun(Index:int32):bool
+---@field GMSetUpdateMinimapPlayerNumPerFrame:fun(NumPerFrame:int32)
+---@field GMKillAllPlayer:fun()
+---@field LuaReportCampBattleResultData:fun(Data:FCampBattleResultData)
+---@field IsInSameCampByUID:fun(MyUID:FName,UID:FName):bool
+---@field IsInSameCampByPlayerKey:fun(MyPlayerKey:int64,PlayerKey:int64):bool
+---@field GetCampPlayerStateList:fun(CampPlayerStateList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCampTeamPlayerIndexList:fun(CampID:uint8,TeamID:uint8,TeamPlayerIndexList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCampPlayerIndexList:fun(CampID:uint8,CampPlayerIndexList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCampTeamIDList:fun(CampID:uint8,TeamIDList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCampID:fun():uint8
+---@field GetCampType:fun():uint8
+---@field OnRep_CampActorInfo:fun()
+---@field OnRep_CampPlayerDataList:fun()
+---@field OnRep_CampPlayerLocList:fun()
+---@field GetIndexByPlayerKey:fun(PlayerKey:int64):int32
+---@field GetIndexByUID:fun(UID:FName):int32
+---@field LeaveSpectator:fun(PlayerKey:uint32)
+---@field EnterSpectator:fun(PlayerKey:uint32)
+---@field OnGameModeStateChanged:fun(State:FName)
+---@field CampPlayerLocList ULuaArrayHelper
+---@field CampPlayerDataList ULuaArrayHelper
+---@field CampSortedGroupPlayerDataList ULuaArrayHelper
+---@field PCIndexList ULuaArrayHelper
+---@field UIDIndexMap ULuaMapHelper
+---@field PlayerKeyIndexMap ULuaMapHelper
+---@field UpdateMinimapPlayerNumPerFrame int32
+---@field UpdateMinimapIdx int64
+---@field ClientSideReady bool
+---@field NeedUpdateLocZ bool

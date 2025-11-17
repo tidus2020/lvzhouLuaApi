@@ -1,0 +1,10 @@
+---@class USubWorldSystem:UObject
+---@field OnPlayerKilled:fun(InPlayerKey:int64,KillerKey:int64,bIsAI:bool)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field OnPlayerExitGame:fun(InPlayerController:APlayerController)
+---@field FindCorrespondingWorld:fun(Controller:ASTExtraPlayerController):ASubWorldActor
+---@field SpawnSubWorld:fun():ASubWorldActor
+---@field FindValidSubWorld:fun():ASubWorldActor
+---@field ReleaseSubWorldSystem fun()
+---@field SubWorldSystemData FSubWorldSystemData
+---@field SubWorldList ULuaArrayHelper

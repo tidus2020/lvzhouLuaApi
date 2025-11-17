@@ -1,0 +1,4 @@
+---@class EButtonPressMethod
+---@field DownAndUp int32
+---@field ButtonPress int32
+---@field ButtonRelease int32

@@ -1,0 +1,148 @@
+---@class UEmoteComponent:UActorComponent
+---@field RecoverPlayEmote:fun()
+---@field OnPlayerEnterPossessActor:fun(Actor:AActor)
+---@field CanSpecialEmoteFollowDance:fun(ID:int32):bool
+---@field SetFSpecicalDisableFollowDanceEmote:fun(ID:int32,CanFollow:bool)
+---@field DeleteSpecicalDisableFollowDanceEmote:fun(ID:int32)
+---@field AddSpecicalDisableFollowDanceEmote:fun(ID:int32,CanFollow:bool)
+---@field DeleteDisableEmoteID:fun(InDisableIDs:ULuaArrayHelper)
+---@field AddDisableEmoteID:fun(InDisableIDs:ULuaArrayHelper)
+---@field OnRep_NetFacialEmoteData:fun()
+---@field OnRep_NetEmoteData:fun()
+---@field PlayEmoteClient:fun(EmoteId:int32)
+---@field OnReplicateInterruptPlayFacialEmote:fun()
+---@field OnReplicateStartPlayFacialEmote:fun(EmoteID:int32)
+---@field OnReplicateInterruptPlayEmote:fun(EmoteID:int32)
+---@field OnReplicateSetEmoteAnimationRate:fun(Rate:float)
+---@field OnReplicateStartPairPlayEmote:fun(EmoteID:int32,PairEmoteID:int32,PairPlayer:uint32)
+---@field OnReplicateStartFollowPlayEmote:fun(EmoteID:int32,FollowPlayer:uint32,IsCanCostSpecMotion:bool)
+---@field OnReplicateStartPlayEmote:fun(EmoteID:int32,IsCanCostSpecMotion:bool,Rate:float)
+---@field ReplicateInterruptPlayFacialEmote:fun()
+---@field ReplicateInterruptPlayEmote:fun(EmoteID:int32)
+---@field ReplicateSetEmoteAnimationRate:fun(Rate:float)
+---@field ReplicateStartPairPlayEmote:fun(EmoteID:int32,PairEmoteID:int32,PairPlayer:uint32)
+---@field ReplicateStartFollowPlayEmote:fun(EmoteID:int32,FollowPlayer:uint32,IsCanCostSpecMotion:bool)
+---@field ReplicateStartPlayFacialEmote:fun(EmoteID:int32)
+---@field ReplicateStartPlayEmote:fun(EmoteID:int32,IsCanCostSpecMotion:bool,Rate:float)
+---@field MulticastInterruptPlayFacialEmote:fun()
+---@field MulticastStartPlayFacialEmote:fun(EmoteID:int32)
+---@field MulticastInterruptPlayEmote:fun(EmoteID:int32)
+---@field MulticastSetEmoteAnimationRate:fun(Rate:float)
+---@field MulticastStartPairPlayEmote:fun(EmoteID:int32,PairEmoteID:int32,PairPlayer:uint32)
+---@field MulticastStartFollowPlayEmote:fun(EmoteID:int32,FollowPlayer:uint32,IsCanCostSpecMotion:bool)
+---@field MulticastStartPlayEmote:fun(EmoteID:int32,IsCanCostSpecMotion:bool,Rate:float)
+---@field ReqInterruptPlayFacialEmote:fun()
+---@field ReqStartPlayFacialEmote:fun(EmoteID:int32)
+---@field ReqRecoverEmoteSuitSkin:fun(Index:int32)
+---@field ReqReplaceEmoteSuitSkin:fun(Index:int32)
+---@field ReqRecoverEmoteAnimationRate:fun()
+---@field ReqSetEmoteAnimationRate:fun(Rate:float)
+---@field ReqEmotePlayFinished:fun(EmoteID:int32)
+---@field ReqInterruptOtherPlayerPlayEmote:fun(OtherPlayer:uint32,EmoteID:int32)
+---@field ReqInterruptPlayEmote:fun(EmoteID:int32)
+---@field ReqAcceptPlayPairEmote:fun(EmoteID:int32,InvitePlayer:uint32)
+---@field ReqReceiveInvitePlayPairEmote:fun(EmoteID:int32,InvitePlayer:uint32)
+---@field ReqRefuseInvitePlayPairEmote:fun(EmoteID:int32)
+---@field ReqInvitePlayPairEmote:fun(EmoteID:int32,PairPlayer:uint32)
+---@field ReqStartPlaySkillEmote:fun(EmoteID:int32,OpenCostSpec:bool)
+---@field ReqStartFollowPlayEmote:fun(EmoteID:int32,FollowPlayer:uint32,IsCanCostSpecMotion:bool)
+---@field ReqStartPlayEmote:fun(EmoteID:int32,OpenCostSpec:bool)
+---@field GetRandomFloat:fun(Min:float,Max:float):float
+---@field CheckIsSimulatedClientCanPlayEmote:fun():bool
+---@field IsCanPlayFacialEmote:fun():bool
+---@field OnAsyncLoadFacialEmoteAnim:fun(EmoteID:int32,CurrentEmoteAnim:UAnimationAsset)
+---@field LoadFacialEmoteAnimMontage:fun(EmoteID:int32,EmoteHandle:UBackpackFacialEmoteHandle)
+---@field GetFacialEmoteHandle:fun(EmoteID:int32):UBackpackFacialEmoteHandle
+---@field CheckIsOwnFacialEmoteId:fun(EmoteID:int32):bool
+---@field StopPlayFacialEmoteAnim:fun()
+---@field StartPlayFacialEmoteAnim:fun(EmoteID:int32)
+---@field LocalInterruptPlayFacialEmote:fun()
+---@field LocalStartPlayFacialEmote:fun(EmoteID:int32)
+---@field PlayFacialEmote:fun(EmoteID:int32)
+---@field IsPlayingFacialEmote:fun():bool
+---@field OnFacialEmoteSlotClicked:fun(EmoteID:int32)
+---@field OnRecoverEmoteSuitSkin:fun()
+---@field OnReplaceEmoteSuitSkin:fun():int32
+---@field GetEmoteSuitSKinShowNumber:fun():int32
+---@field GetNextEmoteSuitSKinIndex:fun():int32
+---@field OnRecoverEmoteAnimationRate:fun()
+---@field OnSetEmoteAnimationRate:fun(Rate:float)
+---@field IsEnableSetEmoteAnimationRate:fun():bool
+---@field OnPairEmoteItemHandleListLoaded:fun(HandleList:ULuaArrayHelper,RequestID:int32)
+---@field OnPlayerExitFreeCamera:fun()
+---@field OnCharacterAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnSwitchPersonPerspective:fun(bIsFPP:bool)
+---@field OnPlayerOpenDoor:fun(Door:APUBGDoor,DoorState:int32)
+---@field IsCurrentEmoteCostSpecMotion:fun():bool
+---@field GetCurrentPlayEmoteID:fun():int32
+---@field CheckCanAddEmoteBuff:fun():bool
+---@field GetFollowingPlayer:fun():uint32
+---@field IsFollowingEmote:fun():bool
+---@field IsPlayingEmote:fun():bool
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackEmoteHandle
+---@field OnEndCurrentEmote:fun(EmoteID:int32,EndReason:EEmoteEndReason)
+---@field OnInterruptCurrentEmote:fun()
+---@field IsPlayingEmoteSequence:fun():bool
+---@field OnEmoteSequenceItemHandleListLoaded:fun(HandleList:ULuaArrayHelper,RequestID:int32)
+---@field OnPlayEmoteSequence:fun(PlayEmoteIDList:ULuaArrayHelper,Loop:bool)
+---@field OnPlayEmoteReplayClient:fun(EmoteId:int32,bOpenSpecMotion:bool)
+---@field OnPlayEmote:fun(EmoteId:int32,bCallBySequence:bool)
+---@field CostEmoteSpecMotion:fun(IsCost:bool,ItemID:int32)
+---@field IsCanPlayEmote:fun(EmoteID:int32):bool
+---@field ClientSetEnablePlayEmote:fun(bEnable:bool)
+---@field EnablePlayEmote:fun(bEnable:bool)
+---@field LocalStartPlayPairEmote:fun(EmoteID:int32,bOpenCost:bool):bool
+---@field OnAcceptPlayPairEmote:fun()
+---@field EnableFollowPlayEmote:fun(Enable:bool)
+---@field OnFollowFakePlayerEmote:fun()
+---@field OnFollowNearPlayerEmote:fun()
+---@field LocalStartPlaySkillEmote:fun(EmoteID:int32,bOpenCost:bool):bool
+---@field HandleAcceptPairEmoteCloseWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field HandlePlayEmoteCloseWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field StartEmoteAnimTimer:fun(AnimLength:float,AnimRate:float,StartTime:float)
+---@field StopEmoteAnimTimer:fun()
+---@field EmoteAnimFinishedSuccessfully:fun():bool
+---@field FinishEmoteAnim:fun(EmoteID:int32,EndReason:EEmoteEndReason)
+---@field StopPlayEmoteAnim:fun(EmoteID:int32,EndReason:EEmoteEndReason):bool
+---@field StartPlayEmoteAnim:fun(EmoteID:int32,IsCanCostSpecMotion:bool):bool
+---@field OnBubbleAssetLoaded:fun(LoadedFX:UParticleSystem)
+---@field OnAsyncLoadEmoteAnim:fun(CurrentEmoteAnim:UAnimationAsset)
+---@field LocalInterruptPlayEmote:fun(EmoteID:int32):bool
+---@field LocalStartFollowPlayEmote:fun(EmoteID:int32,FollowPlayer:uint32,IsCanCostSpecMotion:bool):bool
+---@field LocalStartPlayEmote:fun(EmoteID:int32,bOpenCost:bool):bool
+---@field GetCurPlayingEmote:fun():UAnimMontage
+---@field InitializeOwner:fun(TempPawn:APawn)
+---@field EmoteBPIDToAnimHandleMap ULuaMapHelper
+---@field FacialEmoteBPIDToAnimHandleMap ULuaMapHelper
+---@field bAlwaysSwitchBackToWeapon bool
+---@field bIsDebugCollision bool
+---@field CurrentPlayEmoteID int32
+---@field CurrentPlayFacialEmoteID int32
+---@field bIsCurrentEmoteCostSpecMotion bool
+---@field bOpenSpecMotionOnReplayClient bool
+---@field PawnOwner ASTExtraBaseCharacter
+---@field EmoteHitActor AEmoteHitActor
+---@field CurrentPlayEmoteSequence FEmoteSequenceInfo
+---@field NextPlayEmoteSequence FEmoteSequenceInfo
+---@field CurrentLoadedEmoteSequence UAnimSequenceBase
+---@field CurrentLoadedFacialEmoteMontage UAnimMontage
+---@field CurrentLoadedEmoteBlendTime float
+---@field LastEmoteInfo FLastEmoteInfo
+---@field CheckEmoteCollisionIgnoreActors ULuaArrayHelper
+---@field CurrentStartTime float
+---@field IgnoreEmoteIDs ULuaArrayHelper
+---@field bIsFollowFakePlayer bool
+---@field InviteEmotePlayerPawn ASTExtraBaseCharacter
+---@field NetEmoteData FNetEmoteData
+---@field NetFacialEmoteData FNetEmoteData
+---@field RepDisconnect uint8
+---@field SyncRandomSeed int32
+---@field bEnableTransitionAnimInSpecialLocomotion bool
+---@field StartTransitionMontage UAnimMontage
+---@field StopTransitionMontage UAnimMontage
+---@field StopTransitionOutTime float
+---@field DisableEmoteIDs ULuaArrayHelper
+---@field SpecialDisableFollowDanceEmote ULuaMapHelper
+---@field PendingEmoteIDWhenInterruptDuoActionPerformance int32
+---@field bCanPendingEmoteIDWhenInterruptDuoActionPerformance bool
+---@field bPendingEmoteLoopWhenInterruptDuoActionPerformance bool

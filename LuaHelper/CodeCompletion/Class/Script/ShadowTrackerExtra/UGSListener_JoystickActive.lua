@@ -1,0 +1,6 @@
+---@class UGSListener_JoystickActive:USTNewbieGuideSuccessListenerBase
+---@field ReceiveJoystickInput:fun(JSInput:FVector2D,Size:FVector2D)
+---@field CheckX bool
+---@field XValueThreshold float
+---@field CheckY bool
+---@field YValueThreshold float

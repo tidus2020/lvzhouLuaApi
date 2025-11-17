@@ -1,0 +1,10 @@
+---@class UActivityUIWidget:UUAEUserWidget
+---@field GetOwingActor:fun():UObject
+---@field Exit_BP:fun()
+---@field Init_BP:fun(Actor:UObject,InUIIndex:int32)
+---@field Exit:fun()
+---@field Init:fun(Actor:UObject,InUIIndex:int32)
+---@field bShowInPCVer bool
+---@field bShowInPrecise bool
+---@field OwingActor UObject
+---@field UIIndex int32

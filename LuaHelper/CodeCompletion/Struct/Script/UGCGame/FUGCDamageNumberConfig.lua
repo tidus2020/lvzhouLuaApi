@@ -1,0 +1,17 @@
+---@class FUGCDamageNumberConfig
+---@field TimeLife float
+---@field MoveTimeLife float
+---@field DrawColor FLinearColor
+---@field DrawOutlineColor FLinearColor
+---@field DrawOutlineSize float
+---@field FadeInTime float
+---@field FadeOutTime float
+---@field SizeScaleRange FVector2D
+---@field MoveScaleRange FVector2D
+---@field OriginPositionRangeX FVector2D
+---@field OriginPositionRangeY FVector2D
+---@field MoveDirection FVector2D
+---@field PreText FString
+---@field TailText FString
+---@field Priority int32
+---@field AbbrStartNumber int64

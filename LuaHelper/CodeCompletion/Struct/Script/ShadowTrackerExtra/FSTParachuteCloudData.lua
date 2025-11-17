@@ -1,0 +1,4 @@
+---@class FSTParachuteCloudData
+---@field WeatherType EWeatherStatusType
+---@field CloudFastAsset UParticleSystem
+---@field CloudSlowAsset UParticleSystem

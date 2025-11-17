@@ -1,0 +1,4 @@
+---@class LandscapeSplineMeshOrientation
+---@field LSMO_XUp int32
+---@field LSMO_YUp int32
+---@field LSMO_MAX int32

@@ -1,0 +1,2 @@
+---@class UEnvQueryGenerator_CurrentLocation:UEnvQueryGenerator
+---@field QueryContext UClass

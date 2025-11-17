@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_OutputLogDev:UBTTaskNode
+---@field bOutputBehaviorTree bool
+---@field bOutputBlackboard bool

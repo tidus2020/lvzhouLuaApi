@@ -1,0 +1,4 @@
+---@class UVehicleControlChildPanel:UUAEUserWidget
+---@field AddSubPanelVehicleUISkinWidgetMap:fun(DefaultSkinConfig:UVehicleUISkin,SubMode:EInputSubMode,OutButtonMap:ULuaMapHelper,OutImageMap:ULuaMapHelper)
+---@field GetCurVehicle:fun():ASTExtraVehicleBase
+---@field GetVehicleUserComp:fun():UVehicleUserComponent

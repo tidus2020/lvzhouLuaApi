@@ -1,0 +1,2 @@
+---@class FUseBackpackItemParams
+---@field TargetEquipWeaponComponentMainSlot ESurviveWeaponPropSlot

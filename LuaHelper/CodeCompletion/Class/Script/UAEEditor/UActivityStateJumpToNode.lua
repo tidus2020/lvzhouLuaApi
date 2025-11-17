@@ -1,0 +1,2 @@
+---@class UActivityStateJumpToNode:UActivityStateNodeBase
+---@field SourceGraphNode UEdGraphNode

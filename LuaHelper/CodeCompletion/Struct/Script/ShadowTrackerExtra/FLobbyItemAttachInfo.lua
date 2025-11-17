@@ -1,0 +1,3 @@
+---@class FLobbyItemAttachInfo
+---@field SlotType ELobbyItemSlotType
+---@field AttachIDList ULuaArrayHelper

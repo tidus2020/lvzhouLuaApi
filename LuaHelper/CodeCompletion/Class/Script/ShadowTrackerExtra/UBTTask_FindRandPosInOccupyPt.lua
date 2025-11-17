@@ -1,0 +1,5 @@
+---@class UBTTask_FindRandPosInOccupyPt:UBTTaskNode
+---@field OutOccupyPointActor FBlackboardKeySelector
+---@field OutOccupyPos FBlackboardKeySelector
+---@field MaxTryFindTime int32
+---@field IngorePhysicVolumeBoxZ bool

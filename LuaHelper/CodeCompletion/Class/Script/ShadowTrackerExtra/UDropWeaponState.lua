@@ -1,0 +1,4 @@
+---@class UDropWeaponState:UWeaponStateBase
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field DroppedActor UClass
+---@field TimeToSpawnDroppedActor float

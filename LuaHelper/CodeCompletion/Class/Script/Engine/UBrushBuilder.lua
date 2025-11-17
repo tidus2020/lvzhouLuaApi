@@ -1,0 +1,8 @@
+---@class UBrushBuilder:UObject
+---@field BitmapFilename FString
+---@field ToolTip FString
+---@field NotifyBadParams uint8
+---@field Vertices ULuaArrayHelper
+---@field Polys ULuaArrayHelper
+---@field Layer FName
+---@field MergeCoplanars uint8

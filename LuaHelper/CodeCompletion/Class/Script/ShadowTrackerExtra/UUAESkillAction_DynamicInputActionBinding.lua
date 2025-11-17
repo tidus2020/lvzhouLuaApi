@@ -1,0 +1,5 @@
+---@class UUAESkillAction_DynamicInputActionBinding:UUAESkillAction
+---@field BindActionName FName
+---@field RealDoStringMsg FString
+---@field RealDoStringModule FString
+---@field OnlyValidOnWinClient bool

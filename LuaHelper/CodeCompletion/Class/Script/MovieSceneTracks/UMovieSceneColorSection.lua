@@ -1,0 +1,5 @@
+---@class UMovieSceneColorSection:UMovieSceneSection
+---@field RedCurve FRichCurve
+---@field GreenCurve FRichCurve
+---@field BlueCurve FRichCurve
+---@field AlphaCurve FRichCurve

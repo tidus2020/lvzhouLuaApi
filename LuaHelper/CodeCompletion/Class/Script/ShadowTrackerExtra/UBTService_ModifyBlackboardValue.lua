@@ -1,0 +1,11 @@
+---@class UBTService_ModifyBlackboardValue:UBTService
+---@field bEnterModifyBlackboardKey bool
+---@field EnterModifyBlackboardKey FBlackboardKeySelector
+---@field EnterSetValue FString
+---@field bExitModifyBlackboardKey bool
+---@field ExitModifyBlackboardKey FBlackboardKeySelector
+---@field ExitSetValue FString
+---@field bTimeoutModifyBlackboardKey bool
+---@field TimeoutSetValueTime float
+---@field TimeoutModifyBlackboardKey FBlackboardKeySelector
+---@field TimeoutSetValue FString

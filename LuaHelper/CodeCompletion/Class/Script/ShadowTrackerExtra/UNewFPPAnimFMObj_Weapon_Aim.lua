@@ -1,0 +1,1 @@
+---@class UNewFPPAnimFMObj_Weapon_Aim:USTExtraAnimFMObj_Weapon_Aim

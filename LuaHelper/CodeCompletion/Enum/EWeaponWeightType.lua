@@ -1,0 +1,4 @@
+---@class EWeaponWeightType
+---@field WeaponWeightType_None int32
+---@field WeaponWeightType_Heavy int32
+---@field WeaponWeightType_Light int32

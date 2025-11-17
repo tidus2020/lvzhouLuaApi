@@ -1,0 +1,1 @@
+---@class FSTExtraBuffAction_IfElse_Data

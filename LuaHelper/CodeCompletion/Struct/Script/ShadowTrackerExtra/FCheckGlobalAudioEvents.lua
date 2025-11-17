@@ -1,0 +1,2 @@
+---@class FCheckGlobalAudioEvents
+---@field GlobalEvents ULuaArrayHelper

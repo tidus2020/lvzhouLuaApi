@@ -1,0 +1,4 @@
+---@class Enum_BackpackStyle
+---@field Full int32
+---@field Half int32
+---@field Enum_MAX int32

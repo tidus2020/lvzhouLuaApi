@@ -1,0 +1,11 @@
+---@class UBTService_TestReachable:UBTService
+---@field bZeroSpeedTest bool
+---@field TestTargetKey FBlackboardKeySelector
+---@field BlockKey FBlackboardKeySelector
+---@field BlockTestTimes int32
+---@field TestPathFilterClass UClass
+---@field TestRange FVector2D
+---@field bLimitPathLength bool
+---@field PathMaxLength float
+---@field bAllowPartialPath bool
+---@field ReachableTolerance float

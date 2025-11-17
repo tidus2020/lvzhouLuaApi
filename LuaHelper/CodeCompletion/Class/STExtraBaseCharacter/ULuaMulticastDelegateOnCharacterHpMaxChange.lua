@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterHpMaxChange
+---@field Add:fun(Callback:fun(CurrentHPMax:float,CurrentHP:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrentHPMax:float,CurrentHP:float),DelegateWrapper:UObject)

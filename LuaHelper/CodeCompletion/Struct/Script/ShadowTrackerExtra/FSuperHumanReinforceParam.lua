@@ -1,0 +1,5 @@
+---@class FSuperHumanReinforceParam
+---@field ID int32
+---@field Param1 int32
+---@field Param2 int32
+---@field Param3 int32

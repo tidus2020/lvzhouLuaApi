@@ -1,0 +1,7 @@
+---@class FAirDropAppearanceResourcePath
+---@field BoxMeshPath FSoftObjectPath
+---@field BoxMaterialPath FSoftObjectPath
+---@field ParachuteMeshPath FSoftObjectPath
+---@field ParahcuteMaterialPath FSoftObjectPath
+---@field BoxSmokePath FSoftObjectPath
+---@field BoxFlashPath FSoftObjectPath

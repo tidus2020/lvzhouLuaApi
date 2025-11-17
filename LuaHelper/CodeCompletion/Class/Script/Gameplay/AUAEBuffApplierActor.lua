@@ -1,0 +1,3 @@
+---@class AUAEBuffApplierActor:AActor
+---@field GetTheInstigatorController:fun():AController
+---@field InstigatorController AController

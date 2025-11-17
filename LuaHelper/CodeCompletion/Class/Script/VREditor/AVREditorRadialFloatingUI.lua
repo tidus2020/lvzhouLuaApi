@@ -1,0 +1,5 @@
+---@class AVREditorRadialFloatingUI:AVREditorBaseActor
+---@field WidgetComponents ULuaArrayHelper
+---@field WindowMeshComponent UStaticMeshComponent
+---@field ArrowMeshComponent UStaticMeshComponent
+---@field CentralWidgetComponent UVREditorWidgetComponent

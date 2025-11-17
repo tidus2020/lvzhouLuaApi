@@ -1,0 +1,6 @@
+---@class FPosAndTime
+---@field LocationX int32
+---@field LocationY int32
+---@field LocationZ int32
+---@field Time int32
+---@field VehicleType int32

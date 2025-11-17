@@ -1,0 +1,5 @@
+---@class UAsianGameTrack_SplineComponent:UAsianGameTrackComponent
+---@field SegmentedSplineComponent USegmentedSplineComponent
+---@field bActorTestInTrackCacheResult uint8
+---@field ActorTestInTrackCacheResults ULuaMapHelper
+---@field AsianGameTrack_SplineComponentDevDebugInfo FAsianGameTrack_SplineComponentDevDebugInfo

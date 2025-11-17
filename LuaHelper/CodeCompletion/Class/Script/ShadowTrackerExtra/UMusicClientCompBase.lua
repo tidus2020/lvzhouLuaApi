@@ -1,0 +1,27 @@
+---@class UMusicClientCompBase:UActorComponent
+---@field OnLoadFinished:fun()
+---@field BeatNote:fun(trackBit:int32,byPlayer:bool)
+---@field SwitchGodPlay:fun():bool
+---@field OnRep_MusicGamePlayInfo:fun()
+---@field OnRep_MusicType:fun()
+---@field OnPlayerHealthStatusChangedDelegate:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus)
+---@field CanStartMusic:fun():bool
+---@field ServerStartMusic:fun()
+---@field ClientStopPlayMusic:fun()
+---@field IsInMusicGame fun(PC:ASTExtraPlayerController):bool
+---@field ReconnectRecoverSkill fun(PC:ASTExtraPlayerController)
+---@field MusicType EMusicGameType
+---@field MusicGamePlayInfo FMusicGamePlayInfo
+---@field musicConfig ULuaMapHelper
+---@field MusicGameTable UUAEDataTable
+---@field BaseKind int32
+---@field HitBiasTime float
+---@field ShowBiasTime float
+---@field AnimBiasTime float
+---@field BeatEffectDelayTime float
+---@field AwardTime float
+---@field SimulateComponent bool
+---@field SongBankName FString
+---@field SongStartEventName FString
+---@field MusicServer UMusicServerCompBase
+---@field sockobj UCustomSocketObject

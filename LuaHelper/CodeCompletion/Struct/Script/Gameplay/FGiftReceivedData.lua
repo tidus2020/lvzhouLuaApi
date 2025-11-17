@@ -1,0 +1,4 @@
+---@class FGiftReceivedData
+---@field GiftID int32
+---@field SenderUID uint64
+---@field NumberReceived int32

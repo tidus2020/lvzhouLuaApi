@@ -1,0 +1,1 @@
+---@class UDamageType_TakeDamageType:USTExtraDamageType

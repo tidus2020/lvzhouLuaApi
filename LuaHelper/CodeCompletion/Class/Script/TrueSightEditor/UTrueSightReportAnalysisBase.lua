@@ -1,0 +1,6 @@
+---@class UTrueSightReportAnalysisBase:UObject
+---@field ReportFilePath FString
+---@field GameMode int32
+---@field MapID int32
+---@field ReportStr FString
+---@field Tester UTrueSightTesterBase

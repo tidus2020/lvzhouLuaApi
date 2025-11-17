@@ -1,0 +1,3 @@
+---@class ULuaDelegateFillColorAndOpacityDelegate
+---@field Add:fun(Callback:fun(ReturnValue:FLinearColor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:FLinearColor),DelegateWrapper:UObject)

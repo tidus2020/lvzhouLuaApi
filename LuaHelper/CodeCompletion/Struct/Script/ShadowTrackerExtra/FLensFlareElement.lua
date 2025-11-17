@@ -1,0 +1,6 @@
+---@class FLensFlareElement
+---@field Position float
+---@field Size float
+---@field UV0 FVector2D
+---@field UVSize FVector2D
+---@field Color FLinearColor

@@ -1,0 +1,3 @@
+---@class EEmoteMesh
+---@field Body int32
+---@field Facial int32

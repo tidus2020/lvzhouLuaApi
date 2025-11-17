@@ -1,0 +1,5 @@
+---@class UGalaxyFaceMakeupDataConfig:UObject
+---@field GetAdditionCommands:fun(commandValue:FString):ULuaMapHelper
+---@field GetMaterialParamBounds:fun(command:FString):FGalaxyFaceMakeupScalarParamBounds
+---@field MakeupMaterialParamBoundsMap ULuaMapHelper
+---@field MakeupAdditionCommandMap ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class FMovieSceneBinding
+---@field ObjectGuid FGuid
+---@field BindingName FString
+---@field EditableDisplayName FString
+---@field Tracks ULuaArrayHelper

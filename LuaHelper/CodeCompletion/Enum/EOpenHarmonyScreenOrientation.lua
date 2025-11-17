@@ -1,0 +1,13 @@
+---@class EOpenHarmonyScreenOrientation
+---@field UNSPECIFIED int32
+---@field Portrait int32
+---@field Landscape int32
+---@field PORTRAIT_INVERTED int32
+---@field LANDSCAPE_INVERTED int32
+---@field AUTO_ROTATION int32
+---@field AUTO_ROTATION_PORTRAIT int32
+---@field AUTO_ROTATION_LANDSCAPE int32
+---@field AUTO_ROTATION_RESTRICTED int32
+---@field AUTO_ROTATION_PORTRAIT_RESTRICTED int32
+---@field AUTO_ROTATION_LANDSCAPE_RESTRICTED int32
+---@field LOCKED int32

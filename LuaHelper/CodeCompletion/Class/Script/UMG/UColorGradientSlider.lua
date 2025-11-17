@@ -1,0 +1,10 @@
+---@class UColorGradientSlider:UColorGradient
+---@field SetDatas:fun(datas:ULuaArrayHelper)
+---@field SetCurSelectIndex:fun(Idx:int32)
+---@field GetCurSelectIndex:fun():int32
+---@field OnPercentChanged ULuaMulticastDelegateOnPercentChanged
+---@field OnChildSelected ULuaMulticastDelegateOnChildSelected
+---@field SliderStyle FSliderStyle
+---@field BarFrameNormal FSlateBrush
+---@field BarFrameSelect FSlateBrush
+---@field DefaultSelectIndex int32

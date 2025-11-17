@@ -1,0 +1,46 @@
+---@class AVehicleCraftCharacter:APawn
+---@field SendServerMoveToClientReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendServerMoveToClientUnreliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerUnreliaby:fun(Timestamp:float,Position:FVector_NetQuantize100,Rotation:FRotator,Velocity:FVector_NetQuantize100)
+---@field ServerUpdateState_New:fun(InThrottleInput:FFloat_NetQuantize8,InSteeringInput:FFloat_NetQuantize8,State:int8,ControlRotation:FRotator)
+---@field ServerUpdateState:fun(InThrottleInput:float,InSteeringInput:float,State:int8,ControlRotation:FRotator)
+---@field OnRep_Passengers:fun()
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field SetVehicleInteractEnableAndInvincible:fun(bCanEnter:bool,bCanExit:bool,Invincible:bool,bEnablePhys:bool)
+---@field CheckingHeight:fun(CheckingHeight:float):bool
+---@field GetCurHeight:fun():float
+---@field SetCachedVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field GetVehicle:fun():ASTExtraVehicleBase
+---@field DriverPlayerController ASTExtraPlayerController
+---@field DriverAIController AFakePlayerAIController
+---@field DriverPlayerCharacter ASTExtraPlayerCharacter
+---@field Passengers ULuaArrayHelper
+---@field ReplicatedParchuteState FReplicatedParachuteState
+---@field ReplicatedParachuteMove FReplicatedParachuteMove
+---@field VehicleCraftParachuteState EVehicleCraftParachuteState
+---@field VehicleTemplate UClass
+---@field VehicleAttachSocket FName
+---@field RelativeTransformToAttach FTransform
+---@field VehicleInitialHP float
+---@field bCanInteractInitially bool
+---@field bInvincibleInitially bool
+---@field DisablePawnStatesInVehicle ULuaArrayHelper
+---@field UserWidgetStyle UUserWidgetStyle
+---@field CachedVehicle ASTExtraVehicleBase
+---@field LastCachedVehicle ASTExtraVehicleBase
+---@field UnPossessCameraBlendTime float
+---@field bFreeFallAcceptInput bool
+---@field PlayerSubAnimInstanceClass UClass
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field NearClipPlane int32
+---@field BoxCollision UBoxComponent
+---@field VehicleCraftPawnMovement UVehicleCraftPawnMovementComp
+---@field VehicleContainer USkeletalMeshComponent
+---@field ParachuteMesh USkeletalMeshComponent
+---@field SpringArmComp UVehicleCraftSpringArmComponent
+---@field CameraComp UCameraComponent
+---@field ParachuteComponent UVehicleCraftParachuteComponent

@@ -1,0 +1,27 @@
+---@class FLightmassWorldInfoSettings
+---@field StaticLightingLevelScale float
+---@field NumIndirectLightingBounces int32
+---@field NumSkyLightingBounces int32
+---@field IndirectLightingQuality float
+---@field IndirectLightingSmoothness float
+---@field EnvironmentColor FColor
+---@field EnvironmentIntensity float
+---@field EmissiveBoost float
+---@field DiffuseBoost float
+---@field VolumeLightingMethod EVolumeLightingMethod
+---@field VolumetricLightmapDetailCellSize float
+---@field VolumetricLightmapMaximumBrickMemoryMb float
+---@field VolumeLightSamplePlacementScale float
+---@field bUseVolumeLightmapStreaming uint8
+---@field bUseAmbientOcclusion uint8
+---@field bGenerateAmbientOcclusionMaterialMask uint8
+---@field DirectIlluminationOcclusionFraction float
+---@field IndirectIlluminationOcclusionFraction float
+---@field OcclusionExponent float
+---@field FullyOccludedSamplesFraction float
+---@field MaxOcclusionDistance float
+---@field bVisualizeMaterialDiffuse uint8
+---@field bVisualizeAmbientOcclusion uint8
+---@field bCompressLightmaps uint8
+---@field bUseSimpleLightmap uint8
+---@field LightmapResolutionScale float

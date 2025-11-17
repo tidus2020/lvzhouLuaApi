@@ -1,0 +1,17 @@
+---@class BP_Other_PanzerFaust_C:BP_ShootWeaponProjectileBase_C
+---@field BP_PawnAttachMesh:fun():UMeshComponent
+---@field CalcWeaponAimDir:fun()
+---@field NeedPut2BackWhenDisUse:fun():bool
+---@field OnArrowShooted:fun()
+---@field UserConstructionScript:fun()
+---@field WeaponflameLauncher UWeaponflameLauncher
+---@field DropWeaponState UDropWeaponState
+---@field WeaponAnimList WeaponAnimList_RPG_C
+---@field ST_Mag UStaticMeshComponent
+---@field ST_PlayerMag UStaticMeshComponent
+---@field bUseIdleAnim_0 bool
+---@field bUsed bool
+---@field TailFx UParticleSystem
+---@field AkEv bool
+---@field Dropped bool
+---@field MyDropped DroppedW_C

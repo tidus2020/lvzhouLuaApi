@@ -1,0 +1,2 @@
+---@class UPESkillFilter_EntityType:UPESkillFilter
+---@field IncludedEntityTypes FGameplayTagContainer

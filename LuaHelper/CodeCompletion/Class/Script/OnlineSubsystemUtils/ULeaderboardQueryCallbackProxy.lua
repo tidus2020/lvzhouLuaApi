@@ -1,0 +1,4 @@
+---@class ULeaderboardQueryCallbackProxy:UObject
+---@field CreateProxyObjectForIntQuery fun(PlayerController:APlayerController,StatName:FName):ULeaderboardQueryCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

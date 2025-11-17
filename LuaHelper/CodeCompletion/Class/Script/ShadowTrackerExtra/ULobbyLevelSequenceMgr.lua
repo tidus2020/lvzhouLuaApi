@@ -1,0 +1,9 @@
+---@class ULobbyLevelSequenceMgr:UObject
+---@field RemoveBindings:fun(InLevelSequence:ULevelSequence,InLevelSequenceActor:ALevelSequenceActor,InSocketActorMap:ULuaMapHelper):bool
+---@field RemoveBinding:fun(InLevelSequence:ULevelSequence,InLevelSequenceActor:ALevelSequenceActor,InSocketName:FName,InActor:AActor):bool
+---@field AddBindings:fun(InLevelSequence:ULevelSequence,InLevelSequenceActor:ALevelSequenceActor,InSocketActorMap:ULuaMapHelper):bool
+---@field AddBinding:fun(InLevelSequence:ULevelSequence,InLevelSequenceActor:ALevelSequenceActor,InSocketName:FName,InActor:AActor):bool
+---@field CleanRegister:fun(InLevelSequencePlayer:ULevelSequencePlayer)
+---@field SetDestroySpawnObjectOnEnd:fun(InLevelSequencePlayer:ULevelSequencePlayer,IsNeedDestroy:bool)
+---@field EnableGlobalCapture:fun(InLevelSequenceActor:ALevelSequenceActor)
+---@field SocketNameToGuidMap ULuaMapHelper

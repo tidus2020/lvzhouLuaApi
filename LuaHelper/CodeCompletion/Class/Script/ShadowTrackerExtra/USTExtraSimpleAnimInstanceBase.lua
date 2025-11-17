@@ -1,0 +1,12 @@
+---@class USTExtraSimpleAnimInstanceBase:UAnimInstanceBase
+---@field ResetAnimState:fun()
+---@field OnLeaveState:fun(state:int32)
+---@field OnEnterState:fun(state:int32)
+---@field OnPawnDeadEvent:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field OnAnimListLoadedFinished:fun(loadAnimParams:FAsyncLoadAnimParams)
+---@field CacheAnimDataList:fun(ForceRefreshVar:bool)
+---@field CacheAnimState:fun(DeltaSeconds:float)
+---@field ownerCharacter ASTExtraSimpleCharacterBase
+---@field EnableAdjustFloorNormal bool
+---@field AdjustFloorRot FRotator
+---@field AdjustFloorDelta float

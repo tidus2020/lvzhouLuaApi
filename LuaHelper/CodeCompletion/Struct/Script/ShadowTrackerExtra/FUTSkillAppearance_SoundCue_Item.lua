@@ -1,0 +1,4 @@
+---@class FUTSkillAppearance_SoundCue_Item
+---@field ListenType UTSkill_SoundCue_ListenType
+---@field AkEvent UAkAudioEvent
+---@field bLoop bool

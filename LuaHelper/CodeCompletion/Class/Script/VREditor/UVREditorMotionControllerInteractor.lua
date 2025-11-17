@@ -1,0 +1,10 @@
+---@class UVREditorMotionControllerInteractor:UVREditorInteractor
+---@field MotionControllerComponent UMotionControllerComponent
+---@field HandMeshComponent UStaticMeshComponent
+---@field LaserSplineComponent USplineComponent
+---@field LaserSplineMeshComponents ULuaArrayHelper
+---@field LaserPointerMID UMaterialInstanceDynamic
+---@field TranslucentLaserPointerMID UMaterialInstanceDynamic
+---@field HoverMeshComponent UStaticMeshComponent
+---@field HoverPointLightComponent UPointLightComponent
+---@field HandMeshMID UMaterialInstanceDynamic

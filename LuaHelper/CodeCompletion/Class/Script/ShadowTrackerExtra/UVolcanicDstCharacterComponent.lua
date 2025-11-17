@@ -1,0 +1,9 @@
+---@class UVolcanicDstCharacterComponent:UActorComponent
+---@field OverrideHorizontalSpeedModifier float
+---@field OverrideVerticalSpeedModifier float
+---@field OverrideVerticalSpeedHeight float
+---@field CallHelicopterTime float
+---@field HelicopterStartOffset FVector2D
+---@field HelicopterEndOffset FVector2D
+---@field HelicopterTemplate UClass
+---@field OwnerCharacter ASTExtraPlayerCharacter

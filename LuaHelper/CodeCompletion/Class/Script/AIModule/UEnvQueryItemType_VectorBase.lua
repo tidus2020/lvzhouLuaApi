@@ -1,0 +1,1 @@
+---@class UEnvQueryItemType_VectorBase:UEnvQueryItemType

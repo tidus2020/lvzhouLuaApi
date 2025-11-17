@@ -1,0 +1,4 @@
+---@class FFakePossessQueue_Node
+---@field PC AController
+---@field bPossessOrUnPossess bool
+---@field Reason EUnPossessReason

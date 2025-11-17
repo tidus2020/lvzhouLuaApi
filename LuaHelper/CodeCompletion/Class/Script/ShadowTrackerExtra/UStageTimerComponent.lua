@@ -1,0 +1,8 @@
+---@class UStageTimerComponent:UActorComponent
+---@field EndCurStageAndContinue:fun()
+---@field ClearStages:fun()
+---@field AddStage:fun(InStage:FStageInf):bool,FStageInf
+---@field StageIsValid:fun(InStage:FStageInf):bool,FStageInf
+---@field CountDown:fun()
+---@field StartStage:fun(StageIndex:int32,IfSkipThenNext:bool)
+---@field StagesTimer ULuaArrayHelper

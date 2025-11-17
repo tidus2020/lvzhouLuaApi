@@ -1,0 +1,15 @@
+---@class FWeaponReconnectReplicateData
+---@field OwnerPlayerName FString
+---@field WeaponInventoryLogicSocket FName
+---@field WeaponBulletNumInClip int32
+---@field WeaponBulletNumInClipOtherHand int32
+---@field WeaponShootID uint32
+---@field WeaponClipID uint32
+---@field OwnerNetGUID uint32
+---@field CurWeaponState EFreshWeaponStateType
+---@field CurShootType ESTEWeaponShootType
+---@field CurShootTotalType int32
+---@field DefineID FItemDefineID
+---@field BackpackPistolListIndex int32
+---@field bIsCurrentWeapon bool
+---@field OperationIndex int32

@@ -1,0 +1,2 @@
+---@class UComponentDelegateBinding:UDynamicBlueprintBinding
+---@field ComponentDelegateBindings ULuaArrayHelper

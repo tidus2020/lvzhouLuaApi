@@ -1,0 +1,7 @@
+---@class UActionEffect_SwitchPoseState:UActionEffect
+---@field ApplyPoseState ESTEPoseState
+---@field UnApplyPoseState ESTEPoseState
+---@field bIgnoreCD bool
+---@field bIgnoreCheck bool
+---@field bShouldShowPrompt bool
+---@field bIsTriggerByPressBtn bool

@@ -1,0 +1,3 @@
+---@class FScalarMaterialInput
+---@field UseConstant uint8
+---@field Constant float

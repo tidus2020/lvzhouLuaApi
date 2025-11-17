@@ -1,0 +1,3 @@
+---@class ULuaDelegateInDelegate
+---@field Add:fun(Callback:fun(MeshComponent:USkeletalMeshComponent,Animation:UAnimSequenceBase,ReturnValue:UAkAudioEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MeshComponent:USkeletalMeshComponent,Animation:UAnimSequenceBase,ReturnValue:UAkAudioEvent),DelegateWrapper:UObject)

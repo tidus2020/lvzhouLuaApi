@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnItemHandleListLoadedFinishedDelegate
+---@field Add:fun(Callback:fun(InItemHandleList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InItemHandleList:ULuaArrayHelper),DelegateWrapper:UObject)

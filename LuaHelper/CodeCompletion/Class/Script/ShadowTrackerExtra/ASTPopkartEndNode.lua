@@ -1,0 +1,17 @@
+---@class ASTPopkartEndNode:ASTPopkartAreaTrigger
+---@field AlreadyPassDoorEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field JustPassDoorEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field PassDoorEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field ProduceDropItem:fun(ItemIDList:ULuaArrayHelper,CurrentDrop:int32)
+---@field ProcessWinEffect:fun()
+---@field BeginPlayProcessDropBox bool
+---@field DropItemDelayTime float
+---@field HideDropBoxTime float
+---@field HideDropBoxElapse float
+---@field AwardInterval float
+---@field RaceAward ASTPopkartRaceAward
+---@field MinPassDoorNodeNum uint8
+---@field RaceAwardConfig ULuaArrayHelper
+---@field CurDropAwardList ULuaArrayHelper
+---@field EndRaceShowTipsID int32
+---@field NoAwardShowTipsID int32

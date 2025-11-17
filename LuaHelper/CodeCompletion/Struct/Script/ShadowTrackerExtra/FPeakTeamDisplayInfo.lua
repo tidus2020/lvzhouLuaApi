@@ -1,0 +1,6 @@
+---@class FPeakTeamDisplayInfo
+---@field LastPeakRank int32
+---@field LastPeakMatchScore int32
+---@field KillNumber int32
+---@field TeamName FString
+---@field TeamLogoID FString

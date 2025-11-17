@@ -1,0 +1,17 @@
+---@class UCustomMovementProjectile:UCustomMovementBase
+---@field GetGravity:fun():float
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field InitParams:fun(_InitVelocity:FVector,_GravityScale:float,_bRotateCharacter:bool,_bEnableChangeVelocity:bool)
+---@field GravityScale float
+---@field bRotateCharacter bool
+---@field bRotateController bool
+---@field MinZVelocity float
+---@field NotTakeFallingDamageTime float
+---@field bResetRotationOnEnter bool
+---@field bResetVelocityOnEnter bool
+---@field InitVelocity FVector
+---@field bEnableChangeVelocity bool
+---@field AirControl float
+---@field bCanMoveAcrossWaterSurface bool
+---@field MoveAcrossWaterSurfaceTolerance float
+---@field bExitCheckLandSpot bool

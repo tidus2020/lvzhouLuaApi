@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerTeleport
+---@field Add:fun(Callback:fun(PlayerCharacter:ASTExtraBaseCharacter,FromTransform:FTransform,DestinationTransform:FTransform),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerCharacter:ASTExtraBaseCharacter,FromTransform:FTransform,DestinationTransform:FTransform),DelegateWrapper:UObject)

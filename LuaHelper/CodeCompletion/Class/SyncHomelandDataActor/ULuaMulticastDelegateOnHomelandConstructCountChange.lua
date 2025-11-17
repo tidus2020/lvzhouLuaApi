@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandConstructCountChange
+---@field Add:fun(Callback:fun(HomeID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:uint64),DelegateWrapper:UObject)

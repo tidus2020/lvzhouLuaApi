@@ -1,0 +1,3 @@
+---@class FRCRBoxGraph
+---@field VBoxToRegionGroup ULuaArrayHelper
+---@field RegionGroupToVBox ULuaArrayHelper

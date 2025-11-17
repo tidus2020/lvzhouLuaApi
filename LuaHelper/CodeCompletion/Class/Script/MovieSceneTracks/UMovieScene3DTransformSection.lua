@@ -1,0 +1,7 @@
+---@class UMovieScene3DTransformSection:UMovieSceneSection
+---@field TransformMask FMovieSceneTransformMask
+---@field Translation FRichCurve
+---@field Rotation FRichCurve
+---@field Scale FRichCurve
+---@field ManualWeight FRichCurve
+---@field Show3DTrajectory EShow3DTrajectory

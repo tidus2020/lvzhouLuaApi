@@ -1,0 +1,3 @@
+---@class FMachanicalLimit
+---@field Max float
+---@field Min float

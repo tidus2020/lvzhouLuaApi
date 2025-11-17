@@ -1,0 +1,8 @@
+---@class UTestRepComponent:UActorComponent
+---@field TestFrequency float
+---@field TestRepFloat float
+---@field TestRepInt int32
+---@field TestRepBool bool
+---@field TestRepStr FString
+---@field TestRepUint uint32
+---@field TestTickInterval float

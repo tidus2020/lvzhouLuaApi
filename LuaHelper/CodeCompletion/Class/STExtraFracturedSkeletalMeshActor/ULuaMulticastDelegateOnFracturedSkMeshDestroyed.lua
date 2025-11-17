@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFracturedSkMeshDestroyed
+---@field Add:fun(Callback:fun(LogicAreaID:int32,DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LogicAreaID:int32,DamageCauser:AActor),DelegateWrapper:UObject)

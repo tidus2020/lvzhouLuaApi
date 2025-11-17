@@ -1,0 +1,11 @@
+---@class UGameplayTask_RegistPossess:UUAEGameplayTask
+---@field CanbePossess fun(Character:ASTExtraBaseCharacter,Value:FRegistPossessValue):bool
+---@field OnRejectIncludingAI:fun(PC:AController,Reason:EUnPossessReason)
+---@field OnReject:fun(PC:ASTExtraPlayerController)
+---@field RegistPossess fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,Value:FRegistPossessValue):UGameplayTask_RegistPossess
+---@field RegistRegistEventDelegate__DelegateSignature:fun(Character:ASTExtraBaseCharacter)
+---@field OnMeetEvent ULuaMulticastDelegateOnMeetEvent
+---@field PossessFail ULuaMulticastDelegatePossessFail
+---@field PossessSuccess ULuaMulticastDelegatePossessSuccess
+---@field Character ASTExtraBaseCharacter
+---@field FakePossessCore UActivityFakePossessCore

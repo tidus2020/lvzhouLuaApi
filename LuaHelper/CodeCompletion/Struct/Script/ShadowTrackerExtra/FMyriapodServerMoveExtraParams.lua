@@ -1,0 +1,2 @@
+---@class FMyriapodServerMoveExtraParams
+---@field ClientSysRelativeTime float

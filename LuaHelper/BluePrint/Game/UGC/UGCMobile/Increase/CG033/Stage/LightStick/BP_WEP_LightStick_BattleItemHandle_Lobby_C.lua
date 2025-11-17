@@ -1,0 +1,1 @@
+---@class BP_WEP_LightStick_BattleItemHandle_Lobby_C:UBackpackWeaponHandle

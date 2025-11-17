@@ -1,0 +1,3 @@
+---@class EUAETriggerRunType
+---@field RunOnDS int32
+---@field RunOnClient int32

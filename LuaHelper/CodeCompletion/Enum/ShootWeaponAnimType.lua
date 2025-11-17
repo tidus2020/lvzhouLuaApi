@@ -1,0 +1,5 @@
+---@class ShootWeaponAnimType
+---@field SWAT_Shoot int32
+---@field SWAT_NoneShoot int32
+---@field SWAT_Reload int32
+---@field SWAT_IdleToNoneIdle int32

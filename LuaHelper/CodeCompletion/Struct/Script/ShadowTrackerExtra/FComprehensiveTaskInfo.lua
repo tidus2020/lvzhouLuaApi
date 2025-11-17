@@ -1,0 +1,6 @@
+---@class FComprehensiveTaskInfo
+---@field TaskID int32
+---@field CurrentProcess int32
+---@field TotalProcess int32
+---@field OwnerTaskID int32
+---@field PlayerKey uint32

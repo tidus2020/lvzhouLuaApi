@@ -1,0 +1,1 @@
+---@class APUBGDoor_Sliding_Single:APUBGDoor_Sliding

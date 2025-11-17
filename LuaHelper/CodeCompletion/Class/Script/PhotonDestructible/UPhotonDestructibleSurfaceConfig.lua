@@ -1,0 +1,4 @@
+---@class UPhotonDestructibleSurfaceConfig:UActorComponent
+---@field TextureMask ULuaArrayHelper
+---@field TextureRowColumn ULuaArrayHelper
+---@field TextureMaskData ULuaArrayHelper

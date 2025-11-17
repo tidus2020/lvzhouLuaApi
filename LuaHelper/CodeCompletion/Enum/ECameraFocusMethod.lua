@@ -1,0 +1,4 @@
+---@class ECameraFocusMethod
+---@field None int32
+---@field Manual int32
+---@field Tracking int32

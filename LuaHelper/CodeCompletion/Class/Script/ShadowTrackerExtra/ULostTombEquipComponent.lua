@@ -1,0 +1,19 @@
+---@class ULostTombEquipComponent:UActorComponent
+---@field OnUpdateFightCapacity:fun()
+---@field PostRepFightCapacity:fun(FightCapacity:uint64)
+---@field GetFightCapacity:fun():uint64
+---@field OnRep_RepFightCapacity:fun()
+---@field GetArmorGropInstanceID:fun(GropID:int32):uint64
+---@field OnRep_RepArmorGrop:fun()
+---@field CheckCanEquipWeapon:fun(InHandle:UBackpackWeaponHandle):bool
+---@field PutDownWeapon:fun(InSlot:ELostTombWeaponSlotType)
+---@field PutOnWeapon:fun(InSlot:ELostTombWeaponSlotType,InHandle:UBackpackWeaponHandle):bool
+---@field CheckCanEquip:fun(InHandle:ULostTombBackpackAvatarHandle):bool
+---@field GetLuaModule:fun():FString
+---@field LostTombEquipMap ULuaMapHelper
+---@field LostTombWeaponMap ULuaMapHelper
+---@field GropArmorItemMap ULuaMapHelper
+---@field RepArmorGrop ULuaArrayHelper
+---@field ArmorGropMap ULuaMapHelper
+---@field GropArmorBlankItemID int32
+---@field RepFightCapacity uint64

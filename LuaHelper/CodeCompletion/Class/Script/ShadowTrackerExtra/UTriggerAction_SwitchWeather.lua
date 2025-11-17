@@ -1,0 +1,2 @@
+---@class UTriggerAction_SwitchWeather:UTriggerAction
+---@field WeatherIdx int32

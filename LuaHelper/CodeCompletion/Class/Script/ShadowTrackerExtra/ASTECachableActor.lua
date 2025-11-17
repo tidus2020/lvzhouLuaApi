@@ -1,0 +1,4 @@
+---@class ASTECachableActor:AActor
+---@field PushToPool:fun(ID:EActorCacheID):bool
+---@field RegisterCachePool:fun(Pool:USTEActorCacheComponent)
+---@field ActorCacheComponent USTEActorCacheComponent

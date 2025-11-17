@@ -1,0 +1,4 @@
+---@class EItemGAActiveCondition
+---@field ActiveOnPickup int32
+---@field ActiveOnUse int32
+---@field ActiveOnManual int32

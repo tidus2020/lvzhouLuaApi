@@ -1,0 +1,5 @@
+---@class FSteerFollowPathParams
+---@field StopMoveRadius float
+---@field SlowMoveRadius float
+---@field TimeToTarget float
+---@field ForwardLookDistance float

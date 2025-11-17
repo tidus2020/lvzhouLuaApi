@@ -1,0 +1,16 @@
+---@class AVREditorAvatarActor:AActor
+---@field HeadMeshComponent UStaticMeshComponent
+---@field WorldMovementGridMeshComponent UStaticMeshComponent
+---@field WorldMovementGridMID UMaterialInstanceDynamic
+---@field WorldMovementGridOpacity float
+---@field bIsDrawingWorldMovementPostProcess bool
+---@field WorldMovementPostProcessMaterial UMaterialInstanceDynamic
+---@field ScaleProgressMeshComponent UStaticMeshComponent
+---@field CurrentScaleProgressMeshComponent UStaticMeshComponent
+---@field UserScaleIndicatorText UTextRenderComponent
+---@field FixedUserScaleMID UMaterialInstanceDynamic
+---@field TranslucentFixedUserScaleMID UMaterialInstanceDynamic
+---@field CurrentUserScaleMID UMaterialInstanceDynamic
+---@field TranslucentCurrentUserScaleMID UMaterialInstanceDynamic
+---@field PostProcessComponent UPostProcessComponent
+---@field VRMode UVREditorMode

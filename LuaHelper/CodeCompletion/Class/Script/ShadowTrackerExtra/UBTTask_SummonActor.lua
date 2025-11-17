@@ -1,0 +1,11 @@
+---@class UBTTask_SummonActor:UBTTaskNode
+---@field GetSummonLocations:fun(Invoker:AActor):ULuaArrayHelper
+---@field SummonActorClass UClass
+---@field SummonNum int32
+---@field MaxSummonNum int32
+---@field bUseSummonPoint bool
+---@field QueryObjectType ULuaArrayHelper
+---@field SphereRadius float
+---@field SummonLocationClass UClass
+---@field OffsetMax FVector
+---@field OffsetMin FVector

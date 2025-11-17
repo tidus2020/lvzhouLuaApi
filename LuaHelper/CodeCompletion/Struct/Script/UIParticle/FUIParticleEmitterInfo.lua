@@ -1,0 +1,5 @@
+---@class FUIParticleEmitterInfo
+---@field Disable bool
+---@field ActiveDelay float
+---@field ZOrder int32
+---@field Asset UUIParticleEmitterAsset

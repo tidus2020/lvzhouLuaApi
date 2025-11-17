@@ -1,0 +1,4 @@
+---@class FCustomCullingOrientedBox
+---@field RoughBox FBox
+---@field OrientedBound FOrientedBox
+---@field bFlipVisibility bool

@@ -1,0 +1,3 @@
+---@class ELobbyItemMontageType
+---@field LobbyItemMontage_LobbyShow int32
+---@field LobbyItemMontage_Enter int32

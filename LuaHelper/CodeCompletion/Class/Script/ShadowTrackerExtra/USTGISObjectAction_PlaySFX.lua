@@ -1,0 +1,6 @@
+---@class USTGISObjectAction_PlaySFX:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field SoundEvent UAkAudioEvent
+---@field PlaySFX2D bool
+---@field OffsetLocation FVector
+---@field OffsetRotation FRotator

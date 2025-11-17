@@ -1,0 +1,16 @@
+---@class UOceanCDLODMeshComponent:UMeshComponent
+---@field CDLODMeshOverrideMaterial UMaterialInterface
+---@field MaxViewDistance float
+---@field MaxCDLODDistance float
+---@field LODDistanceRatio float
+---@field LOD0Size float
+---@field LODCount int32
+---@field WaveFadeDistance float
+---@field SeaLevel float
+---@field Occlusioncoff float
+---@field FFTSampleCount int32
+---@field FFTSampleSize float
+---@field FFTFoamBlurNormalZ FVector2D
+---@field GerstnerFFTSoftness FVector2D
+---@field GridSize int32
+---@field ShapeUniformValue ULuaArrayHelper

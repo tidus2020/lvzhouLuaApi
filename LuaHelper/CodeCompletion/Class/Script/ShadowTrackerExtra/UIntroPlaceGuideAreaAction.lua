@@ -1,0 +1,5 @@
+---@class UIntroPlaceGuideAreaAction:UIntroActionBase
+---@field AreaKey FString
+---@field GuideID int32
+---@field IsTriggerNew bool
+---@field ClearPreArea bool

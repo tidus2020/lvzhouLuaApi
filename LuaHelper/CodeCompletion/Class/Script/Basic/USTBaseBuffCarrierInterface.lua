@@ -1,0 +1,7 @@
+---@class USTBaseBuffCarrierInterface:UInterface
+---@field IsSameTeamWithUnicPawn:fun(UnicController:AController):bool
+---@field IsSameTeamWithFirstPC:fun():bool
+---@field CallBPShouldAddBuff:fun(BuffName:FName):bool
+---@field CallBPHasBuff:fun(BuffName:FName):bool
+---@field CallBPRemoveBuff:fun(BuffName:FName,RemoveLayerOnly:bool,BuffApplierActor:AActor):bool
+---@field CallBPAddBuff:fun(BuffName:FName,SkillActor:AController,LayerCount:int32,BuffApplierActor:AActor,CauserActor:AActor):int32

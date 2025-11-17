@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_UnderEnermyAttack_Broadcast:UEventDataCollectionKeys
+---@field IsAI fun(WorldContextObject:UObject):bool
+---@field IsBroadcastable fun(WorldContextObject:UObject):bool
+---@field LessOrEqualTeamCount int32

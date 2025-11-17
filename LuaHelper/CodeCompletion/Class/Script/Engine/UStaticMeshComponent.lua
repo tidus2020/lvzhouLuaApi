@@ -1,0 +1,72 @@
+---@class UStaticMeshComponent:UMeshComponent
+---@field CheckSwitchSimpleMaterial:fun()
+---@field DisableMeshClip4Planes:fun()
+---@field EnableMeshClip4Planes:fun(ClipPlanes:ULuaArrayHelper,bBox:bool)
+---@field DisableMeshClipArc:fun()
+---@field EnableMeshClipArc:fun(ClipPlane:FPlane,ClipSphere:FVector4)
+---@field DisableMeshClipPlane:fun(PlaneIndex:int32)
+---@field EnableMeshClipPlane:fun(ClipPlane:FPlane,PlaneIndex:int32)
+---@field SetDynamicInstancingParameter:fun(MaterialIndex:int32,Name:FString,Value:FVector4):int32
+---@field GetLocalBounds:fun(Min:FVector,Max:FVector):FVector:FVector
+---@field SetDistanceFieldSelfShadowBias:fun(NewValue:float)
+---@field SetForcedLodModel:fun(NewForcedLodModel:int32)
+---@field K2_GetStaticMesh:fun():UStaticMesh
+---@field GetVisibilityCollisionColor:fun():FColor
+---@field SetVisibilityCollisionColor:fun(CollisionColor:FColor)
+---@field SetDirty:fun()
+---@field SetStaticMesh:fun(NewMesh:UStaticMesh):bool
+---@field OnRep_StaticMesh:fun(OldStaticMesh:UStaticMesh)
+---@field ForcedLodModel int32
+---@field PreviousLODLevel int32
+---@field MinLOD int32
+---@field MaxLOD int32
+---@field SubDivisionStepSize int32
+---@field StaticMesh UStaticMesh
+---@field TightBoundsOrigin FVector
+---@field TightBoundsBoxExtent FVector
+---@field TightBoundsSphereRadius float
+---@field CanUseTightBound bool
+---@field VisibilityCollisionColor FColor
+---@field WireframeColorOverride FColor
+---@field SelectedEditorSection int32
+---@field SelectedEditorMaterial int32
+---@field SectionIndexPreview int32
+---@field MaterialIndexPreview int32
+---@field StaticMeshImportVersion int32
+---@field bEnableSimpleMaterial bool
+---@field bOverrideWireframeColor uint8
+---@field bOverrideMinLOD uint8
+---@field bOverrideNavigationExport uint8
+---@field bForceNavigationObstacle uint8
+---@field bDisallowMeshPaintPerInstance uint8
+---@field bIgnoreInstanceForTextureStreaming uint8
+---@field bOverrideLightMapRes uint8
+---@field bOverrideCullingScreenSize uint8
+---@field bCastDistanceFieldIndirectShadow uint8
+---@field bOverrideDistanceFieldSelfShadowBias uint8
+---@field bUseSubDivisions uint8
+---@field bUseDefaultCollision uint8
+---@field bCustomOverrideVertexColorPerLOD uint8
+---@field bDisplayVertexColors uint8
+---@field bForceNotHzbOccluder uint8
+---@field bUseAsOccluderIgnoreMobility uint8
+---@field bCanBeOccludeed uint8
+---@field bCustomWaterBeOccludeed uint8
+---@field bAllowCopyExpectedQualityFromMesh uint8
+---@field OverriddenLightMapRes int32
+---@field DistanceFieldIndirectShadowMinVisibility float
+---@field DistanceFieldSelfShadowBias float
+---@field StreamingDistanceMultiplier float
+---@field IrrelevantLights_DEPRECATED ULuaArrayHelper
+---@field LODData ULuaArrayHelper
+---@field StreamingTextureData ULuaArrayHelper
+---@field StaticMeshDerivedDataKey FString
+---@field MaterialStreamingRelativeBoxes ULuaArrayHelper
+---@field IsDynamicInstancingParametersEnabled bool
+---@field DynamicInstancingParameters ULuaMapHelper
+---@field LightmassSettings FLightmassPrimitiveSettings
+---@field IdeaBakingSettings FIdeaBakingPrimitiveSettings
+---@field AffectPointLightBPActors ULuaArrayHelper
+---@field PointLightStaticMeshLODResources ULuaArrayHelper
+---@field bEnableISMbatching uint8
+---@field LODSectionHiddenFlags ULuaArrayHelper

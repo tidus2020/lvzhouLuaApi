@@ -1,0 +1,7 @@
+---@class EStreamingVolumeUsage
+---@field SVB_Loading int32
+---@field SVB_LoadingAndVisibility int32
+---@field SVB_VisibilityBlockingOnLoad int32
+---@field SVB_BlockingOnLoad int32
+---@field SVB_LoadingNotVisible int32
+---@field SVB_MAX int32

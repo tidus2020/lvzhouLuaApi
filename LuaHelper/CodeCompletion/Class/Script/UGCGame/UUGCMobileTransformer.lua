@@ -1,0 +1,6 @@
+---@class UUGCMobileTransformer:UUGCTransformer
+---@field GetLuaModule:fun():FString
+---@field BPSetRelativeTransform:fun(InSceneComponent:USceneComponent,RelativeTransform:FTransform,MotionCenter:FTransform,bMoveTarget:bool)
+---@field SetRelativeTransform:fun(InSceneComponent:USceneComponent,RelativeTransform:FTransform,MotionCenter:FTransform,bMoveTarget:bool)
+---@field BPGetRelativeTransform:fun(InSceneComponent:USceneComponent):FTransform
+---@field GetRelativeTransform:fun(InSceneComponent:USceneComponent):FTransform

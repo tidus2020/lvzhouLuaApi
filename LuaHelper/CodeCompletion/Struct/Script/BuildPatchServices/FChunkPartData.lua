@@ -1,0 +1,4 @@
+---@class FChunkPartData
+---@field Guid FGuid
+---@field Offset uint32
+---@field Size uint32

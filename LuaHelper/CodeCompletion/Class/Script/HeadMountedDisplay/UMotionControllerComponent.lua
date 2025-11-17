@@ -1,0 +1,6 @@
+---@class UMotionControllerComponent:UPrimitiveComponent
+---@field IsTracked:fun():bool
+---@field PlayerIndex int32
+---@field Hand EControllerHand
+---@field bDisableLowLatencyUpdate uint8
+---@field CurrentTrackingStatus ETrackingStatus

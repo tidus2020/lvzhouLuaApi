@@ -1,0 +1,4 @@
+---@class EHomeAvatarDisplaySlotType
+---@field EAvatarSlotType_Character int32
+---@field EAvatarSlotType_Vehicle int32
+---@field EAvatarSlotType_Weapon int32

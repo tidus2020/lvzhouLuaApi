@@ -1,0 +1,5 @@
+---@class FTargetDeviceServiceDeployFinished
+---@field Variant FName
+---@field AppID FString
+---@field Succeeded bool
+---@field TransactionId FGuid

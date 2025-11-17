@@ -1,0 +1,4 @@
+---@class FTool_TabRes
+---@field ToolId int32
+---@field ToolName FString
+---@field ToolLevel int32

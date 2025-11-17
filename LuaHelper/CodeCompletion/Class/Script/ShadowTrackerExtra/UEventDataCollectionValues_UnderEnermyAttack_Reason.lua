@@ -1,0 +1,10 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_Reason:UEventDataCollectionValues
+---@field GetLastBreathWithoutRescue fun(ReturnValue:FString)
+---@field GetBombing fun(ReturnValue:FString)
+---@field GetAirAttacking fun(ReturnValue:FString)
+---@field GetVehicleBombing fun(ReturnValue:FString)
+---@field GetDrowning fun(ReturnValue:FString)
+---@field GetVehicleColliding fun(ReturnValue:FString)
+---@field GetPoison fun(ReturnValue:FString)
+---@field GetFalling fun(ReturnValue:FString)
+---@field FromDamageEvent fun(DamageEvent:FDamageEvent,ReturnValue:FString)

@@ -1,0 +1,5 @@
+---@class FReplaceStaticMeshConfig
+---@field Id int32
+---@field ReplaceComponentTag FName
+---@field UseReplaceTransform bool
+---@field ReplaceTransformMap ULuaMapHelper

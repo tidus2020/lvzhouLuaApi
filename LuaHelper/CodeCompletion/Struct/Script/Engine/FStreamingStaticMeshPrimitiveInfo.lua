@@ -1,0 +1,3 @@
+---@class FStreamingStaticMeshPrimitiveInfo
+---@field StaticMesh UStaticMesh
+---@field Bounds FBoxSphereBounds

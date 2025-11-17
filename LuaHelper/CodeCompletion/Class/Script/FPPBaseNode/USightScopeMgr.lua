@@ -1,0 +1,116 @@
+---@class USightScopeMgr:UActorComponent
+---@field FindStartTimeWithAlpha:fun(InCurve:UCurveFloat,InAlpha:float,InDefaultTime:float,OutTime:float,OutAlpha:float):float:float
+---@field GetScopeLerpOutTime:fun():float
+---@field GetScopeLerpInTime:fun():float
+---@field GetScopeLerpOutTimeSpecial:fun():float
+---@field GetScopeLerpInTimeSpecial:fun():float
+---@field GetScopeLerpInTimeNormal:fun():float
+---@field GetFadeOutCurve:fun():UCurveFloat
+---@field GetScopeInCurve:fun():UCurveFloat
+---@field GetSpecialOutCurve:fun():UCurveFloat
+---@field GetSpecialInCurve:fun():UCurveFloat
+---@field GetNormalInCurve:fun():UCurveFloat
+---@field GetIsFadingOutLeave:fun():bool
+---@field GetAlwaysTick:fun():bool
+---@field SetAlwaysTick:fun(InAlwaysTick:bool)
+---@field GetCurrentIsFirstViewScope:fun():bool
+---@field SetCurrentIsFirstViewScope:fun(InIsFirst:bool)
+---@field GetCanUseFadeout:fun():bool
+---@field SetCanUseFadeout:fun(InCanUse:bool)
+---@field GetCurrentFailFadeOutRate:fun():float
+---@field GetIsDoingFadingOutAction:fun():bool
+---@field GetIsTempFadingOut:fun():bool
+---@field GetIsFailFadingOut:fun():bool
+---@field GetIsFadingOut:fun():bool
+---@field GetNodeCanFadingOut:fun():bool
+---@field IsEnableFirstViewScopeNode:fun():bool
+---@field GetExistActionNodeWithClass:fun(InClass:UClass):USightActionNode
+---@field GetActionLerpNodeAlpha:fun(InCheckIsSight:bool,InLineAlpha:bool,InClass:UClass):float
+---@field SyncFrameCount:fun()
+---@field GetIsTemporaryScopping:fun():bool
+---@field SetIsTemporaryScopping:fun(InTemporary:bool)
+---@field GetCanSetSightExpectInTickNode:fun():bool
+---@field SetSightExpectInTickNode:fun(InValue:bool)
+---@field GetCurPawnName:fun():FString
+---@field GetOwnerName:fun():FString
+---@field GetIsSightActually:fun():bool
+---@field GetIsSightExpect:fun():bool
+---@field GetScopedRealCount:fun():int32
+---@field IsZeroScope:fun():bool
+---@field IsFirstScope:fun():bool
+---@field GetIsNodeScopeImmediate:fun():bool
+---@field GetIsScopeImmediate:fun():bool
+---@field GetIsContinueScopping:fun():bool
+---@field EmptyNodeContainers:fun(NodeCollect:FSightNodeCollect):FSightNodeCollect
+---@field RemoveNodeContainer:fun(ContainerClass:UClass,NodeCollect:FSightNodeCollect):bool,FSightNodeCollect
+---@field RemoveNodeContainerIndex:fun(ContainerID:int32,NodeCollect:FSightNodeCollect):bool,FSightNodeCollect
+---@field AddNodeContainer:fun(ContainerClass:UClass,NodeCollect:FSightNodeCollect):bool,FSightNodeCollect
+---@field AddNodeContainerIndex:fun(ContainerID:int32,NodeCollect:FSightNodeCollect):bool,FSightNodeCollect
+---@field UpdateSightNodeToDefault:fun()
+---@field UpdateSightNodeContainer:fun(NodeContainerID:int32,InContinueScope:bool)
+---@field UpdateNodeContainer:fun(ContainerClass:UClass):bool
+---@field GetSightNodeContainerIndex:fun(ContainerClass:UClass):int32
+---@field GetCurSightNodeIDList:fun(OutContainerList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCurSightNodeIndex:fun():int32
+---@field CompareSightNodeContainer:fun(NodeContainerID:int32,CompareID:int32):int32
+---@field CanUseSightNodeContainer:fun(NodeContainerID:int32):bool
+---@field IsCurSightNodeIndex:fun(InID:int32):bool
+---@field IsDefaultNodeContainer:fun():bool
+---@field IsNeedDefault:fun(ContainerID:int32):bool
+---@field ArrayIndexToID:fun(InIndex:int32):int32
+---@field IDToArrayIndex:fun(InID:int32):int32
+---@field DoNodeActionLeave:fun(DeltaTime:float)
+---@field DoNodeActionCancelFadeOut:fun(DeltaTime:float)
+---@field DoNodeActionFadeOut:fun(DeltaTime:float):bool
+---@field DoNodeActionUpdate:fun(DeltaTime:float):bool
+---@field DoNodeActionEnter:fun(DeltaTime:float):bool
+---@field ConditionEnd:fun()
+---@field CalculationConditionResult:fun(IsBegin:bool,DeltaTime:float):EConditionNodeResult
+---@field UpdateNode:fun(DeltaTime:float,IsBegin:bool)
+---@field SetScopeFadeOut:fun(InFadeOut:bool,InIsFail:bool)
+---@field SetScope:fun(IsIn:bool)
+---@field AddBlackboardValue:fun(ParaName:FName,ValueType:uint8)
+---@field GetBlackboard:fun():UUAEBlackboard
+---@field InitBlackboard:fun()
+---@field IsMgrValid:fun():bool
+---@field UninitNodeMgr:fun()
+---@field InitNodeMgr:fun()
+---@field LoadContianerDone:fun()
+---@field OnLoadContianerDone:fun()
+---@field NodeMgrBlackboard UUAEBlackboard
+---@field ConditionList ULuaArrayHelper
+---@field ActionList ULuaArrayHelper
+---@field bIsSightExpect bool
+---@field bIsSightActually bool
+---@field bNeedDoLeave bool
+---@field UpdateFrame uint64
+---@field ScopedRealCount int32
+---@field NodeContainerClassList ULuaArrayHelper
+---@field NodeContainerClassMap ULuaMapHelper
+---@field CurrentNodeContainer USightNodeContainer
+---@field CurrentNodeContainerList ULuaArrayHelper
+---@field CommonSightNodeMap ULuaMapHelper
+---@field bCanSetSightExpectInTickNode bool
+---@field IsContinueScopping bool
+---@field IsTemporaryScopping bool
+---@field bIsMultiContainer bool
+---@field bIsLoadingContainer bool
+---@field bIsFadingOut bool
+---@field bIsFailFadingOut bool
+---@field bIsTempFadingOut bool
+---@field bIsFadingOutLeave bool
+---@field CurrentFadeOutRemaining float
+---@field bIgnoreTimeDilation bool
+---@field fForceFadingOutTime float
+---@field fFailFadeOutRate float
+---@field bCanUseFadeout bool
+---@field bCurrentIsFirstViewScope bool
+---@field bAlwaysTick bool
+---@field ScopeLerpInTimeNormal float
+---@field ScopeLerpInTimeSpecial float
+---@field ScopeLerpOutTimeSpecial float
+---@field NormalInCurve UCurveFloat
+---@field SpecialInCurve UCurveFloat
+---@field SpecialOutCurve UCurveFloat
+---@field FindStartTimeMaxCount int32
+---@field EqualErrorTolerance float

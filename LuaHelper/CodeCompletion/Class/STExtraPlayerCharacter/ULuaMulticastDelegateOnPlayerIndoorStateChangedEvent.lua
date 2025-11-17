@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerIndoorStateChangedEvent
+---@field Add:fun(Callback:fun(IsIndoor:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsIndoor:bool),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class FDestructibleSpecialHierarchyDepths
+---@field SupportDepth int32
+---@field MinimumFractureDepth int32
+---@field bEnableDebris bool
+---@field DebrisDepth int32
+---@field EssentialDepth int32

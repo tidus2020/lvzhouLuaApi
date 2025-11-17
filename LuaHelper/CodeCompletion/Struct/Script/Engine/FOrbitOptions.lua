@@ -1,0 +1,6 @@
+---@class FOrbitOptions
+---@field bProcessDuringSpawn uint8
+---@field bProcessDuringUpdate uint8
+---@field bUseEmitterTime uint8
+---@field bUseParticleIDInsteadOfTime uint8
+---@field ParticleIDLoop uint32

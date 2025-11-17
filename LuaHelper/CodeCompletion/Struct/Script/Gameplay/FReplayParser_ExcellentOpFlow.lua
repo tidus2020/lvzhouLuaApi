@@ -1,0 +1,6 @@
+---@class FReplayParser_ExcellentOpFlow
+---@field EventTime float
+---@field PlayerUID FString
+---@field VictimUID FString
+---@field WeaponId int32
+---@field IsHeadShot bool

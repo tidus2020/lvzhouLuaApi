@@ -1,0 +1,9 @@
+---@class FBigWorldTaskBaseParams
+---@field TaskID int64
+---@field IsExpired bool
+---@field NeedReset bool
+---@field LobbyCompleted bool
+---@field Progress int64
+---@field Group int32
+---@field BinData ULuaArrayHelper
+---@field CrossDSInfo ULuaArrayHelper

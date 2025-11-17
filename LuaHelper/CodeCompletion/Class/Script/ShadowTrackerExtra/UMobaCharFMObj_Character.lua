@@ -1,0 +1,25 @@
+---@class UMobaCharFMObj_Character:UAnimFunctionModule_ObjInstance
+---@field e_PoseType ECharacterPoseType
+---@field b_IsPoseCrouch bool
+---@field b_PoseChange bool
+---@field ViewRotationInterSpeed float
+---@field SprintRootYawRotateMaxAngle float
+---@field FullSprintRootYawRotatieLeanSprintValue float
+---@field r_OwnerRotation FRotator
+---@field r_ViewRotation FRotator
+---@field r_ControlRotation FRotator
+---@field f_CharacterSprintRootYawRotateValue float
+---@field f_LeanSprintScaleValue float
+---@field f_LeanClampMaxValue float
+---@field f_LeanSprintInterpValue float
+---@field f_LeanSprintValue float
+---@field b_IsTurning_PlayAnim bool
+---@field f_TurnLeft float
+---@field EnableContinueTurnLockAnimNotifyName FName
+---@field TurnResetTime float
+---@field TurnAnimPlayTimeAccumulator float
+---@field RelaxIdleAnim_Interval float
+---@field b_IsRelaxIdleAnim bool
+---@field as_RelaxIdleStart UAnimSequence
+---@field as_RelaxIdleLoop UAnimSequence
+---@field bs_IdleTurning UBlendSpace1D

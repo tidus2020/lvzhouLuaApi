@@ -1,0 +1,3 @@
+---@class FUGCMItemCheckInf
+---@field TarItem UObject
+---@field CachedCheckRsts ULuaMapHelper

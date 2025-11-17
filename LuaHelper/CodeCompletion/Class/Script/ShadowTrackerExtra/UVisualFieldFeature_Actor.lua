@@ -1,0 +1,3 @@
+---@class UVisualFieldFeature_Actor:UVisualFieldFeature
+---@field UpdateVisualFieldMeta:fun()
+---@field InitActorVisualFieldFeature:fun(InActorClassArr:ULuaArrayHelper,InVisualFieldParam:FVisualFieldFeatureParam)

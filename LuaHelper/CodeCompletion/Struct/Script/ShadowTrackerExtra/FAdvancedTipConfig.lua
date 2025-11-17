@@ -1,0 +1,17 @@
+---@class FAdvancedTipConfig
+---@field EnableGameModeIDs ULuaArrayHelper
+---@field Priority uint8
+---@field bCanBeReplaced bool
+---@field bDoOverrideTipWidget bool
+---@field PlayLength float
+---@field Offset FVector2D
+---@field AnimationName FString
+---@field MainBackgroundWidgetLayoutConfig FTopTipImageWidgetConfig
+---@field SecondBackgroundWidgetLayoutConfig FTopTipImageWidgetConfig
+---@field LeftWidgetLayoutConfig FTopTipImageWidgetConfig
+---@field RightWidgetLayoutConfig FTopTipImageWidgetConfig
+---@field FinalContext FText
+---@field ExtraParam UUAEBlackboard
+---@field ParentOuterName FString
+---@field ParentWidgetName FString
+---@field ZOrder int32

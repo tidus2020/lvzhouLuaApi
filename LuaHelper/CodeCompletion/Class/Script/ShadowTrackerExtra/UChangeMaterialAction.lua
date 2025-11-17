@@ -1,0 +1,2 @@
+---@class UChangeMaterialAction:ULobbyBaseAction
+---@field NewMaterial UMaterialInstance

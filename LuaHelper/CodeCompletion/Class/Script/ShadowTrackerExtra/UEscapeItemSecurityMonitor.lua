@@ -1,0 +1,11 @@
+---@class UEscapeItemSecurityMonitor:UGameModeBaseComponent
+---@field RunDiagnosis:fun()
+---@field OnReceivedAICAdd:fun(InPlayerKey:uint32,InAIC:AFakePlayerAIController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field OnDropBattleItem:fun(ItemHandleBase:UItemHandleBase,InCount:int32,Reason:EBattleItemDropReason)
+---@field OnPickUpBattleItem:fun(ItemHandleBase:UItemHandleBase,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason)
+---@field OnSetupPickUpGenerationDetail:fun(Actor:AActor,PickUpGenerationDetail:FPickUpGenerationDetail)
+---@field TrackSettledItems:fun(ItemID:int32,NumItems:int32)
+---@field TrackAbandonedItems:fun(ItemID:int32,NumItems:int32)
+---@field TrackInitialItems:fun(ItemID:int32,NumItems:int32)
+---@field ProducedItemRestrictions ULuaArrayHelper

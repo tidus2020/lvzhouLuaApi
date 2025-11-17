@@ -1,0 +1,2 @@
+---@class UFMRCrossHairComponent:UCrossHairComponent
+---@field IsAccEnergy bool

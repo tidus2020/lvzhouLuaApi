@@ -1,0 +1,5 @@
+---@class EGrammaticalGender
+---@field Neuter int32
+---@field Masculine int32
+---@field Feminine int32
+---@field Mixed int32

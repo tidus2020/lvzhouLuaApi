@@ -1,0 +1,8 @@
+---@class UPESkillEvent_RecoverBase:UPESkillEventBase
+---@field eListenTimer ESkillEventRecoverListenTimer
+---@field TagsMatchType EPEPassiveSkillTagsMatchType
+---@field MatchTags FGameplayTagContainer
+---@field RecoverValue FFloatSetter
+---@field RecoverInstigator FActorSetter
+---@field RecoverCauser FActorSetter
+---@field RecoverTarget FActorSetter

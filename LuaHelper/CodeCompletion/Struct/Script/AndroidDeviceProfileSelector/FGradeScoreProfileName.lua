@@ -1,0 +1,3 @@
+---@class FGradeScoreProfileName
+---@field ProfileName FString
+---@field Score int32

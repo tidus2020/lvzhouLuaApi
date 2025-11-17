@@ -1,0 +1,2 @@
+---@class FHomeDepotDataBlock
+---@field Block ULuaArrayHelper

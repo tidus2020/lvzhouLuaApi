@@ -1,0 +1,20 @@
+---@class ECharacterShieldAnimType
+---@field ECharShieldAnim_Move int32
+---@field ECharShieldAnim_Aim int32
+---@field ECharShieldAnim_ToStand int32
+---@field ECharShieldAnim_ToCrouch int32
+---@field ECharShieldAnim_PickM int32
+---@field ECharShieldAnim_PickL int32
+---@field ECharShieldAnim_Turn_L int32
+---@field ECharShieldAnim_Turn_R int32
+---@field ECharShieldAnim_InPlace_PreJump int32
+---@field ECharShieldAnim_InPlace_FallLoop0 int32
+---@field ECharShieldAnim_InPlace_FallLoop1 int32
+---@field ECharShieldAnim_InPlace_Land0 int32
+---@field ECharShieldAnim_InPlace_Land1 int32
+---@field ECharShieldAnim_Forward_PreJump int32
+---@field ECharShieldAnim_Forward_FallLoop0 int32
+---@field ECharShieldAnim_Forward_FallLoop1 int32
+---@field ECharShieldAnim_Forward_Land0 int32
+---@field ECharShieldAnim_Forward_Land1 int32
+---@field ECharShieldAnim_Max int32

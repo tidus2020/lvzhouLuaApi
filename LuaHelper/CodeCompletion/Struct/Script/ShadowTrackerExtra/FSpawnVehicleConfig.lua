@@ -1,0 +1,4 @@
+---@class FSpawnVehicleConfig
+---@field VehicleSpawnID int32
+---@field OffsetLocation FVector
+---@field AutoEnterVehicle bool

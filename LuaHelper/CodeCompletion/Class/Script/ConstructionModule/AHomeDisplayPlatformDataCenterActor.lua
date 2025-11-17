@@ -1,0 +1,8 @@
+---@class AHomeDisplayPlatformDataCenterActor:AActor
+---@field ClearAllItem:fun()
+---@field AddNewItem:fun(InstanceID:int32)
+---@field OnRep_HomeDisplayPlatformDataBackendArray:fun()
+---@field GetHomeID:fun():uint64
+---@field SetHomeID:fun(InHomeID:uint64)
+---@field GetLuaModule:fun():FString
+---@field HomeDisplayPlatformDataBackendArray ULuaArrayHelper

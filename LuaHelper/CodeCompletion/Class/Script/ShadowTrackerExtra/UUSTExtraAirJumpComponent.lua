@@ -1,0 +1,34 @@
+---@class UUSTExtraAirJumpComponent:UActorComponent
+---@field CanTriggerJump:fun():bool
+---@field OnAfterJump:fun()
+---@field DoJumpInternal:fun(HorizonSpeed:FVector2D)
+---@field RspJump:fun(HorizonSpeed:FVector2D)
+---@field TryDoJump:fun()
+---@field ReqServerJump:fun()
+---@field bEnableJumpFunction bool
+---@field bCanJumpOnGround bool
+---@field bCanJumpInWater bool
+---@field JumpTriggerProtectTime float
+---@field JumpUpVel float
+---@field MaxEnergy float
+---@field EachJumpCostEnergy float
+---@field EnergyRecoveryTimeInterval float
+---@field EnergyRecoveryPerValue float
+---@field LowLevelEnergyThreshold float
+---@field Sfx_BoostJump UAkAudioEvent
+---@field Sfx_BoostJumpInWater UAkAudioEvent
+---@field ExtraGravityHeightCurve UCurveFloat
+---@field bJumpNeedCheckFuel bool
+---@field bCanMoveInAirAfterJump bool
+---@field bUseImpulseMode bool
+---@field bIsRecoverUpVel bool
+---@field bEnableHorizonImpulse bool
+---@field bIsRecoverHorizonVel bool
+---@field HorizonJumpVel float
+---@field HorizonJumpVelLimit float
+---@field CurEnergy float
+---@field bHasUseJumpSkill bool
+---@field bCurFrameUseJumpSkill bool
+---@field LastJumpTime float
+---@field ServerCDTime float
+---@field OwnerVehicle ASTExtraVehicleBase

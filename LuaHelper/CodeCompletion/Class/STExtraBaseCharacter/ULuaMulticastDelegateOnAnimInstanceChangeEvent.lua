@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAnimInstanceChangeEvent
+---@field Add:fun(Callback:fun(OwnerCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

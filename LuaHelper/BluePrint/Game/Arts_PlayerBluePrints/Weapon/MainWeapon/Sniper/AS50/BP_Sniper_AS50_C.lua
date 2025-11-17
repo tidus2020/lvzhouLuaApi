@@ -1,0 +1,6 @@
+---@class BP_Sniper_AS50_C:BP_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_AS50 WeaponAnimList_Rifle_AS50_C
+---@field WeaponPostFireState UWeaponPostFireState
+---@field WeaponPreFireState UWeaponPreFireState
+---@field bUseIdleAnim_0_0 bool

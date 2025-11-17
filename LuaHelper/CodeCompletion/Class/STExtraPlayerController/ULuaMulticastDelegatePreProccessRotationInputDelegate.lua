@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePreProccessRotationInputDelegate
+---@field Add:fun(Callback:fun(RotInput:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RotInput:FRotator),DelegateWrapper:UObject)

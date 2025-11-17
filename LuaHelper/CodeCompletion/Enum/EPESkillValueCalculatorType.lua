@@ -1,0 +1,6 @@
+---@class EPESkillValueCalculatorType
+---@field EPESkillValueCalculatorType_Constant int32 @ 计算类型
+---@field EPESkillValueCalculatorType_Plus int32 @ 计算类型
+---@field EPESkillValueCalculatorType_Multiply int32 @ 计算类型
+---@field EPESkillValueCalculatorType_Calculator1 int32 @ 计算类型
+---@field EPESkillValueCalculatorType_CallLua int32 @ 计算类型

@@ -1,0 +1,10 @@
+---@class ATeslaBalloon:ACollidedByVehicleBase
+---@field SceneRoot USceneComponent
+---@field BiggerCheckRadius float
+---@field BiggerCheckInterval float
+---@field SmallerCheckRadius float
+---@field SmallerCheckInterval float
+---@field MaxSmallCheckTime int32
+---@field objectTypes ULuaArrayHelper
+---@field TempHitReses ULuaArrayHelper
+---@field IgnoreActors ULuaArrayHelper

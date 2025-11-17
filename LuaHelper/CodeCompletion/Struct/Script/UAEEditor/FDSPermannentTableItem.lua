@@ -1,0 +1,10 @@
+---@class FDSPermannentTableItem
+---@field ID int32
+---@field Name FString
+---@field Value float
+---@field Percent int32
+---@field WhiteModeGroups FString
+---@field WhiteSubModes FString
+---@field BlackModeGroups FString
+---@field BlackSubModes FString
+---@field Runside int32

@@ -1,0 +1,3 @@
+---@class UTagLogRichTextBlockDecorator:URichTextBlockDecorator
+---@field StyleDataTable UDataTable
+---@field ExtraSupportElementNames ULuaArrayHelper

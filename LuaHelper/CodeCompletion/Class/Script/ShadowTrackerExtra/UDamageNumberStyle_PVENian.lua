@@ -1,0 +1,5 @@
+---@class UDamageNumberStyle_PVENian:UDamageNumberStyle
+---@field DamageType uint8
+---@field Tag FName
+---@field bAllowZeroDamage bool
+---@field Icon FCanvasIcon2D

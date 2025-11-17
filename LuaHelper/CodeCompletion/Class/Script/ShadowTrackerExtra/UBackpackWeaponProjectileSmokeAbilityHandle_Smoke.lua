@@ -1,0 +1,3 @@
+---@class UBackpackWeaponProjectileSmokeAbilityHandle_Smoke:UBackpackWeaponProjectileAbilityHandle
+---@field SmokeParticle UParticleSystem
+---@field SmokeBuff FBuffApplierFunction

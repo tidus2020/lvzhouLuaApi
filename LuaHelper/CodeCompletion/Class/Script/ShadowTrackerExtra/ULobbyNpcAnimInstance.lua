@@ -1,0 +1,20 @@
+---@class ULobbyNpcAnimInstance:UAnimInstance
+---@field GetCurDoAnimType:fun():ELobbyNPCAnimState
+---@field OnDoAnimPlay_LobbyNPC:fun(AnimType:int32)
+---@field OnStateLeft_LobbyNPC:fun(state:ELobbyNPCAnimState)
+---@field OnStateEntered_LobbyNPC:fun(state:ELobbyNPCAnimState)
+---@field GetIdleSeqLength:fun():float
+---@field ResetStateNative:fun()
+---@field SetTargetStateInfoNative:fun(vTargetState:ELobbyNPCAnimState,vCurStateAnim:UAnimSequence,vAnimType:int32)
+---@field OnStateEnteredEvent ULuaMulticastDelegateOnStateEnteredEvent
+---@field OnStateLeftEvent ULuaMulticastDelegateOnStateLeftEvent
+---@field OnDoAnimPlayEvent ULuaMulticastDelegateOnDoAnimPlayEvent
+---@field C_targetState ELobbyNPCAnimState
+---@field C_currentStateAnim UAnimSequence
+---@field C_bIsActorShowing bool
+---@field C_idleRandomDuration float
+---@field C_BaseIdleAnim UAnimSequence
+---@field C_RandomIdleAnim UAnimSequence
+---@field C_animType int32
+---@field C_DoAnimCounter int32
+---@field C_OpenRandomSequence bool

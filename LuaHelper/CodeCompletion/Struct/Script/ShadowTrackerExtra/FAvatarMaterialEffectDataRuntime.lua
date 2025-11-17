@@ -1,0 +1,8 @@
+---@class FAvatarMaterialEffectDataRuntime
+---@field BaseMatEffectData FBaseAvatarMaterialEffectData
+---@field StateValueMap ULuaMapHelper
+---@field CurValue float
+---@field CurLinearColorValue FLinearColor
+---@field CurLoopSpeed float
+---@field CurState int32
+---@field bTriggerEvent bool

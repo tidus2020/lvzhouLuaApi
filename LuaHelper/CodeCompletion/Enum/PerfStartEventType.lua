@@ -1,0 +1,4 @@
+---@class PerfStartEventType
+---@field EnterFightingState int32
+---@field FirstPlayerJumpParachute int32
+---@field FirstPlayerExitParachute int32

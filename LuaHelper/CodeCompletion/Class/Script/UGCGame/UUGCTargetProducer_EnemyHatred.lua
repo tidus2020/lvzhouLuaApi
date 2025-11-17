@@ -1,0 +1,11 @@
+---@class UUGCTargetProducer_EnemyHatred:UTargetProducer_EnemyHatred
+---@field RandomChangeProbability float
+---@field MaxSenseRadius float
+---@field MaxViewRadius float
+---@field MaxViewAngle float
+---@field bViewRangeCanBeBlock bool
+---@field TargetMaxLockTime float
+---@field TargetMinLockTime float
+---@field HatredElapseTime float
+---@field HatredElapseDistance float
+---@field CurrentBestTarget AActor

@@ -1,0 +1,6 @@
+---@class FMultiAnimData
+---@field Character UClass
+---@field Anim UAnimationAsset
+---@field bCanControlOnAnimEnd bool
+---@field bAttachToCustomizeSocket bool
+---@field AttachToSocket FName

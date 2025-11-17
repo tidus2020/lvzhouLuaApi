@@ -1,0 +1,17 @@
+---@class FAirEngineConfig
+---@field TorqueMassScale float
+---@field EngineCurve UCurveVector
+---@field ComputeAltitudeScalarWithOnlyRelAltitude bool
+---@field StaticCOMOffset FVector
+---@field RollInputOffsetVector FVector
+---@field RollInputOffsetMap FMappedData
+---@field PitchInputOffsetVector FVector
+---@field PitchInputOffsetMap FMappedData
+---@field ElevationScalarSpeedMap FMappedData
+---@field ReverseRelativeAltMap FMappedData
+---@field ReverseBackSpeedMap FMappedData
+---@field MinThrottleForBackForce float
+---@field MinSpeedInKmForFastOn float
+---@field MinRotorRpmForFastOn float
+---@field FastOnInterp FInputInterpSetting
+---@field SlowOnInterp FInputInterpSetting

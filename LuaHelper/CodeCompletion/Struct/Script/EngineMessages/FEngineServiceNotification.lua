@@ -1,0 +1,3 @@
+---@class FEngineServiceNotification
+---@field Text FString
+---@field TimeSeconds double

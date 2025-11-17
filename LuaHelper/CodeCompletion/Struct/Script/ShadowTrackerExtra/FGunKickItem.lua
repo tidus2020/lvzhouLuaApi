@@ -1,0 +1,12 @@
+---@class FGunKickItem
+---@field bEnabled bool
+---@field GunKickType EGunKickType
+---@field Duration float
+---@field PositionCurve UCurveVector
+---@field PositionCoef float
+---@field RotationCurve UCurveVector
+---@field RotationCoef float
+---@field BlendInTime float
+---@field BlendInOption EAlphaBlendOption
+---@field BlendOutTime float
+---@field BlendOutOption EAlphaBlendOption

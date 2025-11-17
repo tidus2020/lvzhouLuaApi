@@ -1,0 +1,2 @@
+---@class FPESkillTemplate
+---@field OwnerPE UObject

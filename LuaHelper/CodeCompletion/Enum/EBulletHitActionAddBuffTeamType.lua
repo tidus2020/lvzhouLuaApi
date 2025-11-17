@@ -1,0 +1,4 @@
+---@class EBulletHitActionAddBuffTeamType
+---@field None int32
+---@field OnlyEnemy int32
+---@field OnlyTeammate int32

@@ -1,0 +1,4 @@
+---@class FHistoryLockMapDataItem
+---@field LockTime float
+---@field FrameLength float
+---@field CacheTime float

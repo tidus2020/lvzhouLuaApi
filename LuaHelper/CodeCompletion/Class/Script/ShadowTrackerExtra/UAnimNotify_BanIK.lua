@@ -1,0 +1,3 @@
+---@class UAnimNotify_BanIK:UAnimNotify
+---@field BanList ULuaArrayHelper
+---@field Duration float

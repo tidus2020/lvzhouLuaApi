@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHitAnimPlay
+---@field Add:fun(Callback:fun(DamageCauser:AActor,HurtDir:FVector,bIsHeadshot:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageCauser:AActor,HurtDir:FVector,bIsHeadshot:bool),DelegateWrapper:UObject)

@@ -1,0 +1,12 @@
+---@class AObjectUIPosCacheDataActor:AActor
+---@field SetObjectTargetActor:fun(InInstanceID:int32,InTarget:AActor)
+---@field SetObjectPos:fun(InInstanceID:int32,InPos:FVector)
+---@field SetExParam:fun(InInstanceID:int32,InParam:int32)
+---@field SetObjectWidgetVisable:fun(InInstanceID:int32,InVisable:bool)
+---@field IsInstanceValid:fun(InInstanceID:int32):bool
+---@field CopyToUIMgr:fun(PosUIMgr:UObjectPosUIMgr)
+---@field CleanData:fun()
+---@field RemoveCacheData:fun(InInstanceID:int32)
+---@field AddCacheData:fun(InTemplateID:int32,InActor:AActor,InPos:FVector,InTeamID:int32,InParam:int32):int32
+---@field AddCacheDataForPath:fun(InTemplatePath:FString,InActor:AActor,InPos:FVector,InParam:FString):int32
+---@field CacheDataList ULuaArrayHelper

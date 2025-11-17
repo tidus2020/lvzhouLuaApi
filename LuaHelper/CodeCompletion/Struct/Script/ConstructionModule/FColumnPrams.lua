@@ -1,0 +1,5 @@
+---@class FColumnPrams
+---@field Pos FVector4
+---@field Vec int32
+---@field PlacePos FVector4
+---@field bUsingPlacePos bool

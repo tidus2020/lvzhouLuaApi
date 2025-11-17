@@ -1,0 +1,3 @@
+---@class EVehicleConnectFailReason
+---@field Default int32
+---@field NoSpace int32

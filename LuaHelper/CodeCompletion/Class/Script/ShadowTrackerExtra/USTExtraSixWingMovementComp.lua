@@ -1,0 +1,45 @@
+---@class USTExtraSixWingMovementComp:USTExtraAircraftMovementComponent
+---@field GetShouldServerAuthorize:fun():bool
+---@field CanControl:fun():bool
+---@field EnableOverturnedCameraOffset:fun(Enable:bool,Character:ASTExtraPlayerCharacter)
+---@field GetOppositeTargetAngle:fun(Current:float):float
+---@field OverturningDirection:fun():int32
+---@field IsOverturned:fun():bool
+---@field UpdatePassengerCameraOffset:fun(DeltaTime:float)
+---@field GetIsOverturning:fun():bool
+---@field SetTargetAngle:fun(InTargetAngle:float)
+---@field GetTargetAngle:fun():float
+---@field ReqOverturning:fun(InShouldOverturn:bool)
+---@field OverTurnRollTorqueRate float
+---@field OverTurnRollTorqueDampingPower float
+---@field OverTurnRollForceRate float
+---@field OverTurnRollTorqueCurve UCurveFloat
+---@field OverTurnRollTargetThreshold float
+---@field OverTurnBeyondLimitThreshold float
+---@field ShouldClearAngularSpeedWhenFinishOverturn bool
+---@field NoRealitySimulationAfterFinishOverturnTime float
+---@field NoFuelTipsDisplayTime float
+---@field ShouldChangeOverturnedCameraOffset bool
+---@field OverturnedCameraOffsetLerpSpeed float
+---@field OverturnedCameraOffset FVector
+---@field UpdateCameraOffsetInterval float
+---@field FCameraOffsetDataName FName
+---@field BackwardMovePitchAngle float
+---@field NoForwardInputPitchAngle float
+---@field ForwardMovePitchAngle float
+---@field AllowDownwardMinHeightOffset float
+---@field HeightThresholdToSlowDown float
+---@field SlowDownInput float
+---@field NoFuelDownInput float
+---@field AllowMaxReqPerFrame int32
+---@field OverturnWrapper FOverturnWrapper
+---@field FinishOverturningTime float
+---@field CameraData FCameraOffsetData
+---@field IsOverturning bool
+---@field LocalTargetAngle float
+---@field CurrentFrameReqCounter_ReqOverTurn int32
+---@field CurrentFrameCounter int32
+---@field UpdateCameraOffsetTimer float
+---@field NoFuelTipsDisplayTimer float
+---@field OnIsOverturningChange ULuaMulticastDelegateOnIsOverturningChange
+---@field OnRepOverturnWrapper ULuaMulticastDelegateOnRepOverturnWrapper

@@ -1,0 +1,50 @@
+---@class UConvertibleComponent:UVehicleComponent
+---@field DrawDebugHoodContainerCollision:fun(DeltaTime:float)
+---@field OnDSChangeAvatar:fun()
+---@field ForceUpdateByCurrentHoodStateWrapper:fun()
+---@field HandlePreVehicleLeanOut:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter)
+---@field MulticastPreVehicleLeanOut:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter)
+---@field OnClientChangeAvatarOverridePhysics:fun()
+---@field CheckCanOpenOrCloseHood:fun(Open:bool):EOpenOrCloseHoodResult
+---@field CheckShouldStop:fun()
+---@field CleanBulletHoles:fun()
+---@field OnClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnRep_PassengerAnimCompTagState:fun()
+---@field OnRep_ShouldStop:fun()
+---@field OnRep_HoodStateWrapper:fun()
+---@field SetHoodContainerTransform:fun(Transform:FTransform)
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field GetConvertibleAnimInstance:fun():USTConvertibleAnimInstance
+---@field UpdateHoodContainerCollision:fun()
+---@field InitHoodContainerCollisionShape:fun()
+---@field ActiveHoodCollision:fun(InActive:bool)
+---@field UpdateHoodCollision:fun()
+---@field SaveHoodCollisionDetectShape:fun()
+---@field GoToState:fun(State:EHoodState,ForceUpdateAnimTime:bool,AnimTime:float,ForceUpdateHoodCollision:bool)
+---@field IsClosed:fun():bool
+---@field IsClosing:fun():bool
+---@field IsOpened:fun():bool
+---@field IsOpening:fun():bool
+---@field BP_OnRepShouldStop:fun()
+---@field BP_OnRepHoodStateWrapper:fun()
+---@field UpdateConvertibleUIState:fun()
+---@field UpdateConvertibleUI:fun()
+---@field BP_CanOpenOrCloseHood:fun():bool
+---@field RspOpenOrCloseHood:fun(IsOpen:bool,result:EOpenOrCloseHoodResult)
+---@field ReqOpenOrCloseHood:fun(IsOpen:bool)
+---@field GetShouldStop:fun():bool
+---@field SetShouldStop:fun(InShouldStop:bool)
+---@field GetHoodStateWrapper:fun():FHoodStateWrapper
+---@field SetHoodStateWrapper:fun(InHoodStateWrapper:FHoodStateWrapper)
+---@field DefaultHoodState EHoodState
+---@field HoodCollisionDetectShape ULuaArrayHelper
+---@field SeatIndexToAnimCompTagName ULuaMapHelper
+---@field Sfx_HoodOpen UAkAudioEvent
+---@field Sfx_HoodClose UAkAudioEvent
+---@field OnHoodStateChange ULuaMulticastDelegateOnHoodStateChange
+---@field HoodCollisionIsActive int32
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field HoodStateWrapper FHoodStateWrapper
+---@field ShouldStop bool
+---@field PassengerAnimCompTagState ULuaArrayHelper
+---@field LastHoodState EHoodState

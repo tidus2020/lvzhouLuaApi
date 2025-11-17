@@ -1,0 +1,4 @@
+---@class USTExtraAnimFMObj_Check_StateMachine:USTExtraAnimFMObj_Check
+---@field TargetSubAnimInstanceName FName
+---@field TargetStateMachineName FName
+---@field TargetStateNames ULuaArrayHelper

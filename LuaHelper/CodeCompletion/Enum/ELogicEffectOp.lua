@@ -1,0 +1,5 @@
+---@class ELogicEffectOp
+---@field ELogicEffectOp_None int32
+---@field ELogicEffectOp_Apply int32
+---@field ELogicEffectOp_UnApply int32
+---@field ELogicEffectOp_Custom int32

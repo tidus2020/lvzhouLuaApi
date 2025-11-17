@@ -1,0 +1,2 @@
+---@class FRepeatItemCfg
+---@field RepeatSpawnItemCD float

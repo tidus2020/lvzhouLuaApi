@@ -1,0 +1,16 @@
+---@class UDynamicItemListWidget:UItemListWidget
+---@field GetCurScrollOffset:fun():float
+---@field GetScrollMaxOffset:fun():float
+---@field ScrollToOffset:fun(NewScrollOffset:float)
+---@field RefreshList:fun()
+---@field GetItemCount:fun():int32
+---@field GetItemWidget:fun(Index:int32):UUserWidget
+---@field OnDynamicItemListPaintDelegate ULuaMulticastDelegateOnDynamicItemListPaintDelegate
+---@field DynamicItemWidget UClass
+---@field ItemSize FVector2D
+---@field BlankItemWidget UClass
+---@field FillBlankItemCount int32
+---@field PreviewCount int32
+---@field EnterViewWidgetList ULuaSetHelper
+---@field CachedViewWidgetList ULuaSetHelper
+---@field WidgetPool UWidgetPool

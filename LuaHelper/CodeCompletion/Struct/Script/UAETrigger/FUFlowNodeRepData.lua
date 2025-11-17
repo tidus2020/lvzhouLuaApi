@@ -1,0 +1,3 @@
+---@class FUFlowNodeRepData
+---@field RepData FString
+---@field NodeID int32

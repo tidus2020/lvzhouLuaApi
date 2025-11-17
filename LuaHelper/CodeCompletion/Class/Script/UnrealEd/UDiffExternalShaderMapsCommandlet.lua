@@ -1,0 +1,1 @@
+---@class UDiffExternalShaderMapsCommandlet:UCommandlet

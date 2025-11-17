@@ -1,0 +1,2 @@
+---@class FRecordData_AnimationDebugFrame
+---@field Data ULuaMapHelper

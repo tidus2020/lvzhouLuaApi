@@ -1,0 +1,3 @@
+---@class EElevatorOrderSortMode
+---@field EEOSM_Ascending int32
+---@field EEOSM_Descending int32

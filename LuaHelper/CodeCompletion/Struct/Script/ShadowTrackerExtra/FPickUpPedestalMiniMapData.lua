@@ -1,0 +1,3 @@
+---@class FPickUpPedestalMiniMapData
+---@field MarkSyncData FMarkSyncData
+---@field NormalIconID int32

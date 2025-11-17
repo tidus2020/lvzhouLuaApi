@@ -1,0 +1,17 @@
+---@class ESubAnimType
+---@field SAT_Aim_Peek_Fire_None int32
+---@field SAT_Weapon_Aim_Direct int32
+---@field SAT_Weapon_Aim_Flare int32
+---@field SAT_Weapon_Peek_Empty int32
+---@field SAT_Weapon_Peek_Rifle int32
+---@field SAT_Weapon_Peek_Rifle_Scope int32
+---@field SAT_Weapon_Peek_Pistol int32
+---@field SAT_Weapon_Peek_FlareGun int32
+---@field SAT_Weapon_Peek_Accumulate int32
+---@field SAT_Weapon_Fire_Auto int32
+---@field SAT_Weapon_Fire_Blot int32
+---@field SAT_Weapon_Fire_FlareGun int32
+---@field SAT_Weapon_Fire_DropGun int32
+---@field SAT_Weapon_Fire_Accumulate int32
+---@field SAT_Weapon_Fire_Blot_Scope int32
+---@field SAT_Max int32

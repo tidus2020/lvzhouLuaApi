@@ -1,0 +1,1 @@
+---@class UArrayNamedVar:UNamedVar

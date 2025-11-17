@@ -1,0 +1,3 @@
+---@class UBTTask_Mob_FindNearestPathEntry:UBTTaskNode
+---@field MaxExecuteTimes float
+---@field bUseHeat bool

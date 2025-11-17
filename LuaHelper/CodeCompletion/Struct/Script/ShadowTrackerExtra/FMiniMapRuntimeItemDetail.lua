@@ -1,0 +1,6 @@
+---@class FMiniMapRuntimeItemDetail
+---@field ItemType ECommMiniMapItemType
+---@field WidgetItemList ULuaArrayHelper
+---@field MapItemRealTimeInfoList ULuaArrayHelper
+---@field WaitForTriggerRefresh bool
+---@field ItemTemplateId int32

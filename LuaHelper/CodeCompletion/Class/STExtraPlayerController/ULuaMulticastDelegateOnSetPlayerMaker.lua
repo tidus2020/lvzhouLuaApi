@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSetPlayerMaker
+---@field Add:fun(Callback:fun(Loc:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Loc:FVector),DelegateWrapper:UObject)

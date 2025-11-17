@@ -1,0 +1,8 @@
+---@class UBackpackSpawnableVehicleHandle:UBackpackVehicleAbilityHandle
+---@field VehicleReadyToSpawn:fun(PC:ASTExtraPlayerController)
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field SpawnVehicleHandle UBackpackVehicleHandle
+---@field GameModeTable UUAEDataTable
+---@field MaxSearchTimes int32
+---@field SearchRadius int32

@@ -1,0 +1,2 @@
+---@class FResultIntersects
+---@field ResultIntersects ULuaArrayHelper

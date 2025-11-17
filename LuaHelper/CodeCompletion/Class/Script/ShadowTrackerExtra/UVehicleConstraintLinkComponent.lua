@@ -1,0 +1,84 @@
+---@class UVehicleConstraintLinkComponent:USceneComponent
+---@field ReConnectConstraintSetParam:fun()
+---@field GetVehicleConnectLocAndRotation:fun(ConnectLoc:FVector,ConnectRot:FRotator):FVector:FRotator
+---@field UpdateVehicleConnectLocAndRotation:fun(ConnectLoc:FVector,ConnectRotator:FRotator)
+---@field GetFollowVehicleConnectLoc:fun():FVector
+---@field GetFollowVehicleVelocity:fun(DeltaTime:float,OurLinVel:FVector,OurVehicleTrans:FTransform,OtherVehiclePostion:FVector,TargetFollowSpeed:float,FinalLinVel:FVector,OurAngVel:FVector,FinalAngVelInDegrees:FVector):bool,float,FVector,FVector
+---@field GetAngVelFollowStratagy:fun(DeltaAngle:float):FFollowTrailerVehicleDeltaAngleToAngularVelFollowStratagy
+---@field GetLinVelFollowStratagy:fun(Dist:float):FFollowTrailerVehicleDistToLinearVelFollowStratagy
+---@field UpdateHardLink:fun(fDeltaTime:float)
+---@field GetHookLocation:fun():FVector
+---@field GetMesh:fun():UStaticMeshComponent
+---@field DisConnect:fun()
+---@field ConnectVehicle:fun(Parent:ASTExtraVehicleBase)
+---@field SetHookAndConstraint:fun(HookMesh:UStaticMeshComponent,ConstraintLink:UPhysicsConstraintComponent)
+---@field HandleOnVehicleHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnlyAutonomousProxyUseConstraint bool
+---@field VehicleHookMesh UStaticMeshComponent
+---@field HookConstraint UPhysicsConstraintComponent
+---@field FollowParent ASTExtraVehicleBase
+---@field AngularFollowSpeedThreshold float
+---@field FollowXYDistanceThreshold float
+---@field TargetFollowSpeed float
+---@field lineLength float
+---@field PostPhysxComponentTick FVehicleConstraintLinkPostPhysxTick
+---@field fHookMaxStepValue float
+---@field fHookLerpSpeed float
+---@field fHookZHeight float
+---@field fHookBrakeConstraintsMaxStepValue float
+---@field fHookMaxValue float
+---@field fCameraArmLength float
+---@field bHookLocUseHorseSocket bool
+---@field foldCameraArmLength float
+---@field PrevTail FVector
+---@field PrevHead FVector
+---@field HookGroundNormal FVector
+---@field TerrainHit FHitResult
+---@field HookDownSpeed float
+---@field fHookPitchMax float
+---@field fTrailerFrontWheelRaidus float
+---@field fHookMaxRaise float
+---@field HookPostPhysicsTransform FTransform
+---@field bHookUsePhysics bool
+---@field fPhysicsHookLength float
+---@field stiffness float
+---@field Damping float
+---@field FrameRopeLinearConstraintForce FVector
+---@field FrameRopeLinearConstraintStrength float
+---@field FrameRopeAngularConstraintForce FVector
+---@field FrameRopeAngularConstraintStrength float
+---@field TrailerVehicleHitImpulse FVector
+---@field TrailerVehicleHitImpulseSize float
+---@field fMaxPenternLength float
+---@field bTrailerStuck bool
+---@field resolveStuckDir FVector
+---@field resolveDir FVector
+---@field AdjustRotatorCapsuleRadius float
+---@field AdjustRotatorCapsuleLength float
+---@field VehicleOwnerSize FVector
+---@field bUseVehicleSizeCheck bool
+---@field HookMeshUseVehicleOwnerRot bool
+---@field badapterTerrain bool
+---@field PrePhyriscHorseTransform FTransform
+---@field PrePhyriscHookMeshTransform FTransform
+---@field PrePhyriscVehicleOwnerTransform FTransform
+---@field fStuckImpluseSize float
+---@field fStuckConstraintForceSize float
+---@field UpdateHardLinkHookTransform FTransform
+---@field NewImpulseUseRootBoneMass bool
+---@field bUseNewImpulseForDamage bool
+---@field HitIgnoreImpulseThreshold float
+---@field StuckLocation FVector
+---@field bNeedResolveStuck bool
+---@field bResolveStuckSucceedNeedUpdateVelocity bool
+---@field nNotStuckNums int32
+---@field fRecCurLinearDrivenStiffess float
+---@field fRecCurLinearDrivenDamping float
+---@field fRecCurLinearDriveMaxForce float
+---@field fRecMaxLinearDrivenStiffess float
+---@field fRecMaxLinearDrivenDamping float
+---@field fRecMaxLinearDrivenMaxForce float
+---@field fRecDrivenTime float
+---@field fMinDisWhenStuck float
+---@field DistToLinVelFollowStratagy ULuaArrayHelper
+---@field DeltaAngleToAngVelFollowStratagy ULuaArrayHelper

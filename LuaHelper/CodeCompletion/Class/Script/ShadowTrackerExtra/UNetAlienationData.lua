@@ -1,0 +1,9 @@
+---@class UNetAlienationData:UObject
+---@field GetOwnerSafe:fun():UNetAlienationDataComponent
+---@field GetPlayerController fun(NetData:UNetAlienationData,PlayerIndex:int32):APlayerController
+---@field GetOwnerActor:fun():AActor
+---@field ReceiveObChange:fun()
+---@field ReceivePreDestroy:fun()
+---@field ReciveInit:fun(InOwner:UNetAlienationDataComponent)
+---@field Owner UNetAlienationDataComponent
+---@field bUsePC bool

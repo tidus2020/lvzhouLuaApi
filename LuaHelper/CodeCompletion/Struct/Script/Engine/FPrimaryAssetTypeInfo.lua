@@ -1,0 +1,11 @@
+---@class FPrimaryAssetTypeInfo
+---@field PrimaryAssetType FName
+---@field AssetBaseClassLoaded UClass
+---@field bHasBlueprintClasses bool
+---@field bIsEditorOnly bool
+---@field Directories ULuaArrayHelper
+---@field SpecificAssets ULuaArrayHelper
+---@field Rules FPrimaryAssetRules
+---@field AssetScanPaths ULuaArrayHelper
+---@field bIsDynamicAsset bool
+---@field NumberOfAssets int32

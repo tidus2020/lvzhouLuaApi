@@ -1,0 +1,18 @@
+---@class UWorldTileDetails:UObject
+---@field bTileEditable bool
+---@field PackageName FName
+---@field ParentPackageName FName
+---@field Position FIntPoint
+---@field AbsolutePosition FIntPoint
+---@field pubgLandedStreamingDistance float
+---@field pubgLandedStreamingDistanceLow float
+---@field ZOrder int32
+---@field bHideInTileView bool
+---@field OverridedLodPath FString
+---@field LodPlatForm EWorldTileLodPlatform
+---@field NumLOD int32
+---@field LOD1 FTileLODEntryDetails
+---@field LOD2 FTileLODEntryDetails
+---@field LOD3 FTileLODEntryDetails
+---@field LOD4 FTileLODEntryDetails
+---@field LoadingDetails FExpectedQuality

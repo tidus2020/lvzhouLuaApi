@@ -1,0 +1,6 @@
+---@class UPCPanelSlot:UObject
+---@field LastDraw bool
+---@field SlotType int32
+---@field SlotOrder int32
+---@field Widget UWidget
+---@field SlotManager UUAEPCSkillSlotManager

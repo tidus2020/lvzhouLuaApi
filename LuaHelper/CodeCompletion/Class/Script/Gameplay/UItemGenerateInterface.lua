@@ -1,0 +1,1 @@
+---@class UItemGenerateInterface:UInterface

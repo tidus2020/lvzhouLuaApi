@@ -1,0 +1,12 @@
+---@class EParticleAxisLock
+---@field EPAL_NONE int32
+---@field EPAL_X int32
+---@field EPAL_Y int32
+---@field EPAL_Z int32
+---@field EPAL_NEGATIVE_X int32
+---@field EPAL_NEGATIVE_Y int32
+---@field EPAL_NEGATIVE_Z int32
+---@field EPAL_ROTATE_X int32
+---@field EPAL_ROTATE_Y int32
+---@field EPAL_ROTATE_Z int32
+---@field EPAL_MAX int32

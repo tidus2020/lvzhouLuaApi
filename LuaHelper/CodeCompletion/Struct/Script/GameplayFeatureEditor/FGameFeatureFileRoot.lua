@@ -1,0 +1,4 @@
+---@class FGameFeatureFileRoot
+---@field Path FString
+---@field FeatureFileSheets ULuaArrayHelper
+---@field FeatureFileCells ULuaArrayHelper

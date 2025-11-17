@@ -1,0 +1,2 @@
+---@class FLogMonitor_DynamicMoveCombine
+---@field ReportCoolDown float

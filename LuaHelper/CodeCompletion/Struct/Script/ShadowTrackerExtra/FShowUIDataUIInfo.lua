@@ -1,0 +1,9 @@
+---@class FShowUIDataUIInfo
+---@field isMountUIDynamic bool
+---@field MountName FString
+---@field MountOuterName FString
+---@field LayoutData FAnchorData
+---@field LogicManagerNames FName
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field UIWidget UWidget

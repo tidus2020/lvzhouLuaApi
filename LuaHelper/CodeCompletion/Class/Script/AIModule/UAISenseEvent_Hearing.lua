@@ -1,0 +1,2 @@
+---@class UAISenseEvent_Hearing:UAISenseEvent
+---@field Event FAINoiseEvent

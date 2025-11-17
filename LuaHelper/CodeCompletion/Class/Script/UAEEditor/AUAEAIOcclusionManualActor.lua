@@ -1,0 +1,3 @@
+---@class AUAEAIOcclusionManualActor:AActor
+---@field CapsuleComponent UCapsuleComponent
+---@field ShowSprite UBillboardComponent

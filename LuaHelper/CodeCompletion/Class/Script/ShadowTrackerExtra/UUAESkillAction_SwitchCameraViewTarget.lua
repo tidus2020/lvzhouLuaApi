@@ -1,0 +1,10 @@
+---@class UUAESkillAction_SwitchCameraViewTarget:UUAESkillAction
+---@field Range float
+---@field ActorTag FName
+---@field ActorClass UClass
+---@field bExcludeSpectator bool
+---@field TargetTransitionParams FViewTargetTransitionParams
+---@field EndTargetTransitionParams FViewTargetTransitionParams
+---@field bForceTPP bool
+---@field bOnReset bool
+---@field bOnUndo bool

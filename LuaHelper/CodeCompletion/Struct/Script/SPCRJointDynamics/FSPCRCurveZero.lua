@@ -1,0 +1,3 @@
+---@class FSPCRCurveZero
+---@field Curve UCurveFloat
+---@field Power float

@@ -1,0 +1,5 @@
+---@class FRPGBulletSeekAndLockData
+---@field DirectFlyTime float
+---@field TurnDirectionRadSpeed float
+---@field FollowTargetTime float
+---@field FollowTarget AActor

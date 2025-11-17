@@ -1,0 +1,13 @@
+---@class FBlendWeatherCfg
+---@field WeatherType EWeatherStatusType
+---@field Duration float
+---@field BlendTime float
+---@field ModifySkySwitch bool
+---@field ModifySkySwitchColor bool
+---@field ModifyFog bool
+---@field ModifyMainLight bool
+---@field ModifySkyLight bool
+---@field UseChangeRenderSettings bool
+---@field UseChangeFogActorLocation bool
+---@field UseChangeSkySwitchActorLocation bool
+---@field UseChangeSkySphereActorLocation bool

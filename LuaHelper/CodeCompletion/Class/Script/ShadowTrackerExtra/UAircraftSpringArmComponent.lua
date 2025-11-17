@@ -1,0 +1,3 @@
+---@class UAircraftSpringArmComponent:USpringArmComponent
+---@field DelayRotationLagEnabled:fun(bEnabled:bool,Time:float)
+---@field FreeCamRotationExtra FRotator

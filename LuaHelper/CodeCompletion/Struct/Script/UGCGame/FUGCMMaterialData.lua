@@ -1,0 +1,3 @@
+---@class FUGCMMaterialData
+---@field MID UMaterialInstanceDynamic
+---@field DataParams FUGCMMaterialDataParams

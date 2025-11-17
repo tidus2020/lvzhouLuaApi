@@ -1,0 +1,3 @@
+---@class FHeavyWeaponBoxItemFlow
+---@field BoxName FString
+---@field ItemIDList ULuaArrayHelper

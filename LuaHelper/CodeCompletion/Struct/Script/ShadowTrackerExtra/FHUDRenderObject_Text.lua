@@ -1,0 +1,11 @@
+---@class FHUDRenderObject_Text
+---@field Text FText
+---@field Font UFont
+---@field TextScale float
+---@field bDrawShadow bool
+---@field ShadowDirection FVector2D
+---@field ShadowColor FLinearColor
+---@field bDrawOutline bool
+---@field OutlineColor FLinearColor
+---@field HorzPosition ETextHorzPos
+---@field VertPosition ETextVertPos

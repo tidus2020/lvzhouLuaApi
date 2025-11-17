@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBrakePerformDelegate
+---@field Add:fun(Callback:fun(BrakeVelocity:float,bIsStopPlay:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BrakeVelocity:float,bIsStopPlay:bool),DelegateWrapper:UObject)

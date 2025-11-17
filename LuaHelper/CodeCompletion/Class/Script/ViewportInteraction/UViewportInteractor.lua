@@ -1,0 +1,3 @@
+---@class UViewportInteractor:UObject
+---@field WorldInteraction UViewportWorldInteraction
+---@field OtherInteractor UViewportInteractor

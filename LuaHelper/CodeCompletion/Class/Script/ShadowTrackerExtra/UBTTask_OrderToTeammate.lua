@@ -1,0 +1,4 @@
+---@class UBTTask_OrderToTeammate:UBTTaskNode
+---@field InOrderBlackboardKey FBlackboardKeySelector
+---@field InOrderValue FString
+---@field InOrderArgs ULuaArrayHelper

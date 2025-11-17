@@ -1,0 +1,2 @@
+---@class FControlCustomization
+---@field Color FLinearColor

@@ -1,0 +1,4 @@
+---@class UMaterialLogic:UObject
+---@field NumRandomSelectMaterials int32
+---@field NumRandomSelectMaterialInstances int32
+---@field ShaderArchiveFiles ULuaArrayHelper

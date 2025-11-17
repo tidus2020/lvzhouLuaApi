@@ -1,0 +1,14 @@
+---@class FAnimNode_BoneRetarget
+---@field BasePose FPoseLink
+---@field bUseRetargetFeature bool
+---@field bAssignedInverseRetargetMode bool
+---@field bIgnoreAssignedRefPose bool
+---@field AssignedInverseRetargetMesh USkeletalMesh
+---@field InverseRetargetBoneDiffTolerance float
+---@field InverseRetargetTraceBoneList ULuaArrayHelper
+---@field bInverseRetargetDynamicMontage_AdjustCoreBone bool
+---@field InverseRetargetDynamicMontage_CoreBone FName
+---@field InverseRetargetDynamicMontage_TipBone FName
+---@field bConsiderMasterPoseRetarget bool
+---@field bForceUseBaseSkeletonAsRetargetSource bool
+---@field OverrideBoneTranslationRetargetingModeKey FName

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateActorStateChangedDelegate
+---@field Add:fun(Callback:fun(InActor:AActor,InStateType:ERTEActorStateType,IsAdd:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,InStateType:ERTEActorStateType,IsAdd:bool),DelegateWrapper:UObject)

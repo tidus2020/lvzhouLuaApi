@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerAIHostDelegate
+---@field Add:fun(Callback:fun(bRet:bool,TargetPlayerKey:uint32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bRet:bool,TargetPlayerKey:uint32),DelegateWrapper:UObject)

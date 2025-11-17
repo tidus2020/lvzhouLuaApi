@@ -1,0 +1,2 @@
+---@class FPersistSkillEdGraphSchemaAction_NewTransitionNode
+---@field NodeTemplate UPersistSkillEdGraphTransitionNode

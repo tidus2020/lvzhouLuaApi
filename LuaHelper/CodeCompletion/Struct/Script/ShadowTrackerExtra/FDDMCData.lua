@@ -1,0 +1,5 @@
+---@class FDDMCData
+---@field Stuffs ULuaArrayHelper
+---@field HPPercentageRangeMin int32
+---@field HPPercentageRangeMax int32
+---@field bUseRPC bool

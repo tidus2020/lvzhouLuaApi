@@ -1,0 +1,5 @@
+---@class EOnHitBackEndReason
+---@field EOnHitBackEndReason_Normal int32
+---@field EOnHitBackEndReason_Collision int32
+---@field EOnHitBackEndReason_ReplaceByPrior int32
+---@field EOnHitBackEndReason_Unknown int32

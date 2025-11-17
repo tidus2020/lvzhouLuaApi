@@ -1,0 +1,2 @@
+---@class UMultipleBattleLogicManager:UActorComponent
+---@field BattleDataMap ULuaMapHelper

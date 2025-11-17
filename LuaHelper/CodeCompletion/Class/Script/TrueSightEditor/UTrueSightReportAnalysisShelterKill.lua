@@ -1,0 +1,8 @@
+---@class UTrueSightReportAnalysisShelterKill:UTrueSightReportAnalysisBase
+---@field bSkipErrorTest bool
+---@field bAlignViewerToFloor bool
+---@field bShowViewerDs bool
+---@field bShowTargetDs bool
+---@field bShowViewerClient bool
+---@field bShowTargetClient bool
+---@field bTestTVLIV bool

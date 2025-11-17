@@ -1,0 +1,7 @@
+---@class FSTExtraAnimFM_CheckLandSound
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field CharacterAvatarComponent UCharacterAvatarComponent
+---@field MovementMode EMovementMode
+---@field CheckLandTraceLength float
+---@field CheckLandTraceChannel ECollisionChannel
+---@field bEnableTriggerAvatarActionEffects bool

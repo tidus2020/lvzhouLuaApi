@@ -1,0 +1,4 @@
+---@class EScrollGestureDirection
+---@field UseSystemSetting int32
+---@field Standard int32
+---@field Natural int32

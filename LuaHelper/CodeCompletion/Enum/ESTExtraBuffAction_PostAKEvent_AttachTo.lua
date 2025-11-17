@@ -1,0 +1,3 @@
+---@class ESTExtraBuffAction_PostAKEvent_AttachTo
+---@field Pawn int32
+---@field Controller int32

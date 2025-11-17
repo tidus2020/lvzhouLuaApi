@@ -1,0 +1,5 @@
+---@class UUAESkillCondition_MoveSpeed:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field SpeedValue float
+---@field SpeedType ESpeedType
+---@field CheckType ESkillConditionCheckType

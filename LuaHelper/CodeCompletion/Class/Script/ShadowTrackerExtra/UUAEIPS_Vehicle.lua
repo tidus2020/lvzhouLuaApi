@@ -1,0 +1,1 @@
+---@class UUAEIPS_Vehicle:UUAEProductionStrategy

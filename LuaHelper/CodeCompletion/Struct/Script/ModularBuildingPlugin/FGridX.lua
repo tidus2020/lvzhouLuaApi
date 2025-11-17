@@ -1,0 +1,2 @@
+---@class FGridX
+---@field SetsOfGridsByX ULuaArrayHelper

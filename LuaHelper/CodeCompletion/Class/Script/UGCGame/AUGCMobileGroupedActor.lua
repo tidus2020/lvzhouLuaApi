@@ -1,0 +1,13 @@
+---@class AUGCMobileGroupedActor:AActor
+---@field UpdateBoundMaterial:fun()
+---@field GetBoundExtent:fun(loc:FVector,Extent:FVector):bool,FVector,FVector
+---@field UpdateBound:fun()
+---@field SetBoundVisible:fun(bVisible:bool)
+---@field SetChildActors:fun(InActors:ULuaArrayHelper)
+---@field InitBoundComponent:fun(InBoundComponent:UPrimitiveComponent,InMaterialIndex:int32)
+---@field BoundExtern FVector
+---@field BoundOriginScale FVector
+---@field BoundDynamicScale FVector
+---@field BoundComponent UPrimitiveComponent
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field BoundShowChildrenCount int32

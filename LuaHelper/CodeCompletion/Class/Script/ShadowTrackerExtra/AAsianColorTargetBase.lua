@@ -1,0 +1,15 @@
+---@class AAsianColorTargetBase:AActivityBaseActor
+---@field OnRep_BisAlive:fun()
+---@field DeactivePerformance:fun()
+---@field PostToRealPlayerState:fun(LeafTeamIndex:int32,Point:int32,PC:ASTExtraPlayerController)
+---@field AddPointToTeam:fun(Index:int32,Point:int32)
+---@field ResetAllLeaf:fun()
+---@field BP_ControlLeafDied:fun(IndexForTeam:int32,ChildIndex:int32,PC:ASTExtraPlayerController)
+---@field ControlLeafDiedWithController:fun(IndexForTeam:int32,ChildIndex:int32,PC:ASTExtraPlayerController)
+---@field ControlLeafDied:fun(IndexForTeam:int32,ChildIndex:int32)
+---@field LeafArray ULuaArrayHelper
+---@field bisAlive bool
+---@field MatchStageID int32
+---@field TargetTypeID int32
+---@field Points ULuaArrayHelper
+---@field CurPointIndex int32

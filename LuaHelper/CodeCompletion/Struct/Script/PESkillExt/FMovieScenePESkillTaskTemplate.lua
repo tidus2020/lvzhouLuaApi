@@ -1,0 +1,2 @@
+---@class FMovieScenePESkillTaskTemplate
+---@field Section UMovieScenePESkillTaskSection

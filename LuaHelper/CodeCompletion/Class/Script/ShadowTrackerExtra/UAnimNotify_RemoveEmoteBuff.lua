@@ -1,0 +1,3 @@
+---@class UAnimNotify_RemoveEmoteBuff:UAnimNotify
+---@field bRemoveAllEmoteBuff bool
+---@field BuffName FName

@@ -1,0 +1,27 @@
+---@class FSTExtraAnimFM_Character_SpaceFlying
+---@field f_SpaceMoveSpeedHorizontal float
+---@field f_SpaceMoveSpeedVertical float
+---@field f_HorizontalAnimBlendRate float
+---@field f_VerticalAnimBlendRate float
+---@field f_HorizontalAnimAlphaInterpRate float
+---@field f_AdditiveBlendMax float
+---@field f_AdditiveBlendAplhaAddPerScecond float
+---@field f_AdditiveBlendAttenuationPerScecond float
+---@field f_AdditiveVelocityTransformLimit float
+---@field f_MoveVelocityMappedX float
+---@field f_MoveVelocityMappedY float
+---@field f_MoveVelocityMappedZ float
+---@field f_SpeedDesiredAlphaX float
+---@field f_SpeedDesiredAlphaY float
+---@field f_SpeedDesiredAlphaZ float
+---@field f_SpeedDesiredAlphaVertical float
+---@field f_SpaceMoveSpeedScaleAlphaHorizontal float
+---@field f_SpaceMoveSpeedScaleAlphaVertical float
+---@field f_AdditiveBlendAlpha float
+---@field LastMoveVelocity FVector
+---@field LastVelocityTransformDir FVector
+---@field bs_SpaceLocomotion_UD UBlendSpace1D
+---@field bs_SpaceLocomotion_FB UBlendSpace1D
+---@field bs_SpaceLocomotion_LR UBlendSpace1D
+---@field bs_SpaceLocomotion_Horizontal UBlendSpace
+---@field AdditiveAnim UAnimSequence

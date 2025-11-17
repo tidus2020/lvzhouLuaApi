@@ -1,0 +1,2 @@
+---@class UInterpFilter_Custom:UInterpFilter
+---@field GroupsToInclude ULuaArrayHelper

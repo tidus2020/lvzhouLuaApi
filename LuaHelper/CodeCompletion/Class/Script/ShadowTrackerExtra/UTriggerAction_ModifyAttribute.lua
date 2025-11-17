@@ -1,0 +1,4 @@
+---@class UTriggerAction_ModifyAttribute:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field ModifyItems ULuaArrayHelper
+---@field PawnActor AActor

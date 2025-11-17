@@ -1,0 +1,23 @@
+---@class UHLUtility:UBlueprintFunctionLibrary
+---@field KeepNDecimalPlaces fun(Value:float,n:int32):float
+---@field CombineArrayFromBlocks fun(Blocks:ULuaArrayHelper,OutDatas:ULuaArrayHelper,bCheck:bool):ULuaArrayHelper:ULuaArrayHelper
+---@field SplitArrayIntoBlocks fun(Datas:ULuaArrayHelper,OutBlocks:ULuaArrayHelper,bCheck:bool):ULuaArrayHelper:ULuaArrayHelper
+---@field U8ArrayToString fun(InData:ULuaArrayHelper):FString
+---@field UncompressData fun(CompressedData:ULuaArrayHelper,UncompressSize:int32,UncompressData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field CompressData fun(UncompressedData:ULuaArrayHelper,CompressedData:ULuaArrayHelper,OutUncompressSize:int32):bool,ULuaArrayHelper,ULuaArrayHelper,int32
+---@field NewObjectWithOptionalLua fun(Outer:UObject,Class:UClass):UObject
+---@field MakeCollectionKeyByVersion fun(Version:int32,X:int32,Y:int32,Z:int32):int32
+---@field MakeCollectionKey fun(Policy:ECollectionKeyPolicy,X:int32,Y:int32,Z:int32,Mod:int32):int32
+---@field GetIndexOfPosition fun(Index:FVector,InAnchor:FVector,InHomeRotate:float):FIntVector
+---@field NormalizeRotationAngle fun(InRotation:float,BasicAngle:int32):float
+---@field HashGetLow fun(InHash:int32):int32
+---@field HashGetHigh fun(InHash:int32):int32
+---@field Hash2Num fun(A:int32,B:int32):int32
+---@field Mirror fun(Vec:FVector,Axis:int32):FVector
+---@field YawToFace fun(Yaw:int32):uint8
+---@field RotateN90WithMirror fun(Vec:FVector,MirrorAxis:int32,N:int32):FVector:int32
+---@field RotateN90 fun(Vec:FVector,N:int32):FVector
+---@field HashPosition fun(Position:FVector):FPosInt32Hash
+---@field GetQuadSize fun():FVector
+---@field GetPositionOfIndex fun(Index:FIntVector,InAnchor:FVector,InHomeRotate:float):FVector
+---@field Init fun(InQuadSize:FVector)

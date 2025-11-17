@@ -1,0 +1,1 @@
+---@class UAnimalDeliverStrategy_YearBeastWarmScore:UAnimalDeliverStrategy

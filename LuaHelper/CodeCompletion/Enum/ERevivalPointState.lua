@@ -1,0 +1,7 @@
+---@class ERevivalPointState
+---@field None int32
+---@field Start int32
+---@field Revivaling int32
+---@field RevivalFinish int32
+---@field RevivalCD int32
+---@field Destroy int32

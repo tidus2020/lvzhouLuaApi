@@ -1,0 +1,4 @@
+---@class UBatchOperationRules_AnimListMontageToSequence:UBatchOperationCommandlet
+---@field ReplaceEnum ULuaArrayHelper
+---@field IncludeC_Deafult bool
+---@field IncludeSCNode bool

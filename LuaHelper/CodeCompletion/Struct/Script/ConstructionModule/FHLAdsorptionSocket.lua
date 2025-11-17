@@ -1,0 +1,7 @@
+---@class FHLAdsorptionSocket
+---@field AdsorptionType int32
+---@field InstanceID int32
+---@field AvailableBuildingIDs ULuaArrayHelper
+---@field AvailableDistance int32
+---@field OccupiedInstanceIDList ULuaArrayHelper
+---@field OffsetYaw int32

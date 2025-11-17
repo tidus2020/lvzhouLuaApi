@@ -1,0 +1,4 @@
+---@class FUGCBVHNode
+---@field AABB FBox
+---@field LeftChild int32
+---@field RightChild int32

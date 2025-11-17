@@ -1,0 +1,17 @@
+---@class FCacheCriticalVerifyShootParam
+---@field ClientFrame int32
+---@field DeviationRandomSeed int32
+---@field ShootDeviation float
+---@field CalcShootRotFlag int32
+---@field ShootTracePoint FVector
+---@field ShootTraceCameraLoc FVector
+---@field ShootTraceCameraRot FRotator
+---@field ShootTraceSeqFlag int32
+---@field CameraLoc FVector
+---@field CameraPitch float
+---@field CameraYaw float
+---@field bGunADS bool
+---@field bIsHandFold bool
+---@field ShooterLoc FVector
+---@field WeaponLoc FVector
+---@field ExtraInfo FString

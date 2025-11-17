@@ -1,0 +1,4 @@
+---@class FAIFollowerSpeedAdapterConfig
+---@field SpeedChangeIntervalTime float
+---@field SpeedUpChangeIntervalTime float
+---@field SpeedChangeBoundaryRatio float

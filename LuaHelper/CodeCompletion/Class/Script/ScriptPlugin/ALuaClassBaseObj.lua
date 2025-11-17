@@ -1,0 +1,4 @@
+---@class ALuaClassBaseObj:AActor
+---@field ItsATest:fun(Player1:FPlayerInfo,nums:ULuaArrayHelper,x:int32,q:FString,Player2:ULuaArrayHelper):FString
+---@field GetGameStatus:fun():FString
+---@field HandleUIMessage:fun(UIMessage:FString)

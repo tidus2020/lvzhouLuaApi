@@ -1,0 +1,13 @@
+---@class FWeatherParameters_Atmosphere
+---@field AtmosphereRainyDegree float
+---@field RadiusScale float
+---@field AtmosphereTimeParam FTOD_Time
+---@field AtmosphereParam FTOD_AtmosphereParameters
+---@field AtmosphereDayParam FTOD_DayParameters
+---@field AtmosphereLightParam FTOD_LightParameters
+---@field AtmosphereCloudParam FTOD_CloudPBRParameters
+---@field AtmosphereSunParam FTOD_Sun
+---@field AtmosphereMoonParam FTOD_Moon
+---@field AtmosphereSunAndMoonParam FTOD_SunAndMoon
+---@field AtmosphereStarsParam FTOD_Stars
+---@field AtmosphereSpecialSkyParam FTOD_SpecialSky

@@ -1,0 +1,11 @@
+---@class FAutomaticDayNightSystem
+---@field ControlSystem FWeatherAggregationControlSystem
+---@field BasicWeather UWeatherSequence
+---@field Configs ULuaArrayHelper
+---@field Code FString
+---@field DayNightPeriod float
+---@field HoursOffset float
+---@field Speed float
+---@field GameId uint64
+---@field CodeStack ULuaArrayHelper
+---@field GeneratedDayNightCache FGeneratedDayNightCache

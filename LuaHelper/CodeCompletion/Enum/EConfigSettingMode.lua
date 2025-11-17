@@ -1,0 +1,4 @@
+---@class EConfigSettingMode
+---@field User int32
+---@field Developer int32
+---@field COUNT int32

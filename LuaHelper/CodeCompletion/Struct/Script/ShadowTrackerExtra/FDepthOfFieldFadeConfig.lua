@@ -1,0 +1,5 @@
+---@class FDepthOfFieldFadeConfig
+---@field bFadeIn bool
+---@field FadeSpeed float
+---@field FadeAlpha float
+---@field DepthOfFieldConfig FDepthOfFieldConfig

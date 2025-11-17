@@ -1,0 +1,2 @@
+---@class FCompositionGraphCapturePasses
+---@field Value ULuaArrayHelper

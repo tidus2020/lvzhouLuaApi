@@ -1,0 +1,3 @@
+---@class FItemsBoxConfigDataAssetConfigGroup
+---@field GroupName FString
+---@field ConfigItems ULuaArrayHelper

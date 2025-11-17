@@ -1,0 +1,4 @@
+---@class UBTTask_TrackVehicleMove:UBTTaskNode
+---@field InTrackVehicle FBlackboardKeySelector
+---@field InTargetLocation FBlackboardKeySelector
+---@field InNearThreshold float

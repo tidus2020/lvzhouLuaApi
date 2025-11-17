@@ -1,0 +1,11 @@
+---@class UVehicleKiteSkillHandle:UVehicleSkillBaseHandle
+---@field OnItemInValid:fun()
+---@field CheckItemValid:fun():bool
+---@field CreateKiteActorModel:fun()
+---@field OnRep_KiteActorModel:fun()
+---@field SetKiteActorModel:fun(Model:ADecorateKite)
+---@field KiteActorModel ADecorateKite
+---@field KiteActorModelClass UClass
+---@field ValidVehicleType ULuaArrayHelper
+---@field CheckItemValidInterval float
+---@field CurCheckItemValidTimer float

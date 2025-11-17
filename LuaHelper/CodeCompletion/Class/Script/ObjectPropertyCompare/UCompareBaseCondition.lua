@@ -1,0 +1,4 @@
+---@class UCompareBaseCondition:UCompareBaseNode
+---@field GetConditionInfo:fun(OutString:FString)
+---@field ResetCondition:fun()
+---@field bNeedResetCondition bool

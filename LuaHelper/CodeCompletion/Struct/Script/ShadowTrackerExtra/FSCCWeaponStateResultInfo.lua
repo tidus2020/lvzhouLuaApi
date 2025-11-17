@@ -1,0 +1,4 @@
+---@class FSCCWeaponStateResultInfo
+---@field NodeResult EConditionNodeResult
+---@field EnterNodeResult EConditionNodeResult
+---@field FirstEnterNodeResult EConditionNodeResult

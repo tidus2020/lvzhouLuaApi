@@ -1,0 +1,14 @@
+---@class UWeaponFunctionModule_NewShiled:UWeaponFunctionModuleBase
+---@field SetHasBroken:fun(Val:bool)
+---@field GetHasBroken:fun():bool
+---@field GetAutoRecoverHPInterval:fun():float
+---@field GetAutoRecoverHPPercent:fun():float
+---@field SetLastAutoRecoverHPTime:fun(Time:float)
+---@field GetLastAutoRecoverHPTime:fun():float
+---@field GetAutoRecoverHPNoHitTime:fun():float
+---@field GetLastHitTime:fun():float
+---@field SetIsAutoRecovering:fun(Val:bool)
+---@field GetIsAutoRecovering:fun():bool
+---@field GetMaxHP:fun():float
+---@field SetCurHP:fun(Val:float)
+---@field GetCurHP:fun():float

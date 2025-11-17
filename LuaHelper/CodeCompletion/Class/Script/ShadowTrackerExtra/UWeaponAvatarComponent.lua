@@ -1,0 +1,226 @@
+---@class UWeaponAvatarComponent:UAvatarComponent
+---@field SetWeaponClientDouble:fun(InState:bool)
+---@field CheckWeaponClientAsync:fun():bool
+---@field ForceWeaponClientAsync:fun(bForce:bool)
+---@field AdjustNewFPPSocket_BP:fun(A:FTransform,B:FTransform,C:FTransform):FTransform
+---@field AdjustNewFPPSocket:fun(ParentComp:USkeletalMeshComponent,CurrentComp:USkeletalMeshComponent)
+---@field PreOnRep_AvatarMeshChanged:fun()
+---@field ClientCanActiveAbilityWhenNotDownloadPakByID:fun(InID:int32):bool
+---@field ClientCanActiveAbilityWhenNotDownloadPak:fun(InBackpackWeaponAbilityHandle:UBackpackWeaponAbilityHandle):bool
+---@field GetWeaponAvatarSyncDataIDBySlot:fun(InSlot:EWeaponAttachmentSocketType):int32
+---@field GetWeaponAvatarSyncDataBySlot:fun(InSlot:EWeaponAttachmentSocketType):FMeshSynData
+---@field GetWeaponAttachAvatarHandleBySlot:fun(InWeaponAttachmentSocketType:EWeaponAttachmentSocketType):UBackpackWeaponAttachHandle
+---@field GetMasterGunAvatarHandle:fun():UBackpackWeaponHandle
+---@field ClientCopyFromOthers:fun(SourceWeaponAvatar:UWeaponAvatarComponent,UseOwnMasterComp:USkeletalMeshComponent,CopySlots:ULuaArrayHelper,bUseDSData:bool)
+---@field GetCacheSlotAsync:fun(SlotID:int32):bool
+---@field IsUseFPPAvatar:fun(slotID:int32):bool
+---@field GetFPPIsDownload:fun():bool
+---@field IsNewFPPGMOpen:fun():bool
+---@field GetAsyncLoadMeshReqID:fun():int32
+---@field GetMeshSlotCompForFPP:fun(SlotID:int32,bDefault:bool,bConsider:bool,bIsFPP:bool):UMeshComponent
+---@field GetMeshCompForFPP:fun(bIsFPP:bool,bDefault:bool):ULuaArrayHelper
+---@field ClearAllFPPCache:fun()
+---@field ClearTPPCache:fun(SlotID:int32)
+---@field ClearFPPCache:fun(SlotID:int32)
+---@field InSwitchWeaponMeshForFPP:fun(bIsFPP:bool,AvatarEntity:UAvatarEntity)
+---@field InitCacheWeaponStaticComp:fun(bIsFPP:bool,WeaponStMesh:UStaticMesh,SlotID:int32)
+---@field InitCacheWeaponSkeletalMeshComp:fun(bIsFPP:bool,WeaponSkMesh:USkeletalMesh,SlotID:int32)
+---@field SwitchPersonPerspectiveWeaponSkMesh:fun(bIsFPP:bool)
+---@field OnLoadBloodDiamondMeshList:fun(DiamondSocketConfig:ULuaMapHelper,bIsPreview:bool):ULuaMapHelper
+---@field GetSlotAnimationBPForFPP:fun(slotID:int32):FSoftObjectPath
+---@field SetWeaponSkinHistoryKillCounterInfo:fun(InAbilityID:int32,InWeaponSkinHistoryKillCounter:int32)
+---@field GetDisplayAvatarID:fun():int32
+---@field CheckIfEnableConvertToStaticMesh:fun(GEnableConvertStaticMeshComponent:int32):bool
+---@field IsOptimizationOpen:fun():bool
+---@field GetComponentsForRSS:fun(SkeletalMeshComponents:ULuaArrayHelper,StaticMeshComponents:ULuaArrayHelper,MasterComponent:UMeshComponent,SlotIDArray:ULuaArrayHelper,MasterSlotID:int32,bIsHeadNeedConverted:bool):ULuaArrayHelper:ULuaArrayHelper:UMeshComponent:ULuaArrayHelper:int32:bool
+---@field AvatarSourceDownloadFinished:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field OnClientModeIDChangedForAvatarDownload:fun(ClientModeID:int32)
+---@field OnGameModeStateChangedForAvatarDownload:fun(InNewGameState:FName)
+---@field OnGameModeIDChangedForAvatarDownload:fun(GameModeID:FString)
+---@field HandleGameStateClassChangedForAvatarDownload:fun(InGameStateName:FString)
+---@field TryDownloadNotExistAvatarResponse:fun(InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback):bool
+---@field TryStopDownloadNotExistAvatar:fun()
+---@field TryDownloadNotExistAvatar:fun(InAvatarDownloadType:EAvatarDownloadSourceType,bAutoDownload:bool):bool
+---@field GetAvatarDownloadManager:fun():UAvatarDownloadManager
+---@field GetIsInLobby:fun():bool
+---@field GetOffHandMeshComponentList:fun():ULuaMapHelper
+---@field GetMeshComponentBySlotID:fun(slotID:int32,bOffHand:bool):UMeshComponent
+---@field OnRep_AvatarMeshChangedForDisplay:fun()
+---@field HandleGameStateClassChanged:fun(InGameStateName:FString)
+---@field ShouldClientOverrideAvatarMeshData:fun():bool
+---@field ClientOverrideAvatarMeshData:fun(InRepMeshData:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field CheckIsPreparedOnClientAvatar:fun()
+---@field IsPreparedOnClientAvatar:fun():bool
+---@field HandleWeaponAdditionalData:fun(InWeaponHandle:UBattleItemHandleBase)
+---@field HandleWeaponOrAttachmentOriginSkin:fun(OrigniSkin:UBattleItemHandleBase,AvatarSkin:UBattleItemHandleBase)
+---@field IsWeaponMatHighDeviceQuality:fun(meshPack:FWeaponMeshCfg):bool
+---@field UpdateIBL_Implementation:fun(renderlevel:int32)
+---@field GetMasterGunParticleEnable:fun():bool
+---@field SetMasterGunParticleEnableByKey:fun(Enable:bool,Key:FName)
+---@field SetMasterGunParticleEnable:fun(Enable:bool)
+---@field GetEntityBP_Internal:fun(SubSlotList:ULuaArrayHelper):ULuaMapHelper,ULuaArrayHelper
+---@field GetEnableEntityBP:fun():bool
+---@field CheckOriginMaterial:fun()
+---@field RevertOriginMaterial:fun()
+---@field OnChangeParentMaterials:fun(MeshComp:UMeshComponent,ItemHandle:UBattleItemHandleBase)
+---@field OverrideWeaponMaterial:fun(Material:UMaterialInterface)
+---@field RefreshOverrideMaterial:fun()
+---@field CheckIsResIDCompatibleWithMesh:fun(ResID:int32):bool
+---@field PutOffRefitMaterial:fun()
+---@field PutOnRefitMaterial:fun(refitMaterialHandle:UBattleItemHandleBase)
+---@field InitRefitAttachment:fun(weaponHandle:UBattleItemHandleBase)
+---@field ClearWeaponAbilityHandle:fun()
+---@field GetWeaponAbilityHandleByParentClass:fun(ParentClass:UClass):ULuaArrayHelper
+---@field GetTopPriorityWeaponAbilityHandleByClass:fun(InClass:UClass):UBackpackWeaponAbilityHandle
+---@field GetWeaponAbilityHandleByID:fun(AbilityID:int32):UBattleItemHandleBase
+---@field GetWeaponAbilityHandle:fun(InWeaponAbilityRepType:EWeaponAbilityRepType):UBattleItemHandleBase
+---@field IsWeaponAbilityActive:fun(InHandle:UBackpackWeaponAbilityHandle):bool
+---@field RefreshForAvatarVisibilityFreature:fun(InTargetVisibility:bool)
+---@field OnSkinDefaultItemHandleListLoaded:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field LoadSkinDefaultMeshListAsync:fun(handleList:ULuaArrayHelper,NeedDirectLoad:bool):bool
+---@field GetPlayerName:fun():FString
+---@field SetPendantSocketType:fun(SocketType:EWeaponPendantSocketType)
+---@field GetOuterVisableWithFPP:fun(socketType:int32,bIsFPP:bool):bool
+---@field SetOuterVisableWithFPP:fun(socketType:int32,isVisable:bool,bIsFPP:bool)
+---@field SetAvatarVisibility:fun(slotType:EAvatarSlotType,visible:bool,isForce:bool,MaskValue:uint8)
+---@field SetWeaponEntityVisable:fun(socketType:EWeaponAttachmentSocketType,isVisable:bool)
+---@field NetSyncData:fun(slot:int32,type:ESyncOperation,handle:UBattleItemHandleBase)
+---@field NetSyncAssociationItemData:fun()
+---@field RemoveWeaponAvatarAbilityItems:fun(InBackpackWeaponHandle:UBackpackWeaponHandle)
+---@field AddWeaponAvatarAbilityItems:fun(InBackpackWeaponHandle:UBackpackWeaponHandle)
+---@field BuildWeaponAbilities:fun()
+---@field UpdateWeaponAbilityActivity:fun()
+---@field OnWeaponEquipStateChange:fun(TargetSlot:ESurviveWeaponPropSlot)
+---@field CheckScopeSectionOptVisibility:fun(InTargetVisibility:bool)
+---@field PrepareKillNumScreenMesh:fun(AssetsResList:ULuaArrayHelper):ULuaArrayHelper
+---@field PrepareRenderMaterialAssets_FPP:fun(MeshPack:FWeaponMeshCfg,MaterialAssets:ULuaArrayHelper):FWeaponMeshCfg:ULuaArrayHelper
+---@field PrepareRenderMaterialAssets:fun(MeshPack:FWeaponMeshCfg,MaterialAssets:ULuaArrayHelper):FWeaponMeshCfg:ULuaArrayHelper
+---@field RecreateMeshByHandle:fun(PendingRecreateHandle:UBattleItemHandleBase)
+---@field GetWeaponHandle:fun():UBattleItemHandleBase
+---@field FetchReloadHandleFromSkinList:fun(PC:ASTExtraPlayerController,AttachmentInterface:UBattleItemHandleBase,GunInterface:UBattleItemHandleBase):UBattleItemHandleBase
+---@field ReloadItemHandle:fun(handle:UBattleItemHandleBase):UBattleItemHandleBase
+---@field RePickItemHandle:fun():bool
+---@field GenerateAvatarHandle:fun(AvatarResID:int32,BaseWeaponHandle:UBattleItemHandleBase):UBattleItemHandleBase
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field GetOwnerWeapon:fun():ASTExtraWeapon
+---@field GetWeaponController:fun():AController
+---@field GetEquippedHandle:fun(slotID:int32):UBattleItemHandleBase
+---@field GetReplacedAttachementIndex:fun(InWeaponDefineID:FItemDefineID,InWeaponSkinDefineID:FItemDefineID,InAttachmentConfig:FWeaponAttachmentConfig,InIsLogMatchResult:bool,InLogTag:FString):int32
+---@field GetMeshPack:fun(handle:UBattleItemHandleBase,meshCfg:FWeaponMeshCfg,bOffHand:bool):bool,FWeaponMeshCfg
+---@field GetMeshResRef:fun(handle:UBattleItemHandleBase,AssetRef:FSoftObjectPath,bUseLod00:bool,bOffHand:bool,InIsIgnoreBodyTypeVariant:bool):bool,FSoftObjectPath
+---@field IsTeammate:fun():bool
+---@field IsAutonomousAvatar:fun():bool
+---@field OnDefaultItemLoaded:fun(defineID:FItemDefineID,itemHandle:UBattleItemHandleBase)
+---@field LoadDefaultAttachmentsAsync:fun()
+---@field OnKillCountMatRefresh:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnAsyncLoadMeshList:fun(AssetRef:ULuaArrayHelper,AsyncLoadID:int32)
+---@field LoadMeshListAsync:fun(handleList:ULuaArrayHelper,NeedDirectLoad:bool):bool,ULuaArrayHelper
+---@field OnMeshLoaded:fun(AssetList:FSoftObjectPath,itemHandles:UBattleItemHandleBase,isReplaced:bool)
+---@field LoadMeshsAsync:fun(handleList:UBattleItemHandleBase,needDirectLoad:bool):bool
+---@field OnItemHandleListLoaded:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field OnItemHandleLoaded:fun(defineID:FItemDefineID,itemHandle:UBattleItemHandleBase)
+---@field PreFiltHandles:fun(AvatarHandle:UBattleItemHandleBase,SyncData:FMeshSynData):bool,FMeshSynData
+---@field GetAttachmentAnim:fun(slotID:EWeaponAttachmentSocketType,AnimIdx:int32):UAnimationAsset
+---@field GetAttachmentSocketTransform:fun(slotID:int32):UMeshComponent
+---@field GetStaticMeshFromMeshPack:fun(InMeshPack:FWeaponMeshCfg,bUseLod00:bool):UStaticMesh
+---@field GetSkeletalMeshFromMeshPack:fun(InMeshPack:FWeaponMeshCfg,bUseLod00:bool):USkeletalMesh
+---@field GetAvatarStrategyProxy:fun(InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field ResetAttachmentSocket:fun()
+---@field ResetAttachmentParent:fun()
+---@field ApplyAnimation:fun(slot:int32,handle:UBattleItemHandleBase,Entity:UWeaponAvatarEntity,TargetComp:UMeshComponent)
+---@field ApplyMaterialForLobby:fun(itemHandle:UBattleItemHandleBase,meshComp:UMeshComponent)
+---@field ApplyMatBySoftPath:fun(InTargetMeshComp:UMeshComponent,InMatSoftPath:FSoftObjectPath,InBaseMatSoftPath:FSoftObjectPath,InMatSlotName:FName,InIsMatHighQuality:bool):bool,FSoftObjectPath,FSoftObjectPath
+---@field ApplyMaterial:fun(itemHandle:UBattleItemHandleBase,meshComp:UMeshComponent)
+---@field ApplyStaticMeshWithOtherPP:fun(slot:int32,pSM:UStaticMesh,handle:UBattleItemHandleBase):bool
+---@field ApplySkeletalMeshWithOtherPP:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field ApplyStaticMeshByID:fun(slot:int32,pSM:UStaticMesh,handle:UBattleItemHandleBase):bool
+---@field ApplySkeletalMeshByID:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool
+---@field ClearMeshBySlot:fun(slot:int32,putDefault:bool)
+---@field ClearMeshByItemHandle:fun(itemHandle:UBattleItemHandleBase)
+---@field PutOffEquimentByResID:fun(resID:int32):bool
+---@field PutOnEquipmentByResID:fun(resID:int32):bool
+---@field PutOnEquipmentByItemHandle:fun(itemHandle:UBattleItemHandleBase,skMesh:USkeletalMesh,stMesh:UStaticMesh,InInstanceID:int32):bool
+---@field PutOnMasterComponentByItemHandle:fun(weaponHandle:UBattleItemHandleBase,skMesh:USkeletalMesh,stMesh:UStaticMesh):bool
+---@field ApplyAttachment:fun(attachHandle:UBattleItemHandleBase)
+---@field CheckSlotIsEquipped:fun(slotID:int32,bIncludingDefault:bool):bool
+---@field CheckIsAlreadyEquipped:fun(defineID:FItemDefineID):bool
+---@field InitDefaultAttachment:fun(weaponHandle:UBattleItemHandleBase)
+---@field InitDefaultAvatar:fun(handle:UBattleItemHandleBase)
+---@field InitDefaultMesh:fun(handle:UBattleItemHandleBase)
+---@field InitMasterComponent:fun(MasterComp:UMeshComponent)
+---@field InitialAvatarParam:fun(AGender:int32)
+---@field HandleEntityPutOnOffEquipment:fun(Entity:UWeaponAvatarEntity,bPutOn:bool)
+---@field GetLuaModule:fun():FString
+---@field OnItemHandleListLoadedFinishedWithWeaponDelegate__DelegateSignature:fun(InWeapon:ASTExtraWeapon,InItemHandleList:ULuaArrayHelper)
+---@field OnResetAttachmentSocketDelegate__DelegateSignature:fun(WeaponSlotID:int32)
+---@field OnItemHandleListLoadedFinishedDelegate__DelegateSignature:fun(InItemHandleList:ULuaArrayHelper)
+---@field OnWeaponItemHandleLoadDelegate__DelegateSignature:fun(InWeapon:ASTExtraWeapon,AttachmentSocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field OnWeaponPartsEquipEvent__DelegateSignature:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnScopeUnequipDelegate__DelegateSignature:fun(AttachmentSocketType:EWeaponAttachmentSocketType)
+---@field OnScopeEquipDelegate__DelegateSignature:fun(AttachmentSocketTypeD:EWeaponAttachmentSocketType)
+---@field OnScopeEquipDelegate ULuaMulticastDelegateOnScopeEquipDelegate
+---@field OnScopeUnEquipDelegate ULuaMulticastDelegateOnScopeUnEquipDelegate
+---@field bIsEquipScope bool
+---@field OnWeaponPartsEquipped ULuaMulticastDelegateOnWeaponPartsEquipped
+---@field OnScopeItemHandleChange ULuaMulticastDelegateOnScopeItemHandleChange
+---@field OnResetAttachmentSocket ULuaMulticastDelegateOnResetAttachmentSocket
+---@field OnItemHandleListLoadedFinishedDelegate ULuaMulticastDelegateOnItemHandleListLoadedFinishedDelegate
+---@field OnItemHandleListLoadedFinishedWithWeaponDelegate ULuaMulticastDelegateOnItemHandleListLoadedFinishedWithWeaponDelegate
+---@field OnSwitchPersonPerspectiveWeaponSkMesh ULuaMulticastDelegateOnSwitchPersonPerspectiveWeaponSkMesh
+---@field handleRecord UBattleItemHandleBase
+---@field DefaultAttachmentMesh ULuaMapHelper
+---@field defaultSynData ULuaArrayHelper
+---@field OwnerWeapon ASTExtraWeapon
+---@field meshComponentList_for_outline ULuaArrayHelper
+---@field OnSkinDefaultItemListLoaded ULuaDelegateOnSkinDefaultItemListLoaded
+---@field AsyncSkinDefaultItemLoadReqID int32
+---@field bUseScopeSectionOpt bool
+---@field bPreCacheAutonomouseMesh bool
+---@field WeaponSkinFeedbackEffectRefMap ULuaMapHelper
+---@field WeaponAbilityHandleRefMap ULuaMapHelper
+---@field WeaponAbilityHandleMap ULuaMapHelper
+---@field ClientWeaponAbilityHandleActivity ULuaMapHelper
+---@field KillCountAbilityRepType EWeaponAbilityRepType
+---@field WeaponAbilityRepTypeNames ULuaMapHelper
+---@field AsyncMeshCounter int32
+---@field AsyncHandleCounter int32
+---@field FinishedMeshReqID int32
+---@field latestMeshReqID int32
+---@field bFPPWaitMeshReq bool
+---@field FinishedHandleReqID int32
+---@field WeaponOverrideParentMaterial UMaterialInterface
+---@field bEntityBPEnable bool
+---@field bEnableAvatarCompBP bool
+---@field EntityBP ULuaMapHelper
+---@field SubSlotEntityBP ULuaMapHelper
+---@field ClientAvatarDataReady bool
+---@field ClientAvatarData ULuaArrayHelper
+---@field CheckIsPreparedOnClientAvatarTimerHandle FTimerHandle
+---@field WeaponAvatarSyncDataForDisplay ULuaArrayHelper
+---@field OnAvatarMeshChangedEventForDisplay ULuaMulticastDelegateOnAvatarMeshChangedEventForDisplay
+---@field bIsDualWeapon bool
+---@field bIsLobbySoloShow bool
+---@field MasterGunParticleDisableSet ULuaSetHelper
+---@field CustomWeaponSkinHistoryKillCounter int32
+---@field CachedAbilityResources ULuaArrayHelper
+---@field BloodDiamondData FItemSpecialData_BloodDiamondData
+---@field CachedDiamondSocketConfig ULuaMapHelper
+---@field BloodDiamondMeshComponents ULuaArrayHelper
+---@field DiamondParticleList ULuaArrayHelper
+---@field ColorTable UUAEDataTable
+---@field SocketTable UUAEDataTable
+---@field FxTable UUAEDataTable
+---@field MaterialSlotName FName
+---@field MaterialParamName FString
+---@field WeaponMeshCompForSlot ULuaMapHelper
+---@field FPPWeaponSkeletalMeshComp_Cache UMeshComponent
+---@field FPPWeaponSkeletalMeshCompForSlot ULuaMapHelper
+---@field OuterVisiblityForFPP ULuaMapHelper
+---@field FPPToTPPComp USkeletalMeshComponent
+---@field TPPComp USkeletalMeshComponent
+---@field OverrideSocketNameForFPP ULuaMapHelper
+---@field CacheSlotAsync ULuaMapHelper
+---@field bWaitScopeDone bool
+---@field NeedAutoRootSocket ULuaArrayHelper
+---@field bParentPoseOffset bool
+---@field NewFPPPoseOffset ULuaMapHelper

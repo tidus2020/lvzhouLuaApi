@@ -1,0 +1,117 @@
+---@class UVehicleSpringArmComponent:USTExtraVehicleSpringArmComponent
+---@field Set_PC_WinClient_MouseMoveInput:fun(bEnable:bool)
+---@field RInterpLocationLagByAxis:fun(Current:FVector,Target:FVector,DeltaTime:float,Scale:float):FVector
+---@field RInterpRotationLagByAxis:fun(Current:FRotator,Target:FRotator,DeltaTime:float,Scale:float):FRotator
+---@field SetCameraDataEnable:fun(CameraDataType:EVehCameraDataType,IsEnable:bool)
+---@field ResetSmartCamera:fun()
+---@field SetSmartCameraAutoReturn:fun(bEnabled:bool)
+---@field AddSmartCameraInput:fun(Yaw:float,Pitch:float)
+---@field UpdateSmartCamera:fun(DeltaTime:float)
+---@field GetLookRotation:fun():FRotator
+---@field SetFreeCameraPitchLimit:fun(min:float,max:float)
+---@field GetFreeCamera:fun():FRotator
+---@field ResetFreeCamera:fun()
+---@field SetFreeCameraAutoReturn:fun(bEnabled:bool)
+---@field SetFreeCameraInput:fun(deltaRot:FRotator,IsShouldAdditiveDeltaRot:bool):FRotator
+---@field UpdateFreeCamera:fun(DeltaTime:float)
+---@field ExitFreeCamera:fun()
+---@field StartFreeCamera:fun()
+---@field CanEnterFreeCamera:fun():bool
+---@field SetPreviousDesiredRot:fun(NewDesiredRot:FRotator)
+---@field GetPawnViewRotationWithoutController:fun(OwnerVehicle:ASTExtraVehicleBase):FRotator
+---@field ForceUpdateDesiredArmLocation:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field DelayRotationLagEnabled:fun(bEnabled:bool,Time:float,_RelativeRotator:FRotator)
+---@field MinForwardSpeedToRotationKMH float
+---@field ForwardSpeedToRotSpeed float
+---@field StayTimeBeforeReturning float
+---@field bNeverAutoReturnSmartCamera bool
+---@field bForceAutoReturnSmartCamera bool
+---@field bHaveSmartCameraInput bool
+---@field ResetSmartCameraInputThreshold float
+---@field bNeverAutoReturnSmartCameraConfig bool
+---@field ArmOriginProbeSize float
+---@field Modifier USpringArmModifier
+---@field ModifierTemplate UClass
+---@field RelativeToOwnerRotator FRotator
+---@field SmartCamRotationExtra FRotator
+---@field SmartCamRotationExtraPC FRotator
+---@field CustomRotationExtra FRotator
+---@field bOnlyUsePitchSmartCamRotationExtra bool
+---@field bSmartCamAutoReturnEnabled bool
+---@field SmartCameraStayTimer float
+---@field bDrawDebugLineAndShap bool
+---@field MinPitch float
+---@field MaxPitch float
+---@field bFollowWhenFreeCamera bool
+---@field bDontFollowParent bool
+---@field bDontFollowParentUesRotationLag bool
+---@field RevoerTimefromFreeTime float
+---@field nowLeaveRecoverTime float
+---@field DesiredCameraRotationLagPercent float
+---@field PreviousComponentRotation FRotator
+---@field FreeCamRotationExtra FRotator
+---@field bFreeCamAutoReturnEnabled bool
+---@field bLockFreeCamInPC bool
+---@field ResultMinPitch float
+---@field ResultMaxPitch float
+---@field bLimitYaw bool
+---@field MinYaw float
+---@field MaxYaw float
+---@field ArmOriginOffset FVector
+---@field bJetCamera bool
+---@field bNeedReturnWhenAbsoluteUp bool
+---@field bUsePlaneUpInterpolation bool
+---@field PlaneUpZThreshold float
+---@field bEnablePlaneUpFollowWhileRotateBack bool
+---@field PlaneUpFollowIncreaseSpeed float
+---@field PlaneUpFollowDecreaseSpeed float
+---@field JetCameraLookAtSmooth float
+---@field bUsingWorldSocketOffset bool
+---@field bResetSmartCameraToDefault bool
+---@field bKeepCameraLookAtVehicle bool
+---@field bMeshRootVehicle bool
+---@field bNotMeshRootVehicleUseRotLag bool
+---@field bUseCOMPosition bool
+---@field bNotBlendLocationWhenCameraHit bool
+---@field bForceUseHitLoc bool
+---@field FreeCamRotationReturnRate float
+---@field SmartCameraDefaultRotation FRotator
+---@field bAlwaysUsePawnYaw bool
+---@field bIgnoreInheritPitch bool
+---@field bForceUseJetCamera bool
+---@field UseSteerCamera bool
+---@field UseSteerCameraPitch bool
+---@field SteerCameraStartYaw float
+---@field SteerCameraStartPitch float
+---@field bIgnoreYawInput bool
+---@field bIgnorePitchInput bool
+---@field SteerCameraYaw float
+---@field SteerCameraPitch float
+---@field UpdateSkipped bool
+---@field ForcePitchZero bool
+---@field ForceYawZero bool
+---@field bForceUseCameraLag bool
+---@field bUpdateControllerView bool
+---@field bCameraRotationLagSpeedByAxis bool
+---@field CameraRotationLagSpeed_Roll float
+---@field CameraRotationLagSpeed_Pitch float
+---@field CameraRotationLagSpeed_Yaw float
+---@field bUseCameraRotationLag_StableYaw bool
+---@field StableYaw_VehicleYawAngVelThreshold float
+---@field StableYaw_RightInputThreshold float
+---@field bUseCameraRotationLag_StablePitch bool
+---@field StablePitch_VehiclePitchAngVelThreshold float
+---@field StablePitch_UpInputThreshold float
+---@field LastFrameFinalDeltaRot FRotator
+---@field CurrentYawChangeDirection int32
+---@field ChangeDirectionAccumulatedFrameCount int32
+---@field bCameraLocationLagSpeedByAxis bool
+---@field CameraLocationLagSpeed_X float
+---@field CameraLocationLagSpeed_Y float
+---@field CameraLocationLagSpeed_Z float
+---@field bPC_WinClient_MouseMoveInput bool
+---@field PC_WinClient_MouseMoveInputInterval float
+---@field CurDesiredRot FRotator
+---@field CurPlaneUpFollowValue float
+---@field bUseLagOnSpectator bool
+---@field bOnVehicleSpringArmComponentOpt_33 bool

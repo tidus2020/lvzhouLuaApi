@@ -1,0 +1,2 @@
+---@class USTExtraDamageType_IM:USTExtraDamageType
+---@field LevelModifierMap ULuaMapHelper

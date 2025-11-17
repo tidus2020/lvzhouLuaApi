@@ -1,0 +1,5 @@
+---@class UVolumetricBuilder:UEditorBrushBuilder
+---@field Z float
+---@field Radius float
+---@field NumSheets int32
+---@field GroupName FName

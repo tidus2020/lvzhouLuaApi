@@ -1,0 +1,3 @@
+---@class UMessageTagsDeveloperSettings:UDeveloperSettings
+---@field DeveloperConfigName FString
+---@field FavoriteTagSource FName

@@ -1,0 +1,3 @@
+---@class FDragonBoatVehicleUseInfo
+---@field UseCount int32
+---@field OpenID FString

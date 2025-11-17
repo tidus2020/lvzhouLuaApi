@@ -1,0 +1,3 @@
+---@class USubAnimCallBackAction:UObject
+---@field PostReplaceBP:fun(SubAnim:UAnimInstance)
+---@field PostReplace:fun(SubAnim:UAnimInstance)

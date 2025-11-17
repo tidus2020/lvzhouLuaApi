@@ -1,0 +1,4 @@
+---@class UBlueprintPaletteFavorites:UObject
+---@field CustomFavorites ULuaArrayHelper
+---@field CurrentFavorites ULuaArrayHelper
+---@field CurrentProfile FString

@@ -1,0 +1,5 @@
+---@class FSpriteInstanceData
+---@field Transform FMatrix
+---@field SourceSprite UPaperSprite
+---@field VertexColor FColor
+---@field MaterialIndex int32

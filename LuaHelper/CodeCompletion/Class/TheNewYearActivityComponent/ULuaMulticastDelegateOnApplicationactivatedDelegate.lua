@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnApplicationactivatedDelegate
+---@field Add:fun(Callback:fun(bIsActive:bool,InRequester:UTheNewYearActivityComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsActive:bool,InRequester:UTheNewYearActivityComponent),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UFocusCineProviderInterface:UInterface
+---@field GetFocus:fun(FocusPoiont:FVector):bool,FVector

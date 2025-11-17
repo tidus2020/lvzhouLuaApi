@@ -1,0 +1,3 @@
+---@class AnimPhysAngularConstraintType_UE5
+---@field Angular int32
+---@field Cone int32

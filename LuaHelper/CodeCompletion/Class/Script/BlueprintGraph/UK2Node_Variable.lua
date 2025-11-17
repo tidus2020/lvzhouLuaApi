@@ -1,0 +1,6 @@
+---@class UK2Node_Variable:UK2Node
+---@field VariableReference FMemberReference
+---@field SelfContextInfo ESelfContextInfo
+---@field VariableSourceClass_DEPRECATED UClass
+---@field VariableName_DEPRECATED FName
+---@field bSelfContext_DEPRECATED uint8

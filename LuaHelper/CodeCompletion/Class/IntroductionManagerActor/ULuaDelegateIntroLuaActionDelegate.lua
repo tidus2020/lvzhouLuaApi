@@ -1,0 +1,3 @@
+---@class ULuaDelegateIntroLuaActionDelegate
+---@field Add:fun(Callback:fun(StepID:int32,LuaActionName:FString,LuaActionParam:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StepID:int32,LuaActionName:FString,LuaActionParam:FString),DelegateWrapper:UObject)

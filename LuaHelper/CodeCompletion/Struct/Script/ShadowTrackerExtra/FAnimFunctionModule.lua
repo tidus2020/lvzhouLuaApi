@@ -1,0 +1,22 @@
+---@class FAnimFunctionModule
+---@field bIsPendingKill bool
+---@field Enable bool
+---@field EnableUpdate bool
+---@field EnableAsyncUpdate bool
+---@field EnableOverrideNeedUpdate bool
+---@field UpdatePriorty int32
+---@field OnlyCopy bool
+---@field CopyFromAnimInsClass UClass
+---@field OptimizedUpdateLevelSetting ULuaArrayHelper
+---@field OptimizedUpdateConditions ULuaArrayHelper
+---@field OwnerAnimInstance UAnimInstanceBase
+---@field TheStruct UScriptStruct
+---@field LastCachedNeedUpdate int32
+---@field CheckRefSuccess bool
+---@field CachedNeedAsyncUpdate bool
+---@field CachedNeedUpdate bool
+---@field NeedUpdateAfterBP bool
+---@field CachedUpdateAnimInstance UAnimInstanceBase
+---@field bWriteable bool
+---@field CachedNeedOptimizedUpdate bool
+---@field SkipOptimizedUpdateRemainTime float

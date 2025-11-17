@@ -1,0 +1,17 @@
+---@class UAnimNotifyState_TryEnterAvatarSWP:UAnimNotifyState
+---@field OnAvatarSkinweightChanged:fun(AvatarCmp:UCharacterAvatarComponent,SkelMesh:USkeletalMeshComponent,ChangedData:FAvatarSkinWeightChangedData,bIsSet:bool)
+---@field BindDelgate:fun(SkelMesh:USkeletalMeshComponent,bIsBind:bool)
+---@field InitSingleAnimNotifyBySequence:fun(Animation:UAnimSequenceBase):bool
+---@field InitSingleAnimNotify:fun(Animation:UAnimSequenceBase)
+---@field TrySetAvatarSkinweight:fun(MeshComp:USkeletalMeshComponent,IsSet:bool)
+---@field AvatarEnterNotifyName FName
+---@field AvatarEndNotifyName FName
+---@field bNeedTryEnterSWPInDelegate bool
+---@field bNeedTryEnterSWPInTick bool
+---@field TryEnterIntervalTime float
+---@field bRemoveSkinweightAtNotifyEnd bool
+---@field IntervalTimer float
+---@field IsInit bool
+---@field CachedEnterNotify FAnimNotifyEvent
+---@field CachedEndNotify FAnimNotifyEvent
+---@field CachedAnimSequence UAnimSequenceBase

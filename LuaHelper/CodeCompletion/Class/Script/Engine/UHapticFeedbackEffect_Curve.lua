@@ -1,0 +1,4 @@
+---@class UHapticFeedbackEffect_Curve:UHapticFeedbackEffect_Base
+---@field HapticDetails FHapticFeedbackDetails_Curve
+---@field AndroidTesting FJsonHaptic
+---@field JsonValue FString

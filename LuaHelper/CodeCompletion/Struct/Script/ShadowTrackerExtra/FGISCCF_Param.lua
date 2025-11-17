@@ -1,0 +1,3 @@
+---@class FGISCCF_Param
+---@field PlayerController APlayerController
+---@field Message FString

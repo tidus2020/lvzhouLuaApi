@@ -1,0 +1,3 @@
+---@class FNamedLensPreset
+---@field Name FString
+---@field LensSettings FCameraLensSettings

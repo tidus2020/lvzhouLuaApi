@@ -1,0 +1,21 @@
+---@class AFerrisWheel:ASimulateSyncSmoothActor
+---@field BroadcastEnableTick:fun(bEnabled:bool)
+---@field Init_Refs:fun()
+---@field PullBoxStand:fun(InComp:USceneComponent)
+---@field OnBoxHitted:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)
+---@field CheckPosition:fun(InPos:FVector,InHitedBox:UStaticMeshComponent)
+---@field UnRegSingleBox:fun(InStatic:UStaticMeshComponent)
+---@field RegNewBox:fun(InSkel:USkeletalMeshComponent)
+---@field StandBox:fun()
+---@field PassThroughDoor:fun(InComp:UStaticMeshComponent,InStart:FVector,InEnd:FVector):bool
+---@field GetGoodOutPos:fun(InComp:UStaticMeshComponent,InPos:FVector,ForceForward:bool):FVector
+---@field IsInFerrisDoor:fun(InComp:UStaticMeshComponent,InPos:FVector,InShouldLog:bool):bool
+---@field IsInFerrisBox:fun(InComp:UStaticMeshComponent,InPos:FVector,InShouldLog:bool):bool
+---@field BoxExtentMin FVector
+---@field BoxExtentMax FVector
+---@field OutBoundBox FBox
+---@field InBoundBox FBox
+---@field DefaultInPosition FVector
+---@field mf_PassDoorAngel float
+---@field RotateSpeedCpp float
+---@field mp_BoxRecorder UFerrisBoxRecord

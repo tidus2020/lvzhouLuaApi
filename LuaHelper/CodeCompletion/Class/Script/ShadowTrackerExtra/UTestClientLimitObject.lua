@@ -1,0 +1,5 @@
+---@class UTestClientLimitObject:UObject
+---@field Priority int32
+---@field IsRendering bool
+---@field EffectTags FGameplayTagContainer
+---@field ActiveState bool

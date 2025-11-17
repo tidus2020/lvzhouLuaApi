@@ -1,0 +1,12 @@
+---@class FPlayerMoveAnalysisBaseRecordData
+---@field DeltaTime float
+---@field PlayerID int32
+---@field Transform FTransform
+---@field Velocity FVector
+---@field MovementMode uint8
+---@field MovementBase FString
+---@field RelativeTransform FTransform
+---@field RelativeVelocity FVector
+---@field FloorDist float
+---@field ServerTime int64
+---@field ClientTime int64

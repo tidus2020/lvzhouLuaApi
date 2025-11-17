@@ -1,0 +1,5 @@
+---@class EICreateErrorCode
+---@field Success int32
+---@field MessageTimeout int32
+---@field PipeDisconnected int32
+---@field UnknownError int32

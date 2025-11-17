@@ -1,0 +1,6 @@
+---@class EHorseBehaviorType
+---@field HorseStateType_Idle int32
+---@field HorseStateType_Grass int32
+---@field HorseStateType_ByRiding int32
+---@field HorseStateType_CallingByPlayer int32
+---@field HorseStateType_frightened int32

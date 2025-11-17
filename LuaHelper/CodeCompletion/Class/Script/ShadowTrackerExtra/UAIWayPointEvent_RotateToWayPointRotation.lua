@@ -1,0 +1,4 @@
+---@class UAIWayPointEvent_RotateToWayPointRotation:UAIWayPointEventBase
+---@field InterpSpeed float
+---@field Precision float
+---@field Caches ULuaMapHelper

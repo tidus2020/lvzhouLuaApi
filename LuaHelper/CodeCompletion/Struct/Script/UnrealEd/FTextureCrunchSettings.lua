@@ -1,0 +1,4 @@
+---@class FTextureCrunchSettings
+---@field Group TextureGroup
+---@field bOverrideCompressionAmount bool
+---@field CompressionAmount float

@@ -1,0 +1,3 @@
+---@class FPlayerQuestionInfo
+---@field bHasAnswerCompleted bool
+---@field CurrentQuestionID int32

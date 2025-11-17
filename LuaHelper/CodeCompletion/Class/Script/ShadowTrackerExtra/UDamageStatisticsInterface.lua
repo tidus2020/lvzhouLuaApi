@@ -1,0 +1,2 @@
+---@class UDamageStatisticsInterface:UInterface
+---@field CheckHitFlow_AddHitCount:fun():bool

@@ -1,0 +1,3 @@
+---@class FAirDropBoxConfig
+---@field ContinuousAirDropInterval float
+---@field Offset FVector

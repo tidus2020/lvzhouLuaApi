@@ -1,0 +1,90 @@
+---@class USTExtraPathVehicleMovementComponent:UPawnMovementComponent
+---@field SetPathMoveAccel:fun(NewAccel:float)
+---@field SetMaxVelocity:fun(NewVelocity:float)
+---@field GetRightBias:fun(DeltaTime:float,RightDirection:FVector):FVector
+---@field AdjustVelocity:fun(TempVelocity:float):float
+---@field OnRep_ConsiderReversePitch:fun()
+---@field SetConsiderReversePitch:fun(bNewValue:bool)
+---@field OnRep_RailActor:fun()
+---@field SetRailActor:fun(NewActor:AActor)
+---@field OnRep_RepForwardInput:fun()
+---@field SetRepForwardInput:fun(NewValue:float)
+---@field UpdatePathMoveCurrentSpeed:fun(NewValue:float)
+---@field OnRep_PathMoveCurrentSpeed:fun()
+---@field SetPathMoveInverseMode:fun(NewValue:bool)
+---@field OnRep_PathMoveInverseMode:fun()
+---@field OnRep_PathMoveMaxSpeed:fun()
+---@field OnRep_PathMoveMaxSpeedConfig:fun()
+---@field SetPathMoveMaxSpeedConfig:fun(NewValue:float)
+---@field GetSpline:fun():USplineComponent
+---@field CalcAcceleration:fun(DeltaTime:float,OutAcc:float):bool,float
+---@field UpdateMaxSpeed:fun(DeltaTime:float)
+---@field ScaleMaxSpeed:fun(ScaleValue:float)
+---@field AddMaxSpeed:fun(InSpeed:float)
+---@field RPCServerInput:fun(InForwardInput:float)
+---@field UpdatePathMovement:fun(DeltaTime:float)
+---@field PathMoveMaxSpeedConfig float
+---@field PathMoveMinSpeedConfig float
+---@field TargetPathMoveMaxSpeed float
+---@field PathMoveMaxSpeedDampingRate float
+---@field PathMoveMaxSpeed float
+---@field PathMoveAccel float
+---@field PathMoveBrackAccel float
+---@field bBrakeCantMove float
+---@field PathMoveInputThreshold float
+---@field PathMoveFriction float
+---@field bPathMoveInverseMode bool
+---@field bUseSprint bool
+---@field RotInterpSpeed float
+---@field LowRotInterpSpeed float
+---@field LowRotInterpSpeedThreshold float
+---@field bUseConstantInterp bool
+---@field MoveSpeedToRotInterpSpeed UCurveFloat
+---@field StopMoveThresholdNoInput float
+---@field StopMoveThreshold float
+---@field bZeroSpeedNotCalc bool
+---@field StopMoveRotThreshold float
+---@field bAutonomousMove bool
+---@field PathMoveCurrentAccel float
+---@field bIsPathMoveBreking bool
+---@field PathMoveCurrentSpeed float
+---@field CurrentForwardInput float
+---@field RepForwardInput float
+---@field OnMoveHitActor ULuaMulticastDelegateOnMoveHitActor
+---@field RailActor AActor
+---@field SplineComp USplineComponent
+---@field bConsiderReversePitch bool
+---@field UseSpecifiedSpeed bool
+---@field CurMoveState uint8
+---@field PathMoveMinSpeed float
+---@field BrakeAccel float
+---@field MinUpSpeed float
+---@field MaxDownSpeed float
+---@field bUseGravity bool
+---@field UpGravityAccelrate float
+---@field DownGravityAccelrate float
+---@field CurrentRightInput float
+---@field CurrentRightSpeed float
+---@field CachedPawnLocInLine FVector
+---@field CachedBias float
+---@field PathMoveRightAccel float
+---@field MaxRightSpeed float
+---@field MaxRightBias float
+---@field OpenEditMode bool
+---@field LastSpecifiedVelocity float
+---@field DistancePassed float
+---@field LuaFilePath FString
+---@field SmoothMovementComponent USTExtraSyncSmoothMovementComponent
+---@field NeedInterpLocThreshold float
+---@field bEnableServerAuth bool
+---@field ForceCorrectDistanceDiff float
+---@field DistanceError float
+---@field InterpLocSpeedFactor float
+---@field BodyCollisonOffset FVector
+---@field CheckTimeDilation float
+---@field bEnableConfirmSplinePos bool
+---@field bCheckOverlapTrackVehicle bool
+---@field OverLapTestChannel ECollisionChannel
+---@field bNeedCorrectVehicle bool
+---@field LastValidTransform FTransform
+---@field MaxCorrectLocThreshold float

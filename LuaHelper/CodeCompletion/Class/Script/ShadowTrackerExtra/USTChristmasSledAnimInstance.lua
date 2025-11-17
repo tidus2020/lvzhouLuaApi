@@ -1,0 +1,7 @@
+---@class USTChristmasSledAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field MaxRotateValue float
+---@field CurRotateValue float
+---@field RotateAnimTime float
+---@field CurClimbLandDeltaValue float
+---@field MaxClimbLandSlopeValue float
+---@field bSledCruising bool

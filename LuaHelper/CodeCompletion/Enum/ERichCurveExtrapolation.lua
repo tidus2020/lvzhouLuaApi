@@ -1,0 +1,7 @@
+---@class ERichCurveExtrapolation
+---@field RCCE_Cycle int32
+---@field RCCE_CycleWithOffset int32
+---@field RCCE_Oscillate int32
+---@field RCCE_Linear int32
+---@field RCCE_Constant int32
+---@field RCCE_None int32

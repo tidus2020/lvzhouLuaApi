@@ -1,0 +1,4 @@
+---@class APLuaPawn:APawn
+---@field CallLuaMember:fun(FunctionName:FString,Args:ULuaArrayHelper):FPLuaBPVar
+---@field LuaFilePath FString
+---@field LuaStateName FString

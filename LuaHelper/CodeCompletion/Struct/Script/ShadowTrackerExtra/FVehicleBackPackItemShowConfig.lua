@@ -1,0 +1,3 @@
+---@class FVehicleBackPackItemShowConfig
+---@field VehicleBackPackShowScoketConfigRuleArr ULuaArrayHelper
+---@field MeshPath UStaticMesh

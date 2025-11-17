@@ -1,0 +1,8 @@
+---@class UAtlasUI:UUAEUserWidget
+---@field PaintWidget:fun(InContext:FPaintContext):bool
+---@field ClickOneAtlas:fun(atlasName:FString)
+---@field SearchAtlas:fun()
+---@field OnClickOneAtlas:fun(Size:FVector2D,ImageList:ULuaArrayHelper,UsedSize:int32,retTexture:UTexture2D,ImageNameList:ULuaArrayHelper)
+---@field OnSearchAtlas:fun(AtlasList:ULuaArrayHelper)
+---@field AtlasImage UWidget
+---@field RectList ULuaArrayHelper

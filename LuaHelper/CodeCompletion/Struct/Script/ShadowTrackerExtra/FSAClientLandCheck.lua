@@ -1,0 +1,2 @@
+---@class FSAClientLandCheck
+---@field Falling bool

@@ -1,0 +1,2 @@
+---@class FSignalGunPointConfig
+---@field Points ULuaArrayHelper

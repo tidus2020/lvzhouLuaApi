@@ -1,0 +1,2 @@
+---@class UActorJumOffInterface:UInterface
+---@field SetBaseAndJumpOff:fun(NewBaseComponent:UPrimitiveComponent,InBoneName:FName,bNotifyPawn:bool,JumpOffBaseComponent:UPrimitiveComponent)

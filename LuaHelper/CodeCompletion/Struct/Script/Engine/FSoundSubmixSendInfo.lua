@@ -1,0 +1,3 @@
+---@class FSoundSubmixSendInfo
+---@field SendLevel float
+---@field SoundSubmix USoundSubmix

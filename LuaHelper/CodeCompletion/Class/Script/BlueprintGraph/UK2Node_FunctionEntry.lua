@@ -1,0 +1,6 @@
+---@class UK2Node_FunctionEntry:UK2Node_FunctionTerminator
+---@field CustomGeneratedFunctionName FName
+---@field MetaData FKismetUserDeclaredFunctionMetadata
+---@field LocalVariables ULuaArrayHelper
+---@field bEnforceConstCorrectness bool
+---@field ExtraFlags int32

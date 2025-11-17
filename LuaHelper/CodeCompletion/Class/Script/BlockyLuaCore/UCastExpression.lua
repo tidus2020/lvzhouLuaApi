@@ -1,0 +1,7 @@
+---@class UCastExpression:UExpressionBase
+---@field SetExpression fun(ptr:FBlockyLuaHandle,target:FBlockyLuaHandle)
+---@field SetTargetType fun(ptr:FBlockyLuaHandle,target:FBlockyLuaHandle)
+---@field GetExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetTargetType fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateCastExpression2 fun(targetType:FBlockyLuaHandle,expression:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateCastExpression fun():FBlockyLuaHandle

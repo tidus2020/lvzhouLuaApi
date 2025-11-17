@@ -1,0 +1,24 @@
+---@class UEliteProjectileMovementComponent:UProjectileMovementComponent
+---@field PenetrateComponentWhenMoving:fun(ComponentToPenetrate:UPrimitiveComponent,bWantsPenetrating:bool)
+---@field PenetrateActorWhenMoving:fun(ActorToPenetrate:AActor,bWantsPenetrating:bool)
+---@field CanTargetReallyBlockProjectile:fun(HitResult:FHitResult):EProjectilePassThroughType
+---@field ProjecilteUpdateTransform__DelegateSignature:fun(From:FVector,To:FVector)
+---@field ProjectilePassThroughActor__DelegateSignature:fun(Hit:FHitResult,MoveDelta:FVector)
+---@field bClientMoveSmooth bool
+---@field PassThroughActorClasses ULuaArrayHelper
+---@field PassThroughComponentClasses ULuaArrayHelper
+---@field OnProjectilePassedThroughSomething ULuaMulticastDelegateOnProjectilePassedThroughSomething
+---@field OnProjectileBeginPenetrate ULuaMulticastDelegateOnProjectileBeginPenetrate
+---@field OnProjectileEndPenetrate ULuaMulticastDelegateOnProjectileEndPenetrate
+---@field OnProjectileTransformUpdated ULuaMulticastDelegateOnProjectileTransformUpdated
+---@field MaxBounces int32
+---@field RandomBounceCone float
+---@field StoppableNormalZ float
+---@field bShouldStopWhenReachZ bool
+---@field bShouldBounceWhenHitTargetChannel bool
+---@field ChannelToBounceArray ULuaArrayHelper
+---@field ProjectileAxis EAxis
+---@field bInertanceAdditive bool
+---@field InertanceBasement UPrimitiveComponent
+---@field PenetratedTargetActors ULuaArrayHelper
+---@field PenetratedTargetComponents ULuaArrayHelper

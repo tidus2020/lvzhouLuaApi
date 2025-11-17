@@ -1,0 +1,28 @@
+---@class USplineMovementComponent:UActorComponent
+---@field SetSmoothSpeedRate:fun(CurMoveDistanceDS:float,CurMoveDistanceClient:float)
+---@field LocalStopMove:fun()
+---@field LocalStartMove:fun()
+---@field StartMoveOnServer:fun()
+---@field SetRouteSplineActor:fun(Target:AActor)
+---@field bLoop bool
+---@field SpeedCurve UCurveFloat
+---@field bEnableReplicatedMovement bool
+---@field bUseNearestSplineTarget bool
+---@field RouteSplineActorTag FName
+---@field bResetLocationWhenStop bool
+---@field RouteSplineActor AActor
+---@field CurMoveDistance float
+---@field bIsMoving bool
+---@field bUpdateLocOnRep bool
+---@field DistanceBase float
+---@field DistanceThreshold float
+---@field SmoothSpeedRate float
+---@field bSmooth bool
+---@field bNormal bool
+---@field bKeepRotationYaw bool
+---@field bKeepRotationRoll bool
+---@field bKeepRotationPitch bool
+---@field RouteSplineComp USplineComponent
+---@field SyncStartMoveData FSMCSyncStartMoveData
+---@field ServerOriginLoc FVector
+---@field SplineMovementState ULuaMulticastDelegateSplineMovementState

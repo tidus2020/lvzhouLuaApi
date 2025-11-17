@@ -1,0 +1,32 @@
+---@class UMassiveEntityGroupManager:UActorComponent
+---@field BroadcastCompactClientsSimulateDamage:fun(Damage:float,EventInstigator:AController,HitActor:AActor,IsHeadShotDamage:bool,DamageTypeClass:UClass)
+---@field ModifyDamage:fun(DamagedActor:AActor,DamageEvent:FDamageEvent,DamageParams:FTakeDamageParams):float
+---@field MemberTakeAnyDamage:fun(DamagedActor:AActor,Damage:float,DamageEvent:FDamageEvent,DamageParams:FTakeDamageParams,InstigatedBy:AController,DamageCauser:AActor)
+---@field RecycledGroupManager:fun()
+---@field InitGroupManager:fun()
+---@field NearDeathTime float
+---@field MinWalkSpeed float
+---@field MinRunSpeed float
+---@field MaxRefreshAnimDeltaTime float
+---@field DefaultHitCDTime float
+---@field MeshtDelayShowTime float
+---@field bServerNotifySkillAnim bool
+---@field MemberAnimArr ULuaArrayHelper
+---@field MemberMeshTransform ULuaArrayHelper
+---@field NotifyAttackedDis float
+---@field MaxRememberEnemyTime float
+---@field FindAttackEnemyRadius float
+---@field MaxFindAttackEnemyDeltaTime float
+---@field EnemyActor ACharacter
+---@field DefaultEnemyActor AActor
+---@field bIgnoreEnemyOffNavmesh bool
+---@field DefaultEnemyActorOffset FVector
+---@field DefaultAttributeConfig ULuaArrayHelper
+---@field AIFeatureInfoTableName FString
+---@field HeadDamageRate float
+---@field SpeedScaleAttrName FString
+---@field bIgnoreAIDamage bool
+---@field DebugAttrCD float
+---@field bDrawDamageNumber bool
+---@field bDrawDamageUI bool
+---@field bAllowAttackByMonster bool

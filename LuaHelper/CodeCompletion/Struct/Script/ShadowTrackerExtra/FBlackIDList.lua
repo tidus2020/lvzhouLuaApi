@@ -1,0 +1,3 @@
+---@class FBlackIDList
+---@field bIsValid bool
+---@field BlackID int32

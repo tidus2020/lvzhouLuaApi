@@ -1,0 +1,2 @@
+---@class FLightspeedPolyStaticMeshSettings
+---@field StaticMesh UStaticMesh

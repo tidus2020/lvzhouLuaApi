@@ -1,0 +1,11 @@
+---@class UUAESkillAction_AddAvatarParticle:UUAESkillAction
+---@field TemplateParticle_Effect UParticleSystem
+---@field ParticleCompTagName FName
+---@field AttachSocketName FName
+---@field LocationPosition FVector
+---@field LocationRotation FRotator
+---@field LocationScale FVector
+---@field FPPScale FVector
+---@field FPPLocationPosition FVector
+---@field bPhaseFinishRemove bool
+---@field bUndoRemove bool

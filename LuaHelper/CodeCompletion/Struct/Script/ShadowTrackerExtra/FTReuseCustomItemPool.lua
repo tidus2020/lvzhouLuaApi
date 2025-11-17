@@ -1,0 +1,3 @@
+---@class FTReuseCustomItemPool
+---@field customItemList ULuaArrayHelper
+---@field customLogicList ULuaArrayHelper

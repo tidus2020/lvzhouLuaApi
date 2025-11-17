@@ -1,0 +1,11 @@
+---@class UBTTask_AnimalFindDirectedPoint:UBTTaskNode
+---@field DistanceRange FVector2D
+---@field AngleRange FVector2D
+---@field TraceHeightOffset float
+---@field TryFindLocNum uint32
+---@field bDoWaterTest bool
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bDoLimitFindPointArea bool
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector

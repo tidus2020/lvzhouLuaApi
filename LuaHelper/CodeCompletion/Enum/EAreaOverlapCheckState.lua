@@ -1,0 +1,3 @@
+---@class EAreaOverlapCheckState
+---@field AreaOverlapCheckState_Checking int32
+---@field AreaOverlapCheckState_NotChecked int32

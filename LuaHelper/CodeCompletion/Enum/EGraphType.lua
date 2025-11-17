@@ -1,0 +1,7 @@
+---@class EGraphType
+---@field GT_Function int32
+---@field GT_Ubergraph int32
+---@field GT_Macro int32
+---@field GT_Animation int32
+---@field GT_StateMachine int32
+---@field GT_MAX int32

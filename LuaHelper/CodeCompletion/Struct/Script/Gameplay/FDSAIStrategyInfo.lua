@@ -1,0 +1,8 @@
+---@class FDSAIStrategyInfo
+---@field ReturnValue int32
+---@field Message FString
+---@field FlowId int32
+---@field WaveId int32
+---@field NextRequestTime int32
+---@field IsMLAIEnabled bool
+---@field Instructions ULuaArrayHelper

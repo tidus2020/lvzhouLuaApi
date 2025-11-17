@@ -1,0 +1,2 @@
+---@class FMarkObjectDetail
+---@field IntanceIdList ULuaArrayHelper

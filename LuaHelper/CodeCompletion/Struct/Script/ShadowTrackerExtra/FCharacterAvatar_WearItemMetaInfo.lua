@@ -1,0 +1,6 @@
+---@class FCharacterAvatar_WearItemMetaInfo
+---@field ItemID int32
+---@field ItemType int32
+---@field ItemSubType int32
+---@field ItemLevel int32
+---@field ValidInfo bool

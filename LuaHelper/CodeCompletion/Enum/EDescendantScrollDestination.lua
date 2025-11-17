@@ -1,0 +1,4 @@
+---@class EDescendantScrollDestination
+---@field IntoView int32
+---@field TopOrLeft int32
+---@field Center int32

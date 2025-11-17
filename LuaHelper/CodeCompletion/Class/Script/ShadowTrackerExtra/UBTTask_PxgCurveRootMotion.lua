@@ -1,0 +1,13 @@
+---@class UBTTask_PxgCurveRootMotion:UBTTaskNode
+---@field UseBlackboardCurveAssetNameKey bool
+---@field CurveAssetNameKey FBlackboardKeySelector
+---@field CurveAssetName FString
+---@field MovementBaseKey FBlackboardKeySelector
+---@field bCalcVelocity bool
+---@field bEnableSlideAlongSurface bool
+---@field bNeedConstraintOnNavMesh bool
+---@field bSyncStartTransform bool
+---@field EnableWarping bool
+---@field MotionWarpingKeyNames ULuaMapHelper
+---@field DurationType ETaskDurationType
+---@field TaskDuration float

@@ -1,0 +1,12 @@
+---@class FHoldWeaponBoneAdaption
+---@field bDefaultConfig bool
+---@field AdaptionDescription FName
+---@field MultiPawnStateMask uint64
+---@field Priority int32
+---@field Scale_Arm FVector
+---@field Scale_Weapon FVector
+---@field Translation_ik_hand_gun FVector
+---@field bSpecialStateJudgment bool
+---@field SpecialStateTag FName
+---@field SpecialStateTranslation_ik_hand_gun FVector
+---@field LerpDuration float

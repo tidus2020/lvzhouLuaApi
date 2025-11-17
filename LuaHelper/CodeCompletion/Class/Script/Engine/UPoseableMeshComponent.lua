@@ -1,0 +1,11 @@
+---@class UPoseableMeshComponent:USkinnedMeshComponent
+---@field CopyPoseFromSkeletalComponent:fun(InComponentToCopy:USkeletalMeshComponent)
+---@field ResetBoneTransformByName:fun(BoneName:FName)
+---@field GetBoneScaleByName:fun(BoneName:FName,BoneSpace:EBoneSpaces):FVector
+---@field GetBoneRotationByName:fun(BoneName:FName,BoneSpace:EBoneSpaces):FRotator
+---@field GetBoneLocationByName:fun(BoneName:FName,BoneSpace:EBoneSpaces):FVector
+---@field GetBoneTransformByName:fun(BoneName:FName,BoneSpace:EBoneSpaces):FTransform
+---@field SetBoneScaleByName:fun(BoneName:FName,InScale3D:FVector,BoneSpace:EBoneSpaces)
+---@field SetBoneRotationByName:fun(BoneName:FName,InRotation:FRotator,BoneSpace:EBoneSpaces)
+---@field SetBoneLocationByName:fun(BoneName:FName,InLocation:FVector,BoneSpace:EBoneSpaces)
+---@field SetBoneTransformByName:fun(BoneName:FName,InTransform:FTransform,BoneSpace:EBoneSpaces)

@@ -1,0 +1,4 @@
+---@class UK2Node_TransitionRuleGetter:UK2Node
+---@field GetterType ETransitionGetter
+---@field AssociatedAnimAssetPlayerNode UAnimGraphNode_Base
+---@field AssociatedStateNode UAnimStateNode

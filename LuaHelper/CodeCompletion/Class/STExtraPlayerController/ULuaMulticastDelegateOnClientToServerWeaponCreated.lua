@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientToServerWeaponCreated
+---@field Add:fun(Callback:fun(WeaponIDArray:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponIDArray:ULuaArrayHelper),DelegateWrapper:UObject)

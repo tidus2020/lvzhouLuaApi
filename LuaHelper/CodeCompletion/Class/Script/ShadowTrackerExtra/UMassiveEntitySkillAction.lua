@@ -1,0 +1,9 @@
+---@class UMassiveEntitySkillAction:UObject
+---@field SkillDescString FString
+---@field SkillID int32
+---@field SkillTime float
+---@field DelayTime float
+---@field bInitParamWithAnimIndex bool
+---@field bFaceToEnemy bool
+---@field AnimConfigMap ULuaMapHelper
+---@field SkillAudio UAkAudioEvent

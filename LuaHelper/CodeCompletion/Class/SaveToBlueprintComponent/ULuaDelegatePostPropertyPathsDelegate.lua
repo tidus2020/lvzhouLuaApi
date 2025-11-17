@@ -1,0 +1,3 @@
+---@class ULuaDelegatePostPropertyPathsDelegate
+---@field Add:fun(Callback:fun(Sender:USaveToBlueprintComponent,BlueprintDefaultObject:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:USaveToBlueprintComponent,BlueprintDefaultObject:UObject),DelegateWrapper:UObject)

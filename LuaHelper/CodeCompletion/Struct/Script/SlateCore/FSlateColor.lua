@@ -1,0 +1,3 @@
+---@class FSlateColor
+---@field SpecifiedColor FLinearColor
+---@field ColorUseRule ESlateColorStylingMode

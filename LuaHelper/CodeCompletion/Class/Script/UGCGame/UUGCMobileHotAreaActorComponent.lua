@@ -1,0 +1,13 @@
+---@class UUGCMobileHotAreaActorComponent:UActorComponent
+---@field Report:fun()
+---@field StartFromLua:fun()
+---@field GetLuaModule:fun():FString
+---@field StopStatistics:fun()
+---@field StartStatistics:fun()
+---@field GridSize int32
+---@field UpdateInterval float
+---@field TimeSinceLastUpdate float
+---@field bStart bool
+---@field BoundingBox FBox
+---@field GridCounter ULuaMapHelper
+---@field PawnsInGrid ULuaArrayHelper

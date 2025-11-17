@@ -1,0 +1,11 @@
+---@class UCommonBattleItemHandleBase:UBattleItemHandleBase
+---@field OnDisuseV2_Implementation:fun()
+---@field OnUseV2_Implementation:fun()
+---@field CanUseV2_Implementation:fun():bool
+---@field OnUpdateItemCountV2:fun(NewItemCount:int32,OldItemCount:int32) @物品数量更新后回调; 可重载并自定义; DS 被调用
+---@field CanUpdateItemCountV2:fun(NewItemCount:int32,OldItemCount:int32):bool @能否更新此物品实例的数量; 可重载并自定义; DS 被调用;; @return是否允许物品数量更新;若不允许，物品添加或移除操作可能失败
+---@field OnDestoryItemHandleV2:fun() @销毁物品 Handle 前回调; 可重载并自定义; DS 被调用
+---@field CanDestoryItemHandleV2:fun():bool @能否销毁物品 Handle; 可重载并自定义; DS 被调用;; @return是否允许销毁物品 Handle;若不允许，物品移除或丢弃也可能失败
+---@field OnCreateItemHandleV2:fun() @当创建物品 Handle 后回调; 可重载并自定义; DS 被调用
+---@field CanCreateItemHandleV2:fun():bool @能否创建物品 Handle; 可重载并自定义; DS 被调用;; @return是否允许创建物品 Handle;若不允许，物品也将创建失败
+---@field RunInCommonBackpack bool

@@ -1,0 +1,3 @@
+---@class UAISensorDeviceComponent:UAIAbilityComponent
+---@field OnDetectorDeterctedActor:fun(Detector:AActor,DetectedActor:AActor)
+---@field DetectorDeterctedDis float

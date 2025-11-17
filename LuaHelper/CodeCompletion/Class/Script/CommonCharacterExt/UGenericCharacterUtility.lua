@@ -1,0 +1,5 @@
+---@class UGenericCharacterUtility:UBlueprintFunctionLibrary
+---@field GetTargetFilterInfoProviderInterface fun(InActor:AActor):TScriptInterface
+---@field GetGenericCharacterInterface fun(InActor:AActor):TScriptInterface
+---@field GetHalfExtent fun(InGenericCharacter:TScriptInterface):FVector
+---@field GetFootLocation fun(InGenericCharacter:TScriptInterface):FVector

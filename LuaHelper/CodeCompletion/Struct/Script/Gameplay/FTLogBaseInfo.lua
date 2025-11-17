@@ -1,0 +1,6 @@
+---@class FTLogBaseInfo
+---@field OpenID FString
+---@field AreaID int8
+---@field PlatID int8
+---@field ZoneID FString
+---@field BattleID uint64

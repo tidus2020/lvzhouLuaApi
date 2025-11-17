@@ -1,0 +1,10 @@
+---@class Lobby_Common_Sub_Baofen_UIBP_C:UUAEUserWidget
+---@field DX_Loop UWidgetAnimation
+---@field Baofen_HoverBtn_State UCanvasPanel
+---@field Canvas_Baofen_Tips UCanvasPanel
+---@field Common_Blue Common_PC_Prompt_Item_UIBP_C
+---@field FX_Glow_01 UCanvasPanel
+---@field FX_Glow_02 UCanvasPanel
+---@field Image_Icon UImage
+---@field NewButton_Baofen UNewButton
+---@field TextBlock_Name UTextBlock

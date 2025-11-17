@@ -1,0 +1,3 @@
+---@class ULuaDelegateVisibilityDelegate
+---@field Add:fun(Callback:fun(ReturnValue:ESlateVisibility),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:ESlateVisibility),DelegateWrapper:UObject)

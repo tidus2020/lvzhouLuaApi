@@ -1,0 +1,2 @@
+---@class FMoveCheatCheckPlayerStuck
+---@field StuckTime float

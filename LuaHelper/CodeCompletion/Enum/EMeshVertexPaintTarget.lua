@@ -1,0 +1,3 @@
+---@class EMeshVertexPaintTarget
+---@field ComponentInstance int32
+---@field Mesh int32

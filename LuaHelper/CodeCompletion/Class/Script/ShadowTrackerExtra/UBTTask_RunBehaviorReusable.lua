@@ -1,0 +1,6 @@
+---@class UBTTask_RunBehaviorReusable:UBTTask_RunBehavior
+---@field BTSubTreeProp_Int ULuaMapHelper
+---@field BTSubTreeProp_Float ULuaMapHelper
+---@field BTSubTreeProp_Bool ULuaMapHelper
+---@field BTSubTreeProp_String ULuaMapHelper
+---@field BTSubTreeProp_KeySelector ULuaMapHelper

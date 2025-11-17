@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorCustomStateChange
+---@field Add:fun(Callback:fun(Player:ASTExtraCharacter,Name:FString,State:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Player:ASTExtraCharacter,Name:FString,State:uint8),DelegateWrapper:UObject)

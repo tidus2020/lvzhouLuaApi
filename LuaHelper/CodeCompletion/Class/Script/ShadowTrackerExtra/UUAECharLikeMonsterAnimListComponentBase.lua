@@ -1,0 +1,8 @@
+---@class UUAECharLikeMonsterAnimListComponentBase:UUAECharAnimListCompBase
+---@field GetAnimAssetList:fun(AnimType:ECharLikeMonsterAnimType,StateType:ECharLikeMonsterStateType):ULuaArrayHelper
+---@field GetAnimMontageList:fun(AnimType:ECharLikeMonsterAnimType,StateType:ECharLikeMonsterStateType):ULuaArrayHelper
+---@field GetCharacterAnim:fun(AnimType:ECharLikeMonsterAnimType,StateType:ECharLikeMonsterStateType):UAnimationAsset
+---@field DefaultAnimEditList ULuaArrayHelper
+---@field bReleaseLeftHandIKInIdle bool
+---@field IdleToBattleDelayTime float
+---@field BattleToIdleDelayTime float

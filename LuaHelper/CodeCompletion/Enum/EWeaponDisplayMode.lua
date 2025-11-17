@@ -1,0 +1,3 @@
+---@class EWeaponDisplayMode
+---@field AsAttachment int32
+---@field AsActor int32

@@ -1,0 +1,9 @@
+---@class FURL
+---@field Protocol FString
+---@field Host FString
+---@field Port int32
+---@field Map FString
+---@field RedirectURL FString
+---@field Op ULuaArrayHelper
+---@field Portal FString
+---@field Valid int32

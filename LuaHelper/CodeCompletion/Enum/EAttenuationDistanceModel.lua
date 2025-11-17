@@ -1,0 +1,7 @@
+---@class EAttenuationDistanceModel
+---@field Linear int32
+---@field Logarithmic int32
+---@field Inverse int32
+---@field LogReverse int32
+---@field NaturalSound int32
+---@field Custom int32

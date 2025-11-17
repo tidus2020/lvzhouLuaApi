@@ -1,0 +1,6 @@
+---@class FAudioComponentParam
+---@field ParamName FName
+---@field FloatParam float
+---@field BoolParam bool
+---@field IntParam int32
+---@field SoundWaveParam USoundWave

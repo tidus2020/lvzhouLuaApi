@@ -1,0 +1,4 @@
+---@class FItemClient_TabRes
+---@field ItemId int32
+---@field LuaPath FString
+---@field bUseNewItemButton bool

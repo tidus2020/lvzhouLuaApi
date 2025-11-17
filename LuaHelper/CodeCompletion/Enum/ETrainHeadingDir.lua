@@ -1,0 +1,5 @@
+---@class ETrainHeadingDir
+---@field XPositive int32
+---@field XNegative int32
+---@field YPositive int32
+---@field YNegative int32

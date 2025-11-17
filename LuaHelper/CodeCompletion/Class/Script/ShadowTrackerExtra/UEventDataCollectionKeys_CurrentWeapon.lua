@@ -1,0 +1,13 @@
+---@class UEventDataCollectionKeys_CurrentWeapon:UEventDataCollectionKeys
+---@field GetLastHurtWeaponHitCount fun(ReturnValue:FString)
+---@field GetLastHurtWeaponFireCount fun(ReturnValue:FString)
+---@field GetLastBulletCountInBarrel fun(ReturnValue:FString)
+---@field GetLastMaxBulletCountInClip fun(ReturnValue:FString)
+---@field GetLastBulletCountInClip fun(ReturnValue:FString)
+---@field GetLastItemId fun(ReturnValue:FString)
+---@field GetHurtWeaponHitCount fun(ReturnValue:FString)
+---@field GetHurtWeaponFireCount fun(ReturnValue:FString)
+---@field GetBulletCountInBarrel fun(ReturnValue:FString)
+---@field GetMaxBulletCountInClip fun(ReturnValue:FString)
+---@field GetBulletCountInClip fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)

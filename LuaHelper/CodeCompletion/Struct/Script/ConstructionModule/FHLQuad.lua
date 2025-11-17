@@ -1,0 +1,2 @@
+---@class FHLQuad
+---@field Components ULuaArrayHelper

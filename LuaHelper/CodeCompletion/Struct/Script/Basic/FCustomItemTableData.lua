@@ -1,0 +1,3 @@
+---@class FCustomItemTableData
+---@field ItemInfo FItem_TabRes
+---@field ItemBPClassInfo FItemBPClass_TabRes

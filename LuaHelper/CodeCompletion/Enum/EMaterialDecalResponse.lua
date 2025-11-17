@@ -1,0 +1,10 @@
+---@class EMaterialDecalResponse
+---@field MDR_None int32
+---@field MDR_ColorNormalRoughness int32
+---@field MDR_Color int32
+---@field MDR_ColorNormal int32
+---@field MDR_ColorRoughness int32
+---@field MDR_Normal int32
+---@field MDR_NormalRoughness int32
+---@field MDR_Roughness int32
+---@field MDR_MAX int32

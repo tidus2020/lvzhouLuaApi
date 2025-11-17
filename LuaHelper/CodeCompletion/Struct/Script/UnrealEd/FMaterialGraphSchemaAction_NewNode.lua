@@ -1,0 +1,2 @@
+---@class FMaterialGraphSchemaAction_NewNode
+---@field MaterialExpressionClass UClass

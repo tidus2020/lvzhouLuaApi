@@ -1,0 +1,15 @@
+---@class FPESkillCDWapper
+---@field CDType EPESkillCDType @技能CD类型
+---@field CDRecoveryTime float
+---@field AllowRecoveryDuringActivation bool @技能激活期间恢复CD/能量
+---@field MaxLayer int32 @最大充能次数
+---@field CDEnergyConsume float @持续消耗型每秒扣除速率，如果不选energy，就是直接扣完一层的所有能量
+---@field OverwriteCDEnergyConsume float
+---@field AllowConsumeMinEnergy float @能开始消耗能量的最小百分比
+---@field CurLayer int32
+---@field TargetCDServerTime float
+---@field BeginTickConsume bool
+---@field MaxEnergy float
+---@field CurEnergy float
+---@field RecoverRate float
+---@field OwnSkill UPersistEffectSkill

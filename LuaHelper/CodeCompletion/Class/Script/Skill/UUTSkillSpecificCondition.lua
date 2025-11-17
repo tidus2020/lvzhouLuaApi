@@ -1,0 +1,2 @@
+---@class UUTSkillSpecificCondition:UUTSkillCondition
+---@field ConditionFuncKey FSkillFuncNameSelector

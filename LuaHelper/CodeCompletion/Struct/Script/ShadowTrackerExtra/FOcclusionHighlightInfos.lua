@@ -1,0 +1,2 @@
+---@class FOcclusionHighlightInfos
+---@field Infos ULuaArrayHelper

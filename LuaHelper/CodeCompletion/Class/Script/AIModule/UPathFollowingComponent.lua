@@ -1,0 +1,6 @@
+---@class UPathFollowingComponent:UActorComponent
+---@field GetPathDestination:fun():FVector
+---@field GetPathActionType:fun():EPathFollowingAction
+---@field OnActorBump:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field MovementComp UNavMovementComponent
+---@field MyNavData ANavigationData

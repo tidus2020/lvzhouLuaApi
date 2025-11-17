@@ -1,0 +1,3 @@
+---@class FFloatInterval
+---@field Min float
+---@field Max float

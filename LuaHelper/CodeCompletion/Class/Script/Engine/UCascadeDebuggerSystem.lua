@@ -1,0 +1,2 @@
+---@class UCascadeDebuggerSystem:UObject
+---@field StatFont UFont

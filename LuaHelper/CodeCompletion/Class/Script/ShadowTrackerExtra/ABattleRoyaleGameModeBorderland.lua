@@ -1,0 +1,23 @@
+---@class ABattleRoyaleGameModeBorderland:ABattleRoyaleGameModeTeam
+---@field IsWinTeam:fun(TeamID:int32):bool
+---@field OnPlayerRevived:fun(PlayerController:AUAEPlayerController)
+---@field GetRank:fun(PlayerKey:uint32):int32
+---@field RevivePlayer:fun(PlayerKey:uint32,ReviveTime:float,Killer:AController,VictimPawn:APawn,KillerKey:uint32)
+---@field GetMatchDurationTime:fun():int32
+---@field CheckAndGotoMatchEnd:fun()
+---@field ChangeStateGM:fun(TargetGameModeState:FName)
+---@field CheckNoHumanExist:fun():bool
+---@field CheckGameEnd_Implementation:fun():bool
+---@field RemoveTeamMateReviveHandle:fun(TeamID:int32)
+---@field CheckTeamAllDead:fun(TeamID:int32,CurPlayerState:ASTExtraPlayerStateBorderland):bool
+---@field BP_RevivingObserveTeamMate:fun(PlayerKey:int32,CurPlayerState:ASTExtraPlayerStateBorderland):bool
+---@field DelayStartObserve:fun(PlayerController:ASTExtraPlayerController,CurPlayerState:ASTExtraPlayerStateBorderland)
+---@field WinTeamID int32
+---@field ReviveFlowExtID int32
+---@field ReviveTlogID int32
+---@field OnBorderPlayerKilled ULuaMulticastDelegateOnBorderPlayerKilled
+---@field SetBorderPlayerView ULuaMulticastDelegateSetBorderPlayerView
+---@field AdvanceReviveTime float
+---@field DelayOBTime float
+---@field ReviveChaInfos ULuaMapHelper
+---@field MatchDurationTime int32

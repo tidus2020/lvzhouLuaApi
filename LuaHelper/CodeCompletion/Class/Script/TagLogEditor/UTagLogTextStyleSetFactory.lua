@@ -1,0 +1,1 @@
+---@class UTagLogTextStyleSetFactory:UFactory

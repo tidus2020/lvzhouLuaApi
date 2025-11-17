@@ -1,0 +1,2 @@
+---@class UCustomCondition_HoldingWeapon:UUAESkillCondition
+---@field CheckSlot ESurviveWeaponPropSlot

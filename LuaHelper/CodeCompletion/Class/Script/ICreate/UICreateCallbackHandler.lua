@@ -1,0 +1,6 @@
+---@class UICreateCallbackHandler:UObject
+---@field OnQuerySettingsDone:fun(Success:bool,Settings:FString)
+---@field OnHighlightGenerated:fun(Highlight:FString)
+---@field OnSettingsChanged:fun(Setting:FString)
+---@field OnChannelClosed:fun()
+---@field OnChannelConnected:fun(ErrorCode:EICreateErrorCode)

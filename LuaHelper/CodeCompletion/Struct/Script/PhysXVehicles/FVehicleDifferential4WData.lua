@@ -1,0 +1,8 @@
+---@class FVehicleDifferential4WData
+---@field DifferentialType EVehicleDifferential4W
+---@field FrontRearSplit float
+---@field FrontLeftRightSplit float
+---@field RearLeftRightSplit float
+---@field CentreBias float
+---@field FrontBias float
+---@field RearBias float

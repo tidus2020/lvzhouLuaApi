@@ -1,0 +1,2 @@
+---@class FConstructionObjectData
+---@field InstanceIdList ULuaArrayHelper

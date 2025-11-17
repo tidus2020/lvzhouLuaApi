@@ -1,0 +1,8 @@
+---@class FDSBigWorldBaseInfo
+---@field ItemList ULuaArrayHelper
+---@field UGCVirtualItemList ULuaArrayHelper
+---@field ItemAdditionPropertiesList ULuaArrayHelper
+---@field TaskList ULuaArrayHelper
+---@field NeedRefreshDaily bool
+---@field NeedRefreshWeekly bool
+---@field BigworldTitle int32

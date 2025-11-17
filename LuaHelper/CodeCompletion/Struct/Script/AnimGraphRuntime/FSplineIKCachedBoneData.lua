@@ -1,0 +1,3 @@
+---@class FSplineIKCachedBoneData
+---@field Bone FBoneReference
+---@field RefSkeletonIndex int32

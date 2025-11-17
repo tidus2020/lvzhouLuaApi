@@ -1,0 +1,3 @@
+---@class FScalarParamFloat
+---@field ScalarParamName FName
+---@field Value FRange_Float

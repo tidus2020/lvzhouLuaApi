@@ -1,0 +1,23 @@
+---@class UBattleSceneAvatarDisplayPoseComponent:UAvatarDisplayPoseComponent
+---@field GetAvatarMvpShowSetting:fun(Settings:FAvatarMVPShowSetting):bool,FAvatarMVPShowSetting
+---@field SetPoseStreamingTextureMipOffset:fun(NewMipOffset:int32,SizeLimited:bool)
+---@field GetDisplayAvatar:fun():UCharacterAvatarComponent
+---@field GetAvatarPoseDisplayInfo:fun(ReturnValue:FBattleSceneAvatarDisplayInfo)
+---@field PlayPoseAnimMontage:fun(InAnimMontage:UAnimMontage,InPlayRate:float,StartSectionName:FName)
+---@field OnCharacterPlayEmote:fun(InPlayEmoteID:int32)
+---@field MatchCharacter:fun(InPlayerName:FString):bool
+---@field IsValidDisplayInfo:fun(InDisplayInfo:FBattleSceneAvatarDisplayInfo):bool
+---@field ClearDisplayAvatar:fun()
+---@field EquipWeaponForDisplayAvatar:fun()
+---@field EquipClothingForDisplayAvatar:fun(IsEnableAvatarEmote:bool)
+---@field GetAvatarGender:fun():int32
+---@field InitDisplayAvatar:fun(BattleAvatarDisplayInfo:FBattleSceneAvatarDisplayInfo,IsEnableAvatarEmote:bool,NewMipOffset:int32,SizeLimited:bool)
+---@field UnPossessPosePosition:fun()
+---@field PossessPosePosition:fun()
+---@field IsPosePositiontPossessed:fun():bool
+---@field MVPShowSetting FAvatarMVPShowSetting
+---@field DisplayAvatarItemFilterList ULuaArrayHelper
+---@field TargetPlayerState ASTExtraPlayerState
+---@field AvatarDisplayInfo FBattleSceneAvatarDisplayInfo
+---@field DisplayAvatar UCharacterAvatarComponent
+---@field bTestPoseComponent bool

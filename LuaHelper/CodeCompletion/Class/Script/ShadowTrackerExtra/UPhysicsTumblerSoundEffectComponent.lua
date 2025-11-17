@@ -1,0 +1,12 @@
+---@class UPhysicsTumblerSoundEffectComponent:UActorComponent
+---@field SetWalkableFloorAngle:fun(InWalkableFloorAngle:float)
+---@field OnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field ShakeSound UAkAudioEvent
+---@field ShakeSoundRangeName FString
+---@field ShakeSoundRange float
+---@field ShakeSoundAngularVelocityName FString
+---@field ShakeSoundEventID int32
+---@field WalkableFloorAngle float
+---@field WalkableFloorZ float
+---@field OnGroundFrameCounter uint64
+---@field AKComp UAkComponent

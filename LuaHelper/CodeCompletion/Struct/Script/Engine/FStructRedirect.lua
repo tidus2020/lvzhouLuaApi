@@ -1,0 +1,3 @@
+---@class FStructRedirect
+---@field OldStructName FName
+---@field NewStructName FName

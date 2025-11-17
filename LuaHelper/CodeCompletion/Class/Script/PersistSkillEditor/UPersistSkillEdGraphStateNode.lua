@@ -1,0 +1,6 @@
+---@class UPersistSkillEdGraphStateNode:UPersistSkillEdGraphNode
+---@field StateName FName
+---@field bEntryState bool
+---@field Loop bool
+---@field PlayRate float
+---@field CachedStateName FName

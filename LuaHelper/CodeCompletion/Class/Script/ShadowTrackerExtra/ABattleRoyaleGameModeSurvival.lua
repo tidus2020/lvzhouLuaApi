@@ -1,0 +1,7 @@
+---@class ABattleRoyaleGameModeSurvival:ABattleRoyaleGameModeZombie
+---@field GetRemainHelicopterNum:fun():int32
+---@field HelicopterGone:fun(HelicopterID:int32)
+---@field IsAllHelicopterGone:fun():bool
+---@field IsAnyTeammateEscaped:fun(TeamID:int32):bool
+---@field TotalHelicopterNum int32
+---@field RemainHelicopterNum int32

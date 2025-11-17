@@ -1,0 +1,2 @@
+---@class UInt32Binding:UPropertyBinding
+---@field GetValue:fun():int32

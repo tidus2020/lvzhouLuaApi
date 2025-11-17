@@ -1,0 +1,2 @@
+---@class USTVehicleWheelDustConfig:UDataAsset
+---@field WheelDusts ULuaArrayHelper

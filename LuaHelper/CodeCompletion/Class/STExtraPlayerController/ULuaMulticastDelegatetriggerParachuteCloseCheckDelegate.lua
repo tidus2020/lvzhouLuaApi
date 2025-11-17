@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerParachuteCloseCheckDelegate
+---@field Add:fun(Callback:fun(nowCharacter:ASTExtraBaseCharacter,posVector:FVector,showTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowCharacter:ASTExtraBaseCharacter,posVector:FVector,showTime:float),DelegateWrapper:UObject)

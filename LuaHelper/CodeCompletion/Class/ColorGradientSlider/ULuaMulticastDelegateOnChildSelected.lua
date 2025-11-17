@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChildSelected
+---@field Add:fun(Callback:fun(Idx:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Idx:int32),DelegateWrapper:UObject)

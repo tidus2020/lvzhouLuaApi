@@ -1,0 +1,3 @@
+---@class UBehaviorTreeGraph:UAIGraph
+---@field ModCounter int32
+---@field bIsUsingModCounter bool

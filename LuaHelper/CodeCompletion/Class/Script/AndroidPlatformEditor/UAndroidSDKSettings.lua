@@ -1,0 +1,7 @@
+---@class UAndroidSDKSettings:UObject
+---@field SDKPath FDirectoryPath
+---@field NDKPath FDirectoryPath
+---@field ANTPath FDirectoryPath
+---@field JavaPath FDirectoryPath
+---@field SDKAPILevel FString
+---@field NDKAPILevel FString

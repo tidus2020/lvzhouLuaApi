@@ -1,0 +1,6 @@
+---@class EPerspectiveTypes
+---@field None int32
+---@field ShootDamage int32
+---@field SkillDetectGun int32
+---@field ReconDrone int32
+---@field SkillLifeDetector int32

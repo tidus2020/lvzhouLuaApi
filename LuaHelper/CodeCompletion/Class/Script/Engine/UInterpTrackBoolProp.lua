@@ -1,0 +1,3 @@
+---@class UInterpTrackBoolProp:UInterpTrack
+---@field BoolTrack ULuaArrayHelper
+---@field PropertyName FName

@@ -1,0 +1,6 @@
+---@class FSTExtraVehicleReplaceSubAnimConfig
+---@field SlotName FName
+---@field FromClass UClass
+---@field ToClass UClass
+---@field BlendInTime float
+---@field BlendOutTime float

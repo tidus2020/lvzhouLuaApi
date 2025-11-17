@@ -1,0 +1,2 @@
+---@class UWST_Float:UWigetSkinType
+---@field Value float

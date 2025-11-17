@@ -1,0 +1,2 @@
+---@class UTextTextureAtlas:UObject
+---@field TextAtlases ULuaArrayHelper

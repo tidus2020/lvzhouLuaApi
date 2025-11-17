@@ -1,0 +1,4 @@
+---@class EVirtualJoystickState
+---@field EVJS_None int32
+---@field EVJS_Left int32
+---@field EVJS_Right int32

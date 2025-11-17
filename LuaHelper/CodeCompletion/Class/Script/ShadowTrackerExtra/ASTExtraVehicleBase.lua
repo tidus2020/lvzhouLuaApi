@@ -1,0 +1,1271 @@
+---@class ASTExtraVehicleBase:APawn
+---@field CheckBeforeReqEnterVehicle:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bIsFriendWithVehicleOwnerClient:bool,InSeatIndex:int32):bool
+---@field GetBoostModifier:fun():float
+---@field SetShapeTransform:fun(ShapeIndex:int32,Transform:FTransform)
+---@field OnRep_ReplicatedTrailerMovement:fun()
+---@field GetHeadVehicle:fun():ASTExtraVehicleBase
+---@field GetTrailerVehicle:fun():ASTExtraTrailerVehicle
+---@field CehckCanConnectHeadVehicle:fun():bool
+---@field CheckCanConnectTrailerVehicle:fun():bool
+---@field GetVehicleCanPickUpItemList:fun():ULuaArrayHelper
+---@field CheckVehicleCanPickUpItem:fun(Character:ASTExtraBaseCharacter):bool
+---@field CheckVehicleCanOpenDoor:fun():bool
+---@field UpdateBaseVelocity:fun(fDeltaTime:float)
+---@field ComputeFloor:fun(OutFloorResult:FHitResult):FHitResult
+---@field ShouldEnableVehicleMovablePlatformAdapter:fun():bool
+---@field GetMovablePlatformVehAdapter:fun():UMovablePlatformVehBaseAdapter
+---@field GetVehicleSkillManagerComp:fun():UVehicleSkillManagerComponent
+---@field IsRepairingByRepairBox:fun():bool
+---@field SetRepairingByRepairBox:fun(InIsRepairingByRepairBox:bool)
+---@field OnUnhookedByTrailer:fun(Trailer:ASTExtraVehicleBase)
+---@field OnHookedByTrailer:fun(Trailer:ASTExtraVehicleBase)
+---@field ShouldActiveTrailer:fun():bool
+---@field ClientModifyVehicleVelocity:fun(LinearVelocity:FVector)
+---@field ServerModifyVehicleVelocity:fun(LinearVelocity:FVector)
+---@field ClientClearVehicleHorizontalVelocity:fun()
+---@field ServerClearVehicleHorizontalVelocity:fun()
+---@field OnTouchMove:fun(Yaw:float,Pitch:float)
+---@field SetMeshOutlineAndOcclusion:fun(OutlineActive:bool,OcclusionActive:bool,OutlineColor:FLinearColor,OcclusionColor:FLinearColor,OutlineThickness:float)
+---@field CloseVehicleOutLine:fun()
+---@field OpenVehicleOutLine:fun()
+---@field OnRep_RepVehicleOutLineDataChanged:fun()
+---@field ServerCloseVehicleOutLineData:fun()
+---@field ServerSetVehicleOutLineData:fun(VehicleOutLineData:FVehicleOutLineAndOcclusionDataData)
+---@field GetEnableVehicleTriggerBox:fun():bool
+---@field SetEnableVehicleTriggerBox:fun(bEnable:bool)
+---@field BPOverideTriggerBoxCollisionConfig:fun()
+---@field GetVehicleTriggerBox:fun():UVehicleDestructibleBox
+---@field GenerateDestructibleTriggerBoxDataEditor:fun()
+---@field OnFixShapeFilterAndFlag:fun()
+---@field AllowTriggerDeformEffect:fun(Origin:FVector,EffectRange:float):bool
+---@field TriggerDeformEffect:fun(Origin:FVector,EffectRange:float)
+---@field UpdateVehicleCommonDoRepOnce:fun()
+---@field OnRep_CommonComponent_Fuel:fun()
+---@field VehicleEscalatorCustomSweep:fun(DeltaTeleport:FVector):bool,FVector
+---@field GetVehicleCollisionShapeBP:fun():ULuaArrayHelper
+---@field OnRep_RepVehicleEscalatorData:fun()
+---@field OnVehicleOverlapWithEscalator:fun(Direction:FVector,Acceleration:float)
+---@field BPOnVehicleAvatorAsyncLoadingFinishFunction:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnVehicleAvatorAsyncLoadingFinishFunction:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field IsEnableGyroInputs:fun():bool
+---@field CloseAllEffectAndAudioAfterVehicleDestroy:fun()
+---@field SetCustomPhysicsMaterialToShapes:fun()
+---@field SetPhysicsMaterialToShape:fun(ShapeIndex:int32,PSimpleMat:UPhysicalMaterial,ComplexPhysMats:ULuaArrayHelper)
+---@field TickSupplyState:fun(fDeltaTime:float)
+---@field ExitVehicleSupplyRegion:fun()
+---@field EnterVehicleSupplyRegion:fun(fRecoverHpPer:float,fHPRecoverCD:float,fSupplyEffectTime:float,fMoveDisSquLimit:float)
+---@field OnRep_VehicleSupplyChanged:fun()
+---@field CanUseWeapon:fun(SeatIndex:int32,IsUse:bool):bool
+---@field SetPxShapeFlagByCollisionEnableTypeWithShapeIndex:fun(ShapeIndex:int32,CollisionEnableType:ECollisionEnabled)
+---@field GetVehicleBaseHitResult:fun(Hit:FHitResult):FHitResult
+---@field CheckCanVehicleShowDynamicPendant:fun():bool
+---@field UpdateVehicleShowDynamicPendantUI:fun()
+---@field ClientSetVehicleShowDynamicPendant:fun(Show:bool)
+---@field MulticastVehicleShowDynamicPendant:fun(Show:bool)
+---@field ReqVehicleShowDynamicPendant:fun(Show:bool)
+---@field OnRep_bEnableVehicleShowDynamicPendant:fun()
+---@field EnableVehicleShowDynamicPendant:fun(Enable:bool)
+---@field TickChangeHolographicEffectMaterialValue:fun(DeltaTime:float)
+---@field SetHolographicEffectMaterialValue:fun(Value:float)
+---@field GetHolographicEffectMaterialDMI:fun():UMaterialInstanceDynamic
+---@field OnRep_HolographicEffectMaterialTargetValueWrapper:fun()
+---@field SetHolographicEffectMaterialTargetValueWithWrapper:fun(TargetValueWrapper:FHolographicEffectMaterialTargetValueWrapper)
+---@field SetHolographicEffectMaterialTargetValue:fun(TargetValue:float)
+---@field EnableVehicleDissolveEffect:fun(Enable:bool)
+---@field VehicleStopHolographicEffect:fun()
+---@field MulticastVehicleStopHolographicEffect:fun()
+---@field UpdateVehicleShowHolographicEffectUI:fun()
+---@field OnRep_bEnableVehicleShowHolographicEffect:fun()
+---@field SetVehicleShowHolographicEffectCurCD:fun(CurCD:float)
+---@field EnableVehicleShowHolographicEffect:fun(Enable:bool)
+---@field CheckCanVehicleShowHolographicEffect:fun():bool
+---@field ReceiveVehicleShowHolographicEffect:fun(AvatarSpecificID:int32)
+---@field MulticastVehicleShowHolographicEffect:fun(AvatarSpecificID:int32)
+---@field ReqVehicleShowHolographicEffect:fun()
+---@field IsSiblingAvatarSwitch:fun(NewAvatarID:int32):bool
+---@field IsOnMasterSiblingAvatar:fun():bool
+---@field IsOnAnySiblingAvatar:fun():bool
+---@field GetVehicleSwappingSiblingAvatarCurCD:fun():float
+---@field GetVehicleSwappingSiblingAvatarCD:fun():float
+---@field CheckCanVehicleSwapToSiblingAvatar:fun():bool
+---@field ReqVehicleSwapToSiblingAvatar:fun()
+---@field UpdateVehicleShowSwappingSiblingAvatarUI:fun()
+---@field VehicleSelfExplode:fun(bShouldCauseExplodeDamage:bool)
+---@field GetVehicleParachuteAttachActor:fun():UChildActorComponent
+---@field ClientProcessParachuteStateChanged:fun(InVehicleParachuteState:EVehicleParachuteState)
+---@field BroadcastParachuteStateChanged:fun(InVehicleParachuteState:EVehicleParachuteState)
+---@field SetVehicleParachuteState:fun(InVehicleParachuteState:EVehicleParachuteState)
+---@field OnRep_VehicleParachuteState:fun()
+---@field SetVehicleHasBeenDriveState:fun(InState:bool)
+---@field GetAttachToVehicle:fun():ASTExtraVehicleBase
+---@field HandleInstigatorClientSyncDamagePackage:fun(DamagePackage:FSyncInstigatorDamagePackage_VictimTarget,InstigatorPC:ASTExtraPlayerController)
+---@field StartOrStopRepairVehicle:fun(bIsRepairing:bool)
+---@field OnVehiclePartStateChanged:fun(PartName:EVehiclePartName,IsDestroied:bool)
+---@field ClientDestroyWindow:fun(BoneName:FName)
+---@field DestroyWindow:fun(WindowIndex:int32)
+---@field OnClientWindowsStateChanged:fun(WindowIndex:int32,WindowState:ESTExtraVehicleWindowState)
+---@field OnRep_ReplicatedWindowsState:fun()
+---@field BroadcastClientWindowBreakEffect:fun(WindowIndex:int32)
+---@field SetWindowMatParam:fun(WindowIndex:int32,Value:float)
+---@field GetWindowIndexBySeat:fun(SeatIndex:int32):int32
+---@field TryLowerWindow:fun(SeatIndex:int32)
+---@field TryRaiseWindow:fun(SeatIndex:int32)
+---@field GetVehTransformForPlayerVehAnim:fun():FTransform
+---@field GetExcavatorComponent:fun():UExcavatorComponent
+---@field GetFollowVehicleComp:fun():UFollowVehicleBaseComponent
+---@field GetVehicleFollowingSelf:fun():ASTExtraVehicleBase
+---@field SetVehicleFollowingSelf:fun(InVehicle:ASTExtraVehicleBase)
+---@field GetVehicleAttachToVehicleComp:fun():UVehicleAttachToVehicleComponent
+---@field TransformAttachedToVehicleShape:fun(NewTransform:FTransform)
+---@field GetVehicleAttachToSelf:fun():ASTExtraVehicleBase
+---@field SetVehicleAttachToSelf:fun(InVehicle:ASTExtraVehicleBase)
+---@field GetShouldUpdateVehicleAttachToSelfShapesTransform:fun():bool
+---@field GetShouldUpdateAttachToVehicleShapesTransform:fun():bool
+---@field GetVehicleAttachToSelfShapesLocation:fun(Init:bool):FVector
+---@field GetAttachedToVehicleShapesLocation:fun(Init:bool):FVector
+---@field GetVehicleAttachToSelfShapesRotator:fun(Init:bool):FRotator
+---@field GetAttachedToVehicleShapesRotator:fun(Init:bool):FRotator
+---@field ModifyAttachedToVehicleShapeCollisionAndQueryFlag:fun(Enable:bool)
+---@field SetAttachedCameraOffsetEnable:fun(Enable:bool)
+---@field OnRep_VehicleAttachToSelfInfo:fun()
+---@field BPPlay3DAudioAtLocation:fun(EventName:FString)
+---@field Play3DAudioAtLocation:fun(EventName:FString)
+---@field SetVehicleReplicatedBase:fun(BaseComp:UPrimitiveComponent)
+---@field GetVehicleReplicatedBaseActor:fun():AActor
+---@field GetVehicleReplicatedBase:fun():UPrimitiveComponent
+---@field OnRep_ReplicatedBasedMovementBP:fun()
+---@field OnRep_ReplicatedBasedMovement:fun()
+---@field CheckMobilePlatform:fun()
+---@field OnPawnWarning:fun()
+---@field SetCruiseControlState:fun(enState:ESTExtraVehicleCruiseControlState)
+---@field IsEnableCruiseControl:fun():bool
+---@field GetCruiseControlState:fun():ESTExtraVehicleCruiseControlState
+---@field DsiableCruiseControl:fun()
+---@field StopCruiseControl:fun()
+---@field OnAfterOverrideVehiclePhyX:fun()
+---@field GetFxSpawnRotator:fun(nIndex:int32):FRotator
+---@field GetFxSpawnLocation:fun(nIndex:int32):FVector
+---@field CanAssignVehiclePer:fun():bool
+---@field BP_BisUseCompReplicatorOpt:fun():bool
+---@field GetWheelOnLandNumAtBigWorld:fun():int32
+---@field GetWheelOnLandAtBigWorld:fun(Index:int32):bool
+---@field GetInAirAtBigWorld:fun():bool
+---@field GetInWaterAtBigWorld:fun():bool
+---@field GetIsAllWheelsInAir:fun():bool
+---@field ManualSerializeMovementsForFRR:fun()
+---@field InVirtualControlMode:fun():bool
+---@field GetControllerPlayerStartTime:fun():float
+---@field GetControllerPlayerKeyInt64:fun():int64
+---@field GetDriverLeaveVelocity:fun():float
+---@field SetDriverLeaveVelocity:fun(LeaveVelocity:float)
+---@field GetDriverLeaveTime:fun():float
+---@field SetDriverLeaveTimeAndPlayerKey:fun(LeaveTime:float,LastDriverKey:int64)
+---@field GetLastDriverPlayerKey:fun():int64
+---@field OnOldHitEvent:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnNewHitEvent:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field GetDriverAniTimer:fun():float
+---@field CheckVehicleOverVelocity:fun()
+---@field OnRep_VehicleUID:fun()
+---@field GetCharacterMeshClipDatas:fun():ULuaArrayHelper
+---@field DrawDebugPostReceivePhysicState:fun()
+---@field CheckVehicleCanPickUp:fun():bool
+---@field OnDrawDebugInfo:fun()
+---@field GetAssignDriverPlayerKeyInt64:fun():int64
+---@field GetLockedVehicleStatus:fun():ESTExtraLockedVehicleStatus
+---@field OnRep_AssignCampId:fun()
+---@field GetAssignVehicleCampID:fun():uint8
+---@field GetAssignDriverUid:fun():FString
+---@field AssignVehicleLockStatus:fun(StrangerToLockedVehiclePer:ESTExtraLockedVehicleStatus):bool
+---@field AssignVehicleCampID:fun(VehicleCampID:uint8):bool
+---@field AssignVehicleDriver:fun(DriverPlayerKey:int32,strDriverUid:FString,bIsCanDriverAssignVehicle:bool,StrangerToLockedVehiclePer:ESTExtraLockedVehicleStatus):bool
+---@field ProcessServerPreventPenetratingTLog:fun(curVehicleCenter:FVector)
+---@field ProcessServerValidTransformUnderTerrain:fun()
+---@field ProcessServerPeneTerrainProtectionTLog:fun()
+---@field ClientSetLinearVelocity:fun(NewVel:FVector)
+---@field CallingByPlayer:fun(player:ASTExtraCharacter):ECallingVehicleResult
+---@field GetLinearVelocity:fun():FVector
+---@field StopAutoDriving:fun()
+---@field CanAutoDrivingNoDriver:fun():bool
+---@field CanAutoDriving:fun():bool
+---@field HasAutoDriveTarget:fun():bool
+---@field IsAutoDriving:fun():bool
+---@field GetVehicleAIComponent:fun():UVehicleAIComponent
+---@field UGC_OnVehicleExitEvent:fun(Character:ASTExtraPlayerCharacter) @ 玩家离开载具事件;生效范围CS;@param Character 乘客
+---@field UGC_OnVehicleEnterEvent:fun(IsSucc:bool,Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType) @ 玩家进入载具事件;生效范围CS;@param IsSucc 上车是否成功;@param Character 乘客;@param SeatType 座位类型
+---@field ModifyVehicleDamage:fun(Damage:float,DamageType:int32,EventInstigator:AController,DamageCauser:AActor):float
+---@field OverrideDamageValueWhenTakeDamage:fun(Damage:float,DamageType:int32,EventInstigator:AController,DamageCauser:AActor):float
+---@field SetVehicleHP:fun(hp:float)
+---@field SetVehicleHPMax:fun(maxhp:float)
+---@field GetVehicleHP:fun():float
+---@field GetVehicleHPMax:fun():float
+---@field SetVehicleFuel:fun(fuel:float)
+---@field SetVehicleFuelMax:fun(maxfuel:float)
+---@field GetVehicleFuel:fun():float
+---@field GetVehicleFuelMax:fun():float
+---@field VehicleSetCanUseSeat:fun(SeatType:ESTExtraVehicleSeatType):bool
+---@field VehicleSetIsSeatAvailableWithDriverShootSeat:fun(SeatType:ESTExtraVehicleSeatType,PlayCharacter:ASTExtraPlayerCharacter):bool
+---@field VehicleSetIsSeatAvailable:fun(SeatType:ESTExtraVehicleSeatType):bool
+---@field RecalculateVehicleSet:fun(bMustAllocate:bool)
+---@field BP_CalculateVehiclesInVehicleSet:fun():ULuaArrayHelper
+---@field CanUseSeat:fun(SeatType:ESTExtraVehicleSeatType,InSeatIndex:int32):bool
+---@field GetSeatType:fun(index:int32):ESTExtraVehicleSeatType
+---@field GetSeatState:fun(index:int32):bool
+---@field GetInUseSeatNum:fun():int32
+---@field GetSeatNum:fun():int32
+---@field GetWheelHP:fun(index:int32):float
+---@field GetWheelNum:fun():int32
+---@field GetVehicleMaxVelocity:fun():float
+---@field CheckNeedVehicleTick:fun(DeltaTime:float):bool
+---@field GetLastReqChangeVehicleSkinPlayerKey:fun():int64
+---@field SetLastReqChangeVehicleSkinPlayerKey:fun(PlayerKey:int64)
+---@field OnRep_LastReqChangeVehicleSkinPlayerKey:fun()
+---@field OnAnimListLoaded:fun()
+---@field SetPhysActiveTimerFunc:fun()
+---@field SetPhysActive:fun(bActive:bool,Delay:float)
+---@field SafeSleepVehicle:fun()
+---@field ServerSetVehicleWeaponTarget:fun(VehicleWeapon:AVehicleShootWeapon,TargetLoc:FVector)
+---@field SetVehicleWeaponTarget:fun(VehicleWeapon:AVehicleShootWeapon,TargetLoc:FVector)
+---@field ServerStopFireVehicleWeapon:fun(VehicleWeapon:AVehicleShootWeapon)
+---@field StopFireVehicleWeapon:fun(VehicleWeapon:AVehicleShootWeapon)
+---@field StartFireVehicleWeapon:fun(VehicleWeapon:AVehicleShootWeapon,Character:ASTExtraPlayerCharacter)
+---@field GetVehicleWeaponsOnSeats:fun(SeatID:int32):ULuaArrayHelper
+---@field GetAllVehicleWeaponList:fun(OutList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetVehicleWeapon:fun(SeatID:int32,WeaponListID:int32):AVehicleShootWeapon
+---@field SetInHouseSpawn:fun(NewValue:bool)
+---@field OnRep_bInHouseSpawn:fun()
+---@field K2_SetLinkedMeshConstraint:fun(IsContraint:bool)
+---@field K2_GetLinkedComp:fun():USkeletalMeshComponent
+---@field BPOnPawnStandingOn:fun(InPawn:APawn,IsStartStanding:bool)
+---@field BPOnCharacterStandingOn:fun(InPlayerCharacter:ASTExtraBaseCharacter,IsStartStanding:bool)
+---@field IsPhysAwake:fun(enableCache:bool):bool
+---@field OnRep_EngineStatic:fun()
+---@field IsEngineStaticState:fun():bool
+---@field SetEngineStaticState:fun(state:bool)
+---@field TryCheckSimulatePhysics:fun()
+---@field OnRep_FrozenStatic:fun()
+---@field CheckNeedFrozenVehicle:fun()
+---@field IsFrozenStaticState:fun():bool
+---@field SetFrozenStaticState:fun(state:bool)
+---@field GetVehicleStatesLeftTime:fun(id:int32):float
+---@field HasVehicleStates:fun(id:int32,srcVehicleStatesData:int32):bool
+---@field SetVehicleStates:fun(id:int32,bEnable:bool,fTime:float,playercontroller:AController)
+---@field IsElectronic_Failure:fun():bool
+---@field ShowTips_Electronic_Failure:fun()
+---@field GetFlyMoveUpRate:fun():float
+---@field GetFlyMoveRightRate:fun():float
+---@field GetFlyMoveForwardRate:fun():float
+---@field ResetJoystickMove:fun()
+---@field SetJoystickMoveVelocity:fun(moveVelocity:FVector2D)
+---@field SetUAVOperateState:fun(newState:ESTExtraUAVVehicleOperateState)
+---@field OnRep_ServerLastReplicatedServer:fun()
+---@field ApplayAvatarCustomData:fun(ItemHandle:UBattleItemHandleBase)
+---@field CheckCharacterCanLeanOut:fun(InPlayerCharacter:ASTExtraBaseCharacter):bool
+---@field HandleOnVehicleAvatarDataCopied:fun()
+---@field LoadPendantParticle:fun()
+---@field AutoLoadEffect:fun()
+---@field ActiveEffectAsyncOneShot:fun(ParticleWrapper:FParticleSoftWrapper)
+---@field IsActiveEffect:fun(EffectName:FName):bool
+---@field DeactiveEffect:fun(EffectName:FName)
+---@field SpawnUnattachedEffectAsync:fun(EffectName:FName)
+---@field GetEffectComp:fun(EffectName:FName,Index:int32):UParticleSystemComponent
+---@field UpdateEffectParam:fun(EffectName:FName,ParamName:FName,Value:FVector)
+---@field ActiveEffectAsync:fun(EffectName:FName)
+---@field ActiveEffect:fun(EffectName:FName)
+---@field CanBeSeekAndLocked:fun(TargetComponent:USeekAndLockWeaponComponent):bool
+---@field OnVehicleDestorySpawnInBigworld:fun()
+---@field GetVehicleOperationUIMode:fun(GUIType:int32):int32
+---@field GetSkillExtraUIList:fun():ULuaArrayHelper
+---@field GetExpiredFuelConsumeFactor:fun():float
+---@field OnRep_DSDestroyedTime:fun()
+---@field OnRep_DSSpawnTime:fun()
+---@field BroadCastExitVehicleEvent:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field BroadCastEnterVehicleEvent:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field GetItemHandle:fun():UBattleItemHandleBase
+---@field RegisterItemHandle:fun(BindingHandle:UBattleItemHandleBase)
+---@field ShouldShowParticleConsiderVehicleInSmoke:fun(ParticleWrapper:FParticleSoftWrapper):bool
+---@field ShouldShowParticleByCurrentPlayer:fun():bool
+---@field RefreshNeedCheckInSmokeGrenade:fun()
+---@field RefreshParticleVisibility:fun(SoftWrapper:FParticleSoftWrapper)
+---@field RefreshAllParticlesVisibility:fun(ForceCheckInSmokeGrenade:bool)
+---@field SetVehicleCustomLicensePlateNameAndNum:fun(InCustomVehicleLicensePlateName:FString,InCustomVehicleLicensePlateNum:FString,InPendantHandleFront:UBattleItemHandleBase,InEVehicleAvatarSlot:int32)
+---@field SetVehicleCustomName:fun(InCustomVehicleName:FString,InVehicleHandle:UBattleItemHandleBase)
+---@field CheckHaveSpecialAttachActor:fun():bool
+---@field HandleSeekLockRocketExplodedOnServer:fun()
+---@field HandleLocalPlayerDeadth:fun(Player:ASTExtraBaseCharacter)
+---@field CheckEnableHoldCurrentWeaponEX:fun(Weapon:ASTExtraWeapon):bool
+---@field VehicleHandlePlayerLeaveRequest:fun(Player:ASTExtraPlayerCharacter,SeatIndex:int32):bool
+---@field CanLeaveVehicle:fun():bool
+---@field HandleLocalPlayerLeaveVehicle:fun(Player:ASTExtraPlayerCharacter)
+---@field HandleLocalPlayerEnterVehicle:fun(Player:ASTExtraPlayerCharacter)
+---@field NeedLowFrequencyTick:fun(DeltaTime:float,OutDeltaTime:float):bool,float
+---@field OnPlayerActiveRegionsChanged:fun(bEnter:bool)
+---@field UpdateOutline:fun()
+---@field SendTriggerEventToServer:fun(VTComp:UVehicleTriggerComponent)
+---@field SetDMIParamNativeEvent:fun(ParamName:FName,Value:float)
+---@field SetAvatarMID:fun(MatDMI:UMaterialInterface)
+---@field GetVehicleAvatar:fun():UVehicleAvatarComponent
+---@field IsUsingScopeModel:fun():bool
+---@field IsUsingFPPModel:fun():bool
+---@field PostLoadMesh:fun()
+---@field EnterScopeVehicle:fun()
+---@field ExitFPPVehicle:fun()
+---@field EnterFPPVehicle:fun()
+---@field SendVehicleInUnderWaterChangedTimeToServer:fun()
+---@field SendVehicleInAirChangedTimeToServer:fun()
+---@field DelayForceServerAuthorizeTimerFunc:fun()
+---@field TickRemoveVehicleBecauseDestory:fun(DeltaTime:float):bool
+---@field DestroyAndRespawnSelf:fun()
+---@field TickVehicleInWall:fun(DeltaTime:float):bool
+---@field CheckClientPenetratingInternal:fun(DeltaTime:float,TestLoc:FVector,TestRot:FRotator):bool
+---@field CheckClientPenetrating:fun(DeltaTime:float):bool
+---@field GetServerPreventValidTransform:fun(lastVehicleCenterTemp:FVector,lastVehicleTransTemp:FTransform):FVector:FTransform
+---@field ForceTickServerPreventPenetrating:fun(bQueryOnly:bool):bool
+---@field ServerClearSpeed:fun()
+---@field GetServerRelativePreventCenter_RelativeLocationPenetrating:fun():FVector
+---@field GetServerPreventCenter:fun():FVector
+---@field IsCharacterMovetoVehicleSeatStraight:fun(InCharacter:ASTExtraPlayerCharacter,SeatIdx:int32):bool
+---@field EndResolvingStuck:fun()
+---@field StartResolvingStuck:fun()
+---@field IsVehicleTurnOver:fun():bool
+---@field GetBuoyancyCompTickEnabled:fun():bool
+---@field GetDistanceToController:fun(PC:ASTExtraPlayerController,Squared:bool):float
+---@field CheckValidDisToMainController:fun(ThresholdDis:float):bool
+---@field IsSocketUseRootBody:fun(InSocketName:FName):bool
+---@field GetCustomSocketTransformComponentSpace:fun(InSocketName:FName,OutTrans:FTransform):bool,FTransform
+---@field GetBoneTransformComponentSpace:fun(BoneIndex:int32):FTransform
+---@field TickStuckRedeployTip:fun(DeltaTime:float)
+---@field DestroyVehicleSelf:fun()
+---@field GetVehicleCenter:fun():FVector
+---@field GetIdentityBoundsLocalPos:fun():FVector
+---@field GetIdentityBounds:fun():FBoxSphereBounds
+---@field GetIdentityBoundsExtent:fun():FVector
+---@field MultiCast_ApplyImpulse:fun(Origin:FVector,DamageOuterRadius:float,BaseMomentumMag:float)
+---@field IsInMidAir:fun():bool
+---@field OnRep_TeamID:fun()
+---@field SetTeamID:fun(NewTeamID:int32)
+---@field SetRideCheck:fun(bEnabled:bool)
+---@field ServerDetachEveryoneFromSeat:fun(Reason:FString)
+---@field GetCullWaterCapsule:fun(OutCapsulePointA:FVector,OutCapsulePointB:FVector,OutCullWaterCapsuleRadius:float,OutCullWaterCapsuleBlendWidth:float):FVector:FVector:float:float
+---@field BPOnVehicleExplosionInClient:fun()
+---@field BroadcastClientVehicleExplosionEffect:fun()
+---@field IsPassengerShouldPossesVehicle:fun():bool
+---@field CanShowBFVehicleWeaponOperationUI:fun():bool
+---@field IsDriverArmedVehicle:fun():bool
+---@field IsArmedVehicle:fun():bool
+---@field OnEntirelyUnderWaterChanged:fun(IsUnderWater:bool)
+---@field OnNotInWaterChanged:fun(IsNotInWater:bool)
+---@field IsNotInWater:fun():bool
+---@field IsEntirelyUnderWater:fun():bool
+---@field GetRotationInputDir:fun():FVector
+---@field GetVehicleForwardVector:fun():FVector
+---@field GetForwardSpeed:fun():float
+---@field ServerMoveTo:fun(bSetLocation:bool,newLocation:FVector,bSetRotation:bool,newRotation:FRotator)
+---@field CanUseHorn:fun():bool
+---@field ServerSetUsingHorn:fun(bUse:bool)
+---@field SetUsingHorn:fun(bUse:bool)
+---@field IsDestroyed:fun():bool
+---@field StartAirDrop:fun()
+---@field InitVehicle:fun(FuelPercent:int32,bEngineOn:bool,bInHouse:bool,SpawnByRegonActive:bool)
+---@field ClientOnVehicleHealthStateChangedNativeEvent:fun(HealthState:ESTExtraVehicleHealthState)
+---@field OnUpdateEffects:fun()
+---@field OnSetTailLightValue:fun(LightValue:float)
+---@field OnEngineStop:fun()
+---@field OnEngineStart:fun()
+---@field OnRep_IsVehicleSpringArmAutoReturn:fun()
+---@field OnRep_IsBoosting:fun()
+---@field OnRep_VehicleHealthState:fun()
+---@field OnRep_IsEngineStarted:fun()
+---@field BPGetIsEngineStarted:fun():bool
+---@field BPGetIsBoosting:fun():bool
+---@field OnHandBrakeChanged:fun()
+---@field OnBoostingChanged:fun()
+---@field ServerSetIsVehicleSpringArmAutoReturn:fun(bEnalbed:bool)
+---@field ServerSetAirControlB:fun(rate:float)
+---@field ServerSetAirControlF:fun(rate:float)
+---@field OnBoostingChanged_Internal:fun()
+---@field ServerSetBoosting:fun(bEnalbed:bool)
+---@field ClientReceiveComponentDamage:fun(Origin:FVector,HitBoneName:FName,ShotDirection:FVector,ImpactPoint:FVector,DamageOuterRadius:float,DamageEvent:FDamageEvent,DamageClassID:int32)
+---@field ServerSetDisableExitVehicle:fun(bEnable:bool)
+---@field CanCharacterExitVehicle:fun(SeatIndex:int32):bool
+---@field IsDisableExitVehicle:fun():bool
+---@field ServerSetEnableInputs:fun(bEnable:bool)
+---@field IsEnableInputs:fun():bool
+---@field ClearInputs:fun()
+---@field GetAirControlB:fun():float
+---@field GetAirControlF:fun():float
+---@field SetAirControlB:fun(rate:float)
+---@field SetAirControlF:fun(rate:float)
+---@field SetBoosting:fun(bEnalbed:bool)
+---@field SetHandBrake:fun(rate:float)
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field ActionMoveUp:fun(rate:float)
+---@field ActionMoveRight:fun(rate:float)
+---@field ActionMoveForward:fun(rate:float)
+---@field GetVehicleEnjoyVoice:fun():UVehicleEnjoyVoiceComponent
+---@field GetVehicleCommon:fun():UVehicleCommonComponent
+---@field GetMesh:fun():USkeletalMeshComponent
+---@field GetVehicleSeats:fun():UVehicleSeatComponent
+---@field AfterTick:fun(DeltaTime:float)
+---@field PostBeginPlay:fun()
+---@field AfterBeginPlay:fun()
+---@field CustomPostNetReceivePhysicState:fun(Loc:FVector,Rot:FRotator,LinVel:FVector,AngVel:FVector)
+---@field OnVehicleSprint:fun()
+---@field VehicleAirBackReleased:fun()
+---@field VehicleAirBackPressed:fun()
+---@field VehicleAirFowradReleased:fun()
+---@field VehicleAirFowradPressed:fun()
+---@field StopVehicleHorn:fun()
+---@field StartVehicleHorn:fun()
+---@field StopVehicleBoost:fun()
+---@field StartVehicleBoost:fun()
+---@field StopVehicleBrake:fun()
+---@field StartVehicleBrake:fun()
+---@field RegisterVehicleActionNames:fun(ActionNames:ULuaArrayHelper):ULuaArrayHelper
+---@field OnSetupPlayerInputComponentBP:fun()
+---@field TakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field SetActiveSpringArm:fun(bActive:bool)
+---@field GetVehicleSpringArmComponentFromBP:fun():UVehicleSpringArmComponent
+---@field GetVehicleSpringArmComponent:fun(bGetFromBP:bool):UVehicleSpringArmComponent
+---@field PlaySfxOneShot:fun(AkEvent:UAkAudioEvent)
+---@field SendClient_ForceUpdate_ControlRotationOnVehicle_SimulateViewData:fun()
+---@field OnRep_SimulateFreeCameraViewData:fun()
+---@field GetSimulateFreeCameraViewData:fun(ReturnValue:FVehicleSimViewData)
+---@field SetSimulateFreeCameraViewData:fun(InRotation:FRotator,FreeCamera:bool)
+---@field OnRep_SimulateViewData:fun()
+---@field GetSimulateViewData:fun(ReturnValue:FVehicleSimViewData)
+---@field SetSimulateViewData:fun(InRotation:FRotator,FreeCamera:bool)
+---@field OnRep_VehicleSyncFlag:fun()
+---@field GetVehicleSyncTag:fun():ESTExtraVehicleSyncState
+---@field SetVehicleSyncTag:fun(inVehicleSyncTag:ESTExtraVehicleSyncState)
+---@field BlueprintTickVehicleAudio:fun(DeltaTime:float)
+---@field MuteVehicleAudio:fun()
+---@field NeedTickVehicleAudio:fun(DeltaTime:float):bool
+---@field TryPlayingAudioEvent:fun():bool
+---@field SetVehicleAudioEffectiveState:fun(NewState:EVehicleAudioEffectiveState)
+---@field CallStopCarMusic:fun()
+---@field CallPlayCarMusicByIndex:fun(id:int32)
+---@field StopCarMusic:fun()
+---@field PlayCarMusicByIndex:fun(id:int32)
+---@field RefreshCarMusicConfigs:fun()
+---@field OnRep_CurMusicIndex:fun()
+---@field SetCurMusicIndex:fun(NewMusicIndex:int32)
+---@field OnClassLoad_VehicleSoundComp:fun(LoadClass:FSoftObjectPath)
+---@field OnRep_VehicleSoundComp:fun()
+---@field ServerResetToLastValidTransform:fun(PlayerKey:int64)
+---@field ResetToLastValidTransform_2Stuck:fun():bool
+---@field GMTestAddForce:fun(force:FVector)
+---@field GMTestSetPhysicsAngularVelocity:fun(X:float,Y:float,Z:float)
+---@field GMTestAddImpluse:fun(Impluse:FVector)
+---@field GMTestServerPreventPenetrating:fun(CheatLoc:FVector,CheatCenter:FVector)
+---@field GMTestPeneTerrainProtectionAndPreventPenetrating:fun()
+---@field GMTestPeneTerrainProtection:fun(CheatLoc:FVector,CheatCenter:FVector,CheatValidPos:FVector)
+---@field RecordValidTransform:fun()
+---@field RefreshBackPackItemData:fun()
+---@field OnRep_BackPackItemData:fun()
+---@field DisableMeshAllShapeFlag:fun(CollisonFlag:bool,QueryFlag:bool)
+---@field SetEnableVehicleEnter:fun(benable:bool)
+---@field SetDontConsumeFuel:fun(benable:bool)
+---@field SetDontDamage:fun(benable:bool)
+---@field GetEnableTickEnterSphereAsyncLoadRes:fun():bool
+---@field OnFreezeVehicleEvent:fun()
+---@field GetDistanceChangeInFrame:fun():float
+---@field IsMaskHidden:fun(TickMask:EVehicleForceTickAnimMask):bool
+---@field GetShouldForceTickVehicleAnimByMask:fun():bool
+---@field SetVehicleForceTickAnimMask:fun(bForceTick:bool,ForceTickAnimMask:EVehicleForceTickAnimMask)
+---@field GetIsSkelTicking:fun():bool
+---@field GetEnActiveTime:fun():float
+---@field HaveVehicleInput:fun():bool
+---@field GetFinalMoveUpRate:fun():float
+---@field GetFinalMoveRightRate:fun():float
+---@field GetFinalMoveForwardRate:fun():float
+---@field RecordFinalInputRate:fun()
+---@field GetHandBrakeRate:fun():float
+---@field GetMoveRightRate:fun():float
+---@field GetMoveForwardRate:fun():float
+---@field PrintStats:fun()
+---@field GetPassager:fun(SeatIndex:int32,ConsiderParentSeatIndex:bool):ASTExtraPlayerCharacter
+---@field GetDriverShoot:fun():ASTExtraPlayerCharacter
+---@field GetDriver:fun(ConsiderParentSeatIndex:bool):ASTExtraPlayerCharacter
+---@field VehicleJump:fun()
+---@field CanVehicleJump:fun():bool
+---@field NotDestroyWhenShutDown:fun():bool
+---@field IsLionDance:fun():bool
+---@field IsHorseVehicle:fun():bool
+---@field IsBattleship:fun():bool
+---@field IsAmphibiousVehicle:fun():bool
+---@field IsAirVehicle:fun():bool
+---@field IsUCAV:fun():bool
+---@field IsUAV:fun():bool
+---@field IsSnowboard:fun():bool
+---@field IsHelicopter:fun():bool
+---@field IsMotorglider:fun():bool
+---@field IsMotorbike:fun():bool
+---@field GetVehicleBaseType:fun():ESTExtraVehicleBaseType
+---@field SetVehcileCreateType:fun(type:int32)
+---@field SetSafeSpawnNew:fun(ab_IsSafeSpawnNew:bool)
+---@field SetSafeSpawn:fun(ab_IsSafeSpawn:bool)
+---@field IsInServerAuthorizeNew:fun():bool
+---@field DecreaseForceInServerAuthorizeTime:fun(DeltaTime:float)
+---@field AddForceInServerAuthorizeTime:fun(AddTime:float,Reason:FString):float
+---@field PrintTickLogInServerAuthorizeState:fun(DeltaTime:float)
+---@field GetRelativeMoveMgrComponent:fun():URelativeMoveMgrComponent
+---@field IsPlayerInVehicle:fun(Character:ASTExtraBaseCharacter,bGetBySocket:bool):bool
+---@field HasVehicleBegunPlay:fun():bool
+---@field SetCanUseVehicleBackpack:fun(InVehicleBackpack:bool)
+---@field GetCanUseVehicleBackpack:fun():bool
+---@field SetCanBoostSpeed:fun(CanBoostSpeed:bool)
+---@field GetCanBoostSpeed:fun():bool
+---@field SetFuelConsumptionModifierBoost:fun(InFuelConsumptionModifierBoost:float)
+---@field GetFuelConsumptionModifierBoost:fun():float
+---@field ShouldShowEngineStartEffect:fun():bool
+---@field IsLocalPlayerOnVehicle:fun():bool
+---@field bIsLocalPlayerOnVehicle bool
+---@field TickControlComp UTickControlComponent
+---@field bHasBeenCharacterDrive bool
+---@field DriverEnterVehicleRotation FRotator
+---@field bApplyDamageImpulseOnClient bool
+---@field bUseCharacterInWaterState bool
+---@field bEnableDelayDestroyEffect bool
+---@field DelayDestroyEffectTime float
+---@field bEnableBrokeBuilding bool
+---@field DestructableActorTag FName
+---@field bPassengerSpectatorUseWeaponYaw bool
+---@field MeshAlwaysTickPoseAndRefreshBones bool
+---@field UseBlueprintSetMeshComponentUpdateFlag bool
+---@field UpdateChildTransformsOnFinalizeAnimationUpdate bool
+---@field AutoEnterVehicle bool
+---@field VehicleType ESTExtraVehicleType
+---@field BrokenMat UMaterialInterface
+---@field PS_Explosion UParticleSystem
+---@field PS_OnHitObstacles UParticleSystem
+---@field HitEffectInterval float
+---@field HitSfxInterval float
+---@field bPlayerUseVehicleNetRelevant bool
+---@field ResidentParticleAfterAvatarHandle ULuaArrayHelper
+---@field EngineStartedActiveParticle ULuaArrayHelper
+---@field PS_EngineStartEffect FParticleSoftWrapper
+---@field ParticleSoftWrapperMap ULuaMapHelper
+---@field PendantParticleCache ULuaMapHelper
+---@field VehicleIcon UTexture2D
+---@field VehicleWheelIconType ESTExtraVehicleWheelIconType
+---@field CameraDataType ECameraDataType
+---@field ShowUpDownGUI bool
+---@field ShowHeightUI bool
+---@field ShowUAVUI bool
+---@field AdjustViewDistanceByHeight bool
+---@field AdjustViewDistanceBaseDist float
+---@field AdjustViewDistanceBaseFactor float
+---@field IsUnmannedVehicle bool
+---@field IsUAVVehicle bool
+---@field DisableGrainyScreen bool
+---@field bCanChangeSeatAccurately bool
+---@field bShowChangeSeatUI bool
+---@field ShowGrainyScreenMinDist float
+---@field ImmuePassageDamage bool
+---@field PlayerWeaponPropReplaceKey FString
+---@field FuelConsumptionModifierBoost float
+---@field bCanBoostSpeed bool
+---@field bCanHandBrake bool
+---@field bCanUseHorn bool
+---@field bUseSyncAtClient bool
+---@field bUseCustomPostNetReceivePhysicState bool
+---@field bCheckOnGround bool
+---@field LanscapeCheckDistance float
+---@field bLockZeroAngularDamping bool
+---@field LockZeroAngularDampingValue float
+---@field bProcessMultiRigidBodys bool
+---@field bBeginPlayRefreshBoneTransforms bool
+---@field bInvulnerableWhenHasRiders bool
+---@field MainMaterialIndex int32
+---@field MaintainItemCheckDistance float
+---@field VehicleDisplayName FText
+---@field AirDropVelocity FVector
+---@field AirDropParachuteMesh UStaticMesh
+---@field AirDropParachuteSocketName FName
+---@field bEnableEnterVehicleAuthorityCheck bool
+---@field bAllowDifferentTeam bool
+---@field ViewOffsetOfSpecialSeatsInFPP ULuaMapHelper
+---@field SupportMusicGame bool
+---@field MusicClientCompClass UClass
+---@field VehicleBackpack bool
+---@field BackpackCapacity float
+---@field BackpackName FName
+---@field marr_MidIndexes ULuaArrayHelper
+---@field EnterVehicleCameraBlendTime float
+---@field ExitVehicleCameraBlendTime float
+---@field NetCullingDistanceOnVeryLowDevice float
+---@field voiceCheckCD float
+---@field voiceCheckShowCD float
+---@field voiceCheckDis float
+---@field voiceCheckDisScaleNoDriver float
+---@field voiceUsingHornCheckDis float
+---@field voiceCheckSpeed float
+---@field OnSeatAttached ULuaMulticastDelegateOnSeatAttached
+---@field OnSeatDetached ULuaMulticastDelegateOnSeatDetached
+---@field OnSeatChange ULuaMulticastDelegateOnSeatChange
+---@field RelativeMoveMgrComp URelativeMoveMgrComponent
+---@field mb_ZeroLocked bool
+---@field PrintTickLogInServerAuthorizeStateInterval float
+---@field CurPrintTickLogInServerAuthorizeStateElapse float
+---@field bForceInServerAuthorizeTime float
+---@field bDebugDrawEnterVehicle bool
+---@field PassengerInjuryAvoidance float
+---@field VehicleHealthState ESTExtraVehicleHealthState
+---@field VHS_SmokingThreshold float
+---@field VHS_BurningThreshold float
+---@field VHS_DestroyedThreshold float
+---@field bIsEngineStarted bool
+---@field bIsEnableInputs bool
+---@field bIsUsingHorn bool
+---@field OnVehicleHornChangeEvent ULuaMulticastDelegateOnVehicleHornChangeEvent
+---@field bIsBoosting bool
+---@field bIsVehicleSpringArmAutoReturn bool
+---@field BloodEffectScale FVector
+---@field Mesh USkeletalMeshComponent
+---@field VehicleSeats UVehicleSeatComponent
+---@field VehicleDamage UVehicleDamageComponent
+---@field VehicleCommon UVehicleCommonComponent
+---@field BuoyancyForceComponent UBuoyancyForceComponent
+---@field VehicleSyncComponent UVehicleSyncComponent
+---@field VehicleStatCollector UVehicleStatComponent
+---@field mb_IsSkelTicking bool
+---@field bNeedMeshNegativeTick bool
+---@field bRecentlyRenderedLast bool
+---@field mf_EnActiveTime float
+---@field EnActiveTimeThreshold float
+---@field mb_IsFreezed bool
+---@field FreezeNeedChangeVehiclePhysx bool
+---@field FreezeDisableTickVehicleSuspension bool
+---@field VehicleComps ULuaArrayHelper
+---@field VehicleLowVelocitySleepThreshold float
+---@field VehicleLowVelocityTime float
+---@field CurVehicleLowVelocityTime float
+---@field VehicleLowVelocityTickInterval float
+---@field VehicleLowVelocityTickElapse float
+---@field OpenVehicleLowVelocitySleepCheck bool
+---@field mb_IsSafeSpawnedNew bool
+---@field bCanVehiclePushUp bool
+---@field bVehiclePushUpUseSweep bool
+---@field VehiclePushUpZOffset float
+---@field ConditionTickVehicleAnim bool
+---@field ForceTickVehicleAnimMaskPrivate int32
+---@field bNeedStopCurSkill bool
+---@field bNeedSwitchCurWeapon bool
+---@field bCanVehiclePushUpToHorse bool
+---@field CustomSafeSpawnCheckHeight float
+---@field VehicleHitThreshold float
+---@field VehicleHitCharacterThreshold float
+---@field bOpenHandShakeShowTail bool
+---@field CurrentTailLightValue float
+---@field TargetTailLightValue float
+---@field TailLightOnValue float
+---@field AndroidGLES2TailLightScale float
+---@field EffectUpdateInterval float
+---@field OnUpdateEffectsDelegate ULuaMulticastDelegateOnUpdateEffectsDelegate
+---@field VehicleBackpackItems ULuaArrayHelper
+---@field lastForwardSpeed float
+---@field LastVehicleTransformAtTickEnd FTransform
+---@field LastTickVehicleLinearVelocityAtTickEnd FVector
+---@field LastTickVehicleAngularVelocityInDegreesAtTickEnd FVector
+---@field OnClientEnterVehicleEvent ULuaMulticastDelegateOnClientEnterVehicleEvent
+---@field OnClientExitVehicleEvent ULuaMulticastDelegateOnClientExitVehicleEvent
+---@field OnClientEnterVehicleEventDelegate ULuaMulticastDelegateOnClientEnterVehicleEventDelegate
+---@field OnClientExitVehicleEventDelegate ULuaMulticastDelegateOnClientExitVehicleEventDelegate
+---@field OnClientChangeSeatEvent ULuaMulticastDelegateOnClientChangeSeatEvent
+---@field bStraighteningAngle bool
+---@field bEnableVehicleEnter bool
+---@field VehicleEnterDistance float
+---@field TickEnterSphereInterval float
+---@field EnterSphereExtraHeight float
+---@field EnableTickEnterSphereAsyncLoadRes bool
+---@field AsyncLoadResDistance float
+---@field TickEnterSphereAsyncLoadResInterval float
+---@field TickEnterSphereVehicleBackpackInterval float
+---@field BackPackItemArray ULuaArrayHelper
+---@field VehicleBackPackItemShowRuleArray ULuaMapHelper
+---@field VehicleAdditionalMeshShowConfigArray ULuaArrayHelper
+---@field EnableCullWater bool
+---@field TickEnterCullWaterSphereInterval float
+---@field EnterCullWaterDistanceSq float
+---@field CullWaterCapsuleA FVector
+---@field CullWaterCapsuleB FVector
+---@field CullWaterCapsuleRadius float
+---@field CullWaterCapsuleBlendWidth float
+---@field bPeneTerrainProtectionEnabled bool
+---@field bPeneTerrainDetachEveryOne bool
+---@field bValidTransformUnderTerrainReport bool
+---@field ResetToLastTransformTlogID int32
+---@field UseTraceUpCheckTerrain bool
+---@field LastValidPosition FVector
+---@field LastValidRotation FRotator
+---@field CurPeneTerrainTotalTime float
+---@field ServerResetLinearVelocityWhenPeneTerrain bool
+---@field PeneTerrainMaxTimeToResetPosition float
+---@field MaxPeneTerrainDelayCounter int32
+---@field nValidTransfromUnderTerrainTimes int32
+---@field PeneTerrainProtectionInterval float
+---@field SaveValidTransformInterval float
+---@field PeneTerrainProtectionFixOffset FVector
+---@field UnderTerrainTestPoints ULuaArrayHelper
+---@field UseTerrainTestPoint bool
+---@field PeneTerrainVelocityDamping float
+---@field PeneTerrainDelayDisableCounter int32
+---@field SaveValidTransformInterval_2Stuck float
+---@field SaveValidTransformIntervalDistSquared_2Stuck float
+---@field bIsAirdroppingVehicle bool
+---@field AirDropParachuteMeshComp UStaticMeshComponent
+---@field SoundCompClass FSoftObjectPath
+---@field OnVehicleAirdropStatusChangedDelegate ULuaMulticastDelegateOnVehicleAirdropStatusChangedDelegate
+---@field Sfx_EngineLoop UAkAudioEvent
+---@field Sfx_EngineLoop_Team UAkAudioEvent
+---@field Sfx_Boost UAkAudioEvent
+---@field Sfx_FireLoop UAkAudioEvent
+---@field Sfx_Landing UAkAudioEvent
+---@field Sfx_Explosion UAkAudioEvent
+---@field Sfx_HitBody UAkAudioEvent
+---@field Sfx_HitZombie UAkAudioEvent
+---@field Sfx_HitMetal UAkAudioEvent
+---@field Sfx_Horn UAkAudioEvent
+---@field Sfx_Throttle UAkAudioEvent
+---@field Sfx_EnterVehicle UAkAudioEvent
+---@field Sfx_LeaveVehicle UAkAudioEvent
+---@field Sfx_UnderWater_In UAkAudioEvent
+---@field Sfx_UnderWater_Out UAkAudioEvent
+---@field Sfx_EngineStart UAkAudioEvent
+---@field Sfx_EngineStop UAkAudioEvent
+---@field Sfx_GrainyScreen UAkAudioEvent
+---@field Sfx_EngineLoop_NearWaterSurface UAkAudioEvent
+---@field EngineLoopNearWaterSurfaceDistanceThresholdSquared float
+---@field EnableAKIDNormalImpulse bool
+---@field AKID_NormalImpulse_MaxAllow float
+---@field AKID_NormalImpulse_Max float
+---@field BlueprintEditCarMusicConfigs ULuaArrayHelper
+---@field CarMusicConfigs_Table ULuaArrayHelper
+---@field OriginCarMusicConfigs_Table ULuaArrayHelper
+---@field CarMusicConfigs_Blueprint ULuaArrayHelper
+---@field LoadedMusic ULuaMapHelper
+---@field bMusicLoops_UseTable bool
+---@field PlayMusicChance float
+---@field TickCarMusicDistanceThresholdSquared float
+---@field CurMusicIndex int32
+---@field Sfx_BulletHit UAkAudioEvent
+---@field CustomUseTimeTickVehicleAudioInterval bool
+---@field TickVehicleAudioCheckTimeInterval float
+---@field EngineSfxEndDelayTime float
+---@field bAudioLogEnabled bool
+---@field HornLoopStopPreEvent bool
+---@field EngineSfxLoop FSTExtraVehicleSfxLoop
+---@field EngineNearWaterSurfaceSfxLoop FSTExtraVehicleSfxLoop
+---@field FireSfxLoop FSTExtraVehicleSfxLoop
+---@field HornSfxLoop FSTExtraVehicleSfxLoop
+---@field MusicSfxLoop FSTExtraVehicleSfxLoop
+---@field SoundComponent UAkComponent
+---@field SoundComponentLocationOffset FVector
+---@field VehicleAudioEffectiveState EVehicleAudioEffectiveState
+---@field bWantToKickOnAudio bool
+---@field bShouldMuteAudioInWater bool
+---@field bCanAudioBeCulled bool
+---@field RPMSfxScale float
+---@field ThrottleSfxMinSpeed float
+---@field TickVehicleAudioDistanceThreshold float
+---@field bAudioMutedInWaterPreventMoving bool
+---@field OpenTickAuidoCheck bool
+---@field bLastNeedTickVehicleAudio bool
+---@field LastForceTickVehicleAudioFrame uint64
+---@field NeedTickVehicleAudioInterval float
+---@field NeedTickVehicleAudioElapse float
+---@field CanPlayingAudioSpeedThreshold float
+---@field CanPlayingEngineVehicleAudioDistanceThreshold float
+---@field PlayThrottleSpeedThreshold float
+---@field DamageableGameObjectTypeList ULuaArrayHelper
+---@field ReplicatedServerLastTransformUpdateTimeStamp float
+---@field VehicleSyncTag ESTExtraVehicleSyncState
+---@field SimulateViewData FVehicleSimViewData
+---@field SimulateFreeCameraViewData FVehicleSimViewData
+---@field bPreviousRotUseSpringArmPawnRot bool
+---@field mp_VehicleSpringArm UVehicleSpringArmComponent
+---@field VehicleSpringArmCompBP UVehicleSpringArmComponent
+---@field VehicleBaseMovement UPawnMovementComponent
+---@field OnVehicleHealthStateChanged ULuaMulticastDelegateOnVehicleHealthStateChanged
+---@field VehicleHealthSmokeEffect FName
+---@field VehicleHealthFireEffect FName
+---@field VehicleHealthDestroyEffect FName
+---@field UGC_OnVehicleHealthStateChangedDelegate ULuaMulticastDelegateUGC_OnVehicleHealthStateChangedDelegate @载具健康状态变化; 生效范围 CS; @param InVehicleHealthState 变化后的健康状态
+---@field bAlwaysIgnoreRideCheck bool
+---@field MinRideAngleDgree float
+---@field OnVehicleRideCheckFail ULuaMulticastDelegateOnVehicleRideCheckFail
+---@field ForNoDriverBrake bool
+---@field TeamID int32
+---@field bCanUseSpeculativeCCD bool
+---@field bUseSpeculativeCCDOnServer bool
+---@field VehicleRadiusImulseScale float
+---@field VehicleAdditionalBlowUp float
+---@field CapusleActiveState ULuaMapHelper
+---@field bNeedTickEnablePassenger bool
+---@field bUpdateCollisionShape bool
+---@field DistanceSqThreshold float
+---@field AngularThreshold float
+---@field BoneShapePairs ULuaArrayHelper
+---@field bConvertPointToShapeIndex bool
+---@field bEnableStuckTip bool
+---@field ForwardStuckTipTime float
+---@field BackwardStuckTipTime float
+---@field InAirStuckTipTime float
+---@field TotalStuckTipInterval float
+---@field ForwardStuckTipInterval float
+---@field BackwardStuckTipInterval float
+---@field InAirStuckTipInterval float
+---@field StuckTipVelocityThreshold float
+---@field CurFrameDistanceToControllerFrameSquare float
+---@field VehicleMass float
+---@field bBuoyancyCompTickEnabled bool
+---@field bTickTailLightEnabled bool
+---@field bResolvingStuckEnabled bool
+---@field bResolvingStuckEnabled_DrawDebug bool
+---@field bAntiStuckBoxNoWheel bool
+---@field bAntiStuckBoxNoRemove bool
+---@field StuckMinImpulse float
+---@field ContinuousStuckInterval float
+---@field ContinuousStuckTimeBeforeResoving float
+---@field StuckResovingTime float
+---@field ContinuousStuckTimer float
+---@field StuckResovingTimer float
+---@field TurnOverContinueTimeMax float
+---@field TurnOverCheckIntervalTime float
+---@field MinTurnOverAngleDgree float
+---@field VehicleMiniStaticVelocity float
+---@field IsTurnOver bool
+---@field TurnOverTimeContinue float
+---@field bServerPrecentPenetratingEnabled bool
+---@field bServerPrecentPenetratingEnabled_RelativeLocationPenetrating bool
+---@field ServerPreventPenetratingInterval float
+---@field ServerPreventPenetrating_DrawDebug bool
+---@field bUseSphereSweepToPreventPenetrating bool
+---@field SphereSweepToPreventPenetrating_SphereRadius ULuaArrayHelper
+---@field SphereSweepToPreventPenetrating_Offset ULuaArrayHelper
+---@field bClientPrecentPenetratingEnabled bool
+---@field bUseBoxOverlapToPreventPenetrating bool
+---@field BoxOverlapPreventPenetrating_BoxExtend ULuaArrayHelper
+---@field BoxOverlapPreventPenetrating_Offset ULuaArrayHelper
+---@field bServerSeatPreventPenetratingEnabled bool
+---@field bShouldCheckSeatPreventPenetratingWhenEnterVehicle bool
+---@field bEnableCustomPreventCenter bool
+---@field CustomPreventOffsetCenter FVector
+---@field bServerClearLinearVelocityZEnabled bool
+---@field bServerClearLinearVelocityDamping float
+---@field bServerPreventPenetratingSaveMultiValidPosition bool
+---@field ServerPreventPenetratingDistSquaredLimit float
+---@field SavePreventPenetratingValidPositionLength int32
+---@field VehiclePullbackTimes int32
+---@field LastPullBackTransform FTransform
+---@field VehiclePullbackLogPrintTimes int32
+---@field PrintServerPullBackDiffThreshold float
+---@field lastVehicleCenter FVector
+---@field lastVehicleTrans FTransform
+---@field bClientPenetrating bool
+---@field MaxCorrectBackDistance float
+---@field MaxSaveClientValidTransform int32
+---@field MinValidTransformDistanceDiff float
+---@field ClientPenetratingVelocityDamping float
+---@field MaxClientPenetratingTimeInterval float
+---@field ClientPenetratingContinueTime float
+---@field MaxClientPenetratingContinueTimeToCorrect float
+---@field ClientPenetratingTimeCounter float
+---@field ClientPenetratingIgnoreChannel ULuaArrayHelper
+---@field LastClientValidVehicleTransList ULuaArrayHelper
+---@field lastVehicleCenter_RelativeLocationPenetrating FVector
+---@field lastVehicleTrans_RelativeLocationPenetrating FTransform
+---@field bServerCheckVehicleInWall bool
+---@field bVehicleInWallDetachEveryOne bool
+---@field MaxCheckVehicleInWallInterval float
+---@field CheckVehicleInWallTimeCounter float
+---@field CheckVehicleInWallTimes int32
+---@field MaxVehicleInWallTimesToPullBack int32
+---@field CheckVehicleInWallOffset FVector
+---@field bUsePassengerLoc bool
+---@field LastValidTransformCheckVehicleInWall FTransform
+---@field bShouldRespawnSelfWhenUnusable bool
+---@field RespawnWaitingTime float
+---@field RespawnTickInterval float
+---@field RespawnPositionSudoku FVector
+---@field bDrawDebug bool
+---@field RemoveVehicleBecauseDestoryWaitingTime float
+---@field bEnableAntiCheat bool
+---@field VACTaskSetups ULuaArrayHelper
+---@field VACTasks ULuaArrayHelper
+---@field bIncludeParentVacInstancedTasks bool
+---@field VacInstancedTasks ULuaArrayHelper
+---@field bEnableAntiCheatInBW bool
+---@field VacInstancedTasksInBW ULuaArrayHelper
+---@field bEnableServerAuthorize bool
+---@field bForceServerAuthorize bool
+---@field bDelayForceServerAuthorize bool
+---@field DelayForceServerAuthorize_ClintEnterScene float
+---@field DelayForceServerAuthorizeInterval_Long float
+---@field DelayForceServerAuthorizeInterval float
+---@field DSVehicleSpawnTimeThreshold float
+---@field bEnableServerAuthorizeInRoomOnMotorbike bool
+---@field ShouldDoAirSwapCheck bool
+---@field AirSwapServerThres int32
+---@field ShootVictimVerifyConfig FVehicleLagVerifyConfig
+---@field TeammateNumInCar ULuaMapHelper
+---@field FPPMeshComponent USkeletalMeshComponent
+---@field FPPDynamicMat UMaterialInstanceDynamic
+---@field DynamicMatInstance UMaterialInstanceDynamic
+---@field MeshAssetRef USkeletalMesh
+---@field DynamicMatSlotName FName
+---@field bOnPlayerActiveRegionsChanged bool
+---@field bInActiveRegions bool
+---@field fTlogHitTimeInter float
+---@field VehicleStateLogInterval float
+---@field bLogVehicleStateOnServer bool
+---@field bLogVehicleStateOnClient bool
+---@field bEnableSkeletalMeshOptimizationDS bool
+---@field bForceDisableSkeletalMeshTickOnDS bool
+---@field bEnableLowFrequencyTick bool
+---@field LowFrequencyTickInterval float
+---@field CurLowFrequencyTickElapse float
+---@field SeekLockOffset FVector
+---@field SeekLockSocket FName
+---@field ProduceSoundInterval float
+---@field LeaveVehicleVelocity float
+---@field bNeedVehicleHandlePlayerLeaveRequest bool
+---@field bHasShowParticleVisibleByPlayerView bool
+---@field LocalPlayerCache ASTExtraBaseCharacter
+---@field NeedCheckInSmokeGrenade bool
+---@field bCheckParticleInSmokeUseGameConcernObjFeature bool
+---@field ForceUpdateParticleVisibilityInterval float
+---@field ForceUpdateParticleVisibilityTimer float
+---@field VehicleAnimEventDelegate ULuaMulticastDelegateVehicleAnimEventDelegate
+---@field VehicleExplosionDelegate ULuaMulticastDelegateVehicleExplosionDelegate
+---@field UGC_OnVehicleExplosionDelegate ULuaMulticastDelegateUGC_OnVehicleExplosionDelegate @ 生效范围S;载具爆炸事件
+---@field ExitVehicleAnimEventDelegate ULuaMulticastDelegateExitVehicleAnimEventDelegate
+---@field BindingHandle UBattleItemHandleBase
+---@field VehicleItemDefinedID FItemDefineID
+---@field ShowInGrenadeList bool
+---@field DSSpawnTime float
+---@field DSDestroyedTime float
+---@field bServerEnterVehicleDirectly bool
+---@field IsAvatarItemVehicle bool
+---@field IsActivityItemVehicle bool
+---@field ActivityItemId FString
+---@field ItemExpiredConsumeFuelCurve UCurveFloat
+---@field bUseExtraUI bool
+---@field bAsyncLoadExtraUI bool
+---@field bUseExtraUIOnlyForDriver bool
+---@field ExtraUIPath FString
+---@field bAlwaysForceExit bool
+---@field UseSpecificOperationUIMode int32
+---@field NeedCheckCustomMode bool
+---@field OnEnterVehicle ULuaMulticastDelegateOnEnterVehicle
+---@field BornLandVehicleCreator ASTExtraPlayerController
+---@field OnServerEnterVehicleEventDelegate ULuaMulticastDelegateOnServerEnterVehicleEventDelegate
+---@field OnServerExitVehicleEventDelegate ULuaMulticastDelegateOnServerExitVehicleEventDelegate
+---@field ServerEnterVehicleEventDelegate ULuaMulticastDelegateServerEnterVehicleEventDelegate
+---@field ServerExitVehicleEventDelegate ULuaMulticastDelegateServerExitVehicleEventDelegate
+---@field VehicleDestroyedEventDelegate ULuaMulticastDelegateVehicleDestroyedEventDelegate
+---@field VehicleAvatarComponent UVehicleAvatarComponent
+---@field BP_VehicleAvatarComponent UVehicleAvatarComponent
+---@field OnVehicleAvatarDataCopied ULuaMulticastDelegateOnVehicleAvatarDataCopied
+---@field OnVehicleAvatarHandleEquiped ULuaMulticastDelegateOnVehicleAvatarHandleEquiped
+---@field AfterOverrideVehiclePhyX ULuaMulticastDelegateAfterOverrideVehiclePhyX
+---@field OnVehicleLeanOut ULuaMulticastDelegateOnVehicleLeanOut
+---@field OnPreVehicleLeanOut ULuaMulticastDelegateOnPreVehicleLeanOut
+---@field CantLeanOutUnderWaterHeight float
+---@field OnAvatarVehicleStateChanged ULuaMulticastDelegateOnAvatarVehicleStateChanged
+---@field OnVehSkirtPoseType ESkirtPoseType
+---@field UAVOperateState ESTExtraUAVVehicleOperateState
+---@field SingleMoveRate float
+---@field IsElectronicVehicle bool
+---@field ShowTips_Electronic_Failure_CD float
+---@field OnVehicleAddBuff ULuaMulticastDelegateOnVehicleAddBuff
+---@field OnVehicleRemoveBuff ULuaMulticastDelegateOnVehicleRemoveBuff
+---@field VehicleStatesConfigClass FSoftObjectPath
+---@field VehicleBloodMaxHpConfigClass FSoftObjectPath
+---@field CurrentVehicleStatesData int32
+---@field EnableResetVehicleRootBodyData bool
+---@field TombBoxOnVehicle ULuaArrayHelper
+---@field StandingVehiclePlayers ULuaArrayHelper
+---@field IsExploded bool
+---@field ExplodedTombBoxPlaceSocket FName
+---@field TombBoxTraceLength float
+---@field PlayerOutAngleCosin float
+---@field AddTagKeepMeshOffset bool
+---@field AddTagImpartedMovementBaseVelocityUpperLimit bool
+---@field AddTagUnUseLocalPosition bool
+---@field EnableWalkableVehicle bool
+---@field VehicleMeshWalkable bool
+---@field LinkedMeshWalkable bool
+---@field UseLocalPosition bool
+---@field MovebaseRelativeLocTrustClient bool
+---@field EnableWrapperAttach bool
+---@field AddTagCharacterAddAllDependency bool
+---@field AddTagCharacterForceToPostPhysics bool
+---@field AddTagDisableCameraLag bool
+---@field SetWalkingAfterExit bool
+---@field AddTagFallingHitDamageUseRelativeVelocity bool
+---@field AddTagNoVault bool
+---@field TlogConsiderRoofAsPassenger bool
+---@field bFrozenStatic bool
+---@field bNeedFrozenStatic bool
+---@field bEngineStatic bool
+---@field bIsPhysAwake bool
+---@field StandingOnVehiclePawns ULuaArrayHelper
+---@field bInHouseSpawn bool
+---@field CLientSleepVehicleTolerance float
+---@field StaticFixAngel float
+---@field ClientAwakeVehicleTolerance float
+---@field SleepVehicleTickTime float
+---@field NetUpdateFrequencyInWaterDeactive float
+---@field ServerInitForceSleepPhysicsDelay float
+---@field ClientInitForceSleepPhysicsDelay float
+---@field DelaySetPhysActiveTimer float
+---@field bDelaySetPhysActiveValue bool
+---@field bEnableSafeSleepVehicle bool
+---@field bDontProcessSafeSleepVehicle bool
+---@field UseSetPhysActiveTimer bool
+---@field EnableClientFallOutOfWorld bool
+---@field VehicleSkinID int32
+---@field SiblingAvatarConfig FSiblingAvatarConfig
+---@field LastReqChangeVehicleSkinTime float
+---@field LastReqChangeVehicleSkinPlayerKey uint32
+---@field TickControlledFrequency float
+---@field bRuntimeEnableTickControl bool
+---@field bEnableSpringArmDeActive bool
+---@field bUpdatePhysicsVolumeImmediately bool
+---@field OnVehicleEnterDelegate ULuaMulticastDelegateOnVehicleEnterDelegate
+---@field OnVehicleExitDelegate ULuaMulticastDelegateOnVehicleExitDelegate
+---@field OnVehicleHPChangedDelegate ULuaMulticastDelegateOnVehicleHPChangedDelegate
+---@field PassVehicleDamageInfoOnClientDelegate ULuaMulticastDelegatePassVehicleDamageInfoOnClientDelegate
+---@field ClientVehicleDamageEffectDelegate ULuaMulticastDelegateClientVehicleDamageEffectDelegate
+---@field OnVehicleWheelsHPChangedDelegate ULuaMulticastDelegateOnVehicleWheelsHPChangedDelegate
+---@field VehicleAIComponent UVehicleAIComponent
+---@field DamageBoxes ULuaArrayHelper
+---@field TestRecord_RecordInterval float
+---@field LastServerPeneTerrainProtectionRecordTime float
+---@field ServerPeneTerrainProtectionBeginTime float
+---@field ServerPeneTerrainProtectionTLogCheckInterval int32
+---@field ServerPeneTerrainProtectionMaxCountDuringInterval int32
+---@field LastReportPeneTerrainLoc FVector
+---@field ReportLocValidDistance float
+---@field LastServerPreventPenetratingRecordTime float
+---@field ServerPreventPenetratingBeginTime float
+---@field ServerPreventPenetratingTLogCheckInterval int32
+---@field ServerPreventPenetratingMaxCountDuringInterval int32
+---@field LastReportPreventPenetratingLoc FVector
+---@field OnVehicleCampIdChanged ULuaMulticastDelegateOnVehicleCampIdChanged
+---@field LockedVehicleStatus ESTExtraLockedVehicleStatus
+---@field AssignDriverPlayerKey uint32
+---@field strAssignDriverUid FString
+---@field AssignCampId uint8
+---@field IsCanDriverAssignVehicle bool
+---@field ChangeDriverSeatFailMsgID int32
+---@field VehicleCanPickUpConfig bool
+---@field VehiclePickUpItemID int32
+---@field UseCameraSteerInFPP bool
+---@field IgnorePlayerPunch bool
+---@field FPPNotLerp bool
+---@field CharacterMeshClipDatas ULuaArrayHelper
+---@field CharacterMeshClipDatas_CacheFrameNumber uint32
+---@field CharacterMeshClipDatas_FrameCache ULuaArrayHelper
+---@field VehicleUID int32
+---@field VehicleCreateType EVehicleCreateType
+---@field VehicleConfigID int32
+---@field bEnablePostTick bool
+---@field PostPhysXTick FVehiclePostPhysxTick
+---@field bEnableSpeedLimit bool
+---@field bDriverAniTimerReferenceVehicleWheelAngel bool
+---@field bMeshMustNeedUpdateChildTransforms bool
+---@field UseNewHitEvent bool
+---@field ConsiderCharacterFloor bool
+---@field NewHitDepthThreshold float
+---@field NewEventHitRes ULuaMapHelper
+---@field AlreadyHitActors ULuaArrayHelper
+---@field LastDriverPlayerKey uint32
+---@field DriverLeaveVelocity float
+---@field ControllerPlayerKey uint32
+---@field bOpenInVirtualControlMode bool
+---@field ControllerPlayerMaxTimeInVirtualControlMode float
+---@field bEnableCrouchExitVehicle bool
+---@field bIsLandscapeReady bool
+---@field LandscapeCheckTime float
+---@field CheckLandBoxExtent FVector
+---@field LandscapeLostPosition FVector
+---@field CurVehicleInAirBigWorldTime float
+---@field VehicleInAirBigWorldRollThreshold float
+---@field CurVehicleInAirBigWorldTimeLogThreshold float
+---@field BisUseCompReplicatorOpt bool
+---@field DustPSC UParticleSystemComponent
+---@field WheelEffectPool ULuaMapHelper
+---@field EnableWheelEffectTick bool
+---@field WheelEffectUpdateInterval float
+---@field WheelEffectUpdateVehicleVelocitySquardedEngineStop float
+---@field TickWheelEffectDistanceThresholdSquared float
+---@field WheelEffectLifeTime float
+---@field CheckWheelEffectPoolInterval float
+---@field bCanBeFollowedByHorse bool
+---@field EnableCruiseControl bool
+---@field CruiseControl_AlwaysShowUI bool
+---@field EnableCruiseControlInterval float
+---@field StartCruiseControl_MiniSpeed float
+---@field StopCruiseControl_MiniSpeed float
+---@field StopSpeedCruiseControlInterval float
+---@field ModifiedCruiseControl_MoveForwardRate float
+---@field StartCruiseControl_MoveForwardRate float
+---@field StopCruiseControl_MoveForwardRate float
+---@field StopCruiseControl_HandBrakeRate float
+---@field CruiseControlState ESTExtraVehicleCruiseControlState
+---@field EnableTickVehicleSafeAwakeInDS bool
+---@field fCheckSafeAwakeVehicleTimer float
+---@field fCheckSafeAwakeDistanceSqrt float
+---@field CheckMobilePlatformActorZ float
+---@field CheckMobilePlatformTeleport FVector
+---@field CheckMobilePlatformTag FName
+---@field bPassThroughMobilePlatform bool
+---@field EnableReplicatedBaseMovement bool
+---@field EnableCppOnRepImpl bool
+---@field VehicleReplicatedBasedMovement FVehicleBasedMovementInfo
+---@field ShouldForceCallOnRepReplicatedMovement bool
+---@field bResetSmartCameraWhenSetViewtarget bool
+---@field bResetInputExtraRotWhenSetViewtarget bool
+---@field bIsPreviousUsingLagWhenSetViewtarget bool
+---@field CanBeAttachedByOtherVehicle bool
+---@field VehicleAttachToSelfInfo FVehicleAttachToVehicleInfo
+---@field AttachedCameraData FCameraOffsetData
+---@field PassengerAttachedCameraDataOffsetType ECameraDataType
+---@field AttachedToVehicleShapes ULuaArrayHelper
+---@field LastFrameAttachToVehicleShapesTransform FTransform
+---@field HaveTryToFindAttachToVehicleComp bool
+---@field VehicleAttachToVehicleComp UVehicleAttachToVehicleComponent
+---@field OnVehicleAttachToSelfVehicle ULuaMulticastDelegateOnVehicleAttachToSelfVehicle
+---@field OnVehicleDetachFromSelfVehicle ULuaMulticastDelegateOnVehicleDetachFromSelfVehicle
+---@field LastVehicleAttachToSelf ASTExtraVehicleBase
+---@field MaxHPBeforeAttach float
+---@field HPBeforeAttach float
+---@field CanBeFollowedByOtherVehicle bool
+---@field VehicleFollowingVehicleInfo FVehicleFollowingVehicleInfo
+---@field HaveTryToFindFollowVehicleComp bool
+---@field FollowVehicleComp UFollowVehicleBaseComponent
+---@field ExcavatorComp UExcavatorComponent
+---@field bUpdateLastVehicleLocation bool
+---@field DisableCharacterParticleNamesOnVehicle ULuaArrayHelper
+---@field VehicleWindows ULuaArrayHelper
+---@field WindowMatSlotName FName
+---@field Sfx_OpenWindow UAkAudioEvent
+---@field Sfx_CloseWindow UAkAudioEvent
+---@field Sfx_BreakWindow UAkAudioEvent
+---@field bClientUpdateWindowWithNoAnim bool
+---@field BulletHitRootBodyWindow bool
+---@field WindowRootBoneName FName
+---@field WindowMatInstance UMaterialInstanceDynamic
+---@field ReplicatedWindowsState ULuaArrayHelper
+---@field bClientWindowTransformDirty bool
+---@field HidePositionUITime float
+---@field OnCharacterRefreshMovementOnVehicleDelegate ULuaMulticastDelegateOnCharacterRefreshMovementOnVehicleDelegate
+---@field bUseOverideAxisInput bool
+---@field bCustomizeLeaveVehicleInput bool
+---@field ActionNames ULuaArrayHelper
+---@field VehicleSkinActionNames ULuaArrayHelper
+---@field UseArmedVehicleUI bool
+---@field VehicleParachuteState EVehicleParachuteState
+---@field VehicleParachuteStateChangedDelegate ULuaMulticastDelegateVehicleParachuteStateChangedDelegate
+---@field VehicleTeamIDChangedDelegate ULuaMulticastDelegateVehicleTeamIDChangedDelegate
+---@field VehicleSwappingSiblingAvatarCD float
+---@field VehicleSwappingSiblingAvatarCurCD float
+---@field VehicleSwappingSiblingAvatarUIText FString
+---@field VehicleSwappingSiblingAvatarMasterAvatarBrush FSlateBrush
+---@field VehicleSwappingSiblingAvatarSlaveAvatarBrush FSlateBrush
+---@field Sfx_SiblingSwitch UAkAudioEvent
+---@field bEnableVehicleShowHolographicEffect bool
+---@field VehicleShowHolographicEffectCD float
+---@field VehicleShowHolographicEffectCurCD float
+---@field VehicleShowHolographicEffectAudioMap ULuaMapHelper
+---@field VehicleShowHolographicEffectAvatarSlotID EAvatarSlotType
+---@field VehicleShowHolographicEffectUIText FString
+---@field VehicleShowHolographicEffectBtnStyle FButtonStyle
+---@field CurHolographicEffectStopEvent UAkAudioEvent
+---@field CurHolographicEffectParticleName FName
+---@field bEnableVehicleDissolveEffect bool
+---@field HolographicEffectMaterialTargetValueWrapper FHolographicEffectMaterialTargetValueWrapper
+---@field PlayHolographicEffectMaterialChangeTimeThreshold float
+---@field HolographicEffectMaterialChangeRate float
+---@field ShouldPlayHolographicEffectMaterialChange bool
+---@field HolographicEffectMaterialDMI UMaterialInstanceDynamic
+---@field HolographicEffectMaterialOpenPlayEvent UAkAudioEvent
+---@field HolographicEffectMaterialOpenStopEvent UAkAudioEvent
+---@field HolographicEffectMaterialClosePlayEvent UAkAudioEvent
+---@field HolographicEffectMaterialCloseStopEvent UAkAudioEvent
+---@field bEnableVehicleShowDynamicPendant bool
+---@field VehicleShowDynamicPendantCD float
+---@field VehicleShowDynamicPendantCurCD float
+---@field ClientShowDynamicPendantDistanceThresholdSquared int32
+---@field ShouldResetPendantAnim bool
+---@field bIsInterferingWithLocking bool
+---@field bUpdateIdleMoveParticle bool
+---@field UpdateMoveParticleSpeed float
+---@field bNeedDownTraceCheckTag bool
+---@field DontShowBtnVehicleBaseTag FName
+---@field VehicleDownTraceBoxSize FVector
+---@field fVehicleDownTraceLength float
+---@field bVehicleCanCarryPawnTo bool
+---@field HitPhysMatType EPhysicalSurface
+---@field VehicleSupplyData FVehicleSupplyStateData
+---@field Sfx_VehicleSupplying UAkAudioEvent
+---@field fCurRecoverPencent float
+---@field fCurSupplyCD float
+---@field fCurSupplyDisSquLimit float
+---@field VehicleShapeCustomPhysicsMaterialConfigs ULuaArrayHelper
+---@field TimeToCloseEffectAndAudio float
+---@field bEnableTickCloseEffectAudioAfterDestroy bool
+---@field bCloseAllEffectAndAudioAfterVehicleDestroy bool
+---@field EnableNegativeTickVehicleShootWeapon bool
+---@field bEnableGyroInputs bool
+---@field VehicleEscalatorData FVehicleEscalatorData
+---@field bEnableVehicleEscalatorInteraction bool
+---@field VehicleCollisionShapeScaleFactor float
+---@field RecordVehicleDamageInfoMap ULuaMapHelper
+---@field CommonComponent_Fuel float
+---@field TriggerDeformDistanceOffset float
+---@field bEnableVehicleTriggerBox bool
+---@field VehicleTriggerCheckInterval float
+---@field CachedDestructibleTriggerBox UVehicleDestructibleBox
+---@field bEnableBrokeDestructableThing bool
+---@field VehicleHardness int32
+---@field ConstHitImpulse float
+---@field VehicleHitDestructableSpeedLimit float
+---@field ReplicatedVehicleOutData FVehicleOutLineAndOcclusionDataData
+---@field EnableVehicleCampOutLineAndOcclusion bool
+---@field VehicleCampOutLineData FVehicleOutLineAndOcclusionDataData
+---@field OnVehicleTickEndUpdateDelegate ULuaMulticastDelegateOnVehicleTickEndUpdateDelegate
+---@field CanHookATrailer bool
+---@field CustomTrailerInteractionUpdateUIMsg FString
+---@field HookPointOffset FVector
+---@field bSendChangeVehicleAvatarLog bool
+---@field bIsRepairingByRepairBox bool
+---@field InteractorObjectPath FString
+---@field InteractorObject UObject
+---@field HasExtraInteractor bool
+---@field AvatarDynamicLoadWeaponAnimGroupSuffixName FName
+---@field VehicleSkillManagerComp UVehicleSkillManagerComponent
+---@field ForceEnableMovablePlatformAdapterGameModeIDs ULuaArrayHelper
+---@field ComputeFloorTraceLength float
+---@field ComputeFloorFrequencyOnDynamicBase float
+---@field ComputeFloorFrequencyOnStaticBase float
+---@field bOpenNewComputeDynamicFloor bool
+---@field fCurComputeFloorTimer float
+---@field bOnDynamicBase bool
+---@field CurBaseVelocity FVector
+---@field bCanMoveNoFuel bool
+---@field bUGCRTEVehicle bool
+---@field AttrModifyComponent UAttrModifyComponent
+---@field bEnableVehicleOpenDoor bool
+---@field bEnableVehiclePickUpItem bool
+---@field VehicleCanPickUpItemList ULuaArrayHelper
+---@field bInitServerPrecentPenetratingEnabled bool
+---@field HeadVehicle ASTExtraVehicleBase
+---@field TrailerVehicle ASTExtraTrailerVehicle
+---@field HeadVehicleHookName FName
+---@field HeadVehicleHookSocketRelTransform FTransform
+---@field ReplicatedTrailerMovement FRepTrailerMovement

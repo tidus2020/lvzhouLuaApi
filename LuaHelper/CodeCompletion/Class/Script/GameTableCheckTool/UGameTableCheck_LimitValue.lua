@@ -1,0 +1,2 @@
+---@class UGameTableCheck_LimitValue:UGameTableCheck_FieldCheckBase
+---@field LimitValue ULuaArrayHelper

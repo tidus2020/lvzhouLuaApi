@@ -1,0 +1,6 @@
+---@class UIntroActionBase:UObject
+---@field OnActionFinished:fun()
+---@field ExecuteAction:fun(GuideStepID:int32)
+---@field IntroManager AIntroductionManagerActor
+---@field ActionFinishDelegate ULuaDelegateActionFinishDelegate
+---@field StepID int32

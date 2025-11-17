@@ -1,0 +1,5 @@
+---@class UActorTreeLinkComponent:UActorComponent
+---@field RetriveLinksToSet:fun():ULuaSetHelper
+---@field TrimUniqueLinksToArray:fun():ULuaArrayHelper
+---@field Id int32
+---@field Links ULuaSetHelper

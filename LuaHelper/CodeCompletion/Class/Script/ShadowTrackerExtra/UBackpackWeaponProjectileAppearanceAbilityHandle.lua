@@ -1,0 +1,3 @@
+---@class UBackpackWeaponProjectileAppearanceAbilityHandle:UBackpackWeaponProjectileAbilityHandle
+---@field Mesh UStaticMesh
+---@field Material UMaterialInterface

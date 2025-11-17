@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepRCRRelevantChangeEvent
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraCharacter),DelegateWrapper:UObject)

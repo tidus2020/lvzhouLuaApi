@@ -1,0 +1,1 @@
+---@class UPhotonDestructibleTexture2DArrayManager:UActorComponent

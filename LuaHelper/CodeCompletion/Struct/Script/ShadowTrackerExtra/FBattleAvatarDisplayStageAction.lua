@@ -1,0 +1,13 @@
+---@class FBattleAvatarDisplayStageAction
+---@field ActionType EBattleAvatarDisplayActionType
+---@field ActionName FString
+---@field bExecuteEvenExceedDelay bool
+---@field bAlwaysExecuteAction bool
+---@field StartDelayTime float
+---@field UIMsgParam FUIMsgParam
+---@field AkAudio UAkAudioEvent
+---@field CameraFadeParam FCameraFadeParam
+---@field CameraAnimParam FCameraAnimParam
+---@field ActionHandler UBattleAvatarStageActionHandler
+---@field ActionTimer FTimerHandle
+---@field OwnerDisplayDirector ABattleSceneAvatarDisplayDirector

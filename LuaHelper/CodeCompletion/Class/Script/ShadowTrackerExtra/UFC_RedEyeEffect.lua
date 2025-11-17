@@ -1,0 +1,12 @@
+---@class UFC_RedEyeEffect:UFeatureCustomModule
+---@field HandleDynamicWeatherChanged:fun(WeatherMgr:ADynamicWeatherMgr,Event:FWeatherChangeEvent)
+---@field character ACharacter
+---@field ShowRedEyeName FName
+---@field ShowRedEye bool
+---@field ShowDelay float
+---@field MaterialIndex int32
+---@field LightIntensionName FName
+---@field LevelIntensions ULuaMapHelper
+---@field LightColorName FName
+---@field LevelColors ULuaMapHelper
+---@field materialDynamic UMaterialInstanceDynamic

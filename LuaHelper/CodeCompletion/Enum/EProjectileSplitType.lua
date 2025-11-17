@@ -1,0 +1,4 @@
+---@class EProjectileSplitType
+---@field Fan int32
+---@field Cone int32
+---@field CustomFunc int32

@@ -1,0 +1,23 @@
+---@class UBigWorldBackpackComponent:UBaseBackpackComponent
+---@field IsItemUnique:fun(TypeSpecificID:int32):bool
+---@field ServerDropItem:fun(DefineID:FItemDefineID,Count:int32)
+---@field ClientDropItem:fun(Item:TScriptInterface,Count:int32)
+---@field ServerRemoveItemNewFlag:fun(DefineID:FItemDefineID)
+---@field ClientRemoveItemNewFlag:fun(Item:TScriptInterface)
+---@field IsItemCanMerge:fun(TypeSpecificID:int32):bool
+---@field IsBigWorldUGCVirtualItem:fun(TypeSpecificID:int32):bool
+---@field IsShowInBackpack:fun(TypeSpecificID:int32):bool
+---@field GetBigWorldItemType:fun(TypeSpecificID:int32):EBigWorldItemType
+---@field GetBackpackType:fun():EBackpackType
+---@field TickReplicateItems:fun()
+---@field ServerTellBackpackIsReplicated:fun()
+---@field OnRep_BackpackComponent:fun()
+---@field OnSwitchDSLogin:fun()
+---@field OnSwitchingInDS:fun()
+---@field OnSwitchingOutDS:fun()
+---@field BigWorldBackpackDSTravelRestoreDelegate ULuaMulticastDelegateBigWorldBackpackDSTravelRestoreDelegate
+---@field ItemOperationInfoDelegate ULuaMulticastDelegateItemOperationInfoDelegate
+---@field bHasBeenInitialized bool
+---@field bReInitializedReplicateItems bool
+---@field BigWorldBackpackMemento FBigWorldBackpackMemento
+---@field BackpackComponent UBackpackComponent

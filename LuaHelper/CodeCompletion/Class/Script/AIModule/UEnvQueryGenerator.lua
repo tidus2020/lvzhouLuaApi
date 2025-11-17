@@ -1,0 +1,4 @@
+---@class UEnvQueryGenerator:UEnvQueryNode
+---@field OptionName FString
+---@field ItemType UClass
+---@field bAutoSortTests uint8

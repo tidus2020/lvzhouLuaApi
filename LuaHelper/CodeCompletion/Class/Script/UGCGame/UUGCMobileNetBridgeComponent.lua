@@ -1,0 +1,31 @@
+---@class UUGCMobileNetBridgeComponent:UActorComponent
+---@field GetMapItems:fun():ULuaArrayHelper
+---@field CheckMapItems:fun():bool
+---@field OnRep_OwningCoreDriver:fun()
+---@field ClientNotifyUserChallengeFailure:fun()
+---@field ClientNotifyUserChallengeSuccess:fun()
+---@field ClientNotifyUserChallengeSkipped:fun()
+---@field ClientNotifyUserChallengeRequired:fun()
+---@field ServerRequestUserChallenge:fun(EdDriver:UUGCMobileEdDriver)
+---@field ClientNotifyRequestEndPreviewResult:fun(EdDriver:UUGCMobileEdDriver,Result:EUGCMobileRequestEndPreviewResult)
+---@field ServerRequestEndPreview:fun(EdDriver:UUGCMobileEdDriver,Params:FUGCMobileEndPreviewParams)
+---@field ClientNotifyRequestPreviewResult:fun(EdDriver:UUGCMobileEdDriver,Result:EUGCMobileRequestPreviewResult)
+---@field ServerRequestPreview:fun(EdDriver:UUGCMobileEdDriver,Params:FUGCMobilePreviewParams)
+---@field ClientNotifyCloudArchiveDescriptorsRes:fun(ArchiveManager:UUGCMobileArchiveManager,Res:int64,InArchiveCategory:EUGCMobileArchiveCategory,ArchiveDescriptors:ULuaArrayHelper)
+---@field ServerRequestCloudArchiveDescriptors:fun(ArchiveManager:UUGCMobileArchiveManager,InArchiveCategory:EUGCMobileArchiveCategory)
+---@field ClientNotifySaveUGCDataRes:fun(ArchiveManager:UUGCMobileArchiveManager,Res:int64,Params:FUGCMobileUGCDataOperationParams)
+---@field ClientFinalizeUGCDataBlocks:fun(ArchiveManager:UUGCMobileArchiveManager,UGCDataBlocksSummary:FUGCMobileUGCDataSummary)
+---@field ServerFinalizeUGCDataBlocks:fun(ArchiveManager:UUGCMobileArchiveManager,UGCDataBlocksSummary:FUGCMobileUGCDataSummary)
+---@field ClientAcknowledgeUGCDataBlock:fun(ArchiveManager:UUGCMobileArchiveManager,BlockID:int32)
+---@field ServerAcknowledgeUGCDataBlock:fun(ArchiveManager:UUGCMobileArchiveManager,BlockID:int32)
+---@field ClientReceiveUGCDataBlock:fun(ArchiveManager:UUGCMobileArchiveManager,UGCDataBlock:FUGCMobileDataBlock,BlockID:int32)
+---@field ServerReceiveUGCDataBlock:fun(ArchiveManager:UUGCMobileArchiveManager,UGCDataBlock:FUGCMobileDataBlock,BlockID:int32)
+---@field SendNextUGCDataBlock:fun(ArchiveManager:UUGCMobileArchiveManager,OutNeedStop:bool):bool
+---@field SendUGCData:fun(ArchiveManager:UUGCMobileArchiveManager,UGCData:ULuaArrayHelper,Params:FUGCMobileUGCDataOperationParams)
+---@field ServerPullUGCData:fun(CoreDriver:UUGCMobileCoreDriver,Params:FUGCMobileUGCDataOperationParams)
+---@field SetOwningCoreDriver:fun(InCoreDriver:UUGCMobileCoreDriver)
+---@field OwningCoreDriver UUGCMobileCoreDriver
+---@field OutUGCDataBlocks FUGCMobileDataBlocks
+---@field OutUGCDataBlocksSummary FUGCMobileUGCDataSummary
+---@field QueuedUGCDataBlockIDs ULuaArrayHelper
+---@field FlyingUGCDataBlockIDs ULuaArrayHelper

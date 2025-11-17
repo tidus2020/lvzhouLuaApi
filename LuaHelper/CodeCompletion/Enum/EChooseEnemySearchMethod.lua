@@ -1,0 +1,5 @@
+---@class EChooseEnemySearchMethod
+---@field SearchMethod_Nearest int32
+---@field SearchMethod_MostHP int32
+---@field SearchMethod_LeastHP int32
+---@field SearchMethod_ByBlackboardValue int32

@@ -1,0 +1,4 @@
+---@class AMagicBattleRoyaleTreasureBase:AActivityBaseActor
+---@field OnRep_IsInBlueCircle:fun()
+---@field DropID int32
+---@field IsInBlueCircle bool

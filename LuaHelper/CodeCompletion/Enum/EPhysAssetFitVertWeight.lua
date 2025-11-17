@@ -1,0 +1,3 @@
+---@class EPhysAssetFitVertWeight
+---@field EVW_AnyWeight int32
+---@field EVW_DominantWeight int32

@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Shoes_132_University_C:BattleItemHandle_AvatarBP_C

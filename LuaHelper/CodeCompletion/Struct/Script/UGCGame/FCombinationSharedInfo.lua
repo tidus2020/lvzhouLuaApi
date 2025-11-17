@@ -1,0 +1,4 @@
+---@class FCombinationSharedInfo
+---@field SharedName FString
+---@field SharedPermissions ECombinationSharedPermissions
+---@field ShareID int32

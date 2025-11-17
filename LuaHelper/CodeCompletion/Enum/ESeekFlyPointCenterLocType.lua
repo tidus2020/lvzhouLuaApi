@@ -1,0 +1,4 @@
+---@class ESeekFlyPointCenterLocType
+---@field Target int32
+---@field Self int32
+---@field BornLocation int32

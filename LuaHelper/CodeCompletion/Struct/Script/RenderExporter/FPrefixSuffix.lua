@@ -1,0 +1,3 @@
+---@class FPrefixSuffix
+---@field Prefix FString
+---@field Suffix FString

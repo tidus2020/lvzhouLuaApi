@@ -1,0 +1,10 @@
+---@class FActivitySequenceWrapper
+---@field ActorSequence UActorSequenceComponent
+---@field LevelSequencePlayer ULevelSequencePlayer
+---@field LevelSequence ULevelSequence
+---@field SkillSequencePlayer UPersistSkillSequencePlayer
+---@field SkillSequencer UPersistSkillSequence
+---@field BindingOverrides UMovieSceneBindingOverrides
+---@field SkillSeqBindingOverrides UMovieSceneBindingOverrides
+---@field Owner UObject
+---@field SkillTaskCache ULuaArrayHelper

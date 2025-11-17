@@ -1,0 +1,2 @@
+---@class FGISSyncData
+---@field CurrentSequence int8

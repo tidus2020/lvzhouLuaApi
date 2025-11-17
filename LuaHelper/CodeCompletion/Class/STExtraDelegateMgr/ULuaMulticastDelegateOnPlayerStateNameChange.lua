@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerStateNameChange
+---@field Add:fun(Callback:fun(playername:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(playername:FString),DelegateWrapper:UObject)

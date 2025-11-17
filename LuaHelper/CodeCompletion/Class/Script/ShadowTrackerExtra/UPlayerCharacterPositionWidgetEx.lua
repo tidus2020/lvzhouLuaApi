@@ -1,0 +1,5 @@
+---@class UPlayerCharacterPositionWidgetEx:UPlayerCharacterPositionWidget
+---@field LuaFindCharacter:fun()
+---@field LuaUpdateTargetPos:fun()
+---@field CurrentTime float
+---@field FindCharacterInterval float

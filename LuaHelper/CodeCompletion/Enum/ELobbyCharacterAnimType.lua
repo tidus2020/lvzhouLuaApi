@@ -1,0 +1,4 @@
+---@class ELobbyCharacterAnimType
+---@field ELobbyCharAnim_Boy int32
+---@field ELobbyCharAnim_Girl int32
+---@field ELobbyCharAnim_Max int32

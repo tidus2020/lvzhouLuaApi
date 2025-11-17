@@ -1,0 +1,5 @@
+---@class FPainMaterials
+---@field EnvironmentType EEnvironmentType
+---@field Pain UMaterialInterface
+---@field Environment UMaterialInterface
+---@field PainAndEnvironment UMaterialInterface

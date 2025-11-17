@@ -1,0 +1,7 @@
+---@class UObjectLibrary:UObject
+---@field ObjectBaseClass UClass
+---@field bHasBlueprintClasses bool
+---@field Objects ULuaArrayHelper
+---@field WeakObjects ULuaArrayHelper
+---@field bUseWeakReferences bool
+---@field bIsFullyLoaded bool

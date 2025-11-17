@@ -1,0 +1,3 @@
+---@class ULuaDelegateActiveWidgetIndexDelegate
+---@field Add:fun(Callback:fun(ReturnValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:int32),DelegateWrapper:UObject)

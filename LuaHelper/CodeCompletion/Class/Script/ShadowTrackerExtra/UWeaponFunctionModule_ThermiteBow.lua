@@ -1,0 +1,1 @@
+---@class UWeaponFunctionModule_ThermiteBow:UWeaponFunctionModule_BulletExplodeOnImpact

@@ -1,0 +1,30 @@
+---@class UWeaponWithShieldComponent:UWeaponLogicBaseComponent
+---@field GetOverrideWeaponAnimLayer:fun():EAnimLayerType
+---@field HandleSimulatedWeaponChangedInner:fun()
+---@field HandleSimulatedAdditionalWeaponChanged:fun()
+---@field HandleSimulatedWeaponChanged:fun()
+---@field HandleOwnerCharacterStateInterrupted:fun(StateID:int32,InterruptedBy:int32)
+---@field HandleOwnerCharacterStateLeave:fun(LeavedState:EPawnState)
+---@field HandleOwnerCharacterStateEnter:fun(EnteredState:EPawnState)
+---@field HandleOnWithShieldCharAnimLoadingFinished:fun()
+---@field RemoveCachedWithShieldAnimList:fun()
+---@field PostRefreshWithShieldAnimListWhenWeaponEquipUpdate:fun(bEquip:bool,Weapon:ASTExtraWeapon)
+---@field RefreshWithShieldAnimList:fun()
+---@field GetWeaponOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field IsShieldEquipped:fun():bool
+---@field GetWithShieldAnimList:fun():UUAECharAnimListCompBase
+---@field BP_HandleWeaponScopeOut:fun()
+---@field HandleWeaponScopeOut:fun()
+---@field BP_HandleWeaponScopeIn:fun()
+---@field HandleWeaponScopeIn:fun()
+---@field HandlePostLocalEquipWeapon:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field CachedShieldAnimListCompBase UUAECharAnimListCompBase
+---@field bIsScopedIn bool
+---@field WithShieldAnimListName FString
+---@field WithShieldADSAnimListName FString
+---@field WithShieldADSAnimListNameInSimulated FString
+---@field bOnlyTPPShieldAnim bool
+---@field DefaultWithShieldAnimLayer EAnimLayerType
+---@field bIsShiledEquippedOverride bool

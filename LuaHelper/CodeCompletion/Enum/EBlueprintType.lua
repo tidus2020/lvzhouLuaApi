@@ -1,0 +1,8 @@
+---@class EBlueprintType
+---@field BPTYPE_Normal int32
+---@field BPTYPE_Const int32
+---@field BPTYPE_MacroLibrary int32
+---@field BPTYPE_Interface int32
+---@field BPTYPE_LevelScript int32
+---@field BPTYPE_FunctionLibrary int32
+---@field BPTYPE_MAX int32

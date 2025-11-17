@@ -1,0 +1,6 @@
+---@class UTriggerAction_Blueprint:UTriggerAction
+---@field IsOnServer_BlueprintScript:fun():bool
+---@field GetOuterWorld_BlueprintScript:fun():UWorld
+---@field ExcuteAction_BlueprintScript:fun()
+---@field NodeName FString
+---@field Parameters ULuaMapHelper

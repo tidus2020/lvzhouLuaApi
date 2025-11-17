@@ -1,0 +1,2 @@
+---@class FReplaceCharAnimStruct
+---@field CachedAnimListComponent UUAECharacterAnimListComponent

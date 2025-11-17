@@ -1,0 +1,4 @@
+---@class FShootingBehaviorConfig
+---@field MaxShootBulletsNum int32
+---@field LaunchBulletIntervalCurve UCurveFloat
+---@field TotalTime float

@@ -1,0 +1,6 @@
+---@class UGameplayTask_SkillCompatibility:UUAEGameplayTask
+---@field MarkPESkillAsMonopolizeSkill fun(TaskOwner:UObject,Skill:UPersistEffectSkill,NotStoppedMonopolizeSkillClass:ULuaArrayHelper,ShouldStopWhenSkillStopAll:bool):UGameplayTask_SkillCompatibility
+---@field TaskDelayDelegate__DelegateSignature:fun()
+---@field CachedPESkill UPersistEffectSkill
+---@field CachedNotStoppedMonopolizeSkillClass ULuaArrayHelper
+---@field bShouldStopWhenSkillStopAll bool

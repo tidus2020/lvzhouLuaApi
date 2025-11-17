@@ -1,0 +1,4 @@
+---@class FNetRepUGCCommonItemData
+---@field ItemData FUGCCommonItemData
+---@field ItemRepType EUGCCommonItemRepType
+---@field ItemUpdateStamp uint8

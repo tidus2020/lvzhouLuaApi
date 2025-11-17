@@ -1,0 +1,3 @@
+---@class FReportIDCardProduceFlow
+---@field RoleID uint64
+---@field DeathTime FString

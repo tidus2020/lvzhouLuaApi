@@ -1,0 +1,16 @@
+---@class FReimportData
+---@field PathName FString
+---@field Time int64
+---@field LODLevel int32
+---@field Type EReimportTaskType
+---@field RETaskType uint8
+---@field bInsert bool
+---@field bImportMaterial bool
+---@field NewMeshNameSuffix FString
+---@field MaterialContent FString
+---@field TextureContent FString
+---@field ScreenSize float
+---@field ResultFolder FString
+---@field FilePath FString
+---@field ResultTag FString
+---@field NewMeshNameOverride FString

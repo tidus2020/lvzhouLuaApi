@@ -1,0 +1,2 @@
+---@class UMaterialExpressionArctangentFast:UMaterialExpression
+---@field Input FExpressionInput

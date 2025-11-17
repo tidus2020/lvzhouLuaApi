@@ -1,0 +1,5 @@
+---@class UScriptBlueprint:UBlueprint
+---@field SourceFilePath_DEPRECATED FString
+---@field AssetImportData UAssetImportData
+---@field ByteCode ULuaArrayHelper
+---@field SourceCode FString

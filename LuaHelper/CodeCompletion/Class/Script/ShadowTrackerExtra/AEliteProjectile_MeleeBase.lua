@@ -1,0 +1,16 @@
+---@class AEliteProjectile_MeleeBase:AEliteProjectile
+---@field PlayHitHurtAppearance:fun(HitResult:FHitResult)
+---@field TakeMeleeGrenadeHitDamage:fun(HitResult:FHitResult,HitDirection:FVector):float
+---@field MeleeDamageTypeClass UClass
+---@field MeleeDamageSubType EMeleeDamageSubType
+---@field ItemType int32
+---@field SpecificItemID int32
+---@field HeadDamageCurve UCurveFloat
+---@field BodyDamageCurve UCurveFloat
+---@field bSpawnPickUp bool
+---@field SpawnPickUpIngoredTag FName
+---@field MaxDetectTheFirstNon_PawnObjectTimes int32
+---@field bHasFirstBounce bool
+---@field bCOLLISION_WheelCollision_Block bool
+---@field CachedOwnerPawn APawn
+---@field CachedOwnerController APlayerController

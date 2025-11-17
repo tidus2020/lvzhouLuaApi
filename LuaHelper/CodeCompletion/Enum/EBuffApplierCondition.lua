@@ -1,0 +1,4 @@
+---@class EBuffApplierCondition
+---@field BuffAppCondition_InSight int32
+---@field BuffAppCondition_InnerRange int32
+---@field BuffAppConditio_Default int32

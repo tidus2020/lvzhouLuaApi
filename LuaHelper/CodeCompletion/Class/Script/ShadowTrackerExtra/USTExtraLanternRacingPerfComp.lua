@@ -1,0 +1,5 @@
+---@class USTExtraLanternRacingPerfComp:UActorComponent
+---@field ClientRealDoPerformance:fun(eGamePerformance:ESLanternRacingPerf)
+---@field ActionsPerfArray ULuaArrayHelper
+---@field OnClientDoCustomPerformance ULuaMulticastDelegateOnClientDoCustomPerformance
+---@field OwnerVehicle ASTExtraVehicleBase

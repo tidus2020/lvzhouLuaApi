@@ -1,0 +1,2 @@
+---@class USTNewbieGuideSuccessListenerBase:UGSListenerBase
+---@field GuideFinishedByPlayer:fun():bool

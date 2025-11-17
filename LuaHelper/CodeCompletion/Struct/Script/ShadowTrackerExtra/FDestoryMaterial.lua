@@ -1,0 +1,3 @@
+---@class FDestoryMaterial
+---@field SlotName FName
+---@field BrokenMat UMaterialInterface

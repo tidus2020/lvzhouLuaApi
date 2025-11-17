@@ -1,0 +1,10 @@
+---@class Oasis_Card_ItemGet_UIBP_C:UUAEUserWidget
+---@field DX_In UWidgetAnimation
+---@field Common_UIPopupBG Common_UIPopupBG_C
+---@field Image_Square1 UImage
+---@field Image_Square2 UImage
+---@field NewBtn_Confirm UNewButton
+---@field Oasis_Card_ItemGet Oasis_CommonCard_Item_UIBP_C
+---@field ScaleBox_IPX UScaleBox
+---@field TextBlock_CardName UTextBlock
+---@field UGCM_But01_UIBP UGCM_But01_UIBP_C

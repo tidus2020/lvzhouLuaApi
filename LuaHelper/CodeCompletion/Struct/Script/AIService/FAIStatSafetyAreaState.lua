@@ -1,0 +1,9 @@
+---@class FAIStatSafetyAreaState
+---@field State int32
+---@field Center FVector
+---@field Radius float
+---@field NextCenter FVector
+---@field NextRadius float
+---@field Time float
+---@field TotalTime float
+---@field CurrentIdx int32

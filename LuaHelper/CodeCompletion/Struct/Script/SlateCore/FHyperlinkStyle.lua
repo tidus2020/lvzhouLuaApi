@@ -1,0 +1,4 @@
+---@class FHyperlinkStyle
+---@field UnderlineStyle FButtonStyle
+---@field TextStyle FTextBlockStyle
+---@field Padding FMargin

@@ -1,0 +1,13 @@
+---@class UWindDirectionalSourceComponent:USceneComponent
+---@field SetWindType:fun(InNewType:EWindSourceType)
+---@field SetRadius:fun(InNewRadius:float)
+---@field SetMaximumGustAmount:fun(InNewMaxGust:float)
+---@field SetMinimumGustAmount:fun(InNewMinGust:float)
+---@field SetSpeed:fun(InNewSpeed:float)
+---@field SetStrength:fun(InNewStrength:float)
+---@field Strength float
+---@field Speed float
+---@field MinGustAmount float
+---@field MaxGustAmount float
+---@field Radius float
+---@field bPointWind uint8

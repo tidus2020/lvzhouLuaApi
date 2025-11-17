@@ -1,0 +1,5 @@
+---@class FUGCMMaterialDataParams
+---@field Color FLinearColor
+---@field Alpha float
+---@field bIsGeometry bool
+---@field GeometryParams FUGCMMaterialGeometryParams

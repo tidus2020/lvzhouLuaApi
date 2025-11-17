@@ -1,0 +1,3 @@
+---@class FToggleTrackKey
+---@field Time float
+---@field ToggleAction ETrackToggleAction

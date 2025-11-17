@@ -1,0 +1,2 @@
+---@class FUIHideList
+---@field WidgetName ULuaArrayHelper

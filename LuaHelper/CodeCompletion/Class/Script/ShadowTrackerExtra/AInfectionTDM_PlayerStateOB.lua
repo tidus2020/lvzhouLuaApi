@@ -1,0 +1,4 @@
+---@class AInfectionTDM_PlayerStateOB:ABROBStateTeam_DeathMatch
+---@field SetIsSpectator:fun(IsSpectator:int32)
+---@field SetOnlySpectator:fun(OnlySpectator:int32)
+---@field LuaTick:fun(DeltaTime:float)

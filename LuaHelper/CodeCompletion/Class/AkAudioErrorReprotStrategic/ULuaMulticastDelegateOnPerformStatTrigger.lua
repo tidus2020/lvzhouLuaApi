@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPerformStatTrigger
+---@field Add:fun(Callback:fun(name:FString,flag:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(name:FString,flag:int32),DelegateWrapper:UObject)

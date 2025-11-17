@@ -1,0 +1,5 @@
+---@class EPESkillTransformSourceType
+---@field E_PESKILL_TransformSource_SkillOwner int32
+---@field E_PESKILL_TransformSource_SelectTransform int32
+---@field E_PESKILL_TransformSource_SelectTarget int32
+---@field E_PESKILL_TransformSource_ClientMuzzlePos int32

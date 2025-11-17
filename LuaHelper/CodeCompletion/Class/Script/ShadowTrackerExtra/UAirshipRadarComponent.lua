@@ -1,0 +1,21 @@
+---@class UAirshipRadarComponent:UActorComponent
+---@field OnRep_LocationList:fun()
+---@field ShouldCollectLocation:fun(TargetPlayerState:ASTExtraPlayerState):bool
+---@field OnCollectLocationList:fun()
+---@field CollectLocationListOnServer:fun()
+---@field GetMarkCreateTime:fun():float
+---@field HideAirAttackMark:fun()
+---@field ShowOrUpdateAirAttackMark:fun(LocX:float,LocY:float)
+---@field OnRepLocation:fun()
+---@field OnHideAllPosMark:fun()
+---@field OnShowAllPosMark:fun()
+---@field HideAllPosMark:fun()
+---@field ShowAllPosMark:fun()
+---@field DumpAllPos:fun()
+---@field LocationMarkTypeID int32
+---@field RadarRange float
+---@field MarkInstIDList ULuaArrayHelper
+---@field AirAttackMarkTypeID int32
+---@field AirAttackMarkRange float
+---@field AirAttackMarkInstID int32
+---@field LocationList ULuaArrayHelper

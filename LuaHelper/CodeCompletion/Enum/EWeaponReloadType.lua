@@ -1,0 +1,5 @@
+---@class EWeaponReloadType
+---@field Magzine int32
+---@field OneByOne int32
+---@field OneByOneAndClip int32
+---@field WeaponReloadType_Maximum int32

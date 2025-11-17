@@ -1,0 +1,1 @@
+---@class FAddonNode_EventBeKilled

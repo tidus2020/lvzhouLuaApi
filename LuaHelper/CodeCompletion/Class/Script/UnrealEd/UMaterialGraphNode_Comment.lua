@@ -1,0 +1,2 @@
+---@class UMaterialGraphNode_Comment:UEdGraphNode_Comment
+---@field MaterialExpressionComment UMaterialExpressionComment

@@ -1,0 +1,5 @@
+---@class EAIMovePose
+---@field Walk int32
+---@field Run int32
+---@field CrouchSprint int32
+---@field KeepCurrentPose int32

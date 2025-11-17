@@ -1,0 +1,4 @@
+---@class EEnvTestScoreOperator
+---@field AverageScore int32
+---@field MinScore int32
+---@field MaxScore int32

@@ -1,0 +1,5 @@
+---@class FGrenadePredictResult
+---@field SplinePoints ULuaArrayHelper
+---@field IsHitActor bool
+---@field HitActorLocation FVector
+---@field HitActorRotation FRotator

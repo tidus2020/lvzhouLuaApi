@@ -1,0 +1,8 @@
+---@class FQuickStatisticsData_TabRes
+---@field ID int32
+---@field Interface FString
+---@field Type1 FString
+---@field Value1 FString
+---@field Type2 FString
+---@field Value2 FString
+---@field Position FString

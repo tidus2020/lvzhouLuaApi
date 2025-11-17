@@ -1,0 +1,2 @@
+---@class UAISplineMoveComponent:UAIAbilityComponent
+---@field SamplingDistance float

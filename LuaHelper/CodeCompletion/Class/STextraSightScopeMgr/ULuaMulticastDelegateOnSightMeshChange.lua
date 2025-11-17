@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSightMeshChange
+---@field Add:fun(Callback:fun(InSlotID:int32,IsEquipped:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InSlotID:int32,IsEquipped:bool),DelegateWrapper:UObject)

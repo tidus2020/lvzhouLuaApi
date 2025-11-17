@@ -1,0 +1,9 @@
+---@class EUINavigation
+---@field Left int32
+---@field Right int32
+---@field Up int32
+---@field Down int32
+---@field Next int32
+---@field Previous int32
+---@field Num int32
+---@field Invalid int32

@@ -1,0 +1,25 @@
+---@class AAsianMoveBase:AActivityBaseActor
+---@field GetSubLevelName:fun():FString
+---@field ClientUpdateWhirlData:fun(DeltaTime:float)
+---@field WhirlBackToBeginPoint:fun()
+---@field ServerUpdateWhirlData:fun(DeltaTime:float)
+---@field JumpToBeginPoint:fun()
+---@field BP_UpdateClientWhirlData:fun()
+---@field ClientUpdateLocation:fun(DeltaTime:float)
+---@field ClientUpdateMoveLocation:fun(DeltaTime:float)
+---@field UpdateFakeMoveData:fun(DeltaTime:float)
+---@field OnRep_BisHideInClient:fun()
+---@field ClientHideActor:fun()
+---@field ServerHideActor:fun()
+---@field LoopType ETargetLoopType
+---@field CurTargetMoveData FTargetMoveData
+---@field CurWhirlData FWhirlData
+---@field SmoothAlphaScale float
+---@field LocationLerpTolerance float
+---@field SeqSpeedRate float
+---@field VisibleOnly_InstanceSpeed float
+---@field BisUseRelative bool
+---@field RelativeVector FVector
+---@field RandomGloup int32
+---@field BisRandom bool
+---@field BisHideInClient bool

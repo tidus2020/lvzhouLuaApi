@@ -1,0 +1,15 @@
+---@class AMeleeAttackDebugActor:AActor
+---@field ServerShowDebugPoint:fun(Point:FVector,Radius:float,Color:FLinearColor,Duration:float)
+---@field CalculateValueByDamageShape:fun(OwnerChar:ACharacter,OtherChar:ACharacter,ExtractedData:FMeleeAttackExtractData,OutLocs:ULuaArrayHelper,OutRadiusList:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field FindAttrDocByName:fun(AttrName:FName,OutDoc:FString):bool,FString
+---@field LoadMeleeAttackShapeData:fun(InSampleData:FMeleeAttackMontageSampleData,OutData:FMeleeAttackExtractData):bool,FMeleeAttackExtractData
+---@field SaveDebugDataToFile:fun(FilePath:FString,bUseContentDir:bool)
+---@field ExportAbsorbCommonDataPropertyData:fun(DataMap:ULuaMapHelper):ULuaMapHelper
+---@field ExportBasePropertyData:fun(InObject:UObject,DataMap:ULuaMapHelper):ULuaMapHelper
+---@field SetDebugDataServer:fun(InData:FMeleeDebugRepData)
+---@field ReqSetDebugDataClient:fun(InData:FMeleeDebugRepData)
+---@field bUseAttrDocsFilter bool
+---@field AttrDocs ULuaMapHelper
+---@field DebugRepData FMeleeDebugRepData
+---@field LastAppliedDebugDataTime float
+---@field CurShapeDebugActor AMeleeAttackDamageShapeDebugActor

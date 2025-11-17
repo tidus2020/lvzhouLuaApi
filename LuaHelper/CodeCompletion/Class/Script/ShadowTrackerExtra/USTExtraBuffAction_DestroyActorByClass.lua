@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_DestroyActorByClass:USTExtraBuffAction
+---@field ActorTemplate UClass

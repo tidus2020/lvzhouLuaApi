@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUnbindItemDelegate
+---@field Add:fun(Callback:fun(InChild:UUGCMobileBindComponent,InParent:UUGCMobileBindComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InChild:UUGCMobileBindComponent,InParent:UUGCMobileBindComponent),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class USoundNodeSwitch:USoundNode
+---@field IntParameterName FName

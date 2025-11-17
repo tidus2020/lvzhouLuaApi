@@ -1,0 +1,3 @@
+---@class EMapType
+---@field ENTIREMAP int32
+---@field MINIMAP int32

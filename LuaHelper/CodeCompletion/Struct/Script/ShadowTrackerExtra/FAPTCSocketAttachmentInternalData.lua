@@ -1,0 +1,9 @@
+---@class FAPTCSocketAttachmentInternalData
+---@field SocketName FName
+---@field SocketBase USceneComponent
+---@field AttachedPlayer AActor
+---@field OffsetLoc FVector
+---@field OffsetRot FRotator
+---@field AnimMontage UAnimMontage
+---@field bFemaleUseDiffAnim bool
+---@field FemaleAnimMontage UAnimMontage

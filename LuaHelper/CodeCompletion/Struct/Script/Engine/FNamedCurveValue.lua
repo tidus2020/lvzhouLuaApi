@@ -1,0 +1,3 @@
+---@class FNamedCurveValue
+---@field Name FName
+---@field Value float

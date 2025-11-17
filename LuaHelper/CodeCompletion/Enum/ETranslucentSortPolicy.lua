@@ -1,0 +1,4 @@
+---@class ETranslucentSortPolicy
+---@field SortByDistance int32
+---@field SortByProjectedZ int32
+---@field SortAlongAxis int32

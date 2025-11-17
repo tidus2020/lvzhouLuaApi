@@ -1,0 +1,14 @@
+---@class USTExtraSCA_Materials:USightActionNode
+---@field OnHandleSightTypeChange:fun(TypeLast:ESightType,TypeNew:ESightType)
+---@field OnSightIDChange:fun()
+---@field UpdateLowLevelMaterial:fun()
+---@field HandleScopeInComplete:fun()
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field bResetSightMaterial bool
+---@field bIgnoreAngleSight bool
+---@field MaterialID int32
+---@field bShow bool
+---@field LODIndex int32
+---@field DeviceQualityLevel int32
+---@field X8ScopeIDList ULuaArrayHelper

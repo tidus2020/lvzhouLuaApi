@@ -1,0 +1,4 @@
+---@class UPlaneReflectionCaptureComponent:UReflectionCaptureComponent
+---@field InfluenceRadiusScale float
+---@field PreviewInfluenceRadius UDrawSphereComponent
+---@field PreviewCaptureBox UBoxComponent

@@ -1,0 +1,5 @@
+---@class FOBMapStatus
+---@field IsOpen bool
+---@field Scale float
+---@field Size FVector2D
+---@field Alignment FVector2D

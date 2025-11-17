@@ -1,0 +1,2 @@
+---@class UMeleeWeaponItemHandleInterface:UInterface
+---@field GetMeleeDamageSubType:fun():EMeleeDamageSubType

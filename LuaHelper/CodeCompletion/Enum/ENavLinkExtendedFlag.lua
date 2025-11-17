@@ -1,0 +1,4 @@
+---@class ENavLinkExtendedFlag
+---@field ENavLinkExtendedFlag_Player int32
+---@field ENavLinkExtendedFlag_Monster int32
+---@field ENavLinkExtendedFlag_Quadruped int32

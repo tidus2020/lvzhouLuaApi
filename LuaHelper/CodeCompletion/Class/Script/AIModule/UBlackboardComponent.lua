@@ -1,0 +1,28 @@
+---@class UBlackboardComponent:UActorComponent
+---@field ClearValue:fun(KeyName:FName)
+---@field GetRotationFromEntry:fun(KeyName:FName,ResultRotation:FRotator):bool,FRotator
+---@field GetLocationFromEntry:fun(KeyName:FName,ResultLocation:FVector):bool,FVector
+---@field IsVectorValueSet:fun(KeyName:FName):bool
+---@field SetValueAsRotator:fun(KeyName:FName,VectorValue:FRotator)
+---@field SetValueAsVector:fun(KeyName:FName,VectorValue:FVector)
+---@field SetValueAsName:fun(KeyName:FName,NameValue:FName)
+---@field SetValueAsString:fun(KeyName:FName,StringValue:FString)
+---@field SetValueAsBool:fun(KeyName:FName,BoolValue:bool)
+---@field SetValueAsFloat:fun(KeyName:FName,FloatValue:float)
+---@field SetValueAsInt:fun(KeyName:FName,IntValue:int32)
+---@field SetValueAsEnum:fun(KeyName:FName,EnumValue:uint8)
+---@field SetValueAsClass:fun(KeyName:FName,ClassValue:UClass)
+---@field SetValueAsObject:fun(KeyName:FName,ObjectValue:UObject)
+---@field GetValueAsRotator:fun(KeyName:FName):FRotator
+---@field GetValueAsVector:fun(KeyName:FName):FVector
+---@field GetValueAsName:fun(KeyName:FName):FName
+---@field GetValueAsString:fun(KeyName:FName):FString
+---@field GetValueAsBool:fun(KeyName:FName):bool
+---@field GetValueAsFloat:fun(KeyName:FName):float
+---@field GetValueAsInt:fun(KeyName:FName):int32
+---@field GetValueAsEnum:fun(KeyName:FName):uint8
+---@field GetValueAsClass:fun(KeyName:FName):UClass
+---@field GetValueAsObject:fun(KeyName:FName):UObject
+---@field BrainComp UBrainComponent
+---@field BlackboardAsset UBlackboardData
+---@field KeyInstances ULuaArrayHelper

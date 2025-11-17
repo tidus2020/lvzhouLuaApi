@@ -1,0 +1,5 @@
+---@class FTimeStretchCurve
+---@field SamplingRate float
+---@field CurveValueMinPrecision float
+---@field Markers ULuaArrayHelper
+---@field Sum_dT_i_by_C_i float

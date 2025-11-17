@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanCarryOtherChange
+---@field Add:fun(Callback:fun(OwnerPawn:ACharacter,CarriedPawn:ACharacter,IsTurnInto:bool,SwitcherIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerPawn:ACharacter,CarriedPawn:ACharacter,IsTurnInto:bool,SwitcherIndex:int32),DelegateWrapper:UObject)

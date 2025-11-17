@@ -1,0 +1,4 @@
+---@class FHomelandValidationItemInfo
+---@field UseCount int32
+---@field PreUseCount int32
+---@field DepotCount int32

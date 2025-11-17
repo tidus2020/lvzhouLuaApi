@@ -1,0 +1,4 @@
+---@class FGISClientActionSet
+---@field ReadyActions ULuaArrayHelper
+---@field NotReadyActions ULuaArrayHelper
+---@field PersistentMedhod EClientActionSetPersistentType

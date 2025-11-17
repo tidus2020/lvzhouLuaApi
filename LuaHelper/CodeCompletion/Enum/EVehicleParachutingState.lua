@@ -1,0 +1,6 @@
+---@class EVehicleParachutingState
+---@field None int32
+---@field Acceleration int32
+---@field Idle int32
+---@field Deceleration int32
+---@field Ending int32

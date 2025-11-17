@@ -1,0 +1,10 @@
+---@class FPawnVaultConfig
+---@field AnimKey FName
+---@field UpCurve UCurveFloat
+---@field ForwardCurve UCurveFloat
+---@field BlockDistance float
+---@field BlockHeight float
+---@field BlockLength float
+---@field bIsJump bool
+---@field CountTime float
+---@field PlaySpeed float

@@ -1,0 +1,2 @@
+---@class FUIGISButtonTypeMap
+---@field TypeIDButtonMap ULuaMapHelper

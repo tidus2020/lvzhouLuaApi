@@ -1,0 +1,6 @@
+---@class FFXDurationData
+---@field FXCpmp UParticleSystemComponent
+---@field FXActiveDuration float
+---@field CurFXActiveDuration float
+---@field FXDeActiveDuration float
+---@field CurFXDeActiveDuration float

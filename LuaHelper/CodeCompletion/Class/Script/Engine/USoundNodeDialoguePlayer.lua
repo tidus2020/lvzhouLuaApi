@@ -1,0 +1,3 @@
+---@class USoundNodeDialoguePlayer:USoundNode
+---@field DialogueWaveParameter FDialogueWaveParameter
+---@field bLooping uint8

@@ -1,0 +1,4 @@
+---@class EMeleeAttackBoxType
+---@field None int32
+---@field FromSocket int32
+---@field FromWeaponComp int32

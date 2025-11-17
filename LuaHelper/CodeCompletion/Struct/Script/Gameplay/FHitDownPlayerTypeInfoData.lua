@@ -1,0 +1,4 @@
+---@class FHitDownPlayerTypeInfoData
+---@field PlayerName FString
+---@field PlayerUID FString
+---@field DamageType int32

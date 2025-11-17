@@ -1,0 +1,18 @@
+---@class UMaterialInstance:UMaterialInterface
+---@field MeshLogicType int32
+---@field PhysMaterial UPhysicalMaterial
+---@field Parent UMaterialInterface
+---@field bOverride_IncludeShaderCode uint8
+---@field bIncludeShaderCode uint8
+---@field bHasStaticPermutationResource uint8
+---@field bOverrideSubsurfaceProfile uint8
+---@field FontParameterValues ULuaArrayHelper
+---@field ScalarParameterValues ULuaArrayHelper
+---@field TextureParameterValues ULuaArrayHelper
+---@field VectorParameterValues ULuaArrayHelper
+---@field DynamicInstancingParameters ULuaMapHelper
+---@field bOverrideBaseProperties_DEPRECATED bool
+---@field BasePropertyOverrides FMaterialInstanceBasePropertyOverrides
+---@field PermutationTextureReferences ULuaArrayHelper
+---@field ReferencedTextureGuids ULuaArrayHelper
+---@field bEnableTexture2DArrayShaderVariant uint8

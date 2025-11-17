@@ -1,0 +1,2 @@
+---@class UMovieScene3DConstraintSection:UMovieSceneSection
+---@field ConstraintId FGuid

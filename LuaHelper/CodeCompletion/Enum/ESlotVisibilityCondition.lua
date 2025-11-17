@@ -1,0 +1,11 @@
+---@class ESlotVisibilityCondition
+---@field Self_Low int32
+---@field Self_Middle int32
+---@field Self_High int32
+---@field Team_Low int32
+---@field Team_Middle int32
+---@field Team_High int32
+---@field Enemy_Low int32
+---@field Enemy_Middle int32
+---@field Enemy_High int32
+---@field AllVisible int32

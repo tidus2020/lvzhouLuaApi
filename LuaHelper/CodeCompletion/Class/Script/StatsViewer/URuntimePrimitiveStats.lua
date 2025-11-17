@@ -1,0 +1,11 @@
+---@class URuntimePrimitiveStats:UObject
+---@field Object UObject
+---@field Actors ULuaArrayHelper
+---@field WantedLOD ULuaArrayHelper
+---@field Type FString
+---@field Count int32
+---@field Sections int32
+---@field InstSections int32
+---@field Triangles int32
+---@field InstTriangles int32
+---@field ResourceSize float

@@ -1,0 +1,2 @@
+---@class UBTDecorator_PxgDoesIceAnimalEnduranceSatisfy:UBTDecorator
+---@field InEndurance float

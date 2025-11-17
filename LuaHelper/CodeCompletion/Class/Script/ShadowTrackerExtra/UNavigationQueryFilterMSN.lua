@@ -1,0 +1,2 @@
+---@class UNavigationQueryFilterMSN:UNavigationQueryFilter
+---@field MaxSearchNode uint32

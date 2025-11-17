@@ -1,0 +1,28 @@
+---@class UWorkSpace:UObject
+---@field InitBlankBlock:fun(Block:UBlock)
+---@field NewBlock:fun(PrototypeName:FString):UBlock
+---@field GetVariableTypes:fun():ULuaArrayHelper
+---@field GetVariablesOfType:fun(InType:FString):ULuaArrayHelper
+---@field GetVariableById:fun(VariableID:FString):FVariableModel
+---@field GetVariable:fun(Name:FString,Opt_Type:FString):FVariableModel
+---@field DeleteVariableByID:fun(VariableID:FString)
+---@field GetVariableUsesById:fun(VariableID:FString):ULuaArrayHelper
+---@field CreateVariable:fun(Name:FString,Opt_type:FString,Opt_id:FString):FVariableModel
+---@field RenameVariableById:fun(VariableID:FString,NewName:FString)
+---@field GetAllVariableInfo:fun():ULuaArrayHelper
+---@field GetAllBlocks:fun(Ordered:bool):ULuaArrayHelper
+---@field GetBlockByID:fun(BlockID:FString):UBlock
+---@field GetBlockByType:fun(Type:FString,Ordered:bool):ULuaArrayHelper
+---@field SetBlockById:fun(BlockID:FString,Block:UBlock)
+---@field RemoveBlockByID:fun(BlockID:FString)
+---@field RemoveTypedBlock:fun(Block:UBlock)
+---@field AddTypedBlock:fun(Block:UBlock)
+---@field GetTopBlocks:fun(Ordered:bool):ULuaArrayHelper
+---@field RemoveTopBlock:fun(Block:UBlock)
+---@field AddTopBlock:fun(Block:UBlock)
+---@field Id FString
+---@field TopBlocks ULuaArrayHelper
+---@field BlockDB ULuaMapHelper
+---@field VariableMap FVariableMap
+---@field ConnectionChecker TScriptInterface
+---@field TypedBlockDB ULuaMapHelper

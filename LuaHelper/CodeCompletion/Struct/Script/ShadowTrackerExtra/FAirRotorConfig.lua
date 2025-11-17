@@ -1,0 +1,10 @@
+---@class FAirRotorConfig
+---@field ThrottleInterpForward FInputInterpSetting
+---@field ThrottleInterpReverse FInputInterpSetting
+---@field RotorSpeedThrottleOffset FMappedData
+---@field EnginePowerRotorSpeedScale FMappedData
+---@field ThrottleToRPMCurve UCurveFloat
+---@field EngineOnRPMInterpSpeed float
+---@field EngineOffRPMInterpSpeed float
+---@field FastRotorOnSpeed float
+---@field FastRotorOffSpeed float

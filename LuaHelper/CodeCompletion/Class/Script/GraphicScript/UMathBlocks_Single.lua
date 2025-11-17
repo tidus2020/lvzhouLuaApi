@@ -1,0 +1,1 @@
+---@class UMathBlocks_Single:UBlock

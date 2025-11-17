@@ -1,0 +1,8 @@
+---@class FPEBuffUIInfo
+---@field BuffName FName @Buff的名字
+---@field OverwriteBuffName FName @覆盖的Buff名字，该字段不为空时UI优先显示覆盖的Buff名字
+---@field BuffDetail FString @Buff的描述
+---@field OverwriteBuffDetail FString @覆盖的Buff描述，该字段不为空时UI优先显示覆盖的Buff描述
+---@field BuffIcon FSoftObjectPath @Buff的图标
+---@field OverwriteBuffIcon FSoftObjectPath @覆盖的Buff图标，该字段不为空时UI优先显示覆盖的Buff图标
+---@field bShowUI bool @Buff是否显示表示当前状态的图标在UI上

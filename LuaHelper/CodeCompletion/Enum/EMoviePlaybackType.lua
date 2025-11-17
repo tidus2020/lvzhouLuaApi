@@ -1,0 +1,5 @@
+---@class EMoviePlaybackType
+---@field MT_Normal int32
+---@field MT_Looped int32
+---@field MT_LoadingLoop int32
+---@field MT_MAX int32

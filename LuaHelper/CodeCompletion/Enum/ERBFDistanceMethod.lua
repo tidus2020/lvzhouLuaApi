@@ -1,0 +1,4 @@
+---@class ERBFDistanceMethod
+---@field Euclidean int32
+---@field Quaternion int32
+---@field SwingAngle int32

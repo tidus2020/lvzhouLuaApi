@@ -1,0 +1,1 @@
+---@class UK2Node_AddDelegate:UK2Node_BaseMCDelegate

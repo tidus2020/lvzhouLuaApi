@@ -1,0 +1,12 @@
+---@class UUGCOutlineAndClickBoxComponent:UPrimitiveComponent
+---@field OnActorBindStateChanged:fun(IsAble:bool)
+---@field OnActorSelectStageChanged:fun(IsSelected:bool)
+---@field OutlineMesh UStaticMesh
+---@field OutlineMeshMaterial UMaterialInterface
+---@field bNeedOutlineMesh bool
+---@field bNeedClickBox bool
+---@field bOutlineMeshVisibleInGame bool
+---@field bClickBoxEnableInGame bool
+---@field OutlineMeshComp UStaticMeshComponent
+---@field bHasSelectFlag bool
+---@field bHasBindChildStateFlag bool

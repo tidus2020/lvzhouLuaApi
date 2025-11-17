@@ -1,0 +1,7 @@
+---@class EPSkillEventSkillStateEvent
+---@field EPSkillEventSkillStateEvent_Any int32
+---@field EPSkillEventSkillStateEvent_Activate int32
+---@field EPSkillEventSkillStateEvent_Complete int32
+---@field EPSkillEventSkillStateEvent_Interrupt int32
+---@field EPSkillEventSkillStateEvent_Cancel int32
+---@field EPSkillEventSkillStateEvent_Merge int32

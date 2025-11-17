@@ -1,0 +1,3 @@
+---@class UTriggerCondition:UObject
+---@field DataSource UVariableSet
+---@field ParentTrigger UUAETriggerObject

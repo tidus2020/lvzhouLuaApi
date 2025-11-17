@@ -1,0 +1,6 @@
+---@class UArtInsightAsset:UObject
+---@field TestConfig FArtInsightTestConfig
+---@field ZonesData ULuaArrayHelper
+---@field DisplayCellPoint ULuaArrayHelper
+---@field CustomPoints ULuaArrayHelper
+---@field LevelInfo FArtInsightLevelInfo

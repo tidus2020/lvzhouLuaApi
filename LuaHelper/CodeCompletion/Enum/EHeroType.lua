@@ -1,0 +1,7 @@
+---@class EHeroType
+---@field EHT_None int32
+---@field EHT_Assault int32
+---@field EHT_Agile int32
+---@field EHT_Medic int32
+---@field EHT_Engineer int32
+---@field EHT_Supply int32

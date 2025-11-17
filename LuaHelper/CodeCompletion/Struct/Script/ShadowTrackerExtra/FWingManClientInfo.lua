@@ -1,0 +1,6 @@
+---@class FWingManClientInfo
+---@field WingInfos ULuaArrayHelper
+---@field LargeAircraftID int32
+---@field OwnerName FString
+---@field TeamID int32
+---@field bShow bool

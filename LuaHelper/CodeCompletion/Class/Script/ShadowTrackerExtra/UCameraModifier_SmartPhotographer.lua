@@ -1,0 +1,31 @@
+---@class UCameraModifier_SmartPhotographer:UCameraModifier
+---@field CheckViewTargetIsSpecialActor:fun(VierTarget:AActor):bool
+---@field SetCameraTargetLengthInVehicle:fun(AddedLength:float,bEnable:bool)
+---@field IsSmartPhotographerExist fun(WorldContextObject:UObject,InClass:UClass,bIncludeSuper:bool):bool
+---@field GetSmartPhotographer fun(WorldContextObject:UObject,InClass:UClass,bIncludeSuper:bool):UCameraModifier_SmartPhotographer
+---@field WhereIsPhotographer fun(WorldContextObject:UObject):UCameraModifier_SmartPhotographer
+---@field SayGoodbyeToSmartPhotographer fun(WorldContextObject:UObject,Photographer:UCameraModifier_SmartPhotographer)
+---@field InviteSmartPhotographer fun(WorldContextObject:UObject,PhotographerClass:UClass):UCameraModifier_SmartPhotographer
+---@field StopFreeCamera:fun()
+---@field StartFreeCamera:fun(Finger:ETouchIndex)
+---@field SetCameraTargetLength:fun(NewLength:float)
+---@field UpdateCameraModifyDataBluePrint:fun()
+---@field UpdateCameraModifyData:fun()
+---@field ResetCameraRotationModifyData:fun()
+---@field SetPhotographerMode:fun(NewMode:ESmartPhotographerMode)
+---@field CurrentPhotographerMode ESmartPhotographerMode
+---@field TouchInputSpeed FVector2D
+---@field FreeCameraInputSpeed FVector2D
+---@field LimitRotationPitch FVector2D
+---@field CameraModifyData FCameraModifyData
+---@field bHideEnemy bool
+---@field bHideTeammate bool
+---@field bHideSelf bool
+---@field bHideActor bool
+---@field HideActorTag ULuaArrayHelper
+---@field HideActorClass ULuaArrayHelper
+---@field bHideActorComp bool
+---@field HideCompTag ULuaArrayHelper
+---@field HideCompActorClass ULuaArrayHelper
+---@field SpecialClassNameSet ULuaSetHelper
+---@field IgnoreHideActors ULuaSetHelper

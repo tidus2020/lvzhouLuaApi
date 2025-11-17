@@ -1,0 +1,8 @@
+---@class FDSOneFrameMoveAnalysisData
+---@field CurFrameCounter uint64
+---@field ServerMoveNum int32
+---@field ServerMoveDualNum int32
+---@field TotalDeltaTime float
+---@field RealTotalDeltaTime float
+---@field ServerMoveID uint16
+---@field FirstServerTime uint64

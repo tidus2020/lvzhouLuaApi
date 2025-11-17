@@ -1,0 +1,4 @@
+---@class FSpecialCharacterAvatarMaterialEffectConfig
+---@field SpecialEmoteIDList ULuaMapHelper
+---@field SpecialAvatarMaterialEffectValue ULuaMapHelper
+---@field bUseSameParameter bool

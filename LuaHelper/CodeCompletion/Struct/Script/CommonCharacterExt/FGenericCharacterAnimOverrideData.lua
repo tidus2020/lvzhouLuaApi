@@ -1,0 +1,3 @@
+---@class FGenericCharacterAnimOverrideData
+---@field Tag FGameplayTag
+---@field Asset UAnimationAsset

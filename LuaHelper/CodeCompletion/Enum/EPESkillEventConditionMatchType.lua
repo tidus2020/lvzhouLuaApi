@@ -1,0 +1,3 @@
+---@class EPESkillEventConditionMatchType
+---@field EPESkillEventConditionMatchType_All int32
+---@field EPESkillEventConditionMatchType_Any int32

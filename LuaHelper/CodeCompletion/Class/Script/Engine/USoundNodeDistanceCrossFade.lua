@@ -1,0 +1,2 @@
+---@class USoundNodeDistanceCrossFade:USoundNode
+---@field CrossFadeInput ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UChunkDependencyInfo:UObject
+---@field DependencyArray ULuaArrayHelper

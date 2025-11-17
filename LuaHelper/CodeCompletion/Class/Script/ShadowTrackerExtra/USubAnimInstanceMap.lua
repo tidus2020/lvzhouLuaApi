@@ -1,0 +1,16 @@
+---@class USubAnimInstanceMap:UDataAsset
+---@field ResetSubAnimNodeBySlot:fun(SubAnimSlotName:FName,targetAnim:UAnimInstance,OldAnimClass:UClass)
+---@field ResetSubAnimNodeBySubAnimType:fun(SubAnimTypeName:ESubAnimType,targetAnim:UAnimInstance)
+---@field ReplaceSubAnimNodeByAnimData:fun(AnimData:FAnimMapData,TagetAnim:UAnimInstance)
+---@field ReplaceSubAnimNodeBySubAnimType:fun(SubAnimTypeName:ESubAnimType,TagetAnim:UAnimInstance)
+---@field UpdateFinishPending_GameThread:fun()
+---@field EnqueueLoadIndexLoadAnimData:fun(LoadAnimData:FLoadAnimData)
+---@field RemoveLoadIndexLoadAnimData:fun(LoadAnimData:FLoadAnimData)
+---@field GetLoadIndexLoadAnimData:fun(SyncIndex:int32,bFound:bool):FLoadAnimData,bool
+---@field DequeueLoadIndexLoadAnimData:fun(SyncIndex:int32,LoadAnimData:FLoadAnimData):bool,FLoadAnimData
+---@field ProcessLoadAnimData:fun(LoadAnimData:FLoadAnimData)
+---@field ProcessAsyncLoadFinishIndex:fun(SyncIndex:int32)
+---@field OnLoadAnimComponent:fun(SyncIndex:int32)
+---@field AnimMap ULuaMapHelper
+---@field AnimLoadList ULuaArrayHelper
+---@field SyncLoadIndex int32

@@ -1,0 +1,17 @@
+---@class UEmergencyCallParabagAnimInstance:UAnimInstance
+---@field RopeAttachedSocket FName
+---@field RopeHolderName FName
+---@field bIsIdle bool
+---@field bIsFlying bool
+---@field b_Rope_FL_Bottom_Loc bool
+---@field b_Rope_FR_Bottom_Loc bool
+---@field b_Rope_BL_Bottom_Loc bool
+---@field b_Rope_BR_Bottom_Loc bool
+---@field Rope_FL_Bottom_Loc FVector
+---@field Rope_FR_Bottom_Loc FVector
+---@field Rope_BL_Bottom_Loc FVector
+---@field Rope_BR_Bottom_Loc FVector
+---@field Rope_FL_Bottom_Rot FRotator
+---@field Rope_FR_Bottom_Rot FRotator
+---@field Rope_BL_Bottom_Rot FRotator
+---@field Rope_BR_Bottom_Rot FRotator

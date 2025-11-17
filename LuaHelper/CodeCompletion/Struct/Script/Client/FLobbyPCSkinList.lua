@@ -1,0 +1,8 @@
+---@class FLobbyPCSkinList
+---@field SkinList ULuaArrayHelper
+---@field UseExtraParam bool
+---@field Login bool
+---@field Lobby bool
+---@field Fighting bool
+---@field SkinMatchList ULuaArrayHelper
+---@field ExtraParam FString

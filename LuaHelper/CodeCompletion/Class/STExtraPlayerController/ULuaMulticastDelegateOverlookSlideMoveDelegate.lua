@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOverlookSlideMoveDelegate
+---@field Add:fun(Callback:fun(vDelta:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(vDelta:FVector2D),DelegateWrapper:UObject)

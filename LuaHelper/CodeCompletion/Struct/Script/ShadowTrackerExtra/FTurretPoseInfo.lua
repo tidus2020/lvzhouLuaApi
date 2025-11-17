@@ -1,0 +1,5 @@
+---@class FTurretPoseInfo
+---@field ClientVehicleYawCenter FVector
+---@field ClientCalculatedWeaponRotatorYaw float
+---@field ClientCalculatedWeaponRotatorPitch float
+---@field ClientCalculatedWeaponRotatorRoll float

@@ -1,0 +1,5 @@
+---@class FExtendPendantAnimPlayParam
+---@field AnimPlayIndex int32
+---@field RandomAnim UAnimSequence
+---@field MinAnimRandomPlayCount int32
+---@field MaxAnimRandomPlayCount int32

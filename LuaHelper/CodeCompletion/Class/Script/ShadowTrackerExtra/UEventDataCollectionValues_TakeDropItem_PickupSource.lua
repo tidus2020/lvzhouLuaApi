@@ -1,0 +1,2 @@
+---@class UEventDataCollectionValues_TakeDropItem_PickupSource:UEventDataCollectionValues
+---@field GetPickupSource fun(InSource:UObject,ReturnValue:FString)

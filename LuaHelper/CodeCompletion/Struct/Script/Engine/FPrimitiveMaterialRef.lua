@@ -1,0 +1,4 @@
+---@class FPrimitiveMaterialRef
+---@field Primitive UPrimitiveComponent
+---@field Decal UDecalComponent
+---@field ElementIndex int32

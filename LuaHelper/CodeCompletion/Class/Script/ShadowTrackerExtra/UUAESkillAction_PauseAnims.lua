@@ -1,0 +1,3 @@
+---@class UUAESkillAction_PauseAnims:UUAESkillAction
+---@field ResetAnimationFrame:fun()
+---@field Duration float

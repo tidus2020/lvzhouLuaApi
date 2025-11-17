@@ -1,0 +1,3 @@
+---@class FNotPlayParticleCondition
+---@field Role ENetRole
+---@field RenderQuality ERenderQuality

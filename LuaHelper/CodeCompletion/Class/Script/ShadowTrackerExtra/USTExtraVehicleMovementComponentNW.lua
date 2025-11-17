@@ -1,0 +1,4 @@
+---@class USTExtraVehicleMovementComponentNW:USTExtraVehicleMovementComponent4W
+---@field SetMaxRPM:fun(InMaxRPM:float)
+---@field SetBoosting:fun(rate:float)
+---@field DifferentialSetupNW FVehicleDifferentialNWData

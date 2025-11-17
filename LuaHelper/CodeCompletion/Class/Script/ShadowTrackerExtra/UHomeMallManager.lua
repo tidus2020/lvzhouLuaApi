@@ -1,0 +1,8 @@
+---@class UHomeMallManager:UObject
+---@field UpdateMallItem:fun(HomeMallItems:ULuaArrayHelper)
+---@field GetItemSource:fun(Type:int32,SubType:int32,ReturnValue:ULuaArrayHelper)
+---@field DeleteInstance fun()
+---@field GetInstance fun():UHomeMallManager
+---@field ItemMap ULuaMapHelper
+---@field ItemTypeMap ULuaMapHelper
+---@field HomeMallItemMap ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class EVibrateStrengthLevel
+---@field EVibrateStrengthLevel_None int32
+---@field EVibrateStrengthLevel_Low int32
+---@field EVibrateStrengthLevel_Mid int32
+---@field EVibrateStrengthLevel_High int32

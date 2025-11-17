@@ -1,0 +1,2 @@
+---@class FReliableRPCTracker
+---@field Connection UNetConnection

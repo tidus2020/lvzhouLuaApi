@@ -1,0 +1,3 @@
+---@class FLocalizedTemplateString
+---@field Language FString
+---@field Text FString

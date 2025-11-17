@@ -1,0 +1,110 @@
+---@class UHiderTransComponent:UActorComponent
+---@field SetCameraParamDelay:fun()
+---@field LoadStaticMeshCallBack:fun()
+---@field OnUnLockTransShape_Client_BP:fun()
+---@field OnUnLockTransShape_Client:fun()
+---@field OnLockTransShape_Client_BP:fun()
+---@field OnLockTransShape_Client:fun()
+---@field OnTransToDefaultShape_Client_BP:fun()
+---@field OnTransToDefaultShape_Client:fun()
+---@field OnTransToTargetShape_Client_BP:fun()
+---@field OnTransToTargetShape_Client:fun()
+---@field CheckCapsuleSizeIsOK:fun(TarCapsuleRadius:float,TarCapsuleHalfHeight:float,bCheckRadius:bool):bool
+---@field OnTransToTargetShape_ValidateCondition_Server_BP:fun(SelectedActor:AActor):bool
+---@field OnUnLockTransShape_Server_BP:fun()
+---@field OnLockTransShape_Server_BP:fun()
+---@field OnTransToDefaultShape_Server_BP:fun()
+---@field OnTransToTargetShape_Server_BP:fun(SelectedActor:AActor)
+---@field OnUnLockTransShape_Server:fun()
+---@field UnLockTransShape_Server:fun()
+---@field OnLockTransShape_Server:fun()
+---@field LockTransShape_Server:fun()
+---@field TransToDefaultShape_Server:fun()
+---@field TransToTargetShape_Server:fun(SelectedActor:AActor)
+---@field SetMovementParam:fun(bMoveable:bool,fMoveSpeed:float)
+---@field SetStaticMeshCollision:fun(CollisionType:ECollisionEnabled)
+---@field SetHitCapsuleSize:fun(capsuleHeight:float,capsuleRadius:float)
+---@field SetRootCapsuleCollisionChannels:fun(CollisionChannels:FCollisionResponseContainer,bCanFootStep:bool)
+---@field SetRootCapsuleCollision:fun(CollisionType:ECollisionEnabled)
+---@field CheckRootCapsuleSize_Server:fun()
+---@field RefreshRootCapsuleSize_Server:fun()
+---@field SetRootCapsuleSize:fun(capsuleHeight:float,capsuleRadius:float)
+---@field SetCameraParam:fun(newSpringLength:float,probeSize:float)
+---@field ResetTargetMeshFX:fun(targetMesh:UMeshComponent)
+---@field ChangeTargetMeshFX:fun(targetMesh:UMeshComponent)
+---@field OnRep_SelectedActorInfo:fun()
+---@field OnMovementModeChanged:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field OnDeath:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageTypeID:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field OnRecycled_BP:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field OnControllerPossess:fun(PossessedPawn:APawn)
+---@field OnControllerArrived:fun()
+---@field ResetVariable:fun()
+---@field InitVariable:fun()
+---@field DefaultMesh UStaticMesh
+---@field DefaultSkeletalMesh USkeletalMesh
+---@field CheckCapsuleSizeTime float
+---@field DefaultCameraSpringLength float
+---@field DefaultCameraSpringProbeSize float
+---@field DefaultCapsuleHalfHeight float
+---@field DefaultCapsuleRadius float
+---@field DefaultHitCapsuleHalfHeight_Client float
+---@field DefaultHitCapsuleRadius_Client float
+---@field DefaultHitCapsuleHalfHeight_Server float
+---@field DefaultHitCapsuleRadius_Server float
+---@field TraceDistance float
+---@field TransTargetTag FName
+---@field TransTargetMeshTag FName
+---@field OwnerStaticMeshComTag FName
+---@field OwnerSkeletalMeshComTag FName
+---@field CopyScale bool
+---@field CopyRotation bool
+---@field HighLightMaterial UMaterial
+---@field TransformingPhysicalMaterial UPhysicalMaterial
+---@field CollisionContainer_TransMesh_Transed_Unlock FCollisionResponseContainer
+---@field CollisionContainer_RootCapsule_Transed_Locked FCollisionResponseContainer
+---@field CheckTransBlockChannels ULuaArrayHelper
+---@field CheckTransBlockChannelTips int32
+---@field bDebugDrawTransCapsule bool
+---@field DelayCheckCapsuleSizeTime float
+---@field SpeedScaleValueAttrName FString
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field OwnerStaticMeshComponent UStaticMeshComponent
+---@field DefaultCollisionContainer_OwnerStaticMesh FCollisionResponseContainer
+---@field OwnerSkeletalMeshComponent USkeletalMeshComponent
+---@field OwnerCustomSpringArmComponent UCustomSpringArmComponent
+---@field OwnerCameraManager UPlayerCameraPossessManager
+---@field OwnerRootCapsule UCapsuleComponent
+---@field DefaultCollisionContainer_OwnerRootCapsule FCollisionResponseContainer
+---@field OwnerPartHitComponent UPartHitComponent
+---@field CameraData FCameraOffsetData
+---@field PossessCameraData FCameraModifyData
+---@field CopyTargetActor AActor
+---@field HighLightTargetActor AActor
+---@field HighLightMesh UMeshComponent
+---@field HighLightDefaultMaterial ULuaArrayHelper
+---@field SelectedActorInfo FHiderSelectedActorInfo
+---@field LastSelectedActorInfo FHiderSelectedActorInfo
+---@field AntiCheatDistanceRate float
+---@field AntiCheatCapuleRate float
+---@field AntiCheatPositionDis float
+---@field AntiCheatTransCount float
+---@field AntiCheatTransCounter float
+---@field AntiCheatTransTimer float
+---@field AntiCheatCapsuleSizeDev float
+---@field bLockMovementMode bool
+---@field LockMovementMode EMovementMode
+---@field CheckCapsuleTimerHandle FTimerHandle
+---@field CheckCapsuleSizeTimerHandle FTimerHandle
+---@field OnLockTransEvent_Server ULuaMulticastDelegateOnLockTransEvent_Server
+---@field OnUnLockTransEvent_Server ULuaMulticastDelegateOnUnLockTransEvent_Server
+---@field OnTransToShapeEvent_Client ULuaMulticastDelegateOnTransToShapeEvent_Client
+---@field OnTransToDefaultShapeEvent_Client ULuaMulticastDelegateOnTransToDefaultShapeEvent_Client
+---@field OnReciveSelectedActorInfo_Start ULuaMulticastDelegateOnReciveSelectedActorInfo_Start
+---@field OnReciveSelectedActorInfo ULuaMulticastDelegateOnReciveSelectedActorInfo
+---@field ActorStaticMeshObjectPath FSoftObjectPath
+---@field SetCameraParamDelayTime float
+---@field SetCameraParamDelayTryCounts_Max int32
+---@field SetCameraParamDelayHandle FTimerHandle

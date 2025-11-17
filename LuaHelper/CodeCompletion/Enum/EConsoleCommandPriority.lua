@@ -1,0 +1,8 @@
+---@class EConsoleCommandPriority
+---@field Priority_Landed int32
+---@field Priority_Flying int32
+---@field Priority_FlyingVehicle int32
+---@field Priority_Scope int32
+---@field Priority_LevelSequence int32
+---@field Priority_ScreenAppearance int32
+---@field Priority_Max int32

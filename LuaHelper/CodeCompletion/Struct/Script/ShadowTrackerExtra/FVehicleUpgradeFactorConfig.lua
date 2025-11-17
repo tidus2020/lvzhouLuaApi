@@ -1,0 +1,3 @@
+---@class FVehicleUpgradeFactorConfig
+---@field UpgradeType EVehicleUpgradeDataType
+---@field UpgradeMapValue ULuaMapHelper

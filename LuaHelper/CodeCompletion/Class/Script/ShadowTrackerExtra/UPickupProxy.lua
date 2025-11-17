@@ -1,0 +1,2 @@
+---@class UPickupProxy:UObject
+---@field ProxyOwner AActor

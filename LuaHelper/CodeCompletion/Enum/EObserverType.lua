@@ -1,0 +1,6 @@
+---@class EObserverType
+---@field EObserverType_None int32
+---@field EObserverType_InSpectating int32
+---@field EObserverType_GlobalObserver int32
+---@field EObserverType_FriendObserver int32
+---@field EObserverType_Spectator int32

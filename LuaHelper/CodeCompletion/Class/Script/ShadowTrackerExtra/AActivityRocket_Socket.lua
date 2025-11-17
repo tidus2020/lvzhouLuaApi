@@ -1,0 +1,2 @@
+---@class AActivityRocket_Socket:AActivityBaseActor
+---@field RelevantForRocket_C AActivityBaseActor

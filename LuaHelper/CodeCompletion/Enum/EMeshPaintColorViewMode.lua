@@ -1,0 +1,7 @@
+---@class EMeshPaintColorViewMode
+---@field Normal int32
+---@field RGB int32
+---@field Alpha int32
+---@field Red int32
+---@field Green int32
+---@field Blue int32

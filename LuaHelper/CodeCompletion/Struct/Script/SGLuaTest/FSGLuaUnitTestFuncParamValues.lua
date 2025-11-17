@@ -1,0 +1,11 @@
+---@class FSGLuaUnitTestFuncParamValues
+---@field Bool bool
+---@field Enum ESGLuaUnitTestEnum
+---@field Int32 int32
+---@field Float float
+---@field String FString
+---@field Array ULuaArrayHelper
+---@field Set ULuaSetHelper
+---@field Map ULuaMapHelper
+---@field Struct FSGLuaTestStruct
+---@field Object UObject

@@ -1,0 +1,3 @@
+---@class FParallelWorldInfo
+---@field GameModeURL FURL
+---@field AdditionalLevel FString

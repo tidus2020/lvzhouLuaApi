@@ -1,0 +1,4 @@
+---@class FEditorParameterValue
+---@field bOverride uint8
+---@field ParameterName FName
+---@field ExpressionId FGuid

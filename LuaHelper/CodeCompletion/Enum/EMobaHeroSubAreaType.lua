@@ -1,0 +1,13 @@
+---@class EMobaHeroSubAreaType
+---@field MOBA_SUBAREA_JUNGLE int32
+---@field MOBA_SUBAREA_TOP_TOWER_1 int32
+---@field MOBA_SUBAREA_TOP_TOWER_2 int32
+---@field MOBA_SUBAREA_TOP_TOWER_3 int32
+---@field MOBA_SUBAREA_MID_TOWER_1 int32
+---@field MOBA_SUBAREA_MID_TOWER_2 int32
+---@field MOBA_SUBAREA_MID_TOWER_3 int32
+---@field MOBA_SUBAREA_BOT_TOWER_1 int32
+---@field MOBA_SUBAREA_BOT_TOWER_2 int32
+---@field MOBA_SUBAREA_BOT_TOWER_3 int32
+---@field MOBA_SUBAREA_BASE int32
+---@field MOBA_SUBAREA_RIVER int32

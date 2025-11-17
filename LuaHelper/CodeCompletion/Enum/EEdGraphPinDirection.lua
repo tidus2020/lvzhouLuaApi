@@ -1,0 +1,4 @@
+---@class EEdGraphPinDirection
+---@field EGPD_Input int32
+---@field EGPD_Output int32
+---@field EGPD_MAX int32

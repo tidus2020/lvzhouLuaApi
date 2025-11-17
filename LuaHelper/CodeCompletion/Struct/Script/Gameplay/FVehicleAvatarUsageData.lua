@@ -1,0 +1,14 @@
+---@class FVehicleAvatarUsageData
+---@field VehicleAvatarUsageTimes int32
+---@field VehicleAvatarDriveDuration float
+---@field VehicleAvatarSwitchTimes int32
+---@field VehicleAvatarKillActorTimes int32
+---@field VehicleAvatarDestoryedTimes int32
+---@field VehicleAvatarNoFuelTimes int32
+---@field VehicleAvatarAddFuelTimes int32
+---@field VehicleAvatarTurnOversTimes int32
+---@field VehicleAvatarWheelDestoryedTimes int32
+---@field VehicleAvatarKillActorUseWeaponsTimes int32
+---@field VehicleAvatarBeKillUseWeaponsTimes int32
+---@field VehicleAvatarBeKillUseGrenadeTimes int32
+---@field VehicleAvatarExplodeKillActorTimes int32

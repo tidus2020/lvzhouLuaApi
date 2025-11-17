@@ -1,0 +1,4 @@
+---@class ETextJustify
+---@field Left int32
+---@field Center int32
+---@field Right int32

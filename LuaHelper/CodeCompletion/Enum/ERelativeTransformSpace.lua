@@ -1,0 +1,6 @@
+---@class ERelativeTransformSpace
+---@field RTS_World int32
+---@field RTS_Actor int32
+---@field RTS_Component int32
+---@field RTS_ParentBoneSpace int32
+---@field RTS_ViewTranslated int32

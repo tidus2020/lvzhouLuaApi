@@ -1,0 +1,5 @@
+---@class EVehicleSeatType
+---@field EVehSeatType_Driver int32
+---@field EVehSeatType_Left int32
+---@field EVehSeatType_Right int32
+---@field EVehSeatType_Max int32

@@ -1,0 +1,6 @@
+---@class FReplayParser_AirDrop
+---@field AirDropBoxID int32
+---@field SpawnTime float
+---@field GroundTime float
+---@field Location FVector
+---@field bSuper bool

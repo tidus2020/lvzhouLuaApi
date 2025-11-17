@@ -1,0 +1,2 @@
+---@class UUNGCondition_YearMonsterInMap:USTNewbieGuideConditionBase
+---@field OnMeetTheCondition:fun()

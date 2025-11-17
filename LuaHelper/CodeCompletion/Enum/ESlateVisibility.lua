@@ -1,0 +1,6 @@
+---@class ESlateVisibility
+---@field Visible int32
+---@field Collapsed int32
+---@field Hidden int32
+---@field HitTestInvisible int32
+---@field SelfHitTestInvisible int32

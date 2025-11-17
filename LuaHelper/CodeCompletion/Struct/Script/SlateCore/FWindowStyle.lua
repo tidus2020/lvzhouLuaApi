@@ -1,0 +1,15 @@
+---@class FWindowStyle
+---@field MinimizeButtonStyle FButtonStyle
+---@field MaximizeButtonStyle FButtonStyle
+---@field RestoreButtonStyle FButtonStyle
+---@field CloseButtonStyle FButtonStyle
+---@field TitleTextStyle FTextBlockStyle
+---@field ActiveTitleBrush FSlateBrush
+---@field InactiveTitleBrush FSlateBrush
+---@field FlashTitleBrush FSlateBrush
+---@field BackgroundColor FSlateColor
+---@field OutlineBrush FSlateBrush
+---@field OutlineColor FSlateColor
+---@field BorderBrush FSlateBrush
+---@field BackgroundBrush FSlateBrush
+---@field ChildBackgroundBrush FSlateBrush

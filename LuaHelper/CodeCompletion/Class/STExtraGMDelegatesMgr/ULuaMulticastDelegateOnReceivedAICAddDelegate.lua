@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceivedAICAddDelegate
+---@field Add:fun(Callback:fun(InPlayerKey:uint32,InAIC:AFakePlayerAIController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPlayerKey:uint32,InAIC:AFakePlayerAIController),DelegateWrapper:UObject)

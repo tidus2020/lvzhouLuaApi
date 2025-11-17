@@ -1,0 +1,2 @@
+---@class FSlotData
+---@field LinkedSlotHost UBlockBase

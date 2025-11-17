@@ -1,0 +1,6 @@
+---@class FDYPCInitData
+---@field VidepPath FString
+---@field Duration float
+---@field MovieSound UAkAudioEvent
+---@field StaticImageMaterials ULuaArrayHelper
+---@field bUseMaterialIfMediaNotAvailable bool

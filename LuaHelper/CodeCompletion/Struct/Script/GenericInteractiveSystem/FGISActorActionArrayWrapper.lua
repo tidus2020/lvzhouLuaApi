@@ -1,0 +1,3 @@
+---@class FGISActorActionArrayWrapper
+---@field ActionFlowList ULuaArrayHelper
+---@field ActionNodeList ULuaArrayHelper

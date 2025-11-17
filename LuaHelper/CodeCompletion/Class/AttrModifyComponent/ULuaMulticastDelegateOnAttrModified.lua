@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAttrModified
+---@field Add:fun(Callback:fun(AffectedAttrS:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AffectedAttrS:ULuaArrayHelper),DelegateWrapper:UObject)

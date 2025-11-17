@@ -1,0 +1,24 @@
+---@class FNewClassicVaultData
+---@field MontageNameArray ULuaArrayHelper
+---@field VaultCurve UCurveVector
+---@field bIsJumping bool
+---@field bIsFallingVault bool
+---@field FallingVaultMinHeight float
+---@field FallCrossMinHeight float
+---@field ForwardBlockDist float
+---@field BlockHeight float
+---@field VaultThickThreshold float
+---@field LerpToStartRotTime float
+---@field bForceStartLocXYSync bool
+---@field LerpToStartLocXYTime float
+---@field bForceStartLocZSync bool
+---@field VaultTime float
+---@field PlaySpeedRatio float
+---@field bAllowStandState bool
+---@field bAllowMoveState bool
+---@field bAllowSprintState bool
+---@field bPutUpGun bool
+---@field BreakWindowDelayTime float
+---@field bIsCancelable bool
+---@field MinCancelTime float
+---@field MaxCancelTime float

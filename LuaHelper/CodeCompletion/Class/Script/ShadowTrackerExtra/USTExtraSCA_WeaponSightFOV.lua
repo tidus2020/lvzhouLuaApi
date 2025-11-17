@@ -1,0 +1,8 @@
+---@class USTExtraSCA_WeaponSightFOV:USightActionLerpNode
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field bReportFOV bool
+---@field LerpEndTime float
+---@field LerpSwitchAngleChangeSpeed float
+---@field FOVOffset float
+---@field AngleLerpCurve UCurveFloat
+---@field bIsFirstViewScope bool

@@ -1,0 +1,4 @@
+---@class UNGCondition_IsModeGuideClose:USTNewbieGuideConditionBase
+---@field StartTime float
+---@field EndTime float
+---@field bIsConsiderSwimState bool

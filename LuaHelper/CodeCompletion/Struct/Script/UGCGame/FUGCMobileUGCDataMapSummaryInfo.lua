@@ -1,0 +1,2 @@
+---@class FUGCMobileUGCDataMapSummaryInfo
+---@field MapItems ULuaArrayHelper

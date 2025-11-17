@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenVariablePopup
+---@field Add:fun(Callback:fun(Index:int32,top:FVector2D,bottom:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Index:int32,top:FVector2D,bottom:FVector2D),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class HomeLightType
+---@field Lighting int32
+---@field Atmosphere int32
+---@field Else int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnESOnlySyncedPlayerSettleDelegate
+---@field Add:fun(Callback:fun(PlayerUID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerUID:FString),DelegateWrapper:UObject)

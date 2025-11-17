@@ -1,0 +1,3 @@
+---@class ESoundSpatializationAlgorithm
+---@field SPATIALIZATION_Default int32
+---@field SPATIALIZATION_HRTF int32

@@ -1,0 +1,90 @@
+---@class ASTExtraTrackVehicle:ASTExtraVehicleBase
+---@field PostNetReceiveLocationAndRotationNativeEvent:fun(RepLoc:FVector,RepRot:FRotator)
+---@field CanPlayAudioNativeEvent:fun():bool
+---@field PlayBrakeEffect:fun()
+---@field ProcessInputDampingToZero:fun(DelatTime:float)
+---@field SyncBoostSeatInputToServer:fun(PassengerSeatInput:float)
+---@field SyncDriverInputToServer:fun(DriverInput:float)
+---@field GetCurSprintThrottle:fun(SprintInput:float):float
+---@field GetSprintThrottleMax:fun():float
+---@field GetSprintBufferMinThrottle:fun():float
+---@field DecaySprint:fun(DeltaSeconds:float)
+---@field ResetSprint:fun()
+---@field AddSprintMash:fun()
+---@field ProcessSprint:fun(DeltaTime:float,SprintInput:float)
+---@field OnRep_StopMoving:fun()
+---@field OnRep_PassengerSprintValue:fun()
+---@field UpdatePassengerSprintValue:fun(NewValue:float)
+---@field OnRep_DriverSprintValue:fun()
+---@field UpdateDriverSprintValue:fun(NewValue:float)
+---@field TickCameraYaw:fun(DeltaTime:float)
+---@field SetCameraRoll:fun(Roll:float)
+---@field GetAndSetPath:fun()
+---@field OnRep_CurrentDir:fun()
+---@field OnRep_InAssistantState:fun()
+---@field OnRep_IsBrake:fun()
+---@field GetForwardSpeedNativeEvent:fun():float
+---@field GetForwardSpeed:fun():float
+---@field BroadcastVehicleAnimEvent:fun(EventMsg:FName)
+---@field BroadcastClientBrakeUp:fun()
+---@field GetAssistantThrottleInput:fun():float
+---@field GetCurThrottleInput:fun():float
+---@field GetDriverThrottleInput:fun():float
+---@field GetAssistantState:fun():bool
+---@field ChangeAssistantState:fun(bEnter:bool)
+---@field RPCServerSetBrake:fun(bInBrake:bool)
+---@field SetBrake:fun(bInIsBrake:bool)
+---@field SetHandBrake:fun(rate:float)
+---@field IsInBrake:fun():bool
+---@field SetDriveCurrentDir:fun(NewValue:float)
+---@field RPCServerFlipTrackVehicleDirection:fun()
+---@field FlipTrackVehicleDirection:fun()
+---@field BrakeMontageMsg FName
+---@field AssistantThrottleInput float
+---@field AssistantExtraSpeed float
+---@field bClientSideCameraUpdates bool
+---@field bIsBrake bool
+---@field bInAssistantState bool
+---@field CurrentDir float
+---@field TrackVehicleMovementComponent USTExtraPathVehicleMovementComponent
+---@field SyncSmoothMovementComponent USTExtraSyncSmoothMovementComponent
+---@field OnBrakeStateChange ULuaMulticastDelegateOnBrakeStateChange
+---@field OnAssistantStateChange ULuaMulticastDelegateOnAssistantStateChange
+---@field OnFlipTrackVehicleDirection ULuaMulticastDelegateOnFlipTrackVehicleDirection
+---@field DirAdjust float
+---@field MaxDirCameraAdjustTime float
+---@field CameraAdjustTolerate float
+---@field CurCameraAdjustTime float
+---@field NormalForwardCameraYaw float
+---@field ReverseForwardCameraYaw float
+---@field bNeedTickCameraYaw bool
+---@field SprintSettings FBicycleSprintSettings
+---@field bUseSprint bool
+---@field ServerCalcDriverInputWeight float
+---@field bEnableAutonomousSimulate bool
+---@field bUseLocalSprintInput bool
+---@field ZeroInputRate FVehicleInputRate
+---@field PassengerZeroInputRate FVehicleInputRate
+---@field SprintData FBicycleSprintData
+---@field LocalSprintInput float
+---@field DriverSprintValue float
+---@field TargetDriverSprintValue float
+---@field CurPassengerInputValue float
+---@field PassengerSprintValue float
+---@field bStopMoving bool
+---@field TargetPassengerSprintValue float
+---@field bEnableServerAuth bool
+---@field BrakeEffect FName
+---@field PlayBrakeThreshold float
+---@field BrakeReverseYaw float
+---@field Sfx_BrakeAudio UAkAudioEvent
+---@field Sfx_BrakeEndEffectAudio UAkAudioEvent
+---@field PlayEngineAudioVelocityThreshold float
+---@field BrakeAKEventID int32
+---@field AssistantSeatIndex int32
+---@field bUseMovementSpeed bool
+---@field bSimulateClientUseSmoothVel bool
+---@field ForceCorrectLocDiffThreshold float
+---@field bUseReplicatedLoc float
+---@field bUseReplicatedRotDiffThreshold float
+---@field bUpdateSmoothCompTrans bool

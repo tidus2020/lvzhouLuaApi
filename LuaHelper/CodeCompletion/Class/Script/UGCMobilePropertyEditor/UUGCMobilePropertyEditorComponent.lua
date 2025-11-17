@@ -1,0 +1,2 @@
+---@class UUGCMobilePropertyEditorComponent:UActorComponent
+---@field UGCMobilePropertyEditor UUGCMobilePropertyEditor

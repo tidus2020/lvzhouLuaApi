@@ -1,0 +1,3 @@
+---@class FPackedRGBA16N
+---@field XY int32
+---@field ZW int32

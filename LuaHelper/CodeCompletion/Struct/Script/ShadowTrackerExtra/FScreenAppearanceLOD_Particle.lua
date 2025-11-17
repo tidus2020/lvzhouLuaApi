@@ -1,0 +1,2 @@
+---@class FScreenAppearanceLOD_Particle
+---@field ParticleTemplate UParticleSystem

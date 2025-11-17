@@ -1,0 +1,2 @@
+---@class UMeleeAttackDamageStrategy_ClientCalcPeriodicSkillV1:UMeleeAttackDamageStrategy_ClientCalcPeriodicCommon
+---@field bEnableFixedDamagePoint bool

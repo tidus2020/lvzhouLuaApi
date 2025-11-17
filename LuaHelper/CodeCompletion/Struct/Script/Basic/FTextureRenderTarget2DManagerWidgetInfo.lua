@@ -1,0 +1,4 @@
+---@class FTextureRenderTarget2DManagerWidgetInfo
+---@field LoadedUserWidgetClass UClass
+---@field UserWidget UUserWidget
+---@field UpdateWidgetFunctionName FName

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangeData
+---@field Add:fun(Callback:fun(Item:UWidget,Index:int32,Key:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Item:UWidget,Index:int32,Key:FString),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FInt32RangeBound
+---@field Type ERangeBoundTypes
+---@field Value int32

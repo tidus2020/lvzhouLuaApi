@@ -1,0 +1,1 @@
+---@class UModelStator_SaNoShoot:UModelStator_NoShoot

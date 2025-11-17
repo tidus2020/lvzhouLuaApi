@@ -1,0 +1,7 @@
+---@class FCharacterEnergyData
+---@field EnergyMax float
+---@field EnergyCurrent float
+---@field EnergyAttenuateScale float
+---@field EnergyEffactPhase ULuaArrayHelper
+---@field AttenuationPeriod float
+---@field AttenuationAmount float

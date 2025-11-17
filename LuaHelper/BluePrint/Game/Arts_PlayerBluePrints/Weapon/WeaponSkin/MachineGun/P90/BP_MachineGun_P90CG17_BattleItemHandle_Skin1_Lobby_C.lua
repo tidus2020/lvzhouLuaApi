@@ -1,0 +1,1 @@
+---@class BP_MachineGun_P90CG17_BattleItemHandle_Skin1_Lobby_C:UBackpackWeaponHandle

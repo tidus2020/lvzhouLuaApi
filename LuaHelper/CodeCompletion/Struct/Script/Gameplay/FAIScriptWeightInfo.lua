@@ -1,0 +1,4 @@
+---@class FAIScriptWeightInfo
+---@field Ret int32
+---@field Msg FString
+---@field Weight ULuaMapHelper

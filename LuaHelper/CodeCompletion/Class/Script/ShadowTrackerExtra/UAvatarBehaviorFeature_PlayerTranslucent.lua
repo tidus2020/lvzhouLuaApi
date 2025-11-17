@@ -1,0 +1,4 @@
+---@class UAvatarBehaviorFeature_PlayerTranslucent:UAvatarBehaviorFeature
+---@field TranslucentBehaviorParam FAvatarTranslucentBehaviorParam
+---@field bOverride_ApplyTranslucentConfig bool
+---@field bOverride_RevertTranslucentConfig bool

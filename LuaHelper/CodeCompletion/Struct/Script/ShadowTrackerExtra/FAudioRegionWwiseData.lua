@@ -1,0 +1,4 @@
+---@class FAudioRegionWwiseData
+---@field bThirdPerson bool
+---@field SwitchGroup FString
+---@field SwitchState FString

@@ -1,0 +1,4 @@
+---@class EAttrIntConvertType
+---@field Floor int32
+---@field Round int32
+---@field Ceil int32

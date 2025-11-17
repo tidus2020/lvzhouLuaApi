@@ -1,0 +1,3 @@
+---@class FPersistEffect_JumpStateInfo
+---@field StateName FName
+---@field JumpTime float

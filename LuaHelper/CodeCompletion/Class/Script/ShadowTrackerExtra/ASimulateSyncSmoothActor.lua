@@ -1,0 +1,4 @@
+---@class ASimulateSyncSmoothActor:AActor
+---@field SetAngularVelocity:fun(PitchSpeed:float,YawSpeed:float,RollSpeed:float)
+---@field SetVelocity:fun(Velocity:FVector)
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent

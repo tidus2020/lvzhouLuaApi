@@ -1,0 +1,5 @@
+---@class USTHorseGrassStateComponent:USTMyriapodStateComponent
+---@field VehicleOwner ASTExtraHorseVehicle
+---@field ServerHorseGrassInterval float
+---@field HPRecover float
+---@field FuelRecover float

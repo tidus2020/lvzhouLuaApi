@@ -1,0 +1,2 @@
+---@class FAssetBundleData
+---@field Bundles ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class EPowerUsageFrameRateLock
+---@field PUFRL_None int32
+---@field PUFRL_20 int32
+---@field PUFRL_30 int32
+---@field PUFRL_60 int32

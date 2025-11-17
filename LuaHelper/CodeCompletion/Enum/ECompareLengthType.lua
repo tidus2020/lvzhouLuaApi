@@ -1,0 +1,4 @@
+---@class ECompareLengthType
+---@field ELengthGreater int32
+---@field ELengthLess int32
+---@field ELengthEequal int32

@@ -1,0 +1,12 @@
+---@class UCommMiniMapBridge:UObject
+---@field RemoveExternalCreatedItem:fun(NeedRemovedItem:UCommMiniMapItemBase)
+---@field AddOrUpdateExternalCreatedItem:fun(NewItem:UCommMiniMapItemBase,Location:FVector)
+---@field RemoveMiniMapItem:fun(UniqueID:int32):bool
+---@field AddMiniMapItem:fun(UniqueID:int32,TemplateId:int32,ItemType:ECommMiniMapItemType):bool
+---@field PostUpdateEvent:fun(UniqueID:int32,EventInfo:FCustomEventInfo)
+---@field PostRefreshEvent:fun(UniqueID:int32,InRealTimeInfo:FMiniMapRealTimeInfo)
+---@field UpdateMapCenterActorInfo:fun(MapCenterRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field CurrentMiniMap UCommMiniMapBase
+---@field MiniMapItemTemplates ULuaMapHelper
+---@field MiniMapItemConfig ULuaArrayHelper
+---@field HasMapStandardPoint bool

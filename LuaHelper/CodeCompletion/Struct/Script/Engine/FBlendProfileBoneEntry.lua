@@ -1,0 +1,3 @@
+---@class FBlendProfileBoneEntry
+---@field BoneReference FBoneReference
+---@field BlendScale float

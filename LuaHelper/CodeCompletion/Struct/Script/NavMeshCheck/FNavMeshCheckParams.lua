@@ -1,0 +1,20 @@
+---@class FNavMeshCheckParams
+---@field NavMeshPath ULuaArrayHelper
+---@field ReportMaxArea float
+---@field MaxDetectHeight float
+---@field HeightSegment int32
+---@field EdgeSegment int32
+---@field MinOpenRate float
+---@field MeshCenterTopDownTraceExtent float
+---@field MeshCenterTopDownTraceTolerance float
+---@field MinZFilter float
+---@field EdgeTraceLength float
+---@field IgnoredClass ULuaSetHelper
+---@field OpenRateCheckType EOpenRateCheckType
+---@field EnableDebugDraw bool
+---@field DebugDrawTime float
+---@field DebugDrawlLineThikness float
+---@field DrawResult bool
+---@field ResultLineThickness float
+---@field ResultLineHeight float
+---@field SaveCSVFile bool

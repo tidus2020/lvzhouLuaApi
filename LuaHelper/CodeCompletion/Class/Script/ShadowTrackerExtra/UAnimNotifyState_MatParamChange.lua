@@ -1,0 +1,14 @@
+---@class UAnimNotifyState_MatParamChange:UAnimNotifyState
+---@field ReceivedParticleMatBegin:fun()
+---@field CheckParamValid:fun():bool
+---@field bMatOnParticle bool
+---@field bHasAnyChildActors bool
+---@field bNeedRevertParam bool
+---@field bFilterSameActor bool
+---@field ActorName FString
+---@field TargetActor AActor
+---@field ParamInput ULuaArrayHelper
+---@field ParamInputMap ULuaMapHelper
+---@field TargetMeshComponentArray ULuaArrayHelper
+---@field bSwitchMaterial bool
+---@field SwitchMaterialConfigList ULuaArrayHelper

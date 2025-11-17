@@ -1,0 +1,3 @@
+---@class USTExtraAnimFMObj_GenericCharacterLocomotion:USTExtraAnimFMObj_GenericCharacterBase
+---@field MoveVelocity FVector
+---@field IsMoving bool

@@ -1,0 +1,3 @@
+---@class FItemEquipSlots_AdditionalData
+---@field DisableSlot ULuaArrayHelper
+---@field SlotTypeConstraint ULuaMapHelper

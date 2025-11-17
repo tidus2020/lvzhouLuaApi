@@ -1,0 +1,3 @@
+---@class UMagicBattleBackpackComponent:UCommonBackpackComponent
+---@field EquipmentSuits ULuaArrayHelper
+---@field EquipmentSuitStateChange ULuaMulticastDelegateEquipmentSuitStateChange

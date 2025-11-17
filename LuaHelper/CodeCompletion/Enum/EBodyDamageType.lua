@@ -1,0 +1,4 @@
+---@class EBodyDamageType
+---@field TwoHands int32
+---@field LeftHands int32
+---@field RightHands int32

@@ -1,0 +1,10 @@
+---@class FHUDRenderObject_Texture
+---@field Atlas UTexture
+---@field UVs FTextureUVs
+---@field bUseTeamColors bool
+---@field TeamColorOverrides ULuaArrayHelper
+---@field bIsBorderElement bool
+---@field bIsSlateElement bool
+---@field RenderOffset FVector2D
+---@field Rotation float
+---@field RotPivot FVector2D

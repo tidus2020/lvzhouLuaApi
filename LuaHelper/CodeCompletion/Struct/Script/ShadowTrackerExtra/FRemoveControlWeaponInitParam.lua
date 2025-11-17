@@ -1,0 +1,2 @@
+---@class FRemoveControlWeaponInitParam
+---@field Weapon ASTExtraWeapon

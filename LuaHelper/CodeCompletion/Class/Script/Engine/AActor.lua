@@ -1,0 +1,309 @@
+---@class AActor:UObject
+---@field DisableDeformEffect:fun()
+---@field TriggerDeformEffect:fun(Origin:FVector,EffectRange:float)
+---@field AllowTriggerDeformEffect:fun(Origin:FVector,EffectRange:float):bool
+---@field GetGeneralCampRelationWithActor:fun(Actor:AActor):ECampRelation
+---@field GetGeneralCampRelationWithCampID:fun(CampID:int32):ECampRelation
+---@field GetGeneralCampName:fun():FString
+---@field GetGeneralCampID:fun():int32
+---@field SetGeneralCampID:fun(InCampID:int32)
+---@field GetComponentsByTag:fun(ComponentClass:UClass,Tag:FName):ULuaArrayHelper
+---@field GetComponentsByClass:fun(ComponentClass:UClass):ULuaArrayHelper
+---@field GetComponentByClass:fun(ComponentClass:UClass):UActorComponent
+---@field GetActorEyesViewPoint:fun(OutLocation:FVector,OutRotation:FRotator):FVector:FRotator
+---@field SetTextureForceResidentFlag:fun(bForceMiplevelsToBeResident:bool)
+---@field PrestreamTextures:fun(Seconds:float,bEnableStreaming:bool,CinematicTextureGroups:int32)
+---@field ForceNetUpdate:fun()
+---@field ForceNetComponentUpdate:fun(InComponent:UActorComponent)
+---@field ForceNetConsider:fun()
+---@field ForceNetRelevant:fun()
+---@field WasRecentlyRendered:fun(Tolerance:float):bool
+---@field K2_OnReset:fun()
+---@field K2_OnEndViewTarget:fun(PC:APlayerController)
+---@field K2_OnBecomeViewTarget:fun(PC:APlayerController)
+---@field OverrideNotifyAttachMesh:fun(InTargetNotifyState:UObject,InTargetSkelMeshComp:USkeletalMeshComponent,HasRetarget:bool):USkeletalMeshComponent
+---@field IsAnimNotifyStateBoneRetargetAdaptInitDone:fun(InTargetNotifyState:UObject):bool
+---@field ClearAnimNotifyStateBoneRetargetAdaptState:fun(InTargetNotifyState:UObject)
+---@field InitAnimNotifyStateBoneRetargetInfo:fun(InTargetNotifyState:UObject,InBoneRetargetObj:UObject)
+---@field TryGetBoneRetargetObjForNotifyState:fun(InTargetNotifyState:UObject):UObject
+---@field TryGetBoneRetargetObj:fun(InSourceObj:UObject):UObject
+---@field GetAnimNotifyStateBoneRetargetAdaptInfoObj:fun():UAnimNotifyStateBoneRetargetAdaptInfoObj
+---@field CanBeBaseForCharacter:fun(Pawn:APawn):bool
+---@field SetTickGroup:fun(NewTickGroup:ETickingGroup)
+---@field GetAttachedActors:fun(OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAttachParentSocketName:fun():FName
+---@field GetAttachParentActor:fun():AActor
+---@field GetLevelName:fun():FString
+---@field K2_TeleportTo:fun(DestLocation:FVector,DestRotation:FRotator):bool
+---@field GetParentActor:fun():AActor
+---@field GetParentComponent:fun():UChildActorComponent
+---@field GetAllChildActors:fun(ChildActors:ULuaArrayHelper,bIncludeDescendants:bool):ULuaArrayHelper
+---@field IsChildActor:fun():bool
+---@field FlushNetDormancy:fun()
+---@field SetNetDormancy:fun(NewDormancy:ENetDormancy)
+---@field IsOverlappingActor:fun(Other:AActor):bool
+---@field GetOwner:fun():AActor
+---@field SetOwner:fun(NewOwner:AActor)
+---@field OnRep_ReplicatedMovement:fun()
+---@field GetActorTickInterval:fun():float
+---@field SetActorTickInterval:fun(TickInterval:float)
+---@field IsActorTickEnabled:fun():bool
+---@field SetActorTickEnabled:fun(bEnabled:bool)
+---@field IsSelectable:fun():bool
+---@field IsEditable:fun():bool
+---@field IsTemporarilyHiddenInEditor:fun(bIncludeParent:bool):bool
+---@field SetIsTemporarilyHiddenInEditor:fun(bIsHidden:bool)
+---@field IsHiddenEd:fun():bool
+---@field IsHiddenEdAtStartup:fun():bool
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field ReceiveDestroyed:fun()
+---@field UserConstructionScript:fun()
+---@field GetLifeSpan:fun():float
+---@field SetLifeSpan:fun(InLifespan:float)
+---@field ReceiveHit:fun(MyComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,bSelfMoved:bool,HitLocation:FVector,HitNormal:FVector,NormalImpulse:FVector,Hit:FHitResult)
+---@field GetOverlappingComponents:fun(OverlappingComponents:ULuaArrayHelper):ULuaArrayHelper
+---@field GetOverlappingActors:fun(OverlappingActors:ULuaArrayHelper,ClassFilter:UClass):ULuaArrayHelper
+---@field ReceiveActorOnInputTouchLeave:fun(FingerIndex:ETouchIndex)
+---@field ReceiveActorOnInputTouchEnter:fun(FingerIndex:ETouchIndex)
+---@field ReceiveActorOnInputTouchEnd:fun(FingerIndex:ETouchIndex)
+---@field ReceiveActorOnInputTouchBegin:fun(FingerIndex:ETouchIndex)
+---@field ReceiveActorOnReleased:fun(ButtonReleased:FKey)
+---@field ReceiveActorOnClicked:fun(ButtonPressed:FKey)
+---@field ReceiveActorEndCursorOver:fun()
+---@field ReceiveActorBeginCursorOver:fun()
+---@field ReceiveActorEndOverlap:fun(OtherActor:AActor)
+---@field ReceiveActorBeginOverlap:fun(OtherActor:AActor)
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field ReceivePointDamage:fun(Damage:float,DamageType:UDamageType,HitLocation:FVector,HitNormal:FVector,HitComponent:UPrimitiveComponent,BoneName:FName,ShotFromDirection:FVector,InstigatedBy:AController,DamageCauser:AActor,HitInfo:FHitResult)
+---@field ReceiveRadialDamage:fun(DamageReceived:float,DamageType:UDamageType,Origin:FVector,HitInfo:FHitResult,InstigatedBy:AController,DamageCauser:AActor)
+---@field ReceiveAnyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field IsActorBeingDestroyed:fun():bool
+---@field MakeNoise:fun(Loudness:float,NoiseInstigator:APawn,NoiseLocation:FVector,MaxRange:float,Tag:FName)
+---@field GetGameTimeSinceCreation:fun():float
+---@field MakeMIDForMaterial:fun(Parent:UMaterialInterface):UMaterialInstanceDynamic
+---@field SetTickableWhenPaused:fun(bTickableWhenPaused:bool)
+---@field GetTickableWhenPaused:fun():bool
+---@field RemoveTickPrerequisiteComponent:fun(PrerequisiteComponent:UActorComponent)
+---@field RemoveTickPrerequisiteActor:fun(PrerequisiteActor:AActor)
+---@field AddTickPrerequisiteComponent:fun(PrerequisiteComponent:UActorComponent)
+---@field AddTickPrerequisiteActor:fun(PrerequisiteActor:AActor)
+---@field GetActorTimeDilation:fun():float
+---@field ActorHasTag:fun(Tag:FName):bool
+---@field K2_DetachFromActor:fun(LocationRule:EDetachmentRule,RotationRule:EDetachmentRule,ScaleRule:EDetachmentRule)
+---@field DetachRootComponentFromParent:fun(bMaintainWorldPosition:bool)
+---@field SnapRootComponentTo:fun(InParentActor:AActor,InSocketName:FName)
+---@field K2_AttachToActor:fun(ParentActor:AActor,SocketName:FName,LocationRule:EAttachmentRule,RotationRule:EAttachmentRule,ScaleRule:EAttachmentRule,bWeldSimulatedBodies:bool)
+---@field K2_AttachRootComponentToActor:fun(InParentActor:AActor,InSocketName:FName,AttachLocationType:EAttachLocation,bWeldSimulatedBodies:bool)
+---@field K2_AttachToComponent:fun(Parent:USceneComponent,SocketName:FName,LocationRule:EAttachmentRule,RotationRule:EAttachmentRule,ScaleRule:EAttachmentRule,bWeldSimulatedBodies:bool)
+---@field K2_AttachRootComponentTo:fun(InParent:USceneComponent,InSocketName:FName,AttachLocationType:EAttachLocation,bWeldSimulatedBodies:bool)
+---@field K2_DestroyComponent:fun(Component:UActorComponent)
+---@field AddComponent:fun(TemplateName:FName,bManualAttachment:bool,RelativeTransform:FTransform,ComponentTemplateContext:UObject):UActorComponent
+---@field HasAuthority:fun():bool
+---@field K2_DestroyActor:fun()
+---@field GetActorEnableCollision:fun():bool
+---@field SetActorEnableCollision:fun(bNewActorEnableCollision:bool)
+---@field OnActorSimulatedRelevant:fun(bIsRelevant:bool,bConsiderHidden:bool)
+---@field SetActorSimulatedRelevancy:fun(bIsRelevant:bool)
+---@field SetActorConsideredHidden:fun(bNewHidden:bool)
+---@field SetActorHiddenInGame:fun(bNewHidden:bool)
+---@field GetActorRelativeScale3D:fun():FVector
+---@field SetActorRelativeScale3D:fun(NewRelativeScale:FVector)
+---@field K2_SetActorRelativeTransform:fun(NewRelativeTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetActorRelativeRotation:fun(NewRelativeRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetActorRelativeLocation:fun(NewRelativeLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddActorLocalTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddActorLocalRotation:fun(DeltaRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddActorLocalOffset:fun(DeltaLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetActorTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):bool,FHitResult
+---@field K2_AddActorWorldTransform:fun(DeltaTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddActorWorldRotation:fun(DeltaRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddActorWorldOffset:fun(DeltaLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field GetHorizontalDotProductTo:fun(OtherActor:AActor):float
+---@field GetDotProductTo:fun(OtherActor:AActor):float
+---@field GetVerticalDistanceTo:fun(OtherActor:AActor):float
+---@field GetHorizontalDistanceTo:fun(OtherActor:AActor):float
+---@field GetSquaredDistanceTo:fun(OtherActor:AActor):float
+---@field GetDistanceTo:fun(OtherActor:AActor):float
+---@field GetActorScale3D:fun():FVector
+---@field SetActorScale3D:fun(NewScale3D:FVector)
+---@field K2_SetActorLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):bool,FHitResult
+---@field K2_SetActorRotation:fun(NewRotation:FRotator,bTeleportPhysics:bool):bool
+---@field GetVelocity:fun():FVector
+---@field K2_GetRootComponent:fun():USceneComponent
+---@field GetActorBounds:fun(bOnlyCollidingComponents:bool,Origin:FVector,BoxExtent:FVector):FVector:FVector
+---@field GetActorRightVector:fun():FVector
+---@field GetActorUpVector:fun():FVector
+---@field GetActorForwardVector:fun():FVector
+---@field K2_GetActorRotation:fun():FRotator
+---@field K2_SetActorLocation:fun(NewLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):bool,FHitResult
+---@field K2_GetActorLocation:fun():FVector
+---@field GetTransform:fun():FTransform
+---@field GetInstigatorController:fun():AController
+---@field GetInstigator:fun():APawn
+---@field GetInputVectorAxisValue:fun(InputAxisKey:FKey):FVector
+---@field GetInputAxisKeyValue:fun(InputAxisKey:FKey):float
+---@field GetInputAxisValue:fun(InputAxisName:FName):float
+---@field DisableInput:fun(PlayerController:APlayerController)
+---@field EnableInput:fun(PlayerController:APlayerController)
+---@field RemoveDynamicTag:fun(Tag:FName)
+---@field AddDynamicTag:fun(Tag:FName)
+---@field OnRep_Instigator:fun()
+---@field OnRep_AttachmentReplication:fun()
+---@field GetRole:fun():ENetRole
+---@field GetRemoteRole:fun():ENetRole
+---@field GetLocalRole:fun():ENetRole
+---@field SetReplicateMovement:fun(bInReplicateMovement:bool)
+---@field SetReplicates:fun(bInReplicates:bool)
+---@field ReceiveScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field ClientSendScriptNetworkRemoteContent_Unreliable:fun(Content:FScriptNetworkRemoteContent)
+---@field ClientSendScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field ServerSendScriptNetworkRemoteContent_Unreliable:fun(Content:FScriptNetworkRemoteContent)
+---@field ServerSendScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field CallSubObjectLuaOnRep:fun(InObject:UObject)
+---@field OnRep_ScriptNetworkReplicatedPropertyWrapper:fun()
+---@field TickConstructComponentWithTime:fun(OneFrameConstructTimeMS:float,bCreateImmediately:bool):float
+---@field TearOff:fun()
+---@field OnRep_ReplicateMovement:fun()
+---@field SetForceOwnedMeshAlwaysRefreshBones:fun(bAlwaysRefreshBones:bool)
+---@field GetToString:fun():FString
+---@field PrimaryActorTick FActorTickFunction
+---@field CustomTimeDilation float
+---@field bAllowBPReceiveTickEvent bool
+---@field TickAdapterInterval uint8
+---@field bTickAdapterRqrMainFrame uint8
+---@field bSupportSuspendTick uint8
+---@field bHidden uint8
+---@field bConsideredHidden uint8
+---@field bNetTemporary uint8
+---@field bNetStartup uint8
+---@field bOnlyRelevantToOwner uint8
+---@field bOwningSpecificNetConsideration uint8
+---@field bRegionBasedNetConsideration uint8
+---@field bMRegionBasedNetConsideration uint8
+---@field bMRegionStatic uint8
+---@field bFastDistBasedNetRelevancy uint8
+---@field bGroupBasedNetRelevancy uint8
+---@field bLazyNetReplication uint8
+---@field bClientSimulatedRelevancy uint8
+---@field bCheckAllRelyOnAttachment uint8
+---@field bAlwaysRelevant uint8
+---@field bForceOwnedMeshAlwaysRefreshBones uint8
+---@field bTearOff uint8
+---@field bExchangedRoles uint8
+---@field bNetLoadOnClient uint8
+---@field bNetUseOwnerRelevancy uint8
+---@field bBlockInput uint8
+---@field bCanBeBaseForCharacter uint8
+---@field bAllowTickBeforeBeginPlay uint8
+---@field bRemoveStaticChildActorComp bool
+---@field bCustomHandlingNetworkSubobjectDeletion uint8
+---@field bReplicates uint8
+---@field RemoteRole ENetRole
+---@field Owner AActor
+---@field bReplicateMovement uint8
+---@field bActorEnableCollision uint8
+---@field bEnableDeferredConstructComponent uint8
+---@field bUseSpawnReplicatedActorMaxFrameDelayFromConfig uint8
+---@field PendingConstructComponents ULuaArrayHelper
+---@field PreSCSComponentsBeforeDeferContruction ULuaArrayHelper
+---@field OptimizeDuplicatedComponentName ULuaArrayHelper
+---@field AsyncReplicatedActorSpawnDistA float
+---@field AsyncReplicatedActorSpawnDistB float
+---@field SpawnReplicatedActorMaxFrameDelayFromConfig int32
+---@field ScriptNetworkReplicatedPropertyWrapper FScriptNetworkReplicatedPropertyWrapper
+---@field NetDriverName FName
+---@field ReplicatedMovement FRepMovement
+---@field InitialLifeSpan float
+---@field AttachmentReplication FRepAttachment
+---@field Role ENetRole
+---@field NetDormancy ENetDormancy
+---@field AutoReceiveInput EAutoReceiveInput
+---@field InputConsumeOption_DEPRECATED EInputConsumeOptions
+---@field InputPriority int32
+---@field InputComponent UInputComponent
+---@field NetCullDistanceSquared float
+---@field NetCullFactorSquared float
+---@field OBRelevantFactor float
+---@field NetTag int32
+---@field NetConsiderFrequency float
+---@field NetUpdateFrequency float
+---@field MinNetUpdateFrequency float
+---@field NetUpdateJumpFrame int32
+---@field NetPriority float
+---@field bAutoDestroyWhenFinished uint8
+---@field bCanBeDamaged uint8
+---@field bCanNotifyDamager uint8
+---@field bRepParentUpdatePhx uint8
+---@field ExportActorInLevel bool
+---@field bActorIsBeingDestroyed uint8
+---@field bCollideWhenPlacing uint8
+---@field bFindCameraComponentWhenViewTarget uint8
+---@field bRelevantForNetworkReplays uint8
+---@field bForcedRelevancyCheckForReplay uint8
+---@field bLowUpdateRateForReplay uint8
+---@field bGenerateOverlapEventsDuringLevelStreaming uint8
+---@field bCanCachedInWorldSpecialActorList uint8
+---@field bShouldDumpCallstackWhenMovingfast uint8
+---@field bCanBeInCluster uint8
+---@field bAllowReceiveTickEventOnDedicatedServer uint8
+---@field bActorSeamlessTraveled uint8
+---@field bIgnoresOriginShifting uint8
+---@field bEnableAutoLODGeneration uint8
+---@field SpawnCollisionHandlingMethod ESpawnActorCollisionHandlingMethod
+---@field CollisionCheckMoveDisStep float
+---@field CollisionCheckMoveDegreeStep float
+---@field CollisionCheckCircleRadius float
+---@field Instigator APawn
+---@field Children ULuaArrayHelper
+---@field RootComponent USceneComponent
+---@field PivotOffset FVector
+---@field ControllingMatineeActors ULuaArrayHelper
+---@field Layers ULuaArrayHelper
+---@field ParentComponentActor_DEPRECATED AActor
+---@field ParentComponent UChildActorComponent
+---@field GroupActor AActor
+---@field SpriteScale float
+---@field ActorLabel FString
+---@field FolderPath FName
+---@field bActorLabelEditable uint8
+---@field bHiddenEd uint8
+---@field bEditable uint8
+---@field bListedInSceneOutliner uint8
+---@field bIsEditorPreviewActor uint8
+---@field bHiddenEdLayer uint8
+---@field bHiddenEdTemporary uint8
+---@field bHiddenEdLevel uint8
+---@field bLockLocation uint8
+---@field Tags ULuaArrayHelper
+---@field DynamicTags ULuaArrayHelper
+---@field HiddenEditorViews uint64
+---@field OnTakeAnyDamage ULuaMulticastDelegateOnTakeAnyDamage
+---@field OnTakePointDamage ULuaMulticastDelegateOnTakePointDamage
+---@field OnActorBeginOverlap ULuaMulticastDelegateOnActorBeginOverlap
+---@field OnActorEndOverlap ULuaMulticastDelegateOnActorEndOverlap
+---@field OnBeginCursorOver ULuaMulticastDelegateOnBeginCursorOver
+---@field OnEndCursorOver ULuaMulticastDelegateOnEndCursorOver
+---@field OnClicked ULuaMulticastDelegateOnClicked
+---@field OnReleased ULuaMulticastDelegateOnReleased
+---@field OnInputTouchBegin ULuaMulticastDelegateOnInputTouchBegin
+---@field OnInputTouchEnd ULuaMulticastDelegateOnInputTouchEnd
+---@field OnInputTouchEnter ULuaMulticastDelegateOnInputTouchEnter
+---@field OnInputTouchLeave ULuaMulticastDelegateOnInputTouchLeave
+---@field OnActorHit ULuaMulticastDelegateOnActorHit
+---@field OnActorHitNew ULuaMulticastDelegateOnActorHitNew
+---@field OnDestroyed ULuaMulticastDelegateOnDestroyed
+---@field OnEndPlay ULuaMulticastDelegateOnEndPlay
+---@field OnBecomeViewTargetEvent ULuaMulticastDelegateOnBecomeViewTargetEvent
+---@field OnEndViewTargetEvent ULuaMulticastDelegateOnEndViewTargetEvent
+---@field OnEndBlendViewTargetEvent ULuaMulticastDelegateOnEndBlendViewTargetEvent
+---@field ActorOnVaultEvent ULuaMulticastDelegateActorOnVaultEvent
+---@field BlueprintCreatedComponents ULuaArrayHelper
+---@field InstanceComponents ULuaArrayHelper
+---@field BackupRestoreIdentifier int64
+---@field NeedsBackupStates uint8
+---@field bSkipNewDuplicateOwnedComponents uint8
+---@field bCanBeNetContainer uint8
+---@field bDonotAsSubActor uint8
+---@field bActorCoastline uint8
+---@field DeformEffectType EDeformEffectType
+---@field bBlockLandscapeDeform bool

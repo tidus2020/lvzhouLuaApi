@@ -1,0 +1,35 @@
+---@class USTDisplayNavPathComp:UActorComponent
+---@field CheckDisplayNavPath:fun():bool
+---@field ClearTempCacheSplineMesh:fun()
+---@field GetSplineMeshComponent:fun():USplineMeshComponent
+---@field AsyncCreateSplineMesh:fun()
+---@field ClearAndStopDisplayAllPath:fun(bInIsClearCacheSplineMesh:bool)
+---@field RPC_Client_StartDisplayNavPath:fun(navPath:ULuaArrayHelper)
+---@field RPC_Server_RequireDisplayNavPathWithPathStart:fun(pathStart:FVector,pathEnd:FVector)
+---@field OnTriggerDisplayNavPathWithPathStart:fun(pathStart:FVector,pathEnd:FVector)
+---@field RPC_Server_RequireDisplayNavPath:fun(pathEnd:FVector)
+---@field OnTriggerDisplayNavPath:fun(pathEnd:FVector)
+---@field bUseQueryFilter bool
+---@field FindPathFilterClass UClass
+---@field MeshTemplate UStaticMesh
+---@field NavStartZOffset float
+---@field LineWidthScale float
+---@field LineThicknessScale float
+---@field LineHeightOffset float
+---@field StopDisplayRange float
+---@field MaxDisplayTime float
+---@field DesignedLength float
+---@field bUseStopDisplayRange bool
+---@field bAsyncCreateSplineMesh bool
+---@field bFixNavPathHeight bool
+---@field FixTraceDeep float
+---@field ProcessNumPerFrame int32
+---@field CurProcessIndex int32
+---@field bIsClearCacheSplineMesh bool
+---@field SplineMeshTemplate UStaticMesh
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerController ASTExtraPlayerController
+---@field CachedSplineMeshes ULuaArrayHelper
+---@field TempCachedSplineMeshes ULuaArrayHelper
+---@field PathPoints ULuaArrayHelper
+---@field CurDisplayElapsedTime float

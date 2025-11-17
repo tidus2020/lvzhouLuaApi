@@ -1,0 +1,3 @@
+---@class FMechaLeftTime
+---@field LeftTime float
+---@field PlayerKey uint64

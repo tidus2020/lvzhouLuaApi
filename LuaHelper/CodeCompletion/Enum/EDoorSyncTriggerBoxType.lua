@@ -1,0 +1,4 @@
+---@class EDoorSyncTriggerBoxType
+---@field None int32
+---@field Offset int32
+---@field Expand int32

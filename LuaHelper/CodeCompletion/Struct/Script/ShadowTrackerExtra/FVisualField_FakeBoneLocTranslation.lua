@@ -1,0 +1,4 @@
+---@class FVisualField_FakeBoneLocTranslation
+---@field BoneName FName
+---@field SimulateTranslationToRoot FVector
+---@field SimulateAdaptionTranslation FVector

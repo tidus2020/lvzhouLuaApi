@@ -1,0 +1,3 @@
+---@class FGMCommandContainer
+---@field GMCommands ULuaArrayHelper
+---@field GMCommandGroups ULuaArrayHelper

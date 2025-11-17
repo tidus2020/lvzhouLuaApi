@@ -1,0 +1,3 @@
+---@class FHomeInstanceInfo
+---@field Status FName
+---@field CachedDynamicLevelNames ULuaArrayHelper

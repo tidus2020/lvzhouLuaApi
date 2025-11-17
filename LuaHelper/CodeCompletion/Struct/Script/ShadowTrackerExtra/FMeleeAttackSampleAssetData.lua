@@ -1,0 +1,4 @@
+---@class FMeleeAttackSampleAssetData
+---@field CharacterCDO ACharacter
+---@field SkMeshAsset USkeletalMesh
+---@field CacheMeshRelativeTrans FTransform

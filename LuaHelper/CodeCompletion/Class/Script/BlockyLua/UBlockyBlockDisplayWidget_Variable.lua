@@ -1,0 +1,7 @@
+---@class UBlockyBlockDisplayWidget_Variable:UBlockyBlockDisplayWidget
+---@field CalculateDrawSize:fun():FVector2D
+---@field Init:fun()
+---@field NamedVar UNamedVar
+---@field HasSettingIcon bool
+---@field HasCopyIcon bool
+---@field IsEditingDisplay bool

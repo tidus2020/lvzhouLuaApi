@@ -1,0 +1,36 @@
+---@class UShootingBehaviorPatternBase:UObject
+---@field GetShootingTotalTimeByBulletNum:fun(BulletNum:int32):float
+---@field CheckIsPressingFireBnt:fun():bool
+---@field RestartBehavior:fun()
+---@field CheckCanManualStopShoot:fun(bInHasManualStopFire:bool):bool
+---@field CheckMustStopShoot:fun():bool
+---@field CheckAutoStopShoot:fun(bIsPressingFireBnt:bool):bool
+---@field CheckInColdCD:fun():bool
+---@field UpdateBehavior:fun(bIsFirstShot:bool)
+---@field ProcessShoot:fun()
+---@field GetShootInterval:fun():float
+---@field CheckCanShoot:fun():bool
+---@field ResetData:fun()
+---@field StopBehavior:fun()
+---@field StartBehavior:fun()
+---@field OnSwitchEnter:fun()
+---@field OnSwitchLeave:fun()
+---@field Init:fun(ShootWeapon:ASTExtraShootWeapon)
+---@field OnShootingBehaviorPatternSwitchLeave__DelegateSignature:fun(SBP:UShootingBehaviorPatternBase)
+---@field OnShootingBehaviorPatternSwitchEnter__DelegateSignature:fun(SBP:UShootingBehaviorPatternBase)
+---@field ShootingBehaviorSequenceConfigList ULuaArrayHelper
+---@field BehaviorIntervalCurveInsideSequence UCurveFloat
+---@field bLoopBehaviorSequence bool
+---@field SBPColdCD float
+---@field bEnableManualStopFireInSequnce bool
+---@field MinShootInterval float
+---@field OnShootingBehaviorPatternSwitchEnterDelegate ULuaMulticastDelegateOnShootingBehaviorPatternSwitchEnterDelegate
+---@field OnShootingBehaviorPatternSwitchLeaveDelegate ULuaMulticastDelegateOnShootingBehaviorPatternSwitchLeaveDelegate
+---@field BehaviorSequenceTotalTime float
+---@field BehaviorSequenceTotalBulletNum int32
+---@field OwnerShootingWeapon ASTExtraShootWeapon
+---@field bHasStartedBehavior bool
+---@field BehaviorStartedTime float
+---@field LastShootTime float
+---@field CurTotalBulletNumShouldShoot int32
+---@field CurTotalBulletNumHasShot int32

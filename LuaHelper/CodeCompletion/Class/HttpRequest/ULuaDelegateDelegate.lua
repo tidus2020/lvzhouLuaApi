@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(bSucceeded:bool,URL:FString,Response:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSucceeded:bool,URL:FString,Response:FString),DelegateWrapper:UObject)

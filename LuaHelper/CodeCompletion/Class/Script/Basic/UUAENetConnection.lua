@@ -1,0 +1,14 @@
+---@class UUAENetConnection:UIpConnection
+---@field InitialHandshakeTimeoutNumThreshold int32
+---@field ActorChannelProcessBunchErrorNumThreshold_Server_Global int32
+---@field ActorChannelProcessBunchErrorNumThreshold_Client_Global int32
+---@field ActorChannelProcessBunchErrorNumThreshold_Client_PerActor int32
+---@field HTTPDNSServerAddr FString
+---@field HTTPDNSResponseTimeout float
+---@field CheckReplayList ULuaArrayHelper
+---@field bRecreateSocketOnLost bool
+---@field LongTimeNoReceivedAckThreshold int32
+---@field StartNoAckCounterTimeThreshold float
+---@field ClearbIgnoreTickTimeoutThreshold float
+---@field PotentialLeakChannels ULuaArrayHelper
+---@field UAENetDriver UUAENetDriver

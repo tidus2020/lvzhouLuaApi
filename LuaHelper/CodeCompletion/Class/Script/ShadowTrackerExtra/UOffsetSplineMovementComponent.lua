@@ -1,0 +1,16 @@
+---@class UOffsetSplineMovementComponent:USplineMovementComponent
+---@field OnAttachPawn:fun(PlayerCha:ASTExtraPlayerCharacter)
+---@field ControlSpeed float
+---@field Fly_InputTriggerThreshold float
+---@field Fly_AcceUp float
+---@field Fly_MaxUpSpeed float
+---@field Fly_MaxUpOffset float
+---@field Fly_AcceRight float
+---@field Fly_MaxRightSpeed float
+---@field Fly_MaxRightOffset float
+---@field HorizontalSpeedModifier float
+---@field OwiningCharacter ASTExtraPlayerCharacter
+---@field SyncData FOffsetSplineRouteSyncData
+---@field OnSplineOffsetUpdate ULuaMulticastDelegateOnSplineOffsetUpdate
+---@field SpeedRate float
+---@field ClientTickInterval int32

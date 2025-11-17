@@ -1,0 +1,19 @@
+---@class AHideAndSeek_GameState:ABRGameStateTeam_DeathMatch
+---@field LuaRemovePlayerStateData:fun(PlayerKey:int64)
+---@field LuaUpdatePlayerBattleData:fun(PlayerBattleData:FTDMPlayerBattleData)
+---@field LuaAddPlayerStateData:fun(PlayerStateData:FDeathMatchPlayerStateData)
+---@field LuaTick:fun()
+---@field OnRep_BGMState:fun()
+---@field FindOneSameCampPlayer:fun(MyPlayerKey:int64,MyCampType:EHideAndSeekCampType):int64
+---@field GetCampPlayerStateList:fun(OutList:ULuaArrayHelper,CampType:EHideAndSeekCampType):ULuaArrayHelper
+---@field BroadcastBGMState:fun(StateName:FString)
+---@field BPAddPlayerRoundScoreByReason:fun(PlayerController:AController,ReasonID:int32,bUpdateBattleData:bool)
+---@field LuaAddPlayerRoundScoreByReason:fun(PlayerController:AController,ReasonID:int32,bUpdateBattleData:bool)
+---@field LuaTlogAddAssitTimes:fun(Assister:AController)
+---@field LuaCalAssistKillScore:fun(AssistType:int32,ScoreReasonID:int32):int32,int32
+---@field LuaCalPlayerKillScore:fun(KillerType:int32,VictimerType:int32,DamageType:int32,DamagePosition:int32,ScoreReasonID:int32,HeadShotID:int32):int32,int32,int32
+---@field OnKilled_Implementation:fun(Killer:AController,Victim:AController,DamageEvent:FDamageEvent)
+---@field HideAndSeekStateDelegate__DelegateSignature:fun(StateName:FString)
+---@field HideAndSeekStateChanged ULuaMulticastDelegateHideAndSeekStateChanged
+---@field BGMState FString
+---@field LuaTickFreq float

@@ -1,0 +1,8 @@
+---@class AVREditorDockableWindow:AVREditorFloatingUI
+---@field SelectionBarMeshComponent UStaticMeshComponent
+---@field CloseButtonMeshComponent UStaticMeshComponent
+---@field SelectionBarMID UMaterialInstanceDynamic
+---@field SelectionBarTranslucentMID UMaterialInstanceDynamic
+---@field CloseButtonMID UMaterialInstanceDynamic
+---@field CloseButtonTranslucentMID UMaterialInstanceDynamic
+---@field DragOperationComponent UViewportDragOperationComponent

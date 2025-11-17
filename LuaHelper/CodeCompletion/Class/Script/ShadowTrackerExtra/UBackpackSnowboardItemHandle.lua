@@ -1,0 +1,25 @@
+---@class UBackpackSnowboardItemHandle:UBattleItemHandleBase
+---@field SpawnWrapperOnGround:fun(InWrapperClass:UClass,bUseRandomLoc:bool):APickUpWrapperActor
+---@field CheckDropPreHandle:fun():bool
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field ResetOnUsing:fun()
+---@field SetDelayResetOnUsing:fun(time:float)
+---@field DelayDestroy:fun()
+---@field SetDelayDestroy:fun(time:float)
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field CheckCanEnable:fun():bool
+---@field ExtractItemData:fun():FBattleItemData
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field BackpackComp UBackpackComponent
+---@field CreatedVehicle ASTExtraVehicleBase
+---@field IsEnabled bool
+---@field WrapperClass UClass
+---@field WrapperPutdownTrans FTransform
+---@field SpaceCheckBounds FVector
+---@field OpenAdaptPicth bool
+---@field OpenDebug bool
+---@field UseBoxTop bool

@@ -1,0 +1,7 @@
+---@class FUGCCommodityPlayerData
+---@field UID uint64
+---@field OrderID uint64
+---@field Ticket uint64
+---@field ActiveCoin uint64
+---@field UGCCommodityDatas ULuaArrayHelper
+---@field UGCProductDatas ULuaArrayHelper

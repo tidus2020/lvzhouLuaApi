@@ -1,0 +1,5 @@
+---@class UAnimalPartnerAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field OnLeaveState:fun(state:int32)
+---@field OnEnterState:fun(state:int32)
+---@field CacheAnimDataList:fun(ForceRefreshVar:bool)
+---@field CacheAnimState:fun(DeltaSeconds:float)

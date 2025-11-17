@@ -1,0 +1,4 @@
+---@class FLimitItem
+---@field item_type int32
+---@field subtype int32
+---@field num int32

@@ -1,0 +1,10 @@
+---@class FTestDeathMatchPlayerBattleResultData
+---@field UID uint64
+---@field PlayerKey uint32
+---@field PlayerName FString
+---@field TeamID int32
+---@field PlayerScore int32
+---@field Rank int32
+---@field Kills int32
+---@field Assists int32
+---@field Deaths int32

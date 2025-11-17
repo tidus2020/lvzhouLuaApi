@@ -1,0 +1,5 @@
+---@class UCustomBoxCollisionComponent:UBoxComponent
+---@field bEnableTracing bool
+---@field ShouldDoPlanCulling bool
+---@field OverlapCullingData FOverlapCullingData
+---@field bGenerateEventWhileGenerateEventIsOff bool

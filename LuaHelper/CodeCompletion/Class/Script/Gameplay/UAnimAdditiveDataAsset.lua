@@ -1,0 +1,2 @@
+---@class UAnimAdditiveDataAsset:UDataAsset
+---@field AdditiveParams FAnimAdditiveParams

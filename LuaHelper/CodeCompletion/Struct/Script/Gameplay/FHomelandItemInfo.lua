@@ -1,0 +1,3 @@
+---@class FHomelandItemInfo
+---@field Type FString
+---@field Count int32

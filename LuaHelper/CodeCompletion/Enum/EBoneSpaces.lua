@@ -1,0 +1,3 @@
+---@class EBoneSpaces
+---@field WorldSpace int32
+---@field ComponentSpace int32

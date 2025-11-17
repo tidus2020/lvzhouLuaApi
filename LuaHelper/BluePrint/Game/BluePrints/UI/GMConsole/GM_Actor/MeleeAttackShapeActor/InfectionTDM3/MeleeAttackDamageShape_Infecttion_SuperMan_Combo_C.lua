@@ -1,0 +1,5 @@
+---@class MeleeAttackDamageShape_Infecttion_SuperMan_Combo_C:AMeleeAttackDamageShapeDebugActor
+---@field UserConstructionScript:fun()
+---@field WeaponDebugMesh UStaticMeshComponent
+---@field MeleeAttackDamageSphere UMeleeAttackDamageSphere
+---@field DefaultSceneRoot USceneComponent

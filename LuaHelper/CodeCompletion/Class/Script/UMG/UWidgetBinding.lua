@@ -1,0 +1,2 @@
+---@class UWidgetBinding:UPropertyBinding
+---@field GetValue:fun():UWidget

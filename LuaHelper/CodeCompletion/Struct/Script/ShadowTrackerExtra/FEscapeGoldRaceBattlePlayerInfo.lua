@@ -1,0 +1,16 @@
+---@class FEscapeGoldRaceBattlePlayerInfo
+---@field TeamID int32
+---@field UID uint64
+---@field PlayerKey int64
+---@field InTeamRank uint8
+---@field PlatformGender uint8
+---@field PlayerName FString
+---@field KillNum int32
+---@field AssistNum int32
+---@field SubmitNum int32
+---@field SubmitValue int32
+---@field KillPoint float
+---@field AssistPoint float
+---@field SubmitPoint float
+---@field OtherPoints ULuaArrayHelper
+---@field GamePoint float

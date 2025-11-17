@@ -1,0 +1,9 @@
+---@class UUAESkillAction_LaserAiming:UUAESkillAction
+---@field DamagePicker UUAESkillPicker
+---@field LaserTemplate UClass
+---@field AttachSocketName FName
+---@field bDebugLine bool
+---@field TargetOffset FVector
+---@field SourceOffset FVector
+---@field initData FLaserAimingActorInitData
+---@field AttachTargetSocketName FName

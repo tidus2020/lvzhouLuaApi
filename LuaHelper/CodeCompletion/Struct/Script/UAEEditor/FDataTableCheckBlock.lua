@@ -1,0 +1,3 @@
+---@class FDataTableCheckBlock
+---@field TableName FString
+---@field AssetColumnName FString

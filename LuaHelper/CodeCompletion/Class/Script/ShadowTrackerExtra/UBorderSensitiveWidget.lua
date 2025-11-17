@@ -1,0 +1,4 @@
+---@class UBorderSensitiveWidget:UUAEUserWidget
+---@field SetSensitiveWidgetList:fun(widgetList:ULuaArrayHelper)
+---@field OnBoundOut:fun(index:int32,Out:FVector4)
+---@field SensitiveWidgetList ULuaArrayHelper

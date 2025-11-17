@@ -1,0 +1,5 @@
+---@class FTargetDeviceServiceLaunchApp
+---@field Variant FName
+---@field AppID FString
+---@field BuildConfiguration uint8
+---@field Params FString

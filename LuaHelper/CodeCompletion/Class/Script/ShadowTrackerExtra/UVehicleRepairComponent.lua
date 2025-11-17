@@ -1,0 +1,96 @@
+---@class UVehicleRepairComponent:UActorComponent
+---@field CheckDisableDynamicState:fun():bool
+---@field OnReceiveBackpackComponent:fun()
+---@field GetChangeTireBonePos:fun():FVector
+---@field IsVehicleMoveing:fun(HitVehicle:ASTExtraVehicleBase):bool
+---@field GetVehicleRepairProgress:fun():float
+---@field DisplayVehicleRepairTips:fun(MsgID:int32)
+---@field CastRefreshVehicleRepairButtonShowUIMsg:fun()
+---@field IsLeftWheel:fun(VehicleActor:ASTExtraVehicleBase,WheelHP:FSTExtraVehicleWheelHP,WheelIndex:int32):bool
+---@field GetWheelIndexToChangeTire:fun(VehicleActor:ASTExtraVehicleBase):int32
+---@field GetWheelIndexByBoneName:fun(VehicleActor:ASTExtraVehicleBase,BoneName:FName):int32
+---@field GetCheckRepairVehiclePos:fun(OutStratPos:FVector,OutEndPos:FVector):bool,FVector,FVector
+---@field GetCheckChangeTirePos:fun(OutStratPos:FVector,OutEndPos:FVector):bool,FVector,FVector
+---@field CheckRepairVehicleBlock:fun():bool
+---@field SelectVehicleRepairBoxItem:fun()
+---@field OnRepairVehicleSucceed:fun(bIsSucceed:bool)
+---@field RepairVehicleSucceed:fun()
+---@field SetVehicleRepairing:fun(InVehicleRepairing:bool)
+---@field ResetVehicleRepair:fun()
+---@field ConsumeRepairBoxDurability:fun(InConsumeDurability:float):bool
+---@field UpdateRepairVehicle:fun()
+---@field RepairVehicle:fun()
+---@field IsCastingVehicleRepairSkill:fun():bool
+---@field IsCastingChangeTireSkill:fun():bool
+---@field IsShowVehicleRepairButton:fun():bool
+---@field IsShowChangeTireButton:fun():bool
+---@field CheckVehicleRepair:fun():bool
+---@field CheckChangeTire:fun():bool
+---@field IsVehicleRepairBoxAvailable:fun():bool
+---@field IsChangeTireAvailable:fun():bool
+---@field ResetChangeTireState:fun()
+---@field SetChangingTire:fun(InChangingTire:bool)
+---@field ChangeTire:fun()
+---@field SetChangeTireRotateRotation:fun()
+---@field GetVehicleRepairBoxItemDurability:fun():float
+---@field CheckRepairVehicleAvailable:fun()
+---@field CheckChangeTireAvailable:fun()
+---@field CheckRepairVehicleAvailableByTimer:fun()
+---@field CheckChangeTireAvailableByTimer:fun()
+---@field ClientUpdateSingleItem:fun(DefineID:FItemDefineID)
+---@field RemoveItemUpdateDelegate:fun()
+---@field InitItemUpdateDelegate:fun()
+---@field GetOwnerBackpackComponent:fun():UBackpackComponent
+---@field DisableDynamicStateList ULuaArrayHelper
+---@field SpareTireItemID int32
+---@field ChangeTireCheckInterval float
+---@field ChangeTireHorizontalDis float
+---@field ChangeTireVerticalDis float
+---@field ChangeTireInteractiveAngle FVector2D
+---@field ChangeTireFaceAngle FVector2D
+---@field ChangeTireStartPosOffset FVector
+---@field ChangeTireDist float
+---@field ChangeTireSweepCheckChannels ULuaArrayHelper
+---@field SpareTireNumErrorMsgID int32
+---@field SpareTireTaskID int32
+---@field SpareTireTargetErrorMsgID int32
+---@field RepairBoxItemID int32
+---@field RepairVehicleCheckInterval float
+---@field RepairVehicleStartPosOffset FVector
+---@field RepairVehicleCheckDis float
+---@field RepairVehicleAvailableHPPercentage float
+---@field RepairVehicleHP float
+---@field RepairVehicleConsumeTipsID int32
+---@field RepairVehicleBlockCheckOffset FVector
+---@field RepairVehicleBlockCheckCapsuleHalfHeight float
+---@field RepairVehicleBlockCheckCapsuleRadius float
+---@field RepairBoxTargetErrorMsgID int32
+---@field RepairBoxBlockErrorMsgID int32
+---@field RepairBoxDurabilityErrorMsgID int32
+---@field RepairBoxVehicleDurabilityErrorMsgID int32
+---@field RepairBoxNumErrorMsgID int32
+---@field RepairBoxRepairingErrorMsgID int32
+---@field RepairBoxTaskID int32
+---@field RepairBoxDurabilityName FName
+---@field RepairVehicleSweepCheckChannels ULuaArrayHelper
+---@field bDebugDraw bool
+---@field DebugTime float
+---@field SweepCapsuleHalfHeight float
+---@field SweepCapsuleRadius float
+---@field SweepCapsuleHalfHeightOffset float
+---@field SweepCapsuleRadiusOffset float
+---@field VehicleVelocityLimit float
+---@field ChangeTireVehicle ASTExtraVehicleBase
+---@field RepairBoxVehicle ASTExtraVehicleBase
+---@field ChangeTireAvailable bool
+---@field ClosestVehicleChangeTireAvailable bool
+---@field ChangeTireIndex int32
+---@field RepairVehicleAvailable bool
+---@field ClosestVehicleRepairVehicleAvailable bool
+---@field IsVehicleRepairing bool
+---@field IsChangingTire bool
+---@field VehicleRepairBoxItemData FBattleItemData
+---@field CheckChangeTireTimerHandle FTimerHandle
+---@field CheckRepairVehicleTimerHandle FTimerHandle
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerBackpackComp UBackpackComponent

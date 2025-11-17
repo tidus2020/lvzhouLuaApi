@@ -1,0 +1,5 @@
+---@class UCommonProduceDropItemBaseComponent:USceneComponent
+---@field AddExDropitemToStrategyByMap:fun(ExDropItemMap:ULuaMapHelper)
+---@field StartDropBase:fun(DropItemActor:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper)
+---@field LoadPerformanceParticle:fun(ParticleType:EDropItemParitcleType)
+---@field AddPerformanceItem:fun(PerformanceInfo:FDropItemPerformanceInfo)

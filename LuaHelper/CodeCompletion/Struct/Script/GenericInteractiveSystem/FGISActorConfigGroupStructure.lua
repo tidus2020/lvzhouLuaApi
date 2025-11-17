@@ -1,0 +1,4 @@
+---@class FGISActorConfigGroupStructure
+---@field ConfigName FString
+---@field ConfigDesc FString
+---@field GISConfigData UGISConfigGroup

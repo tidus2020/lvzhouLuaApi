@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_OnVehicleHealthStateChangedDelegate
+---@field Add:fun(Callback:fun(InVehicleHealthState:ESTExtraVehicleHealthState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InVehicleHealthState:ESTExtraVehicleHealthState),DelegateWrapper:UObject)

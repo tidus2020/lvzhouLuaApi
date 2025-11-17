@@ -1,0 +1,7 @@
+---@class ETargetLoopType
+---@field ETargetLoopType_None int32
+---@field ETargetLoopType_Forward int32
+---@field ETargetLoopType_ReBack int32
+---@field ETargetLoopType_WhirlForword int32
+---@field ETargetLoopType_WhirlReBack int32
+---@field ETargetLoopType_WhirlLoop int32

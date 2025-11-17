@@ -1,0 +1,11 @@
+---@class FWeaponAttachment
+---@field Suit0WeaponAttachment ULuaMapHelper
+---@field Suit1WeaponAttachment ULuaMapHelper
+---@field Suit2WeaponAttachment ULuaMapHelper
+---@field Suit3WeaponAttachment ULuaMapHelper
+---@field Suit0WeaponsCache ULuaSetHelper
+---@field Suit1WeaponsCache ULuaSetHelper
+---@field Suit2WeaponsCache ULuaSetHelper
+---@field Suit3WeaponsCache ULuaSetHelper
+---@field WeaponAbilityCache ULuaSetHelper
+---@field WeaponAbilityToAbilityItemID ULuaMapHelper

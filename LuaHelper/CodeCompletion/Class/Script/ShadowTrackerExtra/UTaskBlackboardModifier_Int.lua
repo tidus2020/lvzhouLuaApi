@@ -1,0 +1,1 @@
+---@class UTaskBlackboardModifier_Int:UTaskBlackboardModifierBase

@@ -1,0 +1,6 @@
+---@class FBuffAnimationTagItem
+---@field AnimationAssetTag FName
+---@field AnimationAssetTagFPP FName
+---@field AnimationMontageTag FName
+---@field AnimationMontageTagFPP FName
+---@field NeedReplayByChangFirstView bool

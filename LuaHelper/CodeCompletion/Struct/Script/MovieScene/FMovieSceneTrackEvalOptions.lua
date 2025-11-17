@@ -1,0 +1,6 @@
+---@class FMovieSceneTrackEvalOptions
+---@field bCanEvaluateNearestSection uint8
+---@field bEvalNearestSection uint8
+---@field bEvaluateInPreroll uint8
+---@field bEvaluateInPostroll uint8
+---@field bEvaluateNearestSection_DEPRECATED uint8

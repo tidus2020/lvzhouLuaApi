@@ -1,0 +1,25 @@
+---@class FAvatarScaleConfig
+---@field ScaleSlot EAvatarSlotType
+---@field bAdaptToSlotMustHaveAnimInstance bool
+---@field TriggerSlot EAvatarSlotType
+---@field ScalePriority int32
+---@field bForceRecreateAdaptSlotMesh bool
+---@field SlotAdaptSpace ERetargetAvatarAdaptSpace
+---@field ScaleTransform FTransform
+---@field bClearMeshShiftFeatureAnim bool
+---@field MeshShiftFeatureBone FName
+---@field MeshShiftAnchorRefBone FName
+---@field bOnlyPartOfShiftRefBoneAsRoot bool
+---@field MeshShiftFeatureTransform FTransform
+---@field MeshShiftCompensationConfig FBoneRetargetMeshShiftCompensation
+---@field WingClothScaleTransformMap ULuaMapHelper
+---@field bForceRecreateAdaptAssociatedSlotMesh bool
+---@field AssociatedSlotAdaptSpace ERetargetAvatarAdaptSpace
+---@field AssociatedSlotAdaptTransform FTransform
+---@field AssociatedScaleSlotList ULuaArrayHelper
+---@field bClearAssociatedMeshShiftFeatureAnim bool
+---@field AssociatedMeshShiftFeatureBone FName
+---@field AssociatedMeshShiftAnchorRefBone FName
+---@field bOnlyPartOfAssociatedShiftRefBoneAsRoot bool
+---@field AssociatedMeshShiftFeatureTransform FTransform
+---@field AssociatedMeshShiftCompensationConfig FBoneRetargetMeshShiftCompensation

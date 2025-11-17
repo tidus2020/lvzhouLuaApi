@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOneTeamPlayerAttrChangeDelegate
+---@field Add:fun(Callback:fun(index:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(index:int32),DelegateWrapper:UObject)

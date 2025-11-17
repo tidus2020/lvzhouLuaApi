@@ -1,0 +1,4 @@
+---@class UUGCCommodityComponent:UActorComponent
+---@field UGCCommodityPlayerData FUGCCommodityPlayerData
+---@field UGCCommodityCommands UUGCCommodityCommands
+---@field UGCOasisTokenInGamePurchaseAndRecharge int32

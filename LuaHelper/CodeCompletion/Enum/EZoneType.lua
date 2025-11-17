@@ -1,0 +1,13 @@
+---@class EZoneType
+---@field ZoneType_01 int32
+---@field ZoneType_02 int32
+---@field ZoneType_03 int32
+---@field ZoneType_04 int32
+---@field ZoneType_05 int32
+---@field ZoneType_06 int32
+---@field ZoneType_07 int32
+---@field ZoneType_08 int32
+---@field ZoneType_09 int32
+---@field ZoneType_10 int32
+---@field ZoneType_11 int32
+---@field ZoneType_12 int32

@@ -1,0 +1,7 @@
+---@class UBTDecorator_BlueprintBase:UBTDecorator
+---@field AIOwner AAIController
+---@field ActorOwner AActor
+---@field ObservedKeyNames ULuaArrayHelper
+---@field bShowPropertyDetails uint8
+---@field bCheckConditionOnlyBlackBoardChanges uint8
+---@field bIsObservingBB uint8

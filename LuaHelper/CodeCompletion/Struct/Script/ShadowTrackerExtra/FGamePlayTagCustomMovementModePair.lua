@@ -1,0 +1,3 @@
+---@class FGamePlayTagCustomMovementModePair
+---@field GamePlayTag FGameplayTag
+---@field CustomMovementMode ECustomMovmentMode

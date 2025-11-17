@@ -1,0 +1,4 @@
+---@class ETraceType
+---@field TraceType_StraightLine int32
+---@field TraceType_BrokenLine int32
+---@field TraceType_BrokenLineVisible int32

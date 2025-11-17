@@ -1,0 +1,12 @@
+---@class UVisualFieldComponent:UGameModeBaseComponent
+---@field GetHeightVisualLayerID:fun(Height:float):int32
+---@field OnClientReportPeerVisualFieldActorList:fun(CampID:int32,PeerVisualFieldActorList:ULuaArrayHelper)
+---@field LuaUpdatePlayersVisualMeta:fun()
+---@field LuaOnRegister:fun()
+---@field ListenPeerVisualFieldReport:fun(InTargetPlayer:APlayerController)
+---@field AIVisualFieldFeatureParam FVisualFieldFeatureParam_AI
+---@field VisualFieldFeatureParam FVisualFieldFeatureParam
+---@field VisualFieldServerRepInterval float
+---@field VisualFieldTickTimerHandle FTimerHandle
+---@field VisualFieldFrame FVisualFieldFrame
+---@field AIVisualField UVisualFieldFeature_AI

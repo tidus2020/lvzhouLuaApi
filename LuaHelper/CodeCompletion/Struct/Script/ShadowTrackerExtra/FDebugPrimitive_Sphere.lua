@@ -1,0 +1,4 @@
+---@class FDebugPrimitive_Sphere
+---@field Center FVector
+---@field Radius float
+---@field Color FColor

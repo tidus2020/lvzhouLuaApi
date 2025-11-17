@@ -1,0 +1,6 @@
+---@class EPlayerLadderState
+---@field None int32
+---@field PreClimbing int32
+---@field OnLadder int32
+---@field PlatformVaulting int32
+---@field OnLadderPause int32

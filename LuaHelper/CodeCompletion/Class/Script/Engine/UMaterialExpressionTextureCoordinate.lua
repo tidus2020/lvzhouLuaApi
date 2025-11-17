@@ -1,0 +1,6 @@
+---@class UMaterialExpressionTextureCoordinate:UMaterialExpression
+---@field CoordinateIndex int32
+---@field UTiling float
+---@field VTiling float
+---@field UnMirrorU uint8
+---@field UnMirrorV uint8

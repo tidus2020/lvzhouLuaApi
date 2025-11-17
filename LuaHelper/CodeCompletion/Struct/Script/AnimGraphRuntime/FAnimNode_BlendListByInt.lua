@@ -1,0 +1,2 @@
+---@class FAnimNode_BlendListByInt
+---@field ActiveChildIndex int32

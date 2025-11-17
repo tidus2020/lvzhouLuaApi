@@ -1,0 +1,6 @@
+---@class UDamageReductionComponent:UActorComponent
+---@field DamageReductionByAction:fun(UntreatedDamage:float,DamageEvent:FDamageEvent,DamageCauser:AActor):float
+---@field RemoveDamageReductionData:fun(Key:int32)
+---@field AddDamageReductionData:fun(Rule:FDamageReductionRule,Key:int32):int32,FDamageReductionRule
+---@field DamageReductionMap ULuaMapHelper
+---@field DamageReductionKey int32

@@ -1,0 +1,14 @@
+---@class UFFXFSR3Settings:UDeveloperSettings
+---@field bEnabled bool
+---@field bAutoExposure bool
+---@field bEnabledInEditorViewport bool
+---@field bRHIBackend bool
+---@field bD3D12Backend bool
+---@field bFrameGenEnabled bool
+---@field bCaptureDebugUI bool
+---@field bUpdateGlobalFrameTime bool
+---@field bD3D12AsyncInterpolation bool
+---@field bD3D12AsyncPresent bool
+---@field QualityMode EFFXFSR3QualityMode
+---@field HistoryFormat EFFXFSR3HistoryFormat
+---@field Sharpness float

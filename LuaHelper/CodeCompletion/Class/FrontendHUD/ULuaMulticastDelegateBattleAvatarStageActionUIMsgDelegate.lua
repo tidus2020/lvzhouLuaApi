@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBattleAvatarStageActionUIMsgDelegate
+---@field Add:fun(Callback:fun(UIMsg:FString,Module:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UIMsg:FString,Module:FString),DelegateWrapper:UObject)

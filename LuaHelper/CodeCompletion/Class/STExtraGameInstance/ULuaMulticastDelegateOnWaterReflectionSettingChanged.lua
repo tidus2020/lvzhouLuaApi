@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWaterReflectionSettingChanged
+---@field Add:fun(Callback:fun(bOpenWaterReflection:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bOpenWaterReflection:bool),DelegateWrapper:UObject)

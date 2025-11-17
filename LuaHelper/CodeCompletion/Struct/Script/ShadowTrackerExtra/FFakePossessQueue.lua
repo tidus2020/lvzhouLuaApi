@@ -1,0 +1,2 @@
+---@class FFakePossessQueue
+---@field PossessQueue ULuaArrayHelper

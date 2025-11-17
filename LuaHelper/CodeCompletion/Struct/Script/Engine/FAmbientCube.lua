@@ -1,0 +1,3 @@
+---@class FAmbientCube
+---@field Saturation float
+---@field Faces FAmbientCubeFace

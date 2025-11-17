@@ -1,0 +1,4 @@
+---@class UUNGCondition_HandlePickUpList:USTNewbieGuideConditionBase
+---@field OnMeetTheCondition:fun(inItemID:int32)
+---@field PickupItemIDList ULuaArrayHelper
+---@field UIMsg FString

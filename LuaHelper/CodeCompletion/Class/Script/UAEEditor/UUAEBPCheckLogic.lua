@@ -1,0 +1,2 @@
+---@class UUAEBPCheckLogic:UObject
+---@field ConfigCheckPaths ULuaArrayHelper

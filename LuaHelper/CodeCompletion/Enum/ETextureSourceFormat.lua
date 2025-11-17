@@ -1,0 +1,10 @@
+---@class ETextureSourceFormat
+---@field TSF_Invalid int32
+---@field TSF_G8 int32
+---@field TSF_BGRA8 int32
+---@field TSF_BGRE8 int32
+---@field TSF_RGBA16 int32
+---@field TSF_RGBA16F int32
+---@field TSF_RGBA8 int32
+---@field TSF_RGBE8 int32
+---@field TSF_MAX int32

@@ -1,0 +1,11 @@
+---@class AAsianGopherActor:AAsianGameEasyBaseTarget
+---@field BP_PlayDeadSound:fun()
+---@field PlayDeadSound:fun()
+---@field GetMaxHitpoint:fun():float
+---@field SetMaxHitpoint:fun(MaxHitpoint:float)
+---@field GetCurrentHitpoint:fun():float
+---@field SetCurrentHitpoint:fun(Hitpoint:float)
+---@field IsDead:fun():bool
+---@field CheckBaseCondition:fun(DamageType:int32):bool
+---@field TakeDamageBlueprint:fun(Damage:float,HitResult:FHitResult,EventInstigator:AController,DamageCauser:AActor):float
+---@field DamageTypeSet ULuaSetHelper

@@ -1,0 +1,2 @@
+---@class FBicycleJumpData
+---@field bWantsToJump bool

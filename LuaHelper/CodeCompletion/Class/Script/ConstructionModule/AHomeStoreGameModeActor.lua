@@ -1,0 +1,8 @@
+---@class AHomeStoreGameModeActor:AHomeGameModeActor
+---@field AddDynamicShowItem:fun(key:int32,actor:AActor)
+---@field DestroyAllDynamicShowItemArray:fun()
+---@field LuaInit:fun(InHomeID:int64)
+---@field StoreID uint64
+---@field DynamicShowItemArray ULuaArrayHelper
+---@field DynamicExhibitionItem AActor
+---@field DynamicShowItemMap ULuaMapHelper

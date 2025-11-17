@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePathUpdatedNotifier
+---@field Add:fun(Callback:fun(AffectedPath:UNavigationPath,PathEvent:ENavPathEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AffectedPath:UNavigationPath,PathEvent:ENavPathEvent),DelegateWrapper:UObject)

@@ -1,0 +1,15 @@
+---@class UBackpackTriggerWeaponEventAbilityHandle:UBackpackWeaponAbilityHandle
+---@field FindParticleSystemComponent:fun(InWeapon:ASTExtraWeapon):UParticleSystemComponent
+---@field OnAvatarLoadingFinished:fun(AsyncLoadID:int32,LoadAvatar:UAvatarComponent)
+---@field DeactivateSound:fun(InWeapon:ASTExtraWeapon)
+---@field ActivateSound:fun(InWeapon:ASTExtraWeapon)
+---@field DeactivateParticles:fun(InWeapon:ASTExtraWeapon)
+---@field ActiveParticles:fun(InWeapon:ASTExtraWeapon)
+---@field CollectResources:fun(InWeapon:ASTExtraWeapon):ULuaArrayHelper
+---@field GetParticleSystemConfig:fun(InWeapon:ASTExtraWeapon):ULuaArrayHelper
+---@field CanTriggerWeaponEvent:fun(InEventName:FName,InWeapon:ASTExtraWeapon):bool
+---@field OnTriggerWeaponEvent:fun(InEventName:FName,InWeapon:ASTExtraWeapon)
+---@field WeaponEffectConfigList ULuaArrayHelper
+---@field CurrentEventName FName
+---@field CustomComponentTag FName
+---@field DeactivateAbilityIDs ULuaArrayHelper

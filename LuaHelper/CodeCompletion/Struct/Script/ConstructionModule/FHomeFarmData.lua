@@ -1,0 +1,6 @@
+---@class FHomeFarmData
+---@field Level int32
+---@field UnlockFlowers int32
+---@field IsShowStatus bool
+---@field FarmItemData ULuaArrayHelper
+---@field FarmGridData ULuaArrayHelper

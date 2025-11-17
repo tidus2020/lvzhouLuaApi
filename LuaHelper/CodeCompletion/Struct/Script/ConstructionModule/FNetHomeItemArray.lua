@@ -1,0 +1,4 @@
+---@class FNetHomeItemArray
+---@field HomeID uint64
+---@field ItemList ULuaArrayHelper
+---@field ArrayIndex ULuaMapHelper

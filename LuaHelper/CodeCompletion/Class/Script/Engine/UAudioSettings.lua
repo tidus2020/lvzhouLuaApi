@@ -1,0 +1,17 @@
+---@class UAudioSettings:UDeveloperSettings
+---@field DefaultSoundClassName FSoftObjectPath
+---@field DefaultSoundConcurrencyName FSoftObjectPath
+---@field DefaultBaseSoundMix FSoftObjectPath
+---@field VoiPSoundClass FSoftObjectPath
+---@field DefaultReverbSendLevel float
+---@field LowPassFilterResonance float
+---@field MaximumConcurrentStreams int32
+---@field QualityLevels ULuaArrayHelper
+---@field bAllowVirtualizedSounds uint8
+---@field bDisableMasterEQ uint8
+---@field bDisableMasterReverb uint8
+---@field bAllowCenterChannel3DPanning uint8
+---@field DialogueFilenameFormat FString
+---@field AkAudioEventSearchDepth uint8
+---@field bUsePreCachedMontageMap bool
+---@field bDynamicPreCachedMontageMap bool

@@ -1,0 +1,3 @@
+---@class FTeamConstructConfig
+---@field BuildingID int32
+---@field MaxTeamBuildCount int32

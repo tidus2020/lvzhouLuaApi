@@ -1,0 +1,65 @@
+---@class UPickupManagerComponent:UActorComponent
+---@field CanEnableTick:fun():bool
+---@field NotifyMissPickupAvailableActorForPC fun(Target:AActor,PC:ASTExtraPlayerController)
+---@field NotifyMeetPickupAvailableActorForPC fun(Target:AActor,PC:ASTExtraPlayerController)
+---@field GetOldConfirmedPickupActorPool:fun():ULuaArrayHelper
+---@field GetConstConfirmedPickupActorPool:fun(ReturnValue:ULuaArrayHelper)
+---@field GetConfirmedPickupActorPool:fun():ULuaArrayHelper
+---@field GetPickupAvailableActorPool:fun():ULuaArrayHelper
+---@field SetEnable:fun(IsEnable:bool)
+---@field CheckCanPrecisePickUp:fun(Target:AActor):bool
+---@field UpdatePickupDirty:fun(bForceDirty:bool)
+---@field UpdatePickupAvailableActors:fun()
+---@field ControlClientPutDownTargetWithLocation:fun(Target:AActor,Loc:FVector)
+---@field ControlClientPutDownTarget:fun(Target:AActor)
+---@field ControlClientPickUpTarget:fun(Target:AActor,AdditionalParam:int32)
+---@field ServerPutDownTargetWithLocation:fun(Target:AActor,Loc:FVector)
+---@field ServerPutDownTarget:fun(Target:AActor)
+---@field CustomServerPickUpTarget:fun(Target:AActor,ClientPlayerPickUpTraceLoc:FVector,InPickupAdditionalInfo:FCustomPickupAdditionalInfo,AdditionalParam:int32,pickCount:int32)
+---@field EscapeServerPickUpTarget:fun(Target:AActor,ClientPlayerPickUpTraceLoc:FVector,InPickupAdditionalInfo:FEscapePickupAdditionalInfo,AdditionalParam:int32,pickCount:int32)
+---@field ServerPickUpTarget:fun(Target:AActor,ClientPlayerPickUpTraceLoc:FVector,AdditionalParam:int32,pickCount:int32)
+---@field ServerClickPickUpList:fun(Targets:ULuaArrayHelper)
+---@field ResetPickupPool:fun()
+---@field ClampWorldLocation:fun(OutVector:FVector):FVector
+---@field GetPutDownLocation:fun():FVector
+---@field GetRandomPutDownLocationWithPutDownOffset:fun(OverrideFindPutDownPointZThreshold:float):FVector
+---@field GetRandomPutDownLocation:fun(OverrideFindPutDownPointZThreshold:float):FVector
+---@field GetConfirmedPickupAvailableActors:fun(OutSet:ULuaSetHelper):ULuaSetHelper
+---@field PutDownTargetWithLocation:fun(Target:AActor,Loc:FVector)
+---@field PutDownTarget:fun(Target:AActor)
+---@field PickUpTarget:fun(Target:AActor,AdditionalParam:int32,pickCount:int32)
+---@field OnPickUpTarger__DelegateSignature:fun(Target:AActor)
+---@field OnPickUpAvailableDataChangeDelegate__DelegateSignature:fun()
+---@field CheckPickUpInterval float
+---@field PickUpZLimit float
+---@field bApplyVisibleTrace bool
+---@field FindPutDownPointSearchRadiusGroupArray ULuaArrayHelper
+---@field FindPutDownPointCircleSplitNum int32
+---@field FindPutDownPointZThreshold float
+---@field FindPutDownPointZTraceOffset float
+---@field RegionXRange FVector2D
+---@field RegionYRange FVector2D
+---@field PutDownOffset FVector
+---@field bEnableMultiObjPickUpVisibleTrace bool
+---@field bTraceUseOwnerUpDir bool
+---@field bDrawDebugSearchLine bool
+---@field bDrawDebugSearchedPutDownPointsSphere bool
+---@field DebugSearchedPutDownPointsBoxExtent FVector
+---@field DebugSearchedPutDownPointsSphereRadius float
+---@field DebugSearchedPutDownPointsPointSize float
+---@field DrawTime float
+---@field bDebugGetLocWithOutClamp bool
+---@field bEnableUpdatePlayerTombWrapperOptimization bool
+---@field DisablePrecisePickUpPawnStateList ULuaArrayHelper
+---@field DisablePrecisePickUpDynamicState FGameplayTagContainer
+---@field CacheRepActorForGetRandomLoc AActor
+---@field CacheRepBaseForGetRandomLoc UPrimitiveComponent
+---@field OnPickUpAvailableDataChangeDelegate ULuaMulticastDelegateOnPickUpAvailableDataChangeDelegate
+---@field OnPickUpTarger ULuaMulticastDelegateOnPickUpTarger
+---@field PickupCompAvailableActorPool ULuaArrayHelper
+---@field ConfirmedPickupCompActorPool ULuaArrayHelper
+---@field OldConfirmedPickupCompActorPool ULuaArrayHelper
+---@field bIsEnable bool
+---@field TeamOnlyBoxTipID int32
+---@field PickupAdditionalInfo FEscapePickupAdditionalInfo
+---@field CustomPickupAdditionalInfo FCustomPickupAdditionalInfo

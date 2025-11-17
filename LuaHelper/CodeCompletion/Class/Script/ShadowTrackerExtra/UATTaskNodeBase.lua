@@ -1,0 +1,18 @@
+---@class UATTaskNodeBase:UObject
+---@field GetDescription:fun():FString
+---@field ForceEndTask:fun()
+---@field EndTask:fun()
+---@field TickTask:fun(DeltaTime:float)
+---@field BeginTask:fun()
+---@field ChangeState:fun(NewState:EATTaskNodeState)
+---@field OnNodeExcuteResultDelegate__DelegateSignature:fun(Node:UATTaskNodeBase,Result:EATTaskNodeExcuteResult,ResultMsg:FString)
+---@field OnNodeStateChangeDelegate__DelegateSignature:fun(Node:UATTaskNodeBase,OldState:EATTaskNodeState,NewState:EATTaskNodeState)
+---@field NodeDescription FString
+---@field bEnableTick bool
+---@field OwnerGraph UATTaskGraph
+---@field NodeState EATTaskNodeState
+---@field NextNode UATTaskNodeBase
+---@field ExcuteResult EATTaskNodeExcuteResult
+---@field ExcuteResultMsg FString
+---@field OnNodeStateChangeDelegate ULuaMulticastDelegateOnNodeStateChangeDelegate
+---@field OnNodeExcuteResultDelegate ULuaMulticastDelegateOnNodeExcuteResultDelegate

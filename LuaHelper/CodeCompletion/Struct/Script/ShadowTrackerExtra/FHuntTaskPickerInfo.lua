@@ -1,0 +1,4 @@
+---@class FHuntTaskPickerInfo
+---@field PickerLocation FVector
+---@field ScanRadius float
+---@field HuntTaskTimeLeft int32

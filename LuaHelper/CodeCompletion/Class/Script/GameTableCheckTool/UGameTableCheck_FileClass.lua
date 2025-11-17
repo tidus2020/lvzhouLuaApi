@@ -1,0 +1,2 @@
+---@class UGameTableCheck_FileClass:UGameTableCheck_FileExist
+---@field TargetClass UClass

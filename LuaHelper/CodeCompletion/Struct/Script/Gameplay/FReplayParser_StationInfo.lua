@@ -1,0 +1,5 @@
+---@class FReplayParser_StationInfo
+---@field EventTime float
+---@field Pos FVector
+---@field Revivals int32
+---@field Effect int32

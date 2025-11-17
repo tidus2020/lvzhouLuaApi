@@ -1,0 +1,4 @@
+---@class FMovieSceneBindingOverrideData
+---@field ObjectBindingId FMovieSceneObjectBindingID
+---@field Object UObject
+---@field bOverridesDefault bool

@@ -1,0 +1,3 @@
+---@class FAnimalDeliverAreaLimit
+---@field TopLeft FVector
+---@field BottomRight FVector

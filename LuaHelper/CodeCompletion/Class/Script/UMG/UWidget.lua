@@ -1,0 +1,116 @@
+---@class UWidget:UVisual
+---@field IsCachedWidgetValid:fun():bool
+---@field GetWidgetOutlineName:fun():FString
+---@field SubAdvancedCollapsedCount:fun(Num:uint8)
+---@field AddAdvancedCollapsedCount:fun(Num:uint8)
+---@field GetOwningPlayer:fun():APlayerController
+---@field SetIgnorePixelSnapping:fun(Ignore:bool)
+---@field GetCachedAllottedGeometry:fun(ReturnValue:FGeometry)
+---@field GetCachedGeometry:fun(ReturnValue:FGeometry)
+---@field RemoveFromParent:fun()
+---@field GetParent:fun():UPanelWidget
+---@field SetNavigationRule:fun(Direction:EUINavigation,Rule:EUINavigationRule,WidgetToFocus:FName)
+---@field SetAllNavigationRules:fun(Rule:EUINavigationRule,WidgetToFocus:FName)
+---@field GetDesiredSize:fun():FVector2D
+---@field InvalidateLayoutAndVolatility:fun()
+---@field ForceLayoutPrepass:fun()
+---@field SetUserFocus:fun(PlayerController:APlayerController)
+---@field HasUserFocusedDescendants:fun(PlayerController:APlayerController):bool
+---@field HasFocusedDescendants:fun():bool
+---@field HasAnyUserFocus:fun():bool
+---@field HasUserFocus:fun(PlayerController:APlayerController):bool
+---@field SetKeyboardFocus:fun()
+---@field HasMouseCapture:fun():bool
+---@field HasKeyboardFocus:fun():bool
+---@field SetWriteSceneZBuffer:fun(bInWriteSceneZBuffer:bool)
+---@field IsHovered:fun():bool
+---@field IsVolatile:fun():bool
+---@field ForceVolatile:fun(bForce:bool)
+---@field SetClipping:fun(InClipping:EWidgetClipping)
+---@field GetClipping:fun():EWidgetClipping
+---@field SetRenderOpacity:fun(InOpacity:float)
+---@field GetRenderOpacity:fun():float
+---@field SetAdvancedCollapsed:fun(IsAdvancedCollapsed:bool)
+---@field SetVisibility:fun(InVisibility:ESlateVisibility)
+---@field IsPCVisible:fun():bool
+---@field GetPCVisibility:fun():ESlateVisibility
+---@field SetLocalVisibilityWithoutPCUIStyle:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field SetLocalVisibility:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field GetUVisibility:fun():ESlateVisibility
+---@field GetVisibility:fun():ESlateVisibility
+---@field IsVisible:fun():bool
+---@field ResetCursor:fun()
+---@field SetCursor:fun(InCursor:EMouseCursor)
+---@field SetToolTip:fun(Widget:UWidget)
+---@field SetToolTipText:fun(InToolTipText:FText)
+---@field SetIsEnabled:fun(bInIsEnabled:bool)
+---@field GetIsEnabled:fun():bool
+---@field SetRenderTransformPivot:fun(Pivot:FVector2D)
+---@field SetRenderTranslation:fun(Translation:FVector2D)
+---@field SetRenderAngle:fun(Angle:float)
+---@field SetRenderShear:fun(Shear:FVector2D)
+---@field SetRenderScale:fun(Scale:FVector2D)
+---@field SetRenderTransform:fun(InTransform:FWidgetTransform)
+---@field WidgetIsEnabledSetDelegate__DelegateSignature:fun(bIsEnabled:bool,Widget:UWidget)
+---@field WidgetVisibilityChangeDelegate__DelegateSignature:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field OnPointerEvent__DelegateSignature:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent):FEventReply
+---@field OnReply__DelegateSignature:fun():FEventReply
+---@field GenerateWidgetForObject__DelegateSignature:fun(Item:UObject):UWidget
+---@field GenerateWidgetForString__DelegateSignature:fun(Item:FString):UWidget
+---@field GetWidget__DelegateSignature:fun():UWidget
+---@field GetCheckBoxState__DelegateSignature:fun():ECheckBoxState
+---@field GetMouseCursor__DelegateSignature:fun():EMouseCursor
+---@field GetSlateVisibility__DelegateSignature:fun():ESlateVisibility
+---@field GetSlateBrush__DelegateSignature:fun():FSlateBrush
+---@field GetLinearColor__DelegateSignature:fun():FLinearColor
+---@field GetSlateColor__DelegateSignature:fun():FSlateColor
+---@field GetText__DelegateSignature:fun():FText
+---@field GetInt32__DelegateSignature:fun():int32
+---@field GetFloat__DelegateSignature:fun():float
+---@field GetBool__DelegateSignature:fun():bool
+---@field Slot UPanelSlot
+---@field bIsEnabledDelegate ULuaDelegatebIsEnabledDelegate
+---@field ToolTipText FText
+---@field ToolTipTextDelegate ULuaDelegateToolTipTextDelegate
+---@field ToolTipWidget UWidget
+---@field ToolTipWidgetDelegate ULuaDelegateToolTipWidgetDelegate
+---@field VisibilityDelegate ULuaDelegateVisibilityDelegate
+---@field IgnorePixelSnapping bool
+---@field IgnorePixelSnappingDelegate ULuaDelegateIgnorePixelSnappingDelegate
+---@field RelatedStyleWidgetName FName
+---@field RelatedStyleWidget UWidget
+---@field RenderTransform FWidgetTransform
+---@field RenderTransformPivot FVector2D
+---@field bIsVariable uint8
+---@field bCreatedByConstructionScript uint8
+---@field bIsEnabled uint8
+---@field bOverride_Cursor uint8
+---@field bLogTraceVisibilityChange uint8
+---@field bIsVolatile uint8
+---@field bWriteSceneZBuffer uint8
+---@field UsedLayerPolicy uint8
+---@field PreservedLayerNum uint8
+---@field FixedLayerPolicy uint8
+---@field FixedLayerNum uint8
+---@field IngoreRectMove uint8
+---@field CareRectMove uint8
+---@field bHiddenInDesigner uint8
+---@field bExpandedInDesigner uint8
+---@field bLockedInDesigner uint8
+---@field Cursor EMouseCursor
+---@field Clipping EWidgetClipping
+---@field Visibility ESlateVisibility
+---@field RenderOpacity float
+---@field Navigation UWidgetNavigation
+---@field bCatchVisibilityChangedEvent bool
+---@field NativeBindings ULuaArrayHelper
+---@field DesignerFlags EWidgetDesignFlags
+---@field DisplayLabel FString
+---@field bStyleHidding bool
+---@field bStyleRemove bool
+---@field bStyleInsertInvBox bool
+---@field OnWidgetVisibilityChanged ULuaMulticastDelegateOnWidgetVisibilityChanged
+---@field OnWidgetSlateVisibilityChanged ULuaMulticastDelegateOnWidgetSlateVisibilityChanged
+---@field OnWidgetIsEnabledSet ULuaMulticastDelegateOnWidgetIsEnabledSet
+---@field AreaTypeFlags int32
+---@field ZValue int32

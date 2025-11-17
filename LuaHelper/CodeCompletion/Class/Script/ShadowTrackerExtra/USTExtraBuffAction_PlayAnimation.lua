@@ -1,0 +1,3 @@
+---@class USTExtraBuffAction_PlayAnimation:UUTSkillAction
+---@field BuffAnimations FBuffAnimationItem
+---@field BuffAnimationTags FBuffAnimationTagItem

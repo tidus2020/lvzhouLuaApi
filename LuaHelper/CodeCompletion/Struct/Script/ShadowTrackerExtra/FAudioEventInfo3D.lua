@@ -1,0 +1,6 @@
+---@class FAudioEventInfo3D
+---@field Pro2Events ULuaMapHelper
+---@field CD float
+---@field bCanHearSelf bool
+---@field GlobalEventName FName
+---@field PlayLastTime float

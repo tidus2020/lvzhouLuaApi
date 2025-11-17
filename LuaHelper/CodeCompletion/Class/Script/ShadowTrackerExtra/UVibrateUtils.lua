@@ -1,0 +1,8 @@
+---@class UVibrateUtils:UObject
+---@field PostVibrateByAssetIDDirectly fun(ContextObject:UObject,ID:int32,VibrateAlpha:float)
+---@field PostVibrateByAssetID fun(ContextObject:UObject,ID:int32,VibrateAlpha:float)
+---@field OnPlayWeaponSpecialSound fun(Weapon:ASTExtraWeapon,OwnerPlayer:ASTExtraCharacter,SoundType:EWeaponSpecialSoundType)
+---@field GetRichTapSupport fun():int32
+---@field PostPlayerWeaponSimpleVibrateTriggerAction fun(Player:ASTExtraCharacter,Weapon:ASTExtraWeapon,EventType:EVibrateTriggerEventType,ActionType:EVibrateTriggerActionType)
+---@field PostPlayerSimpleVibrateTriggerAction fun(Player:ASTExtraCharacter,MainItemType:EVibrateTriggerMainItemType,EventType:EVibrateTriggerEventType,ActionType:EVibrateTriggerActionType)
+---@field PostSimpleVibrateTriggerAction fun(ContextObject:UObject,MainItemType:EVibrateTriggerMainItemType,EventType:EVibrateTriggerEventType,ActionType:EVibrateTriggerActionType)

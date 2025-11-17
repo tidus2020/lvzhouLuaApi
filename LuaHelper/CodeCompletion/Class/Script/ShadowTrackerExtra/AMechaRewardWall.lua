@@ -1,0 +1,5 @@
+---@class AMechaRewardWall:AActivityBaseActor
+---@field BP_TakeDamage:fun(DamageAmount:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field BP_PreTakeDamage:fun(DamageAmount:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field bCanDamagePicked bool
+---@field bIsBroken bool

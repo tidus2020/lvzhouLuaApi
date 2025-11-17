@@ -1,0 +1,6 @@
+---@class FWeaponSwayParams
+---@field bEnabled bool
+---@field SwayRotatePose FSwayRotatePoseParams
+---@field SwayMovePose FSwayMovePoseParams
+---@field SwayScopeRotatePose FSwayRotatePoseParams
+---@field SwayScopeMovePose FSwayMovePoseParams

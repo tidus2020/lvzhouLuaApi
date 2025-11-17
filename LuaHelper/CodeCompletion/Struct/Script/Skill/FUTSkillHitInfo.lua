@@ -1,0 +1,9 @@
+---@class FUTSkillHitInfo
+---@field ToPawn ULuaArrayHelper
+---@field FromPawn AActor
+---@field SkillUID int32
+---@field SkillPhaseID int32
+---@field IsHeadShot bool
+---@field HitSurfaceType EPhysicalSurface
+---@field HitEnvLocation FVector_NetQuantize
+---@field TimeSeconds int32

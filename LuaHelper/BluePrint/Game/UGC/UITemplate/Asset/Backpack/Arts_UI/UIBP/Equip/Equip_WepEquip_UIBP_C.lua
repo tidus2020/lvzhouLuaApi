@@ -1,0 +1,8 @@
+---@class Equip_WepEquip_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field Button_Close UButton
+---@field CanvasPanel_WepSlot UCanvasPanel
+---@field Common_DragDrop_Item Common_DragDrop_Item_C
+---@field Equip_WepSet_Item_UIBP Equip_WepSet_Item_UIBP_C
+---@field ReuseList2_EquipType ReuseList2_C

@@ -1,0 +1,4 @@
+---@class FCustomHeightFog
+---@field Height float
+---@field DensityCoefficient float
+---@field CustomFogInscatteringColor FLinearColor

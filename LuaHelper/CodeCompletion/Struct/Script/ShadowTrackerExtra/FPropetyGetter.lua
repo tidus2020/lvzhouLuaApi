@@ -1,0 +1,4 @@
+---@class FPropetyGetter
+---@field BlueprintObject UObject
+---@field Target UObject
+---@field PropertyName FName

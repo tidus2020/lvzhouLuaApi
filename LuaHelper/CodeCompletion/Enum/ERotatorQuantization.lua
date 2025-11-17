@@ -1,0 +1,3 @@
+---@class ERotatorQuantization
+---@field ByteComponents int32
+---@field ShortComponents int32

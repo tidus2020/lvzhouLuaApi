@@ -1,0 +1,4 @@
+---@class UVREditorWidgetComponent:UWidgetComponent
+---@field DrawingPolicy EVREditorWidgetDrawingPolicy
+---@field bIsHovering bool
+---@field bHasEverDrawn bool

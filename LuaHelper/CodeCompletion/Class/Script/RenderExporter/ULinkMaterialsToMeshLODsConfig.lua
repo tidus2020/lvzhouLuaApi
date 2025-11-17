@@ -1,0 +1,2 @@
+---@class ULinkMaterialsToMeshLODsConfig:UConfigSectionBase
+---@field MaterialReferencesPerLOD ULuaMapHelper

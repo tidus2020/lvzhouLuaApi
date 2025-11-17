@@ -1,0 +1,2 @@
+---@class UFC_SpawnOwner:UFeatureCustomModule
+---@field SpawnOwner ACharacter

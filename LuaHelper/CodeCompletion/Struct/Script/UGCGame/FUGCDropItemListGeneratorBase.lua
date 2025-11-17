@@ -1,0 +1,2 @@
+---@class FUGCDropItemListGeneratorBase
+---@field EntityType EUGCGenerateItemEntityType

@@ -1,0 +1,4 @@
+---@class FMessageTagTableRow
+---@field Tag FName
+---@field DevComment FString
+---@field Parameters ULuaArrayHelper

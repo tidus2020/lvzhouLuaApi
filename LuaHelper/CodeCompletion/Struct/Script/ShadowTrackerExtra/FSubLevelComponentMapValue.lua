@@ -1,0 +1,24 @@
+---@class FSubLevelComponentMapValue
+---@field Name FString
+---@field IndexOffsetArray ULuaArrayHelper
+---@field VertexOffsetIndex ULuaArrayHelper
+---@field BorderIndex1 ULuaArrayHelper
+---@field BorderIndex2 ULuaArrayHelper
+---@field BorderIndex3 ULuaArrayHelper
+---@field BorderIndex4 ULuaArrayHelper
+---@field UnderBorderIndex1 ULuaArrayHelper
+---@field UnderBorderIndex2 ULuaArrayHelper
+---@field UnderBorderIndex3 ULuaArrayHelper
+---@field UnderBorderIndex4 ULuaArrayHelper
+---@field BorderIndicesBuffer1 ULuaArrayHelper
+---@field BorderIndicesBuffer2 ULuaArrayHelper
+---@field BorderIndicesBuffer3 ULuaArrayHelper
+---@field BorderIndicesBuffer4 ULuaArrayHelper
+---@field Sibling1Name FString
+---@field Sibling2Name FString
+---@field Sibling3Name FString
+---@field Sibling4Name FString
+---@field Sibling1Idx int32
+---@field Sibling2Idx int32
+---@field Sibling3Idx int32
+---@field Sibling4Idx int32

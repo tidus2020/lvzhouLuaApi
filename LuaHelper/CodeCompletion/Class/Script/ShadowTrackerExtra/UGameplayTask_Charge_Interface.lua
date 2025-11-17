@@ -1,0 +1,3 @@
+---@class UGameplayTask_Charge_Interface:UInterface
+---@field GetCurrentChargePercent:fun():float
+---@field GetCurrentChargeTime:fun():float

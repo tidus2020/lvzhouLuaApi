@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentHit
+---@field Add:fun(Callback:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult),DelegateWrapper:UObject)

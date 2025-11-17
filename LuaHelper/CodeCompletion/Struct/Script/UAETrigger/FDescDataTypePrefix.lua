@@ -1,0 +1,2 @@
+---@class FDescDataTypePrefix
+---@field TypePrefixs ULuaArrayHelper

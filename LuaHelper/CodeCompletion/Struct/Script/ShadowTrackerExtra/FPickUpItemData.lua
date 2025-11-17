@@ -1,0 +1,5 @@
+---@class FPickUpItemData
+---@field ID FItemDefineID
+---@field Count int32
+---@field AdditionalDataList ULuaArrayHelper
+---@field InstanceID int32

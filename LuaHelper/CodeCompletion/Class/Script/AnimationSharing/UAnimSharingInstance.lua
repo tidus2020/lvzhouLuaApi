@@ -1,0 +1,8 @@
+---@class UAnimSharingInstance:UObject
+---@field RegisteredActors ULuaArrayHelper
+---@field SkeletonSetup FPerSkeletonAnimationSharingSetup
+---@field StateProcessor UAnimationSharingStateProcessor
+---@field UsedAnimationSequences ULuaArrayHelper
+---@field StateEnum UEnum
+---@field SharingActor AActor
+---@field OwningActorList ULuaArrayHelper

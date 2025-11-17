@@ -1,0 +1,27 @@
+---@class UEditorLoadingSavingSettings:UObject
+---@field LoadLevelAtStartup ELoadLevelAtStartup
+---@field bForceCompilationAtStartup uint8
+---@field bRestoreOpenAssetTabsOnRestart uint8
+---@field bEnableSourceControlCompatabilityCheck_DEPRECATED bool
+---@field bMonitorContentDirectories bool
+---@field AutoReimportDirectories_DEPRECATED ULuaArrayHelper
+---@field AutoReimportDirectorySettings ULuaArrayHelper
+---@field AutoReimportThreshold float
+---@field bAutoCreateAssets bool
+---@field bAutoDeleteAssets bool
+---@field bDetectChangesOnStartup bool
+---@field bPromptBeforeAutoImporting bool
+---@field bDeleteSourceFilesWithAssets bool
+---@field bAutoReimportTextures_DEPRECATED bool
+---@field bAutoReimportCSV_DEPRECATED bool
+---@field bDirtyMigratedBlueprints bool
+---@field bAutoSaveEnable uint8
+---@field bAutoSaveMaps uint8
+---@field bAutoSaveContent uint8
+---@field AutoSaveTimeMinutes int32
+---@field AutoSaveWarningInSeconds int32
+---@field bAutomaticallyCheckoutOnAssetModification uint8
+---@field bPromptForCheckoutOnAssetModification uint8
+---@field bSCCAutoAddNewFiles uint8
+---@field bSCCUseGlobalSettings uint8
+---@field TextDiffToolPath FFilePath

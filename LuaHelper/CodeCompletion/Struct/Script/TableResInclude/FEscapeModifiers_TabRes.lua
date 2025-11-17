@@ -1,0 +1,8 @@
+---@class FEscapeModifiers_TabRes
+---@field CompetitionPrice int32
+---@field ID int32
+---@field Name FString
+---@field Desc FString
+---@field MutexModifiers FString
+---@field AttrName FString
+---@field AttrValue int32

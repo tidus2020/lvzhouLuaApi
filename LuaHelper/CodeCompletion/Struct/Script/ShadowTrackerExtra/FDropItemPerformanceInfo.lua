@@ -1,0 +1,11 @@
+---@class FDropItemPerformanceInfo
+---@field IsPerforming bool
+---@field DropItemsProducer AActor
+---@field ProducerComponent USceneComponent
+---@field ItemActor AActor
+---@field AttachActor AActor
+---@field AttachComponent UPrimitiveComponent
+---@field SourcePos FVector
+---@field TargetPos FVector
+---@field DropAttachedComponent USceneComponent
+---@field IsAttached bool

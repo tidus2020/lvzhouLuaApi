@@ -1,0 +1,2 @@
+---@class FFaithfulReplicationDataBlock
+---@field Bytes ULuaArrayHelper

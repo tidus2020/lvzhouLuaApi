@@ -1,0 +1,1 @@
+---@class FUSTExtraBuffAction_ModiySightMat_Data

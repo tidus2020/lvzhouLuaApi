@@ -1,0 +1,4 @@
+---@class UPropertyDefineTreeNode:UObject
+---@field NodeName FName
+---@field NodeType FName
+---@field ChildNodes ULuaArrayHelper

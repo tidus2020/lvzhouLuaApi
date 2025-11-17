@@ -1,0 +1,2 @@
+---@class FGisAdapterSpecialUIInfo
+---@field bUseVisibilityDetection bool

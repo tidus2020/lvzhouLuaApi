@@ -1,0 +1,4 @@
+---@class FVariableModel
+---@field Name FString
+---@field Type FString
+---@field ID FString

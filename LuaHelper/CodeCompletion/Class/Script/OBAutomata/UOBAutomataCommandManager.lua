@@ -1,0 +1,27 @@
+---@class UOBAutomataCommandManager:UObject
+---@field GetPlayerLocation:fun(uid:uint64):FVector
+---@field SmoothMove:fun(InCurrentLocation:FVector,InTargetLocation:FVector,InCurrentRotator:FRotator,InTargetRotator:FRotator,InDeltaTime:float,OutResultLocation:FVector,OutResultRotator:FRotator):FVector:FRotator
+---@field CalculateCameraRotatorInManager:fun(CameraPosition:FVector,CameraTarget:FVector):FRotator
+---@field CalCameraPosition_V2:fun(Center:FVector,OriginLocation:FVector,d0:float,DistanceMultiple:float,MinCameraDistance:float,CameraZDegreeOffset:float):FVector
+---@field CalCameraPosition:fun(Center:FVector,PlayerLocation:FVector,d0:double,DistanceMultiple:double,MinCameraDistance:double):FVector
+---@field CalculateCenterAndDistance_V2:fun(Center:FVector,Distance:float):FVector:float
+---@field CalculateCenterAndMaxDistance:fun(Center:FVector,MaxDistance:double):FVector:double
+---@field ShutDown fun()
+---@field Startup:fun(InWorld:UWorld)
+---@field GetIsConstructed fun():bool
+---@field GetCommandMananger fun():UOBAutomataCommandManager
+---@field LastCallbackStr FString
+---@field CachedPlayerUIDs ULuaArrayHelper
+---@field CachedDistanceMultiple float
+---@field CachedMinCameraDistance float
+---@field CachedCameraZDegreeOffset float
+---@field bIsObserveOnePerson bool
+---@field bIsAllPlayerCulled bool
+---@field bNeedSmoothMove bool
+---@field bIsInFreeViewState bool
+---@field bIsEnableFullLog bool
+---@field logFrequency float
+---@field bIsSwitchImmediately bool
+---@field bSameAsPreviousCommand bool
+---@field FovTime float
+---@field LuaState ULuaStateWrapper

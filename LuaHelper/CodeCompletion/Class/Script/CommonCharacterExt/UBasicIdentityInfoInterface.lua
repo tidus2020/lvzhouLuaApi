@@ -1,0 +1,6 @@
+---@class UBasicIdentityInfoInterface:UInterface
+---@field InitWithParams:fun(Params:FIdentityInfoParams)
+---@field GetIsAI:fun():bool
+---@field GetUID:fun():uint64
+---@field GetPlayerUID:fun():FString
+---@field GetPlayerName:fun():FString

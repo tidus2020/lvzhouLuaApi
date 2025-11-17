@@ -1,0 +1,7 @@
+---@class UReturnWidget:UUserWidget
+---@field Button_ADD UButton
+---@field Button_Empty UButton
+---@field TextBlock_TipName UTextBlock
+---@field ScrollBox_ReturnItems UScrollBox
+---@field ReturnItemWidget UReturnItemWidget
+---@field Main UMainWidget

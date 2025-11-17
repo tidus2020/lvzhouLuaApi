@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_CJPoseHandler:UAnimGraphNode_AssetPlayerBase

@@ -1,0 +1,7 @@
+---@class FTlogBoxExtraParams
+---@field EnterExtraParam int32
+---@field EnterExtraStr FString
+---@field LandedExtraParam int32
+---@field LandedExtraStr FString
+---@field DeadExtraParam int32
+---@field DeadExtraStr FString

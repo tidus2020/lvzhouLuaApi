@@ -1,0 +1,6 @@
+---@class ESpritePolygonMode
+---@field SourceBoundingBox int32
+---@field TightBoundingBox int32
+---@field ShrinkWrapped int32
+---@field FullyCustom int32
+---@field Diced int32

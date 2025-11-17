@@ -1,0 +1,4 @@
+---@class FClipAmmoDataItem
+---@field StartShootID int32
+---@field EndShootID int32
+---@field AmmoID int32

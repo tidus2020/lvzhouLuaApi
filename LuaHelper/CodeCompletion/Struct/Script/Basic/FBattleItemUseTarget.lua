@@ -1,0 +1,4 @@
+---@class FBattleItemUseTarget
+---@field TargetDefineID FItemDefineID
+---@field TargetAssociationName FName
+---@field FilterTargetWhenPickup bool

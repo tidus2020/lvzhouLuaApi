@@ -1,0 +1,5 @@
+---@class FDynamicSocketLibrary_LostTomb_TabRes
+---@field ID int32
+---@field LibraryID int32
+---@field SocketID int32
+---@field Rate_f float

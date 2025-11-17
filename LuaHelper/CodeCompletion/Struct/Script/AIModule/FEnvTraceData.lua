@@ -1,0 +1,19 @@
+---@class FEnvTraceData
+---@field VersionNum int32
+---@field NavigationFilter UClass
+---@field ProjectDown float
+---@field ProjectUp float
+---@field ExtentX float
+---@field ExtentY float
+---@field ExtentZ float
+---@field PostProjectionVerticalOffset float
+---@field TraceChannel ETraceTypeQuery
+---@field SerializedChannel ECollisionChannel
+---@field TraceShape EEnvTraceShape
+---@field TraceMode EEnvQueryTrace
+---@field bTraceComplex uint8
+---@field bOnlyBlockingHits uint8
+---@field bCanTraceOnNavMesh uint8
+---@field bCanTraceOnGeometry uint8
+---@field bCanDisableTrace uint8
+---@field bCanProjectDown uint8

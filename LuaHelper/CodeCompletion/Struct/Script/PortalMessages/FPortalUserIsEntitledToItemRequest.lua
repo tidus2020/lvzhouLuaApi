@@ -1,0 +1,3 @@
+---@class FPortalUserIsEntitledToItemRequest
+---@field ItemId FString
+---@field CacheLevel EEntitlementCacheLevelRequest

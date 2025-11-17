@@ -1,0 +1,7 @@
+---@class UAircraftCharacterMovementComp:UCharacterMovementComponent
+---@field PhysicsFlyDistance:fun(DeltaTime:float,FlyVelocity:FVector)
+---@field bServerMoveCheckPassWall bool
+---@field bCheckPassWallUseSweep bool
+---@field CheckPassWallShapeShrinkScale float
+---@field AdjustRadiusScaleWhenPassWall float
+---@field RadiusScaleWhenCheckPassWall float

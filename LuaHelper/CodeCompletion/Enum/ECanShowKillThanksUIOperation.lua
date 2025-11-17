@@ -1,0 +1,3 @@
+---@class ECanShowKillThanksUIOperation
+---@field ShowBrief int32
+---@field ShowDetail int32

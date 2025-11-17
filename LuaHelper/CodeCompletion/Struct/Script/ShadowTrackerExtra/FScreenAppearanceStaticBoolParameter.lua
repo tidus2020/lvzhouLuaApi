@@ -1,0 +1,3 @@
+---@class FScreenAppearanceStaticBoolParameter
+---@field ParameterName FName
+---@field ParameterValue bool

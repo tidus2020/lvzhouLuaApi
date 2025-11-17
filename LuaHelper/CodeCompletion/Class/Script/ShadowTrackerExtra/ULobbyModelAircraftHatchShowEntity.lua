@@ -1,0 +1,27 @@
+---@class ULobbyModelAircraftHatchShowEntity:ULobbyModelShowEntity
+---@field ResetLevelSequenceData:fun()
+---@field IsLevelSequenceModeValid:fun(InLevelSequenceMode:uint8):bool
+---@field IsLevelSequenceTypeValid:fun(InBattleItemHandle:UBattleItemHandleBase,InLevelSequenceType:uint8):bool
+---@field ReleaseLevelSequenceResources:fun()
+---@field ClearEntity:fun()
+---@field ShowModel:fun(InBattleItemHandle:UBattleItemHandleBase)
+---@field Init:fun(InShowActor:ALobbyItemShowActor)
+---@field LevelSequenceData FLobbyAircraftHatchLevelSequenceData
+---@field CharacterData ULuaArrayHelper
+---@field LevelSequenceFinishedEvent ULuaMulticastDelegateLevelSequenceFinishedEvent
+---@field LevelSequenceStoppedEvent ULuaMulticastDelegateLevelSequenceStoppedEvent
+---@field PlayingStatus ELobbyAircraftHatchPlayingStatus
+---@field bRefineCharacterMeshLocation bool
+---@field CharacterOffset FVector
+---@field AsyncLoadIndex int32
+---@field SequenceActor ALevelSequenceActor
+---@field SequencePlayer ULevelSequencePlayer
+---@field LevelSequence ULevelSequence
+---@field LobbyAnchorActor AActor
+---@field ItemShowActorBindingGuid FGuid
+---@field LobbyCharacter AActor
+---@field TeammatesCachePool ULuaMapHelper
+---@field LevelSequenceStopPosition float
+---@field bStopBySetPlaybackPosition bool
+---@field LoadedAnimationObjects ULuaArrayHelper
+---@field AnimationObjectPaths ULuaArrayHelper

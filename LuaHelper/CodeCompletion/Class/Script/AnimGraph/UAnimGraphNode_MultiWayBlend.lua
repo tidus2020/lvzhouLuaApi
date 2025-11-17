@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_MultiWayBlend:UAnimGraphNode_Base
+---@field Node FAnimNode_MultiWayBlend

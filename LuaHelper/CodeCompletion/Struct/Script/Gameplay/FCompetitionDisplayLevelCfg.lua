@@ -1,0 +1,4 @@
+---@class FCompetitionDisplayLevelCfg
+---@field LevelPath FString
+---@field Id int32
+---@field bOnlyVisibleToObserver bool

@@ -1,0 +1,9 @@
+---@class UUAESkillAction_DynamicCreateUI:UUAESkillAction
+---@field UIConfig FUIWidgetConfig
+---@field LastTime float
+---@field ResetUIMsg FString
+---@field CloseUIMsg FString
+---@field bRemoveUIAfterDisabled bool
+---@field bExcludeSpectator bool
+---@field bDestoryUIAfterDisabled bool
+---@field bPhaseEndRemove bool

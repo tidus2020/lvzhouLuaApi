@@ -1,0 +1,3 @@
+---@class FPESkillEventContainerList
+---@field EventContainer ULuaArrayHelper
+---@field OnEventActivateDelegate ULuaMulticastDelegateOnEventActivateDelegate

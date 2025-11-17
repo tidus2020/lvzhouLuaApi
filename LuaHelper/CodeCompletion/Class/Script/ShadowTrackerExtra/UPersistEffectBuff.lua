@@ -1,0 +1,35 @@
+---@class UPersistEffectBuff:UPersistEffectBase
+---@field GetMergeID:fun():int32
+---@field SetMergeID:fun(ID:int32)
+---@field GetBuffIconPath:fun():FString @生效范围：服务器&客户端; 获取Buff图标路径; @return Buff图标路径
+---@field GetBuffDetail:fun():FString @生效范围：服务器&客户端; 获取Buff描述; @return Buff描述
+---@field GetBuffName:fun():FName @生效范围：服务器&客户端; 获取Buff名字; @return Buff名字
+---@field OverwriteBuffUIInfo:fun(BuffName:FName,BuffDetail:FString,BuffIconPath:FString) @生效范围：服务器&客户端; 更改UI信息，但双端不同步; @param BuffName Buff名字; @param BuffDetail Buff描述; @param BuffIconPath Buff图标路径
+---@field Resume:fun() @生效范围：服务器; 恢复Buff持续减少剩余时间
+---@field Pause:fun() @生效范围：服务器; 暂停Buff持续减少剩余时间
+---@field IsBuffEnable:fun():bool @生效范围：服务器&客户端; 获取Buff当前是否生效; @param IsEnable 是否生效
+---@field SetBuffEnable:fun(IsEnable:bool) @生效范围：服务器; 设置Buff是否生效; @param IsEnable 是否生效
+---@field RefreshBuff:fun() @生效范围：服务器; 重置Buff持续时间
+---@field TriggerSingleLayer:fun() @生效范围：服务器; 触发单层的Buff的效果
+---@field TriggerAllLayer:fun() @生效范围：服务器;触发当前所有层的Buff的效果
+---@field SetCauser:fun(Causer:AActor) @生效范围：服务器;设置Buff的施加者;@param Causer 施加者
+---@field GetCauser:fun():AActor @生效范围：服务器&客户端;获取Buff的施加者;@return 施加者
+---@field GetStackNum:fun():int32 @生效范围：服务器&客户端;获取当前层数;@return 当前层数
+---@field AddStackNum:fun(Num:int32) @生效范围：服务器; 修改堆叠层数，修改后的层数大于等于0且小于等于最大堆叠层数(MaxStackNum); @param Num 新增的层数
+---@field BuffInfo FPEBuffInfo @生效范围：服务器&客户端;Buff蓝图的配置信息
+---@field OnStackNumChange ULuaMulticastDelegateOnStackNumChange @生效范围：服务器&客户端; Buff层数改变事件; @param ChangeNum 改变的层数
+---@field OnUIInfoChange ULuaMulticastDelegateOnUIInfoChange @生效范围：客户端; Buff的UI信息改变事件
+---@field CurrentStackNum int32
+---@field bIsEnable bool
+---@field Causer AActor
+---@field bPaused bool
+---@field BeginEffects ULuaArrayHelper
+---@field EndEffects ULuaArrayHelper
+---@field IntervalEffects ULuaArrayHelper
+---@field StackEffects ULuaArrayHelper
+---@field AllBuffEffects ULuaArrayHelper
+---@field BuffEffects ULuaArrayHelper
+---@field BeginEffectTemplates ULuaArrayHelper
+---@field EndEffectTemplates ULuaArrayHelper
+---@field IntervalEffectTemplates ULuaArrayHelper
+---@field StackEffectTemplates ULuaArrayHelper

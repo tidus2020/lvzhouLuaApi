@@ -1,0 +1,4 @@
+---@class ECharacterJumpType
+---@field ECharJump_InPlace int32
+---@field ECharJump_Forward int32
+---@field ECharJump_Max int32

@@ -1,0 +1,2 @@
+---@class FVehicleAvatarMeshConfigCollection
+---@field MeshConfigList ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class EWeaponTypeNew
+---@field EWeaponTypeNew_Other int32
+---@field EWeaponTypeNew_Rifle int32
+---@field EWeaponTypeNew_SingleShotSniper int32
+---@field EWeaponTypeNew_BurstShotSniper int32
+---@field EWeaponTypeNew_Submachine int32
+---@field EWeaponTypeNew_ShotGun int32
+---@field EWeaponTypeNew_MachineGun int32
+---@field EWeaponTypeNew_Pistol int32
+---@field EWeaponTypeNew_Melee int32
+---@field EWeaponTypeNew_Crossbow int32
+---@field EWeaponTypeNew_ThrownObj int32

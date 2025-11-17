@@ -1,0 +1,3 @@
+---@class UTargetSprintOperation:UTargetKeyOperation
+---@field IsValidate:fun():bool
+---@field Start:fun():EOperationRunResult

@@ -1,0 +1,17 @@
+---@class FNavigationFilterFlags
+---@field bNavFlag0 uint8
+---@field bNavFlag1 uint8
+---@field bNavFlag2 uint8
+---@field bNavFlag3 uint8
+---@field bNavFlag4 uint8
+---@field bNavFlag5 uint8
+---@field bNavFlag6 uint8
+---@field bNavFlag7 uint8
+---@field bNavFlag8 uint8
+---@field bNavFlag9 uint8
+---@field bNavFlag10 uint8
+---@field bNavFlag11 uint8
+---@field bNavFlag12 uint8
+---@field bNavFlag13 uint8
+---@field bNavFlag14 uint8
+---@field bNavFlag15 uint8

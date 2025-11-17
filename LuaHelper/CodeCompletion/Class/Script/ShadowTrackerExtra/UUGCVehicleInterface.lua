@@ -1,0 +1,2 @@
+---@class UUGCVehicleInterface:UInterface
+---@field InitialVehicleSeatUGC:fun()

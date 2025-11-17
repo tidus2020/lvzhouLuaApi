@@ -1,0 +1,1 @@
+---@class URecastFilter_UseDefaultArea:UNavigationQueryFilter

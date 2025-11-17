@@ -1,0 +1,3 @@
+---@class FUGCItemDataClass
+---@field BlueprintGUID FGuid
+---@field ClassTag FString

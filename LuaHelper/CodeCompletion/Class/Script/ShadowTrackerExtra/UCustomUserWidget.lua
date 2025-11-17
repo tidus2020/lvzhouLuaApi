@@ -1,0 +1,3 @@
+---@class UCustomUserWidget:UUAEUserWidget
+---@field bEnableGlobalTouch bool
+---@field bIsPassMouseEvent bool

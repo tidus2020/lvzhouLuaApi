@@ -1,0 +1,3 @@
+---@class APixelProjectedReflectionHeightAdjustmentVolume:AVolume
+---@field DestinationHeight float
+---@field FadeTime float

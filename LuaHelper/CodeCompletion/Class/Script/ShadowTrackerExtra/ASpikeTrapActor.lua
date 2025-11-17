@@ -1,0 +1,35 @@
+---@class ASpikeTrapActor:AActor
+---@field BPCreateRuntimeMesh:fun():URuntimeMeshComponent
+---@field BPCreateSplineMesh:fun(MeshTransform:FTransform):USplineMeshComponent
+---@field InstancedMesh UInstancedStaticMeshComponent
+---@field ChainMesh URuntimeMeshComponent
+---@field MySpline USplineComponent
+---@field RigidBodyMesh USkeletalMeshComponent
+---@field CheckRadius float
+---@field CheckLenght float
+---@field AkComp UAkComponent
+---@field MineSimpleCollision UTslSimpleCollisionReceiver
+---@field DestructionSound UAkAudioEvent
+---@field DeploySound UAkAudioEvent
+---@field TimingCurve UCurveFloat
+---@field DeploymentState ESpikeDeploymentState
+---@field OgVelocity FVector
+---@field SplineMeshes ULuaArrayHelper
+---@field PointSegments ULuaArrayHelper
+---@field SegmentCount int32
+---@field PhysicsDelay float
+---@field SpikeMeshScale FVector
+---@field MaxDeployHeightDifferential float
+---@field DeploymentSpeed float
+---@field SegmentCurve_MaxEndHeight float
+---@field SegmentCurve_Power float
+---@field SegmentCurve_HeightCap float
+---@field OriginOffset_VerticalTimeMultiplier float
+---@field OriginOffset_VerticalPower float
+---@field OriginOffset_HorizontalTimeMultiplier float
+---@field OriginOffset_HorizontalPower float
+---@field OriginOffsetCurve UCurveVector
+---@field SegmentCurve_Start UCurveFloat
+---@field SegmentCurve_End UCurveFloat
+---@field SegmentCurve_Interpolation UCurveFloat
+---@field bPopped uint8

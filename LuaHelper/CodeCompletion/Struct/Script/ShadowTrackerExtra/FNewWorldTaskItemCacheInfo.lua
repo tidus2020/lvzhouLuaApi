@@ -1,0 +1,5 @@
+---@class FNewWorldTaskItemCacheInfo
+---@field ReqID int32
+---@field ItemID int32
+---@field Count int32
+---@field TaskID int32

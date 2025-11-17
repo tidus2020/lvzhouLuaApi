@@ -1,0 +1,7 @@
+---@class ESTExtraDumpBoxState
+---@field VWS_Normal int32
+---@field VWS_Raising int32
+---@field VWS_Raised int32
+---@field VWS_Lowering int32
+---@field VWS_StopRaising int32
+---@field VWS_StopLowering int32

@@ -1,0 +1,2 @@
+---@class FCacheCameraShakeData
+---@field InsList ULuaArrayHelper

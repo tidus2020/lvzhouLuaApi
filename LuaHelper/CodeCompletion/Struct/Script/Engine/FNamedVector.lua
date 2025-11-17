@@ -1,0 +1,3 @@
+---@class FNamedVector
+---@field Value FVector
+---@field Name FName

@@ -1,0 +1,2 @@
+---@class UAnimNotify_PlayParticleEffectByCondition:UAnimNotify_PlayParticleEffect
+---@field NotPlayConditions ULuaArrayHelper

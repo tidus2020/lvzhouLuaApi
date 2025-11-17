@@ -1,0 +1,4 @@
+---@class EScaleChainInitialLength
+---@field FixedDefaultLengthValue int32
+---@field Distance int32
+---@field ChainLength int32

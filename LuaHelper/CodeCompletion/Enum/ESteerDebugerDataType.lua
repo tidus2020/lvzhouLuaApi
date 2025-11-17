@@ -1,0 +1,6 @@
+---@class ESteerDebugerDataType
+---@field PathIntersection int32
+---@field LocalBoundary int32
+---@field AgentInfo int32
+---@field SteerForceInfo int32
+---@field SteerAvoidNeighborInfo int32

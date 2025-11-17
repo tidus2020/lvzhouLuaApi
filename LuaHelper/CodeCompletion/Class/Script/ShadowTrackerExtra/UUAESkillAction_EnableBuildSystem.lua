@@ -1,0 +1,13 @@
+---@class UUAESkillAction_EnableBuildSystem:UUAESkillAction
+---@field BuildingID int32
+---@field BuildActor UClass
+---@field SelectBuildActor UClass
+---@field ActionType EBSSkillActionType
+---@field ActionTypeOnEnd EBSSkillActionType
+---@field BuildingViewType EBuildingViewType
+---@field bCanPlaceInServer bool
+---@field bReadIDFromBB bool
+---@field bStopAfterPLacement bool
+---@field bStopOnPhaseFinish bool
+---@field bCallServerRPCToStopPlacement bool
+---@field KeySelector FUAEBlackboardKeySelector

@@ -1,0 +1,6 @@
+---@class FEscapeItemClient_TabRes
+---@field Id int32
+---@field Type int32
+---@field SubType int32
+---@field ItemId int32
+---@field LuaPath FString

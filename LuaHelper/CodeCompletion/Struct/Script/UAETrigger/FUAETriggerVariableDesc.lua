@@ -1,0 +1,2 @@
+---@class FUAETriggerVariableDesc
+---@field Type EUAETriggerVariableType

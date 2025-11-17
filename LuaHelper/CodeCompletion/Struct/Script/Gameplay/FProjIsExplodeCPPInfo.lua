@@ -1,0 +1,4 @@
+---@class FProjIsExplodeCPPInfo
+---@field IsServerAlreadyExplodedCpp bool
+---@field ServerActorLoc FVector
+---@field IsServerAlreadyHidden bool

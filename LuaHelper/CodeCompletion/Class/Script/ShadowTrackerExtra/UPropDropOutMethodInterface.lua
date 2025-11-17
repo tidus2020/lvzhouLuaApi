@@ -1,0 +1,8 @@
+---@class UPropDropOutMethodInterface:UInterface
+---@field DropToGround:fun(PropData:FPickUpItemData,WrapperTrans:FTransform,CenterPos:FVector,ShowGroundEffect:bool):AActor
+---@field RandomCircleDrop:fun(PropDatas:ULuaArrayHelper,PawnTrans:FTransform,IgnorePawn:AActor,KillerActor:AActor)
+---@field NineGridDrop:fun(PropDatas:ULuaArrayHelper,PawnTrans:FTransform,IgnoreActor:AActor,KillerActor:AActor)
+---@field DropToTreasureBox:fun(PropData:ULuaArrayHelper,TargetActor:AActor,BoxName:FString,BoxType:EPickUpBoxType,SpawnLoc:FVector,ShouldTreasureBoxHidden:bool,InLifeTime:float,bAddToNewRegion:bool):bool
+---@field DropToTombBox:fun(PropData:ULuaArrayHelper,DeadPawn:ACharacter,BoxName:FString)
+---@field DropToTarget:fun(DefineID:FItemDefineID,Count:int32,Backpack:UBackpackComponent)
+---@field DropOutProps:fun(PropData:ULuaArrayHelper,KillerPawn:ACharacter,DeadPawn:AActor,BoxName:FString)

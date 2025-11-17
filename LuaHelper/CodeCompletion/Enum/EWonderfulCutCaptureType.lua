@@ -1,0 +1,8 @@
+---@class EWonderfulCutCaptureType
+---@field WonderfulCutCaptureType_None int32
+---@field WonderfulCutCaptureType_ChickenDinner int32
+---@field WonderfulCutCaptureType_Circle int32
+---@field WonderfulCutCaptureType_Vehicle int32
+---@field WonderfulCutCaptureType_Grenade int32
+---@field WonderfulCutCaptureType_Melee int32
+---@field WonderfulCutCaptureType_ShootDamage int32

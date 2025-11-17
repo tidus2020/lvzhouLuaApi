@@ -1,0 +1,13 @@
+---@class FSpawnItemExpressNewCfg
+---@field DropHeight int32
+---@field bExpressItemNumCtrl bool
+---@field ExpressItemNumMin int32
+---@field ExpressItemNumMax int32
+---@field bExpressItemNumPerPlayerCtrl bool
+---@field ExpressItemNumPerPlayerTotal int32
+---@field ExpressItemNumPerPlayer int32
+---@field bSpawnExpressItemPerPlayerCD bool
+---@field SpawnExpressItemPerPlayerCD float
+---@field bSupplementExpressItemCD bool
+---@field SupplementExpressItemCD float
+---@field bAISpawnExpressItem bool

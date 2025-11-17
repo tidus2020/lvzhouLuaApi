@@ -1,0 +1,4 @@
+---@class ECacheType
+---@field ECacheType_Particle int32
+---@field ECacheType_Audio int32
+---@field ECacheType_Max int32

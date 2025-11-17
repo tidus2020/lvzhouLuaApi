@@ -1,0 +1,19 @@
+---@class UGridVisibilityCaptureComponent:USceneComponent
+---@field FinishGridIDVisibilityCalculation:fun()
+---@field CalculateGridIDVisibility:fun(GridID:int32,CameraLocations:ULuaArrayHelper,PotentialGrids:ULuaArrayHelper)
+---@field InitGridIDVisibilityCalculation:fun(InGridLocations:ULuaArrayHelper)
+---@field FOVAngle float
+---@field CaptureViewSize FIntPoint
+---@field NearClipPlane float
+---@field GridMesh UStaticMesh
+---@field GridMeshSizeScale FVector
+---@field GridMeshLocationOffset FVector
+---@field bForceLowestLOD uint8
+---@field bHiddenFoliage uint8
+---@field OcclusionDepthDiffThreshold float
+---@field bShouldRenderGridMeshInMainPass uint8
+---@field MaxNumProcessWaitingResultCmdsPerFrame int32
+---@field MaxNumProcessWaitingCalculateCmdsPerFrame int32
+---@field GridSize FIntPoint
+---@field RenderTargetToCreateRenderer UTextureRenderTarget2D
+---@field GridMeshComp UInstancedStaticMeshComponent

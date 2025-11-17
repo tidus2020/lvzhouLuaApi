@@ -1,0 +1,6 @@
+---@class UVACTask_FlyingVehicleTimeLimit:UVACTContinuous
+---@field EnableRecordFlyOvertime bool
+---@field MotorVehicleFlyOvertimeThreshold1 float
+---@field MotorVehicleFlyOvertimeThreshold2 float
+---@field MotorVehicleVelocityMinSize float
+---@field FramePositionDeltaMin float

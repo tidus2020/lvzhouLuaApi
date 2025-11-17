@@ -1,0 +1,3 @@
+---@class FHandleMeshPack
+---@field handle UBattleItemHandleBase
+---@field meshCfg FWeaponMeshCfg

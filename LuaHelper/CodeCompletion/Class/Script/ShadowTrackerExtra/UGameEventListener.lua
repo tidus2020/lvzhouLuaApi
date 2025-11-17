@@ -1,0 +1,63 @@
+---@class UGameEventListener:UActorComponent
+---@field SetNearClipFlyingEnable:fun(bEnable:bool)
+---@field SetNearClipLandedEnable:fun(bEnable:bool)
+---@field GameEventEnterPossess:fun(PossessActor:AActor)
+---@field GameEventEnterFlyVehicle:fun(IsEnterOrLeave:bool)
+---@field GameEventInBomingArea:fun()
+---@field GameEventReceiveInviteNextBattle:fun()
+---@field GameEventStartShrinkCircle:fun()
+---@field OnFreeViewChanged:fun(isFreeView:bool)
+---@field OnChangeViewTarget:fun()
+---@field RemapMaxNearClipValue:fun(InMaxNearClipValue:float):float
+---@field OnPlayerCameraUpdated:fun(PlayerCameraManager:ASTPlayerCameraManager,CameraLoc:FVector,CameraRot:FRotator)
+---@field CheckEnableNearClipAutoSet:fun()
+---@field HeightCheck:fun()
+---@field StarCalcJump:fun()
+---@field GameEventIsInFortressChanged:fun(bIsInFortress:bool)
+---@field GameEventExitNight:fun()
+---@field GameEventEnterNight:fun()
+---@field GameEventFighting:fun()
+---@field GameEventReBirth:fun()
+---@field GameEventDie:fun(currentHP:float,ratioHP:float)
+---@field GameEventLanded:fun()
+---@field GameEventParachute:fun()
+---@field GameEventJump:fun()
+---@field ChangeViewtargetToPlane:fun()
+---@field GameEventPlane_KeepNearClipNotChanged:fun()
+---@field GameEventPlane:fun()
+---@field GameEventBirth:fun()
+---@field ScaleScreenSizeCulling:fun(pawnevent:EGamePawnEvent)
+---@field ChangeNeedSetNearClip:fun(bNeed:bool)
+---@field IsPlayerLandFromTheAir:fun():bool
+---@field IsPlayerFlying:fun():bool
+---@field IsPlayerLanded:fun():bool
+---@field OnGameEventListener ULuaMulticastDelegateOnGameEventListener
+---@field HeightCheck_High float
+---@field HeightCheck_Mid float
+---@field HeightCheck_Low float
+---@field FlyingScreenSizeCullingFactor float
+---@field FlyingDistanceCullingFactor float
+---@field HighMidFightingScreenSizeCullingFactor float
+---@field HighMidFightingDistanceCullingFactor float
+---@field LowFightingScreenSizeCullingFactor float
+---@field LowFightingDistanceCullingFactor float
+---@field DelaySecondsForEnterNgiht float
+---@field DelaySecondsForExitNgiht float
+---@field LODDistanceScaleAtNight ULuaArrayHelper
+---@field ViewDistanceScaleAtNight ULuaArrayHelper
+---@field FoliageViewDistanceScaleAtNight ULuaArrayHelper
+---@field ScreenSizeCullingFactorAtNight ULuaArrayHelper
+---@field bUsetoControlNearClip bool
+---@field bNearClipInPlane bool
+---@field NearClipLanded int32
+---@field NearClipFlying int32
+---@field NearClipFlyingVehicle int32
+---@field WinOBFreeView_ScreenSizeCullingFactor float
+---@field WinOBFreeView_ViewDistanceScale float
+---@field bAutoSetNearClipPlaneEnabled bool
+---@field bDebugNearClipAutoSet bool
+---@field AutoNearClipHeight float
+---@field AutoNearClipPriority int32
+---@field MaxNearClipValue float
+---@field MaxNearClipMapCurve UCurveFloat
+---@field DistToCamRatio float

@@ -1,0 +1,2 @@
+---@class FAdjustSocketAttachedComp_ExtendParamCollection
+---@field ExtendParamList ULuaArrayHelper

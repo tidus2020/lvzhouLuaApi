@@ -1,0 +1,6 @@
+---@class FCharacterShieldAnimData
+---@field AnimType ECharacterShieldAnimType
+---@field AnimTypeName FName
+---@field PoseAnim_Stand FChararacterPoseAnimData
+---@field PoseAnim_Crouch FChararacterPoseAnimData
+---@field PoseAnim_Prone FChararacterPoseAnimData

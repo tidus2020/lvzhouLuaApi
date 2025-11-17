@@ -1,0 +1,7 @@
+---@class EVehicleType
+---@field EVehType_Buggy int32
+---@field EVehType_UAZ int32
+---@field EVehType_Motorcycle int32
+---@field EVehType_Dacia int32
+---@field EVehType_PG_117 int32
+---@field EVehType_Max int32

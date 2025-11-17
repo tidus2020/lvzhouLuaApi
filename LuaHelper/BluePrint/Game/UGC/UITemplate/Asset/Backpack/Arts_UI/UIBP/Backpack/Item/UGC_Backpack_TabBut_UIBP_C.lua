@@ -1,0 +1,6 @@
+---@class UGC_Backpack_TabBut_UIBP_C:UUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_TabClick UButton
+---@field Text_TabButName_1 UTextBlock
+---@field Text_TabButName_2 UTextBlock
+---@field WidgetSwitcher_Select UWidgetSwitcher

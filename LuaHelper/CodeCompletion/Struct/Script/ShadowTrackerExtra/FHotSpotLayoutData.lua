@@ -1,0 +1,3 @@
+---@class FHotSpotLayoutData
+---@field CenterPosition FVector2D
+---@field Anchors FAnchors

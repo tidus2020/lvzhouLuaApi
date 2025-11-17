@@ -1,0 +1,3 @@
+---@class FExtraDamageReduceCfg
+---@field AttachmentID FString
+---@field ExtraDamageReduceArray ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class BP_UGCMobSpawner_C:AUGCMobSpawner
+---@field CreateWayPoint:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveDestroyed:fun()
+---@field OnMobSpawn:fun(Mob:AActor)
+---@field STSpawnerWayPoint USTSpawnerWayPointComponent
+---@field SpawnArrow UArrowComponent
+---@field DefaultSceneRoot USceneComponent
+---@field CachePositions ULuaArrayHelper
+---@field CampID int32
+---@field UsePathPoint bool
+---@field 路点寻路方式 EUGCWaypointPathType

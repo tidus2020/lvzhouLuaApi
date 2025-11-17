@@ -1,0 +1,2 @@
+---@class FFieldLogicOneContext
+---@field SampleActor FFieldLogicOverlapActor

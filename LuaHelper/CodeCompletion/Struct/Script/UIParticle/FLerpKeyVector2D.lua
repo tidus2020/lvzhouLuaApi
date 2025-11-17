@@ -1,0 +1,1 @@
+---@class FLerpKeyVector2D

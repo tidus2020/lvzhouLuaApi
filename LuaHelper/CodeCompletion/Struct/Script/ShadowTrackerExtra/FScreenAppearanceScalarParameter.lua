@@ -1,0 +1,3 @@
+---@class FScreenAppearanceScalarParameter
+---@field ParameterName FName
+---@field ParameterValue float

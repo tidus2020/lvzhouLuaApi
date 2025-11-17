@@ -1,0 +1,4 @@
+---@class EBlueprintNativizationFlag
+---@field Disabled int32
+---@field Dependency int32
+---@field ExplicitlyEnabled int32

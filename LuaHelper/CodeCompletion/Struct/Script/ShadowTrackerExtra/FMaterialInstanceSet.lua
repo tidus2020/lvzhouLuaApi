@@ -1,0 +1,3 @@
+---@class FMaterialInstanceSet
+---@field MaterialInstance UMaterialInstance
+---@field MatSlot FName

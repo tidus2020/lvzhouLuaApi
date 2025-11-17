@@ -1,0 +1,5 @@
+---@class ACarRacingRoadActor:AActor
+---@field SplineComponent UCarRacingSplineComponent
+---@field RoadID int32
+---@field NextRoadActors ULuaArrayHelper
+---@field bIsRoot bool

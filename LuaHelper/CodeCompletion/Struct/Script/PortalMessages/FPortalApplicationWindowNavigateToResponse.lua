@@ -1,0 +1,2 @@
+---@class FPortalApplicationWindowNavigateToResponse
+---@field Result bool

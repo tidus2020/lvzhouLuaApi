@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateInDelegate
+---@field Add:fun(Callback:fun(SystemTag:FString,ResId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SystemTag:FString,ResId:int32),DelegateWrapper:UObject)

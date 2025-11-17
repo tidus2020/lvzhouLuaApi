@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_PoseDriver:UAnimGraphNode_PoseHandler
+---@field Node FAnimNode_PoseDriver
+---@field LastPreviewComponent USkeletalMeshComponent

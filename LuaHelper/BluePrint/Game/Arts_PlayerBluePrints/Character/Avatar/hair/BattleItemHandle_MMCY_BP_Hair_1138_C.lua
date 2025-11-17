@@ -1,0 +1,1 @@
+---@class BattleItemHandle_MMCY_BP_Hair_1138_C:BattleItemHandle_AvatarBP_C

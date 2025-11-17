@@ -1,0 +1,3 @@
+---@class FDropItemSpecialParticle
+---@field SpecialParticleConfig ULuaMapHelper
+---@field SpecialParticleMap ULuaMapHelper

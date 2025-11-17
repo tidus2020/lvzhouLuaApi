@@ -1,0 +1,5 @@
+---@class EMapSetBrushFlags
+---@field MSB_BrushColor int32
+---@field MSB_Group int32
+---@field MSB_PolyFlags int32
+---@field MSB_BrushType int32

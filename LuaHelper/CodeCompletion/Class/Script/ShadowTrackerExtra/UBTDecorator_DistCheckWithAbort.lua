@@ -1,0 +1,1 @@
+---@class UBTDecorator_DistCheckWithAbort:UBTDecorator_DistanceCheck

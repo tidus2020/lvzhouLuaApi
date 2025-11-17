@@ -1,0 +1,6 @@
+---@class EOperatorType
+---@field EOperator_Equal int32
+---@field EOperator_Greater int32
+---@field EOperator_Less int32
+---@field EOperator_GreaterEqual int32
+---@field EOperator_LessEqual int32

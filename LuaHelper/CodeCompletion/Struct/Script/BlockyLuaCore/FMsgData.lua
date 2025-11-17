@@ -1,0 +1,3 @@
+---@class FMsgData
+---@field Info FText
+---@field SourceBlock UBlockBase

@@ -1,0 +1,19 @@
+---@class UUGCCharacterPositionWidget:UObjectPositionWidget
+---@field Event_OnMobCharacterPostNetInit:fun()
+---@field OnMobCharacterPostNetInit:fun()
+---@field Event_MobCharacterNameChange:fun(MobName:FName)
+---@field Event_MobCharacterHPChange:fun(InHPCurrent:float,InHPMax:float)
+---@field OnMobCharacterNameChange:fun(Name:FName)
+---@field OnMobCharacterHPChange:fun(AttrName:FName,InHPCurrent:float)
+---@field MobCharacter AUGCMobCharacter
+---@field bBindHPChange bool
+---@field bBindNameChange bool
+---@field bUseHelmetSocket bool
+---@field bDeadHide bool
+---@field DeadLocOffset FVector
+---@field HelmetSocketOffset float
+---@field BeHitShowDuration float
+---@field HelmetSocketName FName
+---@field OcclusionSocketName FName
+---@field OnHPChangeDelegate ULuaDelegateOnHPChangeDelegate
+---@field MeshComponent UMeshComponent

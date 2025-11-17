@@ -1,0 +1,3 @@
+---@class FSwarmTimingMessage
+---@field State uint8
+---@field ThreadNum int32

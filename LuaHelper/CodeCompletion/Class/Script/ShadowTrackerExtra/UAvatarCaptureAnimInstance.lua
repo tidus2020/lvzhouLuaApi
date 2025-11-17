@@ -1,0 +1,5 @@
+---@class UAvatarCaptureAnimInstance:UAnimInstance
+---@field C_WeaponAnimAdapt_IsUseAdapt bool
+---@field C_WeaponAnimAdapt_IsBS bool
+---@field C_WeaponAnimAdapt_AdaptValue float
+---@field WeaponGripType float

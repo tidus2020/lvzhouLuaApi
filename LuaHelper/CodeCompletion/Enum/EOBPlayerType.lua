@@ -1,0 +1,6 @@
+---@class EOBPlayerType
+---@field EOBTypeNull int32
+---@field EOBTypeCameraTypePlayer int32
+---@field EOBTypeCameraTypeFreeView int32
+---@field EOBTypeCameraTypeMap int32
+---@field EOBTypeCameraTypePos int32

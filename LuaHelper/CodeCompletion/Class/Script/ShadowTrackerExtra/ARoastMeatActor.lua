@@ -1,0 +1,7 @@
+---@class ARoastMeatActor:AActor
+---@field CastActorMsg:fun(msg:FString)
+---@field RecordRoastMeatSuccess:fun()
+---@field OnRep_IsDone:fun()
+---@field parentBonfire ABonfireActor
+---@field AnimalType EAnimalType
+---@field IsDone bool

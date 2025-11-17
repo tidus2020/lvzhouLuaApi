@@ -1,0 +1,3 @@
+---@class ULuaDelegateModifyProcessViewRotation
+---@field Add:fun(Callback:fun(CameraManager:ASTPlayerCameraManager,ViewRotation:FRotator,ReturnValue:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CameraManager:ASTPlayerCameraManager,ViewRotation:FRotator,ReturnValue:FRotator),DelegateWrapper:UObject)

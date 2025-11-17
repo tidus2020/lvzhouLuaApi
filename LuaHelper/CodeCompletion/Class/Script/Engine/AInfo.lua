@@ -1,0 +1,2 @@
+---@class AInfo:AActor
+---@field SpriteComponent UBillboardComponent

@@ -1,0 +1,4 @@
+---@class UClickReportNetAlienationData:UDsGlobalNetAlienationData
+---@field ReceivePreDestroy:fun()
+---@field ReportLimit int32
+---@field CurrentClickNumber int32

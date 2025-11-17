@@ -1,0 +1,10 @@
+---@class UAvatarStrategyProxy_Vehicle:UAvatarStrategyProxy
+---@field GetAnimBPPath:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetStaticMesh:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutStaticMesh:UStaticMesh):bool
+---@field GetStaticMeshRef:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetSkeletalMesh:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetSkeletalMeshRef:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetMeshResRefByMeshPack:fun(InAC:UAvatarComponent,InMeshPack:FVehicleMeshCfg,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetMeshResRef:fun(InAC:UAvatarComponent,InHandle:UBattleItemHandleBase,InIsUseLod00:bool,InIsExtraConfig:bool,InIsFallbackWhenNoBrokenConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategyProxy:fun()
+---@field InitStrategyProxy:fun()

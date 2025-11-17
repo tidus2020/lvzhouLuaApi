@@ -1,0 +1,4 @@
+---@class UBTDecorator_Generic_CheckDistanceForFollowPath:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field TestDistance FCustomBlackboardProperty_Float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomeItemStorageDirtyDelegate
+---@field Add:fun(Callback:fun(HomeId:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeId:int64),DelegateWrapper:UObject)

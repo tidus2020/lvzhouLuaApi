@@ -1,0 +1,9 @@
+---@class UGMUtils:UObject
+---@field IsSingleMode fun(WorldContextObject:UObject):bool
+---@field FindCharacterWithPlayerKey fun(WorldContextObject:UObject,PlayerKey:uint32):ASTExtraBaseCharacter
+---@field FindAIControllerWithPlayerKey fun(WorldContextObject:UObject,PlayerKey:uint32):AFakePlayerAIController
+---@field FindPlayerControllerWithPlayerKey fun(WorldContextObject:UObject,PlayerKey:uint32):ASTExtraPlayerController
+---@field GetCrowdManagerComponent fun(WorldContextObject:UObject):UPxgCrowdManagerComponent
+---@field GetCircleMgrComponent fun(WorldContextObject:UObject):UCircleMgrComponent
+---@field GetAIActingComponent fun(WorldContextObject:UObject):UAIActingComponent
+---@field GetAIWorldVolume fun(WorldContextObject:UObject):AAIWorldVolume

@@ -1,0 +1,4 @@
+---@class UAchievementWriteCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field WriteAchievementProgress fun(WorldContextObject:UObject,PlayerController:APlayerController,AchievementName:FName,Progress:float,UserTag:int32):UAchievementWriteCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

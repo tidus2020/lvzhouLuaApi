@@ -1,0 +1,6 @@
+---@class FSmoothParamsBySpeed
+---@field Speed float
+---@field LinearDeltaThresholdSq float
+---@field SmoothNetUpdateLocationTime float
+---@field SmoothNetUpdateRotationTime float
+---@field MaxPredictMoveTime float

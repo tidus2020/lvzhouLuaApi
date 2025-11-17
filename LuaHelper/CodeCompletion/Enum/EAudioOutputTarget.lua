@@ -1,0 +1,4 @@
+---@class EAudioOutputTarget
+---@field Speaker int32
+---@field Controller int32
+---@field ControllerFallbackToSpeaker int32

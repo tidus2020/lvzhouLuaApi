@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeath
+---@field Add:fun(Callback:fun(DeadCharacter:AUGCMobCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageTypeID:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeadCharacter:AUGCMobCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageTypeID:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class EBattleItemUseReason
+---@field Manually int32
+---@field Associated int32
+---@field AutoEquipAndDrop int32
+---@field Swapped int32
+---@field Initial int32
+---@field Emergency int32

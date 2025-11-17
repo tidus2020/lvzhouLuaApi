@@ -1,0 +1,7 @@
+---@class FBuildPromotionOpenAssetSettings
+---@field BlueprintAsset FFilePath
+---@field MaterialAsset FFilePath
+---@field ParticleSystemAsset FFilePath
+---@field SkeletalMeshAsset FFilePath
+---@field StaticMeshAsset FFilePath
+---@field TextureAsset FFilePath

@@ -1,0 +1,2 @@
+---@class UUAECheckCookListCommandlet:UCommandlet
+---@field DataTableCheckList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UBTTask_PickUpNamedItem:UBTTaskNode
+---@field ItemKey FBlackboardKeySelector

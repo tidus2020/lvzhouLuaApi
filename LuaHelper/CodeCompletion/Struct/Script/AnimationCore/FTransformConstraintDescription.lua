@@ -1,0 +1,2 @@
+---@class FTransformConstraintDescription
+---@field TransformType ETransformConstraintType

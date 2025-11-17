@@ -1,0 +1,2 @@
+---@class UPESkillEvent_Timer:UPESkillEventBase
+---@field Interval FFloatGetter

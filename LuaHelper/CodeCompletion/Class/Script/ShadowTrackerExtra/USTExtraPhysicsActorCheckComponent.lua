@@ -1,0 +1,40 @@
+---@class USTExtraPhysicsActorCheckComponent:UActorComponent
+---@field ApplyRigidBodyState:fun(NewState:FRigidBodyState):FRigidBodyState
+---@field SimulateSetToReplicatedMovement:fun()
+---@field ClientReceiveReplicatedMovementCheck:fun(DeltaTime:float)
+---@field SimulateTick:fun(DeltaTime:float)
+---@field MoveStatusCheck:fun(DeltaTime:float)
+---@field AuthorityTick:fun(DeltaTime:float)
+---@field BirthDragOnGroundCheck:fun(DeltaTime:float)
+---@field OnDragOnGround:fun()
+---@field OnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field bOpenPushupToCar bool
+---@field PushupToCarPenetrationDepth float
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field bOpenPushMe bool
+---@field PushMePenetrationDepth float
+---@field PushMeImpulse float
+---@field PushMeMinInterval float
+---@field MoveStatusCheckTickInterval float
+---@field MoveStatusCheckTickTime float
+---@field MoveStatusCheckStopLinearVelocityTolerance float
+---@field MoveStatusCheckStopAngularVelocityTolerance float
+---@field bOpenDragOnGround bool
+---@field DragOnGroundCheckEndOffsetDown float
+---@field DragOnGroundCheckMaxVelocityZ float
+---@field HorizontalSquaredLimit float
+---@field HeightLimit float
+---@field DragOnGroundTimerHandle FTimerHandle
+---@field bBirthDragOnGroundCheck bool
+---@field bBirthDragOnGroundIsStop bool
+---@field BirthLocation FVector
+---@field BirthDragOnGroundCheckTimeInterval float
+---@field BirthDragOnGroundCheckTime float
+---@field BirthDragOnGroundCheckMaxCount int32
+---@field BirthDragOnGroundCheckCount int32
+---@field BirthDragOnGroundCheckTimerHandle FTimerHandle
+---@field ClientReceiveReplicatedMovementMinTimeout float
+---@field ClientReceiveReplicatedMovementTimeout float
+---@field ClientReceiveReplicatedMovementTimeoutSetLoctionInterval float
+---@field ClientReceiveReplicatedMovementTimeoutMaxDisSquared float

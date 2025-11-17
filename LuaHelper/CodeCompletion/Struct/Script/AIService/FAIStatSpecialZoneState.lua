@@ -1,0 +1,8 @@
+---@class FAIStatSpecialZoneState
+---@field ZoneID uint32
+---@field CenterLoc FVector
+---@field ZoneRadius float
+---@field ZoneType uint32
+---@field EntranceLoc FVector
+---@field EntranceRot FRotator
+---@field CustomState int32

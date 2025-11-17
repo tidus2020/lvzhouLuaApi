@@ -1,0 +1,10 @@
+---@class FWeaponShootDanceData
+---@field AxisXScaleInScreen float
+---@field AxisYScaleInScreen float
+---@field AxisYZeroInScreen float
+---@field TotalRecordTime float
+---@field MaxRotValue float
+---@field MaxPosValue float
+---@field AfterStopTime float
+---@field TPPBoneName FName
+---@field NewFPPBoneName FName

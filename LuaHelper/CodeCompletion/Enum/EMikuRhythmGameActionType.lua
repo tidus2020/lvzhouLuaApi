@@ -1,0 +1,5 @@
+---@class EMikuRhythmGameActionType
+---@field PersonalClick int32
+---@field PersonalLongPress int32
+---@field CooperateClick int32
+---@field CooperateLongPress int32

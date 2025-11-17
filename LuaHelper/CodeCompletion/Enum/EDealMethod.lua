@@ -1,0 +1,3 @@
+---@class EDealMethod
+---@field DMEnter int32
+---@field DMLeave int32

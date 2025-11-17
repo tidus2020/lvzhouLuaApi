@@ -1,0 +1,2 @@
+---@class USpawnManagerStrategy_Event:USpawnManagerStrategyBase
+---@field SpecialData ULuaArrayHelper

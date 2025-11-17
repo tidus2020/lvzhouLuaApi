@@ -1,0 +1,3 @@
+---@class FOverrideProduceIDConfigInfo
+---@field SourceProduceID int32
+---@field TargetProduceID int32

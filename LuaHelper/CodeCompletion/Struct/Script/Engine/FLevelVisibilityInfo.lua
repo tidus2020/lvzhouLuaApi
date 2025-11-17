@@ -1,0 +1,3 @@
+---@class FLevelVisibilityInfo
+---@field Visible bool
+---@field PackageName FName

@@ -1,0 +1,3 @@
+---@class FMovieSceneCameraShakeSectionTemplate
+---@field SourceData FMovieSceneCameraShakeSectionData
+---@field SectionStartTime float

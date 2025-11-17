@@ -1,0 +1,1 @@
+---@class BP_Other_DP28_BattleItemHandle_IPBLB_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,19 @@
+---@class FRoomCustomParams
+---@field CircleSpeedMultiplicator int32
+---@field bAutoOpendoor bool
+---@field bAutoPickup bool
+---@field bAudioVisual bool
+---@field bAutoAimAt bool
+---@field bGunRemoveBullet bool
+---@field bAirAttackAllowed bool
+---@field bRoomEnableDamagePlan1 bool
+---@field bLimitedCloth bool
+---@field bFixedSignalGun bool
+---@field AirdropCfgParam float
+---@field BattleVoice bool
+---@field bRoomEnablePause bool
+---@field EconomyMultiNum float
+---@field bEnableAirRouteShield bool
+---@field bVagueInfoOfPlayerName bool
+---@field MaxEvacuateTime float
+---@field DeathEquipFallNum int32

@@ -1,0 +1,2 @@
+---@class UCommonCreatePickUpWrapperItemInterface:UInterface
+---@field GetPickUpWrapperClass:fun():UClass

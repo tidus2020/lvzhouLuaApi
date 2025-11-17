@@ -1,0 +1,11 @@
+---@class AAnimalModelShowRule:AActor
+---@field ClearAnimalModelShowRuleInstanceMap:fun()
+---@field UnRegisterVehicleAnimalModel:fun(Model:AAnimActorModel)
+---@field RegisterVehicleAnimalModel:fun(Model:AAnimActorModel)
+---@field CheckShowModelRule:fun(DeltaTime:float)
+---@field GetInstance fun(World:UWorld,bForceSpawn:bool):AAnimalModelShowRule
+---@field MaxShowModelNum int32
+---@field MaxShowModelDistance int32
+---@field MaxCheckShowRuleInterval float
+---@field CheckShowModelTimer float
+---@field AllAnimalActorModel ULuaArrayHelper

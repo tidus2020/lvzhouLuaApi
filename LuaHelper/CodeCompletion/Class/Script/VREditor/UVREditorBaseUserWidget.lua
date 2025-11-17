@@ -1,0 +1,2 @@
+---@class UVREditorBaseUserWidget:UUserWidget
+---@field Owner AVREditorFloatingUI

@@ -1,0 +1,5 @@
+---@class FAddonReplicatedDebugInfo
+---@field AddonId int32
+---@field AddonObject UObject
+---@field DebugInfo ULuaMapHelper
+---@field Counter uint8

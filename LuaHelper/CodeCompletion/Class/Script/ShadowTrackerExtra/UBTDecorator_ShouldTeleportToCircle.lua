@@ -1,0 +1,3 @@
+---@class UBTDecorator_ShouldTeleportToCircle:UBTDecorator
+---@field InStartCircleIndex int32
+---@field InCheckPlayerRadius float

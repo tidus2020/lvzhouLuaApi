@@ -1,0 +1,8 @@
+---@class EActiveMoveStuckFailedReason
+---@field CheckError int32
+---@field NoStuck int32
+---@field InVaildState int32
+---@field BattleState int32
+---@field NoVaildPoint int32
+---@field InVaildCD int32
+---@field Success int32

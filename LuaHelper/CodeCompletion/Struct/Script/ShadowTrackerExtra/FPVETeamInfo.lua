@@ -1,0 +1,3 @@
+---@class FPVETeamInfo
+---@field Score int32
+---@field TeamID int32

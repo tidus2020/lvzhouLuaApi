@@ -1,0 +1,4 @@
+---@class FMikuRhythmGameAdditionalData
+---@field Key FString
+---@field StringValue FString
+---@field FloatValue float

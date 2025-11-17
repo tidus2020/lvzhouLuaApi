@@ -1,0 +1,2 @@
+---@class FCustomMovementRequestParamSimpleFlying
+---@field AssetName FString

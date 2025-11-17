@@ -1,0 +1,3 @@
+---@class FTeamDistanceWarningInOB
+---@field Distance int32
+---@field Teams ULuaArrayHelper

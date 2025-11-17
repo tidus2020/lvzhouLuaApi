@@ -1,0 +1,2 @@
+---@class UBTTask_UGC_SetPose:UBTTaskNode
+---@field Pose EAIPoseState

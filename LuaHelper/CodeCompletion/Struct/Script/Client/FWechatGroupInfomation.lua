@@ -1,0 +1,4 @@
+---@class FWechatGroupInfomation
+---@field OpenIdList FString
+---@field MemberNum FString
+---@field ChatRoomURL FString

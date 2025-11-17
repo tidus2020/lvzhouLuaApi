@@ -1,0 +1,4 @@
+---@class EMediaSoundChannels
+---@field Mono int32
+---@field Stereo int32
+---@field Surround int32

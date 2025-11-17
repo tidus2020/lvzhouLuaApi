@@ -1,0 +1,6 @@
+---@class FRaceVehicleRecordConfig
+---@field RecordID int32
+---@field MapID int32
+---@field TrackID int32
+---@field Level int32
+---@field Filepath FString

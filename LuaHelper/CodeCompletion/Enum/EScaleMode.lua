@@ -1,0 +1,4 @@
+---@class EScaleMode
+---@field X int32
+---@field XZ int32
+---@field XYZ int32

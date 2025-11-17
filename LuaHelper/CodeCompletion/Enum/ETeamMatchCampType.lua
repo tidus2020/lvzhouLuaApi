@@ -1,0 +1,4 @@
+---@class ETeamMatchCampType
+---@field Invalid int32
+---@field Red int32
+---@field Blue int32

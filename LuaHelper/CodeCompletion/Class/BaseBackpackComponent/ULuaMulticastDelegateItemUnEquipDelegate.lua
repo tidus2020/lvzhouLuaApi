@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemUnEquipDelegate
+---@field Add:fun(Callback:fun(SlotName:FName,DefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotName:FName,DefineID:FItemDefineID),DelegateWrapper:UObject)

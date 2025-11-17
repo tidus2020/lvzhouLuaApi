@@ -1,0 +1,3 @@
+---@class FWidgetLayoutData
+---@field UserWidgetLayout UUserWidgetLayout
+---@field Style UUserWidgetStyle

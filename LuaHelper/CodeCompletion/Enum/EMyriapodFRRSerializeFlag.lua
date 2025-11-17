@@ -1,0 +1,17 @@
+---@class EMyriapodFRRSerializeFlag
+---@field EFRR_V int32
+---@field EFRR_LOC int32
+---@field EFRR_ROT int32
+---@field EFRR_MOVEMODE int32
+---@field EFRR_TOTALFIXED int32
+---@field EFRR_BASEACTOR int32
+---@field EFRR_BASECMP int32
+---@field EFRR_BASE_HEADER int32
+---@field EFRR_BASE_NGUID int32
+---@field EFRR_TARGETACTOR_NGUID int32
+---@field EFRR_MOVEINPUTSTATE int32
+---@field EFRR_ROEMTEVIEWPITCH int32
+---@field EFRR_ANIMSPEED int32
+---@field EFRR_TOTALEND int32
+---@field EFRR_NONE int32
+---@field EFRR_ALL int32

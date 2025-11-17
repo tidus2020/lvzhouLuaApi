@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarMeshChangedEvent
+---@field Add:fun(Callback:fun(ChangeEventFrom:UAvatarComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChangeEventFrom:UAvatarComponent),DelegateWrapper:UObject)

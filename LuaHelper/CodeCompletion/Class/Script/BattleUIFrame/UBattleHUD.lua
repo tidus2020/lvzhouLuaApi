@@ -1,0 +1,10 @@
+---@class UBattleHUD:UFrontendHUDExtension
+---@field TryLoadPrefab:fun()
+---@field GetBattleHUD fun(WorldContextObj:UObject):UBattleHUD
+---@field GetPresenter:fun():UBattleUIPresenter
+---@field HideUIAfterPlayerDeadOrBattleResult:fun()
+---@field UnloadModule:fun(Name:FString)
+---@field LoadModule:fun(Name:FString):UBattleUIModule
+---@field GetModule:fun(Name:FString):UBattleUIModule
+---@field Modules ULuaMapHelper
+---@field UIPresenter UBattleUIPresenter

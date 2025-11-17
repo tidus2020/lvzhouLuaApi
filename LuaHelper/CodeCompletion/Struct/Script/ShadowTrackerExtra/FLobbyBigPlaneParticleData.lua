@@ -1,0 +1,2 @@
+---@class FLobbyBigPlaneParticleData
+---@field ParticleList ULuaArrayHelper

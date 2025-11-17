@@ -1,0 +1,4 @@
+---@class EPESkillPickerType
+---@field E_PESKILL_PickerType_Target int32
+---@field E_PESKILL_PickerType_Transform int32
+---@field E_PESKILL_PickerType_All int32

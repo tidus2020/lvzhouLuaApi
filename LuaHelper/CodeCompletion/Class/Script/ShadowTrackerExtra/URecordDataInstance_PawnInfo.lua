@@ -1,0 +1,3 @@
+---@class URecordDataInstance_PawnInfo:URecordDataInstance
+---@field PawnData URecordData_PawnInfoData
+---@field OldPawnData URecordData_PawnInfoData

@@ -1,0 +1,15 @@
+---@class UBTService_MachineDogWarning:UBTService
+---@field InInvader FBlackboardKeySelector
+---@field InIsInvadeBreak FBlackboardKeySelector
+---@field InAttacker FBlackboardKeySelector
+---@field InEnemy FBlackboardKeySelector
+---@field OutWarningState FBlackboardKeySelector
+---@field OutIsTurning FBlackboardKeySelector
+---@field WarningTime float
+---@field RotateCD float
+---@field TurnTimeCurve UCurveFloat
+---@field TurnTimeCurveWarning UCurveFloat
+---@field DefaultRotateTime float
+---@field RotateTolerance float
+---@field WarningPromptID int32
+---@field bShowLog bool

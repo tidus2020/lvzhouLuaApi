@@ -1,0 +1,7 @@
+---@class UItemContainerInterface:UInterface
+---@field GetItemProxyByDefineID:fun(DefineID:FItemDefineID):UItemProxyBase
+---@field GetItemHandleListByTag:fun(Tag:FName):ULuaArrayHelper
+---@field GetItemHandleListByDefineID:fun(DefineID:FItemDefineID):ULuaArrayHelper
+---@field GetItemHandleByDefineID:fun(DefineID:FItemDefineID):UItemHandleBase
+---@field GetItemDefineIDList:fun():ULuaArrayHelper
+---@field GetOwningObject:fun():UObject

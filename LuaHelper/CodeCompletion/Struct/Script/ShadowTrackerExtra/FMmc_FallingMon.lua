@@ -1,0 +1,11 @@
+---@class FMmc_FallingMon
+---@field bIsOpen bool
+---@field CheckInterval float
+---@field MinFallDist float
+---@field ZThreshold float
+---@field BadFallingTime float
+---@field StartCheckFallingTime float
+---@field PunishTime float
+---@field LogTokenInit int32
+---@field CheckStuckRadius float
+---@field MoveDistanceThres float

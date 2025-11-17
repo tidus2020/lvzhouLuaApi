@@ -1,0 +1,3 @@
+---@class FTombboxGenerateFragmentPair
+---@field Fragment int32
+---@field Count int32

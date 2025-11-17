@@ -1,0 +1,4 @@
+---@class BP_WorldView11Map_3_C:BP_SimpleActivityBase_C
+---@field UserConstructionScript:fun()
+---@field Idip int32
+---@field TextureUrl FString

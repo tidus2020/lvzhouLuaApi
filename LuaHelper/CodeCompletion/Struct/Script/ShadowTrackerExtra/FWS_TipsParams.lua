@@ -1,0 +1,4 @@
+---@class FWS_TipsParams
+---@field MsgID int32
+---@field bWithParams bool
+---@field Params ULuaArrayHelper

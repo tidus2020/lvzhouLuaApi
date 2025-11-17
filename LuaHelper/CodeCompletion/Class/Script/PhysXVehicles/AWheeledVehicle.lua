@@ -1,0 +1,3 @@
+---@class AWheeledVehicle:APawn
+---@field Mesh USkeletalMeshComponent
+---@field VehicleMovement UWheeledVehicleMovementComponent

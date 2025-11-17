@@ -1,0 +1,3 @@
+---@class FTwoVectors
+---@field v1 FVector
+---@field v2 FVector

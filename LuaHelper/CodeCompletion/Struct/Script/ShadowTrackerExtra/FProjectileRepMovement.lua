@@ -1,0 +1,9 @@
+---@class FProjectileRepMovement
+---@field LinearVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field bReplicateRotation bool
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization
+---@field bStopped bool

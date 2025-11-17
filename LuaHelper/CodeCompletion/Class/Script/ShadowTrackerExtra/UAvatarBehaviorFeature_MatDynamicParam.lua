@@ -1,0 +1,6 @@
+---@class UAvatarBehaviorFeature_MatDynamicParam:UAvatarBehaviorFeature_UtilFuncLayer
+---@field OnSkeletalCompFinalizeBoneTransform:fun(InTargetSkelComp:USkeletalMeshComponent)
+---@field MatDynamicBehaviorParam FAvatarMatDynamicBehaviorParam
+---@field bOverride_OnSkeletalCompFinalizeBoneTransform bool
+---@field bOverride_UpdateSocketInfoToMat bool
+---@field bConcernRealTimeSocket bool

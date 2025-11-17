@@ -1,0 +1,1 @@
+---@class UTriggerAction_ActiveMonsterBox:UTriggerAction

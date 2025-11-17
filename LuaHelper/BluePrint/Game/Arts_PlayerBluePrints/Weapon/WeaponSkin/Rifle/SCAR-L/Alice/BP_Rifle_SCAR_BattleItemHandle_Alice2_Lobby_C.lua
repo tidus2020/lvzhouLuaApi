@@ -1,0 +1,1 @@
+---@class BP_Rifle_SCAR_BattleItemHandle_Alice2_Lobby_C:UBackpackWeaponHandle

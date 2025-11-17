@@ -1,0 +1,12 @@
+---@class UPawnAction:UObject
+---@field CreateActionInstance fun(WorldContextObject:UObject,ActionClass:UClass):UPawnAction
+---@field GetActionPriority:fun():EAIRequestPriority
+---@field ChildAction UPawnAction
+---@field ParentAction UPawnAction
+---@field OwnerComponent UPawnActionsComponent
+---@field Instigator UObject
+---@field BrainComp UBrainComponent
+---@field bAllowNewSameClassInstance uint8
+---@field bReplaceActiveSameClassInstance uint8
+---@field bShouldPauseMovement uint8
+---@field bAlwaysNotifyOnFinished uint8

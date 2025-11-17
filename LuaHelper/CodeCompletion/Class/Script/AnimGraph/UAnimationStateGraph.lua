@@ -1,0 +1,2 @@
+---@class UAnimationStateGraph:UAnimationGraph
+---@field MyResultNode UAnimGraphNode_StateResult

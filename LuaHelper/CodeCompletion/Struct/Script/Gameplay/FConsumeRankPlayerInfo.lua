@@ -1,0 +1,3 @@
+---@class FConsumeRankPlayerInfo
+---@field my_rank_info FRankPlayerInfo
+---@field my_rank_friends ULuaMapHelper

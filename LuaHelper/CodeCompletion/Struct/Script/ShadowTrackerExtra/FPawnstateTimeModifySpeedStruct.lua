@@ -1,0 +1,3 @@
+---@class FPawnstateTimeModifySpeedStruct
+---@field TotalTime float
+---@field ModifierValue float

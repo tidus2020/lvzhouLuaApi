@@ -1,0 +1,5 @@
+---@class UREReimportCache:UObject
+---@field ReimportDataMap ULuaMapHelper
+---@field ReimportHistoryMap ULuaMapHelper
+---@field ExpiredSeconds int64
+---@field Version int32

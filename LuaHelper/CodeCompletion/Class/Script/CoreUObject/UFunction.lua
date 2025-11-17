@@ -1,0 +1,1 @@
+---@class UFunction:UStruct

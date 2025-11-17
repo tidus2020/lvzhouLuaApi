@@ -1,0 +1,1 @@
+---@class UMaterialExpressionParticleSize:UMaterialExpression

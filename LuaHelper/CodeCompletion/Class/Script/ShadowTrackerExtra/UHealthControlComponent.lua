@@ -1,0 +1,15 @@
+---@class UHealthControlComponent:UActorComponent
+---@field IsOwnerPawnInFight:fun():bool
+---@field GetOwnerPlayerPawn:fun():ASTExtraBaseCharacter
+---@field GetOwnerAIController:fun():AFakePlayerAIController
+---@field GetOwnerPlayerController:fun():ASTExtraPlayerController
+---@field RecoverDelayWhenLeaveFightState float
+---@field SeriousWoundThreshold float
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field OwnerAIController AFakePlayerAIController
+---@field HealthRecoverBuffName FName
+---@field SeriousWoundApperanceBuffName FName
+---@field PlayerTakeDamageBuffName FName
+---@field LowHealthWarningSound UAkAudioEvent
+---@field FightState ULuaArrayHelper
+---@field HealthControlRecoverSettings ULuaMapHelper

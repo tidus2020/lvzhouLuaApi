@@ -1,0 +1,3 @@
+---@class FGameFeatureNodeBase
+---@field VarName FName
+---@field Type EGameplayFeaturePropertyType

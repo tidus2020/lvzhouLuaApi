@@ -1,0 +1,7 @@
+---@class eAnimState
+---@field None int32
+---@field idle int32
+---@field Walking int32
+---@field Running int32
+---@field Falling int32
+---@field Attack int32

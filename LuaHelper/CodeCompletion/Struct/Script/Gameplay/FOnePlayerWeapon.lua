@@ -1,0 +1,4 @@
+---@class FOnePlayerWeapon
+---@field PlayerId FString
+---@field Weapons ULuaArrayHelper
+---@field FlareGunReport FFlareGunReport

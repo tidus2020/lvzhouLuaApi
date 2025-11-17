@@ -1,0 +1,9 @@
+---@class FHeroBaseInfo
+---@field MaxLevel int32
+---@field TimeSeconds int32
+---@field KillCount int32
+---@field TotalDamage int32
+---@field TotalHeal int32
+---@field SaveCount int32
+---@field KillCountInAir int32
+---@field TotalDamageInAir int32

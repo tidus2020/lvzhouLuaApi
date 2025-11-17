@@ -1,0 +1,5 @@
+---@class FShootNetRecordItem
+---@field RecordWorldTime float
+---@field RecordPingValue float
+---@field PrePingValue float
+---@field bDiscard bool

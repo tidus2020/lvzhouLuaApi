@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEscapeWhenGameEndBroadcast
+---@field Add:fun(Callback:fun(bIsPlayerAlive:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsPlayerAlive:bool),DelegateWrapper:UObject)

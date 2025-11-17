@@ -1,0 +1,2 @@
+---@class FAddonParameterBase
+---@field ParameterName FName

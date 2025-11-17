@@ -1,0 +1,10 @@
+---@class EDepositMLAIType
+---@field Default int32
+---@field DEPOSIT_BY_TELEPORT int32
+---@field DEPOSIT_IN_SITU int32
+---@field GET_CLOSE_DELIVERY_TARGET int32
+---@field GET_CLOSE_TO_PLAYER int32
+---@field DEPOSIT_WHEN_BINDING int32
+---@field DEPOSIT_WHEN_BORN int32
+---@field DEPOSIT_WHEN_INFIGHTING int32
+---@field DEPOSIT_WHEN_SPAWN_AI int32

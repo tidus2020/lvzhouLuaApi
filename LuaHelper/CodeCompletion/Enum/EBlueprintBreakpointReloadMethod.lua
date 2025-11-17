@@ -1,0 +1,4 @@
+---@class EBlueprintBreakpointReloadMethod
+---@field RestoreAll int32
+---@field RestoreAllAndDisable int32
+---@field DiscardAll int32

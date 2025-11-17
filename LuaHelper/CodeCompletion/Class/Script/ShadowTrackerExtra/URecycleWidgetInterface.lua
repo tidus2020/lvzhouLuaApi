@@ -1,0 +1,3 @@
+---@class URecycleWidgetInterface:UInterface
+---@field OnWidgetUnRecycle:fun()
+---@field OnWidgetRecycle:fun()

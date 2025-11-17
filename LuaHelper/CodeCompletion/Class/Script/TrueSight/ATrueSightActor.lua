@@ -1,0 +1,3 @@
+---@class ATrueSightActor:AActor
+---@field AntiCheatStargetyComponent UTrueSightAntiCheatStragetyComponent
+---@field ShelterKillStargetyComponent UTrueSightShelterKillStargetyComponent

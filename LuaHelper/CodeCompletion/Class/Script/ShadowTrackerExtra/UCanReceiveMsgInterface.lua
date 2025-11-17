@@ -1,0 +1,2 @@
+---@class UCanReceiveMsgInterface:UInterface
+---@field CastMsg:fun(msg:FString):FString

@@ -1,0 +1,4 @@
+---@class UBTTaskNode_DirectedBuilding:UBTTaskNode
+---@field BuildID int32
+---@field BuildDir EBuildingDirection
+---@field BuildDistOffset float

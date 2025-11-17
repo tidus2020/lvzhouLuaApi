@@ -1,0 +1,10 @@
+---@class ESkillEndConditionType
+---@field ESECT_MyHP int32
+---@field ESECT_MyHPAndSD int32
+---@field ESECT_FrinedHP int32
+---@field ESECT_ExistsEnemy int32
+---@field ESECT_ExistsEnemy2 int32
+---@field ESECT_ExistsEnemyAndFriends int32
+---@field ESECT_AnyTime int32
+---@field ESECT_None int32
+---@field ESECT_MAX int32

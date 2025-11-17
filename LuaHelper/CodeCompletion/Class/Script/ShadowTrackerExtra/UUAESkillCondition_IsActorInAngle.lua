@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_IsActorInAngle:UUAESkillCondition
+---@field ActorPicker UUAESkillPicker
+---@field MinAllowYawAngle float
+---@field MaxAllowYawAngle float

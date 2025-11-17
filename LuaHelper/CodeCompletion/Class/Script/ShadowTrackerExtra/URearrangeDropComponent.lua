@@ -1,0 +1,12 @@
+---@class URearrangeDropComponent:UBoxComponent
+---@field TraceGroundPoint:fun(Start:FVector,End:FVector,HitInfo:FHitResult,IgnoreActors:ULuaArrayHelper,bForceStatic:bool):bool,FHitResult
+---@field DebugDrawCornerBox:fun(Time:float,Color:FColor,Thick:float,DrawBoundBox:bool)
+---@field GetCornerLocationWithTransform:fun(LeftTopUp:FVector,RightTopUp:FVector,LeftBottomUp:FVector,RightBottomUp:FVector,LeftTopDown:FVector,RightTopDown:FVector,LeftBottomDown:FVector,RightBottomDown:FVector):FVector:FVector:FVector:FVector:FVector:FVector:FVector:FVector
+---@field CalculateRealRangeBox:fun()
+---@field CheckPointIsInRealRangeBox:fun(Point:FVector):bool
+---@field RearrangeDropLocation:fun(InDropLocation:FVector):FVector
+---@field DropStrategyTemplate UClass
+---@field DebugDrawTime float
+---@field RealRangeBox FRealRangeBox
+---@field RearrangeHitResult FHitResult
+---@field DropStrategyInstance URearrangeDropStrategyBase

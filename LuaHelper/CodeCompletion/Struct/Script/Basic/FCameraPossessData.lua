@@ -1,0 +1,8 @@
+---@class FCameraPossessData
+---@field PossessName FName
+---@field OverridePossessNameList ULuaArrayHelper
+---@field DefaultCameraData FCameraModifyData
+---@field StaticCameraModifyDataList ULuaArrayHelper
+---@field DynamicCameraModifyDataList ULuaArrayHelper
+---@field bDestroyStaticCameraComponents bool
+---@field StaticCameraAndSpringArm ULuaArrayHelper

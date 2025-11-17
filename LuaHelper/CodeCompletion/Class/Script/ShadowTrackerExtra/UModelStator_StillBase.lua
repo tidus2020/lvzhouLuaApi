@@ -1,0 +1,2 @@
+---@class UModelStator_StillBase:UModelStatorBase
+---@field DecideBadPositionLockTime float

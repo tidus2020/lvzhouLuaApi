@@ -1,0 +1,9 @@
+---@class ASelectBuildActor:AActor
+---@field SetIsPlacementEnable:fun(val:bool)
+---@field GetIsPlacementEnable:fun():bool
+---@field GetSelectBuildEffect:fun():UParticleSystemComponent
+---@field OnParticleLoaded:fun()
+---@field IsCurrentPlacementEnable:fun():bool
+---@field SetSelectActorTemplate:fun(Template:UParticleSystem,RelativeOffset:FTransform)
+---@field SetSelectActorPlacementEnable:fun(PlacementEnable:bool,IsVisible:bool,ParticleValue:int32)
+---@field SelectBuildEffect UParticleSystemComponent

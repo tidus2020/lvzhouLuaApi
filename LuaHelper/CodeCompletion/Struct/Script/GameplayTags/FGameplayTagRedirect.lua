@@ -1,0 +1,3 @@
+---@class FGameplayTagRedirect
+---@field OldTagName FName
+---@field NewTagName FName

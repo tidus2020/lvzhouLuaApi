@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomeTeamChangedDelegate
+---@field Add:fun(Callback:fun(NewTeamID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewTeamID:uint64),DelegateWrapper:UObject)

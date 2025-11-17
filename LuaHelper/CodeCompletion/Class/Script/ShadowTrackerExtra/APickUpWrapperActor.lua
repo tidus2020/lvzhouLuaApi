@@ -1,0 +1,191 @@
+---@class APickUpWrapperActor:AUAENetActor
+---@field GeneratePreciseInteractBehavior:fun()
+---@field CheckMeshCulling:fun()
+---@field GetLuaModule:fun():FString
+---@field ShowTeammateForbidEndTimeWidget:fun()
+---@field OnRep_ShowTeammateForbidEndTime:fun()
+---@field RemoveEscapeForbidTeammatePickup:fun()
+---@field EscapeForbidTeammatePickup:fun(InPlayerKey:int64)
+---@field TakeRepOnceAttachment:fun()
+---@field OnLoadNewGroundEffect:fun(GroundEffectPath:FSoftObjectPath)
+---@field OnLoadNewTrailEffect:fun(TrailEffectPath:FSoftObjectPath)
+---@field GetNewGroundEffect:fun(bTryLoad:bool):UParticleSystem
+---@field GetNewTrailEffect:fun(bTryLoad:bool):UParticleSystem
+---@field OnLoadRarelevelEffect:fun(InRarelevelEffectPath:FSoftObjectPath)
+---@field ClearRareLevelEffect:fun(InDefineIds:ULuaArrayHelper)
+---@field ShowRareLevelEffect:fun(InDefineIds:ULuaArrayHelper)
+---@field OnPostSetActorHiddenInGame:fun(bNewHidden:bool)
+---@field SetPerformanceInfo:fun(InPerformanceInfo:FDropItemPerformanceInfo)
+---@field SetDropLocation:fun(bUseCurve:bool,GroupID:int32,StartLoc:FVector,EndLoc:FVector)
+---@field AddToRegionBasedNetConsideration:fun()
+---@field RPC_Broadcast_NotifyAllClientsModifySavedAdditionalDataList:fun(DataList:ULuaArrayHelper)
+---@field SetAttachedInfo:fun(targetActor:AActor,DetachLocation:FVector,locationRule:EAttachmentRule,rotationRule:EAttachmentRule,scaleRule:EAttachmentRule,bWeldSimulatedBodies:bool,socketName:FName)
+---@field SetActorAttachTo:fun(targetActor:AActor,locationRule:EAttachmentRule,rotationRule:EAttachmentRule,scaleRule:EAttachmentRule,bWeldSimulatedBodies:bool,socketName:FName)
+---@field SetActorToGround:fun(ignoreActor:AActor)
+---@field ToggoleGroundEffectOnServer:fun(bShow:bool,Time:float,bUseDefaultGroundEffect:bool)
+---@field CheckCanBePickedUp:fun(Picker:AActor,AdditionalParam:int32):bool
+---@field SetBeenCarried:fun(bInBeenCarried:bool)
+---@field LoadLightBeam:fun(bShowParticle:bool,bForceLight:bool)
+---@field OnAsyncLoadLightBeam:fun(_softPath:FSoftObjectPath,bShowParticle:bool)
+---@field OnRep_ProtectType:fun()
+---@field OnRep_KeyProtectEndTime:fun()
+---@field OnRep_NotAllowPickEndTime:fun()
+---@field OnRep_NotAllowPlayerKey:fun()
+---@field OnRep_OwnerPlayerKey:fun()
+---@field ServerSetOpenProtect:fun(PlayerController:AUAEPlayerController)
+---@field SetOpenProtectTimerHandle:fun()
+---@field SetNotOpenProtectTimerHandle:fun()
+---@field ClearNotAllowPlayerKey:fun()
+---@field SetNotAllowPlayerKey:fun(InNotAllowPlayerKey:ULuaArrayHelper)
+---@field OnRep_HiddenByPickUp:fun(bOldVal:bool)
+---@field SetOwnerPlayerKey:fun(InPlayerKey:int64)
+---@field UpdateAdditionalDataListOnServerAfterSpawn:fun(DataList:ULuaArrayHelper)
+---@field ToDetailString:fun():FString
+---@field GetNetGUIDOffsetValue:fun():int32
+---@field ForceNetUpdate:fun()
+---@field FinishedPickUpOnServer_BP:fun(BackpackComp:UBackpackComponent,PickupCount:int32)
+---@field GetDataList:fun():ULuaArrayHelper
+---@field CheckPickUpDataIsWeaponAccessory:fun():bool
+---@field CheckPickUpDataIsWeapon:fun():bool
+---@field AddAdditionalDataListOnServerAfterSpawn:fun(DataList:ULuaArrayHelper)
+---@field SetCountOnServerAfterSpawn:fun(_Count:int32)
+---@field IsLifeSpanBlackListItem:fun():bool
+---@field MarkDroppedTime:fun()
+---@field MarkDroppedPlayer:fun(PC:AUAEPlayerController)
+---@field MarkIsDropedByPlayerOnServer:fun(Ret:bool,AttachTarget:AActor,AttachComponent:UPrimitiveComponent)
+---@field GetWrapperDefineID:fun(AdditionalParam:int32):FItemDefineID
+---@field ModifyData:fun(_Count:int32)
+---@field SetDefineID:fun(DID:FItemDefineID)
+---@field ShowMesh:fun(bShow:bool)
+---@field BPDoPickUp:fun(PickUpOwner:AActor,AdditionalParam:int32,pickCount:int32)
+---@field DoPickUp:fun(PickUpOwner:AActor,AdditionalParam:int32,pickCount:int32)
+---@field GetHasBeenPickedUp:fun():bool
+---@field BPOnRecycled:fun()
+---@field BPOnRespawned:fun()
+---@field GetKeyProtectEndTime:fun():float
+---@field SetKeyProtectEndTime:fun(ProtectTime:float)
+---@field CheckProtectType:fun(Type:EPickupWrapperProtectType,Character:ASTExtraBaseCharacter,PickupWrapperProcect:FPickupWrapperProcectBase):bool,FPickupWrapperProcectBase
+---@field OnProtectTypeTimerExpired:fun(Type:EPickupWrapperProtectType)
+---@field ClearAllProtectTypeTimers:fun()
+---@field IsProtectTypeActive:fun(Type:EPickupWrapperProtectType,OutRemainingTime:float):bool,float
+---@field RemoveProtectTypeWithTimer:fun(Type:EPickupWrapperProtectType)
+---@field AddProtectTypeWithTimer:fun(Type:EPickupWrapperProtectType,Duration:float,bForceOverride:bool)
+---@field RemoveProtectType:fun(Type:EPickupWrapperProtectType)
+---@field AddProtectType:fun(Type:EPickupWrapperProtectType)
+---@field OnPickUpActorRecycleDelegate__DelegateSignature:fun(RecycleActor:AActor)
+---@field ServerSavedAdditionalDataListChangeDelegate__DelegateSignature:fun()
+---@field PickUpProtectTypeChangeDelegate__DelegateSignature:fun()
+---@field ClientNotAllowPickEndTimeChange__DelegateSignature:fun()
+---@field ClientNotAllowPlayerKeyChange__DelegateSignature:fun()
+---@field ClientOwnerPlayerKeyChange__DelegateSignature:fun()
+---@field ClientSavedAdditionalDataListChangeDelegate__DelegateSignature:fun()
+---@field PickUpWrapperDestroy__DelegateSignature:fun()
+---@field PickUpWrapperShow__DelegateSignature:fun()
+---@field PickUpWrapperHide__DelegateSignature:fun(InRefreshTimeStamp:float)
+---@field OnWrapperPickedDelegate__DelegateSignature:fun()
+---@field bPickCheckDisUseCustomPickUpRadius bool
+---@field CustomPickUpRadius float
+---@field CustomPickUpZLimit float
+---@field bClientEnableMarkHasBeenPickedUp bool
+---@field IsDefineIDInitialOnly bool
+---@field bDestroyStaticMeshComponentDs bool
+---@field DefineID FItemDefineID
+---@field Count int32
+---@field bHasBeenPickedUp bool
+---@field bDSPickUpFailed bool
+---@field bIsInBox bool
+---@field bIsInAirDropBox bool
+---@field bDropedByPlayer bool
+---@field OwnerName FName
+---@field OwnerUniqueID uint32
+---@field CauserTeamID int32
+---@field NotAllowPlayerKey ULuaArrayHelper
+---@field NotAllowPickEndTime float
+---@field KeyProtectEndTime float
+---@field CareProtectItemSubID ULuaArrayHelper
+---@field LastDroppedTime float
+---@field AttachedActor AActor
+---@field SavedAdditionalDataList ULuaArrayHelper
+---@field bIsTrainingMode bool
+---@field TrainingModePickUpColdCD float
+---@field bUseCustomTrainingModePickUpColdCD bool
+---@field bEnableTrainingModeRefresh bool
+---@field TrainingModeDropLifeTime float
+---@field bEnableNewReplicationHiddenControl bool
+---@field bHiddenByPickUp bool
+---@field bUseRegionBasedNetConsideration uint8
+---@field bForceRelevantForNetworkRepays uint8
+---@field bOnRepCountInBP uint8
+---@field PedestalClassPath FString
+---@field DefaultObjectPoolSize int32
+---@field DefaultObjectPoolCleanupTime int32
+---@field RootMeshComp UStaticMeshComponent
+---@field IsAdditionalDataInitialOnly bool
+---@field UITipsPostNameInfoID_PickUp int32
+---@field bPostNetChangeUIDirty bool
+---@field SpawnTime float
+---@field bCanBePickedUp bool
+---@field BisUseOwnerCheck bool
+---@field BisUseOwnerByNotTeammateCheck bool
+---@field BisUseNotAllowCheck bool
+---@field OwnerPlayerKey int64
+---@field NotOpenProtectTime int32
+---@field OpenProtectTime int32
+---@field BisIsOpenPropect bool
+---@field ProtectSetting FPickupProtectSetting
+---@field ProtectType ULuaArrayHelper
+---@field ProtectTypeTimerMap ULuaMapHelper
+---@field OpenTimeProtectHandle FTimerHandle
+---@field NotOpenTimeProtectHandle FTimerHandle
+---@field ClientOwnerPlayerKeyChange ULuaMulticastDelegateClientOwnerPlayerKeyChange
+---@field ClientNotAllowPlayerKeyChange ULuaMulticastDelegateClientNotAllowPlayerKeyChange
+---@field ClientNotAllowPickEndTimeChange ULuaMulticastDelegateClientNotAllowPickEndTimeChange
+---@field ClientKeyProtectEndTimeChange ULuaMulticastDelegateClientKeyProtectEndTimeChange
+---@field ClientPickUpProtectTypeChange ULuaMulticastDelegateClientPickUpProtectTypeChange
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType
+---@field CheckMeshCullingDis float
+---@field LightBeamConfig FSoftObjectPath
+---@field LightBeamSpawnRelatedPosition FVector
+---@field LightBeamComonent UParticleSystemComponent
+---@field bRecycled bool
+---@field bBeenCarried bool
+---@field TargetPlayer ASTExtraBaseCharacter
+---@field bApplyPickUpTrace bool
+---@field DropGroundEffectInfo FDropGroundEffectInfo
+---@field bInitialShowGroundEffect bool
+---@field InitialShowGroundEffectTime float
+---@field DropTrailEffectInfo FDropGroundEffectInfo
+---@field DropGroundEffectComp UParticleSystemComponent
+---@field UGC_PickUpWrapperHideDelegate ULuaMulticastDelegateUGC_PickUpWrapperHideDelegate @生效范围:SC;可拾取道具隐藏事件委托;@param CurTime 当前时间
+---@field UGC_PickUpWrapperShowDelegate ULuaMulticastDelegateUGC_PickUpWrapperShowDelegate @生效范围:S;可拾取道具显示事件委托
+---@field UGC_PickUpWrapperDestroyDelegate ULuaMulticastDelegateUGC_PickUpWrapperDestroyDelegate @生效范围:SC;可拾取道具销毁事件委托
+---@field OnPickUpWrapperRecycled ULuaMulticastDelegateOnPickUpWrapperRecycled
+---@field LightBeamLiftSpan float
+---@field ClientSavedAdditionalDataListChangeDelegate ULuaMulticastDelegateClientSavedAdditionalDataListChangeDelegate
+---@field ServerSavedAdditionalDataListChangeDelegate ULuaMulticastDelegateServerSavedAdditionalDataListChangeDelegate
+---@field TriggerHost UObject
+---@field TriggerHostActor UObject
+---@field bUseDropCurve bool
+---@field DropGroupID int32
+---@field DropStartLocation FVector
+---@field PerformanceInfo FDropItemPerformanceInfo
+---@field bOnceRelevant bool
+---@field bNeedShowRareEff bool
+---@field SyncLoadRareEff bool
+---@field RareEffRelatedPosition FVector
+---@field RareLevelEffectComp UParticleSystemComponent
+---@field bHasClearedRareLevelEffect bool
+---@field PickupAsyncReplicatedActorSpawnDistA float
+---@field PickupAsyncReplicatedActorSpawnDistB float
+---@field LastRareLevel int32
+---@field NewTrailEffect UParticleSystem
+---@field NewGroundEffect UParticleSystem
+---@field NewTrailEffectCache UParticleSystem
+---@field NewGroundEffectCache UParticleSystem
+---@field ShowTeammateForbidEndTime float
+---@field ReplicateModifiersComponent UReplicateModifiersComponent
+---@field PickUpGenerationDetail FPickUpGenerationDetail
+---@field UGCItemInstanceDataReplicateComponentClass FString
+---@field ItemInstanceDataReplicateComponent UItemInstanceDataReplicateComponent
+---@field RepNewLocationOnce FVector
+---@field PickUpAction FInteractBehaviorWrapper

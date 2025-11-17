@@ -1,0 +1,3 @@
+---@class FTypeStruct
+---@field Type1 EType
+---@field Type2 EType

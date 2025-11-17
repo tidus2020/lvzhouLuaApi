@@ -1,0 +1,5 @@
+---@class FReplicatedParachuteState
+---@field ThrottleInput float
+---@field SteerInput float
+---@field State int8
+---@field ControlRotation FRotator

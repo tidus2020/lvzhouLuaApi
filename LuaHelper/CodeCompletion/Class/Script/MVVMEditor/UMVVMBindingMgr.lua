@@ -1,0 +1,2 @@
+---@class UMVVMBindingMgr:UObject
+---@field BindingProxys ULuaMapHelper

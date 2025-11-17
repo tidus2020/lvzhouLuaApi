@@ -1,0 +1,5 @@
+---@class FRCRCheckBoxData
+---@field RCRBoxIndex int32
+---@field RCRBoxName FString
+---@field Box FBox
+---@field GapDistance float

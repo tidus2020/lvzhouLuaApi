@@ -1,0 +1,18 @@
+---@class EControllerHand
+---@field Left int32
+---@field Right int32
+---@field AnyHand int32
+---@field Pad int32
+---@field ExternalCamera int32
+---@field Gun int32
+---@field Special_1 int32
+---@field Special_2 int32
+---@field Special_3 int32
+---@field Special_4 int32
+---@field Special_5 int32
+---@field Special_6 int32
+---@field Special_7 int32
+---@field Special_8 int32
+---@field Special_9 int32
+---@field Special_10 int32
+---@field Special_11 int32

@@ -1,0 +1,13 @@
+---@class ARecyclablePickupItem:AUAERegionActor
+---@field OnItemPicked:fun()
+---@field OnReceiveItemBegin:fun()
+---@field OnReceiveItemEnd:fun()
+---@field DestoryRecyclePickupActor:fun()
+---@field OnRep_Picked:fun()
+---@field FinishPickedUp:fun()
+---@field CanBePicked:fun():bool
+---@field bPicked bool
+---@field AnimationTime float
+---@field DefaultObjectPoolSize int32
+---@field DefaultObjectPoolCleanupTime int32
+---@field OnFinishPickedUp ULuaMulticastDelegateOnFinishPickedUp

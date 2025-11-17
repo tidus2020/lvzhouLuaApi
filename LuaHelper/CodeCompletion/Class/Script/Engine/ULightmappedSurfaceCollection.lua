@@ -1,0 +1,3 @@
+---@class ULightmappedSurfaceCollection:UObject
+---@field SourceModel UModel
+---@field Surfaces ULuaArrayHelper

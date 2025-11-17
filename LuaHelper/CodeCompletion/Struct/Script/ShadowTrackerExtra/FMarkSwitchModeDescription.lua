@@ -1,0 +1,3 @@
+---@class FMarkSwitchModeDescription
+---@field ModeUIStr FString
+---@field CheckBoxStr FText

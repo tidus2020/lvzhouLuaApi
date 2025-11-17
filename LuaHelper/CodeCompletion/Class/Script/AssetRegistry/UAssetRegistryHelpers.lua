@@ -1,0 +1,14 @@
+---@class UAssetRegistryHelpers:UObject
+---@field SetFilterTagsAndValues fun(InFilter:FARFilter,InTagsAndValues:ULuaArrayHelper):FARFilter
+---@field GetTagValue fun(InAssetData:FAssetData,InTagName:FName,OutTagValue:FString):bool,FString
+---@field GetExportTextName fun(InAssetData:FAssetData):FString
+---@field IsAssetLoaded fun(InAssetData:FAssetData):bool
+---@field GetAsset fun(InAssetData:FAssetData):UObject
+---@field GetClass fun(InAssetData:FAssetData):UClass
+---@field ToSoftObjectPath fun(InAssetData:FAssetData):FSoftObjectPath
+---@field GetFullName fun(InAssetData:FAssetData):FString
+---@field IsRedirector fun(InAssetData:FAssetData):bool
+---@field IsUAsset fun(InAssetData:FAssetData):bool
+---@field IsValid fun(InAssetData:FAssetData):bool
+---@field CreateAssetData fun(InAsset:UObject,bAllowBlueprintClass:bool):FAssetData
+---@field GetAssetRegistry fun():TScriptInterface

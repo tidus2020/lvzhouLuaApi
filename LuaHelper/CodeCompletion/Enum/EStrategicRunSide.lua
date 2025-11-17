@@ -1,0 +1,4 @@
+---@class EStrategicRunSide
+---@field Client int32
+---@field Server int32
+---@field All int32

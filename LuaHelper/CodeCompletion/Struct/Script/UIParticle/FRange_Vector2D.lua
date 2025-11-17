@@ -1,0 +1,4 @@
+---@class FRange_Vector2D
+---@field Min FVector2D
+---@field Max FVector2D
+---@field RandomKey_X_Y bool

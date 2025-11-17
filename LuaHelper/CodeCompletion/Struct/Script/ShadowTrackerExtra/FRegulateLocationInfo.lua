@@ -1,0 +1,3 @@
+---@class FRegulateLocationInfo
+---@field Location FVector_NetQuantize
+---@field count int32

@@ -1,0 +1,18 @@
+---@class USupportRepProjectileMovement:UProjectileMovementComponent
+---@field Client_DrawSphereFromServer:fun(Location:FVector)
+---@field StopSimulating:fun(HitResult:FHitResult)
+---@field IsAuthority:fun():bool
+---@field AddVelocity:fun(NewVelocity:FVector,bOverrideXY:bool,bOverrideZ:bool)
+---@field AddImpulse:fun(Impulse:FVector,bOverrideXY:bool,bOverrideZ:bool)
+---@field ShootToPoint:fun(TargetLocation:FVector,TossSpeed:float)
+---@field OnRep_RepProjectileMovement:fun()
+---@field OnRep_ShootVelocity:fun()
+---@field bResetUpdateComponentOnStop bool
+---@field OnShootProjectile ULuaMulticastDelegateOnShootProjectile
+---@field bRepProjectileMovement bool
+---@field bClientOverrideVelocityOnRepImmediately bool
+---@field RepProjectileMovement FRepProjectileMovement
+---@field ShootVelocity FVector
+---@field bDrawSphere bool
+---@field DrawSphereRadius float
+---@field DebugSphereLifeTime float

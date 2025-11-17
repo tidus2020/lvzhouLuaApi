@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEnterOrLeaveFlyingVehicle
+---@field Add:fun(Callback:fun(BoolInput:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BoolInput:bool),DelegateWrapper:UObject)

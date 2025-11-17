@@ -1,0 +1,5 @@
+---@class FThrowEventData
+---@field ServerInstanceID int32
+---@field ClientInstanceID int32
+---@field ClientLoc FVector
+---@field ClientDirection FVector

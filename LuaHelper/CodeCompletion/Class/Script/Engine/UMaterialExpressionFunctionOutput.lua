@@ -1,0 +1,7 @@
+---@class UMaterialExpressionFunctionOutput:UMaterialExpression
+---@field OutputName FString
+---@field Description FString
+---@field SortPriority int32
+---@field A FExpressionInput
+---@field bLastPreviewed uint8
+---@field Id FGuid

@@ -1,0 +1,5 @@
+---@class FRevivalSaveItemLimitInfo
+---@field ItemID int32
+---@field MinLimit int32
+---@field Ratio_Min float
+---@field Ratio_Max float

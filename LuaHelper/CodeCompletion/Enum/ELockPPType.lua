@@ -1,0 +1,3 @@
+---@class ELockPPType
+---@field ELPPT_FPP int32
+---@field ELPPT_TPP int32

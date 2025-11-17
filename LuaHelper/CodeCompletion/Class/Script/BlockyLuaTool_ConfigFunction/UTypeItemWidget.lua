@@ -1,0 +1,4 @@
+---@class UTypeItemWidget:UUserWidget
+---@field TextBlock_ItemName UTextBlock
+---@field Button_Seleted UButton
+---@field Border_SeletedBG UBorder

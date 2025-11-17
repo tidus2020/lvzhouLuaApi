@@ -1,0 +1,2 @@
+---@class FSecondLevelCheckShapeBlockConfig
+---@field ShapeIndices ULuaArrayHelper

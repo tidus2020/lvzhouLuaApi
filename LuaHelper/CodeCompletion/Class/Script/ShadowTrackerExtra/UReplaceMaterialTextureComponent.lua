@@ -1,0 +1,12 @@
+---@class UReplaceMaterialTextureComponent:UActorComponent
+---@field ChangeReplaceParams:fun(ComponentTag:FName,MaterialName:FName,TexturesName:FName)
+---@field ReplaceTexture:fun(Texture:UTexture2D)
+---@field OnRequestImgSuccess:fun(Texture:UTexture2D,RequestedURL:FString)
+---@field OnRep_TexthureHttpURL:fun()
+---@field ShouldReplace:fun():bool
+---@field Id int32
+---@field ReplaceComponentTag FName
+---@field ReplaceMaterialName FName
+---@field ReplaceTexturesName FName
+---@field TextureHttpURL FString
+---@field bOnlyVisibleToObserver bool

@@ -1,0 +1,2 @@
+---@class ULobbyVehicleDeadBoxEntity:ULobbyModelDeadBoxShowEntity
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)

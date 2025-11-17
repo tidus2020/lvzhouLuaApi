@@ -1,0 +1,5 @@
+---@class EImpactDamageOverride
+---@field IDO_None int32
+---@field IDO_On int32
+---@field IDO_Off int32
+---@field IDO_MAX int32

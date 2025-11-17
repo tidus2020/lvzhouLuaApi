@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateShowTipsDelegate
+---@field Add:fun(Callback:fun(TipsStr:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TipsStr:FString),DelegateWrapper:UObject)

@@ -1,0 +1,10 @@
+---@class UMultipleCheckClickActorComponent:UClickActorComponentBase
+---@field AddCheckComponent:fun(NewCheckComponent:UShapeComponent)
+---@field HandleDisable:fun()
+---@field HandleEnable:fun()
+---@field CheckDelta float
+---@field MaxTimeToSplitCheckProcess int32
+---@field CheckComponentList ULuaArrayHelper
+---@field CurrentQueryIndex int32
+---@field ActualCheckDelta float
+---@field EachTickQueryNum int32

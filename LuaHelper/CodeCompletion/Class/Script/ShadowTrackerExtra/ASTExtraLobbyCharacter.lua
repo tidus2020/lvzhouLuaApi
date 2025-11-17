@@ -1,0 +1,256 @@
+---@class ASTExtraLobbyCharacter:ACharacter
+---@field SetbLockToDisassemblingState:fun(bLock:bool)
+---@field GetCurAvatarHandleBySlot:fun(InSlotType:EAvatarSlotType):UBackpackAvatarHandle
+---@field GetCurAvatarIdBySlot:fun(InSlotType:EAvatarSlotType):int32
+---@field EndNotifyState:fun()
+---@field IsInSpIdleMode:fun():bool
+---@field CanEnableRandomIdleMode:fun():bool
+---@field AvatarLogicRandom_UpdateAvatarRandomIdleConfig:fun()
+---@field AvatarLogicRandom_UpdateSlotRandomIdle:fun(SlotId:int32)
+---@field AvatarLogicRandom_IdleTickFunc:fun(DeltaTime:float)
+---@field GetAvatarLogicRandomIdlePtr:fun():ULobbyAvatarLogic_RandomIdle
+---@field RefreshWeaponAttachMeshAfterAvatarChange:fun(InClothHandle:UBackpackAvatarHandle)
+---@field GetRetargetMesh:fun():UMeshComponent
+---@field TrySwitchLobbyEmotePlayAdaptOn:fun(InAnimIns:UAnimInstance)
+---@field GetLobbyPlayEmoteComponent:fun():ULobbyPlayEmoteComponent
+---@field GetLobbyCharacterPhysicsAlphaMgr:fun():ULobbyCharacterPhysicsAlphaMgr
+---@field GetGalaxyComponent:fun():UGalaxyFaceUtils
+---@field GetAvatarComponent:fun():UCharacterAvatarComponent
+---@field GetLobbyModelFeatureConfigComp:fun():ULobbyModelFeatureConfigComp
+---@field ClearAllParticleAbility:fun()
+---@field ReactiveParticleAbility:fun(ResId:int32,bForceReactivate:bool)
+---@field DeactiveParticleAbility:fun(ResId:int32)
+---@field UnEquipParticleAbilityByResId:fun(ResId:int32)
+---@field EquipParticleAbilityByResId:fun(ResId:int32,CurHandle:UBackpackCharacterGeneralEffectAbilityHandle)
+---@field CheckCurAvatarNeedResetRedWeaponAnimPosition:fun():bool
+---@field ReSetRedWeaponIdleAnimPosition:fun(NodeTag:FName,Position:float)
+---@field AttachOtherHandMeshToSocket:fun(InWeapon:ASTExtraWeapon):bool
+---@field GetWingAnimInstances:fun():ULuaArrayHelper
+---@field GetSoundComponent:fun():UAkComponent
+---@field DoSwitchAvatar:fun(TempUID:FString,TempAvatarSuitID:int32,TempAvatarIDList:ULuaArrayHelper,TempPlayMontageAvatarList:ULuaArrayHelper)
+---@field SwitchAvatar:fun(TempUID:FString,TempAvatarSuitID:int32,TempAvatarIDList:ULuaArrayHelper,TempPlayMontageAvatarList:ULuaArrayHelper)
+---@field GetCurrentVisibleWeapon:fun():ASTExtraWeapon
+---@field RefreshAllSlotRelativeTrans:fun(CurWeapon:ASTExtraWeapon)
+---@field SetWeaponSlotPartRelativeTrans:fun(CurWeapon:ASTExtraWeapon,ResId:int32,InTrans:FTransform)
+---@field GetWeaponSlotPartRelativeTrans:fun(CurWeapon:ASTExtraWeapon,ResId:int32):FTransform
+---@field OnFpsChanged:fun()
+---@field UpdateCurrentRotateThreshold:fun(AvatarHandle:UBackpackAvatarHandle)
+---@field UpdateExtraPartIdleAnim:fun(SlotType:int32)
+---@field GetAvatarBehaviorFeatureAnimInstanceBySlotId:fun(SlotId:int32):ULuaMapHelper
+---@field GetPawnAnimInstance:fun():ULobbyPawnAnimInstance
+---@field GetBaseWeaponId:fun(WeaponSkinId:int32):int32
+---@field IsGripWeaponIdleExsit:fun():bool
+---@field OnRepAsyncSetCharacterGripWeaponIdle:fun(bForceClose:bool)
+---@field SetCharacterGripWeaponIdle:fun(bForceClose:bool)
+---@field EnableGripWingRedWeaponIdleOrDisable:fun(EnableOrNot:bool,IdleTypeConfig:FGripWeaponIdleTypeConfig)
+---@field GetLOD00State:fun():bool
+---@field RemoveAvatarAnimBP:fun()
+---@field CheckIsPinchFace:fun():bool
+---@field CheckPinchFaceBlockedAndAvatarName:fun():FString
+---@field ClearCurCharacterFacialEmote:fun()
+---@field SetCurCharacterFacialEmoteByIndex:fun(FacialEmoteIndex:int32)
+---@field GetCharacterRootTrans:fun(bUpdateRotator:bool):FTransform
+---@field UpdateCharacterRootTrans:fun(bUpdateRotator:bool)
+---@field UsedCharacterIdArrayAddItem:fun(Item:FString)
+---@field SetupMeshComp:fun(InMeshComp:UMeshComponent):UMeshComponent
+---@field ClearAllTimerAndParticle:fun()
+---@field ClearEffectWithoutPhysicsAlphaControll:fun()
+---@field SetCharacterShow:fun()
+---@field SetCharacterHide:fun()
+---@field ClearMontageParticle:fun()
+---@field ClearMagicEmoteEffect:fun()
+---@field StopEmoteBondageEffect:fun(BeUsedCharacterId:ULuaArrayHelper,InFromWho:ASTExtraLobbyCharacter)
+---@field BroadCastStopBondageEffectDelegate:fun()
+---@field TryLoadAndSpawnParticle:fun(Path:FString,ParticleTrans:FTransform,InFromWho:ASTExtraLobbyCharacter)
+---@field MagicEmoteEventBroadcastAndSetTimer:fun(BeUsedCharacterId:ULuaArrayHelper,EventType:int32,EffectId:int32,ExsitTime:float,AdvanceTime:float)
+---@field MagicEmoteEventBroadcast:fun(BeUsedCharacterId:ULuaArrayHelper,EventType:int32,EffectId:int32)
+---@field LoadAndSpawnAfterChangeParticle:fun(Path:FString,AfterChangeSmokeParticleOffsetString:FString)
+---@field MagicSpawnModel:fun(MeshPath:FString,AnimPath:FString,MeshOffset:FTransform,ModelTime:float,TurnBackSmokeAdvenceTime:float,BeUsedCharacterId:ULuaArrayHelper,EffectID:int32,InFromWho:ASTExtraLobbyCharacter)
+---@field LoadAndSpawnSelectParticle:fun(Path:FString,ParticleTrans:FTransform)
+---@field String2Trans:fun(InStr:FString):FTransform
+---@field MagicEmoteEventFunc:fun(BeUsedCharacterArray:ULuaArrayHelper,EventType:int32,EffectId:int32,InFromWho:ASTExtraLobbyCharacter)
+---@field TriggerRestMagicEmote:fun()
+---@field TriggerBeUsedCharacterMagicEmote:fun()
+---@field SetSingleSlotAlpha:fun(SlotID:int32,InAlpha:float,bIsImmediately:bool)
+---@field SetAllSlotAlpha:fun(InAlpha:float,bIsImmediately:bool,InAlphaState:EAlphaStateEnum)
+---@field SetTheseSlotAnimInstanceIdleAnim:fun(SlotType:int32,bIsClear:bool)
+---@field GetIsPlayingAnyMontage:fun():bool
+---@field ResetAllPhysics:fun()
+---@field ResetAllAvatarPhysics:fun()
+---@field ResetCharacterPhysics:fun()
+---@field ResetSubAnimInstanceDynamic:fun(InParentAnimIns:UAnimInstance)
+---@field PostProfileShot:fun(TargetFileName:FString):FString
+---@field PreProfileShot:fun()
+---@field ProfileShot:fun()
+---@field ShutdownRenderTarget:fun()
+---@field SetupRenderTarget:fun():bool
+---@field CaptureProfile:fun(bDeferred:bool)
+---@field SetIsMainCharacter:fun(bIsMain:bool)
+---@field SetNeedSyncAnim:fun(bIsNeed:bool)
+---@field GetAnimPoseTagSwitcher:fun(PoseTag:FName):bool
+---@field SetAnimPoseTagSwitcher:fun(PoseTag:FName,bIsOpen:bool)
+---@field ResetLobbyPoseAnimByPosTag:fun(PoseTag:FName,bIsPlay:bool)
+---@field JumpToEmoteSection:fun(SectionName:FName)
+---@field GetCurrentEmoteIgnoreState:fun():bool
+---@field GetCurrentEmoteId:fun():int32
+---@field SetCanTouchRollPawn:fun(bIsCan:bool)
+---@field StopPlayEmoteInterruptBlend:fun()
+---@field StopPlayEmote:fun()
+---@field OnPlayEmote:fun(EmoteId:int32,needIgnoreNotify:bool,bNeedLoop:bool):bool
+---@field OnRotateStoppedEventTrigger:fun()
+---@field OnRotatingEventTrigger:fun()
+---@field OnLobbyResetEventTrigger:fun()
+---@field GetClothAnimInstance:fun():ULuaMapHelper
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackEmoteHandle
+---@field GetWeaponAnimByAnimTypeAndPosType:fun(PosIdx:ELobbyCharacterPosIndex,GenderType:ELobbyCharacterAnimType,WeaponAnimType:int32):UAnimationAsset
+---@field GetCharacterAnimByAnimTypeAndPosType:fun(PosIdx:ELobbyCharacterPosIndex,GenderType:ELobbyCharacterAnimType,WeaponAnimType:int32):UAnimationAsset
+---@field GetSpecialAvatarStyleAnimAssetByGender:fun(GenderType:ELobbyCharacterAnimType):UAnimationAsset
+---@field GetAvatarStyleAnimAssetByGender:fun(GenderType:ELobbyCharacterAnimType,StyleName:FName):UAnimationAsset
+---@field ForceAnimationUpdateAtOnce:fun()
+---@field HandleOnCharAnimLoadingFinished:fun()
+---@field GetWeaponAnimComponent:fun():UAELobbyCharAnimListComp
+---@field IsForceOpenAvatarStylePose:fun(InSystemTag:FString):bool
+---@field IsForceOpenAvatarExclusivePose:fun(InSystemTag:FString):bool
+---@field LobbyHideBoneByAvatarSlot:fun(InBoneName:FName,InIsHide:bool,InSlotTypes:ULuaArrayHelper)
+---@field GetCurBagLevel:fun(IsPlayingMontage:bool):int32
+---@field CheckCurHoldSpecialWeapon:fun()
+---@field TryGetBoneRetargetObj:fun(InSourceObj:UObject):UObject
+---@field RefreshClothAdaptAnimParam:fun()
+---@field RefreshWeaponAdaptAnimParam:fun()
+---@field UnEquipOffhandWeapon:fun(weapon:ASTExtraWeapon,posIndex:int32)
+---@field EquipOffhandWeapon:fun(weapon:ASTExtraWeapon,posIndex:int32)
+---@field UpdateBackWeaponFinalOffset:fun(ConfigMapIn:ULuaMapHelper):bool
+---@field AttachMeshToSocketLobby:fun(weapon:ASTExtraWeapon,PosIndex:int32)
+---@field GetWeaponBackpackAttachSocketName:fun(weapon:ASTExtraWeapon,posIndex:int32):FName
+---@field GetWeaponAttachSocketName:fun(weapon:ASTExtraWeapon,posIndex:int32):FName
+---@field RefreshGripAnim:fun()
+---@field UnEquipOffHandWeaponComponent:fun(WeaponComponent:ASTExtraWeapon,compId:int32,posIndex:int32)
+---@field EquipOffHandWeaponComponent:fun(WeaponComponent:ASTExtraWeapon,compId:int32,posIndex:int32)
+---@field UnEquipWeaponComponent:fun(compId:int32)
+---@field EquipWeaponComponent:fun(compId:int32)
+---@field GetCurrentWeapon:fun():ASTExtraWeapon
+---@field UnEquipWeapon:fun(weapon:ASTExtraWeapon)
+---@field EquipWeapon:fun(weapon:ASTExtraWeapon)
+---@field GetCurWeaponId:fun():int32
+---@field SetLobbyAnimGender:fun(gender:ELobbyCharacterAnimType)
+---@field GetLobbyAnimGender:fun():ELobbyCharacterAnimType
+---@field SetLobbyPosIndexInAvatarScene:fun(pos:int32)
+---@field SetLobbyPosIndex:fun(pos:ELobbyCharacterPosIndex)
+---@field GetLobbyPosIndex:fun():ELobbyCharacterPosIndex
+---@field GetModeAvatarHandle:fun():UBackpackAvatarHandle
+---@field BPOnAvatarEquipedEnd:fun(SlotType:int32,IsEquipped:bool)
+---@field OnAvatarEquiped:fun(SlotType:int32,IsEquipped:bool)
+---@field CallShowWeapon:fun(bshow:bool)
+---@field SetNowInGlideTrail:fun(isIn:bool)
+---@field SetEnableAvatarStylePose:fun(bEnable:bool)
+---@field SetCharSceneType:fun(sceneType:ECharacterShowSceneType)
+---@field GetCharSceneType:fun():ECharacterShowSceneType
+---@field SetLobbyCharacterProperty:fun(sceneType:ECharacterShowSceneType,pos:ELobbyCharacterPosIndex,gender:ELobbyCharacterAnimType)
+---@field lobbyCharacterSceneTypeChangeEvent ULuaMulticastDelegatelobbyCharacterSceneTypeChangeEvent
+---@field bEnableAvatarStylePose bool
+---@field bCurAvatarHasPose bool
+---@field curAvatarStyle FName
+---@field NewBodyWeaponAnimCompTag FName
+---@field CppDsttag FString
+---@field bUseCurWeaponDefineID bool
+---@field bJudgeWeaponIDIgnoreEntity bool
+---@field charSceneType ECharacterShowSceneType
+---@field lobbyPosIdx ELobbyCharacterPosIndex
+---@field localLobbyPos int32
+---@field lobbyCharGenderChangeDelegate ULuaMulticastDelegatelobbyCharGenderChangeDelegate
+---@field CurWeaponCountingInfo FWeaponCountingInfo
+---@field curEquipOffHandWeapon ULuaMapHelper
+---@field LobbyBackWeaponFinalOffsetTransforms ULuaMapHelper
+---@field bUseWingClothBoneRetargetAdapt bool
+---@field SpecialAnimaionWeapons UUAEDataTable
+---@field curEquipWeapon ASTExtraWeapon
+---@field WeaponOwnerProxy UWeaponOwnerProxy
+---@field AnimPoseSwitchers ULuaArrayHelper
+---@field LobbyAvatarStyleAnims ULuaArrayHelper
+---@field ForceOpenAvatarExclusivePoseSystems ULuaArrayHelper
+---@field ForceOpenAvatarStylePoseSystems ULuaArrayHelper
+---@field LobbyPoseAnims ULuaArrayHelper
+---@field LobbyNewBodyPoseAnims ULuaArrayHelper
+---@field LobbyOldBodyDefaultPoseAnims ULuaArrayHelper
+---@field SpIdleSlotMap ULuaMapHelper
+---@field SpIdleAvatarAnimListSlotMap ULuaMapHelper
+---@field DefaultLobbyPoseAnims ULuaArrayHelper
+---@field lobbyAnimMontagePlayDelegate ULuaMulticastDelegatelobbyAnimMontagePlayDelegate
+---@field SequenceMontagePlayDelegate ULuaMulticastDelegateSequenceMontagePlayDelegate
+---@field lobbyAnimWeaponChangeDelegate ULuaMulticastDelegatelobbyAnimWeaponChangeDelegate
+---@field LobbyWeaponAnimAdaptDelegate ULuaMulticastDelegateLobbyWeaponAnimAdaptDelegate
+---@field lobbyCharPosChangeDelegate ULuaMulticastDelegatelobbyCharPosChangeDelegate
+---@field AvatarParticleIgnoreNotifies ULuaArrayHelper
+---@field AnimSeqIgnoreNotifies ULuaArrayHelper
+---@field bCharacterShouldShow bool
+---@field EmoteMontagePreStartEvent ULuaMulticastDelegateEmoteMontagePreStartEvent
+---@field EmoteMontageStartEvent ULuaMulticastDelegateEmoteMontageStartEvent
+---@field ReplayEmoteStartEvent ULuaMulticastDelegateReplayEmoteStartEvent
+---@field EmoteMontageFinishedEvent ULuaMulticastDelegateEmoteMontageFinishedEvent
+---@field EmoteMontagePlayNormalFinishedEvent ULuaMulticastDelegateEmoteMontagePlayNormalFinishedEvent
+---@field PaintTrayEvent ULuaMulticastDelegatePaintTrayEvent
+---@field EmoteMontageFinishedAlphaContolEvent ULuaMulticastDelegateEmoteMontageFinishedAlphaContolEvent
+---@field LobbyAnimInstanceMontageSlotNameChangeDelegate ULuaMulticastDelegateLobbyAnimInstanceMontageSlotNameChangeDelegate
+---@field LobbyResetEvent ULuaMulticastDelegateLobbyResetEvent
+---@field RotatingEvent ULuaMulticastDelegateRotatingEvent
+---@field RotateEndEvent ULuaMulticastDelegateRotateEndEvent
+---@field LobbyCharacterPlayEmoteEvent ULuaMulticastDelegateLobbyCharacterPlayEmoteEvent
+---@field LobbyPlayEmoteAlphaControlEvent ULuaMulticastDelegateLobbyPlayEmoteAlphaControlEvent
+---@field LobbyCharacterStopEmoteEvent ULuaMulticastDelegateLobbyCharacterStopEmoteEvent
+---@field bIsMainCharacter bool
+---@field ProfileRenderTargetSize int32
+---@field ProfileCaptureComponent USceneCaptureComponent2D
+---@field bAutoSetupRenderTarget bool
+---@field ProfileCaptureDelayTime float
+---@field ProfileRenderTarget UTextureRenderTarget2D
+---@field SkirtPoseType ESkirtPoseType
+---@field CurMainSkelHairAlpha float
+---@field CurModelMontage UAnimMontage
+---@field CurModelMeshComp USkeletalMeshComponent
+---@field MagicEmoteEffectID int32
+---@field bIsInMagicEmote bool
+---@field bIsInMorph bool
+---@field CharacterUId FString
+---@field FromWho ASTExtraLobbyCharacter
+---@field UsedCharacterIdArray ULuaArrayHelper
+---@field CharacterRootTrans FTransform
+---@field ModelTransfrom FTransform
+---@field bIsTargetCharacter bool
+---@field bHasTriggerEffect bool
+---@field EmoteEIdleAnimPath FString
+---@field EmoteMeshPath FString
+---@field ExistTime int32
+---@field MagicSmokeInFromWho ASTExtraLobbyCharacter
+---@field MagicEmoteParticleComp UParticleSystemComponent
+---@field AfterChangeSmokeParticleComp UParticleSystemComponent
+---@field MagicEmoteBondageParticleComp UParticleSystemComponent
+---@field LobbySceneMgrActor ALobbySceneMgr
+---@field NeedShowActorModel AActor
+---@field MagicEmoteTablePathString FString
+---@field MagicEmoteDataTable UUAEDataTable
+---@field GalaxyHidenTable UUAEDataTable
+---@field CurrentFacialEmoteId int32
+---@field FacialEmoteIdIgnoreHidden int32
+---@field WeaponSkinMappingTablePath FString
+---@field EWeaponSkinMappingTablePath FString
+---@field ERedWeaponPoseMappingPath FString
+---@field GripWeaponIdleTypeConfigPath FString
+---@field RecordBeforePutonGlideTrailAvatarId ULuaMapHelper
+---@field RotatedPixProduct float
+---@field RotateThresholdMin float
+---@field RotateThresholdMax float
+---@field DefaultRotateThreshold float
+---@field CurrentRotateThreshold float
+---@field LobbyAnimSwitchAvatarDelegate ULuaMulticastDelegateLobbyAnimSwitchAvatarDelegate
+---@field SwitchAvatarDelayHandle FTimerHandle
+---@field SoundComp UAkComponent
+---@field EnableGripWeaponIdle bool
+---@field CurParticleAbilityMap ULuaMapHelper
+---@field AvatarComponent UCharacterAvatarComponent
+---@field CacheLobbyCharacterPhysicsAlphaMgr ULobbyCharacterPhysicsAlphaMgr
+---@field CacheLobbyPlayEmoteComponent ULobbyPlayEmoteComponent
+---@field CacheLobbyModelFeatureConfigComp ULobbyModelFeatureConfigComp
+---@field LobbyGalaxyComponent UGalaxyFaceUtils
+---@field LastRetargetMesh UMeshComponent
+---@field AL_RandomIdleBPPath FString
+---@field AL_RandomIdlePtr ULobbyAvatarLogic_RandomIdle

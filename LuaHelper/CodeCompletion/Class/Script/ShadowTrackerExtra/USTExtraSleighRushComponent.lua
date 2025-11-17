@@ -1,0 +1,36 @@
+---@class USTExtraSleighRushComponent:UVehicleComponent
+---@field SetCurRushCD:fun(NewValue:float)
+---@field SetSleighRushInfo:fun(NewValue:FSleighRushInfo)
+---@field ForceSetPhysicsLinearVelocity:fun(NewVel:FVector)
+---@field ForceSetRigidBodyRotation:fun(NewRot:FRotator)
+---@field OnRep_SleighRushInfo:fun()
+---@field OnRep_ServerChargePressed:fun()
+---@field RspClientAfterCharge:fun()
+---@field OnServerCancelCharge:fun()
+---@field OnServerPressChargeBtn:fun(bPressed:bool)
+---@field NotifyServerCancelCharge:fun()
+---@field NotifyServerPressChargeBtn:fun(bPressed:bool)
+---@field OnPressCancelBtn:fun()
+---@field OnPressChargeBtn:fun(bPressed:bool)
+---@field UpdateRush:fun(DeltaTime:float)
+---@field GetServerTime:fun():float
+---@field PostCppTick:fun(DeltaTime:float)
+---@field bEnableBlueprintPostCppTick bool
+---@field MaxChargeTime float
+---@field MinValidChargeTime float
+---@field RushTotalTime float
+---@field RushJumpTime float
+---@field MinRushJumpHeight float
+---@field MaxRushJumpHeight float
+---@field MinRushForwardVel float
+---@field MaxRushForwardVel float
+---@field RushVelAcc float
+---@field RushTurnAngleSpeed float
+---@field RushCDTime float
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field bClientChargePressed bool
+---@field bServerChargePressed bool
+---@field SleighRushInfo FSleighRushInfo
+---@field CurRushCD float
+---@field ChargePressTime float
+---@field bClientWaitServerRespond bool

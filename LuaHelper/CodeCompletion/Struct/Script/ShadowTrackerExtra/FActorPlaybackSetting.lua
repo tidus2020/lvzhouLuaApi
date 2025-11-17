@@ -1,0 +1,3 @@
+---@class FActorPlaybackSetting
+---@field bEnableHDR bool
+---@field bRestoreState bool

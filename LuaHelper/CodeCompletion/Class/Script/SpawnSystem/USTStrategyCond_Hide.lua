@@ -1,0 +1,8 @@
+---@class USTStrategyCond_Hide:USTStrategyCond
+---@field CheckCondition:fun():bool
+---@field Radius float
+---@field Height float
+---@field CharacterFOV FVector
+---@field bUseLineTrace uint8
+---@field ClassFilter UClass
+---@field bUseSpawnerLoc uint8

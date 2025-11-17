@@ -1,0 +1,3 @@
+---@class FUIMsgParam
+---@field UIMsg FString
+---@field UIModule FString

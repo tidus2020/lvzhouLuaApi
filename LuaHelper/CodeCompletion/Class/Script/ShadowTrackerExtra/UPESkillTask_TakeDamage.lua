@@ -1,0 +1,5 @@
+---@class UPESkillTask_TakeDamage:UPESkillTaskPeriod
+---@field TargetType EPESkillSelectTarget
+---@field DamageTypeConfig FRestrictedDamageTypeData
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field AttrFromCauserOrTarget EPEMagnitudeWrapperAttrSourceType

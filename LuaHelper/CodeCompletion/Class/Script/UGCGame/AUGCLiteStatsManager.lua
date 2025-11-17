@@ -1,0 +1,6 @@
+---@class AUGCLiteStatsManager:AActor
+---@field ToggleClient:fun()
+---@field ToggleServer:fun()
+---@field RefreshConsole:fun()
+---@field bSamplingOnServer bool
+---@field bSamplingOnClient bool

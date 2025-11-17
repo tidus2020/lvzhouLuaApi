@@ -1,0 +1,7 @@
+---@class USpineBoneFollowerComponent:USceneComponent
+---@field Target AActor
+---@field BoneName FString
+---@field UseComponentTransform bool
+---@field UsePosition bool
+---@field UseRotation bool
+---@field UseScale bool

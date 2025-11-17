@@ -1,0 +1,3 @@
+---@class EPersistEffectClientEvent
+---@field InputPress int32
+---@field InputRelease int32

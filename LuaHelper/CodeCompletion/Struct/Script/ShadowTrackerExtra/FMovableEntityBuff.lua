@@ -1,0 +1,6 @@
+---@class FMovableEntityBuff
+---@field MaxTime int32
+---@field MaxDuration float
+---@field Damage float
+---@field Name FName
+---@field DamageTypeClass UClass

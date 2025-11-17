@@ -1,0 +1,11 @@
+---@class ERendererStencilMask
+---@field ERSM_Default int32
+---@field ERSM_255 int32
+---@field ERSM_1 int32
+---@field ERSM_2 int32
+---@field ERSM_4 int32
+---@field ERSM_8 int32
+---@field ERSM_16 int32
+---@field ERSM_32 int32
+---@field ERSM_64 int32
+---@field ERSM_128 int32

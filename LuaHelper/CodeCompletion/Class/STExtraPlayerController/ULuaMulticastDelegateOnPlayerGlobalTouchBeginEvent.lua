@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerGlobalTouchBeginEvent
+---@field Add:fun(Callback:fun(TouchPos:FVector2D,TouchpadIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TouchPos:FVector2D,TouchpadIndex:int32),DelegateWrapper:UObject)

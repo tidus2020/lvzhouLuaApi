@@ -1,0 +1,5 @@
+---@class ULevelSequenceBurnIn:UUserWidget
+---@field GetSettingsClass:fun():UClass
+---@field SetSettings:fun(InSettings:UObject)
+---@field FrameInformation FLevelSequencePlayerSnapshot
+---@field LevelSequenceActor ALevelSequenceActor

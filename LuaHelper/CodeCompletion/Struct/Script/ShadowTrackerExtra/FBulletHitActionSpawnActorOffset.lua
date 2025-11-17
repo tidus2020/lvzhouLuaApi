@@ -1,0 +1,3 @@
+---@class FBulletHitActionSpawnActorOffset
+---@field Class UClass
+---@field OffsetDis float

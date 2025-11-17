@@ -1,0 +1,2 @@
+---@class UProjectileActionEffect_Destroy:UProjectileActionEffectBase
+---@field DelayTime float

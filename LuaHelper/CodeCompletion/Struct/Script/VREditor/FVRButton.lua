@@ -1,0 +1,2 @@
+---@class FVRButton
+---@field ButtonWidget UVREditorWidgetComponent

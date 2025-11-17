@@ -1,0 +1,4 @@
+---@class FSiblingAvatarConfig
+---@field MasterAvatarID int32
+---@field SlaveAvatarID int32
+---@field IsMasterActive bool

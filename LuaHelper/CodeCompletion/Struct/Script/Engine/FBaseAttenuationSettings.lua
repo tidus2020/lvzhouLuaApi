@@ -1,0 +1,8 @@
+---@class FBaseAttenuationSettings
+---@field DistanceAlgorithm EAttenuationDistanceModel
+---@field CustomAttenuationCurve FRuntimeFloatCurve
+---@field AttenuationShape EAttenuationShape
+---@field dBAttenuationAtMax float
+---@field AttenuationShapeExtents FVector
+---@field ConeOffset float
+---@field FalloffDistance float

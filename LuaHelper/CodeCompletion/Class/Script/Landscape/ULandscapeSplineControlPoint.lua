@@ -1,0 +1,26 @@
+---@class ULandscapeSplineControlPoint:UObject
+---@field Location FVector
+---@field Rotation FRotator
+---@field Width float
+---@field SideFalloff float
+---@field EndFalloff float
+---@field SegmentMeshOffset float
+---@field LayerName FName
+---@field bRaiseTerrain uint8
+---@field bLowerTerrain uint8
+---@field Mesh UStaticMesh
+---@field MaterialOverrides ULuaArrayHelper
+---@field MeshScale FVector
+---@field bEnableCollision uint8
+---@field bCastShadow uint8
+---@field LDMaxDrawDistance float
+---@field TranslucencySortPriority int32
+---@field bPlaceSplineMeshesInStreamingLevels uint8
+---@field bSelected uint8
+---@field bNavDirty uint8
+---@field ConnectedSegments ULuaArrayHelper
+---@field Points ULuaArrayHelper
+---@field Bounds FBox
+---@field LocalMeshComponent UControlPointMeshComponent
+---@field ForeignWorld UWorld
+---@field ModificationKey FGuid

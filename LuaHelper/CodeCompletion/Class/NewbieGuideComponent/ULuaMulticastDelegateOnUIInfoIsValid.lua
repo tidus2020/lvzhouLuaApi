@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUIInfoIsValid
+---@field Add:fun(Callback:fun(CurID:int32,InMessage:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurID:int32,InMessage:FString),DelegateWrapper:UObject)

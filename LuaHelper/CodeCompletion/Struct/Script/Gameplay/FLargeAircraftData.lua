@@ -1,0 +1,6 @@
+---@class FLargeAircraftData
+---@field BaseID int32
+---@field DanceID int32
+---@field ColorID int32
+---@field PlaneName FString
+---@field FuelNum int32

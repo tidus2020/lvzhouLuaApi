@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionAuxiliaryData
+---@field ScaleUpperThreshold FVector
+---@field ScaleLowerThreshold FVector
+---@field MotionCenter FVector

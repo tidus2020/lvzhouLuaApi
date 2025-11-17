@@ -1,0 +1,2 @@
+---@class UWeaponOwnerProxyFactory:UInterface
+---@field GetWeaponOwnerProxy:fun():UWeaponOwnerProxy

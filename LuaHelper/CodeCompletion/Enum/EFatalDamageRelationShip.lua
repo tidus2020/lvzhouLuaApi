@@ -1,0 +1,5 @@
+---@class EFatalDamageRelationShip
+---@field MyTeamateIsCauser int32
+---@field NotRelated int32
+---@field MyTeammateIsVictim int32
+---@field MyTeammateIsCauserAndVictim int32

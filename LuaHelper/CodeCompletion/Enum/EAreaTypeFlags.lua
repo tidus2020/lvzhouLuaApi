@@ -1,0 +1,8 @@
+---@class EAreaTypeFlags
+---@field Minimap int32
+---@field Telescopic int32
+---@field Joystick int32
+---@field Sight int32
+---@field Fire int32
+---@field Skill int32
+---@field Tool int32

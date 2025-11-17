@@ -1,0 +1,2 @@
+---@class UVehicleUITextureConfigAsset:UDataAsset
+---@field UITextureConfig ULuaMapHelper

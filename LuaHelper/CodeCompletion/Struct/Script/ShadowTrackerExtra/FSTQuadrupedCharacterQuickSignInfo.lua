@@ -1,0 +1,4 @@
+---@class FSTQuadrupedCharacterQuickSignInfo
+---@field Actor AActor
+---@field Loc FVector
+---@field TypeSpecificID int32

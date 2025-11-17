@@ -1,0 +1,2 @@
+---@class UBulletTrace_CheckPoint:UCheckPointBase
+---@field CanEnterIntoVerfity:fun(InVerifyInfo:FEOGBulletTraceVerifyInfo,FoundMoveInfo:FPlayerClientMoveInfoItem,HitData:FBulletHitInfoUploadData,LocalHitData:FLocalShootHitData,CriticalVerifyConfig:FCriticalVerifyConfig):bool

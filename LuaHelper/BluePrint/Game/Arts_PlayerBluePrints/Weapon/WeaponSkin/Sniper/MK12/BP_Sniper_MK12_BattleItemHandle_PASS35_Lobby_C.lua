@@ -1,0 +1,1 @@
+---@class BP_Sniper_MK12_BattleItemHandle_PASS35_Lobby_C:UBackpackWeaponHandle

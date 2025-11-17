@@ -1,0 +1,4 @@
+---@class UDestructibleChunkParamsProxy:UObject
+---@field DestructibleMesh UDestructibleMesh
+---@field ChunkIndex int32
+---@field ChunkParams FDestructibleChunkParameters

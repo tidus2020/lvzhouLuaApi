@@ -1,0 +1,3 @@
+---@class UPKRoomSettleCondition:UObject
+---@field OnPlayerFinishedGame:fun(playerkey:int64)
+---@field OwnerRoom UPKRoomObj

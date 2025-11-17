@@ -1,0 +1,2 @@
+---@class FAIControllerCachedData
+---@field ControlledPawn ASTExtraBaseCharacter

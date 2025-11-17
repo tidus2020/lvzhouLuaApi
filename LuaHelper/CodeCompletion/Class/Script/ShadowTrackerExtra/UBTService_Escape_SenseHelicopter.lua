@@ -1,0 +1,2 @@
+---@class UBTService_Escape_SenseHelicopter:UBTService
+---@field SenseHelicopterRange int32

@@ -1,0 +1,12 @@
+---@class UAIBlueprintHelperLibrary:UBlueprintFunctionLibrary
+---@field GetCurrentPath fun(Controller:AController):UNavigationPath
+---@field IsValidAIRotation fun(Rotation:FRotator):bool
+---@field IsValidAIDirection fun(DirectionVector:FVector):bool
+---@field IsValidAILocation fun(Location:FVector):bool
+---@field UnlockAIResourcesWithAnimation fun(AnimInstance:UAnimInstance,bUnlockMovement:bool,UnlockAILogic:bool)
+---@field LockAIResourcesWithAnimation fun(AnimInstance:UAnimInstance,bLockMovement:bool,LockAILogic:bool)
+---@field GetBlackboard fun(Target:AActor):UBlackboardComponent
+---@field GetAIController fun(ControlledActor:AActor):AAIController
+---@field SpawnAIFromClass fun(WorldContextObject:UObject,PawnClass:UClass,BehaviorTree:UBehaviorTree,Location:FVector,Rotation:FRotator,bNoCollisionFail:bool):APawn
+---@field SendAIMessage fun(Target:APawn,Message:FName,MessageSource:UObject,bSuccess:bool)
+---@field CreateMoveToProxyObject fun(WorldContextObject:UObject,Pawn:APawn,Destination:FVector,TargetActor:AActor,AcceptanceRadius:float,bStopOnOverlap:bool):UAIAsyncTaskBlueprintProxy

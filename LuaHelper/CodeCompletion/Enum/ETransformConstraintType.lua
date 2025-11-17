@@ -1,0 +1,5 @@
+---@class ETransformConstraintType
+---@field Translation int32
+---@field Rotation int32
+---@field Scale int32
+---@field Parent int32

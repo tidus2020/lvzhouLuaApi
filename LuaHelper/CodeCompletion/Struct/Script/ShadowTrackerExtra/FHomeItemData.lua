@@ -1,0 +1,8 @@
+---@class FHomeItemData
+---@field ID FHomeItemID
+---@field Count int32
+---@field UseCount int32
+---@field AddTime int32
+---@field ExpireTime int32
+---@field IsExpired bool
+---@field IsNew bool

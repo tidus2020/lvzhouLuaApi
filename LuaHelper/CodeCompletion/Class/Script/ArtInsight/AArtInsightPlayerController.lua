@@ -1,0 +1,2 @@
+---@class AArtInsightPlayerController:APlayerController
+---@field SetCameraLocation:fun(NewLocation:FVector,NewRotation:FRotator)

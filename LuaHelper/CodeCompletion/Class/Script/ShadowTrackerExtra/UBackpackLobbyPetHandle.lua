@@ -1,0 +1,3 @@
+---@class UBackpackLobbyPetHandle:UBackpackLobbyItemHandle
+---@field LobbyNPCAnimMap ULuaMapHelper
+---@field LobbyNPCRandomAnimMap ULuaMapHelper

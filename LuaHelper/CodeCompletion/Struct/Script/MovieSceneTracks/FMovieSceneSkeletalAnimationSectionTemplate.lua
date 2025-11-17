@@ -1,0 +1,2 @@
+---@class FMovieSceneSkeletalAnimationSectionTemplate
+---@field Params FMovieSceneSkeletalAnimationSectionTemplateParameters

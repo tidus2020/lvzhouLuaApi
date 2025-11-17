@@ -1,0 +1,3 @@
+---@class ASTExtraPlayerStateBigWorld:ASTExtraPlayerState
+---@field CheckRangeList ULuaArrayHelper
+---@field CheckTime int32

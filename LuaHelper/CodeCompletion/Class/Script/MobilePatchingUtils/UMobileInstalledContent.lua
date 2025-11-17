@@ -1,0 +1,4 @@
+---@class UMobileInstalledContent:UObject
+---@field Mount:fun(PakOrder:int32,MountPoint:FString):bool
+---@field GetInstalledContentSize:fun():float
+---@field GetDiskFreeSpace:fun():float

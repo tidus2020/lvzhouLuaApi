@@ -1,0 +1,1 @@
+---@class UParticleModuleMaterialBase:UParticleModule

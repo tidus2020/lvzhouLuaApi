@@ -1,0 +1,20 @@
+---@class UPESkillTask_ScreenParticle:UPESkillTaskPeriod
+---@field ParticleType EScreenParticleType
+---@field LinearFadeParameter FScreenAppearanceLinearFadeParameter
+---@field BreathFadeParameter FScreenAppearanceBreathFadeParameter
+---@field BreathRotationParameter FScreenAppearanceBreathRotationParameter
+---@field VerticalFlowParameter FScreenAppearanceVerticalFlowParameter
+---@field ScreenParticleTarget EPESkillScreenParticleTargetType
+---@field DestroyOnTaskEnd bool
+---@field CurrentWorld UWorld
+---@field ParticleName FName
+---@field ScreenParticleProviderPathMap ULuaMapHelper
+---@field LinearFadeDefaultMainTex FSoftObjectPath
+---@field BreathFadeDefaultMainTex FSoftObjectPath
+---@field BreathRotationDefaultMainTex FSoftObjectPath
+---@field VerticalFlowDefaultMainTex FSoftObjectPath
+---@field LinearFadeProviderPath FSoftClassPath
+---@field BreathFadeProviderPath FSoftClassPath
+---@field BreathRotationProviderPath FSoftClassPath
+---@field CustomProviderPath FSoftClassPath
+---@field VerticalFlowProviderPath FSoftClassPath

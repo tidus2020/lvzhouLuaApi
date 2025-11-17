@@ -1,0 +1,4 @@
+---@class ENavDataGatheringModeConfig
+---@field Invalid int32
+---@field Instant int32
+---@field Lazy int32

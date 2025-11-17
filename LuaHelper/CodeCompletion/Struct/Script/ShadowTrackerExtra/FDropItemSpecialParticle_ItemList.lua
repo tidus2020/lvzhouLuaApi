@@ -1,0 +1,2 @@
+---@class FDropItemSpecialParticle_ItemList
+---@field ItemID ULuaArrayHelper

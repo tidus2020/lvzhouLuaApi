@@ -1,0 +1,4 @@
+---@class FCDLODMeshNodeData
+---@field Material UMaterialInterface
+---@field MaterialInstance UMaterialInstanceConstant
+---@field MobileMaterialInterface UMaterialInstance

@@ -1,0 +1,10 @@
+---@class UUAESkillCondition_HeightGround:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field HeightAboveGround float
+---@field bCanInVehicle bool
+---@field bUseVehicleLocation bool
+---@field bServer bool
+---@field bClient bool
+---@field TraceChannel ECollisionChannel
+---@field bDrawDebugLine bool
+---@field DebugLineLifeTime float

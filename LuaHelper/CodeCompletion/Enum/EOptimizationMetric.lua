@@ -1,0 +1,4 @@
+---@class EOptimizationMetric
+---@field TrianglePercentage int32
+---@field OnScreenSize int32
+---@field MaxDeviation int32

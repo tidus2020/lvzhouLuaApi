@@ -1,0 +1,4 @@
+---@class FClientReportMsg
+---@field FrameNum int32
+---@field MsgStr FString
+---@field ExtraMsgStr FString

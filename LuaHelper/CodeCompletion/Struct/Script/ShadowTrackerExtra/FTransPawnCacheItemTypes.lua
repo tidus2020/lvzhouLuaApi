@@ -1,0 +1,9 @@
+---@class FTransPawnCacheItemTypes
+---@field bCachedEquippedWeapon bool
+---@field bCachedUnequippedWeapon bool
+---@field bCachedClothing bool
+---@field bCachedEmote bool
+---@field bCachedDecal bool
+---@field bCachedConsumable bool
+---@field bCachedArmor bool
+---@field bCachedAmmo bool

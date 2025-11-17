@@ -1,0 +1,4 @@
+---@class UGameMsgListenerGroup:UObject
+---@field MsgName FString
+---@field MsgListenerGroup ULuaArrayHelper
+---@field CurFrameMsgListenerObj UObject

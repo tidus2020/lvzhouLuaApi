@@ -1,0 +1,21 @@
+---@class FClothPhysicsProperties_Legacy
+---@field VerticalResistance float
+---@field HorizontalResistance float
+---@field BendResistance float
+---@field ShearResistance float
+---@field Friction float
+---@field Damping float
+---@field TetherStiffness float
+---@field TetherLimit float
+---@field Drag float
+---@field StiffnessFrequency float
+---@field GravityScale float
+---@field MassScale float
+---@field InertiaBlend float
+---@field SelfCollisionThickness float
+---@field SelfCollisionSquashScale float
+---@field SelfCollisionStiffness float
+---@field SolverFrequency float
+---@field FiberCompression float
+---@field FiberExpansion float
+---@field FiberResistance float

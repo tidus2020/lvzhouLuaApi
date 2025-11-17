@@ -1,0 +1,7 @@
+---@class AUUniversalProjectile_Burn:AUniversalProjectileBase
+---@field BurnRadius float
+---@field FlameLifetime float
+---@field BurnDuration float
+---@field BurnDamageInterval float
+---@field BurnDamage float
+---@field bIsFriendlyFire bool

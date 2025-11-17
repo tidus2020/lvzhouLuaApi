@@ -1,0 +1,4 @@
+---@class FTransformCurve
+---@field TranslationCurve FVectorCurve
+---@field RotationCurve FVectorCurve
+---@field ScaleCurve FVectorCurve

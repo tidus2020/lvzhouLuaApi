@@ -1,0 +1,9 @@
+---@class UWeaponStateManager:UWeaponLogicBaseComponent
+---@field GetState:fun(InStateType:EFreshWeaponStateType):UWeaponStateBase
+---@field CanChangeToState:fun(NewStateType:EFreshWeaponStateType):bool
+---@field ChangeToState:fun(NewStateType:EFreshWeaponStateType):bool
+---@field GetCurrentFreshWeaponStateType:fun():EFreshWeaponStateType
+---@field GetCurrentState:fun():UWeaponStateBase
+---@field CurrentState UWeaponStateBase
+---@field DefaultState UWeaponStateDefault
+---@field StateMap ULuaMapHelper

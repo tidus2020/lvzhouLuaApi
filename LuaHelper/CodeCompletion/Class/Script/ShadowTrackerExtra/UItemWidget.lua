@@ -1,0 +1,9 @@
+---@class UItemWidget:UUAEUserWidget
+---@field GetItem:fun():TScriptInterface
+---@field SetItem:fun(Item:TScriptInterface,ForceUpdate:bool)
+---@field ReceiveInitItemWidget:fun()
+---@field OnItemClicked:fun()
+---@field ItemIconImage UImage
+---@field ItemNameText UTextBlock
+---@field ItemCountText UTextBlock
+---@field mItem TScriptInterface

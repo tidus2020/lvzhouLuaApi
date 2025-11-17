@@ -1,0 +1,3 @@
+---@class FBTDecoratorLogic
+---@field Operation EBTDecoratorLogic
+---@field Number uint16

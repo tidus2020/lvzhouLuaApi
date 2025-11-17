@@ -1,0 +1,4 @@
+---@class FBranchingPointMarker
+---@field NotifyIndex int32
+---@field TriggerTime float
+---@field NotifyEventType EAnimNotifyEventType

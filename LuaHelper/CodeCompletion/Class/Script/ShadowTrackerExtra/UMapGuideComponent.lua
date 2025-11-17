@@ -1,0 +1,2 @@
+---@class UMapGuideComponent:UActorComponent
+---@field NotifyActiveGuide:fun(GuideItemID:int32)

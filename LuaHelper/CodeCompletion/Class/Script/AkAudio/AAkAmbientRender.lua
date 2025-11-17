@@ -1,0 +1,4 @@
+---@class AAkAmbientRender:AActor
+---@field AkAudioEvent UAkAudioEvent
+---@field RegionAssetName FString
+---@field RegionObjectIndex int32

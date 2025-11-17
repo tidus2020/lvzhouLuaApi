@@ -1,0 +1,24 @@
+---@class UUAEChaVehHorseAnimListComponent:UUAECharAnimListCompBase
+---@field RemoveChildComponent:fun(ChildComponent:UUAEAnimListComponentBase)
+---@field AddChildComponent:fun(ChildComponent:UUAEAnimListComponentBase,Layer:int32)
+---@field InitDefaultData:fun()
+---@field HorseCharAnimDataList ULuaArrayHelper
+---@field HorseCharAnimGrenadeDataList ULuaArrayHelper
+---@field HorseReplaceData FHorseReplaceAnimDataList
+---@field HorseReplaceSubAnimData FHorseWeaponAnimTypeConfig
+---@field HorseReplaceSubAnimConfigStack ULuaArrayHelper
+---@field bIsGrenadeAnimList bool
+---@field DriverCompTagName FName
+---@field DefaultHorseWeaponAnimTag FName
+---@field bEnableDefaultYawLimit bool
+---@field DefaultViewYawLimit FVector2D
+---@field DefaultViewYawLimitDataListStack ULuaArrayHelper
+---@field bEnableYawLimitWithPassenger bool
+---@field DriverViewYawLimit FVector2D
+---@field DriverViewYawLimitDataListStack ULuaArrayHelper
+---@field OwnerWeaponAnimInstance UClass
+---@field OnHorseWeaponAnimInstance UClass
+---@field CacheWeaponCharacter ASTExtraBaseCharacter
+---@field HorseReplaceDataListStack ULuaArrayHelper
+---@field HorseAnimListEditMap ULuaMapHelper
+---@field OnHorseAnimRefreshDelegate ULuaMulticastDelegateOnHorseAnimRefreshDelegate

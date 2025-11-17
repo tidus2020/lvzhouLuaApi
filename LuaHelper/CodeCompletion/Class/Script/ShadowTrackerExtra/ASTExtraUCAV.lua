@@ -1,0 +1,18 @@
+---@class ASTExtraUCAV:ASTExtraUAVVehicleBase
+---@field PlayCameraAnim:fun(bPlayAnim:bool)
+---@field UpdateLightFlag:fun()
+---@field GetMaxBullet:fun():int32
+---@field GetDisToLand:fun():float
+---@field SendToServerClientInitOK:fun()
+---@field OnRep_TeamID:fun()
+---@field UCAVVehicleMovement USTExtraUCAVMovementComponent
+---@field upInputRateCurveFloat UCurveFloat
+---@field ForwardCountTimeStep1 float
+---@field ForwardCountTimeStep2 float
+---@field ForwardCountTimeStep3 float
+---@field stepStartTime1 float
+---@field stepStartTime2 float
+---@field SelfDestructTime float
+---@field RangeTipsOther float
+---@field VehicleSpeed int32
+---@field LightEffectState int32

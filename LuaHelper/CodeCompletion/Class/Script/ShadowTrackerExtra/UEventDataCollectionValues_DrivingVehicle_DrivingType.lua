@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_DrivingVehicle_DrivingType:UEventDataCollectionValues
+---@field GetPassanger fun(ReturnValue:FString)
+---@field GetDriver fun(ReturnValue:FString)

@@ -1,0 +1,25 @@
+---@class UParticleModuleLocationStVertSurface:UParticleModuleLocationBase
+---@field SourceType ELocationStVertSurfaceSource
+---@field BrustType ELocationStVertBrustType
+---@field ParticleCoutingMethod EParticleCoutingMethod
+---@field UniversalOffset FVector
+---@field bUpdatePositionEachFrame uint8
+---@field bOrientMeshEmitters uint8
+---@field StMeshActorParamName FName
+---@field EditorStMesh UStaticMesh
+---@field VertexPosition ULuaArrayHelper
+---@field VertexNormals ULuaArrayHelper
+---@field EditorStoreTriangleIndexMap ULuaMapHelper
+---@field EditorStoreTriangleNum int32
+---@field EditorStoreSectionCount int32
+---@field EditorStoreSectionMinVertexIndexMap ULuaMapHelper
+---@field EditorStoreSectionTrianglesMap ULuaMapHelper
+---@field PostionScale FVector
+---@field ParticleSpeed float
+---@field bEnforceNormalCheck uint8
+---@field NormalToCompare FVector
+---@field NormalCheckToleranceDegrees float
+---@field NormalCheckTolerance float
+---@field bInheritVertexColor uint8
+---@field bInheritUV uint8
+---@field InheritUVChannel uint32

@@ -1,0 +1,2 @@
+---@class FPawnActionEvent
+---@field Action UPawnAction

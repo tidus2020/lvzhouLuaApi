@@ -1,0 +1,22 @@
+---@class UGameConcernObjCollection:UBlueprintFunctionLibrary
+---@field IsRegisterConcernActor:fun(InConcernTag:FString,InConcernActor:AActor):bool
+---@field IsRegisterConcernObj:fun(InConcernTag:FString,InConcernObj:UObject):bool
+---@field ClearGameConcernObjCollection:fun()
+---@field GetGameConcernWeakActorList:fun(InConcernTag:FString):FGameConcernWeakActorList
+---@field GetGameConcernWeakObjList:fun(InConcernTag:FString):FGameConcernWeakObjList
+---@field UnRegisterConcernActor:fun(InConcernTag:FString,InConcernActor:AActor)
+---@field RegisterConcernActor:fun(InConcernTag:FString,InConcernActor:AActor)
+---@field UnRegisterConcernObj:fun(InConcernTag:FString,InConcernObj:UObject)
+---@field RegisterConcernObj:fun(InConcernTag:FString,InConcernObj:UObject)
+---@field StaticCall_IsRegisterConcernActor fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernActor:AActor):bool
+---@field StaticCall_IsRegisterConcernObj fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernObj:UObject):bool
+---@field StaticCall_GetGameConcernWeakActorList fun(InWorldContextObj:UObject,InConcernTag:FString):FGameConcernWeakActorList
+---@field StaticCall_GetGameConcernWeakObjList fun(InWorldContextObj:UObject,InConcernTag:FString):FGameConcernWeakObjList
+---@field StaticCall_UnRegisterConcernActor fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernActor:AActor)
+---@field StaticCall_RegisterConcernActor fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernActor:AActor)
+---@field StaticCall_UnRegisterConcernObj fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernObj:UObject)
+---@field StaticCall_RegisterConcernObj fun(InWorldContextObj:UObject,InConcernTag:FString,InConcernObj:UObject)
+---@field GetGameConcernObjCollection fun(InWorldContextObj:UObject):UGameConcernObjCollection
+---@field IsGameConcernObjFeatureEnable fun():bool
+---@field ConcernObjCollection ULuaMapHelper
+---@field ConcernActorCollection ULuaMapHelper

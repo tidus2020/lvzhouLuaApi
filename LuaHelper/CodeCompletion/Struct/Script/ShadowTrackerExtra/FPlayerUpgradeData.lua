@@ -1,0 +1,5 @@
+---@class FPlayerUpgradeData
+---@field Level int32
+---@field HealthGrowth float
+---@field SpeedGrowth float
+---@field MeleeDamageGrowth float

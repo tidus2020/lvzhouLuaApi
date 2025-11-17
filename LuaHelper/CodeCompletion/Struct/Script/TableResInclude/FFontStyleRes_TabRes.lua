@@ -1,0 +1,8 @@
+---@class FFontStyleRes_TabRes
+---@field StyleName FString
+---@field FontPath FString
+---@field FontSize int32
+---@field FontColor FString
+---@field FontShadow int32
+---@field FontShadowColor FString
+---@field FontShadowOffset FString

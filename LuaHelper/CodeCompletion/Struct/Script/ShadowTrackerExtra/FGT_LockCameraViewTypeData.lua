@@ -1,0 +1,6 @@
+---@class FGT_LockCameraViewTypeData
+---@field Character ASTExtraBaseCharacter
+---@field LockType EGT_LockPPType
+---@field bLockSwitch bool
+---@field bLockInVehicle bool
+---@field bRestoreAfterDestroy bool

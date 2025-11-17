@@ -1,0 +1,4 @@
+---@class FGameplayTask_CollisionCamp
+---@field IgnoreSame bool
+---@field IgnoreEnemy bool
+---@field IgnoreNeutral bool

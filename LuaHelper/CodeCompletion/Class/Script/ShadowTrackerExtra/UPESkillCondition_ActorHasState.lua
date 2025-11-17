@@ -1,0 +1,3 @@
+---@class UPESkillCondition_ActorHasState:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field CheckStateTags FGameplayTagContainer

@@ -1,0 +1,2 @@
+---@class UInterpTrackInstSlomo:UInterpTrackInst
+---@field OldTimeDilation float

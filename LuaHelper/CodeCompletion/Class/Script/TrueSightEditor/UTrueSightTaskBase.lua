@@ -1,0 +1,4 @@
+---@class UTrueSightTaskBase:UObject
+---@field End:fun(bSucc:bool)
+---@field Name FString
+---@field DataType ETrueSightDataType

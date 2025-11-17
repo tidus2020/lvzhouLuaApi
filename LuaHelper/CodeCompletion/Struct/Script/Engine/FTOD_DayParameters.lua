@@ -1,0 +1,2 @@
+---@class FTOD_DayParameters
+---@field SunLightColor FLinearColor

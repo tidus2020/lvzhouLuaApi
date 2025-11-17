@@ -1,0 +1,7 @@
+---@class FWorldAreaSpotDetail
+---@field CompSpotName FString
+---@field Loc FVector
+---@field Tags ULuaArrayHelper
+---@field SpotType ESpotType
+---@field SpotGroupType ESpotGroupType
+---@field BisHaveGroup bool

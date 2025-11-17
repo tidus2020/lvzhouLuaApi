@@ -1,0 +1,6 @@
+---@class UInvalidationBox:UContentWidget
+---@field SetCanCache:fun(CanCache:bool)
+---@field GetCanCache:fun():bool
+---@field InvalidateCache:fun()
+---@field bCanCache bool
+---@field CacheRelativeTransforms bool

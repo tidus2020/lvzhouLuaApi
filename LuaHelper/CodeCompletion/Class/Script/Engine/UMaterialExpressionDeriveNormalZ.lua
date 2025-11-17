@@ -1,0 +1,2 @@
+---@class UMaterialExpressionDeriveNormalZ:UMaterialExpression
+---@field InXY FExpressionInput

@@ -1,0 +1,3 @@
+---@class FGridBlendSample
+---@field GridElement FEditorElement
+---@field BlendWeight float

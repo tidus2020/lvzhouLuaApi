@@ -1,0 +1,8 @@
+---@class EHelicopterState
+---@field E_Spawn_State int32
+---@field E_FlyIn_State int32
+---@field E_FallingHeight_State int32
+---@field E_Hover_State int32
+---@field E_Play_Anim_State int32
+---@field E_ClimbHeight_State int32
+---@field E_FlyOut_State int32

@@ -1,0 +1,5 @@
+---@class FWeaponSystemReconnectReplicateData
+---@field LastUseNoneGrenadeLogicSlot FName
+---@field LastUseLogicSlot FName
+---@field GrenadeLogicSlotList ULuaArrayHelper
+---@field GrenadeDefineIDList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FWonderfulCutShootDamageData
+---@field DamagePlayerID int32
+---@field ShootDamageList ULuaArrayHelper

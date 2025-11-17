@@ -1,0 +1,3 @@
+---@class FMovieSceneEvaluationMetaData
+---@field ActiveSequences ULuaArrayHelper
+---@field ActiveEntities ULuaArrayHelper

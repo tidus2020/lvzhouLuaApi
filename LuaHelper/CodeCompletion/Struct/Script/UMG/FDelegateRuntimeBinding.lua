@@ -1,0 +1,6 @@
+---@class FDelegateRuntimeBinding
+---@field ObjectName FString
+---@field PropertyName FName
+---@field FunctionName FName
+---@field SourcePath FDynamicPropertyPath
+---@field Kind EBindingKind

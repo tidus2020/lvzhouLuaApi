@@ -1,0 +1,3 @@
+---@class UMoveStrategy_Fly:UMoveStrategyBase
+---@field FlyHeight float
+---@field UpdatePathDistance float

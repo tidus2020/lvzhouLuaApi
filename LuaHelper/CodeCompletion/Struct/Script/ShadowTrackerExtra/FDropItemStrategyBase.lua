@@ -1,0 +1,6 @@
+---@class FDropItemStrategyBase
+---@field DropItemListGeneratorSelector FDropItemListGeneratorSelector
+---@field DropItemPositionGeneratorSelector FDropItemPositionGeneratorSelector
+---@field DropItemEntityGeneratorSelector FDropItemEntityGeneratorSelector
+---@field DropTraceMethodSelector FDropTraceMethodSelector
+---@field DropItemPerformanceSelector FDropItemPerformanceSelector

@@ -1,0 +1,3 @@
+---@class FPlayerKeyDstWeather
+---@field PC ASTExtraPlayerController
+---@field CurWeatherDuration float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGroupBuildingFocusUpdate
+---@field Add:fun(Callback:fun(IsAddible:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsAddible:bool),DelegateWrapper:UObject)

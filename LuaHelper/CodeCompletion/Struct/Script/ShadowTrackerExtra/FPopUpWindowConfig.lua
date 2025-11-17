@@ -1,0 +1,7 @@
+---@class FPopUpWindowConfig
+---@field ReadMeWiki FString
+---@field PlayLength float
+---@field ParentOuterName FString
+---@field ParentWidgetName FString
+---@field ZOrder int32
+---@field ExtraParam UUAEBlackboard

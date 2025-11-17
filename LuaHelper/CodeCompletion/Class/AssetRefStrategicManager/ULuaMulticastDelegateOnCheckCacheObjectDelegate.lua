@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCheckCacheObjectDelegate
+---@field Add:fun(Callback:fun(Object:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Object:UObject),DelegateWrapper:UObject)

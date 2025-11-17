@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarEquippedWithPath
+---@field Add:fun(Callback:fun(SlotType:int32,AvatarPath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotType:int32,AvatarPath:FString),DelegateWrapper:UObject)

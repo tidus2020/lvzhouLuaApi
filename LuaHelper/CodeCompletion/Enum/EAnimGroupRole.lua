@@ -1,0 +1,6 @@
+---@class EAnimGroupRole
+---@field CanBeLeader int32
+---@field AlwaysFollower int32
+---@field AlwaysLeader int32
+---@field TransitionLeader int32
+---@field TransitionFollower int32

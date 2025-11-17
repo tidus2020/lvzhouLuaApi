@@ -1,0 +1,2 @@
+---@class FMaterialGraphSchemaAction_NewFunctionCall
+---@field FunctionPath FString

@@ -1,0 +1,11 @@
+---@class UAIMonsterDropWrapperComponent:UActorComponent
+---@field RemoveExtraDropProduceID:fun(ExProduceID:int32,Reason:FString)
+---@field AddExtraDropProduceID:fun(ExProduceID:int32,Reason:FString)
+---@field DropUseCommonProduce:fun():bool
+---@field MonsterStartDrop:fun(MonsterChar:ASTExtraCharacter,Killer:AController,bOverlapPhysicsVolumes:bool,bImmediatelyDrop:bool)
+---@field MonsterSelectedAsBounty:fun(MonsterChar:ASTExtraCharacter)
+---@field bDropUseCommonProduce bool
+---@field bAddPlayerWeaponAndBackpackToCommonProduceTombBox bool
+---@field bCommonProduceDropDeadBoxUsePlayerName bool
+---@field IsBountyBlueprintName FName
+---@field bIsBounty bool

@@ -1,0 +1,9 @@
+---@class UUAETriggerFuncLib:UObject
+---@field GetLastIteratorActor:fun():AActor
+---@field ClassItemList ULuaArrayHelper
+---@field EventsShowInUGC ULuaArrayHelper
+---@field ConditionsShowInUGC ULuaArrayHelper
+---@field ActionsShowInUGC ULuaArrayHelper
+---@field AllDescDataTypePrefix ULuaMapHelper
+---@field AllDescData ULuaArrayHelper
+---@field DataSet UVariableSet

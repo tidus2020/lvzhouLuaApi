@@ -1,0 +1,8 @@
+---@class UEditorFilterLibrary:UBlueprintFunctionLibrary
+---@field BySelection fun(TargetArray:ULuaArrayHelper,FilterType:EEditorScriptingFilterType):ULuaArrayHelper
+---@field ByLevelName fun(TargetArray:ULuaArrayHelper,LevelName:FName,FilterType:EEditorScriptingFilterType):ULuaArrayHelper
+---@field ByLayer fun(TargetArray:ULuaArrayHelper,LayerName:FName,FilterType:EEditorScriptingFilterType):ULuaArrayHelper
+---@field ByActorTag fun(TargetArray:ULuaArrayHelper,Tag:FName,FilterType:EEditorScriptingFilterType):ULuaArrayHelper
+---@field ByActorLabel fun(TargetArray:ULuaArrayHelper,NameSubString:FString,StringMatch:EEditorScriptingStringMatchType,FilterType:EEditorScriptingFilterType,bIgnoreCase:bool):ULuaArrayHelper
+---@field ByIDName fun(TargetArray:ULuaArrayHelper,NameSubString:FString,StringMatch:EEditorScriptingStringMatchType,FilterType:EEditorScriptingFilterType):ULuaArrayHelper
+---@field ByClass fun(TargetArray:ULuaArrayHelper,ObjectClass:UClass,FilterType:EEditorScriptingFilterType):ULuaArrayHelper

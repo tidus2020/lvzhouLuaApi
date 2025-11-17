@@ -1,0 +1,2 @@
+---@class UGISCondition_ComponentConditionCheck:UGISObjectCondition
+---@field TargetComponentName FName

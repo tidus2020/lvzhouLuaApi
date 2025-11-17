@@ -1,0 +1,5 @@
+---@class EParticleCameraOffsetUpdateMethod
+---@field EPCOUM_DirectSet int32
+---@field EPCOUM_Additive int32
+---@field EPCOUM_Scalar int32
+---@field EPCOUM_MAX int32

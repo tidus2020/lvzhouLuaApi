@@ -1,0 +1,4 @@
+---@class FPickupItemLimitInfo
+---@field ItemID int32
+---@field MaxPickupLimit int32
+---@field ExceedLimitTipID int32

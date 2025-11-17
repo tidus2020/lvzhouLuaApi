@@ -1,0 +1,16 @@
+---@class UProjectileMovementPath_BounceTargets:UProjectileMovementPath_Normal
+---@field SearchTargetActorByPriority:fun(InActors:ULuaArrayHelper,InSearchPriority:ESearchPriority,CurrentTarget:AActor):AActor,ULuaArrayHelper
+---@field UpdateTargetPosition:fun()
+---@field ReceiveToTargetPosition:fun()
+---@field Radius FFloatGetter
+---@field BounceCount FIntGetter
+---@field bCanReplaceBounceTarget bool
+---@field ObjectTypes ULuaArrayHelper
+---@field SearchFilterContainer FProjectileFilterContainer
+---@field SearchPriority ESearchPriority
+---@field bInvertSearchPriority bool
+---@field bAlwaysTracking bool
+---@field AttachPos FMeshSocketSelector
+---@field TargetPosition FVector
+---@field LastBounceActor AActor
+---@field RecordBouncedTargets ULuaArrayHelper

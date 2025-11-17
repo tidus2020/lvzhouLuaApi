@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientReceiveBigplaneBulletScreenData
+---@field Add:fun(Callback:fun(CurUid:FString,TextID:uint8,SendDataTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurUid:FString,TextID:uint8,SendDataTime:float),DelegateWrapper:UObject)

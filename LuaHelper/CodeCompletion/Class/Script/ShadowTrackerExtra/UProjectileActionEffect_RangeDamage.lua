@@ -1,0 +1,4 @@
+---@class UProjectileActionEffect_RangeDamage:UProjectileActionEffect_RangeEffectBase
+---@field ExplosionDamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData
+---@field AttrFromCauserOrTarget EPEMagnitudeWrapperAttrSourceType

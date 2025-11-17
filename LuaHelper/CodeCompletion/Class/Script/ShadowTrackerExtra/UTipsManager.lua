@@ -1,0 +1,30 @@
+---@class UTipsManager:UActorComponent
+---@field DisplayConfigTextErrorMessageBox:fun(ID:int32)
+---@field ClearBlackIDSet:fun()
+---@field IsInBlackIDSet:fun(ID:int32):bool
+---@field RemoveBlackIDList:fun(IDList:ULuaArrayHelper)
+---@field AddBlackIDList:fun(IDList:ULuaArrayHelper)
+---@field RemoveBlackID:fun(ID:int32)
+---@field AddBlackID:fun(ID:int32)
+---@field TryDisplayPopUpWindow:fun(ID:int32,ExtraParam:UUAEBlackboard):bool
+---@field DisplayDebugTip:fun(param1:FString,param2:FString,DevTipId_Extra:int32)
+---@field TryDisplayGameTipWithMsgID:fun(ID:int32,param1:FString,param2:FString,ExtraParam:UUAEBlackboard):bool
+---@field TryDisplayGameTipWithMsgID_WithTime:fun(ID:int32,param1:FString,param2:FString,Time:float):bool
+---@field TryDisplayGameTipWithMsgID_WithReplaceBackGroundImg:fun(ID:int32,param1:FString,param2:FString,Main:FTopTipImageWidgetConfig,sec:FTopTipImageWidgetConfig):bool
+---@field TryShowTipByTypeAndID:fun(TipType:ETipType,ID:int32,param1:FString,param2:FString,ExtraParam:UUAEBlackboard):bool
+---@field ReadMeWiki FString
+---@field AdvancedTipsConfigMap ULuaMapHelper
+---@field DefaultTipConfig FAdvancedTipConfig
+---@field MaxPriority uint8
+---@field PopUpWindowConfigMap ULuaMapHelper
+---@field DevTipConfigMap ULuaMapHelper
+---@field PCShowTipsDelegate ULuaDelegatePCShowTipsDelegate
+---@field PCLoadTipsWidget ULuaDelegatePCLoadTipsWidget
+---@field PCHideTips ULuaDelegatePCHideTips
+---@field WaitingTips ULuaArrayHelper
+---@field CurrentTipWidget UTopTipWidget
+---@field PopUpWindowsList ULuaArrayHelper
+---@field ModeID2OffsetZOrder ULuaMapHelper
+---@field BlackIDSet ULuaSetHelper
+---@field bIsDefaultBP bool
+---@field bCanEditDefaultTipData bool

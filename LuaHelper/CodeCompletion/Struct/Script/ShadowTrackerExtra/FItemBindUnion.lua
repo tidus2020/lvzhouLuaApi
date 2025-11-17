@@ -1,0 +1,3 @@
+---@class FItemBindUnion
+---@field ItemGroup ULuaArrayHelper
+---@field BindTargetID int32

@@ -1,0 +1,3 @@
+---@class FAsyncCallbackKey
+---@field AvatarType EAvatarCategories
+---@field AsyncResType EReqType

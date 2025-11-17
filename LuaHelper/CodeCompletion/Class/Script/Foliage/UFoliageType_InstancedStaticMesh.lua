@@ -1,0 +1,4 @@
+---@class UFoliageType_InstancedStaticMesh:UFoliageType
+---@field Mesh UStaticMesh
+---@field OverrideMaterials ULuaArrayHelper
+---@field ComponentClass UClass

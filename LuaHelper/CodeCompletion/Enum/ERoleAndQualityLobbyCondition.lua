@@ -1,0 +1,8 @@
+---@class ERoleAndQualityLobbyCondition
+---@field Lod00 int32
+---@field LobbyMainRole_Low int32
+---@field LobbyMainRole_Middle int32
+---@field LobbyMainRole_High int32
+---@field LobbyMainRole_UltraHigh int32
+---@field LobbyMainRole_Higher_High int32
+---@field AllVisible int32

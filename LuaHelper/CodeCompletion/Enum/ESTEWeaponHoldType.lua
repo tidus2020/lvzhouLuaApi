@@ -1,0 +1,5 @@
+---@class ESTEWeaponHoldType
+---@field Hand int32
+---@field Rifle int32
+---@field Pistol int32
+---@field Melee int32

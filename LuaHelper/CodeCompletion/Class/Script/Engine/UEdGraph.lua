@@ -1,0 +1,9 @@
+---@class UEdGraph:UObject
+---@field Schema UClass
+---@field Nodes ULuaArrayHelper
+---@field bEditable uint8
+---@field bAllowDeletion uint8
+---@field bAllowRenaming uint8
+---@field SubGraphs ULuaArrayHelper
+---@field GraphGuid FGuid
+---@field InterfaceGuid FGuid

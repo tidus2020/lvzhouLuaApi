@@ -1,0 +1,3 @@
+---@class FConsoleVar
+---@field Key FString
+---@field Value float

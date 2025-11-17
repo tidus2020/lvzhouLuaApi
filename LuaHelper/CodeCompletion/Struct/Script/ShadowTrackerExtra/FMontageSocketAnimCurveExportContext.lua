@@ -1,0 +1,3 @@
+---@class FMontageSocketAnimCurveExportContext
+---@field AnimMontage UAnimMontage
+---@field SocketList ULuaArrayHelper

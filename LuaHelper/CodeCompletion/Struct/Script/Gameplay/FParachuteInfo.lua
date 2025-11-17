@@ -1,0 +1,5 @@
+---@class FParachuteInfo
+---@field LeaderCount int32
+---@field LastGameLeaderUID uint64
+---@field LastGameTeammatesUID ULuaArrayHelper
+---@field LastGameBattleID uint64

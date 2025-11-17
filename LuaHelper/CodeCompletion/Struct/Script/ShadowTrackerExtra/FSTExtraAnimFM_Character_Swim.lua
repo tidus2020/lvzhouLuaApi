@@ -1,0 +1,8 @@
+---@class FSTExtraAnimFM_Character_Swim
+---@field f_SwimSpeed float
+---@field b_IsSwimUp bool
+---@field f_MoveVelocity_Div_SwimSpeed_X float
+---@field f_MoveVelocity_Div_SwimSpeed_Y float
+---@field f_MoveVelocity_Div_SwimSpeed_Z float
+---@field bs_SwimBS_Up UBlendSpace
+---@field bs_SwimBS_Down UBlendSpace

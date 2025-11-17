@@ -1,0 +1,1 @@
+---@class UAISenseConfig_Touch:UAISenseConfig

@@ -1,0 +1,14 @@
+---@class UAkAudioErrorReprotStrategic:UAssetRefStrategicBase
+---@field GetErrorReportBaseByClass:fun(AkAudioClass:UClass):UAkAudioErrorReportBase
+---@field TotalPlayCount int32
+---@field ObjectPlayCount int32
+---@field Flag int32
+---@field bEnableStat bool
+---@field InitAudioReportClass ULuaArrayHelper
+---@field AudioReports ULuaArrayHelper
+---@field OnReportEventTrigger ULuaMulticastDelegateOnReportEventTrigger
+---@field OnReportBankTrigger ULuaMulticastDelegateOnReportBankTrigger
+---@field OnReportRTPCTrigger ULuaMulticastDelegateOnReportRTPCTrigger
+---@field OnReportSwitchTrigger ULuaMulticastDelegateOnReportSwitchTrigger
+---@field OnPerformStatTrigger ULuaMulticastDelegateOnPerformStatTrigger
+---@field GameModeID FString

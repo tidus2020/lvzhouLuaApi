@@ -1,0 +1,9 @@
+---@class FSuperAIShootConfig
+---@field WeaponType EWeaponTypeNew
+---@field WeaponShotType EAIWeaponShootType
+---@field DeviationScale float
+---@field HitCount int32
+---@field ResetTime float
+---@field ShootInterval float
+---@field ShootRandomDeviation FVector2D
+---@field HitRate FVector2D

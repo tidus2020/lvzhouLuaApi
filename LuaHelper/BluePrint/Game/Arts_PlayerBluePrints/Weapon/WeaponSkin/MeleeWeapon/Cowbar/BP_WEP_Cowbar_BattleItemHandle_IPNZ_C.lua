@@ -1,0 +1,1 @@
+---@class BP_WEP_Cowbar_BattleItemHandle_IPNZ_C:BP_WEP_Cowbar_BattleItemHandle_C

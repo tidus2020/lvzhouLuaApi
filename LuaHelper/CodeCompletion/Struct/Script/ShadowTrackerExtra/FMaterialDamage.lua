@@ -1,0 +1,3 @@
+---@class FMaterialDamage
+---@field PhysicalMaterial UPhysicalMaterial
+---@field DamageScale float

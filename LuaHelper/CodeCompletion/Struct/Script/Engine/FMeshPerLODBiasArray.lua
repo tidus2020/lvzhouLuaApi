@@ -1,0 +1,2 @@
+---@class FMeshPerLODBiasArray
+---@field LODBiasArray ULuaArrayHelper

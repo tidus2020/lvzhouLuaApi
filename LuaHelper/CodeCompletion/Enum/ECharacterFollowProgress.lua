@@ -1,0 +1,4 @@
+---@class ECharacterFollowProgress
+---@field ECharacterFollowProgress_None int32
+---@field ECharacterFollowProgress_PreTurn int32
+---@field ECharacterFollowProgress_Following int32

@@ -1,0 +1,8 @@
+---@class FDeathMatchCheckKilledKillerData
+---@field PlayerKey uint32
+---@field Kills uint8
+---@field Score int32
+---@field ReasonID uint8
+---@field HeadShotID uint8
+---@field ContinuouKills uint8
+---@field Rank uint8

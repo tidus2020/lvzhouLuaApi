@@ -1,0 +1,4 @@
+---@class UTriggerCondition_SpecifiedItem:UTriggerCondition_Task
+---@field SetSpecifiedItemID:fun(ItemID:int32)
+---@field GetItemIDFromData:fun(InDataSource:UVariableSet,outItemID:int32):bool,int32
+---@field SpecifiedItemID int32

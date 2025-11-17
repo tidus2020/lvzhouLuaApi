@@ -1,0 +1,4 @@
+---@class EFlowLightEmoteType
+---@field Emote int32
+---@field SP_Emote int32
+---@field FashionShow int32

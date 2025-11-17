@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnExtraAirlinesChanged
+---@field Add:fun(Callback:fun(AirlineParams:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AirlineParams:ULuaArrayHelper),DelegateWrapper:UObject)

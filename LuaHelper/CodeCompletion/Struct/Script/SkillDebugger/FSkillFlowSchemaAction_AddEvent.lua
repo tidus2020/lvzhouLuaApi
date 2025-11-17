@@ -1,0 +1,3 @@
+---@class FSkillFlowSchemaAction_AddEvent
+---@field OwnerState UObject
+---@field AddSkillActionType EAddSkillActionType

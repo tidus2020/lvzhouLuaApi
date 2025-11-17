@@ -1,0 +1,24 @@
+---@class UBackpackVehicleMoonCareHandle:UBackpackUsableVehicleHandle
+---@field MoonDeform:fun(NewVehicleID:int32):bool
+---@field OnServerExitVehicle:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field DelayDestroy:fun()
+---@field RegisterEvents:fun()
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field ExtractItemData:fun():FBattleItemData
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field PreviousCreatedVehicle ASTExtraVehicleBase
+---@field bIsEnabled bool
+---@field SpawnIndoorCheckHeight float
+---@field ForwardSpaceCheckFactor float
+---@field SpaceCheckRadius float
+---@field SpaceCheckStartHeight float
+---@field SpaceCheckEndHeight float
+---@field WaterDetectLineLength float
+---@field ForbidUseItemDepthInWater float
+---@field bDrawSpaceCheck bool
+---@field bIsNearWater bool

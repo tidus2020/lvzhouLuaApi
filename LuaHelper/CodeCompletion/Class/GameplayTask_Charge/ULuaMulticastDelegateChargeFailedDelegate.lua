@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateChargeFailedDelegate
+---@field Add:fun(Callback:fun(CurChargeTime:float,CurChargePercent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurChargeTime:float,CurChargePercent:float),DelegateWrapper:UObject)

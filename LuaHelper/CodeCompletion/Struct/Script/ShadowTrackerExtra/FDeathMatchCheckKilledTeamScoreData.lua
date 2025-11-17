@@ -1,0 +1,3 @@
+---@class FDeathMatchCheckKilledTeamScoreData
+---@field TeamID int32
+---@field TeamScore int32

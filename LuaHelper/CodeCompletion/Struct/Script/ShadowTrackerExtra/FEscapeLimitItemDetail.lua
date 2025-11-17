@@ -1,0 +1,3 @@
+---@class FEscapeLimitItemDetail
+---@field DropWeights int32
+---@field DropType EGenerateItemEntityType

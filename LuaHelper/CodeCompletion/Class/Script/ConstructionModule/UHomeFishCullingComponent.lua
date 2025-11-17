@@ -1,0 +1,30 @@
+---@class UHomeFishCullingComponent:UActorComponent
+---@field RegisterFishTanksAndFishes:fun()
+---@field SetFishCullingDistance:fun(Fish:AHomeFishBase)
+---@field GetFishesToSort:fun(bUpdateScore:bool):ULuaArrayHelper
+---@field UpdateFishTanksVisibleState:fun()
+---@field FishScore:fun(Fish:AHomeFishBase):float
+---@field TickProcess:fun()
+---@field InitCullingSetting:fun()
+---@field InitFishInfoMap:fun()
+---@field ShowAllFishes:fun()
+---@field SetPerformaceScoreLimit:fun(Limit:int32)
+---@field SetFishesVisible:fun(FishTankID:int32,FishKindID:int32,bVisible:bool)
+---@field RemoveFish:fun(FishTankID:int32,Fish:AHomeFishBase)
+---@field AddFish:fun(FishTankID:int32,Fish:AHomeFishBase)
+---@field RemoveFishTank:fun(FishTankActor:AHomeFishTankActor)
+---@field AddFishTank:fun(FishTankActor:AHomeFishTankActor)
+---@field PlayerController ASTExtraPlayerController
+---@field AndroidConfig FHomeFishCullDistance
+---@field IOSConfig FHomeFishCullDistance
+---@field DeviceQualityLevel int32
+---@field FishTankMap ULuaMapHelper
+---@field PerformaceScoreLimit int32
+---@field DistCoef float
+---@field CoeffSecond float
+---@field SizeLevelCoef float
+---@field QualityCoef float
+---@field LocusCoef float
+---@field FishInfoMap ULuaMapHelper
+---@field MaxComputeFishScoreNum int32
+---@field FishTankVisibleTime float

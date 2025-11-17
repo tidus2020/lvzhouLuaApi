@@ -1,0 +1,4 @@
+---@class UGISGraphNode:UEdGraphNode
+---@field ClassData FGISGraphNodeClassData
+---@field NodeInstance UObject
+---@field ParentNode UGISGraphNode

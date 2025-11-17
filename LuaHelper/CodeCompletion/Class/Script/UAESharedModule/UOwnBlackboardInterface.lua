@@ -1,0 +1,3 @@
+---@class UOwnBlackboardInterface:UInterface
+---@field GetOwnBlackboardParameter:fun():ULuaArrayHelper
+---@field GetOwnBlackboard:fun():UUAEBlackboard

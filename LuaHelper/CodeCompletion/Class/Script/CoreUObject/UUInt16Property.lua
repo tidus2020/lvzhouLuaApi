@@ -1,0 +1,1 @@
+---@class UUInt16Property:UNumericProperty

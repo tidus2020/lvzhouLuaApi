@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInstanceHit
+---@field Add:fun(Callback:fun(InstanceID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:int32),DelegateWrapper:UObject)

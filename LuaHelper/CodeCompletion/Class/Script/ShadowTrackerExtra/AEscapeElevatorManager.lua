@@ -1,0 +1,3 @@
+---@class AEscapeElevatorManager:AActor
+---@field GetInstance fun():AEscapeElevatorManager
+---@field CheckPlayerInElevator:fun(PlayerKey:int64,ElevatorInfo:FPlayerInElevatorInfo):bool,FPlayerInElevatorInfo

@@ -1,0 +1,3 @@
+---@class FDuoActionPerformanceRestorTransformRepData
+---@field RestoreInviterTransform FTransform
+---@field RestoreInviteeTransform FTransform

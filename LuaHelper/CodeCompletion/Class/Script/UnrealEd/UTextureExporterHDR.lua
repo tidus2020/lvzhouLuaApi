@@ -1,0 +1,1 @@
+---@class UTextureExporterHDR:UExporter

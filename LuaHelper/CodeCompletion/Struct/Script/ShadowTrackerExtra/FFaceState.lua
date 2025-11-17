@@ -1,0 +1,3 @@
+---@class FFaceState
+---@field FaceInfoReplicatedData FGalaxyFaceReplicatedData
+---@field FaceState EFaceHiddenState

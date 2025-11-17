@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCampToolAirQuickPointClick
+---@field Add:fun(Callback:fun(WorldLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WorldLocation:FVector),DelegateWrapper:UObject)

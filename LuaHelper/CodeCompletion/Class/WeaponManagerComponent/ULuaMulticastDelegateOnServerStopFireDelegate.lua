@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerStopFireDelegate
+---@field Add:fun(Callback:fun(TargetShootWeapon:ASTExtraShootWeapon,InStopFireInfo:FStopFireInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetShootWeapon:ASTExtraShootWeapon,InStopFireInfo:FStopFireInfo),DelegateWrapper:UObject)

@@ -1,0 +1,17 @@
+---@class UBTTask_FindNearbyRandomLoc:UBTTaskNode
+---@field InSrcBlackboardKey FBlackboardKeySelector
+---@field InSearchRadiusRange FVector2D
+---@field bUseBBSearchRadius bool
+---@field InSearchRadiusBBKey FBlackboardKeySelector
+---@field InMaxSearchTimes int32
+---@field bFindFloorUseMoveChannel bool
+---@field InTraceFloorChannel ECollisionChannel
+---@field InFindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field InTraceHeightUp float
+---@field InTraceHeightDown float
+---@field InValidHeightOffset float
+---@field InValidDistanceOffsetToOwner float
+---@field bTestPathValid bool
+---@field InFilterClass UClass
+---@field bLimitLocInOwnerLivingRange bool
+---@field OutTargetLocBlackboardKey FBlackboardKeySelector

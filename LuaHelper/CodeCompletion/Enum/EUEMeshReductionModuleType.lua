@@ -1,0 +1,4 @@
+---@class EUEMeshReductionModuleType
+---@field ProxyLOD int32
+---@field Simplygon int32
+---@field UEQuadric int32

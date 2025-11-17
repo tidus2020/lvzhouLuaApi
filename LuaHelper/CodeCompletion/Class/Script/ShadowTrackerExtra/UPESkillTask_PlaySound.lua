@@ -1,0 +1,3 @@
+---@class UPESkillTask_PlaySound:UPESkillTaskPeriod
+---@field SpawnTarget EPESkillSpawnTargetType
+---@field Sound UAkAudioEvent

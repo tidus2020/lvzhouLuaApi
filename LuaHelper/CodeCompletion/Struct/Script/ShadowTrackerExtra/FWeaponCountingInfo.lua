@@ -1,0 +1,6 @@
+---@class FWeaponCountingInfo
+---@field WeaponId int32
+---@field KillNumber int32
+---@field DisplayType int32
+---@field DigitColor FVector
+---@field ScreenColor FVector

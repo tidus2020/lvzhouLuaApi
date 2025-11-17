@@ -1,0 +1,2 @@
+---@class UActorFilter_RemoveSameCamp:UActorFilter
+---@field bRemoveSelf bool

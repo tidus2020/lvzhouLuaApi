@@ -1,0 +1,42 @@
+---@class UCACRule_ScreenMoveInfoForReplay:UCheckAimCheatRule
+---@field ServerRecordCameraChangeReasonData:fun(ChangeReasonArr:ULuaArrayHelper,ChangeCompressRotationArr:ULuaArrayHelper,ReportWorldTimeSecond:float)
+---@field HandleMotionControlAddToControllerInput:fun(PitchInputAdd:float,YawInputAdd:float)
+---@field HandleOnFreeCameraEnded:fun()
+---@field HandleSetFreeCameraRotation:fun(NewFreeCameraDeltaRot:FRotator)
+---@field HandleOnTouchInputEvent:fun(PitchInputAdd:float,YawInputAdd:float,Loc:FVector2D)
+---@field Server_ReportSetInfoAndBtnInfo:fun(SettingAndScreenDataList:ULuaArrayHelper,WidgetDataList:ULuaArrayHelper)
+---@field ServerUploadScreenMoveRecord:fun(ScreenMoveData:ULuaArrayHelper,EnermyData:ULuaArrayHelper,BulletInfo:ULuaArrayHelper,BeginTouchPointData:ULuaArrayHelper,RecordSectionIndex:uint16,CurWorldTimeSecond:float,ClientUploadTime:int64)
+---@field ServerRecordViewPortInfo:fun(NewViewPortInfo:FUCACRule_ViewPortBaseInfo)
+---@field OnBulletLaunch:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field OnStopFire:fun()
+---@field OnStartFire:fun()
+---@field OnBulletHit:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field OnRepPawn:fun(newPawn:APawn)
+---@field OnGameStateChange:fun(CurrentState:FName)
+---@field InputTouchRepeat:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InitControllerInputEvent:fun()
+---@field ClearOutDateDataMaxTime float
+---@field KeepDataTimeThesholdWhenClear float
+---@field ContinueUnClearWhenBeginTimeTheshold float
+---@field UploadRecordMoveScreenDataThreshold float
+---@field bEnableSplitUploadRecord bool
+---@field UploadRecordOnceCounter int32
+---@field BulletHitKeepRecordThreshold float
+---@field RecordMaxTime float
+---@field RecordPreviousMaxTime float
+---@field TouchTickSecondRecordThreshold float
+---@field bEnableIgnoreCloseEnermy bool
+---@field DistanceEnermyHitThreshold float
+---@field ViewPortInfo FUCACRule_ViewPortBaseInfo
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field IndexToTouchMoveListMapping ULuaMapHelper
+---@field CacheFingerTouchMoveScreenList ULuaArrayHelper
+---@field CacheFiringMoveData ULuaArrayHelper
+---@field CacheFireBulletInfoList ULuaArrayHelper
+---@field CacheTempUploadMoveData ULuaArrayHelper
+---@field CameraChangeReason_UploadDataThreshold float
+---@field CameraChangeReason_RecordDataIntervalSecond float
+---@field CacheCameraChangeReasonData ULuaArrayHelper

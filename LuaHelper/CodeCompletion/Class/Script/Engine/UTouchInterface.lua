@@ -1,0 +1,9 @@
+---@class UTouchInterface:UObject
+---@field Controls ULuaArrayHelper
+---@field ActiveOpacity float
+---@field InactiveOpacity float
+---@field TimeUntilDeactive float
+---@field TimeUntilReset float
+---@field ActivationDelay float
+---@field bPreventRecenter bool
+---@field StartupDelay float

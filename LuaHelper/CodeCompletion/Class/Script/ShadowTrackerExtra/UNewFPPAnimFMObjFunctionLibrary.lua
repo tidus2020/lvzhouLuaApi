@@ -1,0 +1,3 @@
+---@class UNewFPPAnimFMObjFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetTPPCurveValue fun(InCharacter:ASTExtraBaseCharacter,InCurveName:FName):float
+---@field FindTPPCurveValue fun(InCharacter:ASTExtraBaseCharacter,InCurveName:FName,OutValue:float):bool,float

@@ -1,0 +1,2 @@
+---@class FParticleSystemDeviceRoleAEParam
+---@field ParticleSystemSelectorList ULuaMapHelper

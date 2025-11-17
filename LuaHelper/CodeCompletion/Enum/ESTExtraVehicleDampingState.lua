@@ -1,0 +1,4 @@
+---@class ESTExtraVehicleDampingState
+---@field VDS_AIR int32
+---@field VDS_WATER int32
+---@field VDS_LAND int32

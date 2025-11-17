@@ -1,0 +1,3 @@
+---@class FEngineServiceAuthDeny
+---@field UserName FString
+---@field UserToDeny FString

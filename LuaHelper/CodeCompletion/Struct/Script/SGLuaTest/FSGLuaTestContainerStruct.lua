@@ -1,0 +1,14 @@
+---@class FSGLuaTestContainerStruct
+---@field BoolVar bool
+---@field EnumVar ESGLuaTestEnumUInt8
+---@field ByteVar ESGLuaTestEnum
+---@field Int32Var int32
+---@field Int64Var int64
+---@field FloatVar float
+---@field FStringVar FString
+---@field FTextVar FText
+---@field FNameVar FName
+---@field FStructVar FSGLuaTestStruct
+---@field TArrayVar ULuaArrayHelper
+---@field TSetVar ULuaSetHelper
+---@field TMapVar ULuaMapHelper

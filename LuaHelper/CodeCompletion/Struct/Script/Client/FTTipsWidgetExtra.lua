@@ -1,0 +1,10 @@
+---@class FTTipsWidgetExtra
+---@field ZOrderOffset int32
+---@field VisibleMap ULuaMapHelper
+---@field TextMap ULuaMapHelper
+---@field RichTextMap ULuaMapHelper
+---@field ImageMap ULuaMapHelper
+---@field ProgressMap ULuaMapHelper
+---@field SwitcherMap ULuaMapHelper
+---@field TipsWidgetExtraInfo ULuaMapHelper
+---@field ImageColor ULuaMapHelper

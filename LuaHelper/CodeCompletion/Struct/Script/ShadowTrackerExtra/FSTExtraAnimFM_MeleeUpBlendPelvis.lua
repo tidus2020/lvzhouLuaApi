@@ -1,0 +1,9 @@
+---@class FSTExtraAnimFM_MeleeUpBlendPelvis
+---@field f_BlendPelvisWeight float
+---@field f_BlendThighWeight float
+---@field bNeedBlendPelvisWeight bool
+---@field f_BlendPelvisTransWeight float
+---@field f_BlendPelvisRotWeight float
+---@field bNeedBlendPelvisWeightSeparately bool
+---@field f_BlendClavicleLWeight float
+---@field f_BlendClavicleRWeight float

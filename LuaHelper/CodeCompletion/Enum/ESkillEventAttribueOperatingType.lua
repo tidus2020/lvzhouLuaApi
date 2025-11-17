@@ -1,0 +1,2 @@
+---@class ESkillEventAttribueOperatingType
+---@field ESkillEventAttribueOperatingType_Change int32

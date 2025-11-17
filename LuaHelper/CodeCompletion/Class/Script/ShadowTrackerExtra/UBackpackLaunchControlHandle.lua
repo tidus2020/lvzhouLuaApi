@@ -1,0 +1,31 @@
+---@class UBackpackLaunchControlHandle:UBackpackVehicleAbilityHandle
+---@field ModifyFocusTarget:fun():bool
+---@field LaunchControlEnergyMaxValue float
+---@field LaunchControlEnergyUpRate float
+---@field LaunchControlEnergyDownRate float
+---@field LaunchControlEnergyReadyValue float
+---@field LaunchControlTime float
+---@field LaunchControlFadeOutTime float
+---@field LaunchControlRPMCurve UCurveFloat
+---@field LaunchControlRPMCurve_SportMode UCurveFloat
+---@field LaunchControlTopRPMCurve UCurveFloat
+---@field LaunchControlTopRPMCurve_SportMode UCurveFloat
+---@field LaunchControlTopRPMCurveTime float
+---@field LaunchControlRPMLerpTime float
+---@field LaunchControlRPMLerpSpeed float
+---@field LaunchControlDriverCameraShake UClass
+---@field LaunchControlPassengerNormalCameraShake UClass
+---@field LaunchControlPassengerLeanOutCameraShake UClass
+---@field LaunchControlPassengerCameraFadeInDataOffsetType ECameraDataType
+---@field LaunchControlPassengerCameraLaunchDataOffsetType ECameraDataType
+---@field LaunchControlPassengerCameraFadeOutDataOffsetType ECameraDataType
+---@field LaunchControlDriverCameraOffsetData_In FCameraOffsetData
+---@field LaunchControlDriverCameraOffsetData_Launch FCameraOffsetData
+---@field LaunchControlDriverCameraOffsetData_Out FCameraOffsetData
+---@field STBurnTirePsArray FBurnTirePSArray
+---@field Sfx_BurnTire UAkAudioEvent
+---@field BurnTireWheelSpeedCurve UCurveFloat
+---@field BurnTireDiffType EBurnTireDifferentialType
+---@field BurnTireShakePitchMax float
+---@field BurnTireShakeRollMax float
+---@field BurnTireCreatePSMinSpeed float

@@ -1,0 +1,7 @@
+---@class FMaterialSpriteElement
+---@field Material UMaterialInterface
+---@field DistanceToOpacityCurve UCurveFloat
+---@field bSizeIsInScreenSpace uint8
+---@field BaseSizeX float
+---@field BaseSizeY float
+---@field DistanceToSizeCurve UCurveFloat

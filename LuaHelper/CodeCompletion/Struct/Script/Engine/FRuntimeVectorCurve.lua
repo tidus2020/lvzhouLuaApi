@@ -1,0 +1,3 @@
+---@class FRuntimeVectorCurve
+---@field VectorCurves FRichCurve
+---@field ExternalCurve UCurveVector

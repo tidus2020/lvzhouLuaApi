@@ -1,0 +1,3 @@
+---@class FUGCMobileMotionDataGroup
+---@field TargetComponent USceneComponent
+---@field DataList ULuaArrayHelper

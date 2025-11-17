@@ -1,0 +1,3 @@
+---@class FUGCCommonItemID
+---@field SpecificID int32
+---@field InstanceID int64

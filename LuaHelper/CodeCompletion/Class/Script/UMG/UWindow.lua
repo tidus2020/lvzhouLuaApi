@@ -1,0 +1,7 @@
+---@class UWindow:UUserWidget
+---@field Resize:fun(NewSize:FVector2D)
+---@field SetContent:fun(Content:UWidget)
+---@field SetTitle:fun(InTitle:FText)
+---@field Title FText
+---@field InitSize FVector2D
+---@field ContentSlot UWindowSlot

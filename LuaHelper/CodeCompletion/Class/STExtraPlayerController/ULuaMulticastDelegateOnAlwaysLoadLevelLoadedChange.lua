@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAlwaysLoadLevelLoadedChange
+---@field Add:fun(Callback:fun(LoadedNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadedNum:int32),DelegateWrapper:UObject)

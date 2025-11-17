@@ -1,0 +1,7 @@
+---@class FEscapeModeAIState
+---@field bInPainCircle bool
+---@field bInAcidRain bool
+---@field bOnDeliver bool
+---@field PlayerType EEscapeModePlayerType
+---@field SettlePoints ULuaArrayHelper
+---@field NearByElevatorState FEscapeModeElevatorState

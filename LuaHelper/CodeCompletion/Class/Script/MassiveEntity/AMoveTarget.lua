@@ -1,0 +1,2 @@
+---@class AMoveTarget:AActor
+---@field CapsuleComponent UCapsuleComponent

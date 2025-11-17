@@ -1,0 +1,10 @@
+---@class EPESkillAnimSlotType
+---@field EPESkillAnimSlotType_FullBody int32
+---@field EPESkillAnimSlotType_UpperBody int32
+---@field EPESkillAnimSlotType_Chest int32
+---@field EPESkillAnimSlotType_Arms int32
+---@field EPESkillAnimSlotType_FullBody_PreAO int32
+---@field EPESkillAnimSlotType_UpperBody_PreAO int32
+---@field EPESkillAnimSlotType_Chest_PreAO int32
+---@field EPESkillAnimSlotType_Melee int32
+---@field EPESkillAnimSlotType_Custom int32

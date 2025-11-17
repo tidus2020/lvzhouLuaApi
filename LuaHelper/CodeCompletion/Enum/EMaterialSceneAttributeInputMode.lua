@@ -1,0 +1,3 @@
+---@class EMaterialSceneAttributeInputMode
+---@field Coordinates int32
+---@field OffsetFraction int32

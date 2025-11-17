@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAngleChangeDelegate
+---@field Add:fun(Callback:fun(WeaponInstanceID:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponInstanceID:int64),DelegateWrapper:UObject)

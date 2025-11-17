@@ -1,0 +1,1 @@
+---@class AEliteProjectile_NoRotate:AEliteProjectile

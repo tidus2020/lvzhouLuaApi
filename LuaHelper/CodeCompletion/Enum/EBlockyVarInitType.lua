@@ -1,0 +1,5 @@
+---@class EBlockyVarInitType
+---@field EBVIT_InputWithValue int32
+---@field EBVIT_Preset int32
+---@field EBVIT_ForbidInitialization int32
+---@field EBVIT_CustomSelection int32

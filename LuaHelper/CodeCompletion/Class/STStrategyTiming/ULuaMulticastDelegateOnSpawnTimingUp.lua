@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnTimingUp
+---@field Add:fun(Callback:fun(IsRipe:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsRipe:bool),DelegateWrapper:UObject)

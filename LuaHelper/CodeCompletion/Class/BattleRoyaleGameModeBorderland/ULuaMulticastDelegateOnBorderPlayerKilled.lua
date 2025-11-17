@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBorderPlayerKilled
+---@field Add:fun(Callback:fun(Character:ASTExtraPlayerCharacter,ReviveTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraPlayerCharacter,ReviveTime:float),DelegateWrapper:UObject)

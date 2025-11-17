@@ -1,0 +1,4 @@
+---@class FPreviewAttachedObjectPair
+---@field AttachedObject UObject
+---@field Object_DEPRECATED UObject
+---@field AttachedTo FName

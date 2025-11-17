@@ -1,0 +1,4 @@
+---@class FBigWorldOperValue
+---@field NodeID int32
+---@field InValue int32
+---@field OperType EBigWorldTaskOperType

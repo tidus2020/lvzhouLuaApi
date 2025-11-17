@@ -1,0 +1,1 @@
+---@class UFastRemoteReplicationTargetInterface:UInterface

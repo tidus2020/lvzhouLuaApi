@@ -1,0 +1,8 @@
+---@class UAutoTestSystemComponent:UActorComponent
+---@field StopExistGraph:fun(GraphIndex:int32):bool
+---@field StartNewGraph:fun(GraphIndex:int32,param:FTaskGraphInitParam):bool,FTaskGraphInitParam
+---@field RemoveTaskGraph:fun(Graph:UATTaskGraph)
+---@field AddTaskGraph:fun(Graph:UATTaskGraph)
+---@field ProcessTaskGraph:fun(Graph:UATTaskGraph)
+---@field ConfigGraphList ULuaArrayHelper
+---@field TaskGraphList ULuaArrayHelper

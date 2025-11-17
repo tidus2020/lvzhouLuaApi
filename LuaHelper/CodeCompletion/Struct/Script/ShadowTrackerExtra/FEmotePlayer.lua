@@ -1,0 +1,7 @@
+---@class FEmotePlayer
+---@field PlayerKey uint32
+---@field FollowPlayer uint32
+---@field EmoteId int32
+---@field bCanCostSpecMotion bool
+---@field Pos FVector
+---@field Time float

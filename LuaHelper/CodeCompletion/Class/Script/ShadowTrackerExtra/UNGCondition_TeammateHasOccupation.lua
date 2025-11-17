@@ -1,0 +1,3 @@
+---@class UNGCondition_TeammateHasOccupation:USTNewbieGuideConditionBase
+---@field OccupationIDs ULuaArrayHelper
+---@field OccupationLevel int32

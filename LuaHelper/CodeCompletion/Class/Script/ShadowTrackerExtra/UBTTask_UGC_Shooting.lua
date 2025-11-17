@@ -1,0 +1,7 @@
+---@class UBTTask_UGC_Shooting:UBTTaskNode
+---@field WeaponShotType EAIWeaponShootType
+---@field bHasShootingTarget bool
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field Precision float
+---@field RandomShootFreqRange FVector2D
+---@field Duration float

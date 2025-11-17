@@ -1,0 +1,9 @@
+---@class FHitFlow
+---@field AimType int32
+---@field Distance int32
+---@field IsKill int32
+---@field Damage float
+---@field bFallOnGround bool
+---@field bFallOnGroundPostHit bool
+---@field PlayerStates ULuaArrayHelper
+---@field HitPos uint8

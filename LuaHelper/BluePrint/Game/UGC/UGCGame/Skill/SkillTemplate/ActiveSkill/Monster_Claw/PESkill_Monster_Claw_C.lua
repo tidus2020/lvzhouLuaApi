@@ -1,0 +1,1 @@
+---@class PESkill_Monster_Claw_C:PESkillTemplate_Base_C

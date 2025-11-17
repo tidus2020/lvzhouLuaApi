@@ -1,0 +1,3 @@
+---@class FHomelandBuildAuthInfo
+---@field HomeID int64
+---@field BuildAuthList ULuaArrayHelper

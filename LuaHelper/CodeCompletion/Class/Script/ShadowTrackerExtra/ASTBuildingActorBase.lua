@@ -1,0 +1,62 @@
+---@class ASTBuildingActorBase:ABuildingActorBase
+---@field OnPlayerLeave:fun(Character:ASTExtraBaseCharacter)
+---@field OnPlayerEnter:fun(Character:ASTExtraBaseCharacter)
+---@field EnableCollisionForVehicle:fun(CauserActor:AActor,bEnable:bool)
+---@field BP_HandleBuildingModifyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor):float
+---@field HandleBuildingTakeAnyDamage:fun(DamagedActor:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field GetLifeLimitRemainTime:fun():float
+---@field Multicast_PlayDestroyAnimation:fun(bUseParticle:bool)
+---@field HandleBuildingModifyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor):float
+---@field GetDamageableGameObjectType:fun():ULuaArrayHelper
+---@field BP_OnRecycled:fun()
+---@field BP_OnRespawned:fun()
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field GetTeamID:fun():int32
+---@field GetOwnerByUID:fun():AActor
+---@field OnLeaveRegion:fun()
+---@field OnEnterRegion:fun()
+---@field CleanupBulletHoles:fun()
+---@field DamageableGameObjectTypeList ULuaArrayHelper
+---@field DoorDetectBox UBoxComponent
+---@field bCheckBuildState bool
+---@field ReturnRate float
+---@field bCheckMeshOverlap bool
+---@field PickupRangeSquared float
+---@field bImmuneToTeammate bool
+---@field VehicleHitDamageFactor float
+---@field MinVehicleHitVelSize float
+---@field MaxVehicleHitVelSize float
+---@field bAutoShowBuildingQuick bool
+---@field BuildingQuickSignTypeID FString
+---@field DoorBaseClass UClass
+---@field bSetNoCollisionInEndPlay bool
+---@field OwnerPlayerUID FString
+---@field StaticMesh USTCustomMeshComponent
+---@field BornAnimationDelayTime float
+---@field BornAnimation UAnimSequence
+---@field LoopAnimation UAnimSequence
+---@field bCheckDoorCollision bool
+---@field UseLoopAnimation bool
+---@field DestroyAkEvent UAkAudioEvent
+---@field RecycleAkEvent UAkAudioEvent
+---@field SkeletalMesh USkeletalMeshComponent
+---@field LifeSpanBeforeFighting float
+---@field EnableTimeLimit bool
+---@field LifeLimitTime float
+---@field LifeTimeStart float
+---@field LifeTimeEnd float
+---@field VehicleDamageCD float
+---@field bRefreshSKillCD bool
+---@field CDScaleFactor float
+---@field bEnableHandlePickupWhenDestroy bool
+---@field OnConstAnimComplate ULuaMulticastDelegateOnConstAnimComplate
+---@field bIsBeginAnimationPlayed bool
+---@field bDestroyAnimationPlayed bool
+---@field AIShootingOffsetComp UAIShootingOffsetComponent
+---@field DestroyAnimationTimeHandle FTimerHandle
+---@field BornAnimaionTimeHandle FTimerHandle
+---@field BornAnimaionDelayTimeHandle FTimerHandle
+---@field TickFrequencyPerCollisionCheck uint16
+---@field OverlapCheckComponnentName FString
+---@field OverlapCheckComp UShapeComponent

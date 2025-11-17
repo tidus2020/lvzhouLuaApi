@@ -1,0 +1,2 @@
+---@class FMovieSceneSpawnSectionTemplate
+---@field Curve FIntegralCurve

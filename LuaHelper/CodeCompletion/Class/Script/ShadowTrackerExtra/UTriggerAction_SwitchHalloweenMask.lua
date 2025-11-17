@@ -1,0 +1,8 @@
+---@class UTriggerAction_SwitchHalloweenMask:UTriggerAction
+---@field CircleIndexDetectTimer:fun()
+---@field ItemSubType int32
+---@field UIMsgParamCanEnable FString
+---@field UIMsgParamCannotEnable FString
+---@field UIMsgParamEnter FString
+---@field UIMsgParamLeave FString
+---@field CircleIndex int32

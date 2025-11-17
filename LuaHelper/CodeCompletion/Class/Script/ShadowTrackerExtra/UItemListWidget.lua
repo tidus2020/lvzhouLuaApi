@@ -1,0 +1,5 @@
+---@class UItemListWidget:UUAEUserWidget
+---@field SetItemFilter:fun()
+---@field BuildItemList:fun(ItemList:ULuaArrayHelper)
+---@field ItemListScrollBox UCustomScrollBox
+---@field ItemParentWidget UPanelWidget

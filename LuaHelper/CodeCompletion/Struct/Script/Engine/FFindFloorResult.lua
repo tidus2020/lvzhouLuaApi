@@ -1,0 +1,7 @@
+---@class FFindFloorResult
+---@field bBlockingHit uint8
+---@field bWalkableFloor uint8
+---@field bLineTrace uint8
+---@field FloorDist float
+---@field LineDist float
+---@field HitResult FHitResult

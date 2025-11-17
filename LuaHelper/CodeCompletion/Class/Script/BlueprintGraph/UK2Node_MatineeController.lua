@@ -1,0 +1,2 @@
+---@class UK2Node_MatineeController:UK2Node
+---@field MatineeActor AMatineeActor

@@ -1,0 +1,17 @@
+---@class FVehicleSimulateSyncSmooth
+---@field MaxPredictMoveTime float
+---@field MaxMoveDeltaTime float
+---@field SmoothNetUpdateTime float
+---@field SmoothNetUpdateCurve UCurveFloat
+---@field SmoothNetUpdateRotationTime float
+---@field SmoothingClientTimeStamp float
+---@field SmoothingServerTimeStamp float
+---@field ServerState FVehicleRepSnapshot
+---@field LastReceiveStateTimestamp float
+---@field PredictState FVehicleRepSnapshot
+---@field CurrentState FVehicleRepSnapshot
+---@field CurrentPredictTime float
+---@field bInitialized bool
+---@field LastCorrectionTime float
+---@field bNetworkSmoothingComplete bool
+---@field bHasDriver bool

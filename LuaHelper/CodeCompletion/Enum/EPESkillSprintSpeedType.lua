@@ -1,0 +1,3 @@
+---@class EPESkillSprintSpeedType
+---@field E_PESKILL_SprintSpeed_Scalar int32
+---@field E_PESKILL_SprintSpeed_Curve int32

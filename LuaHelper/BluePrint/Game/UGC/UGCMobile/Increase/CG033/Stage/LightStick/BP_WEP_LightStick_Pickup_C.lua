@@ -1,0 +1,3 @@
+---@class BP_WEP_LightStick_Pickup_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field SM_M4A1 UStaticMeshComponent

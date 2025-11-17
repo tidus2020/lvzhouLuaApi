@@ -1,0 +1,3 @@
+---@class eTeamSightMode
+---@field Default int32
+---@field SelectCloseVisibleEnemy int32

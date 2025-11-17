@@ -1,0 +1,2 @@
+---@class ECookerStatsObjectSets
+---@field CookerStatsObjectSets_Default int32

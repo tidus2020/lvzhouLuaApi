@@ -1,0 +1,4 @@
+---@class FDataTableCategoryHandle
+---@field DataTable UDataTable
+---@field ColumnName FName
+---@field RowContents FName

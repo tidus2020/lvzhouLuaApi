@@ -1,0 +1,3 @@
+---@class FBuildingSearchPath
+---@field itemPosLinkList ULuaArrayHelper
+---@field buildingPartIndext int8

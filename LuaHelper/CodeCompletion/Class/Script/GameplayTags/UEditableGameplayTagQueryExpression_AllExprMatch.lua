@@ -1,0 +1,2 @@
+---@class UEditableGameplayTagQueryExpression_AllExprMatch:UEditableGameplayTagQueryExpression
+---@field Expressions ULuaArrayHelper

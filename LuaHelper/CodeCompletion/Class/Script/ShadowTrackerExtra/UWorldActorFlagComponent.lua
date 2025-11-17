@@ -1,0 +1,11 @@
+---@class UWorldActorFlagComponent:UGameModeBaseComponent
+---@field GetLastMarkedTeammatePlayerKey:fun(InActorNetGUID:int32,PickUpPlayerKey:uint32):uint32
+---@field GetTeammateList:fun(InPlayerKey:uint32,TeamList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetFlagData:fun(InActorNetGUID:int32,InPlayerKey:uint32,OutData:FWorldActorFlagData,TeamList:ULuaArrayHelper):bool,FWorldActorFlagData,ULuaArrayHelper
+---@field ClearFlag:fun()
+---@field RemoveWorldActorFlag:fun(InActorNetGUID:int32)
+---@field RemoveTeamWorldActorFlag:fun(InActorNetGUID:int32,InPlayerKey:uint32)
+---@field ExecuteRemoveAction:fun(TeamList:ULuaArrayHelper,InFlagData:FWorldActorFlagData)
+---@field ExecuteAddAction:fun(TeamList:ULuaArrayHelper,InFlagData:FWorldActorFlagData)
+---@field AddWorldActorFlag:fun(InActorNetGUID:int32,InPlayerKey:uint32)
+---@field WorldActorFlagMap ULuaMapHelper

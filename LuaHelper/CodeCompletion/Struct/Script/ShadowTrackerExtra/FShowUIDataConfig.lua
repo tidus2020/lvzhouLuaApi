@@ -1,0 +1,8 @@
+---@class FShowUIDataConfig
+---@field EventID int32
+---@field TitleID int32
+---@field TextID int32
+---@field ImageIndex int32
+---@field Weight int32
+---@field TipsTextID int32
+---@field BackgroundTexture FSoftObjectPath

@@ -1,0 +1,5 @@
+---@class UEventDataCollectionKeys_OpenCloseDoor:UEventDataCollectionKeys
+---@field GetLeftState fun(ReturnValue:FString)
+---@field GetRightState fun(ReturnValue:FString)
+---@field GetName fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

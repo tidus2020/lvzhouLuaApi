@@ -1,0 +1,1 @@
+---@class WeaponAnimList_Rifle_AN94_C:UUAECharacterAnimListComponent

@@ -1,0 +1,3 @@
+---@class FGridVisibilityCameraInfo
+---@field CameraDirections ULuaArrayHelper
+---@field CameraLocation FVector

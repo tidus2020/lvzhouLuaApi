@@ -1,0 +1,2 @@
+---@class FMessageTag
+---@field TagName FName

@@ -1,0 +1,5 @@
+---@class UMovieSceneUserThumbnailSettings:UObject
+---@field bDrawThumbnails bool
+---@field bDrawSingleThumbnails bool
+---@field ThumbnailSize FIntPoint
+---@field Quality EThumbnailQuality

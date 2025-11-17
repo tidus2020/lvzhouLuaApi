@@ -1,0 +1,3 @@
+---@class USpineAtlasAssetHQ:USpineAtlasAsset
+---@field TextureCache ULuaMapHelper
+---@field SoftAtlasPages ULuaArrayHelper

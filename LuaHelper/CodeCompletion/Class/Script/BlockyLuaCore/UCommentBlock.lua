@@ -1,0 +1,2 @@
+---@class UCommentBlock:UExecuteable
+---@field CandidateParentBlock UBlockBase

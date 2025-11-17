@@ -1,0 +1,4 @@
+---@class AFootprintActor:AActor
+---@field RootSceneComp USceneComponent
+---@field FootprintMesh UStaticMesh
+---@field FootprintList ULuaArrayHelper

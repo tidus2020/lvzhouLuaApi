@@ -1,0 +1,3 @@
+---@class UAnywherePositioningRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData
+---@field ImpactNormalZeroDelta float

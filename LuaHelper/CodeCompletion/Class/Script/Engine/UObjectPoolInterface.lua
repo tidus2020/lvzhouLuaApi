@@ -1,0 +1,3 @@
+---@class UObjectPoolInterface:UInterface
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)

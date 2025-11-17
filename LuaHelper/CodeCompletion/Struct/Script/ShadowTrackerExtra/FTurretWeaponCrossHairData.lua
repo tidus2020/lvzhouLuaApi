@@ -1,0 +1,7 @@
+---@class FTurretWeaponCrossHairData
+---@field Type ETurretWeaponCrossHairTypes
+---@field X float
+---@field Y float
+---@field ReloadCD float
+---@field Heat float
+---@field HeatMax float

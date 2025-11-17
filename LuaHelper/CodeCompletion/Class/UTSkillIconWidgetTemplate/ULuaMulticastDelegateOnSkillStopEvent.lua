@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillStopEvent
+---@field Add:fun(Callback:fun(stopReason:UTSkillStopReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(stopReason:UTSkillStopReason),DelegateWrapper:UObject)

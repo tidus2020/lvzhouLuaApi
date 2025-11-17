@@ -1,0 +1,3 @@
+---@class BP_BattleRoyaleGameMode_Desert02_1_Esports_C:BP_BattleRoyaleGameMode_Desert_1_C
+---@field UserConstructionScript:fun()
+---@field BP_SignalGunGameComponent1 BP_SignalGunGameComponent_C

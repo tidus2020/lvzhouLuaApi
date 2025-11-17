@@ -1,0 +1,2 @@
+---@class ULostTombPESkillWidget:UPESkillWidget
+---@field GetLuaModule:fun():FString

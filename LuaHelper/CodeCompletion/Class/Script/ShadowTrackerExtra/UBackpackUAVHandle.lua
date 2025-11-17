@@ -1,0 +1,46 @@
+---@class UBackpackUAVHandle:UBattleItemHandleBase
+---@field CanSpawnWrapperByDropReason:fun(Reason:EBattleItemDropReason):bool
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field DelayShowVehicle:fun()
+---@field TryEnterVehicle:fun()
+---@field CheckCanEnable:fun():bool
+---@field OnAttrChange:fun(dura:float,elec:float)
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field pBackpackComp UBackpackComponent
+---@field IsEnabled bool
+---@field electricity int32
+---@field durability int32
+---@field UAVClassID int32
+---@field enteruavdelaytime float
+---@field NeedIgnoreSnowBoard bool
+---@field uavcreatepos FVector
+---@field CreatedVehicleClassPath FString
+---@field CreatedVehicle ASTExtraVehicleBase
+---@field ProneOffset FVector
+---@field CrouchOffset FVector
+---@field EndProneOffset FVector
+---@field EndCrouchOffset FVector
+---@field spawnValidHeight float
+---@field SpawnIndoorCheckHeight float
+---@field UAVVehicleType ESTExtraVehicleType
+---@field bConsumeItem bool
+---@field DontSpawnWrapperDropReason ULuaArrayHelper
+---@field bUseWhenCastSkill bool
+---@field bInEmergencyCallStateCanUse bool
+---@field bCanUseWhenProne bool
+---@field bCanUseWhenCrouch bool
+---@field CantUseTipID int32
+---@field DontHaveEnoughSpace int32
+---@field UAVInReCallingID int32
+---@field UAVMaxNumWarning int32
+---@field UAVInReCallingCantDropID int32
+---@field bOpenDelayShowCheckEnable bool
+---@field LastNotifyHP float
+---@field LastNotifyFuel float
+---@field NotifyThreshold float
+---@field bSetCampID bool
+---@field bResumeWhenUse bool

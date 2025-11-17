@@ -1,0 +1,8 @@
+---@class FUGCMobileParticleLimitConfig
+---@field ParticleTemplate UParticleSystem
+---@field MaxSceneActiveNum int32
+---@field MaxSceneVisibleNum int32
+---@field MaxSameScreenNum int32
+---@field MaxSameActorActiveNum int32
+---@field MaxSameActorVisibleNum int32
+---@field ParticleLimitType EParticleLimitType

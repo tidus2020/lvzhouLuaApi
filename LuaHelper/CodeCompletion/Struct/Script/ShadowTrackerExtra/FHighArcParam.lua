@@ -1,0 +1,3 @@
+---@class FHighArcParam
+---@field HeightDiff float
+---@field GravityScale float

@@ -1,0 +1,3 @@
+---@class FProtectWrapperContext
+---@field Pickuper AActor
+---@field Wrapper APickUpWrapperActor

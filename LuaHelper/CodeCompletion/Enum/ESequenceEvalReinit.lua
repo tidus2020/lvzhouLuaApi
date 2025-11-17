@@ -1,0 +1,4 @@
+---@class ESequenceEvalReinit
+---@field NoReset int32
+---@field StartPosition int32
+---@field ExplicitTime int32

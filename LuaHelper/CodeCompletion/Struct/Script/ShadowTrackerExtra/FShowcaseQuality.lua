@@ -1,0 +1,3 @@
+---@class FShowcaseQuality
+---@field AvatarQuality EDisplayQuality
+---@field RenterTextureSize FVector2D

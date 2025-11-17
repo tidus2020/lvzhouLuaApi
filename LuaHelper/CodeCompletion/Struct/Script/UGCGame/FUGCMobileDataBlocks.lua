@@ -1,0 +1,2 @@
+---@class FUGCMobileDataBlocks
+---@field Blocks ULuaArrayHelper

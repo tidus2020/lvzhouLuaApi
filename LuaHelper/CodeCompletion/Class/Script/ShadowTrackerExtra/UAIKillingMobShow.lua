@@ -1,0 +1,5 @@
+---@class UAIKillingMobShow:UObject
+---@field RangeMax float
+---@field KillingMobSpawnerClass UClass
+---@field MobMoveToTargetClass UClass
+---@field AIOrderComponent UAIOrderComponent

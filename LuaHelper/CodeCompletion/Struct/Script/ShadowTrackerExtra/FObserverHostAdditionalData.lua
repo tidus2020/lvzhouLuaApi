@@ -1,0 +1,5 @@
+---@class FObserverHostAdditionalData
+---@field Name FString
+---@field FloatData float
+---@field StringData FString
+---@field IntData int32

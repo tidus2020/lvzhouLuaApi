@@ -1,0 +1,2 @@
+---@class UAIMLSpecialZoneComponent:UBoxComponent
+---@field SpecialZoneConfig FMLAISpecialZoneConfig

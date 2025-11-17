@@ -1,0 +1,5 @@
+---@class FLoveTreeData
+---@field id int32
+---@field Loc FVector
+---@field minRate float
+---@field maxRate float

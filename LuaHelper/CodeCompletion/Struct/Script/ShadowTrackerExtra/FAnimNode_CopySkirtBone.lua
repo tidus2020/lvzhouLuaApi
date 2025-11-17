@@ -1,0 +1,3 @@
+---@class FAnimNode_CopySkirtBone
+---@field SourceBone FBoneReference
+---@field bNeedCache bool

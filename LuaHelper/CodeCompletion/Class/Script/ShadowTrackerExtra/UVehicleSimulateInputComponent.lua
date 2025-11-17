@@ -1,0 +1,18 @@
+---@class UVehicleSimulateInputComponent:UVehicleComponent
+---@field ClearVehicleInput:fun()
+---@field SaveRecordInputData:fun()
+---@field StopRecord:fun()
+---@field StartRecord:fun(MapID:int32,TrackID:int32)
+---@field ClearReplayData:fun()
+---@field LoadReplayData:fun(Filename:FString):bool
+---@field StartReplay:fun(InReplayFilePath:FString)
+---@field StopReplay:fun()
+---@field AIControllerClass UClass
+---@field ReplayFilePath FString
+---@field CurrentMapID int32
+---@field CurrentTrackID int32
+---@field UseForRecordVehicleSimulate bool
+---@field bIsRecord bool
+---@field bIsReplay bool
+---@field CurrentAIController AController
+---@field DriftComponent UVehicleDriftComponent

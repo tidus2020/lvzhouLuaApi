@@ -1,0 +1,8 @@
+---@class UInstanceMeshSpawner:UActorComponent
+---@field GetInstanceMeshSpawner fun(WorldContextObject:UObject):UInstanceMeshSpawner
+---@field SetInstanceMeshComponnet:fun(Proxy:UInstancedStaticMeshComponent)
+---@field RemoveInstance:fun(Index:int32)
+---@field AddInstance:fun(Location:FVector,Rotation:FRotator):int32
+---@field Instances ULuaArrayHelper
+---@field PrevInstances ULuaArrayHelper
+---@field InstanceMeshComponent UInstancedStaticMeshComponent

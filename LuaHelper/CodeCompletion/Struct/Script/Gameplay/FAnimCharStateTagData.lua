@@ -1,0 +1,5 @@
+---@class FAnimCharStateTagData
+---@field AnimGameplayTag FGameplayTag
+---@field AnimAsset_Stand UAnimationAsset
+---@field AnimAsset_Crouch UAnimationAsset
+---@field AnimAsset_Prone UAnimationAsset

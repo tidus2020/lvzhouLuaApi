@@ -1,0 +1,3 @@
+---@class UBlocklyGeneratorInterface:UInterface
+---@field InitFromJson:fun(JsonString:FString)
+---@field InitFromOptions:fun(Options:ULuaMapHelper)

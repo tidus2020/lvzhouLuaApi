@@ -1,0 +1,1 @@
+---@class UMaterialExpressionObjectBounds:UMaterialExpression

@@ -1,0 +1,1 @@
+---@class UEscapeItemReporter:UBaseItemReporter

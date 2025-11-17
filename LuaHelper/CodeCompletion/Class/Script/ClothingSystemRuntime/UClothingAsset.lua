@@ -1,0 +1,9 @@
+---@class UClothingAsset:UClothingAssetBase
+---@field PhysicsAsset UPhysicsAsset
+---@field ClothConfig FClothConfig
+---@field LodData ULuaArrayHelper
+---@field LodMap ULuaArrayHelper
+---@field UsedBoneNames ULuaArrayHelper
+---@field UsedBoneIndices ULuaArrayHelper
+---@field ReferenceBoneIndex int32
+---@field CustomData UClothingAssetCustomData

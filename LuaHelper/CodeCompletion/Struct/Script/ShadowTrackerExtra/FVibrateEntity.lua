@@ -1,0 +1,12 @@
+---@class FVibrateEntity
+---@field AssetID int32
+---@field AssetAbsPath FString
+---@field PlayAmplitude int32
+---@field PlayKeyParam FString
+---@field PlayPriority int32
+---@field PlayDuration float
+---@field InitPlayDuration float
+---@field bIsLoop bool
+---@field bIsValid bool
+---@field PushTime float
+---@field EventType EVibrateTriggerEventType

@@ -1,0 +1,3 @@
+---@class FAIStatPlayerSmokeInstigator
+---@field PlayerKey uint32
+---@field PlayerType int32

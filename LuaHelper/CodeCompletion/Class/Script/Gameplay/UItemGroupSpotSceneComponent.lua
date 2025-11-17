@@ -1,0 +1,8 @@
+---@class UItemGroupSpotSceneComponent:UGroupSpotSceneComponent
+---@field RegisterSpotsToGenerator:fun()
+---@field RandomRepeatGenerateItemCD:fun(GroupProperty:FSpotGroupProperty):float
+---@field SetGroupProperty:fun(Generator:UItemGeneratorComponent,Property:FSpotGroupProperty)
+---@field ItemGenerator UItemGeneratorComponent
+---@field SpotsCacheCur ULuaArrayHelper
+---@field SpotsCacheAll ULuaArrayHelper
+---@field RegionType ERegionType

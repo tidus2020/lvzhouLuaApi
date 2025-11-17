@@ -1,0 +1,7 @@
+---@class UUAECsvImporter:UObject
+---@field CSVLuaFilePath FString
+---@field LuaBPStructFilePath FString
+---@field CSVOutPath FString
+---@field CSVDynamicList ULuaArrayHelper
+---@field CSVUpdateList ULuaArrayHelper
+---@field CSVFactory UCSVImportFactory

@@ -1,0 +1,4 @@
+---@class UAiGmPlayerInfo:UUserWidget
+---@field OnPlayerKeyClicked:fun()
+---@field BtnPlayerKey UButton
+---@field TextPlayerInfo UTextBlock

@@ -1,0 +1,3 @@
+---@class UUAETriggerSettings:UObject
+---@field UAETriggerDefaultLuaActionConfigs ULuaArrayHelper
+---@field UAETriggerEventConditionActionConfigs ULuaMapHelper

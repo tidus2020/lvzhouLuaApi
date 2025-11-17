@@ -1,0 +1,4 @@
+---@class FHomeDepotDataCompressData
+---@field Data ULuaArrayHelper
+---@field UnCompressSize int32
+---@field ItemNum int32

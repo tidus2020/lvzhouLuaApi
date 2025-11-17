@@ -1,0 +1,29 @@
+---@class AUAELevelDirector:AActor
+---@field ClientExecuteAction:fun(ActionClassName:FString,UID:int64,RepParams:ULuaArrayHelper,IsKeep:bool,IsRevert:bool,InLevelDirector_PlayerRepInfo:AUAELevelDirector_PlayerRepInfo)
+---@field RequestTriggerComplete:fun(CompleteTrigger:UUAETriggerObject)
+---@field FlowControllSubControll:fun(TriggerNames:ULuaArrayHelper):bool
+---@field FlowControllAnd:fun(TriggerNames:ULuaArrayHelper):bool
+---@field FlowControllOr:fun(TriggerNames:ULuaArrayHelper):bool
+---@field FlowControllMultiSequence:fun(TriggerNames:ULuaArrayHelper):bool
+---@field FlowControllOneSequence:fun(TriggerName:FString):bool
+---@field GetDataSet:fun():UVariableSet
+---@field AddConditionToTrigger:fun(TriggerName:FString,Condition:UClass):UTriggerCondition
+---@field AddEventToTrigger:fun(TriggerName:FString,Event:UClass)
+---@field SetTriggerRunType:fun(TriggerName:FString,RunType:EUAETriggerRunType)
+---@field StartLevelDirector:fun():bool
+---@field InitialLevelDirector:fun():bool
+---@field InstanceConditions ULuaArrayHelper
+---@field InstanceActions ULuaArrayHelper
+---@field ClassPaths ULuaArrayHelper
+---@field ConfigFilePath FString
+---@field PlayerRepInfoClass UClass
+---@field LevelDirectorRepData FUAELevelDirectorRepData
+---@field AllPlayersRepInfo ULuaMapHelper
+---@field FunctionLibList ULuaArrayHelper
+---@field TriggersFlowTree UTriggersFlowTree
+---@field TriggerObjectMap ULuaMapHelper
+---@field AllVariableSet UVariableSet
+---@field DescData FString
+---@field CurLevelDirector_PlayerRepInfo AUAELevelDirector_PlayerRepInfo
+---@field HistoryLevelDirector_PlayerRepInfos ULuaMapHelper
+---@field IDIP_Action_SpecialTag ULuaArrayHelper

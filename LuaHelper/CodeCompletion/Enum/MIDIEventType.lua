@@ -1,0 +1,4 @@
+---@class MIDIEventType
+---@field TYPE_NOTE_ON int32
+---@field TYPE_NOTE_OFF int32
+---@field TYPE_NOTE_ON_AND_TYPE_NOTE_OFF int32

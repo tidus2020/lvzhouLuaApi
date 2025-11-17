@@ -1,0 +1,2 @@
+---@class URecordData_Animation:URecordData
+---@field KeyFrame ULuaArrayHelper

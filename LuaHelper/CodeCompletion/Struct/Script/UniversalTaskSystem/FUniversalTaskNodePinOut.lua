@@ -1,0 +1,3 @@
+---@class FUniversalTaskNodePinOut
+---@field PinID FGuid
+---@field FollowNodes ULuaArrayHelper

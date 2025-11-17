@@ -1,0 +1,11 @@
+---@class FAnimToTextureMaterialParamNames
+---@field RowsPerFrame FName
+---@field BoneWeightRowsPerFrame FName
+---@field NumFrames FName
+---@field BoundingBoxMin FName
+---@field BoundingBoxScale FName
+---@field VertexPositionTexture FName
+---@field VertexNormalTexture FName
+---@field BonePositionTexture FName
+---@field BoneRotationTexture FName
+---@field BoneWeightsTexture FName

@@ -1,0 +1,2 @@
+---@class FWaitingUpdateTeamList
+---@field WaitingUpdate ULuaArrayHelper

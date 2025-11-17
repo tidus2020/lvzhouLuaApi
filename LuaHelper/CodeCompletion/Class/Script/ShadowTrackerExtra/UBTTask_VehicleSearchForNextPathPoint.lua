@@ -1,0 +1,15 @@
+---@class UBTTask_VehicleSearchForNextPathPoint:UBTTaskNode
+---@field PathConnectionCooldown int32
+---@field CompletelyEmptyPathWeight float
+---@field OppositeDirectionEmptyPathWeight float
+---@field TurnAroundPathWeight float
+---@field PlayZoneDistancePathWeight float
+---@field InvalidPlayZoneDistancePathWeight float
+---@field PathSplinePointAcceptableRadius float
+---@field CurrentPathSplineKey FBlackboardKeySelector
+---@field CurrentPathInputKeyKey FBlackboardKeySelector
+---@field PreviousPathInputKeyKey FBlackboardKeySelector
+---@field PreviousPathSplineKey FBlackboardKeySelector
+---@field IsPathingInReverseKey FBlackboardKeySelector
+---@field PathConnectionCooldownKey FBlackboardKeySelector
+---@field Vehicle ASTExtraWheeledVehicle

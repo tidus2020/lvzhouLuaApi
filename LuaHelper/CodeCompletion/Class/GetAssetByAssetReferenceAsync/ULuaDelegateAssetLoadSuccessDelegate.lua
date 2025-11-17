@@ -1,0 +1,3 @@
+---@class ULuaDelegateAssetLoadSuccessDelegate
+---@field Add:fun(Callback:fun(LoadObject:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadObject:UObject),DelegateWrapper:UObject)

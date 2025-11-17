@@ -1,0 +1,10 @@
+---@class ACameraActor:AActor
+---@field GetAutoActivatePlayerIndex:fun():int32
+---@field AutoActivateForPlayer EAutoReceiveInput
+---@field CameraComponent UCameraComponent
+---@field SceneComponent USceneComponent
+---@field bConstrainAspectRatio_DEPRECATED uint8
+---@field AspectRatio_DEPRECATED float
+---@field FOVAngle_DEPRECATED float
+---@field PostProcessBlendWeight_DEPRECATED float
+---@field PostProcessSettings_DEPRECATED FPostProcessSettings

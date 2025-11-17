@@ -1,0 +1,2 @@
+---@class FExplosionFinderWrapper
+---@field ExplosionFinder UExplosionFinder

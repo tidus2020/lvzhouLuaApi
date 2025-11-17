@@ -1,0 +1,7 @@
+---@class FMovieSceneCameraAnimSectionData
+---@field CameraAnim UCameraAnim
+---@field PlayRate float
+---@field PlayScale float
+---@field BlendInTime float
+---@field BlendOutTime float
+---@field bLooping bool

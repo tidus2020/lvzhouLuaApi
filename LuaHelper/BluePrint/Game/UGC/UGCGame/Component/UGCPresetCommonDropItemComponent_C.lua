@@ -1,0 +1,8 @@
+---@class UGCPresetCommonDropItemComponent_C:UUGCCommonProduceDropItemComponent
+---@field GetLuaModule:fun():FString
+---@field InitDropItemPerformance_BP:fun():ULuaMapHelper,ULuaMapHelper
+---@field InitMap:fun(TargetMap:ULuaMapHelper,SourceMap:ULuaMapHelper)
+---@field InitDropItemList:fun(ProduceID:int32,ProduceGroupID:int32):ULuaArrayHelper
+---@field InitDropItemList_BP:fun(ProduceID:int32,ProduceGroupID:int32):ULuaArrayHelper
+---@field TrailParticle ULuaMapHelper
+---@field GroundParticle ULuaMapHelper

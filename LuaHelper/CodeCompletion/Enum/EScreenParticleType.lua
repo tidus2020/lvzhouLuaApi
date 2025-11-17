@@ -1,0 +1,5 @@
+---@class EScreenParticleType
+---@field LinearFade int32
+---@field BreathFade int32
+---@field BreathRotation int32
+---@field VerticalFlow int32

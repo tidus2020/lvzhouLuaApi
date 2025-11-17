@@ -1,0 +1,2 @@
+---@class UNGCondition_IsOnTagGameModeByID:USTNewbieGuideConditionBase
+---@field TagGameModeID ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateObjectImagePositionChangedDelegate
+---@field Add:fun(Callback:fun(pos:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(pos:int32),DelegateWrapper:UObject)

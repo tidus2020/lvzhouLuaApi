@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnControlRotationChangedDelegate
+---@field Add:fun(Callback:fun(Rotation:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Rotation:FRotator),DelegateWrapper:UObject)

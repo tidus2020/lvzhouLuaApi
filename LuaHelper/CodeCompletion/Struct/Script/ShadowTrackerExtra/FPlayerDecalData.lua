@@ -1,0 +1,5 @@
+---@class FPlayerDecalData
+---@field DecalId int32
+---@field DecalTransform FTransform
+---@field DecalInstanceId int32
+---@field DecalInfos ULuaArrayHelper

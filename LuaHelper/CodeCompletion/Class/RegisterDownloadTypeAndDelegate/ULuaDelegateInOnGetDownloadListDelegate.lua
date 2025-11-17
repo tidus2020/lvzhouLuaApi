@@ -1,0 +1,3 @@
+---@class ULuaDelegateInOnGetDownloadListDelegate
+---@field Add:fun(Callback:fun(ReturnValue:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:ULuaArrayHelper),DelegateWrapper:UObject)

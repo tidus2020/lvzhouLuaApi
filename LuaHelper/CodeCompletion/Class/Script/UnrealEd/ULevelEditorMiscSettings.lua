@@ -1,0 +1,13 @@
+---@class ULevelEditorMiscSettings:UDeveloperSettings
+---@field bAutoApplyLightingEnable uint8
+---@field bBSPAutoUpdate uint8
+---@field bAutoMoveBSPPivotOffset uint8
+---@field bNavigationAutoUpdate uint8
+---@field bReplaceRespectsScale uint8
+---@field bAllowBackgroundAudio uint8
+---@field bEnableRealTimeAudio uint8
+---@field EditorVolumeLevel float
+---@field bEnableEditorSounds uint8
+---@field DefaultLevelStreamingClass UClass
+---@field EditorScreenshotSaveDirectory FDirectoryPath
+---@field bControlCameraSpeedSettingByMouseUpDownAndScroll bool

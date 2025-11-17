@@ -1,0 +1,3 @@
+---@class EWeaponSwitchWay
+---@field SwitchIn int32
+---@field SwitchOut int32

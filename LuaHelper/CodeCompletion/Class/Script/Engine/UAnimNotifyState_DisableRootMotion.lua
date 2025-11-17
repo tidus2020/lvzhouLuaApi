@@ -1,0 +1,1 @@
+---@class UAnimNotifyState_DisableRootMotion:UAnimNotifyState

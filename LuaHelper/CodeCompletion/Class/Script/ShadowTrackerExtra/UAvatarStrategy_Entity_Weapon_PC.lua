@@ -1,0 +1,4 @@
+---@class UAvatarStrategy_Entity_Weapon_PC:UAvatarStrategy_Entity_Weapon
+---@field ApplyAvatarRenderConfig:fun(InWAC:UWeaponAvatarComponent,InAE:UAvatarEntity):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)

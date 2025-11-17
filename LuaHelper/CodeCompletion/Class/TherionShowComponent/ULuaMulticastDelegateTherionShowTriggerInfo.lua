@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTherionShowTriggerInfo
+---@field Add:fun(Callback:fun(StageName:FName,StageTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StageName:FName,StageTime:float),DelegateWrapper:UObject)

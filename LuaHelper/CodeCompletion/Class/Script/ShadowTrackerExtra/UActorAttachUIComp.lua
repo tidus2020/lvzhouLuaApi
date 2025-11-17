@@ -1,0 +1,8 @@
+---@class UActorAttachUIComp:UActorComponent
+---@field GetPositionWidget:fun():UActorPositionWidget
+---@field BShowMiniMapUI bool
+---@field MiniMapUIIcon int32
+---@field RangeType EMarkDispatchRange
+---@field SquredDistanceOfSwitchingVisibility float
+---@field PositionWidget UActorPositionWidget
+---@field AlertID int32

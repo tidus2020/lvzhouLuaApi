@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBattleItemInstanceDataChange
+---@field Add:fun(Callback:fun(InstanceID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:FItemDefineID),DelegateWrapper:UObject)

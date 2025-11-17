@@ -1,0 +1,4 @@
+---@class FAutomationArtifact
+---@field Name FString
+---@field Type EAutomationArtifactType
+---@field Files ULuaMapHelper

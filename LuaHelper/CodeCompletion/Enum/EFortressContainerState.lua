@@ -1,0 +1,4 @@
+---@class EFortressContainerState
+---@field None int32
+---@field Idle int32
+---@field Drop int32

@@ -1,0 +1,13 @@
+---@class UEntityMovementComponent:UActorComponent
+---@field SetUpdatedComponent:fun(NewUpdatedComponent:USceneComponent)
+---@field UpdatedComponent USceneComponent
+---@field NavWalkingFloorDistTolerance float
+---@field NetworkMaxSmoothUpdateDistance float
+---@field NetworkNoSmoothUpdateDistance float
+---@field NetworkSimulatedSmoothLocationTime float
+---@field NetworkSimulatedSmoothRotationTime float
+---@field Velocity FVector
+---@field bStopCharacterMovement bool
+---@field StopMoveWhenAttack bool
+---@field SmoothingMode ENetworkSmoothingMode
+---@field EntityOwner AMovableEntity

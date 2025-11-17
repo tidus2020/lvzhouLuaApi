@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnWeatherChangeRestoreEnded
+---@field Add:fun(Callback:fun(Event:FWeatherChangeEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Event:FWeatherChangeEvent),DelegateWrapper:UObject)

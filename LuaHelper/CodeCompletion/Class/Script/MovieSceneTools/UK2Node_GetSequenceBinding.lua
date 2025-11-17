@@ -1,0 +1,5 @@
+---@class UK2Node_GetSequenceBinding:UK2Node
+---@field SourceSequence FSoftObjectPath
+---@field Binding FMovieSceneObjectBindingID
+---@field CacheBindingName FText
+---@field CacheSequenceName FString

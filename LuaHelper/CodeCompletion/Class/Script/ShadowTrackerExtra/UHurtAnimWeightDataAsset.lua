@@ -1,0 +1,19 @@
+---@class UHurtAnimWeightDataAsset:UDataAsset
+---@field OnAsyncHurtCurveLoaded:fun(AsyncLoadCallBackEvent:ULuaDelegateAsyncLoadCallBackEvent,LoadedSoftObjPath:ULuaArrayHelper)
+---@field Curve_Weight_DamageValue_Melee UCurveFloat
+---@field Curve_Weight_DamageValue_NonMelee UCurveFloat
+---@field UnArmHurtAnimWeight_Stand_Neck UCurveFloat
+---@field UnArmHurtAnimWeight_Stand_Clavicle UCurveFloat
+---@field UnArmHurtAnimWeight_Stand_Thigh UCurveFloat
+---@field UnArmHurtAnimWeight_Crouch_Neck UCurveFloat
+---@field UnArmHurtAnimWeight_Crouch_Clavicle UCurveFloat
+---@field UnArmHurtAnimWeight_Crouch_Thigh UCurveFloat
+---@field RifleHurtAnimWeight_Stand_Neck UCurveFloat
+---@field RifleHurtAnimWeight_Stand_Clavicle UCurveFloat
+---@field RifleHurtAnimWeight_Stand_Thigh UCurveFloat
+---@field RifleHurtAnimWeight_Crouch_Neck UCurveFloat
+---@field RifleHurtAnimWeight_Crouch_Clavicle UCurveFloat
+---@field RifleHurtAnimWeight_Crouch_Thigh UCurveFloat
+---@field HurtCurveToMultWeaponIDMap ULuaArrayHelper
+---@field HurtWeightValueToPawnStates ULuaArrayHelper
+---@field HurtWeightValueToPawnDynamicStates ULuaArrayHelper

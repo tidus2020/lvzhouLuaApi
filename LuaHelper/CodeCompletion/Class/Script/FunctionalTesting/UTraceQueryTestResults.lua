@@ -1,0 +1,5 @@
+---@class UTraceQueryTestResults:UObject
+---@field ToString:fun():FString
+---@field ChannelResults FTraceQueryTestResultsInner
+---@field ObjectResults FTraceQueryTestResultsInner
+---@field ProfileResults FTraceQueryTestResultsInner

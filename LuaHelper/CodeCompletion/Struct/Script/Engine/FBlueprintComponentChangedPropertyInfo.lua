@@ -1,0 +1,4 @@
+---@class FBlueprintComponentChangedPropertyInfo
+---@field PropertyName FName
+---@field ArrayIndex int32
+---@field PropertyScope UStruct

@@ -1,0 +1,10 @@
+---@class UBRGameModeStateFighting_DeathMatch:UGameModeStateFightingTeam
+---@field PlayersInfoRecord:fun()
+---@field Execute:fun(DeltaTime:float)
+---@field PlayerLogout:fun(InPlayer:APlayerController)
+---@field OnKilled:fun(VictimerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field Exit:fun()
+---@field Enter:fun()
+---@field ClearResidueClassList ULuaArrayHelper
+---@field StopJoin_RemainTime float
+---@field bGameEndByOnlyTeam bool

@@ -1,0 +1,3 @@
+---@class FAvatarActionEffectsValue
+---@field bIsValid bool
+---@field AvatarActionEffectsObject UAvatarActionEffectsBase

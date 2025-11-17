@@ -1,0 +1,5 @@
+---@class EMessageTagSelectionType
+---@field None int32
+---@field NonRestrictedOnly int32
+---@field RestrictedOnly int32
+---@field All int32

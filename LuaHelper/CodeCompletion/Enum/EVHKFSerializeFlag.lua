@@ -1,0 +1,12 @@
+---@class EVHKFSerializeFlag
+---@field EVHKF_TIME int32
+---@field EVHKF_INDEX int32
+---@field EVHKF_MOVEFORWARD int32
+---@field EVHKF_MOVERIGHT int32
+---@field EVHKF_BRAKE int32
+---@field EVHKF_HANDBRAKE int32
+---@field EVHKF_GEAR int32
+---@field EVHKF_BOOSTON int32
+---@field EVHKF_DRIFTINPUT int32
+---@field EVHKF_NONE int32
+---@field EVHKF_ALL int32

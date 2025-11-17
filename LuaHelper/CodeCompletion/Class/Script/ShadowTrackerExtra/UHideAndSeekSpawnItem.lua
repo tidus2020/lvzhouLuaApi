@@ -1,0 +1,13 @@
+---@class UHideAndSeekSpawnItem:UGameModeBaseComponent
+---@field GetLuaTableFullPath:fun(Idx:int32):FString
+---@field SpawnSubSubItem:fun(SpawnCount:int32):int32
+---@field SpawnSubItem:fun(SpawnCount:int32):int32
+---@field SpawnMainItem:fun(SpawnCount:int32):int32
+---@field LoadItemTable:fun()
+---@field AddItemLocInfo:fun(GroupID:int32,X:float,Y:float,Z:float,Roll:float,Pitch:float,Yaw:float,Weight:int32)
+---@field MainItemLocationTableList ULuaArrayHelper
+---@field GroupCountTable FString
+---@field MainItemTable FString
+---@field SubItemTable FString
+---@field SubSubItemTable FString
+---@field SpawnItemCountPerTick int32

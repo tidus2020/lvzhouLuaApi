@@ -1,0 +1,3 @@
+---@class UGetActorStrategy
+---@field EGetActorStrategy_Nearest int32
+---@field EGetActorStrategy_Random int32

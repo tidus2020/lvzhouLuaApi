@@ -1,0 +1,16 @@
+---@class UVehicleRadarSearchComponent:USceneComponent
+---@field EndDtect:fun()
+---@field StartDetect:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field SearchIntervalTime float
+---@field SearchRange_Map float
+---@field SearchRange_World float
+---@field VehicleTypeIcons ULuaMapHelper
+---@field DefaultVehicleTypeIcons int32
+---@field SearchRangeIconID int32
+---@field IgnoreVehicleType ULuaArrayHelper
+---@field MaxDetectedCount int32
+---@field TipsWhenPlayerEnter int32
+---@field EnterTipSound UAkAudioEvent
+---@field TipsWhenPlayerLeave int32
+---@field VehiclesDetected ULuaMapHelper

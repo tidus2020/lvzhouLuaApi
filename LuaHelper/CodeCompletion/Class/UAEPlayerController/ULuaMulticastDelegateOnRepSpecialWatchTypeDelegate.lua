@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepSpecialWatchTypeDelegate
+---@field Add:fun(Callback:fun(WatchType:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WatchType:uint8),DelegateWrapper:UObject)

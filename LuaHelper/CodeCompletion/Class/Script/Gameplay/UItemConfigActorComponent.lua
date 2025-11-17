@@ -1,0 +1,9 @@
+---@class UItemConfigActorComponent:UActorComponent
+---@field GetItemSpawnClass:fun(data:FItemSpawnData):ULuaArrayHelper
+---@field RandomItemSpawnClass:fun(itemValue:FString,itemCategory:FString):ULuaArrayHelper
+---@field RandomGroupSceneComponent:fun(AllGroups:ULuaArrayHelper):USceneComponent
+---@field RandomGroupSceneComponents:fun(GroupType:int32,Persent:int32):ULuaArrayHelper
+---@field RegisterGroupSceneComponent:fun(GroupType:int32,GroupSceneComponent:USceneComponent)
+---@field LoadActorClass:fun(path:FString):UClass
+---@field ItemSpawnDatas ULuaArrayHelper
+---@field AllSpotGroups ULuaMapHelper

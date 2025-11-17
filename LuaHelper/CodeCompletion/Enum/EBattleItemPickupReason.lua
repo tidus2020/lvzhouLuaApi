@@ -1,0 +1,10 @@
+---@class EBattleItemPickupReason
+---@field Manually int32
+---@field Associated int32
+---@field AutoPickup int32
+---@field Initial int32
+---@field ReplacePick int32
+---@field GroupPick int32
+---@field AutoEnable int32
+---@field Force int32
+---@field ForceAndNoTips int32

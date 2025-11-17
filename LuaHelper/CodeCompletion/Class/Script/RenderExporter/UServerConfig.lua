@@ -1,0 +1,2 @@
+---@class UServerConfig:UConfigSectionBase
+---@field ServerConfig FProxyConfig

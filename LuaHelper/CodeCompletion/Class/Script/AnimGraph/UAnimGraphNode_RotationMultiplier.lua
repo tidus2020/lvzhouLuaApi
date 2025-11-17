@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_RotationMultiplier:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_RotationMultiplier

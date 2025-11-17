@@ -1,0 +1,17 @@
+---@class UDialogScriptAction:UUniversalTaskNode
+---@field OnPreDestory:fun()
+---@field OnReceiveEvent:fun(CustomState:int32)
+---@field OnEndPlay:fun()
+---@field OnBeginPlay:fun()
+---@field GotoNextNativeEvent:fun(PinIndex:int32)
+---@field GoToNext:fun(PinIndex:int32)
+---@field SetNodeStateNativeEvent:fun(NewState:EUniversalTaskNodeState)
+---@field SetNodeState:fun(NewState:EUniversalTaskNodeState)
+---@field GetExtraPinName:fun(PinIdx:int32,Desc:FString):FString
+---@field GetExtraPinNumber:fun(num:int32):int32
+---@field NodeOutPinNumber int32
+---@field OutPinNames ULuaArrayHelper
+---@field NodeShowName FString
+---@field NodeCategory FString
+---@field NodeIdx int32
+---@field HasReportOutputPinAndFollowNodeSet ULuaSetHelper

@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_Source:UAddonGraphNode_Base
+---@field Guid FGuid

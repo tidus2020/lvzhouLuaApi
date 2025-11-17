@@ -1,0 +1,14 @@
+---@class UReverbEffect:UObject
+---@field Density float
+---@field Diffusion float
+---@field Gain float
+---@field GainHF float
+---@field DecayTime float
+---@field DecayHFRatio float
+---@field ReflectionsGain float
+---@field ReflectionsDelay float
+---@field LateGain float
+---@field LateDelay float
+---@field AirAbsorptionGainHF float
+---@field RoomRolloffFactor float
+---@field bChanged uint8

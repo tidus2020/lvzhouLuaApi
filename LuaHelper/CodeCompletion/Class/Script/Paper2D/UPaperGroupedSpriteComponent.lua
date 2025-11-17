@@ -1,0 +1,11 @@
+---@class UPaperGroupedSpriteComponent:UMeshComponent
+---@field SortInstancesAlongAxis:fun(WorldSpaceSortAxis:FVector)
+---@field GetInstanceCount:fun():int32
+---@field ClearInstances:fun()
+---@field RemoveInstance:fun(InstanceIndex:int32):bool
+---@field UpdateInstanceColor:fun(InstanceIndex:int32,NewInstanceColor:FLinearColor,bMarkRenderStateDirty:bool):bool
+---@field UpdateInstanceTransform:fun(InstanceIndex:int32,NewInstanceTransform:FTransform,bWorldSpace:bool,bMarkRenderStateDirty:bool,bTeleport:bool):bool
+---@field GetInstanceTransform:fun(InstanceIndex:int32,OutInstanceTransform:FTransform,bWorldSpace:bool):bool,FTransform
+---@field AddInstance:fun(Transform:FTransform,Sprite:UPaperSprite,bWorldSpace:bool,Color:FLinearColor):int32
+---@field InstanceMaterials ULuaArrayHelper
+---@field PerInstanceSpriteData ULuaArrayHelper

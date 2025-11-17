@@ -1,0 +1,1 @@
+---@class BattleItemHandle_HTHY_BP_Jacket_1349_C:BattleItemHandle_AvatarBP_C

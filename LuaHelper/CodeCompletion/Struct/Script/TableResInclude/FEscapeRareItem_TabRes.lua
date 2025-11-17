@@ -1,0 +1,3 @@
+---@class FEscapeRareItem_TabRes
+---@field ItemID int32
+---@field Value int32

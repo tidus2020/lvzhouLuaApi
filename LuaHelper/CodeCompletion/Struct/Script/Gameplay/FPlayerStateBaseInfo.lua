@@ -1,0 +1,5 @@
+---@class FPlayerStateBaseInfo
+---@field OpenID FString
+---@field AreaID int8
+---@field PlatID int8
+---@field PlayerKey uint32

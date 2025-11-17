@@ -1,0 +1,7 @@
+---@class UScrollBar:UWidget
+---@field SetState:fun(InOffsetFraction:float,InThumbSizeFraction:float)
+---@field WidgetStyle FScrollBarStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field bAlwaysShowScrollbar bool
+---@field Orientation EOrientation
+---@field Thickness FVector2D

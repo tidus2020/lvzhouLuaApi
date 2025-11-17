@@ -1,0 +1,4 @@
+---@class EReimportSequenceType
+---@field NONE int32
+---@field BATCH_SEQUENCE int32
+---@field THRESHOLD_SEQUENCE int32

@@ -1,0 +1,3 @@
+---@class FBlueprintInputTouchDelegateBinding
+---@field InputKeyEvent EInputEvent
+---@field FunctionNameToBind FName

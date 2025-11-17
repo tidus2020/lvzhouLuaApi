@@ -1,0 +1,22 @@
+---@class UPythonComponent:UActorComponent
+---@field SetPythonAttrObject:fun(attr:FString,Object:UObject)
+---@field SetPythonAttrRotator:fun(attr:FString,Rotator:FRotator)
+---@field SetPythonAttrVector:fun(attr:FString,Vector:FVector)
+---@field SetPythonAttrBool:fun(attr:FString,Boolean:bool)
+---@field SetPythonAttrString:fun(attr:FString,String:FString)
+---@field SetPythonAttrFloat:fun(attr:FString,Float:float)
+---@field SetPythonAttrInt:fun(attr:FString,Integer:int32)
+---@field CallPythonComponentMethodObject:fun(method_name:FString,arg:UObject):UObject
+---@field CallPythonComponentMethodInt:fun(method_name:FString,args:FString):int32
+---@field CallPythonComponentMethodFloat:fun(method_name:FString,args:FString):float
+---@field CallPythonComponentMethodStringArray:fun(method_name:FString,args:FString,output_strings:ULuaArrayHelper):ULuaArrayHelper
+---@field CallPythonComponentMethodMap:fun(method_name:FString,args:FString):ULuaMapHelper
+---@field CallPythonComponentMethodString:fun(method_name:FString,args:FString):FString
+---@field CallPythonComponentMethodBool:fun(method_name:FString,args:FString):bool
+---@field CallPythonComponentMethod:fun(method_name:FString,args:FString)
+---@field InitializePythonComponent:fun()
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonDisableAutoBinding bool
+---@field PythonTickEnableGenerator bool

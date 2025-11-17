@@ -1,0 +1,5 @@
+---@class UGameplayTask_SwitchWeapon:UUAEGameplayTask
+---@field GameplayTask_SwitchWeapon fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,SwitchWeaponData:FGameplayTask_SwitchWeapon_Data):UGameplayTask_SwitchWeapon
+---@field SwitchWeapon_Data FGameplayTask_SwitchWeapon_Data
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field bSwitched bool

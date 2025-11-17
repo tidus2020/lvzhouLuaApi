@@ -1,0 +1,11 @@
+---@class FDHkeyNegotiateInfo
+---@field UID int64
+---@field RefuseServer bool
+---@field NegotiateDHKeyTimeoutCount int32
+---@field NegotiateDHKeyCount int32
+---@field NegotiateDHKeySeq int32
+---@field NegotiateDHKeySuccessCount int32
+---@field SuccessRate float
+---@field NegotiateDHKeyFailedCountSeq int32
+---@field NegotiateDHKeyFailedCountKeyIndex int32
+---@field NegotiateDHKeyFailedCountCRC int32

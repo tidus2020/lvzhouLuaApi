@@ -1,0 +1,3 @@
+---@class UVerifyStrategy_SequenceNoModify:UVerifyStrategyBase
+---@field Apply_Implementation:fun(RecordData:FClientWeaponAntiCheatShootRecordData,OutVerifyRet:FString):bool,FString
+---@field ConfigItemList ULuaArrayHelper

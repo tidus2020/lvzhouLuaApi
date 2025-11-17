@@ -1,0 +1,8 @@
+---@class EEmitterDynamicParameterValue
+---@field EDPV_UserSet int32
+---@field EDPV_AutoSet int32
+---@field EDPV_VelocityX int32
+---@field EDPV_VelocityY int32
+---@field EDPV_VelocityZ int32
+---@field EDPV_VelocityMag int32
+---@field EDPV_MAX int32

@@ -1,0 +1,8 @@
+---@class FAirlineParamInfo
+---@field AirlineFlightNo int32
+---@field AirplaneStartLoc FVector
+---@field AirplaneStopLoc FVector
+---@field AirplaneCanJumpLoc FVector2D
+---@field AirplaneForceJumpLoc FVector2D
+---@field PlayerNumOnPlane int32
+---@field Plane AActor

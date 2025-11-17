@@ -1,0 +1,3 @@
+---@class UWeakRefImage:UImage
+---@field UnloadTextureResource:fun()
+---@field LoadTextureResource:fun(bAsync:bool)

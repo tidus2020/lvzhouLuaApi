@@ -1,0 +1,3 @@
+---@class AReelTaskTreasureBoxWrapper:APickUpWrapperActor
+---@field AddToRegionBasedNetConsiderationModify:fun()
+---@field OwnerProps AActor

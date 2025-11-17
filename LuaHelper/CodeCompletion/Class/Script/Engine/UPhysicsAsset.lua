@@ -1,0 +1,13 @@
+---@class UPhysicsAsset:UObject
+---@field DefaultSkelMesh_DEPRECATED USkeletalMesh
+---@field PreviewSkeletalMesh USkeletalMesh
+---@field PhysicalAnimationProfiles ULuaArrayHelper
+---@field ConstraintProfiles ULuaArrayHelper
+---@field CurrentPhysicalAnimationProfileName FName
+---@field CurrentConstraintProfileName FName
+---@field BoundsBodies ULuaArrayHelper
+---@field SkeletalBodySetups ULuaArrayHelper
+---@field ConstraintSetup ULuaArrayHelper
+---@field bUseAsyncScene uint8
+---@field ThumbnailInfo UThumbnailInfo
+---@field BodySetup_DEPRECATED ULuaArrayHelper

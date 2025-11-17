@@ -1,0 +1,5 @@
+---@class EUGCChooseEnemyType
+---@field Player int32
+---@field Monster int32
+---@field PlayerAndMonster int32
+---@field MonsterAndPlayer int32

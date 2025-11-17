@@ -1,0 +1,2 @@
+---@class UDiffAssetRegistriesCommandlet:UCommandlet
+---@field AssetRegistrySearchPath ULuaArrayHelper

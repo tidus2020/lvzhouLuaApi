@@ -1,0 +1,4 @@
+---@class UGalleryDelegatesMgr:UBlueprintFunctionLibrary
+---@field ReleaseInstance fun()
+---@field GetInstance fun():UGalleryDelegatesMgr
+---@field GalleryPlayerUIDsChangeDelegate ULuaMulticastDelegateGalleryPlayerUIDsChangeDelegate

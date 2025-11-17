@@ -1,0 +1,6 @@
+---@class FDropItemPlanLimitTriggerData
+---@field ProducerID int32
+---@field PlanID int32
+---@field LimitTime int32
+---@field bCheckPeriodLimit bool
+---@field PeriodLimts ULuaArrayHelper

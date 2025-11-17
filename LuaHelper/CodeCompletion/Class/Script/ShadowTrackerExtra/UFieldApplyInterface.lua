@@ -1,0 +1,2 @@
+---@class UFieldApplyInterface:UInterface
+---@field GetFieldApply:fun():UFieldApplyBaseComponent

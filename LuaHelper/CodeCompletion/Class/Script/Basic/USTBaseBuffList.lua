@@ -1,0 +1,3 @@
+---@class USTBaseBuffList:UObject
+---@field BuffListName FString
+---@field BuffList ULuaArrayHelper

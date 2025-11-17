@@ -1,0 +1,3 @@
+---@class ECameraAlphaBlendMode
+---@field CABM_Linear int32
+---@field CABM_Cubic int32

@@ -1,0 +1,3 @@
+---@class FAlphaValueConfig
+---@field bEnableAlpha bool
+---@field StatValueMap ULuaMapHelper

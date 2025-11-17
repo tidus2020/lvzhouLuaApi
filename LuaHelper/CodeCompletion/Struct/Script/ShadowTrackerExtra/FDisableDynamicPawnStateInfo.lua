@@ -1,0 +1,4 @@
+---@class FDisableDynamicPawnStateInfo
+---@field State FGameplayTag
+---@field bNewDisable bool
+---@field bResetOnEnable bool

@@ -1,0 +1,9 @@
+---@class UGMDataSource_AIProbe:UGMDataSource
+---@field ShouldUseChoosePlayerStartForSpawnLoc:fun():bool
+---@field IsRespawnAIPosWithTeam:fun():bool
+---@field IsImmediatelySpawnAI:fun():bool
+---@field GetAIControllerClass:fun():UClass
+---@field bImmediatelySpawnAI bool
+---@field bRespawnAIPosWithTeam bool
+---@field bUseChoosePlayerStartForSpawnLoc bool
+---@field AIControllerClass UClass

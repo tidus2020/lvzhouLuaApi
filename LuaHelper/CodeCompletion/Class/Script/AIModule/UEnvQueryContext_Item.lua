@@ -1,0 +1,1 @@
+---@class UEnvQueryContext_Item:UEnvQueryContext

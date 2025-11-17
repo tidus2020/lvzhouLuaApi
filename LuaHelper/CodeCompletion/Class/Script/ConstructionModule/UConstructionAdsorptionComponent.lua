@@ -1,0 +1,5 @@
+---@class UConstructionAdsorptionComponent:UActorComponent
+---@field GetMirrorAdsorptionDatas:fun():ULuaArrayHelper
+---@field GetNormalAdsorptionDatas:fun():ULuaArrayHelper
+---@field GetAdsorptionDatas:fun():ULuaArrayHelper
+---@field AdsorptionDatas ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FSMComponentGroup
+---@field Comps ULuaArrayHelper

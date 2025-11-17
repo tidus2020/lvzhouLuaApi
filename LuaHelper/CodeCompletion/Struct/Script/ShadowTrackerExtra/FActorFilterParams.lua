@@ -1,0 +1,5 @@
+---@class FActorFilterParams
+---@field Causer AActor
+---@field Instigator AController
+---@field Origin FVector
+---@field Direction FVector

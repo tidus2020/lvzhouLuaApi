@@ -1,0 +1,3 @@
+---@class UBackpackLobbyEmoteWeaponHandle:UBackpackLobbyEmoteBaseHandle
+---@field bSeqShouldIgnoreScale bool
+---@field bShouldHideOwner bool

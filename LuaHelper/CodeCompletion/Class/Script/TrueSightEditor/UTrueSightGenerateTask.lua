@@ -1,0 +1,5 @@
+---@class UTrueSightGenerateTask:UTrueSightTaskBase
+---@field bMerge bool
+---@field bFixErrorLocation bool
+---@field GridSize float
+---@field bUseDirectionCache bool

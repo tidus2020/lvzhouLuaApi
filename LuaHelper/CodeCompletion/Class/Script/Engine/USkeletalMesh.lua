@@ -1,0 +1,80 @@
+---@class USkeletalMesh:UObject
+---@field IsSectionUsingCloth:fun(InSectionIndex:int32,bCheckCorrespondingSections:bool):bool
+---@field GetSocketByIndex:fun(Index:int32):USkeletalMeshSocket
+---@field NumSockets:fun():int32
+---@field FindSocketAndIndex:fun(InSocketName:FName,OutIndex:int32):USkeletalMeshSocket,int32
+---@field AddDynamicSocket:fun(InSocket:USkeletalMeshSocket)
+---@field FindSocket:fun(InSocketName:FName):USkeletalMeshSocket
+---@field GetRefBoneInfo:fun(ReturnValue:ULuaArrayHelper)
+---@field GetRefBonePose:fun(ReturnValue:ULuaArrayHelper)
+---@field GetNodeMappingContainer:fun(SourceAsset:UBlueprint):UNodeMappingContainer
+---@field GetImportedBounds:fun():FBoxSphereBounds
+---@field GetBounds:fun():FBoxSphereBounds
+---@field Skeleton USkeleton
+---@field bAllowCPUAccess bool
+---@field bForceAllowCPUAccess bool
+---@field EncodeBits_Position int32
+---@field EncodeBits_TexCoord int32
+---@field EncodeBits_Normal int32
+---@field EncodeBits_Generic int32
+---@field EncodeBits_VertexColor int32
+---@field EncodeSpeed int32
+---@field DecodeSpeed int32
+---@field ImportedBounds FBoxSphereBounds
+---@field ExtendedBounds FBoxSphereBounds
+---@field PositiveBoundsExtension FVector
+---@field NegativeBoundsExtension FVector
+---@field bIsStreamable bool
+---@field bCompressData bool
+---@field IndirectLightingCachePositionOffset FVector
+---@field Materials ULuaArrayHelper
+---@field ReplaceMaterialInterface UMaterialInterface
+---@field SkelMirrorTable ULuaArrayHelper
+---@field SkelMirrorAxis EAxis
+---@field SkelMirrorFlipAxis EAxis
+---@field CullingScreenSize float
+---@field ScreenSizeCullingRoughDistance float
+---@field LODInfo ULuaArrayHelper
+---@field bUseAnyLODFeature bool
+---@field PerLODBiasTypeInfo ULuaArrayHelper
+---@field bUseLODBiasExt bool
+---@field bAutoUpdateLODBiasExt bool
+---@field PerLODBiasTypeInfoExt ULuaArrayHelper
+---@field bUseFullPrecisionUVs uint8
+---@field bUsedWithDynamicInstancing uint8
+---@field bHasBeenSimplified uint8
+---@field bHasVertexColors uint8
+---@field bEnablePerPolyCollision uint8
+---@field bEnableSelfCollision uint8
+---@field BodySetup UBodySetup
+---@field PhysicsAsset UPhysicsAsset
+---@field ShadowPhysicsAsset UPhysicsAsset
+---@field NodeMappingData ULuaArrayHelper
+---@field LodModelsHasSkinweight bool
+---@field bCloseDraco bool
+---@field AssetImportData UAssetImportData
+---@field SourceFilePath_DEPRECATED FString
+---@field SourceFileTimestamp_DEPRECATED FString
+---@field ThumbnailInfo UThumbnailInfo
+---@field bHasCustomDefaultEditorCamera bool
+---@field DefaultEditorCameraLocation FVector
+---@field DefaultEditorCameraRotation FRotator
+---@field DefaultEditorCameraLookAt FVector
+---@field DefaultEditorCameraOrthoZoom float
+---@field OptimizationSettings ULuaArrayHelper
+---@field PreviewAttachedAssetContainer FPreviewAssetAttachContainer
+---@field bPreviewDraco bool
+---@field bUseHighPrecision bool
+---@field MorphTargets ULuaArrayHelper
+---@field SelectedEditorSection int32
+---@field SelectedEditorMaterial int32
+---@field SelectedClothingSection int32
+---@field FloorOffset float
+---@field RetargetBasePose ULuaArrayHelper
+---@field ClothingAssets_DEPRECATED ULuaArrayHelper
+---@field PostProcessAnimBlueprint UClass
+---@field MeshClothingAssets ULuaArrayHelper
+---@field AssetUserData ULuaArrayHelper
+---@field Sockets ULuaArrayHelper
+---@field TemplateRetargetSource FName
+---@field SkinWeightProfiles ULuaArrayHelper

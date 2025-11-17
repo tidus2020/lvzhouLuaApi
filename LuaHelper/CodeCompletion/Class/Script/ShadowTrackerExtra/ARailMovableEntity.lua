@@ -1,0 +1,5 @@
+---@class ARailMovableEntity:AUAEMovableEntity
+---@field bCheckGridBound bool
+---@field bDebugGridPath bool
+---@field bDynamicActiveClientMovementComp bool
+---@field CurMoveGoalActor AActor

@@ -1,0 +1,16 @@
+---@class ULandscapeHeightfieldCollisionComponent:UPrimitiveComponent
+---@field ComponentLayerInfos ULuaArrayHelper
+---@field SectionBaseX int32
+---@field SectionBaseY int32
+---@field CollisionSizeQuads int32
+---@field CollisionScale float
+---@field SimpleCollisionSizeQuads int32
+---@field CollisionQuadFlags ULuaArrayHelper
+---@field HeightfieldGuid FGuid
+---@field CachedLocalBox FBox
+---@field RenderComponent ULandscapeComponent
+---@field bUseLandscapeDeform bool
+---@field CookedPhysicalMaterials ULuaArrayHelper
+---@field RCRLandscapeMapList ULuaArrayHelper
+---@field RCRCommunicatorClassName FSoftClassPath
+---@field RCRCommunicator URCRCommunicator

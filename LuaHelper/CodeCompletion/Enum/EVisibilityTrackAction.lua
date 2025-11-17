@@ -1,0 +1,5 @@
+---@class EVisibilityTrackAction
+---@field EVTA_Hide int32
+---@field EVTA_Show int32
+---@field EVTA_Toggle int32
+---@field EVTA_MAX int32

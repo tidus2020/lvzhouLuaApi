@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateApplicationFailedToRegisterForRemoteNotificationsDelegate
+---@field Add:fun(Callback:fun(inString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(inString:FString),DelegateWrapper:UObject)

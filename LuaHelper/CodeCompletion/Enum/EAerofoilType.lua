@@ -1,0 +1,5 @@
+---@class EAerofoilType
+---@field Fixed int32
+---@field Wing int32
+---@field Rudder int32
+---@field Elevator int32

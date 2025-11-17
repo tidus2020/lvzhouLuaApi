@@ -1,0 +1,1 @@
+---@class BP_Mag_VAL_C:BattleItemHandle_WeapAttachment_C

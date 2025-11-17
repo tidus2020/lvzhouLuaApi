@@ -1,0 +1,3 @@
+---@class FTagLogTextStyleData
+---@field Color FLinearColor
+---@field Font FSlateFontInfo

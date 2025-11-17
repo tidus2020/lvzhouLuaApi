@@ -1,0 +1,4 @@
+---@class FMovieSceneVectorPropertySectionTemplate
+---@field ComponentCurves FRichCurve
+---@field NumChannelsUsed int32
+---@field BlendType EMovieSceneBlendType

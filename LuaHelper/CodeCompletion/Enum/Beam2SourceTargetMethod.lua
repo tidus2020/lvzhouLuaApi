@@ -1,0 +1,7 @@
+---@class Beam2SourceTargetMethod
+---@field PEB2STM_Default int32
+---@field PEB2STM_UserSet int32
+---@field PEB2STM_Emitter int32
+---@field PEB2STM_Particle int32
+---@field PEB2STM_Actor int32
+---@field PEB2STM_MAX int32

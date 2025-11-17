@@ -1,0 +1,6 @@
+---@class FReplacementMeshSettings
+---@field PackagePath FString
+---@field UseActorMerging bool
+---@field MeshMergeSettings FMeshMergingSettings
+---@field Settings FMeshProxySettings
+---@field PackagePathBase FString

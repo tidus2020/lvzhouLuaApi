@@ -1,0 +1,25 @@
+---@class UBTService_ChooseEnemy_AIHost:UBTService
+---@field MaxRememberEnemyTimeInSeconds float
+---@field MaxRememberLastAttackedMeTimeInSeconds float
+---@field MaxTraceLastAttackedMeDistance float
+---@field MinTimeWhenCannotSeeTarget float
+---@field MinTimeLockTarget float
+---@field SensedRadius float
+---@field EquipWeaponSensedRadius float
+---@field DefaultWeaponTypeToRanges ULuaArrayHelper
+---@field WeatherToRange ULuaMapHelper
+---@field WeatherTypeToWeatherRange ULuaMapHelper
+---@field bUseCircleDifficultyLevel bool
+---@field CircleChooseEnemyDifficultyCfg ULuaMapHelper
+---@field bUseFanChoose bool
+---@field FanRadiusConfig FFanChooseEnemyRadiusConfig
+---@field bUseFanChooseDifficultyLevel bool
+---@field FanChooseEnemyDifficultyCfg ULuaMapHelper
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field ChooseEnemyTypes ULuaArrayHelper
+---@field bChooseNearDeathPlayer bool
+---@field CannotChooseNearDeathPlayerTime float
+---@field bChoosePlayerHiddenOnVehicle bool
+---@field bChooseDisguisedPlayer bool
+---@field PlayerRadiusForAIIgnoreOtherBTAI float

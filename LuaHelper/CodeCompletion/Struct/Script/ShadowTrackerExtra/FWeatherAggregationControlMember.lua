@@ -1,0 +1,4 @@
+---@class FWeatherAggregationControlMember
+---@field PC ASTExtraPlayerController
+---@field WeatherSequence UWeatherSequence
+---@field RunID int32

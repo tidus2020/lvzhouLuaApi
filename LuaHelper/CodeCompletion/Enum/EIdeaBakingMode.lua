@@ -1,0 +1,3 @@
+---@class EIdeaBakingMode
+---@field BruteForce int32
+---@field TwoPass int32

@@ -1,0 +1,2 @@
+---@class FSceneComponentState
+---@field TargetComponent USceneComponent

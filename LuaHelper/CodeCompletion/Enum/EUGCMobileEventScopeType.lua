@@ -1,0 +1,4 @@
+---@class EUGCMobileEventScopeType
+---@field None int32
+---@field RTE int32
+---@field Game int32

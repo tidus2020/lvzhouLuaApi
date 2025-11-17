@@ -1,0 +1,3 @@
+---@class EHomeFishGroupType
+---@field HomeFishGroupType_Focking int32
+---@field HomeFishGroupType_Slack int32

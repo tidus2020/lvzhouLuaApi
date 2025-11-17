@@ -1,0 +1,6 @@
+---@class UBlockyFloatWidget:UUAEUserWidget
+---@field CleanNumber:fun(Input:FString):FString
+---@field SetResult:fun(value:FString)
+---@field SetText:fun(value:FString)
+---@field LinkedSlotHost UBlockBase
+---@field HostWidget UBlockyGraphData

@@ -1,0 +1,65 @@
+---@class UPersistBaseComponent:UGameplayTasksComponent
+---@field GetInputActionBySkillSlot:fun(SkillSlot:FGameplayTag):FGameplayTag
+---@field GetSkillSlotByInputAction:fun(InputAction:FGameplayTag):FGameplayTag
+---@field HasActivatedGroupTag:fun(Tag:FGameplayTag):bool
+---@field GetDynamicStateCount:fun(DynamicState:FGameplayTag):int32
+---@field ResetDynamicStateDisabled:fun(DynamicState:FGameplayTag)
+---@field IsDynamicStateDisabled:fun(DynamicState:FGameplayTag):bool
+---@field SetDynamicStateDisabled:fun(DynamicState:FGameplayTag,bNewDisabled:bool)
+---@field HasDynamicStateExact:fun(DynamicState:FGameplayTag):bool
+---@field HasDynamicState:fun(DynamicState:FGameplayTag):bool
+---@field AllowDynamicState:fun(DynamicState:FGameplayTag):bool
+---@field InterruptDynamicState:fun(DynamicState:FGameplayTag):bool
+---@field LeaveDynamicState:fun(DynamicState:FGameplayTag,bLeaveAll:bool):bool
+---@field EnterDynamicState:fun(DynamicState:FGameplayTag):bool
+---@field GetAllDynamicState:fun():FGameplayTagContainer
+---@field GetPlayerController:fun():ASTExtraPlayerController
+---@field GetNetOwnerActor:fun():AActor
+---@field GetOwnCharacter:fun():ASTExtraBaseCharacter
+---@field GetPersistEffectBySlot:fun(Slot:FGameplayTag):UPersistEffectBase
+---@field UnRegisterPersistEffectWithSlot:fun(Slot:FGameplayTag,bShouldUnapply:bool):bool
+---@field RegisterPersistEffectWithSlot:fun(Slot:FGameplayTag,InSkill:UPersistEffectBase,bShouldUnapply:bool):bool
+---@field RemoveSlot:fun(Slot:FGameplayTag):bool
+---@field AddSlot:fun(Slot:FGameplayTag):bool
+---@field CreatePersistEffect fun(PersistComponent:UPersistBaseComponent,EffectClass:UClass):UPersistEffectBase
+---@field ApplyPersistEffect fun(PersistComponent:UPersistBaseComponent,DataModel:UPersistEffectBase,OverrideApplyTime:float):UPersistEffectBase
+---@field UnApplyDisabledTagsByTag:fun(Tag:FGameplayTag)
+---@field ApplyDisabledTagsByTag:fun(Tag:FGameplayTag)
+---@field ApplyInterruptTagsByTag:fun(Tag:FGameplayTag)
+---@field InterruptCharacterDynamicState:fun(Container:FGameplayTagContainer)
+---@field InterruptAllByGameTag:fun(Container:FGameplayTagContainer):ULuaArrayHelper
+---@field IsApplayedPersistEffectData:fun(Data:UPersistEffectBase):bool
+---@field UnApplyPersistEffectData:fun(Data:UPersistEffectBase,Reason:EPersistEffectUnApplyReason)
+---@field FindOrAddPersistEffectData:fun(Class:UClass):UPersistEffectBase
+---@field GetFirstPersistEffectDataByClass:fun(Class:UClass):UPersistEffectBase
+---@field GetAllPersistEffectData:fun():ULuaArrayHelper
+---@field GetPersistEffectDataByTag:fun(Tag:FGameplayTag):ULuaArrayHelper
+---@field GetPersistEffectDataByClass:fun(Class:UClass):ULuaArrayHelper
+---@field ApplyPersistEffectData:fun(DataModel:UPersistEffectBase,OverrideApplyTime:float):bool
+---@field CreatePersistEffectDataByClass:fun(Class:UClass):UPersistEffectBase
+---@field ApplyPersistEffectDataByClass:fun(Class:UClass,OverrideApplyTime:float):UPersistEffectBase
+---@field OnControllerArrived:fun()
+---@field InitialPEClasses ULuaArrayHelper
+---@field SlotInfoList ULuaArrayHelper
+---@field OnPESlotInfoChanged ULuaMulticastDelegateOnPESlotInfoChanged
+---@field LocalSlotInfoMap ULuaMapHelper
+---@field PersistDataArray ULuaArrayHelper
+---@field Owner ASTExtraBaseCharacter
+---@field CacheOwner AActor
+---@field PlayerController ASTExtraPlayerController
+---@field TickValidTimePEArray ULuaArrayHelper
+---@field TickPEArray ULuaArrayHelper
+---@field ClientWaitApplyPersist ULuaArrayHelper
+---@field RepCurrentDynamicState FGameplayTagContainer
+---@field RepDisableDynamicTag FGameplayTagContainer
+---@field TagRelationshipMappingAsset UDynamicStateTagRelationshipMapping
+---@field TagRelationshipOverride ULuaArrayHelper
+---@field TagRelationshipMapping UDynamicStateTagRelationshipSet
+---@field DynamicStateEnterHandle ULuaMulticastDelegateDynamicStateEnterHandle @生效范围：服务器&客户端; 进入状态事件; @param SelfRef 监听的组件; @param state 进入的状态
+---@field DynamicStateLeaveHandle ULuaMulticastDelegateDynamicStateLeaveHandle @ 生效范围：服务器&客户端;离开状态事件;@param SelfRef 监听的组件;@param state 离开的状态
+---@field DynamicStateInterruptedHandle ULuaMulticastDelegateDynamicStateInterruptedHandle @生效范围：服务器&客户端; 打断状态事件; @param SelfRef 监听的组件; @param state 打断的状态
+---@field DynamicStateDisabledChangedHandle ULuaMulticastDelegateDynamicStateDisabledChangedHandle @生效范围：服务器&客户端; 禁用状态事件; @param SelfRef 监听的组件; @param state 禁用的状态; @param bNewDisabled 禁用/解除禁用
+---@field DynamicStateDisabledResetHandle ULuaMulticastDelegateDynamicStateDisabledResetHandle @生效范围：服务器&客户端; 重置禁用状态事件; @param SelfRef 监听的组件; @param state 重置禁用的状态
+---@field DelayDestroyEffects ULuaMapHelper
+---@field InputActionSkillSlotPairs ULuaArrayHelper
+---@field RegisteredInputBufferTasks ULuaArrayHelper

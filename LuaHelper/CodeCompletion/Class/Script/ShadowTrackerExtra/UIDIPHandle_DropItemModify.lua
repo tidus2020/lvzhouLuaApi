@@ -1,0 +1,3 @@
+---@class UIDIPHandle_DropItemModify:UIDIPHandle
+---@field ApplyConfig:fun()
+---@field LimitConfigList FDropItemModifyConfigs

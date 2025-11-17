@@ -1,0 +1,8 @@
+---@class FCollisionShapeTransformConfig
+---@field AnimatedDriven_ShapeIndex int32
+---@field IsAWheel bool
+---@field AnimatedDriven_IgnoreChannel ULuaArrayHelper
+---@field ShapeOriginLocation FVector
+---@field ShapeOriginRotation FRotator
+---@field ShapeTransformConfigs ULuaArrayHelper
+---@field LocationOffsetIndex int32

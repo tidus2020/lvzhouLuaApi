@@ -1,0 +1,2 @@
+---@class UAISenseEvent_Damage:UAISenseEvent
+---@field Event FAIDamageEvent

@@ -1,0 +1,3 @@
+---@class UPKRoomEarlyEndCondition:UPKRoomSettleCondition
+---@field bHasRemoved bool
+---@field RemoveEndTimes float

@@ -1,0 +1,66 @@
+---@class ABasicAIController:AAIController
+---@field GetShootStartLocation:fun():FVector
+---@field SwitchPathFollowComp:fun(bGridPathFollowing:bool)
+---@field GetPlayerCharacterSafety:fun():APawn @ 兼容统一获取Pawn接口;@return Pawn
+---@field SetIsAttacked:fun(bIsAttacked:bool)
+---@field ReceiveAIEnemyChanged:fun(LastEnemy:AActor,NewEnemy:AActor)
+---@field RemoveBlackboardValueChangedObserver:fun(KeyName:FName):bool
+---@field AddBlackboardValueChangedObserver:fun(KeyName:FName):bool
+---@field GetCurAIWayPoint:fun():AActor
+---@field GetAIAttackAIDamageScaleBP:fun(VictimBAIC:ABasicAIController,VictimPawn:ASTExtraCharacter):float
+---@field GetAITakeDamageScale:fun(EventInstigator:AController):float
+---@field CanBeenChooseEnemy:fun(SourceController:AController):bool
+---@field IsCampFriendlyWith:fun(OtherCtrl:AController):bool
+---@field GetRatingDamageScale:fun(PlayerController:ASTExtraPlayerController):float
+---@field GetRatingDamageFiringAccuRadius:fun(PlayerController:ASTExtraPlayerController):float
+---@field UpdateAIMissShootInfo:fun(CurrentTime:float,MissRange:FVector2D,MissOnPurposeCD:float)
+---@field GetCurrentOrder:fun():int32
+---@field UseAIFeatureInfo:fun():bool
+---@field InitAI:fun(InFeatureID:int32):bool
+---@field IsMoveable:fun():bool
+---@field SetMoveableWithTimeLimit:fun(IsMovable:bool,TimeLimit:float)
+---@field SetMovable:fun(IsMovable:bool)
+---@field ClearAllFocus:fun()
+---@field RunBehaviorTreeByPathIndex:fun(PathIndex:int32)
+---@field StopBehaviorAsync:fun()
+---@field RestartBehavior:fun()
+---@field StopBehavior:fun()
+---@field GetAIFormationComponent:fun():UAIFormationComponent
+---@field GetAIInitSkillManagerComponent:fun():UAIInitSkillManagerComponent
+---@field GetAILivingRangeLimitComponent:fun():UAILivingRangeLimitComponent
+---@field GetBlackboardComponent:fun():UBlackboardComponent
+---@field BehaviorComp UBehaviorTreeComponent
+---@field BlackboardComp UBlackboardComponent
+---@field AIFeatureID int32
+---@field DefaultAIFeatureConfigID int32
+---@field bInitAIAttrValue bool
+---@field AttributeGroup UClass
+---@field AIFeatureInfo FAIFeatureInfo
+---@field AIShootMissInfo FAIShootMissInfo
+---@field shootingPoseOffsetInfo FAIShootingPoseOffsetInfo
+---@field AITargetInViewOffset FAITargetInViewOffset
+---@field BehaviorTreePath ULuaArrayHelper
+---@field BehaviorTreeIndexRunWhenPossess int32
+---@field BehaviorTreeTickInterval float
+---@field ActorLocationTetherDistance float
+---@field AIFeatureInfoTableName FString
+---@field AIWeaponRangeTableName FString
+---@field AIDifficultyInfoTableName FString
+---@field AITagTableName FString
+---@field HitRateConfigNum int32
+---@field CompManagerComponent UOnlyActorCompManagerComponent
+---@field WarningNotifyComp UAIWarningNotifyComponent
+---@field PriorityChooseTargetComp UAIPriorityChooseTargetComponent
+---@field LivingRangeLimitComp UAILivingRangeLimitComponent
+---@field InitSkillMgrComp UAIInitSkillManagerComponent
+---@field FormationComp UAIFormationComponent
+---@field GridPathFollowingComp UMovableGridPathFollowingComponent
+---@field DefaultPathFollowingComp UPathFollowingComponent
+---@field bMoveable bool
+---@field LastAIWayPointID int32
+---@field CurAIWayPointID int32
+---@field CachedCampID uint8
+---@field bUnderCoverFriendlyMonster bool
+---@field bRecordAIGiveDamageData bool
+---@field RecordAIGiveDamageDataTime float
+---@field AIAttackDamageScale float

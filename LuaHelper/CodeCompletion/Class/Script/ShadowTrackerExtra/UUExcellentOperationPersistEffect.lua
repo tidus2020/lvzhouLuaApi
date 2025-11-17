@@ -1,0 +1,11 @@
+---@class UUExcellentOperationPersistEffect:UPersistEffectWithState
+---@field bShouldCorrectRootComp bool
+---@field bShouldCorrectLocationZ bool
+---@field RootCompStandardRot FRotator
+---@field ComputeFloorTraceHeight float
+---@field InitialTransform FTransform
+---@field FloorLocationZ float
+---@field EffectCheckChannels ULuaArrayHelper
+---@field EffectCheckOuterRadius float
+---@field EffectCheckInnerRadius float
+---@field EffectCheckInterval float

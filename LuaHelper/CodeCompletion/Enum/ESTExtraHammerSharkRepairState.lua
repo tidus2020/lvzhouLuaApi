@@ -1,0 +1,5 @@
+---@class ESTExtraHammerSharkRepairState
+---@field EHSRS_Default int32
+---@field EHSRS_Strating int32
+---@field EHSRS_Repairing int32
+---@field EHSRS_Ending int32

@@ -1,0 +1,70 @@
+---@class UCommMiniMapBase:UUAEUserWidget
+---@field OnApplicationHasReactivatedBlueprint:fun()
+---@field OnApplicationHasReactivated:fun()
+---@field RemoveExternalCreatedItem:fun(NeedRemovedItem:UCommMiniMapItemBase)
+---@field AddOrUpdateExternalCreatedItem:fun(NewItem:UCommMiniMapItemBase,Location:FVector)
+---@field ForceRefreshMiniMap:fun()
+---@field ConvertToMapLocation:fun(PointLocationInLevel:FVector):FVector2D
+---@field RemoveMiniMapItem:fun(UniqueID:int32):bool
+---@field AddMiniMapItem:fun(UniqueID:int32,TemplateId:int32,ItemType:ECommMiniMapItemType):bool
+---@field PostUpdateEvent:fun(UniqueID:int32,EventInfo:FCustomEventInfo)
+---@field PostRefreshEvent:fun(UniqueID:int32,InRealTimeInfo:FMiniMapRealTimeInfo)
+---@field GetMiniMapAlignmentBound:fun(MapSize:float):FVector2D
+---@field GetScaleFactorByVelocity:fun(Velocity:float):float
+---@field OnProcessKeyActorLockBlueprint:fun(KeyActorInfo:FActorTypeItemInfo)
+---@field OnProcessReconnectionBlueprint:fun()
+---@field OnAdjustMapOffsetBlueprint:fun(AdjustOffset:FVector2D,MapAlignOffset:FVector2D)
+---@field OnInitBlueprintItem:fun(ItemRef:UCommMiniMapItemBase)
+---@field OnInitBlueprint:fun()
+---@field OnMiniMapResizeBlueprint:fun(AdjustSize:FVector2D,AdjustAlignment:FVector2D,UpdatePivot:bool)
+---@field OnMiniMapResize:fun(NeedUpdatePivot:bool)
+---@field GetMiniMapStandardScale:fun():float
+---@field ProcessKeyActorLock:fun()
+---@field MoveMiniMap:fun(MoveOffset:FVector2D,MapSize:FVector2D,MapAlignment:FVector2D):FVector2D
+---@field AdjustMiniMapSize:fun(ScaleFactor:float,UpdatePivot:bool,OperType:ECommMiniMapScaleType)
+---@field GeRealMapScaleValue:fun():float
+---@field GetCurrentMapScale:fun():float
+---@field GetMiniMapTexture:fun():UTexture2D
+---@field CommMiniMapBridgeClass UClass
+---@field MiniMapType ECommMiniMapType
+---@field MapWindowHalfExtent float
+---@field MapWindowExtent float
+---@field SpeedLowerLimitList ULuaArrayHelper
+---@field DynamicScaleFactorList ULuaArrayHelper
+---@field ScaleTotalLerpTime float
+---@field MaskCircleMaxUV float
+---@field MaskCircleUVRadius FVector2D
+---@field MiniMapInitSizeMinimum float
+---@field ChangedDetectTolerance float
+---@field CommMiniMapBridge UCommMiniMapBridge
+---@field MiniMapStandardPoint FMiniMapStandardPointInfo
+---@field CurrentMapTexture UTexture2D
+---@field CurrentMapDynamicScale float
+---@field LineMaxLength float
+---@field LevelToMapScale float
+---@field MapAdjustOffset FVector2D
+---@field MapCanvasAlignOffset FVector2D
+---@field MiniMapSize float
+---@field MapStandardScale float
+---@field MapMaxScale float
+---@field MapMaxAddScale float
+---@field MapInitializeSize float
+---@field KeyActorRuntimeInfoCache FMiniMapRealTimeInfo
+---@field KeyActorInfoCache FActorTypeItemInfo
+---@field ForceRefreshData bool
+---@field NeedCenterActorInfoWidgets ULuaArrayHelper
+---@field MiniMapRuntimeItems ULuaMapHelper
+---@field CustomMiniMapItems ULuaMapHelper
+---@field ActorTypeItemInfo FActorTypeItemInfo
+---@field CircleTypeItemInfo FCircleTypeItemInfo
+---@field LineTypeItemInfo FLineTypeItemInfo
+---@field MapItemRealTimeInfoCache FMiniMapRealTimeInfo
+---@field KeyActorSpeed float
+---@field KeyActorSpeedCache float
+---@field TargetMapDynamicScale float
+---@field LastTargetMapDynamicScale float
+---@field LastLevelToMapScale float
+---@field ScaleElapsedLerpTime float
+---@field MapAdjustOffsetCache FVector2D
+---@field SameRefreshDataCache ULuaMapHelper
+---@field ExternalCreatedItems ULuaMapHelper

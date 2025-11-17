@@ -1,0 +1,1 @@
+---@class UGameplayTagsK2Node_LiteralGameplayTag:UK2Node

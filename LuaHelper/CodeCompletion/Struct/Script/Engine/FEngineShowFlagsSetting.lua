@@ -1,0 +1,3 @@
+---@class FEngineShowFlagsSetting
+---@field ShowFlagName FString
+---@field Enabled bool

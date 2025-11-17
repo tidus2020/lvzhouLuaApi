@@ -1,0 +1,19 @@
+---@class FSTExtraAnimFM_InfectedMan_SprintLean
+---@field b_UseSprintLean bool
+---@field f_SprintSpeedToTriggerLean float
+---@field f_SprintLeanMax float
+---@field f_SprintLeanScale float
+---@field f_SprintLeanInterpSpeed float
+---@field b_UseConstInputSpeed bool
+---@field InputSpeedToggleArea FVector2D
+---@field b_UseSpeedMap bool
+---@field InputSpeedRange FVector2D
+---@field InterpSpeedRange FVector2D
+---@field v_MoveVelocity FVector
+---@field r_ViewRotation FRotator
+---@field r_LastViewRotation FRotator
+---@field f_AccelerationDeltaYaw float
+---@field f_MoveVelocityY float
+---@field f_MoveVelocityTargetY float
+---@field b_ConstInputToggle bool
+---@field f_InterpSpeedAdjust float

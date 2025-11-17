@@ -1,0 +1,7 @@
+---@class ERetargetAvatarAdaptSpace
+---@field RAAS_None int32
+---@field RAAS_MasterComponent_RootBoneSpace int32
+---@field RAAS_MasterComponent_ParentSpace int32
+---@field RAAS_RetargetComponent_RootBoneSpace int32
+---@field RAAS_RetargetComponent_ParentSpace int32
+---@field RAAS_MasterComponent_MeshShift int32

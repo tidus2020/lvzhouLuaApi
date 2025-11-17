@@ -1,0 +1,2 @@
+---@class APerformNavLinkProxy:AVaultNavLinkProxy
+---@field PerformLinkType EPerformLinkType

@@ -1,0 +1,1 @@
+---@class UTriggerAction_SpawnItemVehicle:UTriggerAction_SpawnItemSpotFile

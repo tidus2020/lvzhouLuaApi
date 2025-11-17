@@ -1,0 +1,4 @@
+---@class FSpawnGroupItemInfo
+---@field PawnGroupID int32
+---@field PawnPercent int32
+---@field MonsterGroupDetailInfos ULuaArrayHelper

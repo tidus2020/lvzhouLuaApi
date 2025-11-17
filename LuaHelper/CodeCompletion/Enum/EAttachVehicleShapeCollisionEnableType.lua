@@ -1,0 +1,5 @@
+---@class EAttachVehicleShapeCollisionEnableType
+---@field EAVSCEK_None int32
+---@field EAVSCEK_KeepSceneQuery int32
+---@field EAVSCEK_KeepCollision int32
+---@field EAVSCEK_All int32

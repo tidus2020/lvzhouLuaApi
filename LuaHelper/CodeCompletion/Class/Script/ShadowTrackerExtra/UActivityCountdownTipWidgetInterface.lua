@@ -1,0 +1,2 @@
+---@class UActivityCountdownTipWidgetInterface:UInterface
+---@field OnRefreshCountdownTipUI:fun(CurValue:int32)

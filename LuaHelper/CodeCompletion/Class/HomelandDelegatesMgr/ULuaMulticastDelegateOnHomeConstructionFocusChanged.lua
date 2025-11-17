@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeConstructionFocusChanged
+---@field Add:fun(Callback:fun(Construction:AActor,bIsLostFocus:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Construction:AActor,bIsLostFocus:bool),DelegateWrapper:UObject)

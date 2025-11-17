@@ -1,0 +1,4 @@
+---@class AAsianGameParabolaTarget:AAsianGameBaseTarget
+---@field InitialSpeed float
+---@field MaxSpeed float
+---@field BeginVelocity FVector

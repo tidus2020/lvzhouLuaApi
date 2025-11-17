@@ -1,0 +1,2 @@
+---@class UParticleModuleColor_Seeded:UParticleModuleColor
+---@field RandomSeedInfo FParticleRandomSeedInfo

@@ -1,0 +1,20 @@
+---@class FUGCProductData
+---@field ProductId int32
+---@field ProductType EProductType
+---@field ProductName FString
+---@field ItemID int32
+---@field AvailableForSale EAvailableForSale
+---@field CurrencyType ECurrencyType
+---@field SellingPrice int32
+---@field LimitType ELimitType
+---@field PurchaseLimit int32
+---@field ListingTimeString FString
+---@field DelistingTimeString FString
+---@field StoreId EStoreId
+---@field SortPriority int32
+---@field ItemNum int32
+---@field CostID int32
+---@field Discount int32
+---@field DiscountStartTime FDateTime
+---@field DiscountEndTime FDateTime
+---@field TabID int32

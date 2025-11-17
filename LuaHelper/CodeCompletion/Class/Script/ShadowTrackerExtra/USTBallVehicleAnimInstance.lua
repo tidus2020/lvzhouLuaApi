@@ -1,0 +1,4 @@
+---@class USTBallVehicleAnimInstance:USTVehicleAnimInstance
+---@field RealPhysicsRotation FRotator
+---@field SeatRotation FRotator
+---@field SeatBoneName FName

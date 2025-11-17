@@ -1,0 +1,5 @@
+---@class USTGISObjectAction_EnterState:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field States ULuaArrayHelper
+---@field bIsLeave bool
+---@field bCheckAllow bool

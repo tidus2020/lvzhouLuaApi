@@ -1,0 +1,3 @@
+---@class EGMPUnitTestScopedEnumUint8
+---@field Enum1 int32
+---@field Enum2 int32

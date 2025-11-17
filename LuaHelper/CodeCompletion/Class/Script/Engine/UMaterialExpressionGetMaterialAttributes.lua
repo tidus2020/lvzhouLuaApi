@@ -1,0 +1,3 @@
+---@class UMaterialExpressionGetMaterialAttributes:UMaterialExpression
+---@field MaterialAttributes FMaterialAttributesInput
+---@field AttributeGetTypes ULuaArrayHelper

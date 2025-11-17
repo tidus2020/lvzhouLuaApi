@@ -1,0 +1,4 @@
+---@class EDataReporterType
+---@field PlayerState int32
+---@field CanNotMove int32
+---@field MoveSpeedError int32

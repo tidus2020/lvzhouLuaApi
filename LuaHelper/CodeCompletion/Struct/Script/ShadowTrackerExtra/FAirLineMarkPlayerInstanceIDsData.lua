@@ -1,0 +1,3 @@
+---@class FAirLineMarkPlayerInstanceIDsData
+---@field InstanceIDs FAirLineMarkIDs
+---@field PlayerKey FString

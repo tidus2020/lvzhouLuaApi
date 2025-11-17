@@ -1,0 +1,2 @@
+---@class UMaterialExpressionAbs:UMaterialExpression
+---@field Input FExpressionInput

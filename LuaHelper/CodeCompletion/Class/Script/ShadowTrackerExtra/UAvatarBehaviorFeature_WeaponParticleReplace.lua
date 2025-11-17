@@ -1,0 +1,7 @@
+---@class UAvatarBehaviorFeature_WeaponParticleReplace:UAvatarBehaviorFeature
+---@field HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field ParticleReplaceDeviceRoleBehavior FParticleReplaceDeviceRoleBehaviorParam
+---@field CachedParticleResRef ULuaMapHelper
+---@field bConcernCameraModeChange bool
+---@field bConcernStateChange bool
+---@field bOverride_HandleCameraModeChange bool

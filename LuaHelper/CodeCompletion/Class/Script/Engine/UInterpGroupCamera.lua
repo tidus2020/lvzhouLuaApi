@@ -1,0 +1,4 @@
+---@class UInterpGroupCamera:UInterpGroup
+---@field CameraAnimInst UCameraAnim
+---@field Target FCameraPreviewInfo
+---@field CompressTolerance float

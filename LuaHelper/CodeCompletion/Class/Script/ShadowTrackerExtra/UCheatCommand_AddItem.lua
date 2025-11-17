@@ -1,0 +1,5 @@
+---@class UCheatCommand_AddItem:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FCheatCommandItemUnit
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InItemID:int32,InItemCount:int32):FCheatCommandInfo
+---@field AddItem:fun(InController:ASTExtraPlayerController,InItemID:int32,InItemCount:int32):ECheatCommandResultType
+---@field SpacialItemThresholdList ULuaArrayHelper

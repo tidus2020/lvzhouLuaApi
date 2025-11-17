@@ -1,0 +1,6 @@
+---@class FWTLogUploadFileResponse
+---@field errcode int32
+---@field errmsg FString
+---@field type FString
+---@field media_id FString
+---@field created_at FString

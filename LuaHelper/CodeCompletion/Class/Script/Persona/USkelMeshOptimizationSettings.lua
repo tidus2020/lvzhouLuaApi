@@ -1,0 +1,2 @@
+---@class USkelMeshOptimizationSettings:UObject
+---@field OptimizationSettings FGroupedSkeletalOptimizationSettings

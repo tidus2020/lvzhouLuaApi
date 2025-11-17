@@ -1,0 +1,30 @@
+---@class USTBuildSystemComponent:UBuildSystemComponent
+---@field HandlePlayerLeavePawnState:fun(State:EPawnState)
+---@field CheckMovementAttachmentInternal:fun(InHitResult:FHitResult)
+---@field CheckMovementAttachment:fun(InHitResult:FHitResult)
+---@field GetBuildingConsumeDataByID fun(InBuildingID:int32,OutBuildData:FBuildingConsumeData):bool,FBuildingConsumeData
+---@field SetCheatBuilding:fun(IsCheat:bool)
+---@field SetBuildingConfig:fun(config:int32)
+---@field OnControllerBeginTouch:fun(ScreenPosition:FVector2D)
+---@field JoystickTouchBeginHandler:fun(ScreenPosition:FVector2D,PointerIndex:int32,IsBegin:bool)
+---@field RestartConstructBot:fun()
+---@field DestroyConstructBot:fun()
+---@field InitializeComponent:fun()
+---@field DoShutdownConstructBot:fun()
+---@field DoSpawnConstructBot:fun()
+---@field ServerDestroyConstructBot:fun()
+---@field ServerSpawnConstructBot:fun()
+---@field SpawnConstructBot:fun()
+---@field IsCanPlaceBuilding:fun(InBuildID:int32,_type:EBuildingActionType):bool
+---@field AddBuildingConsumeData:fun(InData:FBuildingConsumeData)
+---@field ContainsBuildingConsumeID:fun(BuildingID:int32):bool
+---@field GetCurrentBuildIDFromUI:fun():int32
+---@field InitBuildDataFromDataTable:fun()
+---@field OnInsufficientMaterial ULuaMulticastDelegateOnInsufficientMaterial
+---@field CurrentUIBuildingID int32
+---@field ConstructBotTemplate UClass
+---@field hasConnection bool
+---@field CheckConnections bool
+---@field MaxmumBuildingAllowed int32
+---@field ConstructBot AConstructBot
+---@field CachedOwnerPlayerController ASTExtraPlayerController

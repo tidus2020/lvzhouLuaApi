@@ -1,0 +1,45 @@
+---@class UVehicleTeleportSkillComponent:UVehicleSkillBaseComponent
+---@field TeleportNewEndAtServer:fun(EndLoc:FVector)
+---@field ProcessTeleportPath:fun(StartLoc:FVector,EndLoc:FVector):FVector
+---@field CheckPassagerLocation:fun()
+---@field OnVehicleTeleportSkillStateChange:fun()
+---@field OnRepTeleportSkillDesc_ReplicatedUsing:fun()
+---@field GetTeleportSkillState:fun():EVehicleTeleportSkillState
+---@field SetTeleportSkillState:fun(TeleportSkillState:EVehicleTeleportSkillState)
+---@field SetTeleportCanUseTime:fun(NewValue:int32)
+---@field OnRep_CurrentCanUseTime:fun()
+---@field NativeTeleportTick:fun(DeltaTime:float)
+---@field DoTeleporting:fun(DeltaTime:float)
+---@field CheckCanDoVehicleTeleporting:fun():EVehicleSkillErrorCode
+---@field bUseMultiDirSweep bool
+---@field SweepChannel ECollisionChannel
+---@field SweepBoxScale float
+---@field MinValidTeleportDistance float
+---@field MaxUseTeleportTime int32
+---@field CurrentCanUseTeleportTime int32
+---@field MaxTeleportZDiff float
+---@field MaxAccumulateTime float
+---@field CurAccumulateLeftTime float
+---@field MaxCoolDownTime float
+---@field LeftCDTime float
+---@field MaxTeleportDistance float
+---@field UseVelocityDirThreshold float
+---@field MaxStartPhaseTime float
+---@field LeftStartPhaseTime float
+---@field CurTeleportSkillDesc FVehicleTeleportDesc
+---@field LastTeleportSkillState EVehicleTeleportSkillState
+---@field bNeedCorrectClientPosAtStartTeleport bool
+---@field bNeedCorrectClientPostAtEndTeleport bool
+---@field TeleportSpeed float
+---@field bForceUpdateVerticalUpDis bool
+---@field bDrawSweepPawn bool
+---@field BlockCantTeleportTips float
+---@field bTeleportInWater bool
+---@field InWaterCantTeleportTips float
+---@field bSimulateClientUseLastTeleportLoc bool
+---@field bForceClientUseLastTeleportLoc bool
+---@field bCantUseInCoolDownTips int32
+---@field SystemErrorTips float
+---@field VehicleMovement USTExtraHelicopterVehicleMovementComponent
+---@field LastTeleportLoc FVector
+---@field bIgnoreProcessCharacterWithAttachParent bool

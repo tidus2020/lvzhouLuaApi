@@ -1,0 +1,9 @@
+---@class ULogStrategyBase:UObject
+---@field Apply:fun(CheatManager:UClientWeaponAntiCheatManager,MatchFrame:int32):FString
+---@field IncludeNextFrameNum int32
+---@field IncludePreFrameNum int32
+---@field LogTagList_Vector ULuaArrayHelper
+---@field LogTagList_Rotator ULuaArrayHelper
+---@field LogTagList_Float ULuaArrayHelper
+---@field LogTagList_Int ULuaArrayHelper
+---@field LogTagList_Bool ULuaArrayHelper

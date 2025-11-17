@@ -1,0 +1,2 @@
+---@class UBTTask_UGC_ReloadWeapon:UBTTaskNode
+---@field bJudgeBeforeReload bool

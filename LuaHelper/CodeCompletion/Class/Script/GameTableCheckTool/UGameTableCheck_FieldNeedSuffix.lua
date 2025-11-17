@@ -1,0 +1,2 @@
+---@class UGameTableCheck_FieldNeedSuffix:UGameTableCheck_FieldCheckBase
+---@field Suffix FString

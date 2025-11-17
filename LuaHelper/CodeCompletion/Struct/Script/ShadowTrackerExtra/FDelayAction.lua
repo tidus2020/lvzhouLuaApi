@@ -1,0 +1,5 @@
+---@class FDelayAction
+---@field Action UUTSkillAction
+---@field DelayTime float
+---@field NeedReset bool
+---@field NeedUndo bool

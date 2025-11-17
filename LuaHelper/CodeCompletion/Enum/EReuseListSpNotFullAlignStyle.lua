@@ -1,0 +1,4 @@
+---@class EReuseListSpNotFullAlignStyle
+---@field Start int32
+---@field Middle int32
+---@field End int32

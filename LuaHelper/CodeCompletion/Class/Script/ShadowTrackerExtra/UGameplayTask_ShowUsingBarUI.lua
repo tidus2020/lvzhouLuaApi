@@ -1,0 +1,6 @@
+---@class UGameplayTask_ShowUsingBarUI:UUAEGameplayTask
+---@field GameplayTask_ShowUsingBarUI fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,Duration:float,PromptText:FText):UGameplayTask_ShowUsingBarUI
+---@field OnCancel:fun(Character:ASTExtraBaseCharacter)
+---@field CancelUsingBarUIDelegate__DelegateSignature:fun()
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OnCancelDelegate ULuaMulticastDelegateOnCancelDelegate

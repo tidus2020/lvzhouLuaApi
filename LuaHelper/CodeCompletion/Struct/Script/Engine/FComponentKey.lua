@@ -1,0 +1,4 @@
+---@class FComponentKey
+---@field OwnerClass UClass
+---@field SCSVariableName FName
+---@field AssociatedGuid FGuid

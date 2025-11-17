@@ -1,0 +1,3 @@
+---@class UInterpFilter_Classes:UInterpFilter
+---@field ClassToFilterBy UClass
+---@field TrackClasses ULuaArrayHelper

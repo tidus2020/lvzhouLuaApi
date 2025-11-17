@@ -1,0 +1,2 @@
+---@class FBlockRegisterTypeMap
+---@field TypeMap ULuaMapHelper

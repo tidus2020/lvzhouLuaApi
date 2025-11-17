@@ -1,0 +1,2 @@
+---@class UAnimNotifyState_WeaponSwitchAttachSocket:UAnimNotifyState
+---@field SocketName FName

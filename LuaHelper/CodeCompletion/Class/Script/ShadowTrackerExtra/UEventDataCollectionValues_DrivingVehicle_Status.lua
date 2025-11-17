@@ -1,0 +1,4 @@
+---@class UEventDataCollectionValues_DrivingVehicle_Status:UEventDataCollectionValues
+---@field GetSwitchSeat fun(ReturnValue:FString)
+---@field GetOff fun(ReturnValue:FString)
+---@field GetOn fun(ReturnValue:FString)

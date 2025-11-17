@@ -1,0 +1,30 @@
+---@class UClientWeaponAntiCheatManager:UObject
+---@field FindRecordData:fun(FrameNumber:int32,OutData:FClientWeaponAntiCheatShootRecordData):bool,FClientWeaponAntiCheatShootRecordData
+---@field FindOrAddRecordData:fun(FrameNumber:int32):FClientWeaponAntiCheatShootRecordData
+---@field GenerateLogData:fun(LogStrategyName:FString,Frame:int32):FString
+---@field FinishShootRecord:fun()
+---@field RecordShootBool:fun(Val:bool,RecordTag:FString)
+---@field RecordShootInt:fun(Val:int32,RecordTag:FString)
+---@field RecordShootFloat:fun(Val:float,RecordTag:FString)
+---@field RecordShootRotator:fun(Val:FRotator,RecordTag:FString)
+---@field RecordShootVector:fun(Val:FVector,RecordTag:FString)
+---@field RecordShootWeapon:fun(ShootWeapon:UObject)
+---@field Report:fun()
+---@field BPTick:fun()
+---@field Tick:fun(DeltaTime:float)
+---@field BPInit:fun(PC:ASTExtraPlayerController)
+---@field Init fun(PC:ASTExtraPlayerController)
+---@field BPTickInterval float
+---@field ReportInterval float
+---@field MaxRecordDataNum int32
+---@field VerifyStrategyTemplateList ULuaArrayHelper
+---@field LogStrategyTemplateMap ULuaMapHelper
+---@field RecordRotatorLimitList ULuaArrayHelper
+---@field OwnerPC ASTExtraPlayerController
+---@field RecordDataList ULuaArrayHelper
+---@field VerifyStrategyList ULuaArrayHelper
+---@field LogStrategyMap ULuaMapHelper
+---@field LastBPTickTime float
+---@field LastReportTime float
+---@field ShootReportDataList ULuaArrayHelper
+---@field CurChosenDataIndex int32

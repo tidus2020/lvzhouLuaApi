@@ -1,0 +1,3 @@
+---@class ESTRemoteControlPawnType
+---@field RCT_None int32
+---@field RCT_Dog int32

@@ -1,0 +1,4 @@
+---@class EAnimHurtingTarget
+---@field PlayerCharacter int32
+---@field SimpleCharacter int32
+---@field AllCharacter int32

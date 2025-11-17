@@ -1,0 +1,1 @@
+---@class BP_Rifle_G36_BattleItemHandle_LZCS_Lobby_C:UBackpackWeaponHandle

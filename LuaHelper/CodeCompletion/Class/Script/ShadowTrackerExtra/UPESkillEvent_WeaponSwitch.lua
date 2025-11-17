@@ -1,0 +1,2 @@
+---@class UPESkillEvent_WeaponSwitch:UPESkillEvent_WeaponBase
+---@field WeaponSwitch EWeaponSwitchWay

@@ -1,0 +1,4 @@
+---@class UTagLogWidgetDataItemManager:UObject
+---@field GetLogData:fun():ULuaArrayHelper
+---@field OnTagLogOutputToWidget:fun(Category:FName,Verbosity:uint8,Content:FString,DateTime:FDateTime)
+---@field OnDynamicFullTagLogOutputToWidget ULuaMulticastDelegateOnDynamicFullTagLogOutputToWidget

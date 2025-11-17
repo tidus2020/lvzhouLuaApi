@@ -1,0 +1,2 @@
+---@class UNavMeshRegionReplaceBuildLostTombRandom:UNavMeshRegionReplaceBuildPreProcess
+---@field RandomLevelIndex int32

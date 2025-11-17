@@ -1,0 +1,5 @@
+---@class UMontageSocketAnimCurveDataAsset:UDataAsset
+---@field RefreshDataAsset:fun()
+---@field MontagePath FSoftObjectPath
+---@field MontageAssetRate float
+---@field SocketCurves ULuaMapHelper

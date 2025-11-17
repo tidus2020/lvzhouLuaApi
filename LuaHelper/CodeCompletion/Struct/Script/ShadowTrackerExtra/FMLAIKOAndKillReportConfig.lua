@@ -1,0 +1,6 @@
+---@class FMLAIKOAndKillReportConfig
+---@field ReportExceptionType FString
+---@field ReportCondition UClass
+---@field bForceReport bool
+---@field ReportProbability int32
+---@field bReportKillerUID bool

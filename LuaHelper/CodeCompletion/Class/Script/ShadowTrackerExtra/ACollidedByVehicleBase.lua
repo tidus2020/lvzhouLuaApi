@@ -1,0 +1,2 @@
+---@class ACollidedByVehicleBase:AActor
+---@field HandleCollisionByVehicle:fun(Killer:AActor)

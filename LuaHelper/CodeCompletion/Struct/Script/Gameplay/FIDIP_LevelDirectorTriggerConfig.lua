@@ -1,0 +1,4 @@
+---@class FIDIP_LevelDirectorTriggerConfig
+---@field TriggerName FString
+---@field bEnable bool
+---@field Params ULuaArrayHelper

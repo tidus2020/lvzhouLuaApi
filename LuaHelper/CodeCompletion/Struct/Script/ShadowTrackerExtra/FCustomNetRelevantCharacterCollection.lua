@@ -1,0 +1,2 @@
+---@class FCustomNetRelevantCharacterCollection
+---@field Characters ULuaSetHelper

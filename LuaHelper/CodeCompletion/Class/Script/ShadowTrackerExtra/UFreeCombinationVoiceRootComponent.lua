@@ -1,0 +1,5 @@
+---@class UFreeCombinationVoiceRootComponent:UFreeCombinationVoiceComponent
+---@field PlayVoice:fun(VoiceID:int32,Priority:int32)
+---@field RemovePlayerComponent:fun(PC:ASTExtraPlayerController)
+---@field CreatePlayerComponent:fun(PC:ASTExtraPlayerController,PlayerComponentClass:UClass):UFreeCombinationVoicePlayerComponent
+---@field PlayerComponentMap ULuaMapHelper

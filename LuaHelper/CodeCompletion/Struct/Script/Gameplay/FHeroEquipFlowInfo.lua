@@ -1,0 +1,3 @@
+---@class FHeroEquipFlowInfo
+---@field HeroID int32
+---@field Level int32

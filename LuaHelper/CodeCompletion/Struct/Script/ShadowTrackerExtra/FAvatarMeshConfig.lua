@@ -1,0 +1,9 @@
+---@class FAvatarMeshConfig
+---@field DeviceLevelNumber int32
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field LobbyRoleAndQualitySelector FRoleAndQualityLobbySelector
+---@field SkeletalMeshConfig FAvatarSkeletalMeshConfig
+---@field StaticMeshConfig FAvatarStaticMeshConfig
+---@field bUseNewFPPMeshFeature bool
+---@field NewFPPMatSetType EAvatarNewFPPMatSetType
+---@field SkeletalMeshConfig_NewFPP FAvatarSkeletalMeshConfig

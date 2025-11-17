@@ -1,0 +1,3 @@
+---@class FDestroyWeaponReplicatedToOwnerData
+---@field LogicSocket FName
+---@field OperationIndex int32

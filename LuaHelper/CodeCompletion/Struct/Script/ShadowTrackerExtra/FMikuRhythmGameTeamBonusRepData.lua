@@ -1,0 +1,3 @@
+---@class FMikuRhythmGameTeamBonusRepData
+---@field Bonus int32
+---@field EndTime float

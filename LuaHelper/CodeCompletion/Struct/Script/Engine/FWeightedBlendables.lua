@@ -1,0 +1,2 @@
+---@class FWeightedBlendables
+---@field Array ULuaArrayHelper

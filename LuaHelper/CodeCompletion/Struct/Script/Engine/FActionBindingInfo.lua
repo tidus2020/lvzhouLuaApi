@@ -1,0 +1,3 @@
+---@class FActionBindingInfo
+---@field InputEvent EActorInputEvent
+---@field ActionName FName

@@ -1,0 +1,5 @@
+---@class USTEActorCacheComponent:UActorComponent
+---@field PushActorToPool:fun(ID:EActorCacheID,Target:ASTECachableActor):bool
+---@field GetActorFromPool:fun(ID:EActorCacheID):ASTECachableActor
+---@field PoolSizeLimit_Bullet int32
+---@field PoolSizeLimit_BulletImpactEffect int32

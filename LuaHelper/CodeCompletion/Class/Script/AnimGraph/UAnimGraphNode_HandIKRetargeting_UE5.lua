@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_HandIKRetargeting_UE5:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_HandIKRetargeting_UE5

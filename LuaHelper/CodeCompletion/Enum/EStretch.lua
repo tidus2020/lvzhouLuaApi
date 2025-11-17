@@ -1,0 +1,9 @@
+---@class EStretch
+---@field None int32
+---@field Fill int32
+---@field ScaleToFit int32
+---@field ScaleToFitX int32
+---@field ScaleToFitY int32
+---@field ScaleToFill int32
+---@field ScaleBySafeZone int32
+---@field UserSpecified int32

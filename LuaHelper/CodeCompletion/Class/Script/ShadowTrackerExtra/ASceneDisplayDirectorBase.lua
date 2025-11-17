@@ -1,0 +1,58 @@
+---@class ASceneDisplayDirectorBase:AActor
+---@field GetHelmetOrBackpackOriginID:fun(InID:int32):int32
+---@field OnKeepCameraLocAndRot:fun()
+---@field SetCameraAnimation:fun(NewAnim:UCameraAnim)
+---@field PlayCameraAnimation:fun()
+---@field SwitchToTeamAssembleViewBlueprint:fun(bIsEnable:bool)
+---@field SwitchToTeamAssembleView:fun(bIsEnable:bool)
+---@field OnUpdateDisplayActorNumber:fun(TotolNumber:int32)
+---@field OnCameraAnimationFinished:fun()
+---@field OnSwitchToTeamAssembleView:fun()
+---@field OnRefreshTeammateAssembleInfoBlueprint:fun(ActorIndex:int32,DetailInfo:FTeamAssembleAvatarDisplayInfo,OnlyWearList:ULuaArrayHelper)
+---@field OnRefreshTeammateAssembleDisplayInfo:fun(ActorIndex:int32,AvatarDisplayInfo:FTeamAssembleAvatarDisplayInfo)
+---@field OnPreRefreshTeammateAssembleInfoBlueprint:fun(ActorIndex:int32)
+---@field OnResetDisplayAvatarBlueprint:fun()
+---@field OnResetDisplayAvatar:fun()
+---@field HasPlayerWearChanged:fun(PlayerKey:uint32,ActorIndex:int32,DetailInfo:FPlayerDetailInfo):bool
+---@field CreateIndicatorWidgetInstance:fun(TemplatePath:FString):UCustomActorIndicatorWidget
+---@field OnCountDownChanged:fun(CountDown:int32,TotalCountDown:int32)
+---@field IsEnableCharmPlayerShowTest:fun():bool
+---@field NeedEnableDisplayActor:fun():bool
+---@field OnDestroyDisplayActorBlueprint:fun()
+---@field OnDestroyDisplayActor:fun()
+---@field OnRefreshCountDownValue:fun(CountDown:int32,TotalCountDown:int32)
+---@field IsAvatarItemFiltered:fun(ItemId:int32):bool
+---@field GetPlayerInfoWidgetLocation:fun(ActorIndex:int32):FVector
+---@field OnPostRefreshAvatarInfoBlueprint:fun(DisplayComp:UAvatarDisplayPoseComponent,WidgetComp:UWidgetComponent,DetailInfo:FPlayerDetailInfo)
+---@field OnRefreshAvatarInfoBlueprint:fun(DisplayComp:UAvatarDisplayPoseComponent,WidgetComp:UWidgetComponent,DetailInfo:FPlayerDetailInfo,OnlyWearList:ULuaArrayHelper)
+---@field OnPreRefreshAvatarInfoBlueprint:fun(ActorIndex:int32,IsSelf:bool,IsTeammate:bool,DetailInfo:FPlayerDetailInfo,DisplayComp:UAvatarDisplayPoseComponent,WidgetComp:UWidgetComponent,IsAlreadyDisplaying:bool)
+---@field SetPrimitiveLightChannel:fun(Component:UPrimitiveComponent,LightChannel:int32)
+---@field OnRefreshAvatarInfoAsyncLoaded:fun(BattleItemHandles:ULuaArrayHelper,AsyncLoadReqID:int32)
+---@field DirectorTag FString
+---@field TipMsgID int32
+---@field IsUseLodControl bool
+---@field CountDownTimeThreshold int32
+---@field RefreshCharmPlayerTimeThreshold int32
+---@field StopRefreshCharmPlayerTimeThreshold int32
+---@field TemplateWidgetPath FString
+---@field CountDownWidgetTemplates ULuaArrayHelper
+---@field FilterItemIdList ULuaArrayHelper
+---@field FilterItemTypeIdList ULuaArrayHelper
+---@field FilterSlotList ULuaArrayHelper
+---@field CameraAnimParam FCameraAnimParam
+---@field DisplayAvatarEditorDatas ULuaArrayHelper
+---@field AvatarDisplayPoseList ULuaArrayHelper
+---@field AvatarAsyncDetail ULuaMapHelper
+---@field AsyncReqId int32
+---@field WidgetCompoentList ULuaArrayHelper
+---@field ActorIndicatorWidgetList ULuaArrayHelper
+---@field VehicleAvatarDisplayPostList ULuaArrayHelper
+---@field CountDownWidgetList ULuaArrayHelper
+---@field HasCameraAnimStopped bool
+---@field bCheckPakDownload bool
+---@field PetTransforms ULuaMapHelper
+---@field DisplayAvatarDetailCache ULuaMapHelper
+---@field LastSeasonId int32
+---@field KeepCameraLocAndRotByFrameTimer FTimerHandle
+---@field InPlayingCameraAnim UCameraAnim
+---@field HasSwithToTeamAssembleView bool

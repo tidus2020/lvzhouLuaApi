@@ -1,0 +1,4 @@
+---@class FStateChangeHandleInfo
+---@field DuringTime float
+---@field SkinID int32
+---@field LinkID int32

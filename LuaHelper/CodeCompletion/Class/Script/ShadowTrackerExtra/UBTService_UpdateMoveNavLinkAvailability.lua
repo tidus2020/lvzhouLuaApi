@@ -1,0 +1,3 @@
+---@class UBTService_UpdateMoveNavLinkAvailability:UBTService
+---@field bEnterAvailability bool
+---@field bExitAvailability bool

@@ -1,0 +1,14 @@
+---@class UBPClassManager:UDataAsset
+---@field GetOptionalUIFilter:fun(UILuaName:FString,InIsForce:bool):UOptionalUIFilterInterface
+---@field HasOptionalUIFilter:fun(UILuaName:FString):bool
+---@field GetUClass:fun(KeyIndex:int32):UClass
+---@field GetBPClassOverrideByName:fun(ClassTagName:FString):UClass
+---@field GetBPClassOverride:fun(InNativeClass:UClass):UClass
+---@field Get fun():UBPClassManager
+---@field BPClassList ULuaArrayHelper
+---@field OptionalUIFilterList ULuaArrayHelper
+---@field BPClassLookUp ULuaMapHelper
+---@field BPClassNameLookUp ULuaMapHelper
+---@field OptionalUIFilterLookUp ULuaMapHelper
+---@field OptionalUIFilterInitTriggerObj UObject
+---@field BPClassManagerPath FString

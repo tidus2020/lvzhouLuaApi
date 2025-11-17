@@ -1,0 +1,7 @@
+---@class FWeightmapLayerAllocationInfo
+---@field LayerInfo ULandscapeLayerInfoObject
+---@field WeightmapTextureIndex uint8
+---@field WeightmapTextureChannel uint8
+---@field bUseForWeightmapPCOnly ELandscapeWeightmapUsage
+---@field WeightmapTextureIndex_ForPC uint8
+---@field WeightmapTextureChannel_ForPC uint8

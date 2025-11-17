@@ -1,0 +1,18 @@
+---@class UMonsterWarningWidget:UUAEUserWidget
+---@field EnableWarning:fun()
+---@field DisableWarning:fun()
+---@field UpdateCanvasOpacity:fun(WarningCanvasPanel:UCanvasPanel,AngleToForward:float,FinalAng:float)
+---@field MaxWidgetNum int32
+---@field MaxWarningDistance float
+---@field InvisibleAngle float
+---@field VisibleAngle float
+---@field NewbieTriggerAlpha float
+---@field NewbieGuideStep int32
+---@field ZUpDistance float
+---@field ZDownDistance float
+---@field GridRange int32
+---@field WarningCanvasPanelArr ULuaArrayHelper
+---@field CachedNearMonsterArr ULuaArrayHelper
+---@field CurQueryTime float
+---@field QueryZombieInterval float
+---@field bWarningEnabled bool

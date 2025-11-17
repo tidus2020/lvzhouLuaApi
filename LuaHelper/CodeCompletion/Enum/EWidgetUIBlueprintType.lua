@@ -1,0 +1,5 @@
+---@class EWidgetUIBlueprintType
+---@field MainUI int32
+---@field WidgetUI int32
+---@field MainUI_Child int32
+---@field WidgetLayout int32

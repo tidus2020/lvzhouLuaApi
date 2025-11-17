@@ -1,0 +1,4 @@
+---@class FRepairDurabilityConfig
+---@field DurabilityPosition EAvatarDamagePosition
+---@field RecoveryType EValueType
+---@field RecoveryValue float

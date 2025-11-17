@@ -1,0 +1,6 @@
+---@class UBackpackVehiclePendantHandle:UBattleItemHandleBase
+---@field BackpackComp UBackpackComponent
+---@field PendantConfig FVehiclePendantConfig
+---@field bDefaultHidden bool
+---@field MultipleInstanceConfig FMultipleInstanceVehiclePendantConfig
+---@field VehiclePlateConfig FVehiclePlateConfig

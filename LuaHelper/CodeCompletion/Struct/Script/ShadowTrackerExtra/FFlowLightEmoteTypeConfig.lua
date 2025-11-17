@@ -1,0 +1,3 @@
+---@class FFlowLightEmoteTypeConfig
+---@field EmoteType EFlowLightEmoteType
+---@field EmoteTypeMatConfigArray ULuaArrayHelper

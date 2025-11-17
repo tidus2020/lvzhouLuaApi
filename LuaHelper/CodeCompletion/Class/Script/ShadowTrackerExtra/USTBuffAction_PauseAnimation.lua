@@ -1,0 +1,2 @@
+---@class USTBuffAction_PauseAnimation:USTExtraBuffAction
+---@field SkeletalMeshComponentTag FName

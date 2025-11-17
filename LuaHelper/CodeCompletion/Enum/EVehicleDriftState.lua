@@ -1,0 +1,8 @@
+---@class EVehicleDriftState
+---@field NormalState int32
+---@field WithBtnOn int32
+---@field DriftWithBtnOn int32
+---@field NormalDriftState int32
+---@field DragDriftState int32
+---@field DriftWithNothing int32
+---@field None int32

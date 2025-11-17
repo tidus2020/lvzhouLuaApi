@@ -1,0 +1,11 @@
+---@class UReplaceStaticMeshComponent:UActorComponent
+---@field Call_Update_TexthureHttpURL:fun()
+---@field ReplaceTransformByConfigIndex:fun(ConfigIndex:int32)
+---@field ReplaceMeshByConfigIndex:fun(ReplaceStaticMesh:UStaticMesh,ConfigIndex:int32):bool
+---@field OnAsyncLoadMesh:fun(SoftPath:FSoftObjectPath,ConfigIndex:int32)
+---@field OnRep_IDIPMeshData:fun()
+---@field ApplyIDIP:fun()
+---@field ReplaceStaticMeshConfigs ULuaArrayHelper
+---@field OnReplaceSuccessEvent ULuaMulticastDelegateOnReplaceSuccessEvent
+---@field Client_Is_Update_TexthureHttpURL bool
+---@field IDIPMeshData ULuaArrayHelper

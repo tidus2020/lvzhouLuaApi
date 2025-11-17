@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnUnitSuccessDelegate
+---@field Add:fun(Callback:fun(SpawnerID:uint32,AIPawn:APawn,SpawnParam:FSTSpawnParam),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnerID:uint32,AIPawn:APawn,SpawnParam:FSTSpawnParam),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FPlayerSortInfo
+---@field BC ASTExtraBaseCharacter
+---@field DistXFromLast float

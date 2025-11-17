@@ -1,0 +1,6 @@
+---@class EWarDogSearchState
+---@field None int32
+---@field Searching int32
+---@field NotFound int32
+---@field Found int32
+---@field SearchEnd int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReachTargetLocation
+---@field Add:fun(Callback:fun(SelfActor:AActor,TargetLocation:FVector,TargetActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfActor:AActor,TargetLocation:FVector,TargetActor:AActor),DelegateWrapper:UObject)

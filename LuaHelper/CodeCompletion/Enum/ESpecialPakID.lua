@@ -1,0 +1,3 @@
+---@class ESpecialPakID
+---@field UltimatePak int32
+---@field FppPak int32

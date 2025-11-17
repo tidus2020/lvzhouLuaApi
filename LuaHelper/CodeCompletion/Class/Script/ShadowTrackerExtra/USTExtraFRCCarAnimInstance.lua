@@ -1,0 +1,6 @@
+---@class USTExtraFRCCarAnimInstance:USTVehicleAnimInstance
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field OwnerVehicle ASTExtraUAVVehicleBase
+---@field C_OwnerVehShootWeapon AVehicleShootWeapon
+---@field C_CameraRotator FRotator
+---@field InterpRotSpeedInSimulate float

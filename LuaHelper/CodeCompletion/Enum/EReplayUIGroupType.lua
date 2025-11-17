@@ -1,0 +1,12 @@
+---@class EReplayUIGroupType
+---@field Total int32
+---@field MapInfo int32
+---@field PlayerHP int32
+---@field FightingInfo int32
+---@field KillNum int32
+---@field NoUseInfo int32
+---@field TeamInLevel int32
+---@field Logo int32
+---@field SignalReceiveAreaTips int32
+---@field EntireMapButton int32
+---@field Timeliness int32

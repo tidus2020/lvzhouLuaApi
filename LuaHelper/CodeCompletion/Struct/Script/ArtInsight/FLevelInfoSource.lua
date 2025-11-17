@@ -1,0 +1,3 @@
+---@class FLevelInfoSource
+---@field LevelPath FString
+---@field bShouldLoad bool

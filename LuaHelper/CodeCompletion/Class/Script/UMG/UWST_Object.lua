@@ -1,0 +1,2 @@
+---@class UWST_Object:UWigetSkinType
+---@field Value UObject

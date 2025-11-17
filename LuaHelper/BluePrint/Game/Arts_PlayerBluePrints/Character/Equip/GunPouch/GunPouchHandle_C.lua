@@ -1,0 +1,12 @@
+---@class GunPouchHandle_C:BattleItemHandleBase_BP_C
+---@field GetLuaModule:fun():FString
+---@field CleanAdditionalData:fun()
+---@field UpdateSpawnGunData:fun(SpawnActor:AActor)
+---@field PreGunBagDissuse:fun(BackpackComp:UBackpackComponent,DefineID:FItemDefineID)
+---@field GunbagCanBeDisuse:fun(BackpackComp:UBackpackComponent,NewParam:FItemDefineID):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field SpawnGunbagownGunClass:fun():UClass
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field WrapperClass UClass
+---@field ReloadNotUse bool
+---@field FireNotUse bool

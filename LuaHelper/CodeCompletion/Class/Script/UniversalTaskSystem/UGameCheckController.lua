@@ -1,0 +1,8 @@
+---@class UGameCheckController:UActorComponent
+---@field GetCheckTaskBlackborad:fun(Name:FName,TaskInstanceID:int32):UUniversalTaskBlackboard
+---@field StopCheckTask:fun(Name:FName,TaskInstanceID:int32)
+---@field TriggerCheckTaskEvent:fun(Name:FName,TaskInstanceID:int32)
+---@field StartNewCheckTaskWithTimeLimit:fun(Name:FName,AutoStopTime:float):int32
+---@field StartCheckTask:fun(Name:FName,bCreateNewTask:bool):int32
+---@field CheckResourceMap ULuaMapHelper
+---@field CheckTaskInstances ULuaMapHelper

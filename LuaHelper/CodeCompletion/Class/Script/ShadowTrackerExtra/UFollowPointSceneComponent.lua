@@ -1,0 +1,5 @@
+---@class UFollowPointSceneComponent:USceneComponent
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field IsUseOriLocation bool

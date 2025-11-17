@@ -1,0 +1,3 @@
+---@class EAnimToTextureBonePrecision
+---@field EightBits int32
+---@field SixteenBits int32

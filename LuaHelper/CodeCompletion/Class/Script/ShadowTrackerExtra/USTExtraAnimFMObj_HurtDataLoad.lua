@@ -1,0 +1,7 @@
+---@class USTExtraAnimFMObj_HurtDataLoad:UAnimFunctionModule_ObjInstance
+---@field OnAsyncLoadedHurtCurve:fun(LoadedCurvePath:ULuaArrayHelper)
+---@field OnAsyncHurtDataAssetLoaded:fun()
+---@field HurtWeightCurveConfig_Soft UHurtAnimWeightDataAsset
+---@field HurtWeightCurveDataAssetPtr UHurtAnimWeightDataAsset
+---@field LoadedWeightCurve ULuaArrayHelper
+---@field OnAsyncLoadedHurtWeightCurve ULuaDelegateOnAsyncLoadedHurtWeightCurve

@@ -1,0 +1,25 @@
+---@class ASyncHomelandDataActor:AActor
+---@field GetDepotItem:fun(HomeID:int64,SpecificID:int32):FHomeItemData
+---@field OnHomeInstanceDestroy:fun(HomeID:int64)
+---@field OnPlayerLogout:fun(UID:int64)
+---@field GetDepotItemCount:fun(HomeID:int64,SpecificID:int32):int32
+---@field RemoveDepot:fun(HomeID:int64)
+---@field OnReceiveItemNewRsp:fun(HomeID:int64,ReceiveInstList:ULuaArrayHelper)
+---@field OnReceiveDepotDataRsp:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper)
+---@field OnDepotDataUpdate:fun(HomeID:int64,UpdateItemList:ULuaArrayHelper)
+---@field GetDepotNetHomeItemArray:fun(HomeID:int64):FNetHomeItemArray
+---@field CheckClientDepotData:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper)
+---@field GMSetItem:fun(HomeID:int64,ItemID:int32,Count:int32,AddTime:int32,ExpireTime:int32,IsNew:bool)
+---@field GMDelItem:fun(HomeID:int64,ItemID:int32)
+---@field GMAddItem:fun(HomeID:int64,ItemID:int32,Count:int32)
+---@field RegisterHomeDepotData:fun(HomeID:int64,PlayerUID:int64)
+---@field FindDepotItemArray:fun(HomeID:int64):int32
+---@field OnHomelandConstructCountChange ULuaMulticastDelegateOnHomelandConstructCountChange
+---@field OnHomelandDepotItemChange ULuaMulticastDelegateOnHomelandDepotItemChange
+---@field HomelandDepotRspDelegate ULuaMulticastDelegateHomelandDepotRspDelegate
+---@field HomelandDepotUpdateDelegate ULuaMulticastDelegateHomelandDepotUpdateDelegate
+---@field HomelandDepotUpdateUseCountDelegate ULuaMulticastDelegateHomelandDepotUpdateUseCountDelegate
+---@field HomelandMasterPlayerEnter ULuaMulticastDelegateHomelandMasterPlayerEnter
+---@field HomelandDepotReceiveNewDelegate ULuaMulticastDelegateHomelandDepotReceiveNewDelegate
+---@field HomeItemMap ULuaMapHelper
+---@field HomeDepotArray ULuaArrayHelper

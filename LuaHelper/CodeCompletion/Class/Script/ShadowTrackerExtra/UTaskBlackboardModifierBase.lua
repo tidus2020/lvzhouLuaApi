@@ -1,0 +1,2 @@
+---@class UTaskBlackboardModifierBase:UObject
+---@field OperationType ETaskBBOperType

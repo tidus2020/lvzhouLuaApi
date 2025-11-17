@@ -1,0 +1,11 @@
+---@class UGalleryInstanceManager:UGameModeActorMgr
+---@field SpawnInstanceActorFromConfig:fun(ConfigData:UGalleryInstanceConfig):AGalleryInstanceActor
+---@field OnInstanceRemoved:fun(InstanceID:uint64)
+---@field OnInstanceDataReceived:fun(InstanceID:uint64,ConfigData:UInstanceBaseConfig)
+---@field OnInstanceAdded:fun(InstanceID:uint64)
+---@field PostLogin:fun(Controller:APlayerController)
+---@field DefaultInstanceActorClass UClass
+---@field InstanceInfos ULuaArrayHelper
+---@field NumPlayersPerInstanceForPIE int32
+---@field PlayerCounterForPIE int32
+---@field InstanceCounterForPIE int32

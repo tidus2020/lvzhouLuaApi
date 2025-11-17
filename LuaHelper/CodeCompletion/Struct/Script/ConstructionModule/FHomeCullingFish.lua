@@ -1,0 +1,4 @@
+---@class FHomeCullingFish
+---@field FishActor AHomeFishBase
+---@field Score float
+---@field bRecentlyUpdate bool

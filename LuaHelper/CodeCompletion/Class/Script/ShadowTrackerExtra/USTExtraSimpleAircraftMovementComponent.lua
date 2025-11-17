@@ -1,0 +1,37 @@
+---@class USTExtraSimpleAircraftMovementComponent:USTExtraAircraftMovementComponent
+---@field GetCurVelocity:fun():FVector
+---@field SinglePlayerAngle float
+---@field bUseAdapt bool
+---@field bSimulateOnClient bool
+---@field DisableGoDownHeight float
+---@field DeltaLinearScale float
+---@field DeltaAngularScale float
+---@field PowerNormalScale float
+---@field SlowDownInput float
+---@field SlowDownFactorMin float
+---@field SlowDownFactorMax float
+---@field IgnoreInputDownSpeed float
+---@field Dis2LandIgnoreInput float
+---@field UpMoveSlowDownDis float
+---@field MaxUpSpeedLimit float
+---@field MaxDownSpeedLimit float
+---@field MaxMoveForwardSpeedLimit float
+---@field MaxMoveRightSpeedLimit float
+---@field MaxMoveHorizontalSpeedLimit float
+---@field bShouldDsControl bool
+---@field MaxDistanceToLandToDSControl int32
+---@field MaxDSControlTime float
+---@field CurDSControlTimeLeft float
+---@field MaxSpeedDeltaPerSeconds float
+---@field NeedCheckSpeedDelta bool
+---@field LastSecondSpeed float
+---@field CheckSpeedTimeElapse float
+---@field bEnableDSForceCheckPenetrate bool
+---@field DSForceCheckPenetrateTime float
+---@field DSForceCorrectPenetrateCount int32
+---@field bUseCacheFrameVelocity bool
+---@field ReplicatedNowDisToLand float
+---@field NowDisToLandTolerance float
+---@field CurFrameVelocity FVector
+---@field DefaultGravityZ float
+---@field DefaultGravityDelta float

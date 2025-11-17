@@ -1,0 +1,5 @@
+---@class FWeaponStateToAnimPair
+---@field weaponTypeNew EWeaponTypeNew
+---@field PoseMontageData FSkillPoseMontageData
+---@field FPPPoseMontageData FSkillPoseMontageData
+---@field NewFPPPoseMontageData FSkillPoseMontageData

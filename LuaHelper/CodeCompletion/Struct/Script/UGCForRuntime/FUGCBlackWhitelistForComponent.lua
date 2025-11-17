@@ -1,0 +1,4 @@
+---@class FUGCBlackWhitelistForComponent
+---@field ClassName FName
+---@field bUseWhiteList bool
+---@field ComponentNames ULuaArrayHelper

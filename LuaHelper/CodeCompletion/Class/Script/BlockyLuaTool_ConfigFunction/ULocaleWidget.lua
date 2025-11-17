@@ -1,0 +1,4 @@
+---@class ULocaleWidget:UUserWidget
+---@field TextBlock_TipName UTextBlock
+---@field VerticalBox_GroupItems UVerticalBox
+---@field Main UMainWidget

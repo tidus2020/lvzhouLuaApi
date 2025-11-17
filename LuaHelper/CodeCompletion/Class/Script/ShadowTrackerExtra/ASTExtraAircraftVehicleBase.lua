@@ -1,0 +1,11 @@
+---@class ASTExtraAircraftVehicleBase:ASTExtraVehicleBase
+---@field OnContactedWater:fun()
+---@field GetRotationInputDir:fun():FVector
+---@field SendToAllChangeCameraMode:fun(isFreeMode:bool)
+---@field SendToServerChangeCameraMode:fun(isFreeMode:bool)
+---@field GetAircraftVehicleMovement:fun():USTExtraAircraftMovementComponent
+---@field AircraftVehicleMovement USTExtraAircraftMovementComponent
+---@field CameraComponent UCameraComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field LeftRightMinInput float
+---@field bIsContactedWater bool

@@ -1,0 +1,4 @@
+---@class EConditionHeathType
+---@field EQUAL int32
+---@field MORE_THAN int32
+---@field LESS_THAN int32

@@ -1,0 +1,6 @@
+---@class UPESkillCondition_AttrPercentComparer:UPESkillConditionBase
+---@field GameAttributeB FGameAttributeContainer
+---@field CompareOperation ECompareOperation
+---@field CompareValue FFloatGetter
+---@field GameAttributeA FGameAttributeContainer
+---@field Comparer FAttrPercentComparer

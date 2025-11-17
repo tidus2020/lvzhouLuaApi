@@ -1,0 +1,9 @@
+---@class ARadiationCircle:ARadiationCircleBase
+---@field PostInitRadiationCircle:fun()
+---@field InitRadiationCircle:fun()
+---@field CylinderMesh UStaticMeshComponent
+---@field CylinderMeshBase UStaticMeshComponent
+---@field SGameStatNew ASTExtraGameStateBase
+---@field ZScale float
+---@field DynamicMat UMaterialInstanceDynamic
+---@field DynamicMatBase UMaterialInstanceDynamic

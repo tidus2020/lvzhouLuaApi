@@ -1,0 +1,13 @@
+---@class ASTExtraConcertButterflyGenerator:AUAERegionActor
+---@field RandButterflySpawnLocation:fun():FVector
+---@field SpawnNewButterflies:fun()
+---@field bCanSpawnButterfly bool
+---@field MaxButterflyNum int32
+---@field ButterflySpawnInterval float
+---@field TimeElapsed float
+---@field GenHalfLength float
+---@field GenHalfWidth float
+---@field GenHalfHeight float
+---@field MaxFlyDistance float
+---@field CurFreeButterflies ULuaArrayHelper
+---@field ButterflyActorClass UClass

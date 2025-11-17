@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelaySendingMsgDelegate
+---@field Add:fun(Callback:fun(Name:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Name:FName),DelegateWrapper:UObject)

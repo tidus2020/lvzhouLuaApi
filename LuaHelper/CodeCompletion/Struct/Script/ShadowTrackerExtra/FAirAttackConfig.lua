@@ -1,0 +1,6 @@
+---@class FAirAttackConfig
+---@field AttackLastingTime float
+---@field AttackAreaRadius float
+---@field TotalBombs int32
+---@field BombsRadius float
+---@field BombActorTemplate UClass

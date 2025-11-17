@@ -1,0 +1,6 @@
+---@class FRTEFingerInfo
+---@field IsMoved bool
+---@field FingerIndex ETouchIndex
+---@field FingerMotionType ERTEFingerMotionType
+---@field ScreenPoint FVector
+---@field WorldPoint FVector

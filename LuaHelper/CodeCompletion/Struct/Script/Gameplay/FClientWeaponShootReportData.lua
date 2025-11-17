@@ -1,0 +1,3 @@
+---@class FClientWeaponShootReportData
+---@field WeaponID int32
+---@field WeaponDataList ULuaArrayHelper

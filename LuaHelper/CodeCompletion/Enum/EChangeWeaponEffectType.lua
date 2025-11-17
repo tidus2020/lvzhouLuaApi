@@ -1,0 +1,3 @@
+---@class EChangeWeaponEffectType
+---@field EChangeWeaponEffectType_Muzzle int32
+---@field EChangeWeaponEffectType_Reload int32

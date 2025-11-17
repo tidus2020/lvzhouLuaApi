@@ -1,0 +1,4 @@
+---@class FFireworksTriggerPositionInfo
+---@field PlayerKey FString
+---@field PlayPosition FVector
+---@field PlayRotation FRotator

@@ -1,0 +1,3 @@
+---@class EReimportFolder
+---@field DOWNLOAD_FOLDER int32
+---@field UPDATE_FOLDER int32

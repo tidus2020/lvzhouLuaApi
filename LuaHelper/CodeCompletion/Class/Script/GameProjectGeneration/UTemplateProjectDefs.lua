@@ -1,0 +1,16 @@
+---@class UTemplateProjectDefs:UObject
+---@field LocalizedDisplayNames ULuaArrayHelper
+---@field LocalizedDescriptions ULuaArrayHelper
+---@field FoldersToIgnore ULuaArrayHelper
+---@field FilesToIgnore ULuaArrayHelper
+---@field FolderRenames ULuaArrayHelper
+---@field FilenameReplacements ULuaArrayHelper
+---@field ReplacementsInFiles ULuaArrayHelper
+---@field SortKey FString
+---@field Category FName
+---@field ClassTypes FString
+---@field AssetTypes FString
+---@field bAllowProjectCreation bool
+---@field PacksToInclude ULuaArrayHelper
+---@field EditDetailLevelPreference EFeaturePackDetailLevel
+---@field SharedContentPacks ULuaArrayHelper

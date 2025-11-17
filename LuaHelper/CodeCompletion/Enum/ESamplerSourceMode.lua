@@ -1,0 +1,4 @@
+---@class ESamplerSourceMode
+---@field SSM_FromTextureAsset int32
+---@field SSM_Wrap_WorldGroupSettings int32
+---@field SSM_Clamp_WorldGroupSettings int32

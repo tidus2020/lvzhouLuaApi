@@ -1,0 +1,6 @@
+---@class UAvatarDownloadInterface:UInterface
+---@field GetGalleryAvatarType:fun():EGalleryAvatarType
+---@field GetUniqueIdentifier:fun():int64
+---@field GetInteractiveActorType:fun():EAvatarDownloadActorType
+---@field CheckInteractiveActorCanDownloadCallback:fun():bool
+---@field CheckInteractiveActorCanDownload:fun():bool

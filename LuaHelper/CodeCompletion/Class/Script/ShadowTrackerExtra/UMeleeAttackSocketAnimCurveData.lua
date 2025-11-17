@@ -1,0 +1,4 @@
+---@class UMeleeAttackSocketAnimCurveData:UDataAsset
+---@field MeleeAttackBoxType EMeleeAttackBoxType
+---@field BoxConfigsWithSocket ULuaArrayHelper
+---@field SocketAnimCurveConfig FMontageSocketAnimCurveProxy_PESkillMeleeAttack

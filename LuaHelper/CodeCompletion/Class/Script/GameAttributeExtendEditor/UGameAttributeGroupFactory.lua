@@ -1,0 +1,2 @@
+---@class UGameAttributeGroupFactory:UFactory
+---@field ParentClass UClass

@@ -1,0 +1,7 @@
+---@class FInputTouchCacheData
+---@field ITCDHandle int32
+---@field ITCDType int32
+---@field ITCDTouchLocation FVector2D
+---@field ITCDTouchpadIndex int32
+---@field ITCDforce float
+---@field ITCDTimeStamp float

@@ -1,0 +1,3 @@
+---@class UAISense_Damage:UAISense
+---@field ReportDamageEvent fun(WorldContextObject:UObject,DamagedActor:AActor,Instigator:AActor,DamageAmount:float,EventLocation:FVector,HitLocation:FVector)
+---@field RegisteredEvents ULuaArrayHelper

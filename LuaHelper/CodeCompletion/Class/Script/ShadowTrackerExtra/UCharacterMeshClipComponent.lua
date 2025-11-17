@@ -1,0 +1,2 @@
+---@class UCharacterMeshClipComponent:UActorComponent
+---@field AvatarClipDatas ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FCustomUserWidgetLayout
+---@field CustomUserWidgetName FName
+---@field UISlotSelector FUISlotSelector

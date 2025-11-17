@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_PlayerHasTag:UUAESkillCondition
+---@field NeededTag FName

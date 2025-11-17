@@ -1,0 +1,5 @@
+---@class EFollowMethod
+---@field LookAtLocation int32
+---@field FollowCamera int32
+---@field FollowPawn int32
+---@field Stationary int32

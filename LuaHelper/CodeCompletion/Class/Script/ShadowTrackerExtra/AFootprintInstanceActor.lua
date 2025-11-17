@@ -1,0 +1,2 @@
+---@class AFootprintInstanceActor:AActor
+---@field InstancedMeshComponent UInstancedStaticMeshComponent

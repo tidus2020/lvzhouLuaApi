@@ -1,0 +1,6 @@
+---@class FTrueSightLevelConfig
+---@field AreaName FString
+---@field OverrideCfgName FString
+---@field MainLevel UWorld
+---@field DataLevel UWorld
+---@field SubLevels ULuaArrayHelper

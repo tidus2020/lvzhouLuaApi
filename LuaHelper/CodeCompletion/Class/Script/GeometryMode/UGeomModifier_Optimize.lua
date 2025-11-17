@@ -1,0 +1,1 @@
+---@class UGeomModifier_Optimize:UGeomModifier_Triangulate

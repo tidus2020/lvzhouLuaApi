@@ -1,0 +1,4 @@
+---@class FCheckAimCheatDotRate
+---@field MinDot float
+---@field MaxDot float
+---@field Rate float

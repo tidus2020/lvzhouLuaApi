@@ -1,0 +1,4 @@
+---@class EAITargetPointTrackType
+---@field AttackPoint int32
+---@field ClimbUpPoint int32
+---@field ClimbDownPoint int32

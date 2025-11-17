@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerHealOthersDelegate
+---@field Add:fun(Callback:fun(HealerKey:uint32,InjuredKey:uint32,HealAmount:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HealerKey:uint32,InjuredKey:uint32,HealAmount:float),DelegateWrapper:UObject)

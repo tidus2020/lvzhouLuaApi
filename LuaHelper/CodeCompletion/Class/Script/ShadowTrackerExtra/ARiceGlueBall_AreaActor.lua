@@ -1,0 +1,48 @@
+---@class ARiceGlueBall_AreaActor:AActor
+---@field OnRep_PlayerScore:fun()
+---@field OnRep_CurrentState:fun()
+---@field HandlePlayerEquipWeapon:fun(SelfRef:AActor)
+---@field HandlePlayerPickUp:fun(SelfRef:ASTExtraBaseCharacter)
+---@field OnTriggerEnter:fun(OtherActor:AActor)
+---@field OnAsyncLoadingFinished:fun()
+---@field CapsuleCollisionComponent UCapsuleComponent
+---@field OverlappedCharacterDataList ULuaArrayHelper
+---@field CharacterSocreDataList ULuaArrayHelper
+---@field LastBattleWinners ULuaArrayHelper
+---@field CapsuleLocationOffset FVector
+---@field CapsuleExtern FVector
+---@field AvatarItemIDConfigList ULuaArrayHelper
+---@field WinnerItemIDList ULuaArrayHelper
+---@field AllAttrModifyItems ULuaArrayHelper
+---@field ImpulseCurve UCurveVector
+---@field CapsuleCollisionRadiusModify float
+---@field CollisionOverlapTime float
+---@field OverlapLocationZOffsetMin float
+---@field CurrentState ERiceGlueBallAreaState
+---@field CoolDownTime float
+---@field BattleDuration float
+---@field BlockCacheOverTime float
+---@field TreasureBoxOffset FVector
+---@field AreaSoundEvent_Wait UAkAudioEvent
+---@field AreaSoundEvent_WaitCache UAkAudioEvent
+---@field AreaSoundEvent_Wait_Stop UAkAudioEvent
+---@field AreaSoundEvent_Wait_StopCache UAkAudioEvent
+---@field AreaSoundEvent_Battle UAkAudioEvent
+---@field AreaSoundEvent_BattleCache UAkAudioEvent
+---@field AreaSoundEvent_Battle_Stop UAkAudioEvent
+---@field AreaSoundEvent_Battle_StopCache UAkAudioEvent
+---@field AreaSoundEvent_Block UAkAudioEvent
+---@field AreaSoundEvent_BlockCache UAkAudioEvent
+---@field BlockParticle UParticleSystem
+---@field BlockParticleCache UParticleSystem
+---@field SwitchAvatarParticle UParticleSystem
+---@field SwitchAvatarParticleCache UParticleSystem
+---@field ScoreParticle UParticleSystem
+---@field ScoreParticleCache UParticleSystem
+---@field AreaSoundEvent_Score UAkAudioEvent
+---@field AreaSoundEvent_ScoreCache UAkAudioEvent
+---@field ScoreParticleOffset FVector
+---@field WinnerParticle UParticleSystem
+---@field WinnerParticleCache UParticleSystem
+---@field WinnerParticleOffset FVector
+---@field PlayerBlockCacheMap ULuaMapHelper

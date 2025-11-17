@@ -1,0 +1,13 @@
+---@class FUGCTaskLineConfig
+---@field TaskLineType EUGCTaskLineType
+---@field TaskLineName FString
+---@field LevelTaskLineConfig ULuaArrayHelper
+---@field PercentTaskLineConfig ULuaArrayHelper
+---@field LevelTaskPropertyName FString
+---@field PercentAwardList ULuaArrayHelper
+---@field ResetType EUGCPercentTaskResetType
+---@field WeeklyResetTime EUGCTaskCustomWeekResetType
+---@field DailyResetTime FString
+---@field ItemID int32
+---@field BeginDate FDateTime
+---@field EndDate FDateTime

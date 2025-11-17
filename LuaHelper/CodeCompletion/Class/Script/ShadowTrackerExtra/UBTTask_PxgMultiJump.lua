@@ -1,0 +1,7 @@
+---@class UBTTask_PxgMultiJump:UBTTaskNode
+---@field MaxJumpCount int32
+---@field MultiJumpInterval float
+---@field MultiJumpCD float
+---@field AlwaysSuccess bool
+---@field MaxFloorAngle float
+---@field DebugDrawPath bool

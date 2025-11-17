@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnParticleSpawn
+---@field Add:fun(Callback:fun(EventName:FName,EmitterTime:float,Location:FVector,Velocity:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventName:FName,EmitterTime:float,Location:FVector,Velocity:FVector),DelegateWrapper:UObject)

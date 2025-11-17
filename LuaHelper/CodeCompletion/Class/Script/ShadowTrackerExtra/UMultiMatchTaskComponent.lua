@@ -1,0 +1,11 @@
+---@class UMultiMatchTaskComponent:UActorComponent
+---@field OnRep_ChallengerPlayerKeys:fun()
+---@field GetLuaModule:fun():FString
+---@field GetTaskTarget fun(Controller:ASTExtraPlayerController,TaskTarget:FMultiMatchTaskTarget):bool,FMultiMatchTaskTarget
+---@field CheckPlayerIsChallenger fun(Controller:ASTExtraPlayerController):bool
+---@field FindOrAddMultiMatchTaskComponent fun(__WorldContext:UObject,MultiMatchTaskCompClass:UClass):UMultiMatchTaskComponent
+---@field ChallengerLoginDelegate ULuaMulticastDelegateChallengerLoginDelegate
+---@field ChallengerUIDs ULuaArrayHelper
+---@field ChallengerControllers ULuaArrayHelper
+---@field ChallengerPlayerKeys ULuaArrayHelper
+---@field TaskTarget FMultiMatchTaskTarget

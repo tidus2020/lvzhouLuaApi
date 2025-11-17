@@ -1,0 +1,5 @@
+---@class UBTDecorator_IsOcclusionSafe:UBTDecorator
+---@field BBKeyTargetEnemy FBlackboardKeySelector
+---@field CheckRadiusXY float
+---@field CheckRadiusZ float
+---@field OcclusionPadAngle float

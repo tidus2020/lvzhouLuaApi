@@ -1,0 +1,2 @@
+---@class FGenericTeamId
+---@field TeamID uint8

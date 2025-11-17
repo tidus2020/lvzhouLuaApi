@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_Attachment:USTExtraBuffAction
+---@field bDestroyBeforeAttach bool
+---@field Attachments ULuaArrayHelper
+---@field FXDurationConfigList ULuaArrayHelper

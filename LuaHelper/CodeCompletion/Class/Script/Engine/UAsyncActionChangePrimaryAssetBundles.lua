@@ -1,0 +1,4 @@
+---@class UAsyncActionChangePrimaryAssetBundles:UAsyncActionLoadPrimaryAssetBase
+---@field AsyncChangeBundleStateForPrimaryAssetList fun(PrimaryAssetList:ULuaArrayHelper,AddBundles:ULuaArrayHelper,RemoveBundles:ULuaArrayHelper):UAsyncActionChangePrimaryAssetBundles
+---@field AsyncChangeBundleStateForMatchingPrimaryAssets fun(NewBundles:ULuaArrayHelper,OldBundles:ULuaArrayHelper):UAsyncActionChangePrimaryAssetBundles
+---@field Completed ULuaMulticastDelegateCompleted

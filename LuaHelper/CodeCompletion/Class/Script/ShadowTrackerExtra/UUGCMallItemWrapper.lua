@@ -1,0 +1,2 @@
+---@class UUGCMallItemWrapper:UObject
+---@field SetItemData:fun(MallItemData:FUGCMallItemData)

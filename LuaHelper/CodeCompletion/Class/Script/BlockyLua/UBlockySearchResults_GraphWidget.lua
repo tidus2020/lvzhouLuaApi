@@ -1,0 +1,9 @@
+---@class UBlockySearchResults_GraphWidget:UUserWidget
+---@field ToggleGraphResultsCollapse:fun()
+---@field OnRefreshDisplayNameView:fun(InGraphDisplayName:FString)
+---@field OnSetGraphResultsCollapse:fun(InCollapse:bool)
+---@field GraphBlockItemWidgetType UClass
+---@field GraphDisplayName FString
+---@field HostResultPanel UBlockySearchResultPanel
+---@field BlockGraph UBlockyGraph
+---@field bIsDragging bool

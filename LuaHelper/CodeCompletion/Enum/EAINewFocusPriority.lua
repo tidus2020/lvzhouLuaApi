@@ -1,0 +1,4 @@
+---@class EAINewFocusPriority
+---@field Default int32
+---@field Move int32
+---@field Gameplay int32

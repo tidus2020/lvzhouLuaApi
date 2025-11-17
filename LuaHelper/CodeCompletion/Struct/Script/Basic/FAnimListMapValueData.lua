@@ -1,0 +1,2 @@
+---@class FAnimListMapValueData
+---@field AnimListMapValue ULuaArrayHelper

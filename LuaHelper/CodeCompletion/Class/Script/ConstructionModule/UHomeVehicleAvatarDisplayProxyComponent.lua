@@ -1,0 +1,5 @@
+---@class UHomeVehicleAvatarDisplayProxyComponent:UHomeAvatarDisplayProxyComponent
+---@field CheckRenderCustomName:fun(InName:FString)
+---@field RenderCustomName:fun(SlotID:int32,BattleItemHandleBase:UBattleItemHandleBase,CustomName:FString,VehicleAvatarComponent:UVehicleAvatarComponent)
+---@field ClearDisplayMasterMesh:fun()
+---@field CustomName FString

@@ -1,0 +1,8 @@
+---@class UNavLocalGridManager:UObject
+---@field FindLocalNavigationGridPath fun(WorldContextObject:UObject,Start:FVector,End:FVector,PathPoints:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RemoveLocalNavigationGrid fun(WorldContextObject:UObject,GridId:int32,bRebuildGrids:bool)
+---@field AddLocalNavigationGridForCapsule fun(WorldContextObject:UObject,Location:FVector,CapsuleRadius:float,CapsuleHalfHeight:float,Radius2D:int32,Height:float,bRebuildGrids:bool):int32
+---@field AddLocalNavigationGridForBox fun(WorldContextObject:UObject,Location:FVector,Extent:FVector,Rotation:FRotator,Radius2D:int32,Height:float,bRebuildGrids:bool):int32
+---@field AddLocalNavigationGridForPoints fun(WorldContextObject:UObject,Locations:ULuaArrayHelper,Radius2D:int32,Height:float,bRebuildGrids:bool):int32
+---@field AddLocalNavigationGridForPoint fun(WorldContextObject:UObject,Location:FVector,Radius2D:int32,Height:float,bRebuildGrids:bool):int32
+---@field SetLocalNavigationGridDensity fun(WorldContextObject:UObject,CellSize:float):bool

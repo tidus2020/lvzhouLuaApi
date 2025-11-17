@@ -1,0 +1,4 @@
+---@class EIconState
+---@field None int32
+---@field IconReady int32
+---@field IconGrey int32

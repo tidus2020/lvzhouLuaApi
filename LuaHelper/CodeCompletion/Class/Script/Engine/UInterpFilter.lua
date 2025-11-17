@@ -1,0 +1,2 @@
+---@class UInterpFilter:UObject
+---@field Caption FString

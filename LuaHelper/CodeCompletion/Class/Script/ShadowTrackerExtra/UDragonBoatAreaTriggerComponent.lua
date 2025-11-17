@@ -1,0 +1,9 @@
+---@class UDragonBoatAreaTriggerComponent:USphereComponent
+---@field SetEffect:fun(nomal:UParticleSystemComponent,pass:UParticleSystemComponent)
+---@field OnTriggerExit:fun(OtherActor:AActor)
+---@field OnTriggerEnter:fun(OtherActor:AActor)
+---@field PathNodeType DragonBoatPathNodeType
+---@field Group uint8
+---@field index uint8
+---@field normalEffect UParticleSystemComponent
+---@field passEffect UParticleSystemComponent

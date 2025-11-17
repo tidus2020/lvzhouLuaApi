@@ -1,0 +1,3 @@
+---@class FRuntimeMergingSettings
+---@field ComponentToWorldTransforms ULuaArrayHelper
+---@field RuntimeMergingOverrideMaterial ULuaArrayHelper

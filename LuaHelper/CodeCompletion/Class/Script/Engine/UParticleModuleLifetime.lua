@@ -1,0 +1,2 @@
+---@class UParticleModuleLifetime:UParticleModuleLifetimeBase
+---@field Lifetime FRawDistributionFloat

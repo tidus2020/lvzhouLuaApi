@@ -1,0 +1,2 @@
+---@class AMovableNavGridActor:AActor
+---@field NavGridDataAsset UMovableNavGridDataAsset

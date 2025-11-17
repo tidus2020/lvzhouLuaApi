@@ -1,0 +1,13 @@
+---@class BP_UGCMobileAccelerationBand_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field ChildActorComponent UChildActorComponent
+---@field StaticMesh UStaticMeshComponent
+---@field AccelerationForce float
+---@field AccelerationTime float
+---@field bEnable bool
+---@field EnableEvent FUGCMobileObjectEvent
+---@field DisableEvent FUGCMobileObjectEvent
+---@field LaunchEvent FUGCMobileObjectEvent
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction

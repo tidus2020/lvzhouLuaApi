@@ -1,0 +1,8 @@
+---@class EColorSliderChannels
+---@field Red int32
+---@field Green int32
+---@field Blue int32
+---@field Alpha int32
+---@field Hue int32
+---@field Saturation int32
+---@field Value int32

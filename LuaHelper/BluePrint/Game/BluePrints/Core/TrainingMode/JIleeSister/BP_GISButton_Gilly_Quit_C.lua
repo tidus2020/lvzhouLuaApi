@@ -1,0 +1,18 @@
+---@class BP_GISButton_Gilly_Quit_C:UGISButton
+---@field HintVisibilityControlWhenDestruct:fun()
+---@field HintVisibilityControlWhenConstruct:fun()
+---@field SetParam:fun(SkillComp:UUTSkillManagerComponent,InSkill:AUTSkill,GISActorInstanceID:int32,InSlotIndex:int32)
+---@field TriggerSkill:fun(Target:ASTExtraPlayerController,GISActorInstanceID:int32)
+---@field Construct:fun()
+---@field OnInitCompleted:fun()
+---@field OnPullTrigger:fun(PlayerController:APlayerController,GISActorInstanceID:int32,GISActorTypeID:int32)
+---@field Destruct:fun()
+---@field Button_Watering UButton
+---@field CanvasPanel_1 UCanvasPanel
+---@field CanvasPanel_2 UCanvasPanel
+---@field Image_watering UImage
+---@field TextBlock_watering UTextBlock
+---@field GISInstanceKey FName
+---@field GISTypeIDKey FName
+---@field ParentGISButtonCount int32
+---@field CachedParent UPanelWidget

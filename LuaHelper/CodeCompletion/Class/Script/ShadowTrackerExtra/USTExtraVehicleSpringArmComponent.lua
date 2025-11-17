@@ -1,0 +1,21 @@
+---@class USTExtraVehicleSpringArmComponent:USpringArmComponent
+---@field RemoveIgonreActor:fun(Actor:AActor)
+---@field AddIgonreActor:fun(Actor:AActor)
+---@field GetTargetRotation:fun():FRotator
+---@field IsCameraDataEnableByName:fun(DataName:FName):bool
+---@field SetCustomCameraDataEnable:fun(CustomCameraData:FCameraOffsetData,IsEnable:bool)
+---@field ClearCameraData:fun()
+---@field ForceUpdateDesiredArmLocation:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field SocketOffsetInterpSpeed float
+---@field TargetOffsetInterpSpeed float
+---@field ArmLengthInterpSpeed float
+---@field UseRotationLimit bool
+---@field bRotationLimitIsRelativeOwnerComp bool
+---@field YawMin float
+---@field YawMax float
+---@field PitchMin float
+---@field PitchMax float
+---@field CurActiveDataList ULuaArrayHelper
+---@field CurCameraData FCameraOffsetData
+---@field bViewTargetIsAnActor bool
+---@field CachedIgonreActor ULuaArrayHelper

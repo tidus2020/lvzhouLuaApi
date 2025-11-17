@@ -1,0 +1,3 @@
+---@class UBarrageHUDDrawObject:UObject
+---@field OnDrawHUD:fun(HUD:AHUD,Canvas:UCanvas)
+---@field TempFont UFont

@@ -1,0 +1,8 @@
+---@class FDynamicCanvasMountData
+---@field ParentCanvasName FName
+---@field CanvasPanelClass UClass
+---@field LayoutData FAnchorData
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field bAntiAdaptation bool
+---@field BPHash int32

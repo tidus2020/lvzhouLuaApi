@@ -1,0 +1,5 @@
+---@class FAutomationWorkerPerformanceDataRequest
+---@field Platform FString
+---@field Hardware FString
+---@field TestName FString
+---@field DataPoints ULuaArrayHelper

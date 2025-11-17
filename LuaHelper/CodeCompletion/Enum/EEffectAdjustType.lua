@@ -1,0 +1,3 @@
+---@class EEffectAdjustType
+---@field EAT_MinShowDistanceAndLerp int32
+---@field EAT_MinShowDistanceAndHide int32

@@ -1,0 +1,3 @@
+---@class FAction_DestroyActorTag
+---@field Tag FString
+---@field Reason KilledReason

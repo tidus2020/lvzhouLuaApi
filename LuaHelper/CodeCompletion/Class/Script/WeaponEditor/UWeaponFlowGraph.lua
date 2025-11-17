@@ -1,0 +1,2 @@
+---@class UWeaponFlowGraph:UEdGraph
+---@field NodesMap ULuaMapHelper

@@ -1,0 +1,7 @@
+---@class UUAESkillAction_GasCan:UUAESkillAction
+---@field RunOnServer bool
+---@field GasValue float
+---@field bReportSkillCastInfo bool
+---@field HeroID int32
+---@field SkillID int32
+---@field RecordName FString

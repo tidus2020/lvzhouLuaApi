@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_Falling_Type:UEventDataCollectionValues
+---@field GetEnd fun(ReturnValue:FString)
+---@field GetStart fun(ReturnValue:FString)

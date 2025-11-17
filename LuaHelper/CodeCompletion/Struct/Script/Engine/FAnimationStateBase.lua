@@ -1,0 +1,2 @@
+---@class FAnimationStateBase
+---@field StateName FName

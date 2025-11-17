@@ -1,0 +1,2 @@
+---@class FMovieSceneAnim3DTransformTemplate
+---@field InvComponentTransform FTransform

@@ -1,0 +1,6 @@
+---@class UPESkillTargetPicker_Rectangle:UPESkillTargetPickerBase
+---@field SetProgress:fun(InProgress:float)
+---@field RectangleEffct FPESkillRectangleEffect
+---@field Width FFloatGetter
+---@field Length FFloatGetter
+---@field Height FFloatGetter

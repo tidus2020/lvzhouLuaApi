@@ -1,0 +1,5 @@
+---@class FVehicleWeaponBoardDataConfigItem
+---@field SeatID int32
+---@field WeaponListID int32
+---@field DataType EVehicleWeaponBoardDataType
+---@field BlackboardKey FUAEBlackboardKeySelector

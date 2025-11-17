@@ -1,0 +1,6 @@
+---@class FFilterNodeTags
+---@field bBaseNode bool
+---@field bUGCNode bool
+---@field bUENode bool
+---@field CustomFilterTags ULuaMapHelper
+---@field EditorPawnType EFilterSkillEditorPawnType

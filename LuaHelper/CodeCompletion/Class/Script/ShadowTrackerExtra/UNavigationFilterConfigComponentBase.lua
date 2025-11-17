@@ -1,0 +1,2 @@
+---@class UNavigationFilterConfigComponentBase:UActorComponent
+---@field NavigationQueryFilterClass UClass

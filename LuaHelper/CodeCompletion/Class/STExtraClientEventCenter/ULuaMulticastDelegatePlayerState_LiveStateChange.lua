@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerState_LiveStateChange
+---@field Add:fun(Callback:fun(State:ExtraPlayerLiveState,TeammateIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:ExtraPlayerLiveState,TeammateIndex:int32),DelegateWrapper:UObject)

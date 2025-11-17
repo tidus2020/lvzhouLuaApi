@@ -1,0 +1,11 @@
+---@class FSimpleObjectPosUIInfo
+---@field ZOrder int32
+---@field BNeedShowArrow bool
+---@field BOutScreenHide bool
+---@field BBeOcclusionHide bool
+---@field BBeOcclusionResult bool
+---@field OcclusionTraceMobilityType int32
+---@field MaxShowDistance float
+---@field LimitLR FVector2D
+---@field LimitUD FVector2D
+---@field LocOffset FVector

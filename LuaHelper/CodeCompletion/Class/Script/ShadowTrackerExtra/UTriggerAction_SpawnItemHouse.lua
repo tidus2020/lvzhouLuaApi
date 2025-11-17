@@ -1,0 +1,4 @@
+---@class UTriggerAction_SpawnItemHouse:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field WolfSpotDataWithActorList ULuaArrayHelper

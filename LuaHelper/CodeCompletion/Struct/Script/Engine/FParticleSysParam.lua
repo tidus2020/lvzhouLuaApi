@@ -1,0 +1,10 @@
+---@class FParticleSysParam
+---@field Name FName
+---@field ParamType EParticleSysParamType
+---@field Scalar float
+---@field Scalar_Low float
+---@field Vector FVector
+---@field Vector_Low FVector
+---@field Color FColor
+---@field Actor AActor
+---@field Material UMaterialInterface

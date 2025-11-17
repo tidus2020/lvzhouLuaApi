@@ -1,0 +1,4 @@
+---@class EGridRotateState
+---@field RotateState_XY int32
+---@field RotateState_YZ int32
+---@field RotateState_XZ int32

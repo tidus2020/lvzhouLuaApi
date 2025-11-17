@@ -1,0 +1,10 @@
+---@class FDropItemPositionGenerator_RandomCircle
+---@field StartOffset FVector
+---@field CenterOffset FVector
+---@field ZRange FVector2D
+---@field DynamicCenterOffset FVector
+---@field InnerCircleRadius float
+---@field OuterCircleRadius float
+---@field bUseRandomAngleRange bool
+---@field DefaultAngleRange FVector2D
+---@field AngleRangeList ULuaArrayHelper

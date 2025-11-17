@@ -1,0 +1,6 @@
+---@class FHideSlotBonePair
+---@field TriggerSlot EAvatarSlotType
+---@field TargetSlot EAvatarSlotType
+---@field TargetBoneName FName
+---@field bCustomSpecialHide bool
+---@field HideBoneMeshObj UObject

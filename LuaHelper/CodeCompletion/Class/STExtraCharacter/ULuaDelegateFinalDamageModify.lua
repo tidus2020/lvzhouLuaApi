@@ -1,0 +1,3 @@
+---@class ULuaDelegateFinalDamageModify
+---@field Add:fun(Callback:fun(Victim:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor,DamageTypeID:uint8,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Victim:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor,DamageTypeID:uint8,ReturnValue:float),DelegateWrapper:UObject)

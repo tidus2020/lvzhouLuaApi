@@ -1,0 +1,5 @@
+---@class FRootMotionSource_MoveToForce
+---@field StartLocation FVector
+---@field TargetLocation FVector
+---@field bRestrictSpeedToExpected bool
+---@field PathOffsetCurve UCurveVector

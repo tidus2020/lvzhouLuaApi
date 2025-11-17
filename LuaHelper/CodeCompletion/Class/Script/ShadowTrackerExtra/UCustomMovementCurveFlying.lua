@@ -1,0 +1,11 @@
+---@class UCustomMovementCurveFlying:UCustomMovementBase
+---@field GetDir:fun():FVector
+---@field GetCurveIndex:fun():uint8
+---@field GetCurves:fun():ULuaArrayHelper
+---@field GetMoveDist:fun(NewCurveTime:float):float
+---@field Curves ULuaArrayHelper
+---@field bExitOnFalling bool
+---@field bClearZVelocityOnGround bool
+---@field CurveFinishedMovementMode EMovementMode
+---@field CurveFinishedCustomMode ECustomMovmentMode
+---@field CurrentCurve UCurveFloat

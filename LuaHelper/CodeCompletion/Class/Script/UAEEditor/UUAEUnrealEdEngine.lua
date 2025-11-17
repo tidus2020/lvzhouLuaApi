@@ -1,0 +1,18 @@
+---@class UUAEUnrealEdEngine:UUnrealEdEngine
+---@field ImportHideAndSeekMainActorLoc:fun(InWorld:UWorld,LuaFilePath:FString)
+---@field GenerateHideAndSeekPVSStaticMeshActor:fun(InWorld:UWorld)
+---@field ExportHideAndSeekMainActorLocAndRot:fun(InWorld:UWorld)
+---@field ExportActorInLevel:fun(InWorld:UWorld,ExportAll:int32)
+---@field DrawPlayerJumpLocation:fun(InWorld:UWorld)
+---@field DrawPlayerPickupLocation:fun(InWorld:UWorld)
+---@field DrawPickupLocation:fun(InWorld:UWorld)
+---@field RecollectEditorLoadLevels:fun()
+---@field SecretlyBringUpClassicSkillEditor fun()
+---@field ShowAllMovableComponent:fun(InWorld:UWorld)
+---@field BackendHUDClassName FString
+---@field AssociatedBackendHUD UBackendHUD
+---@field CookCheckIgnorePath ULuaArrayHelper
+---@field CellPickupItemCountMap ULuaMapHelper
+---@field PickupItemCellSize int32
+---@field PickupItemCellMax int32
+---@field MyHUD AHUD

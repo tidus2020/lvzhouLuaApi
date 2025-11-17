@@ -1,0 +1,9 @@
+---@class BP_UGCBurn_DamageFieldSallete_C:ATslDamageField
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field BurningParticleSystem UParticleSystemComponent
+---@field SphereCollision UCustomSphereCollisionComponent
+---@field DefaultSceneRoot USceneComponent
+---@field FireFX UParticleSystem
+---@field DamagePerTick float
+---@field DamageTickInterval float

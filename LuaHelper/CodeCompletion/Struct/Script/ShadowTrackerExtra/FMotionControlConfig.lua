@@ -1,0 +1,11 @@
+---@class FMotionControlConfig
+---@field MotionRateYaw float
+---@field MotionRatePitch float
+---@field MotionAimRatePitch float
+---@field MotionAimRateYaw float
+---@field MotionRateYawThreshold float
+---@field MotionRatePitchThreshold float
+---@field MotionTouchAimRatePitch float
+---@field MotionTouchAimRateYaw float
+---@field MotionTouchRatePitch float
+---@field MotionTouchRateYaw float

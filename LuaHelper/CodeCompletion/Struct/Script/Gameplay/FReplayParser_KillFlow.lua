@@ -1,0 +1,8 @@
+---@class FReplayParser_KillFlow
+---@field EventTime float
+---@field UID FString
+---@field TID FString
+---@field CauserID FString
+---@field ResID int64
+---@field DamageType int32
+---@field bAced bool

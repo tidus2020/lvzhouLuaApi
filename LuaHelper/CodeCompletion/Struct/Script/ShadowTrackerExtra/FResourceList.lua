@@ -1,0 +1,2 @@
+---@class FResourceList
+---@field ResourcesPath ULuaArrayHelper

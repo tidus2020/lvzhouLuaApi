@@ -1,0 +1,3 @@
+---@class FArmorGropData
+---@field InstanceID uint64
+---@field ArmorGropID int32

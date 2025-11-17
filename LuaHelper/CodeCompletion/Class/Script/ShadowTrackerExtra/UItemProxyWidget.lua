@@ -1,0 +1,2 @@
+---@class UItemProxyWidget:UProxyWidget
+---@field mItem TScriptInterface

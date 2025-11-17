@@ -1,0 +1,4 @@
+---@class UUGCGamePartGlobalActorInterface:UInterface
+---@field GetGamePartName:fun():FName
+---@field ReceivePlayerExit:fun(PlayerController:ASTExtraPlayerController)
+---@field ReceivePlayerEnter:fun(PlayerController:ASTExtraPlayerController)

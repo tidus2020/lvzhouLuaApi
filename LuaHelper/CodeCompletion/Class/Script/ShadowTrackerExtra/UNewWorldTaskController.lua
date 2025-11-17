@@ -1,0 +1,59 @@
+---@class UNewWorldTaskController:UBigWorldTaskController
+---@field RemoveReadyFinishTask_LobbyShow:fun(TaskID:int32,MsgID:int32)
+---@field OnTaskReadyFinish_LobbyShow:fun(TaskID:int32,MsgID:int32)
+---@field ShowGetRewardFailedPerf:fun(TaskID:int32,MsgID:int32)
+---@field ShowGetRewardSucceedPerf:fun(TaskID:int32,MsgID:int32,RewardList:ULuaArrayHelper)
+---@field ShowGetRewardPerf_BD:fun(TaskID:int32,MsgID:int32)
+---@field ShowGetRewardPerf_Lobby:fun(TaskID:int32,MsgID:int32)
+---@field ShowGetRewardPerf:fun(TaskID:int32,MsgID:int32)
+---@field OnDelItem:fun(ReqID:int32,ErrorCode:int32)
+---@field OnAddItem:fun(ReqID:int32,ErrorCode:int32,DefineID:FItemDefineID)
+---@field OnUseItem:fun(ItemID:int32,PC:ASTExtraPlayerController)
+---@field RequestDelItem:fun(TaskID:int32,ItemID:int32,Count:int32)
+---@field RequestAddItem:fun(TaskID:int32,ItemID:int32,Count:int32,ValidHours:float)
+---@field UnBindTaskInteractorEventByParamID:fun(ParamID:FName,EventDelegate:ULuaDelegateEventDelegate)
+---@field BindTaskInteractorEventByParamID:fun(ParamID:FName,EventDelegate:ULuaDelegateEventDelegate)
+---@field NotifyTaskInteractorEvent:fun(ParamID:FName,isCreated:bool)
+---@field HidePawns fun(PC:APlayerController,bHidden:bool)
+---@field UnRegisterNPCInNewWorldTaskController fun(PC:APlayerController,NPCID:int32)
+---@field RegisterNPCInNewWorldTaskController fun(PC:APlayerController,NPCID:int32,NPCActor:AActor)
+---@field GetNPCByNPCID:fun(NPCID:int32):AActor
+---@field GetTaskTraceEmitterByID:fun(TaskID:int32,MsgID:int32,InstanceID:int32):UParticleSystemComponent
+---@field DestroyAllTaskTraceEmitter:fun(TaskID:int32)
+---@field DestroyPhaseTaskTraceEmitter:fun(TaskID:int32,MsgID:int32)
+---@field DestroyTaskTraceEmitter:fun(TaskID:int32,MsgID:int32,InstanceID:int32)
+---@field CreateTaskTraceEmitterAttatched:fun(TaskID:int32,MsgID:int32,ParticleSystemSoftObjPath:FSoftObjectPath,Transform:FTransform,AttachToComponent:USceneComponent,AttachPointName:FName,LocationType:EAttachLocation,bAutoDestroy:bool):int32
+---@field CreateTaskTraceEmitterAtLocation:fun(TaskID:int32,MsgID:int32,ParticleSystemSoftObjPath:FSoftObjectPath,Transform:FTransform,bAutoDestroy:bool):int32
+---@field GetTaskTraceActorByID:fun(TaskID:int32,MsgID:int32,ActorID:int32):AActor
+---@field DestroyAllTaskTraceActor:fun(TaskID:int32)
+---@field DestroyPhaseTaskTraceActor:fun(TaskID:int32,MsgID:int32)
+---@field DestroyTaskTraceActor:fun(TaskID:int32,MsgID:int32,InstanceID:int32)
+---@field CreateTaskTraceActor:fun(TaskID:int32,MsgID:int32,ActorClass:UClass,ActorTransform:FTransform):int32
+---@field DestroyAllTaskTraceCompassMark:fun(TaskID:int32)
+---@field DestroyPhaseTaskTraceCompassMark:fun(TaskID:int32,MsgID:int32)
+---@field DestroyTaskTraceCampassMark:fun(TaskID:int32,MsgID:int32,CampassID:int32)
+---@field CreateTaskTraceCampassMark:fun(TaskID:int32,MsgID:int32,CompassTypeID:int32,TargetLocation:FVector):int32
+---@field DestroyAllTaskTraceMapMark:fun(TaskID:int32)
+---@field DestroyPhaseTaskTraceMapMark:fun(TaskID:int32,MsgID:int32)
+---@field DestroyTaskTraceMapMark:fun(TaskID:int32,MsgID:int32,MapMarkID:int32)
+---@field CreateTaskTraceMapMark:fun(TaskID:int32,MsgID:int32,MapMarkTypeID:int32,TargetLocation:FVector):int32
+---@field NormalStopTrace:fun(TaskID:int32,MsgID:int32)
+---@field NormalTaskTrace:fun(TaskID:int32,MsgID:int32,TargetLocation:FVector,MapMarkTypeID:int32,CompassTypeID:int32,ParticleSystemSoftObjPath:FSoftObjectPath)
+---@field RemoveUIControl:fun(TaskID:int32,MsgID:int32,Type:ENewWorldTaskNodeControlType)
+---@field AddUIControl:fun(TaskID:int32,MsgID:int32,Type:ENewWorldTaskNodeControlType)
+---@field ReqTestRPC:fun(Type:int32,Params:int32)
+---@field C2S_TestRPC:fun(Type:int32,Params:int32)
+---@field OnBigWorldTaskInfoSyncFinished:fun()
+---@field OnBigWorldSyncCrossDSData:fun(TaskID:int32,CrossTaskID:int32,Progress:int32,TargetProgress:int32)
+---@field OnBigWorldSyncTaskData:fun(TaskID:int32,Group:int32,Progress:int32,IsExpired:bool,NeedReset:bool,LobbyCompleted:bool,BinData:ULuaArrayHelper)
+---@field OnBigWorldTaskInfoSyncStart:fun()
+---@field BPPreOnPostRecover:fun()
+---@field OnBigWorldTaskSyncRsp:fun(TaskParams:FDSBigWorldTaskBaseInfo)
+---@field bIsSwitchDSPlayer bool
+---@field bIsSwitchDataFinished bool
+---@field OnSwitchDataPostRecover ULuaMulticastDelegateOnSwitchDataPostRecover
+---@field NPCPool ULuaMapHelper
+---@field OnBigWorldNPCRegisterInfoChanged ULuaMulticastDelegateOnBigWorldNPCRegisterInfoChanged
+---@field CacheInteratorEventData ULuaMapHelper
+---@field AddItemReqIDList ULuaMapHelper
+---@field DelItemReqIDList ULuaMapHelper

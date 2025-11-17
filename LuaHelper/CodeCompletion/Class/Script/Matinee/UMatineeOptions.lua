@@ -1,0 +1,4 @@
+---@class UMatineeOptions:UObject
+---@field SelectedKeys ULuaArrayHelper
+---@field bAdjustingKeyframe uint8
+---@field bAdjustingGroupKeyframes uint8

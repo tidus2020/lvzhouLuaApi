@@ -1,0 +1,1 @@
+---@class UK2Node_ApplyPersistEffectFromClass:UK2Node_ConstructObjectFromClass

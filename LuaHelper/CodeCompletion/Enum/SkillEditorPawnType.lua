@@ -1,0 +1,4 @@
+---@class SkillEditorPawnType
+---@field SequencePawn int32
+---@field MonsterPawn int32
+---@field MagicField int32

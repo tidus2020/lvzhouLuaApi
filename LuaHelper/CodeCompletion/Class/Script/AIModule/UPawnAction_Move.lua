@@ -1,0 +1,12 @@
+---@class UPawnAction_Move:UPawnAction
+---@field GoalActor AActor
+---@field GoalLocation FVector
+---@field AcceptableRadius float
+---@field FilterClass UClass
+---@field bAllowStrafe uint8
+---@field bFinishOnOverlap uint8
+---@field bUsePathfinding uint8
+---@field bAllowPartialPath uint8
+---@field bProjectGoalToNavigation uint8
+---@field bUpdatePathToGoal uint8
+---@field bAbortChildActionOnPathChange uint8

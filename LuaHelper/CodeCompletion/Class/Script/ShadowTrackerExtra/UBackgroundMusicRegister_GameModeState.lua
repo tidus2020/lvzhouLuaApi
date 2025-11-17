@@ -1,0 +1,3 @@
+---@class UBackgroundMusicRegister_GameModeState:UBackgroundMusicRegister
+---@field TargetGameModeState FName
+---@field StateBGM UAkAudioEvent

@@ -1,0 +1,3 @@
+---@class ETaskResourceOverlapPolicy
+---@field StartOnTop int32
+---@field StartAtEnd int32

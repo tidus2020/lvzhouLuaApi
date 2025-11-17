@@ -1,0 +1,2 @@
+---@class UHomeAvatarDisplayInterface:UInterface
+---@field DoInit:fun()

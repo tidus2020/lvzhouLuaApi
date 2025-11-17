@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEnterOrLeaveInteractivingState
+---@field Add:fun(Callback:fun(PlayerPawn:ASTExtraBaseCharacter,bEnterOrLeave:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerPawn:ASTExtraBaseCharacter,bEnterOrLeave:bool),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class BP_ShotGun_SPAS-12_BattleItemHandle_XYJK_Lobby_C:UBackpackWeaponHandle

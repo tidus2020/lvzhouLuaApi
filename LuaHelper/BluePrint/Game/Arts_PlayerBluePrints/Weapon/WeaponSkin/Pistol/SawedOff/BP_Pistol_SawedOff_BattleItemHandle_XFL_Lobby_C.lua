@@ -1,0 +1,1 @@
+---@class BP_Pistol_SawedOff_BattleItemHandle_XFL_Lobby_C:UBackpackWeaponHandle

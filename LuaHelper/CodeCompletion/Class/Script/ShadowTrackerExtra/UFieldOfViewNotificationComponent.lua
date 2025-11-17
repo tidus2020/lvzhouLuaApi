@@ -1,0 +1,16 @@
+---@class UFieldOfViewNotificationComponent:UActorComponent
+---@field IsGlobalDebugLineTraceDrawn fun():int32
+---@field IsNotificationWorking:fun():bool
+---@field GetFieldOfViewNotificationStatus:fun():EFieldOfViewNotificationStatus
+---@field IsCheckingFieldOfViewEnabledDelegate__DelegateSignature:fun(Sender:UFieldOfViewNotificationComponent):bool
+---@field InFieldOfViewChangedDelegate__DelegateSignature:fun(Sender:UFieldOfViewNotificationComponent,OldFieldOfViewNotificationStatus:EFieldOfViewNotificationStatus)
+---@field InFieldOfViewChangedDelegate ULuaMulticastDelegateInFieldOfViewChangedDelegate
+---@field CheckFrequencyLowerBoundInSeconds float
+---@field CheckFrequencyUpperBoundInSeconds float
+---@field bSelfDebugLineTraceDrawn bool
+---@field IsCheckingFieldOfViewEnabledDelegate ULuaDelegateIsCheckingFieldOfViewEnabledDelegate
+---@field SelfActorLocationGetter TScriptInterface
+---@field FieldOfViewNotificationStatus EFieldOfViewNotificationStatus
+---@field ElapsedSeconds float
+---@field RecursivelyRegisterSelfTimeerHandle FTimerHandle
+---@field CheckFrequencyInSeconds float

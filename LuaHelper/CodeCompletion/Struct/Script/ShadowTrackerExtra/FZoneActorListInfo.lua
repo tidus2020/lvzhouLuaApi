@@ -1,0 +1,3 @@
+---@class FZoneActorListInfo
+---@field ZoneActorClassCache UClass
+---@field ZonesInfoMap ULuaMapHelper

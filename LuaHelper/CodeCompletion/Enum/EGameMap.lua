@@ -1,0 +1,5 @@
+---@class EGameMap
+---@field NoMap int32
+---@field SurviveRoot int32
+---@field SurviveTestRoot int32
+---@field SurviveRCity int32

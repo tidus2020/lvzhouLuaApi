@@ -1,0 +1,3 @@
+---@class UHierarchicalLODSetup:UObject
+---@field HierarchicalLODSetup ULuaArrayHelper
+---@field OverrideBaseMaterial UMaterialInterface

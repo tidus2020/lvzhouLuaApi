@@ -1,0 +1,10 @@
+---@class FAnimNode_BlendBoneByChannel
+---@field A FPoseLink
+---@field B FPoseLink
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field BoneDefinitions ULuaArrayHelper
+---@field TransformsSpace EBoneControlSpace
+---@field InternalBlendAlpha float
+---@field bBIsRelevant bool
+---@field ValidBoneEntries ULuaArrayHelper

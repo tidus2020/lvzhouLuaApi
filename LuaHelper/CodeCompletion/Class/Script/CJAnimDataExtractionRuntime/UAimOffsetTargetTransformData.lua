@@ -1,0 +1,18 @@
+---@class UAimOffsetTargetTransformData:UDataAsset
+---@field TestFunc:fun()
+---@field GetAOBoneLocationWithTarget:fun(Char:AActor,AOTargetLocationWS:FVector):FVector
+---@field GetAOBoneLocation:fun(InputX:float,InputY:float):FVector
+---@field AOStartLocation FVector
+---@field SKMCompTransform FTransform
+---@field XMin float
+---@field XMax float
+---@field YMin float
+---@field YMax float
+---@field SampleNumX uint32
+---@field SampleNumY uint32
+---@field StepX float
+---@field StepY float
+---@field TargetTransformData ULuaArrayHelper
+---@field TestInputX float
+---@field TestInputY float
+---@field TestRes FVector

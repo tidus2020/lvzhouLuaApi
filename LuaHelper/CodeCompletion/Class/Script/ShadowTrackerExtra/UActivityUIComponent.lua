@@ -1,0 +1,16 @@
+---@class UActivityUIComponent:UActorComponent
+---@field RemoveUIStyle:fun(PC:ASTExtraPlayerController,StyleIndex:int32)
+---@field AddUIStyle:fun(PC:ASTExtraPlayerController,StyleIndex:int32)
+---@field HandleUIMsg:fun(CallFunctionName:FString,UIIndex:int32)
+---@field GetUIByIndex:fun(Index:int32):UActivityUIWidget
+---@field HideUI:fun(PC:ASTExtraPlayerController,Index:int32,bNetForce:bool)
+---@field ShowUI:fun(PC:ASTExtraPlayerController,Index:int32,bNetForce:bool)
+---@field OnActivityUIShow ULuaMulticastDelegateOnActivityUIShow
+---@field OnActivityUIHiden ULuaMulticastDelegateOnActivityUIHiden
+---@field bUseMinMap bool
+---@field TempAlertData FMarkSyncData
+---@field PossessUIs ULuaMapHelper
+---@field UserWidgetStyle UUserWidgetStyle
+---@field ExtraUserWidgetStyles ULuaArrayHelper
+---@field PlayerInfo ULuaArrayHelper
+---@field bClientPerLoadUIClass bool

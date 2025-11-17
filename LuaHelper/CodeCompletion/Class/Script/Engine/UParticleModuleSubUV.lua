@@ -1,0 +1,4 @@
+---@class UParticleModuleSubUV:UParticleModuleSubUVBase
+---@field Animation USubUVAnimation
+---@field SubImageIndex FRawDistributionFloat
+---@field bUseRealTime uint8

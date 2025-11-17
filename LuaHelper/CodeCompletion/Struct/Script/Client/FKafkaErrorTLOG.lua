@@ -1,0 +1,3 @@
+---@class FKafkaErrorTLOG
+---@field StreamingID int32
+---@field ErrorCode int32

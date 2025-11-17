@@ -1,0 +1,11 @@
+---@class FGameModePlayerTaskData
+---@field task_id int32
+---@field process int32
+---@field week_index int32
+---@field is_traced bool
+---@field is_mode_fit bool
+---@field TaskType int32
+---@field TargetProcess int32
+---@field TaskParam1 FString
+---@field TaskParam2 FString
+---@field ext_info FString

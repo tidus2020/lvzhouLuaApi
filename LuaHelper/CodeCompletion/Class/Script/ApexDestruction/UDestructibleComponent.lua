@@ -1,0 +1,11 @@
+---@class UDestructibleComponent:USkinnedMeshComponent
+---@field GetDestructibleMesh:fun():UDestructibleMesh
+---@field SetDestructibleMesh:fun(NewMesh:UDestructibleMesh)
+---@field ApplyRadiusDamage:fun(BaseDamage:float,HurtOrigin:FVector,DamageRadius:float,ImpulseStrength:float,bFullDamage:bool)
+---@field ApplyDamage:fun(DamageAmount:float,HitLocation:FVector,ImpulseDir:FVector,ImpulseStrength:float)
+---@field bFractureEffectOverride uint8
+---@field FractureEffects ULuaArrayHelper
+---@field bEnableHardSleeping bool
+---@field LargeChunkThreshold float
+---@field DestructibleMesh UDestructibleMesh
+---@field OnComponentFracture ULuaMulticastDelegateOnComponentFracture

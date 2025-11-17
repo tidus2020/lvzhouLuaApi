@@ -1,0 +1,2 @@
+---@class FUGCPercentTaskLineTaskList
+---@field DSTaskList ULuaArrayHelper

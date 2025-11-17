@@ -1,0 +1,2 @@
+---@class UNGCondition_FirstInviteChatTip:USTNewbieGuideConditionBase
+---@field OnFirstInviteSuc:fun()

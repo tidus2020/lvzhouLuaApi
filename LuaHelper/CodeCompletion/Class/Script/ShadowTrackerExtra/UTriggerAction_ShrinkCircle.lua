@@ -1,0 +1,2 @@
+---@class UTriggerAction_ShrinkCircle:UTriggerAction
+---@field IsShrinkManagerSupported bool

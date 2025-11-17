@@ -1,0 +1,4 @@
+---@class UEventDataCollectionValues_UsingItem_Status:UEventDataCollectionValues
+---@field GetCompletion fun(ReturnValue:FString)
+---@field GetInteruption fun(ReturnValue:FString)
+---@field GetLeading fun(ReturnValue:FString)

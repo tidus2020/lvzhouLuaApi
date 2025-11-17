@@ -1,0 +1,4 @@
+---@class FGameModePlayerItem
+---@field ItemTableID int32
+---@field Count int32
+---@field ParentTableID int32

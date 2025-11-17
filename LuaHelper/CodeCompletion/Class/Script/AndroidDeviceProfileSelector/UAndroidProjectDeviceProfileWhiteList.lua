@@ -1,0 +1,2 @@
+---@class UAndroidProjectDeviceProfileWhiteList:UObject
+---@field GradeMatchProfileWhiteList ULuaArrayHelper

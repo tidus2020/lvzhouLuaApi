@@ -1,0 +1,7 @@
+---@class ELandscapeCustomizedCoordType
+---@field LCCT_None int32
+---@field LCCT_CustomUV0 int32
+---@field LCCT_CustomUV1 int32
+---@field LCCT_CustomUV2 int32
+---@field LCCT_WeightMapUV int32
+---@field LCCT_MAX int32

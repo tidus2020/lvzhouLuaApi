@@ -1,0 +1,12 @@
+---@class FTaskBlackboardSyncParameter
+---@field IntValue int32
+---@field FloatValue float
+---@field BoolValue bool
+---@field StringValue FString
+---@field VectorValue FVector
+---@field RotatorValue FRotator
+---@field ObjectValue UObject
+---@field Name FName
+---@field Type EUniversalTaskBlackboardType
+---@field UniqueID int32
+---@field TypeID int32

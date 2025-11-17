@@ -1,0 +1,17 @@
+---@class USTDragonCartAnimInstance:USTVehicleAnimInstance
+---@field GetRotator:fun(PreIndex:int32):FRotator
+---@field BoneOneLocalRotation FRotator
+---@field BoneTwoLocalRotation FRotator
+---@field BoneThreeLocalRotation FRotator
+---@field BoneDelayTimeOne float
+---@field BoneDelayTimeTwo float
+---@field BoneDelayTimeThree float
+---@field RecordCount int32
+---@field FrameJumpDeltaTime float
+---@field BoosterRotationPitchFactor float
+---@field BoosterRotationSpeedFactor float
+---@field DragonMouthPitchFactor float
+---@field BoosterOnePitch float
+---@field BoosterTwoPitch float
+---@field BoosterThreePitch float
+---@field DragonMouthPitch float

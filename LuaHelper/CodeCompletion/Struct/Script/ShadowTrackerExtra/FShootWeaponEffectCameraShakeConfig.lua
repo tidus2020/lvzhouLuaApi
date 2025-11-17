@@ -1,0 +1,7 @@
+---@class FShootWeaponEffectCameraShakeConfig
+---@field CameraShakeTemplate_NormalCameraMode UClass
+---@field CameraShakeTemplate_NearCameraMode UClass
+---@field CameraShakeTemplate_AimCameraMode UClass
+---@field CameraShakeInnerRadius float
+---@field CameraShakeOuterRadius float
+---@field CameraShakFalloff float

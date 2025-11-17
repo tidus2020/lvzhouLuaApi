@@ -1,0 +1,5 @@
+---@class FGameModeNameDecorator
+---@field DecorateCondition FString
+---@field Prefix FText
+---@field Suffix FText
+---@field Separator FText

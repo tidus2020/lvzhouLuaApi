@@ -1,0 +1,8 @@
+---@class UGMDataSource_AirRoute:UGMDataSource
+---@field GetCurPlaneRouteData:fun(ReturnValue:FGameModeParam)
+---@field GetMaxAIAllowJumpRadius:fun():float
+---@field CurPlaneRouteData FGameModeParam
+---@field PlaneClass UClass
+---@field PlaneBT UBehaviorTree
+---@field MaxAIAllowJumpRadius float
+---@field SeasonPlanes ULuaArrayHelper

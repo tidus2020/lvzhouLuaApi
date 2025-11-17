@@ -1,0 +1,5 @@
+---@class FUTSkillEventActionMap
+---@field SkillEventType UTSkillEventType
+---@field Action UUTSkillEffect
+---@field Conditions ULuaArrayHelper
+---@field TargetConditions ULuaArrayHelper

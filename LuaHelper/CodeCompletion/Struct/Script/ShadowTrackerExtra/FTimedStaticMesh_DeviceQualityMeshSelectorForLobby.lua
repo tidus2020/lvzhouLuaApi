@@ -1,0 +1,3 @@
+---@class FTimedStaticMesh_DeviceQualityMeshSelectorForLobby
+---@field RoleAndQualityLobbySelector FRoleAndQualityLobbySelector
+---@field MeshTemplate UStaticMesh

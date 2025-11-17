@@ -1,0 +1,7 @@
+---@class FReplayParser_DoubleVaultFlow
+---@field EventTime float
+---@field ClimerUID int64
+---@field HelperUID int64
+---@field ClimerPos FVector
+---@field HelperPos FVector
+---@field State uint8

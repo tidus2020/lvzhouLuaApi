@@ -1,0 +1,12 @@
+---@class USightBlueprintActionNode:USightActionNode
+---@field BP_GetNeedTickNode:fun():bool
+---@field BP_FadeOutNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool
+---@field BP_CancelFadeOutNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float)
+---@field BP_StartFadeOutNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool
+---@field BP_LeaveNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float)
+---@field BP_TickNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool
+---@field BP_EnterNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float):bool
+---@field bEnableEnterNode bool
+---@field bEnableStartFadeNode bool
+---@field bEnableCancelFadeNode bool
+---@field bEnableFadeTickNode bool

@@ -1,0 +1,1 @@
+---@class USTExtraBuffAction_TestGCForInstanceMemory:USTExtraBuffAction

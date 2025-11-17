@@ -1,0 +1,4 @@
+---@class UPKRoomTaskCondition:UObject
+---@field HasFinishedThisTask:fun(PC:ASTExtraPlayerController):bool
+---@field OwnerRoom UPKRoomObj
+---@field TaskID int32

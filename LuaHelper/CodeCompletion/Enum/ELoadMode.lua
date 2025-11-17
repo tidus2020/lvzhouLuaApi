@@ -1,0 +1,4 @@
+---@class ELoadMode
+---@field LOW_LOAD int32
+---@field MEDIUM_LOAD int32
+---@field HIGH_LOAD int32

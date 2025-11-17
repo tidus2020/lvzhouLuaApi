@@ -1,0 +1,6 @@
+---@class UEditorLocalDSSubsystem:UEditorSubsystem
+---@field OnPiEEnd:fun()
+---@field SimulatePostLoadMap:fun()
+---@field StartLocalDS:fun(Info:FEditorLHRCDSInfo)
+---@field GetEditorLocalDSType:fun():uint8
+---@field IsEnableLocalDS:fun():bool

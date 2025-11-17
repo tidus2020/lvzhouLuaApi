@@ -1,0 +1,4 @@
+---@class ETextureEditorBackgrounds
+---@field TextureEditorBackground_SolidColor int32
+---@field TextureEditorBackground_Checkered int32
+---@field TextureEditorBackground_CheckeredFill int32

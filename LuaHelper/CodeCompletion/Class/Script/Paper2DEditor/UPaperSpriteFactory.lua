@@ -1,0 +1,1 @@
+---@class UPaperSpriteFactory:UFactory

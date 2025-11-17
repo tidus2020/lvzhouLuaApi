@@ -1,0 +1,2 @@
+---@class UTagLogWidgetDataLibrary:UBlueprintFunctionLibrary
+---@field GetTagLogWidgetDataManager fun(WorldContext:UObject):UTagLogWidgetDataSubsystem

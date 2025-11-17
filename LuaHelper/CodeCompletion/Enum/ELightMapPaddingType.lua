@@ -1,0 +1,4 @@
+---@class ELightMapPaddingType
+---@field LMPT_NormalPadding int32
+---@field LMPT_PrePadding int32
+---@field LMPT_NoPadding int32

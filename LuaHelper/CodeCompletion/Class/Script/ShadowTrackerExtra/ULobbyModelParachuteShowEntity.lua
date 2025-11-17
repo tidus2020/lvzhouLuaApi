@@ -1,0 +1,2 @@
+---@class ULobbyModelParachuteShowEntity:UCommonLobbyModelShowEntity
+---@field SetParacuteTwoPassTranslucentDepthWrite:fun(battleItemHandleBase:UBattleItemHandleBase)

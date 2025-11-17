@@ -1,0 +1,3 @@
+---@class EExitFollowReason
+---@field Normal int32
+---@field TooFarAwayFromFollowPawn int32

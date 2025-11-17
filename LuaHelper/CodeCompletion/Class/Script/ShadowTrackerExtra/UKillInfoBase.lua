@@ -1,0 +1,3 @@
+---@class UKillInfoBase:UUAEUserWidget
+---@field ShowQueueBaseInfoC:fun(Data:FClientFatalDamageRecordData,ImageDownloader:UObject)
+---@field InitBaseInfoC:fun(ImageDownloader:UObject,KillTable:TScriptInterface)

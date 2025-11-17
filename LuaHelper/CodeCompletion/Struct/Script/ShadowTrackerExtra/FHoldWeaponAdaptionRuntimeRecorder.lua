@@ -1,0 +1,11 @@
+---@class FHoldWeaponAdaptionRuntimeRecorder
+---@field MatchedAdaption FHoldWeaponBoneAdaption
+---@field LastRecordPawnStateMask uint64
+---@field LastRecordWeaponID int32
+---@field LastRecordMatchSpecialState bool
+---@field LerpStartTime float
+---@field bLerpValid bool
+---@field LerpScale_Arm FVector
+---@field LerpScale_Weapon FVector
+---@field LerpScale_ik_hand_l FVector
+---@field LerpTranslation_ik_hand_gun FVector

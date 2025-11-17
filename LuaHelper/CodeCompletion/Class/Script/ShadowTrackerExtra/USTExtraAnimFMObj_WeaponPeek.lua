@@ -1,0 +1,21 @@
+---@class USTExtraAnimFMObj_WeaponPeek:UAnimFunctionModule_ObjInstance
+---@field f_PeekSpeed float
+---@field f_MaskPeekSpeed float
+---@field b_PeekFrameRateInterpTo bool
+---@field b_ShouldAdditivePeekAnim bool
+---@field f_PeekFrameRate float
+---@field f_ViewRotation_IN_Scoping float
+---@field f_DeltaYawBetweenViewAndActor float
+---@field f_LastViewRotationPitch float
+---@field f_LastViewRotationYaw float
+---@field f_PeekDestFrameRate float
+---@field f_PeekDestFrameRateChangeTime float
+---@field f_ViewRotationInterpSpeed float
+---@field bs_PeekAnim UBlendSpace1D
+---@field bs_PeekAnim_Dst UBlendSpace1D
+---@field b_SwitchPeekAnim bool
+---@field f_SwitchPeekAnimTime float
+---@field f_SwitchPeekAnimTimeCounter float
+---@field b_IsReplacePeekAim bool
+---@field b_PeekFrameRateNEQ0_AND_IsReplacePeekAim bool
+---@field bs_ReplacePeekAim_LeftRight UAimOffsetBlendSpace

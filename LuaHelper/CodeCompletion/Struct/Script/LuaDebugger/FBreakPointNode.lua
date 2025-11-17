@@ -1,0 +1,3 @@
+---@class FBreakPointNode
+---@field FilePath FString
+---@field Line int32

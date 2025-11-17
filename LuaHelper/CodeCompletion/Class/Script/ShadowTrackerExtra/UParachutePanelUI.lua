@@ -1,0 +1,36 @@
+---@class UParachutePanelUI:UUAEUserWidget
+---@field BP_Reconnect_ResetUIByPlayerControllerState:fun()
+---@field BP_ShrinkBack:fun()
+---@field BP_ShrinkLeft:fun()
+---@field BP_InitWidget:fun()
+---@field UpdateFallingData:fun(InDeltaTime:float)
+---@field PrepareParachuteUI:fun()
+---@field bReadyToShow bool
+---@field bGotWidgetData bool
+---@field HeightBarSizeY float
+---@field HeightBarSlot UCanvasPanelSlot
+---@field PlayerHeightWidgetPos FVector2D
+---@field PlayerHeightWidgetSlot UCanvasPanelSlot
+---@field PlayerHeightText UTextBlock
+---@field HorizonBarSizeYMinValue float
+---@field HorizonBarImage UCanvasPanelSlot
+---@field ForceOpenParachuteMarkPos FVector2D
+---@field ForceOpenParachuteMarkSlot UCanvasPanelSlot
+---@field SkyDivingToHorizonGap float
+---@field SkyDivingBarHeightSlot UCanvasPanelSlot
+---@field ForceOpenParachuteSpacer USpacer
+---@field SpeedMatInstance UMaterialInstanceDynamic
+---@field SpeedMatParamIndex int32
+---@field SpeedMatParameterName FName
+---@field SpeedText UTextBlock
+---@field bGotSpeedMatParamIndex bool
+---@field MaxSpeed float
+---@field ZeroSpeedPercent float
+---@field MaxSpeedPercent float
+---@field MaxHorizonTestHeight float
+---@field HeightStrFormat FString
+---@field SpeedStrFormat FString
+---@field CachedPlayerController ASTExtraPlayerController
+---@field HistoryHeight float
+---@field CachedMyLandscape AMyLandscape
+---@field CachedMapStandardPoint AMiniMapStandardPoint

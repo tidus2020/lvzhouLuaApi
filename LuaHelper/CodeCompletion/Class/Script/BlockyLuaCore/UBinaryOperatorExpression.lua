@@ -1,0 +1,10 @@
+---@class UBinaryOperatorExpression:UExpressionBase
+---@field SetWithParentheses fun(ptr:FBlockyLuaHandle,value:bool)
+---@field SetRight fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetLeft fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetOperation fun(ptr:FBlockyLuaHandle,BlockyOp:EBlockyBinaryOperation)
+---@field GetWithParentheses fun(ptr:FBlockyLuaHandle):bool
+---@field GetRight fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetLeft fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetOperation fun(ptr:FBlockyLuaHandle):EBlockyBinaryOperation
+---@field CreateBinaryOperatorExpression fun():FBlockyLuaHandle

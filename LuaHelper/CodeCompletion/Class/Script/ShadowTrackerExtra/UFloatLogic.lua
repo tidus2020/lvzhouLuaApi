@@ -1,0 +1,2 @@
+---@class UFloatLogic:UObject
+---@field FloatingVehicleMovement USTExtraAdavancedFloatingMovementComp

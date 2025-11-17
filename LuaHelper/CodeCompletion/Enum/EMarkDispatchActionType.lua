@@ -1,0 +1,5 @@
+---@class EMarkDispatchActionType
+---@field EMAMAT_INSTANT int32
+---@field EMAMAT_DELAYED int32
+---@field EMAMAT_DELAYED_WITHCALLBACK int32
+---@field EMAMAT_BATCH int32

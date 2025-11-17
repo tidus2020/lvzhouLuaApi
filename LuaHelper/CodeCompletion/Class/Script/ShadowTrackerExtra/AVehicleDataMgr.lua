@@ -1,0 +1,72 @@
+---@class AVehicleDataMgr:AActor
+---@field UnRegisterVehiclApplyComponent:fun(vehicleSpaceCheck:UVehicleSupplyRegionComponent)
+---@field RegisterVehicleSupplyComponent:fun(vehicleSpaceCheck:UVehicleSupplyRegionComponent)
+---@field JudgeVehicleInApplyRegion:fun(VehicleLoc:FVector,Vehicle:ASTExtraVehicleBase,VehicleSupplyData:FVehicleSupplyData):bool,FVehicleSupplyData
+---@field TickCheckVehicleSupplyRegion:fun(DeltaTime:float)
+---@field UnRegisterVehicleNoEntryComponent:fun(vehicleSpaceCheck:UVehicleNoEntryRegionComponent)
+---@field RegisterVehicleNoEntryComponent:fun(vehicleSpaceCheck:UVehicleNoEntryRegionComponent)
+---@field CanSpawnVehicleInAssignLocByTag:fun(VehicleLoc:FVector):bool
+---@field CanSpawnVehicleInAssignLoc:fun(VehicleLoc:FVector,Vehicle:ASTExtraVehicleBase):bool
+---@field GetVehicleSkin_ValueWeight:fun(skinid:int32):int32
+---@field OnTlogPreEnd:fun(PlayerKey:int64)
+---@field RemoveNoFreezeOn:fun(actor:USceneComponent)
+---@field AddNoFreezeOn:fun(actor:USceneComponent)
+---@field GetRaceVehicleRecord:fun(MapID:int32,TrackID:int32,Level:int32):ULuaArrayHelper
+---@field InitializeTableData_RaceVehicleRecordConfig:fun()
+---@field GetVehicleCommonConfig:fun():UVehicleCommonConfig
+---@field GetInstance fun(World:UWorld,bForceSpawn:bool):AVehicleDataMgr
+---@field GetNumVehicleInfo:fun():FString
+---@field DestroyAllVehicle:fun()
+---@field CheckUAVNumValid:fun():bool
+---@field OnSpawnVehicleFromPreBufferInBigWorld:fun(Vehicle:ASTExtraVehicleBase):bool
+---@field CanSpawnVehicleFromPreBufferInBigWorld:fun():bool
+---@field ReleaseSpawnVehiclePreBufferInBigWorld:fun(PreBufferNum:int32)
+---@field AllocSpawnVehiclePreBufferInBigWorld:fun(PreBufferNum:int32):bool
+---@field CanSpawnVehicleNumInBigWorld:fun():int32
+---@field CanSpawnVehicleInBigWorld:fun():bool
+---@field OnDestroyVehicleInBigWorld:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnSpawnVehicleInBigwWorld:fun(Vehicle:ASTExtraVehicleBase)
+---@field GenerateVehicleSkillHandleInstanceID:fun():int32
+---@field GenerateVehicleUID:fun():int32
+---@field GetVehiclesByType:fun(VehicleType:ESTExtraVehicleType):ULuaArrayHelper
+---@field GetVehicleByUID:fun(VehicleUID:int32):ASTExtraVehicleBase
+---@field UnRegisterUAV:fun(uav:ASTExtraVehicleBase)
+---@field RegisterUAV:fun(uav:ASTExtraVehicleBase)
+---@field UnRegisterVehicle:fun(vehicle:ASTExtraVehicleBase)
+---@field RegisterVehicle:fun(vehicle:ASTExtraVehicleBase)
+---@field VehiclesDataMap ULuaArrayHelper
+---@field uavDataMap ULuaArrayHelper
+---@field ReportInterval float
+---@field NextVehicleGenerateUID int32
+---@field NextVehicleGenerateSkillHandleInstanceID int32
+---@field CurSpawnVehicleInBigWorldNum int32
+---@field CurPreBufferVehicleInBigWorldNum int32
+---@field VehicleSpawnTable UUAEDataTable
+---@field ItemTable UUAEDataTable
+---@field VehicleAvatarTable UUAEDataTable
+---@field VehicleMaxHPTable UUAEDataTable
+---@field VehicleCommonConfig UVehicleCommonConfig
+---@field CarMusicTable UUAEDataTable
+---@field CarMusicTableAvatarID2Rows ULuaMapHelper
+---@field VehiclesWaitingForCarMusicTable ULuaArrayHelper
+---@field RaceVehicleRecordConfig UUAEDataTable
+---@field AllRaceVehicleRecordConfig ULuaArrayHelper
+---@field EnjoyVoice_WelcomeToOwner_Table UUAEDataTable
+---@field EnjoyVoice_WelcomeToPassenger_Table UUAEDataTable
+---@field EnjoyVoice_ScanSignalCircle_Table UUAEDataTable
+---@field EnjoyVoice_CheckVehicleStatus_Table UUAEDataTable
+---@field EnjoyVoice_ResearchRespectVoiceEffect_Table UUAEDataTable
+---@field EnjoyVoice_ItemRefineEffect_Table UUAEDataTable
+---@field fCheckVehicleNoEtryRegionTimer float
+---@field fCheckVehicleNoEntryRegionTime float
+---@field fCheckVehicleNoEntryTagTimer float
+---@field fCheckVehicleNoEntryTagTime float
+---@field bOpenCheckVehicleNoEntryByTag bool
+---@field CheckVehicleNoEntryTagOffset FVector
+---@field fCheckVehicleNoEntryTagDistance float
+---@field VehicleNoEnterComponentRegionArr ULuaArrayHelper
+---@field VehicleInApplyRegion ULuaArrayHelper
+---@field fCheckVehicleSupplyRegionTimer float
+---@field fCheckVehicleSupplyRegionTime float
+---@field VehicleSupplyRegionArr ULuaArrayHelper
+---@field CachedSmokeGrenadeList ULuaArrayHelper

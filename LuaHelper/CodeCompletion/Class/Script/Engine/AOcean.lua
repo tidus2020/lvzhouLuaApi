@@ -1,0 +1,9 @@
+---@class AOcean:AActor
+---@field OceanFFTComponent UOceanFFTComponent
+---@field OceanGerstnerComponent UOceanGerstnerComponent
+---@field OceanCDLODMeshComponent UOceanCDLODMeshComponent
+---@field Disfield UTexture2D
+---@field IndirectMap UTexture2D
+---@field DFResolutionUintNum FVector2D
+---@field DistanceFieldParas FVector4
+---@field bDistanceFieldinfoBaked bool

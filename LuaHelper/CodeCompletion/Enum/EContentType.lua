@@ -1,0 +1,4 @@
+---@class EContentType
+---@field kContentTypeText int32
+---@field kContentTypeImage int32
+---@field kContentTypeWeb int32

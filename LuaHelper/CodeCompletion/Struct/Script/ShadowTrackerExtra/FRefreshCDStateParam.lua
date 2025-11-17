@@ -1,0 +1,8 @@
+---@class FRefreshCDStateParam
+---@field text UTextBlock
+---@field progressImage UImage
+---@field progressMatParam FName
+---@field pointImages UPanelWidget
+---@field pointMatParam FName
+---@field ProgressBar_Left UProgressBar
+---@field ProgressBar_Right UProgressBar

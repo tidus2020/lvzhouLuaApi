@@ -1,0 +1,6 @@
+---@class ECommMiniMapItemType
+---@field ECT_Actor int32
+---@field ECT_Line int32
+---@field ECT_Circle int32
+---@field ECT_MaskCircle int32
+---@field ECT_VirtualObject int32

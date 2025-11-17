@@ -1,0 +1,3 @@
+---@class USoundNodeLooping:USoundNode
+---@field LoopCount int32
+---@field bLoopIndefinitely uint8

@@ -1,0 +1,5 @@
+---@class FLobbyBigPlaneLevelSequenceData
+---@field LevelSequencePtr ULevelSequence
+---@field ItemShowActorSocketName FName
+---@field LobbyPlayerSocketName FName
+---@field TeammatesSocketNames ULuaArrayHelper

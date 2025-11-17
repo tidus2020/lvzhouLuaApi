@@ -1,0 +1,3 @@
+---@class FHomeMallItemType
+---@field Type int32
+---@field SubType int32

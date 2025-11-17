@@ -1,0 +1,4 @@
+---@class UGridPanel:UPanelWidget
+---@field AddChildToGrid:fun(Content:UWidget):UGridSlot
+---@field ColumnFill ULuaArrayHelper
+---@field RowFill ULuaArrayHelper

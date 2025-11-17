@@ -1,0 +1,2 @@
+---@class UGameTableCheck_ObjectCheck:UGameTableCheck_FileExist
+---@field PropertyCheckList ULuaArrayHelper

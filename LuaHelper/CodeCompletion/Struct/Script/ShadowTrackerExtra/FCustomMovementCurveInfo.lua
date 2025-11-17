@@ -1,0 +1,3 @@
+---@class FCustomMovementCurveInfo
+---@field Curve UCurveVector
+---@field FinishTimes ULuaArrayHelper

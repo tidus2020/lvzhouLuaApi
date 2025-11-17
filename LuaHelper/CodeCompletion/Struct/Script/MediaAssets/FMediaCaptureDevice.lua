@@ -1,0 +1,3 @@
+---@class FMediaCaptureDevice
+---@field DisplayName FText
+---@field Url FString

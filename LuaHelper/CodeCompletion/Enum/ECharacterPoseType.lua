@@ -1,0 +1,5 @@
+---@class ECharacterPoseType
+---@field ECharPose_Stand int32
+---@field ECharPose_Crouch int32
+---@field ECharPose_Prone int32
+---@field ECharPose_Max int32

@@ -1,0 +1,6 @@
+---@class EUGCMobileEditorStatus
+---@field Editing int32
+---@field Previewing int32
+---@field PreparingPreview int32
+---@field StoppingPreview int32
+---@field UnKnow int32

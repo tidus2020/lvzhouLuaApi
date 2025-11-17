@@ -1,0 +1,6 @@
+---@class UBTTask_Mob_EquipWeapon:UBTTaskNode
+---@field ItemTableID int32
+---@field WeaponTemplate UClass
+---@field LogicSocket FName
+---@field bAutoUse bool
+---@field bResetBulletNum bool

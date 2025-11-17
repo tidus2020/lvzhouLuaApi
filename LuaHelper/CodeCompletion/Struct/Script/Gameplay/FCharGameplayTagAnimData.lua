@@ -1,0 +1,6 @@
+---@class FCharGameplayTagAnimData
+---@field gameplayTag FGameplayTag
+---@field IsFPP bool
+---@field PoseType ECharacterPoseType
+---@field PoseAnimSoftPtr UAnimationAsset
+---@field PoseAnim UAnimationAsset

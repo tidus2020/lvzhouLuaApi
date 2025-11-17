@@ -1,0 +1,9 @@
+---@class FAnimNode_CopyBonesFromPose_Config
+---@field Bone FBoneReference
+---@field bCopyTranslation bool
+---@field bCopyRotation bool
+---@field bCopyRotation_Roll bool
+---@field bCopyRotation_Pitch bool
+---@field bCopyRotation_Yaw bool
+---@field bCopyScale bool
+---@field ControlSpace EBoneControlSpace

@@ -1,0 +1,2 @@
+---@class UBTDecorator_BlackboardBase:UBTDecorator
+---@field BlackboardKey FBlackboardKeySelector

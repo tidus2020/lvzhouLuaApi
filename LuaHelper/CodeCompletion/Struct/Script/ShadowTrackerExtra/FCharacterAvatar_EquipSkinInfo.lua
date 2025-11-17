@@ -1,0 +1,3 @@
+---@class FCharacterAvatar_EquipSkinInfo
+---@field ReplacedItemID int32
+---@field SkinMetaInfo FCharacterAvatar_WearItemMetaInfo

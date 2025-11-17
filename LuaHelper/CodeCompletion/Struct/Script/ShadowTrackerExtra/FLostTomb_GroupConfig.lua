@@ -1,0 +1,2 @@
+---@class FLostTomb_GroupConfig
+---@field GroupData ULuaArrayHelper

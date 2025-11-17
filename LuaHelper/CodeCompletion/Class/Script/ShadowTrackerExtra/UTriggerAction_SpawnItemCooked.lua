@@ -1,0 +1,5 @@
+---@class UTriggerAction_SpawnItemCooked:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize
+---@field RepeatSpawnItemCDList ULuaArrayHelper

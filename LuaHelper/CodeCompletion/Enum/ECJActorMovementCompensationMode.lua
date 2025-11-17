@@ -1,0 +1,4 @@
+---@class ECJActorMovementCompensationMode
+---@field ComponentSpace int32
+---@field WorldSpace int32
+---@field SuddenMotionOnly int32

@@ -1,0 +1,3 @@
+---@class FSkeletalMeshCacheInfo
+---@field TPoseInverseTransforms ULuaArrayHelper
+---@field SkeletalMesh USkeletalMesh

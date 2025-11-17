@@ -1,0 +1,7 @@
+---@class FWeaponAbilityKillLevelConfig
+---@field NeedKillCount int32
+---@field ParticleEffectList ULuaArrayHelper
+---@field ParticleEffectDisplayCondition FRoleAndQualitySelector
+---@field OverrideDefaultEffect bool
+---@field IdleAnimSequence_Override UAnimSequenceBase
+---@field IdleMontage_Override UAnimMontage

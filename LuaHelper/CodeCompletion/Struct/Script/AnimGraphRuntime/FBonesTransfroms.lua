@@ -1,0 +1,3 @@
+---@class FBonesTransfroms
+---@field Names ULuaArrayHelper
+---@field Transforms ULuaArrayHelper

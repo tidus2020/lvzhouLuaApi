@@ -1,0 +1,5 @@
+---@class ECompareConditionResult
+---@field Error int32
+---@field Fail int32
+---@field Success int32
+---@field Wait int32

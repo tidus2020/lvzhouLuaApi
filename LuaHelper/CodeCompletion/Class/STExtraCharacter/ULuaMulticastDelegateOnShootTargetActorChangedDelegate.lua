@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShootTargetActorChangedDelegate
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraCharacter,NewHitResult:FHitResult,OldHitResult:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraCharacter,NewHitResult:FHitResult,OldHitResult:FHitResult),DelegateWrapper:UObject)

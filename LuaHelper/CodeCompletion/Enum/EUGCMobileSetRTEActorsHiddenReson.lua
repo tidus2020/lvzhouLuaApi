@@ -1,0 +1,4 @@
+---@class EUGCMobileSetRTEActorsHiddenReson
+---@field EnterPreView int32
+---@field ExitPreview int32
+---@field GiveUpPreview int32

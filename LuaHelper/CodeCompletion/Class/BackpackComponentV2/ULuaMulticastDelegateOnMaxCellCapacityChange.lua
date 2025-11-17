@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMaxCellCapacityChange
+---@field Add:fun(Callback:fun(NewCapacity:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewCapacity:int32),DelegateWrapper:UObject)

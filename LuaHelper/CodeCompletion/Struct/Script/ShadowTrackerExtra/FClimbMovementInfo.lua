@@ -1,0 +1,8 @@
+---@class FClimbMovementInfo
+---@field ClimbState EClimbState
+---@field ClimbResult EClimbResult
+---@field ClimbOutTimer float
+---@field ClimbEndTimer float
+---@field ClimbTargetLoc FVector
+---@field ClimbTargetRot FRotator
+---@field ClimbWallNormal FVector

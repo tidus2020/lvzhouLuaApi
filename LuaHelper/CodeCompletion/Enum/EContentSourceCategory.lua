@@ -1,0 +1,6 @@
+---@class EContentSourceCategory
+---@field BlueprintFeature int32
+---@field CodeFeature int32
+---@field Content int32
+---@field SharedPack int32
+---@field Unknown int32

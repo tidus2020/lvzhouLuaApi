@@ -1,0 +1,2 @@
+---@class UUAEAvatarMeshBonesAndCutMaterialCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

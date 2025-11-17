@@ -1,0 +1,9 @@
+---@class UEnvQueryManager:UObject
+---@field RunEQSQuery fun(WorldContextObject:UObject,QueryTemplate:UEnvQuery,Querier:UObject,RunMode:EEnvQueryRunMode,WrapperClass:UClass):UEnvQueryInstanceBlueprintWrapper
+---@field InstanceCache ULuaArrayHelper
+---@field LocalContexts ULuaArrayHelper
+---@field GCShieldedWrappers ULuaArrayHelper
+---@field MaxAllowedTestingTime float
+---@field bTestQueriesUsingBreadth bool
+---@field QueryCountWarningThreshold int32
+---@field QueryCountWarningInterval double

@@ -1,0 +1,37 @@
+---@class UPVideoPlayer:UObject
+---@field Set3DSoundComponent:fun(LQAudioInputComponent:ULQAudioInputComponent)
+---@field SetHardwareDecodec fun(bHareware:bool)
+---@field ClearCacheResource fun(cachePath:FString)
+---@field GetResolution:fun(nWidth:int32,nHeight:int32):int32:int32
+---@field GetVideoTime:fun(fCurTime:float,fTotalTime:float):float:float
+---@field GetMediaType:fun():int32
+---@field SetNeedPlayAudio:fun(bNeedPlayAudio:bool)
+---@field SetNeedVideoTexture:fun(bNeedVideoTexture:bool)
+---@field SetAutoPlay:fun(bAutoPlay:bool)
+---@field SetDataUpdateCallback:fun(dataUpdateInterface:TScriptInterface)
+---@field EnableCacheResource:fun(bEnable:bool,cachePath:FString)
+---@field GetCurrentPosition:fun():int32
+---@field GetDuration:fun():int32
+---@field GetAlphaParameter:fun(ReturnValue:FLinearColor)
+---@field GetRgbParameter:fun(ReturnValue:FLinearColor)
+---@field IsAlphaVideo:fun():bool
+---@field IsTextureUpdated:fun():bool
+---@field GetVideoTexture:fun(nIdx:int32):UTexture2D
+---@field GetYUVFormat:fun():int32
+---@field IsPause:fun():bool
+---@field IsPlaying:fun():bool
+---@field Update:fun()
+---@field GetPlayStatus:fun():int32
+---@field GetRate:fun():float
+---@field SetRate:fun(nRate:float)
+---@field SetVolume:fun(nVolume:int32)
+---@field SeekMs:fun(millisec:int32)
+---@field Seek:fun(nSecond:int32)
+---@field Close:fun()
+---@field Resume:fun()
+---@field Pause:fun()
+---@field Play:fun(strUrl:FString,bLoop:bool):int32
+---@field BeginPlay:fun()
+---@field MediaPlayerEvent__DelegateSignature:fun(EventCode:int32,nParam1:int32,nParam2:int32,strMsg:FString)
+---@field MediaPlayerEventDelegate ULuaMulticastDelegateMediaPlayerEventDelegate
+---@field m_pTextures ULuaArrayHelper

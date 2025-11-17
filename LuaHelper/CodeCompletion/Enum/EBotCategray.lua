@@ -1,0 +1,12 @@
+---@class EBotCategray
+---@field BotCategory_First int32
+---@field BotCategory_Monster int32
+---@field BotCategory_Decorator int32
+---@field BotCategory_NormalActor int32
+---@field BotCategory_Vehicle int32
+---@field BotCategory_PickUpWrapper int32
+---@field BotCategory_FakePlayer int32
+---@field BotCategory_NPC int32
+---@field BotCategory_Animal int32
+---@field BotCategory_AIPlayer int32
+---@field BotCategory_All int32

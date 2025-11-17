@@ -1,0 +1,3 @@
+---@class UUAEClosure_GlueAIFunction:UBlueprintFunctionLibrary
+---@field GetPlayerControllerSafetyIncludingAI fun(Character:ASTExtraBaseCharacter):AController
+---@field GetCharacterSafetyIncludingAI fun(PC:AController):ASTExtraBaseCharacter

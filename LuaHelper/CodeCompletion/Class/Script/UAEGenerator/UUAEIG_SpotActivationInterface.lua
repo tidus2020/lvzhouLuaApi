@@ -1,0 +1,1 @@
+---@class UUAEIG_SpotActivationInterface:UInterface

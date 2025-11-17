@@ -1,0 +1,12 @@
+---@class ULandscapeGeometryAsset:UDataAsset
+---@field Vertex ULuaArrayHelper
+---@field Normals ULuaArrayHelper
+---@field UV ULuaArrayHelper
+---@field Indices ULuaArrayHelper
+---@field ComponentIndexOffset ULuaMapHelper
+---@field ComponentIndexCount int32
+---@field ComponentVertexCount int32
+---@field SubLevelComponentMap ULuaMapHelper
+---@field HighQualityMesh UStaticMesh
+---@field HighQualityMeshDestroyHight float
+---@field ComponentVertexIndexOffset ULuaMapHelper

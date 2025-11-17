@@ -1,0 +1,6 @@
+---@class FCurveMotionWarpingTargetInfo
+---@field WarpingKeyName FName
+---@field bWarpingLocation bool
+---@field bWarpingRotation bool
+---@field WarpingTargetLocation FVector
+---@field WarpingTargetRotation FRotator

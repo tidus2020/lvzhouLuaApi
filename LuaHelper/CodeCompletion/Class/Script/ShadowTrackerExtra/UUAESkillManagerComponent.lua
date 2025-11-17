@@ -1,0 +1,28 @@
+---@class UUAESkillManagerComponent:UUTSkillManagerComponent
+---@field OnSkillDynamicStateInterruptedServer:fun(Tag:FGameplayTag)
+---@field OnTargetCharacterStateLeave:fun(SelfCharacter:ASTExtraCharacter,state:EPawnState)
+---@field HandleRemoveGsListener:fun(GSLisenterEffectMapForEditorTemplate:UUAEGSLisenterEffectMapForEditor)
+---@field HandleAddGsListener:fun(GSLisenterEffectMapForEditorTemplate:UUAEGSLisenterEffectMapForEditor,InSkill:AUTSkill)
+---@field ResimulateSkillEvent:fun(SkillUID:int32)
+---@field ResimulateSkillStringEvent:fun(SkillUID:int32)
+---@field TriggerSkillEvent_UTSkillEventType:fun(InEventEume:UTSkillEventType,skillUID:int32,fromRole:ENetRole)
+---@field TriggerSkillEvent_RPC_UTSkillEventType:fun(InEventEume:UTSkillEventType,skillUID:int32,fromRole:ENetRole)
+---@field TriggerSkillEvent_RPC_EUAESkillEvent:fun(InEventEume:EUAESkillEvent,skillUID:int32,fromRole:ENetRole)
+---@field TriggerSkillEvent_RPC_String:fun(InEventName:FString,skillUID:int32,fromRole:ENetRole)
+---@field OnEventPlayerAction:fun(InAction:FName,InEventActor:AActor)
+---@field GetSkillByEntry:fun(Entry:EUTSkillEntry):AUTSkill
+---@field ServerTriggerSkillEvent:fun(ItemDefineID:FItemDefineID,EventType:UTSkillEventType)
+---@field ServerTriggerCurSkillEvent:fun(UAEEvent:EUAESkillEvent,SkillUID:int32)
+---@field TriggerCurSkillEvent:fun(UAEEvent:EUAESkillEvent,SkillIndex:int32,bLocal:bool)
+---@field ServerTriggerStringEvent:fun(SkillUID:int32,EventTypeStr:FString)
+---@field TriggerStringEvent:fun(SkillID:int32,EventTypeStr:FString,bWithRPC:bool)
+---@field GetRestCoolDownTime:fun(SkillID:int32):float
+---@field SkillPreloadDataAsset USkillPreloadDataAsset
+---@field SkillEntryConfigs ULuaArrayHelper
+---@field TriggerSkillEventFromRole ENetRole
+---@field CurrentGSListener UGSListenerBase
+---@field TriggerSkillListenerByString ULuaArrayHelper
+---@field TriggerSkillListenerByUAEEume ULuaArrayHelper
+---@field TriggerSkillListenerByUTEume ULuaArrayHelper
+---@field TriggerSkillListenerByGS ULuaArrayHelper
+---@field CardChangeProtectTime int32

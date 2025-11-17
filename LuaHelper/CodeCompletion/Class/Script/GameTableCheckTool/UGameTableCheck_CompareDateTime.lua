@@ -1,0 +1,2 @@
+---@class UGameTableCheck_CompareDateTime:UGameTableCheck_OuterCheckBase
+---@field bOverDate bool

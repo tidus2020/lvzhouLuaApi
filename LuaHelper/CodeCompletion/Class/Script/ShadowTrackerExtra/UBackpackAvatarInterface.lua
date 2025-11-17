@@ -1,0 +1,6 @@
+---@class UBackpackAvatarInterface:UInterface
+---@field IsAvatarOf:fun(ResID:int32):bool
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field IsForceIgnoreSlotSocket:fun(IsMaleGender:bool):bool
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32

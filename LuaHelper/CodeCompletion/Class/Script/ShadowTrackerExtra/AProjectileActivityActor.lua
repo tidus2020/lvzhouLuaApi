@@ -1,0 +1,2 @@
+---@class AProjectileActivityActor:AActivityBaseActor
+---@field ProjectileMovement UCustomProjectileMovementComponent

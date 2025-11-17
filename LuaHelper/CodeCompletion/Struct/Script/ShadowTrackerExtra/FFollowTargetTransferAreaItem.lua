@@ -1,0 +1,4 @@
+---@class FFollowTargetTransferAreaItem
+---@field TopLeftVec FVector
+---@field BottomRightVec FVector
+---@field TransferVec FVector

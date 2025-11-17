@@ -1,0 +1,6 @@
+---@class FStaticMaterial
+---@field MaterialInterface UMaterialInterface
+---@field MaterialSlotName FName
+---@field ImportedMaterialSlotName FName
+---@field UVChannelData FMeshUVChannelInfo
+---@field MaterialSoftRef FSoftObjectPath

@@ -1,0 +1,9 @@
+---@class ULinkTexturesToMaterialsConfig:UConfigSectionBase
+---@field bTexturesAsParameters bool
+---@field MatPrefix FString
+---@field MatSuffix FString
+---@field TexPrefixSuffix ULuaMapHelper
+---@field TextureFolderPath FDirectoryPath
+---@field bClearOtherParameters bool
+---@field ParameterNamesOfInstance ULuaMapHelper
+---@field MtlJsonFileOfFolders ULuaArrayHelper

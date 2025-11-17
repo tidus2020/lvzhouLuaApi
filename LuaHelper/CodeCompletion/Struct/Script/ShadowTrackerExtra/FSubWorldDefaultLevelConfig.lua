@@ -1,0 +1,3 @@
+---@class FSubWorldDefaultLevelConfig
+---@field SubWorldID FString
+---@field LevelID int32

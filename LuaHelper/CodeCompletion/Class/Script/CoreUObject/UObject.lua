@@ -1,0 +1,2 @@
+---@class UObject
+---@field ExecuteUbergraph:fun(EntryPoint:int32)

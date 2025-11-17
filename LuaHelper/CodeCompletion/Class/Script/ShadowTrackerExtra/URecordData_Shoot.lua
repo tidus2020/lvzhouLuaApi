@@ -1,0 +1,2 @@
+---@class URecordData_Shoot:URecordData
+---@field KeyFrame ULuaArrayHelper

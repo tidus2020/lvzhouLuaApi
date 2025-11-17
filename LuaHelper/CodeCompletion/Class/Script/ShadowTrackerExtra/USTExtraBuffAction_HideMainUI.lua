@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_HideMainUI:USTExtraBuffAction
+---@field UIStyle UUserWidgetStyle

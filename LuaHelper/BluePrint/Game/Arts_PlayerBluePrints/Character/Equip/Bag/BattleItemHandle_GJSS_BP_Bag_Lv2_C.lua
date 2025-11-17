@@ -1,0 +1,1 @@
+---@class BattleItemHandle_GJSS_BP_Bag_Lv2_C:BattleItemHandle_VolAvaBP_C

@@ -1,0 +1,8 @@
+---@class FCheckInfo
+---@field TotalCounts int32
+---@field TotalTimes float
+---@field LastTimeForCheck float
+---@field ContinueTimes float
+---@field bNeedCheck bool
+---@field LastCheckCount uint32
+---@field bHasIllegal bool

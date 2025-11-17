@@ -1,0 +1,2 @@
+---@class UBTService_BlackboardBase:UBTService
+---@field BlackboardKey FBlackboardKeySelector

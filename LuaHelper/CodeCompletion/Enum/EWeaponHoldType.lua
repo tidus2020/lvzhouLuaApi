@@ -1,0 +1,6 @@
+---@class EWeaponHoldType
+---@field EWHT_None int32
+---@field EWHT_SingleHand int32
+---@field EWHT_TwoHand int32
+---@field EWHT_Carried int32
+---@field EWHT_Max int32

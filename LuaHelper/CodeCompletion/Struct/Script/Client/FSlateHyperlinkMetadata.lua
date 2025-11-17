@@ -1,0 +1,2 @@
+---@class FSlateHyperlinkMetadata
+---@field Metadata ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMyCampVehicleMapItemsRepDelegate
+---@field Add:fun(Callback:fun(Sender:ABattleFieldCampActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:ABattleFieldCampActor),DelegateWrapper:UObject)

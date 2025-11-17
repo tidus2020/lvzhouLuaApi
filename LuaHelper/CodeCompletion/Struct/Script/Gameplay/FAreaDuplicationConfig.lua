@@ -1,0 +1,3 @@
+---@class FAreaDuplicationConfig
+---@field AreaName FName
+---@field VerticalSize float

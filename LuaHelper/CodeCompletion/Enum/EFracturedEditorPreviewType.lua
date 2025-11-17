@@ -1,0 +1,11 @@
+---@class EFracturedEditorPreviewType
+---@field FracturedEPType_None int32
+---@field FracturedEPType_ShowFragment int32
+---@field FracturedEPType_HideFragment int32
+---@field FracturedEPType_ShowFragmentWireframe int32
+---@field FracturedEPType_TestFragmentNeighbour int32
+---@field FracturedEPType_ShowPolygonOnPlane int32
+---@field FracturedEPType_ShowFragmentDistanceFieldPoint int32
+---@field FracturedEPType_DebugCut int32
+---@field FracturedEPType_DebugEdge int32
+---@field FracturedEPType_ShowBorderFragment int32

@@ -1,0 +1,3 @@
+---@class FProjectileVoiceCheckEvent
+---@field VoiceCheckRadius float
+---@field DisplayDuration float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnIndex
+---@field Add:fun(Callback:fun(Index:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Index:int32),DelegateWrapper:UObject)

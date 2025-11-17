@@ -1,0 +1,6 @@
+---@class FPickupProtectSetting
+---@field DefaultSetting FPickupWrapperProcectBase
+---@field OwnerCheckSetting FPickupWrapperProcectOwnerCheck
+---@field NotTeammateCheckSetting FPickupWrapperProcectNotTeammateCheck
+---@field NotAllowCheckSetting FPickupWrapperProcectNotAllowCheck
+---@field KeyOwnerCheckSetting FPickupWrapperProcectKeyOwnerCheck

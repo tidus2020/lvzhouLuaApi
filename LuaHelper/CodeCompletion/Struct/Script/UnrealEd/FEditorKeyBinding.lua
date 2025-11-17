@@ -1,0 +1,6 @@
+---@class FEditorKeyBinding
+---@field bCtrlDown uint8
+---@field bAltDown uint8
+---@field bShiftDown uint8
+---@field Key FKey
+---@field CommandName FName

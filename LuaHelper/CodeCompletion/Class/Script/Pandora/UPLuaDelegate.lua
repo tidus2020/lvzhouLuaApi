@@ -1,0 +1,2 @@
+---@class UPLuaDelegate:UObject
+---@field EventTrigger:fun()

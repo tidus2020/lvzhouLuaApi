@@ -1,0 +1,9 @@
+---@class UUTSkillIconWidgetTemplate_Func:UObject
+---@field RefreshEnumAsset:fun(defEnum:UUserDefinedEnum)
+---@field GetInternelEnum:fun():UUserDefinedEnum
+---@field GetAllChildWidget:fun(widgetRoot:UWidget):ULuaArrayHelper
+---@field TickEvent:fun(deltaTime:float)
+---@field OnInitEvent:fun()
+---@field InitParams:fun()
+---@field Init:fun(widget:UUTSkillIconWidgetTemplate)
+---@field WidgetTemplate UUTSkillIconWidgetTemplate

@@ -1,0 +1,1 @@
+---@class URemappingTransCommandlet:UCommandlet

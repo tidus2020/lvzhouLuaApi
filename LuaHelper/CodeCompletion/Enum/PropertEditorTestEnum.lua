@@ -1,0 +1,8 @@
+---@class PropertEditorTestEnum
+---@field PropertyEditorTest_Enum1 int32
+---@field PropertyEditorTest_Enum2 int32
+---@field PropertyEditorTest_Enum3 int32
+---@field PropertyEditorTest_Enum4 int32
+---@field PropertyEditorTest_Enum5 int32
+---@field PropertyEditorTest_Enum6 int32
+---@field PropertyEditorTest_MAX int32

@@ -1,0 +1,3 @@
+---@class FCirclePainValumePainInfo
+---@field endTime float
+---@field pain float

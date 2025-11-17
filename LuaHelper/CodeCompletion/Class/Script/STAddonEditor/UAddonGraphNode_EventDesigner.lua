@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_EventDesigner:UAddonGraphNode_Event
+---@field Node FAddonNode_EventDesigner

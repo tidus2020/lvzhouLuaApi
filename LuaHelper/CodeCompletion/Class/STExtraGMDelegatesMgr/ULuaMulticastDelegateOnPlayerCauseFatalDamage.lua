@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerCauseFatalDamage
+---@field Add:fun(Callback:fun(FatalDamageData:FPlayerFatalDamageData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FatalDamageData:FPlayerFatalDamageData),DelegateWrapper:UObject)

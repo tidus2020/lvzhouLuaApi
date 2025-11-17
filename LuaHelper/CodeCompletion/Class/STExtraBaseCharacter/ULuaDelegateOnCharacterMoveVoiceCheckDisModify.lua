@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnCharacterMoveVoiceCheckDisModify
+---@field Add:fun(Callback:fun(FinalCheckDis:float,AutonomousCharacter:ASTExtraBaseCharacter,SimulatedCharacter:ASTExtraBaseCharacter,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalCheckDis:float,AutonomousCharacter:ASTExtraBaseCharacter,SimulatedCharacter:ASTExtraBaseCharacter,ReturnValue:float),DelegateWrapper:UObject)

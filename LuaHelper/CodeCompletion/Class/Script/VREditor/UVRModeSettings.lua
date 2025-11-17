@@ -1,0 +1,11 @@
+---@class UVRModeSettings:UObject
+---@field bEnableAutoVREditMode uint8
+---@field InteractorHand EInteractorHand
+---@field bShowWorldMovementGrid uint8
+---@field bShowWorldMovementPostProcess uint8
+---@field bShowWorldScaleProgressBar uint8
+---@field UIBrightness float
+---@field GizmoScale float
+---@field DoubleClickTime float
+---@field TriggerPressedThreshold_Vive float
+---@field TriggerPressedThreshold_Rift float

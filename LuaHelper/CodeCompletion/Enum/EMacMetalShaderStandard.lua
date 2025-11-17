@@ -1,0 +1,3 @@
+---@class EMacMetalShaderStandard
+---@field MacMetalSLStandard_1_2 int32
+---@field MacMetalSLStandard_2_0 int32

@@ -1,0 +1,3 @@
+---@class UPVELevelReward:UPVEBaseTask
+---@field OnFinish:fun()
+---@field OnLevelRewardFinish ULuaMulticastDelegateOnLevelRewardFinish

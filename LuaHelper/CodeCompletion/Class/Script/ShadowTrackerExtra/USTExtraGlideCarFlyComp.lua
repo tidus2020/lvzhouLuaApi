@@ -1,0 +1,4 @@
+---@class USTExtraGlideCarFlyComp:UMotorgliderFlyComponent
+---@field LiftCurve UCurveFloat
+---@field VehicleMass float
+---@field VehicleOwner ASTExtraGlideCar

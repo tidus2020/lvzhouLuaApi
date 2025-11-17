@@ -1,0 +1,4 @@
+---@class EPEBuffMergeConditionType
+---@field PEBuffMergeConditionType_Block int32
+---@field PEBuffMergeConditionType_InstanceByClass int32
+---@field PEBuffMergeConditionType_InstanceByCauser int32

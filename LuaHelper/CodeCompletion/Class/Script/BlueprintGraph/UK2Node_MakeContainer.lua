@@ -1,0 +1,2 @@
+---@class UK2Node_MakeContainer:UK2Node
+---@field NumInputs int32

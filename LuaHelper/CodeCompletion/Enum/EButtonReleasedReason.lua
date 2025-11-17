@@ -1,0 +1,8 @@
+---@class EButtonReleasedReason
+---@field None int32
+---@field OnFocusLost int32
+---@field OnKeyUp int32
+---@field OnMouseButtonUp int32
+---@field OnMouseMove int32
+---@field OnMouseLeave int32
+---@field OnMouseCaptureLost int32

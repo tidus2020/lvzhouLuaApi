@@ -1,0 +1,10 @@
+---@class FModifyAllMatBehaviorFeatureParamItem
+---@field MatParamName FString
+---@field bIsFloatValue bool
+---@field ValueLinearColorCurve UCurveLinearColor
+---@field ValueFloatCurve UCurveFloat
+---@field LerpTime float
+---@field DelayTime float
+---@field LerpTimerHandle FTimerHandle
+---@field CurrentPlatformTime float
+---@field DynamicMatInstanceArray ULuaArrayHelper

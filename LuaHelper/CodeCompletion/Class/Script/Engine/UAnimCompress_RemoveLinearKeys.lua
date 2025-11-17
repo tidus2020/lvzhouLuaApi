@@ -1,0 +1,10 @@
+---@class UAnimCompress_RemoveLinearKeys:UAnimCompress
+---@field MaxPosDiff float
+---@field MaxAngleDiff float
+---@field MaxScaleDiff float
+---@field MaxEffectorDiff float
+---@field MinEffectorDiff float
+---@field EffectorDiffSocket float
+---@field ParentKeyScale float
+---@field bRetarget uint8
+---@field bActuallyFilterLinearKeys uint8

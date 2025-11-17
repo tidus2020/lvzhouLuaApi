@@ -1,0 +1,3 @@
+---@class FSubAnimConfig_FC
+---@field SubAnimSlotName FName
+---@field SubAnimInstance UClass

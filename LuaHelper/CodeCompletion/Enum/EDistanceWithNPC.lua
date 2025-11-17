@@ -1,0 +1,4 @@
+---@class EDistanceWithNPC
+---@field Far int32
+---@field Mid int32
+---@field Near int32

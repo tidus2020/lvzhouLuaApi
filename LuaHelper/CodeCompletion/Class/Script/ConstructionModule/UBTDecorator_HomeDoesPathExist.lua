@@ -1,0 +1,4 @@
+---@class UBTDecorator_HomeDoesPathExist:UBTDecorator
+---@field BlackboardKeyA FBlackboardKeySelector
+---@field BlackboardKeyB FBlackboardKeySelector
+---@field FilterClass UClass

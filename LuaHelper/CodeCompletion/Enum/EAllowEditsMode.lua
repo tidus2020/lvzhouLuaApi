@@ -1,0 +1,4 @@
+---@class EAllowEditsMode
+---@field AllEdits int32
+---@field AllowSequencerEditsOnly int32
+---@field AllowLevelEditsOnly int32

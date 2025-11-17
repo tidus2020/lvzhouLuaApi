@@ -1,0 +1,25 @@
+---@class FSecRecordStartFlow
+---@field GameSvrId FString
+---@field dtEventTime int64
+---@field GameAppID FString
+---@field PlatID int32
+---@field AreaID int32
+---@field ZoneID int32
+---@field BattleID uint64
+---@field SvrId FString
+---@field GameSvrBusID FString
+---@field DsVersion FString
+---@field IsRecorded int32
+---@field RoundRankLevel int32
+---@field RankType int32
+---@field CameraMode int32
+---@field RecordedCondition int32
+---@field MatchType int32
+---@field PlayerNumber int32
+---@field RealPlayerNumber int32
+---@field GameModeType int32
+---@field ModeID int32
+---@field MapID int32
+---@field DemoTotalTime float
+---@field CurCheckpointIndex int32
+---@field IsCheckpointCorrect bool

@@ -1,0 +1,5 @@
+---@class EAvatarAsyncLoadRequestType
+---@field Puton int32
+---@field Putoff int32
+---@field Init int32
+---@field LuaFunc int32

@@ -1,0 +1,2 @@
+---@class UBatchOperation_CollectPath:UBatchOperationCommandlet
+---@field PathList ULuaArrayHelper

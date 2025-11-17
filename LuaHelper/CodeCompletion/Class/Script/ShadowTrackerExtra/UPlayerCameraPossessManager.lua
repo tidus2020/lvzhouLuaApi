@@ -1,0 +1,16 @@
+---@class UPlayerCameraPossessManager:UCameraPossessManager
+---@field EnterLandingHeavy:fun()
+---@field HandlePlayerStateLeave:fun(LeavedState:EPawnState)
+---@field HandlePlayerStateEnter:fun(EnteredState:EPawnState)
+---@field HandlePlayerStateInterrupted:fun(stateID:EPawnState,interruptedBy:EPawnState)
+---@field HandlePlayerPeek:fun(IsPeeking:bool,IsPeekingLeft:bool)
+---@field HandlePlayerNearDeath:fun(IsNearDeath:bool)
+---@field HandleCharacterDetachedFromVehicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field HandleCharacterAttachedToVehcicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field HandlePlayerPoseStateChanged:fun(IsEnable:bool)
+---@field HandlePlayerIndoorLowerStateChanged:fun(IsInDoor:bool)
+---@field HandlePlayerIndoorStateChanged:fun(IsInDoor:bool)
+---@field HandlePlayerPoseChanged:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field InitFromNewCharacter:fun(InPlayerCharacter:ASTExtraPlayerCharacter)
+---@field LandingHeavyCameraCurve UCurveVector
+---@field PossessedPlayerCache ASTExtraPlayerCharacter

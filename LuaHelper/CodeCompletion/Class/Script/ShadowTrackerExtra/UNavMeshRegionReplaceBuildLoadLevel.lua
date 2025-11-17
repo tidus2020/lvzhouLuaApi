@@ -1,0 +1,2 @@
+---@class UNavMeshRegionReplaceBuildLoadLevel:UNavMeshRegionReplaceBuildPreProcess
+---@field LoadLevelConfig ULuaArrayHelper

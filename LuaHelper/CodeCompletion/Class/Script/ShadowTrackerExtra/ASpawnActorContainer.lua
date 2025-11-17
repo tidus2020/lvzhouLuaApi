@@ -1,0 +1,7 @@
+---@class ASpawnActorContainer:AActor
+---@field SimpleGenerateContainActor:fun():AActor
+---@field bContainActor bool
+---@field SpawnActorPool ULuaMapHelper
+---@field bDestroyCotainerAfterSpawn bool
+---@field bNotifyCotainerOnActorEndPlay bool
+---@field SpawnActorCollisionHandlingMethod ESpawnActorCollisionHandlingMethod

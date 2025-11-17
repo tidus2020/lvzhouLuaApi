@@ -1,0 +1,2 @@
+---@class FActorSetter
+---@field Value AActor

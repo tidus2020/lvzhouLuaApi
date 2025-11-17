@@ -1,0 +1,5 @@
+---@class EAddMarkFlag
+---@field EAMF_None int32
+---@field EAMF_MiniMapOnly int32
+---@field EAMF_EntireMapOnly int32
+---@field EAMF_Both int32

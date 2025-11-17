@@ -1,0 +1,5 @@
+---@class AFlowerLanternMgr:AActor
+---@field PlayerDropItem:fun(PlayerKey:FString)
+---@field CanDropItem:fun(PlayerKey:FString):bool
+---@field GetInstance fun(World:UWorld):AFlowerLanternMgr
+---@field DropItemInfo ULuaMapHelper

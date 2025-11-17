@@ -1,0 +1,2 @@
+---@class FShootIntervalVerifyHitInfoCacheData
+---@field HitPlayer ACharacter

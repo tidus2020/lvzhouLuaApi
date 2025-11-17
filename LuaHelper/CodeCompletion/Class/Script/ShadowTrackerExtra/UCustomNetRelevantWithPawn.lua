@@ -1,0 +1,7 @@
+---@class UCustomNetRelevantWithPawn:UCustomNetRelevantBase
+---@field ClearRelevantPawn:fun()
+---@field RemoveRelevantPawn:fun(Character:ACharacter)
+---@field AddRelevantPawn:fun(Character:ACharacter)
+---@field bIsRelevant bool
+---@field bForceNetRelevant bool
+---@field Characters ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class FCampCaptainData
+---@field Index int32
+---@field PlayerKey uint32
+---@field RevivalTimes uint8
+---@field LiveState ExtraPlayerLiveState
+---@field Breath float
+---@field BreathMax float
+---@field MapMark FVector

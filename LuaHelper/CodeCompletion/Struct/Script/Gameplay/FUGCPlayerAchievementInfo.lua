@@ -1,0 +1,3 @@
+---@class FUGCPlayerAchievementInfo
+---@field AchievementID int32
+---@field AchievementCount int32

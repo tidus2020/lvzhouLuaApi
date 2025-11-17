@@ -1,0 +1,3 @@
+---@class UEdGraphNode_Documentation:UEdGraphNode
+---@field Link FString
+---@field Excerpt FString

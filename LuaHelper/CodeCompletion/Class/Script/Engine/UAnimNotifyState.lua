@@ -1,0 +1,16 @@
+---@class UAnimNotifyState:UObject
+---@field IsEnableBoneRetargetAdaptFeature:fun(InTargetSkelMeshComp:USkeletalMeshComponent):bool
+---@field IsBoneRetargetAdaptInitDone:fun(InTargetSkelMeshComp:USkeletalMeshComponent):bool
+---@field ClearBoneRetargetAdaptState:fun(InTargetSkelMeshComp:USkeletalMeshComponent)
+---@field TryGetBoneRetargetAdaptSkelMeshComp:fun(InTargetSkelMeshComp:USkeletalMeshComponent,InIsInitCall:bool):USkeletalMeshComponent
+---@field TryGetNewFPPAdaptSkelMeshComp:fun(InTargetSkelMeshComp:USkeletalMeshComponent,InIsInitCall:bool,HasRetarget:bool):USkeletalMeshComponent
+---@field Received_NotifyEnd:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,InvokeAnimInstance:UAnimInstance):bool
+---@field Received_NotifyTick:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,FrameDeltaTime:float,InvokeAnimInstance:UAnimInstance):bool
+---@field Received_NotifyBegin:fun(MeshComp:USkeletalMeshComponent,Animation:UAnimSequenceBase,TotalDuration:float,InvokeAnimInstance:UAnimInstance):bool
+---@field GetNotifyName:fun():FString
+---@field NotifyColor FColor
+---@field InOldFPPAnimMode_ChangeToNewFPPMesh bool
+---@field bEnableBoneRetargetAdaptFeature bool
+---@field bCheckAnimIsolation bool
+---@field bCheckAnimIsolation_OnlyNewFPP bool
+---@field bCheckAnimIsolation_OnlyNewFPP_IgnoreOldAnimMode bool

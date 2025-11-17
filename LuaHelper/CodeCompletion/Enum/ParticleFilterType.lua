@@ -1,0 +1,3 @@
+---@class ParticleFilterType
+---@field None int32
+---@field custom int32

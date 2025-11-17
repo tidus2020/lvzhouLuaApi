@@ -1,0 +1,48 @@
+---@class APawn:AActor
+---@field K2_GetMovementInputVector:fun():FVector
+---@field LaunchPawn:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field IsMoveInputIgnored:fun():bool
+---@field AddControllerRollInput:fun(Val:float)
+---@field AddControllerYawInput:fun(Val:float)
+---@field AddControllerPitchInput:fun(Val:float)
+---@field ConsumeMovementInputVector:fun():FVector
+---@field GetLastMovementInputVector:fun():FVector
+---@field GetPendingMovementInputVector:fun():FVector
+---@field AddMovementInput:fun(WorldDirection:FVector,ScaleValue:float,bForce:bool)
+---@field SpawnDefaultController:fun()
+---@field DetachFromControllerPendingDestroy:fun()
+---@field GetBaseAimRotation:fun():FRotator
+---@field IsPlayerControlled:fun():bool
+---@field IsLocallyControlled:fun():bool
+---@field ReceiveUnpossessed:fun(OldController:AController)
+---@field ReceivePossessed:fun(NewController:AController)
+---@field GetNavAgentLocation:fun():FVector
+---@field SetCanAffectNavigationGeneration:fun(bNewValue:bool,bForceUpdate:bool)
+---@field OnRep_PlayerState:fun()
+---@field UseControllerRotationYaw:fun():bool
+---@field OnRep_Controller:fun()
+---@field GetControlRotation:fun():FRotator
+---@field GetController:fun():AController
+---@field IsControlled:fun():bool
+---@field GetMovementBaseActor fun(Pawn:APawn):AActor
+---@field PawnMakeNoise:fun(Loudness:float,NoiseLocation:FVector,bUseNoiseMakerLocation:bool,NoiseMaker:AActor)
+---@field SetUseViewTranslatedTransform:fun(bNewUseViewTranslatedTransform:bool)
+---@field GetMeshComponent:fun():UMeshComponent
+---@field GetMovementComponent:fun():UPawnMovementComponent
+---@field bUseControllerRotationPitch bool
+---@field bUseControllerRotationYaw bool
+---@field bUseControllerRotationRoll bool
+---@field bCanAffectNavigationGeneration uint8
+---@field bUseViewTranslatedTransform uint8
+---@field BaseEyeHeight float
+---@field AutoPossessPlayer EAutoReceiveInput
+---@field AutoPossessAI EAutoPossessAI
+---@field AIControllerClass UClass
+---@field PlayerState APlayerState
+---@field RemoteViewPitch uint8
+---@field LastHitBy AController
+---@field Controller AController
+---@field OnControllerArrived ULuaMulticastDelegateOnControllerArrived
+---@field OnPawnClientRestart ULuaMulticastDelegateOnPawnClientRestart
+---@field ControlInputVector FVector
+---@field LastControlInputVector FVector

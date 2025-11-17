@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeatherSequenceOutOfPlayBack
+---@field Add:fun(Callback:fun(LackStr:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LackStr:FString),DelegateWrapper:UObject)

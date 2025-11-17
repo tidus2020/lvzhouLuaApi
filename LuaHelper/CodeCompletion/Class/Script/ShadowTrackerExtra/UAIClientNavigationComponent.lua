@@ -1,0 +1,8 @@
+---@class UAIClientNavigationComponent:UActorComponent
+---@field BPFindPathByDistance:fun(StartPoint:FVector,EndPoint:FVector,PathPoints:ULuaArrayHelper):ULuaArrayHelper
+---@field NavDataPathClient FString
+---@field bOpenNavlinkAbilityClient bool
+---@field NavLinkDataPathClient FString
+---@field ClientNavigationSystem UNavigationSystem
+---@field ClientNavData AUAERecastNavMesh
+---@field AStarMaxSearchDistanceSqr float

@@ -1,0 +1,4 @@
+---@class FGameModeAddonList
+---@field GameModeIDs ULuaArrayHelper
+---@field Paths ULuaArrayHelper
+---@field TablePaths ULuaArrayHelper

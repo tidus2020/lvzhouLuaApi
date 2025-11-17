@@ -1,0 +1,9 @@
+---@class FSensibilityMode
+---@field NoAim float
+---@field Sight1X float
+---@field Sight2X float
+---@field Sight3X float
+---@field Sight4X float
+---@field Sight6X float
+---@field Sight8X float
+---@field FPPNoAim float

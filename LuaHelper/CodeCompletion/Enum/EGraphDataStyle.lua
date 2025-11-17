@@ -1,0 +1,3 @@
+---@class EGraphDataStyle
+---@field Lines int32
+---@field Filled int32

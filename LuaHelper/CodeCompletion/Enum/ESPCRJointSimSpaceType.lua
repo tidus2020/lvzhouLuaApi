@@ -1,0 +1,7 @@
+---@class ESPCRJointSimSpaceType
+---@field None int32
+---@field Component int32
+---@field Actor int32
+---@field World int32
+---@field RootRelative int32
+---@field BoneRelative int32

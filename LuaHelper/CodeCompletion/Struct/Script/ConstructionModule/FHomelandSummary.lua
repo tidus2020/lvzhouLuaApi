@@ -1,0 +1,4 @@
+---@class FHomelandSummary
+---@field SeriesID uint16
+---@field TempSeriesID int16
+---@field UnuseIDMap ULuaArrayHelper

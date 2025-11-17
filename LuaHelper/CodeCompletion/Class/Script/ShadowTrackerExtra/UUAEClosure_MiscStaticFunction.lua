@@ -1,0 +1,2 @@
+---@class UUAEClosure_MiscStaticFunction:UBlueprintFunctionLibrary
+---@field GetPartTypeSockets fun(Character:ACharacter):ULuaArrayHelper

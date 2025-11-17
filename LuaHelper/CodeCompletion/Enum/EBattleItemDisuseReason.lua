@@ -1,0 +1,12 @@
+---@class EBattleItemDisuseReason
+---@field Manually int32
+---@field Associated int32
+---@field Excluded int32
+---@field Swapped int32
+---@field ReplacedAttachment int32
+---@field Dropped int32
+---@field Force int32
+---@field ReplacedAvatar int32
+---@field VehicleGroup int32
+---@field AdditionalBackpack int32
+---@field SpecialAssociated int32

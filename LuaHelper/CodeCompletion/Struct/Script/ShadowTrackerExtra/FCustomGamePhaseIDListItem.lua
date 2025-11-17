@@ -1,0 +1,3 @@
+---@class FCustomGamePhaseIDListItem
+---@field IDList ULuaArrayHelper
+---@field ForbidDropMsgID int32

@@ -1,0 +1,3 @@
+---@class UExecuteablePreview:UExecuteable
+---@field Rects ULuaArrayHelper
+---@field DisableIconBrush UBrushData

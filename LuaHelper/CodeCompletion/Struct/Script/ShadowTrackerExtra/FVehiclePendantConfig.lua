@@ -1,0 +1,10 @@
+---@class FVehiclePendantConfig
+---@field VehiclePendantSlotType EVehicleAvatarSlot
+---@field SkeletalMesh USkeletalMesh
+---@field SkeletalMeshLow USkeletalMesh
+---@field StaticMesh UStaticMesh
+---@field MaterialList ULuaArrayHelper
+---@field MaterialListLow ULuaArrayHelper
+---@field ExtraParticleMap ULuaMapHelper
+---@field ForceUseStaticMeshDeviceQualityLevel int32
+---@field ForceUseLowSkeletalMeshDeviceQualityLevel int32

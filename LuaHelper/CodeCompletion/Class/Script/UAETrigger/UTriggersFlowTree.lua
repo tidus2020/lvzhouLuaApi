@@ -1,0 +1,5 @@
+---@class UTriggersFlowTree:UObject
+---@field RootNode UFlowNodeBase
+---@field TailNode UFlowNodeBase
+---@field CurrentNode UFlowNodeBase
+---@field OwnerLevelDirector AUAELevelDirector

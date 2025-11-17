@@ -1,0 +1,17 @@
+---@class UBTTask_Player:UBTTaskNode
+---@field ClearBlackboardValue:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector)
+---@field SetBlackboardValueAsRotator:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:FRotator)
+---@field ClearBlackboardValueAsVector:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector)
+---@field SetBlackboardValueAsVector:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:FVector)
+---@field SetBlackboardValueAsName:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:FName)
+---@field SetBlackboardValueAsString:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:FString)
+---@field SetBlackboardValueAsBool:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:bool)
+---@field SetBlackboardValueAsFloat:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:float)
+---@field SetBlackboardValueAsInt:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:int32)
+---@field SetBlackboardValueAsEnum:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:uint8)
+---@field SetBlackboardValueAsClass:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:UClass)
+---@field SetBlackboardValueAsObject:fun(OwnerComp:UBehaviorTreeComponent,Key:FBlackboardKeySelector,Value:UObject)
+---@field GetBlackboardComponent:fun(OwnerComp:UBehaviorTreeComponent):UBlackboardComponent
+---@field BluePrintTaskFinished:fun(OwnerComp:UBehaviorTreeComponent,NodeMemory:uint8,TaskResult:EBTNodeResult)
+---@field BluePrintTickTask:fun(OwnerComp:UBehaviorTreeComponent,NodeMemory:uint8,DeltaSeconds:float)
+---@field BluePrintExecuteTask:fun(OwnerComp:UBehaviorTreeComponent,NodeMemory:uint8):EBTNodeResult

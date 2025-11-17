@@ -1,0 +1,12 @@
+---@class UAnimalPartnerStackEffect:UPersistEffectWithState
+---@field OnRep_PostAnimal:fun()
+---@field OnRep_PrevAnimal:fun()
+---@field StackOnPrevAnimal:fun()
+---@field GetAllEffectsAlongStack:fun():ULuaArrayHelper
+---@field MaxStackTime float
+---@field PrevAnimal AAnimalPartnerBase
+---@field PostAnimal AAnimalPartnerBase
+---@field PrevStackEffect UAnimalPartnerStackEffect
+---@field PostStackEffect UAnimalPartnerStackEffect
+---@field InterruptStackPlayerDistance float
+---@field LastStackTime float

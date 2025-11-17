@@ -1,0 +1,4 @@
+---@class EMaterialExposedTextureProperty
+---@field TMTM_TextureSize int32
+---@field TMTM_TexelSize int32
+---@field TMTM_MAX int32

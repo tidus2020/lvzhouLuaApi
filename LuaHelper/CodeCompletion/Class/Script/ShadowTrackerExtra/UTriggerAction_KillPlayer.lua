@@ -1,0 +1,1 @@
+---@class UTriggerAction_KillPlayer:UTriggerAction_Task

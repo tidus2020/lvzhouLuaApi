@@ -1,0 +1,1 @@
+---@class BP_Pistol_R45_BattleItemHandle_FSFS_Lobby_C:UBackpackWeaponHandle

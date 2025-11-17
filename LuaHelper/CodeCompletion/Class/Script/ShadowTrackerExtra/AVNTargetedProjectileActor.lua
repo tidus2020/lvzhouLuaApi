@@ -1,0 +1,19 @@
+---@class AVNTargetedProjectileActor:AActor
+---@field CalcSplineVelocity:fun():FVector
+---@field TerminateManually:fun()
+---@field InitActor:fun(_TargetActor:AActor,_OwnwePawn:AActor,InitLocation:FVector)
+---@field TargetActor AActor
+---@field TargetActorOffset FVector
+---@field ProjectileLineOffset FVector
+---@field bManualTerminated bool
+---@field Speed float
+---@field bShouldRotateAlongWithSpline bool
+---@field bShouldAutoTraceToGround bool
+---@field TraceGroundDepth float
+---@field bReadyForLaunch bool
+---@field bDrawDebugDots bool
+---@field SplineComponent USplineComponent
+---@field SplineActor AVNSplineActor
+---@field SpriteComponent UBillboardComponent
+---@field DebugLineSegments int32
+---@field Curve UCurveFloat

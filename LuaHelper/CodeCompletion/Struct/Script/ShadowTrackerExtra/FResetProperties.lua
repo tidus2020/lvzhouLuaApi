@@ -1,0 +1,4 @@
+---@class FResetProperties
+---@field WarnStartTime int64
+---@field ResetStartTime int64
+---@field ResetEndTime int64

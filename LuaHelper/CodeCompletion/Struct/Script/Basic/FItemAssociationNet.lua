@@ -1,0 +1,3 @@
+---@class FItemAssociationNet
+---@field AssociationType uint8
+---@field ItemNet FItemDefineIDNet

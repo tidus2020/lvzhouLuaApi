@@ -1,0 +1,6 @@
+---@class ELobbyUseSWPState
+---@field Lobby_PlayEmote int32
+---@field Lobby_Paragliding int32
+---@field Lobby_FashionShow int32
+---@field Lobby_SPEmote int32
+---@field Lobby_Error int32

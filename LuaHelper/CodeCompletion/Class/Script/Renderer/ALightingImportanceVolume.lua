@@ -1,0 +1,2 @@
+---@class ALightingImportanceVolume:AVolume
+---@field MinimumMipLevel int32

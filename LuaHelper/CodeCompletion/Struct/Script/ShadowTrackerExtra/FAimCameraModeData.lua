@@ -1,0 +1,2 @@
+---@class FAimCameraModeData
+---@field SwitchCameraData FSwitchCameraData

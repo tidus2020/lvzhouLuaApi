@@ -1,0 +1,12 @@
+---@class BP_MapCenteredMarkComp_C:UMapCenteredMarkComponent
+---@field GetLuaModule:fun():FString
+---@field TryClearTargetPointAsyncDelegate:fun()
+---@field UpdateDistance:fun()
+---@field InitPawnPtr:fun()
+---@field InitMiniMapPtr:fun()
+---@field GetMainControlBaseUI:fun():UUAEUserWidget
+---@field AdjustMiniMapLayout:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field RestoreMiniMapFromTargeting:fun()
+---@field AdjustMiniMapForTargeting:fun(Location:FVector)
+---@field TickInterval float

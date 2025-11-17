@@ -1,0 +1,11 @@
+---@class UFactory:UObject
+---@field bCreateNew uint8
+---@field SupportedClass UClass
+---@field ContextClass UClass
+---@field Formats ULuaArrayHelper
+---@field bEditAfterNew uint8
+---@field bEditorImport uint8
+---@field bText uint8
+---@field ImportPriority int32
+---@field AutomatedImportData UAutomatedAssetImportData
+---@field OverwriteYesOrNoToAllState int32

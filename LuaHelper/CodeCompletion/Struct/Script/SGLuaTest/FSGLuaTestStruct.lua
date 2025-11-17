@@ -1,0 +1,4 @@
+---@class FSGLuaTestStruct
+---@field StructInStruct FSGLuaTestStructInStruct
+---@field X int32
+---@field Y int32

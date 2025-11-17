@@ -1,0 +1,7 @@
+---@class FBlendSampleData
+---@field SampleDataIndex int32
+---@field Animation UAnimSequence
+---@field TotalWeight float
+---@field Time float
+---@field PreviousTime float
+---@field SamplePlayRate float

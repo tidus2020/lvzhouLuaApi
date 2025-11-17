@@ -1,0 +1,5 @@
+---@class FParticleParamSetting
+---@field ParamType ESkillActionParticleParamType
+---@field FloatParam float
+---@field VectorParam FVector
+---@field ParameterName FName

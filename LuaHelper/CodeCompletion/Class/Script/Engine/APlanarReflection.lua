@@ -1,0 +1,5 @@
+---@class APlanarReflection:ASceneCapture
+---@field OnInterpToggle:fun(bEnable:bool)
+---@field PlanarReflectionComponent UPlanarReflectionComponent
+---@field SpriteComponent UBillboardComponent
+---@field bShowPreviewPlane bool

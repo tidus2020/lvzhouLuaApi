@@ -1,0 +1,2 @@
+---@class UExplosionFinderShape_Box:UExplosionFinderShape
+---@field Extent FVector

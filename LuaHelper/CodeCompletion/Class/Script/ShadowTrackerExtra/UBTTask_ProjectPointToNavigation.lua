@@ -1,0 +1,7 @@
+---@class UBTTask_ProjectPointToNavigation:UBTTaskNode
+---@field InPointBlackboardKey FBlackboardKeySelector
+---@field OutPointBlackboardKey FBlackboardKeySelector
+---@field Extent FVector
+---@field bGetRandomLocation bool
+---@field InRandomRadius float
+---@field RandomTimes int32

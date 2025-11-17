@@ -1,0 +1,3 @@
+---@class ERankListDisplayType
+---@field Show int32 @ 排行榜是否显示
+---@field Hide int32 @ 排行榜是否显示

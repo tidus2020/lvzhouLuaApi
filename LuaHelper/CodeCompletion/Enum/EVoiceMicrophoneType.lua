@@ -1,0 +1,10 @@
+---@class EVoiceMicrophoneType
+---@field VMT_Close int32
+---@field VMT_Team int32
+---@field VMT_SubTeam int32
+---@field VMT_Group int32
+---@field VMT_ALL int32
+---@field VMT_TeamInterphone int32
+---@field VMT_SubTeamInterphone int32
+---@field VMT_GroupInterphone int32
+---@field VMT_AllInterphone int32

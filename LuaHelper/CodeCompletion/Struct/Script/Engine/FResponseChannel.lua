@@ -1,0 +1,3 @@
+---@class FResponseChannel
+---@field Channel FName
+---@field Response ECollisionResponse

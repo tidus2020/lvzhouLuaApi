@@ -1,0 +1,2 @@
+---@class UNewbieGuideItemObject:UObject
+---@field NewbieGuideItem FNewbieGuideItem

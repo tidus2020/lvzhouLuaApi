@@ -1,0 +1,2 @@
+---@class FMovieSceneVisibilitySectionTemplate
+---@field bTemporarilyHiddenInGame bool

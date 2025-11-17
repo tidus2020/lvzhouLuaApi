@@ -1,0 +1,4 @@
+---@class UMaterialExpressionTime:UMaterialExpression
+---@field bIgnorePause uint8
+---@field bOverride_Period uint8
+---@field Period float

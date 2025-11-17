@@ -1,0 +1,4 @@
+---@class EMeasuringToolUnits
+---@field MeasureUnits_Centimeters int32
+---@field MeasureUnits_Meters int32
+---@field MeasureUnits_Kilometers int32

@@ -1,0 +1,7 @@
+---@class FRevivalCardItemPickData
+---@field PickUpPlayerID uint32
+---@field DroperPlayerID uint32
+---@field PickupTime int64
+---@field DroperTime int64
+---@field PickUpName FString
+---@field DroperPlayerName FString

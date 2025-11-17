@@ -1,0 +1,3 @@
+---@class FRange_FloatCurve
+---@field Min FUIParticleFloatCurve
+---@field Max FUIParticleFloatCurve

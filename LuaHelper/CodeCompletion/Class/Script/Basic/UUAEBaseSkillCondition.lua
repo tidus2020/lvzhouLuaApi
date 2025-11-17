@@ -1,0 +1,5 @@
+---@class UUAEBaseSkillCondition:UUTSkillCondition
+---@field GetBuffInstancedItem:fun(BuffInstance:FBuffInstancedItem):FBuffInstancedItem
+---@field GetOwnerBuffSystem:fun():USTBaseBuffSystemComponent
+---@field GetOwnerBuff:fun():USTBaseBuff
+---@field OwnerPawnForBuff APawn

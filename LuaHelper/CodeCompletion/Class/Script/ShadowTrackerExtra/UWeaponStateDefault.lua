@@ -1,0 +1,2 @@
+---@class UWeaponStateDefault:UWeaponStateBase
+---@field SupportedWeaponStateList ULuaArrayHelper

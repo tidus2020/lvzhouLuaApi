@@ -1,0 +1,2 @@
+---@class UUAESkillAction_VoiceCheck:USTExtraBuffAction
+---@field VoiceNoiceDuration float

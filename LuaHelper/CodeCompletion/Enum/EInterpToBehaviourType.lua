@@ -1,0 +1,5 @@
+---@class EInterpToBehaviourType
+---@field OneShot int32
+---@field OneShot_Reverse int32
+---@field Loop_Reset int32
+---@field PingPong int32

@@ -1,0 +1,7 @@
+---@class ESlotInstallResult
+---@field Success int32
+---@field ReplaceSuccess int32
+---@field ReplaceFailed int32
+---@field SlotWeightFailed int32
+---@field NotContainFailed int32
+---@field InvalidTransactionFailed int32

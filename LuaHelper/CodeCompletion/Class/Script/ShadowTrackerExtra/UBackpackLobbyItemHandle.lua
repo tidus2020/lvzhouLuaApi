@@ -1,0 +1,16 @@
+---@class UBackpackLobbyItemHandle:UBattleItemHandleBase
+---@field SkMesh USkeletalMesh
+---@field StMesh UStaticMesh
+---@field SkMeshLOD00 USkeletalMesh
+---@field StMeshLOD00 UStaticMesh
+---@field TattooInfo FLobbyTattooInfo
+---@field MeshMatMap ULuaMapHelper
+---@field Lod00MeshMatMap ULuaMapHelper
+---@field ParticleList ULuaArrayHelper
+---@field bAttachParticleToFatherComp bool
+---@field LobbyShowAnimAsset UAnimationAsset
+---@field EnterAnimAsset UAnimationAsset
+---@field AttachItemInfoList ULuaArrayHelper
+---@field SocketNameList ULuaArrayHelper
+---@field slotID ELobbyItemSlotType
+---@field LocalTransform FTransform

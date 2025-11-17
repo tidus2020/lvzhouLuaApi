@@ -1,0 +1,10 @@
+---@class FSpawnItemZombieCfg
+---@field bTotalUseCfg bool
+---@field Total int32
+---@field UseCheckTag bool
+---@field CheckTag FString
+---@field UseSupplementZombie bool
+---@field UseZombieLocationID bool
+---@field ZombieLocationID FString
+---@field UseZombieCfg bool
+---@field ZombieCfgList ULuaArrayHelper

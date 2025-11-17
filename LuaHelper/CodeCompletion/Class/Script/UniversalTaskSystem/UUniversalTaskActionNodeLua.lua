@@ -1,0 +1,3 @@
+---@class UUniversalTaskActionNodeLua:UUniversalTaskActionNode
+---@field LuaFile FString
+---@field ExPropertyList ULuaArrayHelper

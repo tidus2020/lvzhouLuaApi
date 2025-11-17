@@ -1,0 +1,9 @@
+---@class FItemGenerateSpawnClass
+---@field ID int32
+---@field ItemClass UClass
+---@field ItemCount int32
+---@field MetaData FString
+---@field ItemValue FString
+---@field ItemCategory FString
+---@field IsNearItem bool
+---@field HostActor AActor

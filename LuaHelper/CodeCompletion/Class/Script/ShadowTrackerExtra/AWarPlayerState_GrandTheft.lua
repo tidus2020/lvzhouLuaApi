@@ -1,0 +1,8 @@
+---@class AWarPlayerState_GrandTheft:AWarPlayerState
+---@field OnRep_ScoreLeaderLocation:fun()
+---@field OnRep_ThiefLocation:fun()
+---@field LoseScore:fun():int32
+---@field AddScore:fun(NewScore:int32)
+---@field ThiefPlayerState AWarPlayerState_GrandTheft
+---@field ThiefLocation FVector
+---@field ScoreLeaderLocation FVector

@@ -1,0 +1,3 @@
+---@class FDisasterProbability
+---@field FlightPercentage float
+---@field Probability float

@@ -1,0 +1,2 @@
+---@class UUGCCommonDeadDropItemInterface:UInterface
+---@field UGC_GetDeadDropItemType:fun():EDeadDropItemType

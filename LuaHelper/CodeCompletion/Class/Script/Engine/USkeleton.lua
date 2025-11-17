@@ -1,0 +1,25 @@
+---@class USkeleton:UObject
+---@field AddCompatibleSkeletonSoft:fun(SourceSkeleton:USkeleton)
+---@field AddCompatibleSkeleton:fun(SourceSkeleton:USkeleton)
+---@field BoneTree ULuaArrayHelper
+---@field OverrideBoneTranslationRetargetingModeConfigMap ULuaMapHelper
+---@field RefLocalPoses_DEPRECATED ULuaArrayHelper
+---@field VirtualBoneGuid FGuid
+---@field VirtualBones ULuaArrayHelper
+---@field CompatibleSkeletons ULuaArrayHelper
+---@field CustomSkeletonNameMap ULuaMapHelper
+---@field SkeletonNotOffsetName ULuaMapHelper
+---@field RefBoneNames ULuaArrayHelper
+---@field ExcludeBoneInfos ULuaArrayHelper
+---@field ExcludeBoneNameForAvatar ULuaArrayHelper
+---@field bSkipGenerateGuidWhenSkeletonHierarchyAdd bool
+---@field Sockets ULuaArrayHelper
+---@field SmartNames FSmartNameContainer
+---@field BlendProfiles ULuaArrayHelper
+---@field SlotGroups ULuaArrayHelper
+---@field PreviewSkeletalMesh USkeletalMesh
+---@field AdditionalPreviewSkeletalMeshes UDataAsset
+---@field RigConfig FRigConfiguration
+---@field AnimationNotifies ULuaArrayHelper
+---@field PreviewAttachedAssetContainer FPreviewAssetAttachContainer
+---@field AssetUserData ULuaArrayHelper

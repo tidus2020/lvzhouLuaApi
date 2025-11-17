@@ -1,0 +1,14 @@
+---@class USkeletalMeshSocket:UObject
+---@field InitializeSocketFromLocation:fun(SkelComp:USkeletalMeshComponent,WorldLocation:FVector,WorldNormal:FVector)
+---@field GetSocketLocation:fun(SkelComp:USkeletalMeshComponent):FVector
+---@field SocketName FName
+---@field BoneName FName
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field RelativeScale FVector
+---@field BaseLocation FVector
+---@field BaseRotation FRotator
+---@field BaseScale FVector
+---@field bDynamicCreate bool
+---@field RelativeBoneName FName
+---@field bForceAlwaysAnimated bool

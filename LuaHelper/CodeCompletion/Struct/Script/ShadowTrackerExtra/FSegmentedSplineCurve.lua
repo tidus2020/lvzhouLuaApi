@@ -1,0 +1,3 @@
+---@class FSegmentedSplineCurve
+---@field SplineCurve FSplineCurves
+---@field InverseReparamTable FInterpCurveFloat

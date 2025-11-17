@@ -1,0 +1,13 @@
+---@class UPanelWidget:UWidget
+---@field ClearChildren:fun()
+---@field HasAnyChildren:fun():bool
+---@field RemoveChild:fun(Content:UWidget):bool
+---@field ShiftChildToIndex:fun(Index:int32,Child:UWidget)
+---@field InsertChildAtIndex:fun(Index:int32,Content:UWidget):UPanelSlot
+---@field AddChild:fun(Content:UWidget):UPanelSlot
+---@field RemoveChildAt:fun(Index:int32):bool
+---@field HasChild:fun(Content:UWidget):bool
+---@field GetChildIndex:fun(Content:UWidget):int32
+---@field GetChildAt:fun(Index:int32):UWidget
+---@field GetChildrenCount:fun():int32
+---@field Slots ULuaArrayHelper

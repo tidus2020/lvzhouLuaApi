@@ -1,0 +1,9 @@
+---@class EMaterialVectorCoordTransform
+---@field TRANSFORM_Tangent int32
+---@field TRANSFORM_Local int32
+---@field TRANSFORM_World int32
+---@field TRANSFORM_View int32
+---@field TRANSFORM_Camera int32
+---@field TRANSFORM_ParticleWorld int32
+---@field TRANSFORM_Instance int32
+---@field TRANSFORM_MAX int32

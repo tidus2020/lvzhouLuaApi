@@ -1,0 +1,5 @@
+---@class ETakeDamagePerform
+---@field None int32
+---@field Run int32
+---@field kick int32
+---@field Frightened int32

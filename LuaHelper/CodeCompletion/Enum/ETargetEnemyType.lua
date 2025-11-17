@@ -1,0 +1,3 @@
+---@class ETargetEnemyType
+---@field TargetEnemyType_Player int32
+---@field TargetEnemyType_Animal int32

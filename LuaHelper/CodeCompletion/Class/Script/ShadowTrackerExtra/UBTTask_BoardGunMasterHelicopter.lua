@@ -1,0 +1,2 @@
+---@class UBTTask_BoardGunMasterHelicopter:UBTTaskNode
+---@field InGunMasterHelicopter FBlackboardKeySelector

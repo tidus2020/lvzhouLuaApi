@@ -1,0 +1,6 @@
+---@class FBurnTirePS
+---@field materialType EPhysicalSurface
+---@field LeftFrontWheelPs UParticleSystem
+---@field RightFrontWheelPs UParticleSystem
+---@field LeftBackWheelPs UParticleSystem
+---@field RightBackWheelPs UParticleSystem

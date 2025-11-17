@@ -1,0 +1,2 @@
+---@class FLightmassScalarParameterValue
+---@field ParameterValue float

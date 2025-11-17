@@ -1,0 +1,13 @@
+---@class UGameModeStateManagerComponent:UGameModeBaseComponent
+---@field IsInState:fun(TargetGameModeState:FName):bool
+---@field OnMsg:fun(Msg:FString)
+---@field OnLogout:fun(Exiting:APlayerController)
+---@field OnPostLogin:fun(NewPlayer:APlayerController)
+---@field OnGameModeStateChange:fun()
+---@field ChangeGameModeState:fun(TargetGameModeState:FName)
+---@field SetStateTime:fun(TargetGameModeState:FName,NewStateTime:int32)
+---@field InitialGameModeStates:fun()
+---@field DataSource UGMDataSource_GameModeStateManager
+---@field GameModeStates ULuaMapHelper
+---@field CurrentState UGameModeState
+---@field CurGameModeState FName

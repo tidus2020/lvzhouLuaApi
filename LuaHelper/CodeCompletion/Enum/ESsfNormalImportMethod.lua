@@ -1,0 +1,5 @@
+---@class ESsfNormalImportMethod
+---@field SSFNIM_ComputeNormals int32
+---@field SSFNIM_ImportNormals int32
+---@field SSFNIM_ImportNormalsAndTangents int32
+---@field SSFNIM_MAX int32

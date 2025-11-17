@@ -1,0 +1,4 @@
+---@class EAvailableForSale
+---@field NotForSale int32 @ 商品售卖状态
+---@field PermanentSale int32 @ 商品售卖状态
+---@field LimitedTimeSale int32 @ 商品售卖状态

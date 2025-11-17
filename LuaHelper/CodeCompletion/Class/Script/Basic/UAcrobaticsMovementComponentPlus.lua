@@ -1,0 +1,11 @@
+---@class UAcrobaticsMovementComponentPlus:UAcrobaticsMovementComponent
+---@field OnRep_MovementTransform:fun()
+---@field MovementSmoothAlphaScale float
+---@field LocationLerpTolerance float
+---@field RotationLerpTolerance float
+---@field ScaleLerpTolerance float
+---@field bAlwaysUpdateComponentToWorld bool
+---@field MovementTransform FAcrobaticsMovementComponentPlusMovementTransform
+---@field LastMovementTransform FAcrobaticsMovementComponentPlusMovementTransform
+---@field bFirstMovementTransformReplicated bool
+---@field bUpdateComponentToWorldRequired bool

@@ -1,0 +1,3 @@
+---@class FQueuedAutoTestDrawDebugItem
+---@field ptr uint64
+---@field Message FString

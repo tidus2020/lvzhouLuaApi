@@ -1,0 +1,11 @@
+---@class UBTTaskNode_CastSkill:UBTTask_BlackboardBase
+---@field SkillIndex int32
+---@field SkillClass UClass
+---@field bSkillIndexFromBlackboard bool
+---@field SkillIndexBlackboardKey FBlackboardKeySelector
+---@field SkillType UTSkillEventType
+---@field UseSkillFinishIsForceReturnSucceeded bool
+---@field UseSkillForceReturnSucceeded bool
+---@field bUseAIExclusiveSkill bool
+---@field bCanCastWithoutTarget bool
+---@field CastSkillTimeOut float

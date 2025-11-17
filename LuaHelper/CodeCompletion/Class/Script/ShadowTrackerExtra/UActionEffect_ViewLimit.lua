@@ -1,0 +1,12 @@
+---@class UActionEffect_ViewLimit:UActionEffect
+---@field PitchLimit FVector2D
+---@field bApplyPitchLimit bool
+---@field bApplyRelativePitchLimit bool
+---@field YawLimit FVector2D
+---@field bApplyYawLimit bool
+---@field bApplyRelativeYawLimit bool
+---@field CachePC ASTExtraPlayerController
+---@field bHasApplyPitchLimit bool
+---@field bHasApplyYawLimit bool
+---@field PreviousPitchLimit FVector2D
+---@field PreviousYawLimit FVector2D

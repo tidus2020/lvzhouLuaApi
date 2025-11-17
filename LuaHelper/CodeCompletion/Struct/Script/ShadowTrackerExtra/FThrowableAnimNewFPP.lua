@@ -1,0 +1,5 @@
+---@class FThrowableAnimNewFPP
+---@field Prepare UAnimationAsset
+---@field Aim UAnimationAsset
+---@field Release UAnimationAsset
+---@field Drop UAnimationAsset

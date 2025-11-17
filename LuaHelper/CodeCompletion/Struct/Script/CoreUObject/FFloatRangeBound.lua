@@ -1,0 +1,3 @@
+---@class FFloatRangeBound
+---@field Type ERangeBoundTypes
+---@field Value float

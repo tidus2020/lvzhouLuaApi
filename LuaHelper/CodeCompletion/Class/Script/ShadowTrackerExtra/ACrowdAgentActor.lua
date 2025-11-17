@@ -1,0 +1,1 @@
+---@class ACrowdAgentActor:AActor

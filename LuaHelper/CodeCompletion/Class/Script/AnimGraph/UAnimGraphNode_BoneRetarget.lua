@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BoneRetarget:UAnimGraphNode_Base
+---@field Node FAnimNode_BoneRetarget

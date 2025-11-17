@@ -1,0 +1,2 @@
+---@class AAIFindPathActor:AActor
+---@field BillboardComponent UBillboardComponent

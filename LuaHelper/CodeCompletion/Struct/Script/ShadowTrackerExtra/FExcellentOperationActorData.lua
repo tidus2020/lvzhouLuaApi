@@ -1,0 +1,4 @@
+---@class FExcellentOperationActorData
+---@field ItemBoxProxyDataList ULuaArrayHelper
+---@field PawnBoxProxyData FExcellentOperationBoxProxyData
+---@field PawnBoxEndPointRelativeLoc FVector

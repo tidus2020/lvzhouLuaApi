@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAreaStateChanged
+---@field Add:fun(Callback:fun(AreaComponent:UOverlapCheckAreaComponent,bIsActive:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AreaComponent:UOverlapCheckAreaComponent,bIsActive:bool),DelegateWrapper:UObject)

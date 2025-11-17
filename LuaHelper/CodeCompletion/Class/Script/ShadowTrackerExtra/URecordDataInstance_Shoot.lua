@@ -1,0 +1,8 @@
+---@class URecordDataInstance_Shoot:URecordDataInstance
+---@field ShootPostionAbs float
+---@field ShootRotationAbs float
+---@field CacheData ULuaArrayHelper
+---@field RegistedShootWeaponComps ULuaArrayHelper
+---@field UseActorSpaceLocation bool
+---@field ShootData URecordData_Shoot
+---@field OldShootData URecordData_Shoot

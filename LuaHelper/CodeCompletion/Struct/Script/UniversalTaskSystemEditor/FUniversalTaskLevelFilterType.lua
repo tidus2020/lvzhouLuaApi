@@ -1,0 +1,2 @@
+---@class FUniversalTaskLevelFilterType
+---@field LevelFilterFilePath FString

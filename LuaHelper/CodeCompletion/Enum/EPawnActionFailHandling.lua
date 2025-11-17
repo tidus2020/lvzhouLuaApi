@@ -1,0 +1,3 @@
+---@class EPawnActionFailHandling
+---@field RequireSuccess int32
+---@field IgnoreFailure int32

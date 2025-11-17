@@ -1,0 +1,1 @@
+---@class WeaponAnimList_Grenade_C:UUAECharacterAnimListComponent

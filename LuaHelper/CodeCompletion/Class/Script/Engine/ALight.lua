@@ -1,0 +1,16 @@
+---@class ALight:AActor
+---@field SetAffectTranslucentLighting:fun(bNewValue:bool)
+---@field SetCastShadows:fun(bNewValue:bool)
+---@field SetLightFunctionFadeDistance:fun(NewLightFunctionFadeDistance:float)
+---@field SetLightFunctionScale:fun(NewLightFunctionScale:FVector)
+---@field SetLightFunctionMaterial:fun(NewLightFunctionMaterial:UMaterialInterface)
+---@field GetLightColor:fun():FLinearColor
+---@field SetLightColor:fun(NewLightColor:FLinearColor)
+---@field GetBrightness:fun():float
+---@field SetBrightness:fun(NewBrightness:float)
+---@field ToggleEnabled:fun()
+---@field IsEnabled:fun():bool
+---@field SetEnabled:fun(bSetEnabled:bool)
+---@field OnRep_bEnabled:fun()
+---@field LightComponent ULightComponent
+---@field bEnabled uint8

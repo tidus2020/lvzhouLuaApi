@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CopyPoseFromMesh:UAnimGraphNode_Base
+---@field Node FAnimNode_CopyPoseFromMesh

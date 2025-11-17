@@ -1,0 +1,7 @@
+---@class FVehicleGenerateRandomInfo
+---@field VehicleType FString
+---@field VehiclePath FString
+---@field FuelPercent float
+---@field SnapFloor bool
+---@field bActiveByStartVolume bool
+---@field bInHouse bool

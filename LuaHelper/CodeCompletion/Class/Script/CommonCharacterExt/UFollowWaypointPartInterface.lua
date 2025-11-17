@@ -1,0 +1,11 @@
+---@class UFollowWaypointPartInterface:UInterface
+---@field GetPointDistanceToPath:fun(InPoint:FVector):float
+---@field MapPointToWaypointIndex:fun(InPoint:FVector):int32
+---@field GetCurrWaypointIndex:fun():int32
+---@field SetCheckWaypointRadius:fun(InRadius:float)
+---@field GetCheckWaypointRadius:fun():float
+---@field IsValidWaypointIndex:fun(InWaypointIndex:int32):bool
+---@field GetWaypoint:fun(InWaypointIndex:int32):FVector
+---@field SetWaypoints:fun(InWaypoints:ULuaArrayHelper,InIsCycle:bool,InCyclicReserved:bool)
+---@field LeaveFollowWaypoint:fun():bool
+---@field EnterFollowWaypoint:fun():bool

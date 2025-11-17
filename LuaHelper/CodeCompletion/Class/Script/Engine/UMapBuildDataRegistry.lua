@@ -1,0 +1,2 @@
+---@class UMapBuildDataRegistry:UObject
+---@field LevelLightingQuality ELightingBuildQuality

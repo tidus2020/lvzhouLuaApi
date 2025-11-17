@@ -1,0 +1,5 @@
+---@class UUAESkillAction_RepairDurability:UUAESkillAction
+---@field DurabilityConfig ULuaArrayHelper
+---@field bDataReportAsHeroSkill bool
+---@field HeroID int32
+---@field SkillID int32

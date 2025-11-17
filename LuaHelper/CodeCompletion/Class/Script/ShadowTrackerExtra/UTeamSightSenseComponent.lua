@@ -1,0 +1,22 @@
+---@class UTeamSightSenseComponent:UActorComponent
+---@field IsPlayerChooseByTeammate:fun(AICtr:ANewFakePlayerAIController,NewEnemy:ASTExtraBaseCharacter):bool
+---@field ClearPlayerSightSense:fun(AICtr:ANewFakePlayerAIController,NewEnemy:ASTExtraBaseCharacter)
+---@field RefreshAIEnemy:fun(TeamId:int32)
+---@field TeamAIJoin:fun(TeamId:int32,NewAICtr:ANewFakePlayerAIController)
+---@field FindEnemyBySightSense:fun(AICtr:ANewFakePlayerAIController)
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field bChooseNearDeathPlayer bool
+---@field bChoosePlayerHiddenOnVehicle bool
+---@field SensedRadius float
+---@field RememberEnemyTime float
+---@field ForgetTimeCD float
+---@field BlackListForgetTimeCD float
+---@field EnemyNumPerPlayer int32
+---@field CannotChooseNearDeathPlayerTime float
+---@field MaxRefreshCD float
+---@field ZDistanceScale float
+---@field BlackListPawnState ULuaArrayHelper
+---@field SelectEnemyMode eTeamSightMode
+---@field MinChangeEnemyDistance float
+---@field VisualPerceptionAngle float

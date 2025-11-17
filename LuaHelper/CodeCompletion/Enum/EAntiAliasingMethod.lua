@@ -1,0 +1,8 @@
+---@class EAntiAliasingMethod
+---@field AAM_None int32
+---@field AAM_FXAA int32
+---@field AAM_TemporalAA int32
+---@field AAM_MSAA int32
+---@field AAM_DLSS int32
+---@field AAM_FSR int32
+---@field AAM_MAX int32

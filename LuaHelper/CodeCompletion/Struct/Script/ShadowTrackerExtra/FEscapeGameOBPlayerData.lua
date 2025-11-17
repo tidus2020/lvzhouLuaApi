@@ -1,0 +1,4 @@
+---@class FEscapeGameOBPlayerData
+---@field PlayerKey int64
+---@field KillNum int32
+---@field Value int64

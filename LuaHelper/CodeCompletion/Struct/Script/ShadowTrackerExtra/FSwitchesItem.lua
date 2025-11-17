@@ -1,0 +1,5 @@
+---@class FSwitchesItem
+---@field Key FString
+---@field Value float
+---@field DependKey FString
+---@field DependValue float

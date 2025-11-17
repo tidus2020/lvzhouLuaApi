@@ -1,0 +1,2 @@
+---@class UUGCMobilePropertyWidgetConfigAsset:UDataAsset
+---@field PropertyWidgetConfig UUGCMobilePropertyWidgetConfig

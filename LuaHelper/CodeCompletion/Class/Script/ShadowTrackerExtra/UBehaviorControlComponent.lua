@@ -1,0 +1,3 @@
+---@class UBehaviorControlComponent:UActorComponent
+---@field OnBehvaiorNotifyDelegate ULuaMulticastDelegateOnBehvaiorNotifyDelegate
+---@field BehaviorTreeSetting FBehaviorTreeReflectSetting

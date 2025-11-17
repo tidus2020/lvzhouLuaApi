@@ -1,0 +1,1 @@
+---@class UGameModeState_ActivityFun:UGameModeState

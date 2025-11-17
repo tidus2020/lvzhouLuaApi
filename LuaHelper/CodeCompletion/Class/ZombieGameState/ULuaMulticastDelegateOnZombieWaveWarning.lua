@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnZombieWaveWarning
+---@field Add:fun(Callback:fun(TimeToWaveStart:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TimeToWaveStart:float),DelegateWrapper:UObject)

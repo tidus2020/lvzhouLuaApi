@@ -1,0 +1,4 @@
+---@class EDrawDyeingMode
+---@field EDDM_STENCIL int32
+---@field EDDM_WHOLE int32
+---@field EDDM_OCCLUDED int32

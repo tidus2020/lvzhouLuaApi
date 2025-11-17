@@ -1,0 +1,3 @@
+---@class FVehicleItemWeight_TabRes
+---@field ItemId int32
+---@field UnitWeight_f float

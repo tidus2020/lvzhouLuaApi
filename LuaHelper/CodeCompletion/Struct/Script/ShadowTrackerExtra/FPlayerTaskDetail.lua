@@ -1,0 +1,4 @@
+---@class FPlayerTaskDetail
+---@field TaskID int32
+---@field Process int32
+---@field ExtInfo FString

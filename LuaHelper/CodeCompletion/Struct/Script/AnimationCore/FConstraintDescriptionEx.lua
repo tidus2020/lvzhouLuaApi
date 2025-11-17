@@ -1,0 +1,2 @@
+---@class FConstraintDescriptionEx
+---@field AxesFilterOption FFilterOptionPerAxis

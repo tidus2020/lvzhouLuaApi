@@ -1,0 +1,14 @@
+---@class EUGCMBindErrorCode
+---@field OK int32
+---@field CANNOT_BINDSELF int32
+---@field PARENT_ISNIL int32
+---@field PARENT_DISABLE int32
+---@field CHILD_DISABLE int32
+---@field CANNOT_BIND_COMBINECHILD int32
+---@field CANNOT_BIND_OUTSIDECHILD int32
+---@field CANNOT_BIND_OTHERCOMBINE int32
+---@field ALWAYS_HASPARENT int32
+---@field CANNOT_CYCLE int32
+---@field DEPTHMAX int32
+---@field PARENT_DISABLE_COMBINE int32
+---@field CANNOT_BIND_EDITCOMBCHILD int32

@@ -1,0 +1,2 @@
+---@class EDeliverTargetLimitAreaType
+---@field EDeliverTargetLimitAreaType_ForbiddenArea int32

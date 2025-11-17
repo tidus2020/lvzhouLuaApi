@@ -1,0 +1,2 @@
+---@class ULevelSequenceEditorSettings:UObject
+---@field TrackSettings ULuaArrayHelper

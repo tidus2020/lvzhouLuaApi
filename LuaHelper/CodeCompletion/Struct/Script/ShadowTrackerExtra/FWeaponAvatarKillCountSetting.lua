@@ -1,0 +1,6 @@
+---@class FWeaponAvatarKillCountSetting
+---@field SocketName EWeaponAttachmentSocketType
+---@field SlotName FName
+---@field NumberParamName FName
+---@field ColorParamName FName
+---@field ShowModeParamName FName

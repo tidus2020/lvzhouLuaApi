@@ -1,0 +1,10 @@
+---@class UVehicleSkillBaseComponent:UVehicleComponent
+---@field ShowExtraUI:fun()
+---@field GetExtraUIPath:fun():FString
+---@field StartVehicleSkill:fun():EVehicleSkillErrorCode
+---@field NativeVehicleTick:fun(DeltaTime:float)
+---@field CanUseVehicleSkill:fun():bool
+---@field CheckUseVehicleSkill:fun():EVehicleSkillErrorCode
+---@field VehicleSkillType EVehicleSkillType
+---@field bOnlyDriver bool
+---@field VehicleOwner ASTExtraVehicleBase

@@ -1,0 +1,2 @@
+---@class UInterpTrackInstEvent:UInterpTrackInst
+---@field LastUpdatePosition float

@@ -1,0 +1,85 @@
+---@class AActivityBaseActor:AUAERegionActor
+---@field EventPlayerActiveRegionsChanged:fun(bEnter:bool)
+---@field OverrideCurrentStateByName:fun(StateName:FName,EnterTime:float,bPause:bool)
+---@field RestoreCurrentState:fun()
+---@field OverrideCurrentState:fun(Rep:FActivityStateRep)
+---@field CheckClientValidBP:fun(Type:EClientCheckType,Params:FString):bool
+---@field ClearCustomNetRelevantInterface:fun()
+---@field RemoveCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field AddCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field ReportInteractEvent:fun(InteractPlayer:ASTExtraCharacter,InteractType:int32,Count:int32)
+---@field GetDebugString:fun():FString
+---@field GetOwnBlackboardParameter_Implementation:fun():ULuaArrayHelper
+---@field GetOwnBlackboard_Implementation:fun():UUAEBlackboard
+---@field BP_GetSequenceTag_Interface:fun():ULuaArrayHelper
+---@field BP_GetTransform_Interface:fun():FTransform
+---@field EndActivityAvatarAdapt:fun(ActivityDisplayActor:AActor)
+---@field BeginActivityAvatarAdapt:fun(ActivityDisplayActor:AActor)
+---@field CheckCurrentStateIsEntry:fun():bool @生效范围：SC; 检查当前状态是否为状态机的入口状态; @return 是否为入口状态
+---@field SetCreateRelativeMoveMgr:fun()
+---@field GetAllSequenceResource:fun():ULuaArrayHelper
+---@field GetCurrentSequencePostion:fun():float
+---@field LevelSequencePlayerHasTag:fun(Tag:FString)
+---@field LevelSequencePlayerRemoveTag:fun(Tag:FString)
+---@field LevelSequencePlayerAddTag:fun(Tag:FString)
+---@field GetLevelSequencePlayer:fun():ULevelSequencePlayer
+---@field RemoveEventReceiver:fun(Object:UObject)
+---@field AddEventReceiver:fun(Object:UObject)
+---@field SetLevelSequenceTransformOrign:fun(Trasnfrom:FTransform)
+---@field GetBindingObject:fun(Binding:FMovieSceneObjectBindingID):ULuaArrayHelper
+---@field ResetBinding:fun(Binding:FMovieSceneObjectBindingID)
+---@field RemoveSequenceTag:fun(Tag:FString)
+---@field AddSequenceTag:fun(Tag:FString)
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field Resume:fun() @生效范围：S; 恢复当前状态的sequence的播放
+---@field Pause:fun() @生效范围：S; 暂停当前状态的sequence的播放
+---@field JumpToState:fun(StateName:FName,EnterTime:float,bPause:bool) @生效范围：S; 跳转到指定状态; @param StateName 要跳转的状态名; @param EnterTime 进入状态的时间; @param bPause 是否暂停
+---@field GetCurrentStateTime:fun():float @生效范围：SC; 获取进入当前状态后所经过的时间; @return 当前状态经过的时间
+---@field GetCurrentStateName:fun():FName @生效范围：SC; 获取当前状态名; @return 当前状态名
+---@field OnRep_AttachmentReplication_BP:fun()
+---@field GetRelativeMoveMgrComponent:fun():URelativeMoveMgrComponent
+---@field bAutoActiveArm bool
+---@field OnActivityActorChangeState ULuaMulticastDelegateOnActivityActorChangeState @ 状态变化事件委托;@param LeaveState 离开的状态 名;@param EnterState 进入的状态名
+---@field PlaybackSetting FActorPlaybackSetting
+---@field OnActorCustomStateChange ULuaMulticastDelegateOnActorCustomStateChange
+---@field ActivityAvatarAnimAdaptParamMap ULuaMapHelper
+---@field bOverrideTransform bool
+---@field StateMachineInfo ULuaArrayHelper
+---@field RestoreThreshold float
+---@field bForceAlwaysTick bool
+---@field bUseInstanceTimeRestore bool
+---@field bUseSureTimeRestore bool
+---@field bUseDSTransformOrgin bool
+---@field bAutoBindingSelfLevelSequnce bool
+---@field SequenceLoadingAppearance UClass
+---@field bUsePropertyFilter bool
+---@field bUseCompReplicatorOpt bool
+---@field CurrentTransform FTransform
+---@field CurrentIndex FActivityStateRep
+---@field SequenceWrapper FActivitySequenceWrapper
+---@field InstanceServerTime float
+---@field SceneCom USceneComponent
+---@field RelativeMoveMgrComp URelativeMoveMgrComponent
+---@field bEnableAttachmentReplication bool
+---@field bMarkClientSequenceTimeDirty bool
+---@field bAsNetContainer bool
+---@field CorrectPXTransUsingRemovePhysTargetFunction bool
+---@field bIsCreateRelativeMoveMgr bool
+---@field bKeepBase bool
+---@field ActorBlackboard UUAEBlackboard
+---@field ActorBlackboardParams ULuaArrayHelper
+---@field OnPlayerAttachedDelegate ULuaMulticastDelegateOnPlayerAttachedDelegate @ 角色Attach事件委托;@param Player Attach的角色
+---@field OnPlayerDettachedDelegate ULuaMulticastDelegateOnPlayerDettachedDelegate @ 角色Detach事件委托;@param Player Detach的角色
+---@field OnOBInDelegate ULuaMulticastDelegateOnOBInDelegate
+---@field OnOBOutDelegate ULuaMulticastDelegateOnOBOutDelegate
+---@field TlogEnterTime float
+---@field InteractObjectID int32
+---@field bNetUpdatePostNetReceive bool
+---@field ReplaceCustomNetRelevant TScriptInterface
+---@field AddtiveCustomNetRelevant ULuaArrayHelper
+---@field bNeedParentConsiderRelevant bool
+---@field bEnableChangeTickInterval bool
+---@field bEnableChangeComponentTick bool
+---@field DefaultObjectPoolSize int32
+---@field DefaultObjectPoolCleanupTime int32

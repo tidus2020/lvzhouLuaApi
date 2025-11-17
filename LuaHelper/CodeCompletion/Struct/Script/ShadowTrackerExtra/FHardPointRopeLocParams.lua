@@ -1,0 +1,3 @@
+---@class FHardPointRopeLocParams
+---@field EnterHPLoc ULuaArrayHelper
+---@field LeaveHPLoc ULuaArrayHelper

@@ -1,0 +1,9 @@
+---@class UActionConditionContainer:UObject
+---@field UndoAllAction:fun(InInstanceObj:UObject,InInteractingActor:AActor)
+---@field ExecuteCondition:fun(ConditionName:FName,InInstanceObj:UObject,InInteractingActor:AActor):bool
+---@field UndoAction:fun(ActionName:FName,InInstanceObj:UObject,InInteractingActor:AActor)
+---@field ExecuteAction:fun(ActionName:FName,InInstanceObj:UObject,InInteractingActor:AActor):bool
+---@field ActionsList ULuaArrayHelper
+---@field ConditionsList ULuaArrayHelper
+---@field InstancedNodeNameToMemoryMap ULuaMapHelper
+---@field InteractingActor AActor

@@ -1,0 +1,3 @@
+---@class AUAENetActor:AActor
+---@field AddToMRegionBasedNetConsideration:fun()
+---@field bNeedUpdateNetworkInfo bool

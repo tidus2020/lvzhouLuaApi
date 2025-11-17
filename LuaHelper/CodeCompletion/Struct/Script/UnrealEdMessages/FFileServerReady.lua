@@ -1,0 +1,3 @@
+---@class FFileServerReady
+---@field AddressList ULuaArrayHelper
+---@field InstanceId FGuid

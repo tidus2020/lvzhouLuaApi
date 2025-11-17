@@ -1,0 +1,4 @@
+---@class EMobileCSMQuality
+---@field NoFiltering int32
+---@field PCF_1x1 int32
+---@field PCF_2x2 int32

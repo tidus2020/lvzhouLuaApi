@@ -1,0 +1,7 @@
+---@class FNavigationFilterArea
+---@field AreaClass UClass
+---@field TravelCostOverride float
+---@field EnteringCostOverride float
+---@field bIsExcluded uint8
+---@field bOverrideTravelCost uint8
+---@field bOverrideEnteringCost uint8

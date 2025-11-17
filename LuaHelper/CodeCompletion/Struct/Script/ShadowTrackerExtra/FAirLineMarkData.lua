@@ -1,0 +1,6 @@
+---@class FAirLineMarkData
+---@field PlaneVelocity FVector
+---@field PlaneStartLoc FVector
+---@field PlaneEndLoc FVector
+---@field TotalPlayers ULuaArrayHelper
+---@field bForceShow bool

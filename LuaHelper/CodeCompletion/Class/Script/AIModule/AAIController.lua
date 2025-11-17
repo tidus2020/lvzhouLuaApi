@@ -1,0 +1,36 @@
+---@class AAIController:AController
+---@field GetAIPerceptionComponent:fun():UAIPerceptionComponent
+---@field GetPathFollowingComponent:fun():UPathFollowingComponent
+---@field OnGameplayTaskResourcesClaimed:fun(NewlyClaimed:FGameplayResourceSet,FreshlyReleased:FGameplayResourceSet)
+---@field K2_ClearFocus:fun()
+---@field GetFocusActor:fun():AActor
+---@field K2_SetFocus:fun(NewFocus:AActor)
+---@field K2_SetFocalPoint:fun(FP:FVector)
+---@field GetFocalPointOnActor:fun(Actor:AActor):FVector
+---@field GetFocalPoint:fun():FVector
+---@field UnclaimTaskResource:fun(ResourceClass:UClass)
+---@field ClaimTaskResource:fun(ResourceClass:UClass)
+---@field UseBlackboard:fun(BlackboardAsset:UBlackboardData,BlackboardComponent:UBlackboardComponent):bool,UBlackboardComponent
+---@field RunBehaviorTree:fun(BTAsset:UBehaviorTree):bool
+---@field SetMoveBlockDetection:fun(bEnable:bool)
+---@field GetImmediateMoveDestination:fun():FVector
+---@field HasPartialPath:fun():bool
+---@field GetMoveStatus:fun():EPathFollowingStatus
+---@field MoveToLocation:fun(Dest:FVector,AcceptanceRadius:float,bStopOnOverlap:bool,bUsePathfinding:bool,bProjectDestinationToNavigation:bool,bCanStrafe:bool,FilterClass:UClass,bAllowPartialPath:bool,bUseNavLink:bool):EPathFollowingRequestResult
+---@field MoveToActor:fun(Goal:AActor,AcceptanceRadius:float,bStopOnOverlap:bool,bUsePathfinding:bool,bCanStrafe:bool,FilterClass:UClass,bAllowPartialPath:bool):EPathFollowingRequestResult
+---@field OnUnpossess:fun(UnpossessedPawn:APawn)
+---@field OnPossess:fun(PossessedPawn:APawn)
+---@field bStopAILogicOnUnposses uint8
+---@field bLOSflag uint8
+---@field bSkipExtraLOSChecks uint8
+---@field bAllowStrafe uint8
+---@field bWantsPlayerState uint8
+---@field bSetControlRotationFromPawnOrientation uint8
+---@field PathFollowingComponent UPathFollowingComponent
+---@field BrainComponent UBrainComponent
+---@field PerceptionComponent UAIPerceptionComponent
+---@field ActionsComp UPawnActionsComponent
+---@field Blackboard UBlackboardComponent
+---@field CachedGameplayTasksComponent UGameplayTasksComponent
+---@field DefaultNavigationFilterClass UClass
+---@field ReceiveMoveCompleted ULuaMulticastDelegateReceiveMoveCompleted

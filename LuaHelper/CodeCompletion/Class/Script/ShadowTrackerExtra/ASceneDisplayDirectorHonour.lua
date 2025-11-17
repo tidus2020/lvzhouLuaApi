@@ -1,0 +1,3 @@
+---@class ASceneDisplayDirectorHonour:ASceneDisplayDirectorRep
+---@field GetGameModePlayerParamsFromPlayerKey:fun(InPlayerKey:uint32):FGameModePlayerParams
+---@field BP_OnActorChannelOpen:fun()

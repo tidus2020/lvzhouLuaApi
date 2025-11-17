@@ -1,0 +1,3 @@
+---@class FMultiReplacedSlotInfo
+---@field doReplaceSlot ULuaArrayHelper
+---@field beReplacedSlot int32

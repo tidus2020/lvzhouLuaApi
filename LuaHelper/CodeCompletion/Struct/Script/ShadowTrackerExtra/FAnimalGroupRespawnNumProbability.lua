@@ -1,0 +1,3 @@
+---@class FAnimalGroupRespawnNumProbability
+---@field AnimalNum uint32
+---@field Weight int32

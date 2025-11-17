@@ -1,0 +1,3 @@
+---@class AScreenshotFunctionalTestBase:AFunctionalTest
+---@field ScreenshotCamera UCameraComponent
+---@field ScreenshotOptions FAutomationScreenshotOptions

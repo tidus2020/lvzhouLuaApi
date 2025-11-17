@@ -1,0 +1,2 @@
+---@class FAxisBindingInfo
+---@field AxisName FName

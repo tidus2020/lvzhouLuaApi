@@ -1,0 +1,7 @@
+---@class UGameplayTask_SpawnActor:UGameplayTask
+---@field FinishSpawningActor:fun(WorldContextObject:UObject,SpawnedActor:AActor)
+---@field BeginSpawningActor:fun(WorldContextObject:UObject,SpawnedActor:AActor):bool,AActor
+---@field SpawnActor fun(TaskOwner:TScriptInterface,SpawnLocation:FVector,SpawnRotation:FRotator,Class:UClass,bSpawnOnlyOnAuthority:bool):UGameplayTask_SpawnActor
+---@field Success ULuaMulticastDelegateSuccess
+---@field DidNotSpawn ULuaMulticastDelegateDidNotSpawn
+---@field ClassToSpawn UClass

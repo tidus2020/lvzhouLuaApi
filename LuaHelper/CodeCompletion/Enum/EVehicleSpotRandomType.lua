@@ -1,0 +1,3 @@
+---@class EVehicleSpotRandomType
+---@field Vehicle_TotalCount int32
+---@field Vehicle_Probability int32

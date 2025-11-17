@@ -1,0 +1,11 @@
+---@class AVaultNavLinkProxy:ACustomNavLinkBase
+---@field VaultTarget AActor
+---@field LeftHighPoint FVector
+---@field RightHighPoint FVector
+---@field LeftMaxEmptyAreaDis float
+---@field RightMaxEmptyAreaDis float
+---@field CharacterTypeList ULuaArrayHelper
+---@field VaultNavLinkCharacterTypesFlag uint32
+---@field RelativeActor AActor
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator

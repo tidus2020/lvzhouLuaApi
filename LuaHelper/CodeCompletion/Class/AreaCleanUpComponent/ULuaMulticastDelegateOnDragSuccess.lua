@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDragSuccess
+---@field Add:fun(Callback:fun(ActorType:EAreaCleanupActorType,DraggedActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ActorType:EAreaCleanupActorType,DraggedActor:AActor),DelegateWrapper:UObject)

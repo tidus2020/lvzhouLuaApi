@@ -1,0 +1,7 @@
+---@class FDamageCauserSimpleVehicleInfo
+---@field VehicleType ESTExtraVehicleType
+---@field AssignCampId uint8
+---@field TeamID int32
+---@field VehicleUID int32
+---@field KillerUID uint64
+---@field WeaponType int32

@@ -1,0 +1,7 @@
+---@class FAnimNode_ObserveBone
+---@field BoneToObserve FBoneReference
+---@field DisplaySpace EBoneControlSpace
+---@field bRelativeToRefPose bool
+---@field Translation FVector
+---@field Rotation FRotator
+---@field Scale FVector

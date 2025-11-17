@@ -1,0 +1,3 @@
+---@class FUGCTakePhotoParam
+---@field CameraLocation FVector
+---@field CameraRotation FRotator

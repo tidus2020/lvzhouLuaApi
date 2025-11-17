@@ -1,0 +1,6 @@
+---@class FPeakDisplayInfo
+---@field PlayerUID FString
+---@field PlayerName FString
+---@field Gender int32
+---@field PlatformGender int32
+---@field bVisible bool

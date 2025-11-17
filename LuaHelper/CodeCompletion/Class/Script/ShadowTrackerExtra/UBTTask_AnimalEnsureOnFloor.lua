@@ -1,0 +1,4 @@
+---@class UBTTask_AnimalEnsureOnFloor:UBTTaskNode
+---@field bProjectToNavmesh bool
+---@field NavRandomRadius float
+---@field MinDragZThreshold float

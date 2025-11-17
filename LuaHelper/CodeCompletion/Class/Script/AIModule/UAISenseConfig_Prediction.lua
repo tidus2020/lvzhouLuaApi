@@ -1,0 +1,1 @@
+---@class UAISenseConfig_Prediction:UAISenseConfig

@@ -1,0 +1,2 @@
+---@class UTireType:UDataAsset
+---@field FrictionScale float

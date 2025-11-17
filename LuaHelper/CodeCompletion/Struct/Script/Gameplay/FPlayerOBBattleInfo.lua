@@ -1,0 +1,9 @@
+---@class FPlayerOBBattleInfo
+---@field BattleMode int32
+---@field ValidBattleInfo bool
+---@field GameCount int32
+---@field WinCount int32
+---@field TopTenCount int32
+---@field KillNum int32
+---@field KDNum FString
+---@field TopSegmentTimes int32

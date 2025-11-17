@@ -1,0 +1,28 @@
+---@class AElectricMusic:AActivityBaseActor
+---@field IsGameEnd:fun():bool
+---@field IsDropItemOrdinary:fun():bool
+---@field IsDropItemAdvanced:fun():bool
+---@field IsPlaying:fun():bool
+---@field IsStartToPlay:fun():bool
+---@field IsStartState:fun():bool
+---@field OnRep_MoveDuration:fun()
+---@field OnRep_ElecGameState:fun()
+---@field OnJoinPlayer:fun(PC:AUAEPlayerController,SeatIndex:int32)
+---@field OnGameStarted:fun()
+---@field PlayBrokenEffect:fun(PS:UParticleSystem,MoveNoteActor:FMoveNoteActor)
+---@field GetCenterLocation:fun():FVector
+---@field SplineList ULuaArrayHelper
+---@field NoteActorClass ULuaArrayHelper
+---@field NoteMesh ULuaArrayHelper
+---@field MSE UMusicServerElec
+---@field FreeActor ULuaMapHelper
+---@field MoveActorList ULuaArrayHelper
+---@field ElecGameState EElecMusicState
+---@field MoveDuration float
+---@field SeatList ULuaArrayHelper
+---@field PS_Brokens ULuaArrayHelper
+---@field curve UCurveFloat
+---@field IconID int32
+---@field MusicClientCompClass UClass
+---@field AreaRadius float
+---@field SeatHitCount ULuaMapHelper

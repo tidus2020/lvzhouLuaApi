@@ -1,0 +1,9 @@
+---@class ATlogTriggerBox:ATriggerBox
+---@field bIsActivityEvent bool
+---@field ActivityEventExtraParams FTlogBoxExtraParams
+---@field PlayerEnterID int32
+---@field PlayerLandedID int32
+---@field PlayerDeadID int32
+---@field PlayerList ULuaArrayHelper
+---@field PlayerEnterTime ULuaMapHelper
+---@field MasterTlogBox ATlogTriggerBox

@@ -1,0 +1,2 @@
+---@class ALightningActor:AActor
+---@field LightningComponent ULightningComponent

@@ -1,0 +1,5 @@
+---@class EViewBindingMemberType
+---@field None int32
+---@field Variable int32
+---@field Function int32
+---@field Event int32

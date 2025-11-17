@@ -1,0 +1,22 @@
+---@class ALobbyMultiEmoteDirector:AActor
+---@field SetFinishCallbackArgs:fun(InDstTag:FString,InInviterUid:FString,InInviteeUid:ULuaArrayHelper,InEmoteHandleID:int32,InPlayIgnoreAnimation:bool)
+---@field StopMultiEmoteAction:fun():bool
+---@field ExecuteMultiEmoteAction:fun():bool
+---@field ResetData:fun()
+---@field AddCharacterAndEmoteHandle:fun(LocationKey:EDuoActionPerformanceLocation,InCharacter:AActor,InEmoteHandle:UBackpackEmoteHandle)
+---@field SetEmoteHandle:fun(InEmoteID:int32,InEmoteHandle:UBackpackEmoteHandle):bool
+---@field EmoteHandleID int32
+---@field MultiEmoteHandle UBackpackEmoteHandle
+---@field LevelSeqConfig FLobbyMultiEmoteLevelSequenceConfig
+---@field EmoteCharacterData ULuaArrayHelper
+---@field FinishCallbackArgs FLobbyMultiEmoteFinishCallbackArgs
+---@field OnMultiEmoteEnd ULuaMulticastDelegateOnMultiEmoteEnd
+---@field AsyncLoadIndex int32
+---@field SequenceActor ALevelSequenceActor
+---@field SequencePlayer ULevelSequencePlayer
+---@field MultiEmoteActor ALobbyMultiEmoteActor
+---@field LobbyAnchorActor AActor
+---@field MultiEmoteLevelSequence ULevelSequence
+---@field PlayAnimationNum int32
+---@field ReadyToPlayAnimationNum int32
+---@field Status ELobbyMultiEmoteStatus

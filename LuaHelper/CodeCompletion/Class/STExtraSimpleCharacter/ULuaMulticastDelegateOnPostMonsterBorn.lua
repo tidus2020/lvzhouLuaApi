@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostMonsterBorn
+---@field Add:fun(Callback:fun(Monster:ASTExtraSimpleCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Monster:ASTExtraSimpleCharacter),DelegateWrapper:UObject)

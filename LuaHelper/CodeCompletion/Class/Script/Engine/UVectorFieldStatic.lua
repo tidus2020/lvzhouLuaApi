@@ -1,0 +1,6 @@
+---@class UVectorFieldStatic:UVectorField
+---@field SizeX int32
+---@field SizeY int32
+---@field SizeZ int32
+---@field SourceFilePath_DEPRECATED FString
+---@field AssetImportData UAssetImportData

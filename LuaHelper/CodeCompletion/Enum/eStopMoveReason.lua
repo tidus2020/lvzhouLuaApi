@@ -1,0 +1,5 @@
+---@class eStopMoveReason
+---@field Default int32
+---@field Turning int32
+---@field Tag int32
+---@field CustomMoveMode int32

@@ -1,0 +1,5 @@
+---@class FPSCDebugEvent
+---@field CurrentRad float
+---@field ScannedPlayers ULuaArrayHelper
+---@field Center FVector
+---@field RadIncreament float

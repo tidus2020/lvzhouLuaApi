@@ -1,0 +1,5 @@
+---@class FReplayParser_AssistInfo
+---@field EventTime float
+---@field UID FString
+---@field TID FString
+---@field VID uint64

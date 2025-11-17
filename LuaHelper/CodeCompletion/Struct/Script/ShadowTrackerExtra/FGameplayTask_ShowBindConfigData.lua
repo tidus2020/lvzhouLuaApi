@@ -1,0 +1,4 @@
+---@class FGameplayTask_ShowBindConfigData
+---@field TransformSceneSelector FSceneComponentSelector
+---@field AttachSceneSelector FSceneComponentSelector
+---@field TypedBindings ULuaMapHelper

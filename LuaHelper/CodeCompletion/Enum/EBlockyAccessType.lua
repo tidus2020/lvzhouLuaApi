@@ -1,0 +1,5 @@
+---@class EBlockyAccessType
+---@field EBAT_Global int32
+---@field EBAT_Canvas int32
+---@field EBAT_Local int32
+---@field EBAT_CallBack int32

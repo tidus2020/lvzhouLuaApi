@@ -1,0 +1,5 @@
+---@class FCarRacingCheckpointGraphNode
+---@field CheckpointActor ACarRacingCheckpointActor
+---@field CheckpointID int32
+---@field PrevNodes ULuaArrayHelper
+---@field NextNodes ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FWidgetTypePosKey
+---@field WidgetTypePos ULuaArrayHelper

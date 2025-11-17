@@ -1,0 +1,12 @@
+---@class FAtmospherePrecomputeParameters
+---@field DensityHeight float
+---@field DecayHeight_DEPRECATED float
+---@field MaxScatteringOrder int32
+---@field TransmittanceTexWidth int32
+---@field TransmittanceTexHeight int32
+---@field IrradianceTexWidth int32
+---@field IrradianceTexHeight int32
+---@field InscatterAltitudeSampleNum int32
+---@field InscatterMuNum int32
+---@field InscatterMuSNum int32
+---@field InscatterNuNum int32

@@ -1,0 +1,9 @@
+---@class EVHSeatSpecialType
+---@field EVHSeatSpecial_Common int32
+---@field EVHSeatSpecial_Narrow int32
+---@field EVHSeatSpecial_OutLeft int32
+---@field EVHSeatSpecial_OutRight int32
+---@field EVHSeatSpecial_Horse int32
+---@field EVHSeatSpecial_FreeFiringLeftSeat int32
+---@field EVHSeatSpecial_FreeFiringRightSeat int32
+---@field EVHSeatSpecial_Max int32

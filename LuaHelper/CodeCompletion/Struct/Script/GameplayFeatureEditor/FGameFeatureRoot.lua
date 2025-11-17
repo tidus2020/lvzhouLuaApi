@@ -1,0 +1,4 @@
+---@class FGameFeatureRoot
+---@field Class UClass
+---@field FeatureNodesList ULuaArrayHelper
+---@field FeatureContainerNodesList ULuaArrayHelper

@@ -1,0 +1,25 @@
+---@class UVehicleRecoverSkillComponent:UVehicleSkillBaseComponent
+---@field OnRep_CanHeal:fun()
+---@field OnRep_SkillCDTimer:fun()
+---@field DoRspHealVehicle:fun(Code:EVehicleSkillErrorCode)
+---@field RspHealVehicle:fun(Code:EVehicleSkillErrorCode)
+---@field ReqHealVehicle:fun()
+---@field TryHealVehicle:fun():bool
+---@field bIsHealByRatio bool
+---@field HealHPRate float
+---@field HealHP float
+---@field HealDuration float
+---@field HealInterval float
+---@field SkillCD float
+---@field ShowCDTolerance float
+---@field ReportHealSuccessTaskID int32
+---@field RepairSkillAkEvent UAkAudioEvent
+---@field ValidHealTimes int32
+---@field HealTimer float
+---@field bCanHeal bool
+---@field bIsHealing bool
+---@field RunSkillCount int32
+---@field RealRecoverHP float
+---@field SkillCDTimer float
+---@field OnRecoverSkillRunSuccess ULuaMulticastDelegateOnRecoverSkillRunSuccess
+---@field OnVehicleRecoverSkillCDTimerUpdate ULuaMulticastDelegateOnVehicleRecoverSkillCDTimerUpdate

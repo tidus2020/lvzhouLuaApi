@@ -1,0 +1,1 @@
+---@class UUTSkillCD_CastEnergyByOwner:UUTSkillCDBase

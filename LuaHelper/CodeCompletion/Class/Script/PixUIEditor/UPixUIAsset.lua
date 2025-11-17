@@ -1,0 +1,2 @@
+---@class UPixUIAsset:UObject
+---@field NeedPfbsData bool

@@ -1,0 +1,12 @@
+---@class UBTTask_FindWayPointTDM:UBTTaskNode
+---@field InIsReverseKey FBlackboardKeySelector
+---@field OutMoveLocationKey FBlackboardKeySelector
+---@field AcceptRadius float
+---@field MaxRandIterTimes uint8
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float
+---@field IgnorePointDistance float
+---@field bCheckReverse bool
+---@field ForceForwardIndexList ULuaArrayHelper
+---@field ForceReverseIndexList ULuaArrayHelper
+---@field bCheckPoisonCircleReverse bool

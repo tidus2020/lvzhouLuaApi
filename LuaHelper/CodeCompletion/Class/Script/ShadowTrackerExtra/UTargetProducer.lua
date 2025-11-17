@@ -1,0 +1,13 @@
+---@class UTargetProducer:UObject
+---@field SetTargetFilter:fun(InFilterCampRelations:ULuaArrayHelper,InFilterEntityTypeTags:FGameplayTagContainer,InFilterIncludeTags:FGameplayTagContainer,InFilterExcludeTags:FGameplayTagContainer)
+---@field GetOwnerActor:fun():AActor
+---@field IGenericCharacter TScriptInterface
+---@field IsEnableGizmos bool
+---@field DrawRangeLimitColor FColor
+---@field DrawRangeLimitOffset FVector
+---@field FilterCampRelations ULuaArrayHelper
+---@field FilterEntityTypeTags FGameplayTagContainer
+---@field FilterIncludeTags FGameplayTagContainer
+---@field FilterExcludeTags FGameplayTagContainer
+---@field LockTargetRange float
+---@field RangeLimit float

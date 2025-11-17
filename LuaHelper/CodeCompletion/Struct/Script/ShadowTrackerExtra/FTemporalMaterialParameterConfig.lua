@@ -1,0 +1,4 @@
+---@class FTemporalMaterialParameterConfig
+---@field bUseTemporalMaterialParameter bool
+---@field IdleConfig ULuaArrayHelper
+---@field SpecificEmoteConfig ULuaArrayHelper

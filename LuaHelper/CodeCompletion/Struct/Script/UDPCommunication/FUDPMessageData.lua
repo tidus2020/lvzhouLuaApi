@@ -1,0 +1,2 @@
+---@class FUDPMessageData
+---@field Messages ULuaArrayHelper

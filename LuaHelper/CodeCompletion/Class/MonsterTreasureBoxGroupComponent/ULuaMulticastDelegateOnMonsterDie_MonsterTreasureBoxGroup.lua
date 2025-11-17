@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMonsterDie_MonsterTreasureBoxGroup
+---@field Add:fun(Callback:fun(MonsterTreasureBoxGroupName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MonsterTreasureBoxGroupName:FString),DelegateWrapper:UObject)

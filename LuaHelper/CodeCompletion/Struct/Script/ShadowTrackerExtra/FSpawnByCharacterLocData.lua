@@ -1,0 +1,6 @@
+---@class FSpawnByCharacterLocData
+---@field SpawnRandomDistance int32
+---@field NoAIAttackTimeDelt int32
+---@field DistanceNoEnemy int32
+---@field HpPercentage int32
+---@field MaxSpawnNum int32

@@ -1,0 +1,5 @@
+---@class EInteractionDataType
+---@field TraceInteract int32
+---@field FuzzyPickup int32
+---@field ExtraInteract int32
+---@field UnKnown int32

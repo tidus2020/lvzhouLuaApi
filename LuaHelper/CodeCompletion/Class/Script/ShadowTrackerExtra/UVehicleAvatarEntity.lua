@@ -1,0 +1,17 @@
+---@class UVehicleAvatarEntity:UAvatarEntity
+---@field ApplayParticles:fun()
+---@field OnVehicleBroken:fun()
+---@field ApplySubAnimation:fun()
+---@field ApplyAnimation:fun()
+---@field ApplyMaterial:fun()
+---@field RefreshRenderMesh:fun(SoftPath:FSoftObjectPath,MeshMode:EVehicleMeshMode):FSoftObjectPath
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field ApplyMeshCompCollision:fun()
+---@field ReleaseAvatarBehaviorFeature:fun()
+---@field InitAvatarBehaviorFeature:fun()
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field EnterLogicPipeline:fun()
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field Init:fun(InSlotID:int32,InSubSlotID:int32,AvatarComp:UAvatarComponent)
+---@field VehicleAvatarComp UVehicleAvatarComponent

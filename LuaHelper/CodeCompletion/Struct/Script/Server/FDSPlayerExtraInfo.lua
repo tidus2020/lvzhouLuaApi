@@ -1,0 +1,19 @@
+---@class FDSPlayerExtraInfo
+---@field PlayerType FString
+---@field LiveID FString
+---@field LiveType int32
+---@field LimitItemList ULuaArrayHelper
+---@field AreaID int8
+---@field PlatID int8
+---@field OSType int32
+---@field CurModeRating int32
+---@field ChangedNameByDS bool
+---@field CampID uint8
+---@field bIsCampModeCaptain bool
+---@field HomeID uint64
+---@field HomeCoinList ULuaArrayHelper
+---@field StoreID uint64
+---@field PickGambleAirdropExpireTS int64
+---@field KoiHouseMakeWishesTimes int32
+---@field HomeRelation int32
+---@field TimeLimitItemWhite bool

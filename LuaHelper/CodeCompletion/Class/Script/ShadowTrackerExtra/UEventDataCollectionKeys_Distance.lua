@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_Distance:UEventDataCollectionKeys
+---@field GetDistance fun(ReturnValue:FString)

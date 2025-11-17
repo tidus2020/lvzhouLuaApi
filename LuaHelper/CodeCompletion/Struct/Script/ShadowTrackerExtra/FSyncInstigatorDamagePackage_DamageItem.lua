@@ -1,0 +1,3 @@
+---@class FSyncInstigatorDamagePackage_DamageItem
+---@field Damage float
+---@field Flag EDamageEventFlags

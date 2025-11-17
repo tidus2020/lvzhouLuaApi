@@ -1,0 +1,2 @@
+---@class FConstructionSceneData
+---@field InstanceMap ULuaMapHelper

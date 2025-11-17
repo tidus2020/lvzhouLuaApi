@@ -1,0 +1,369 @@
+---@class AUAEPlayerState:APlayerState
+---@field GetTeamBattleResultGenItems:fun():FBattleResultGenItemData
+---@field GetTeamBattleResultGenItemCount:fun(TypeSpecificID:int32):int32
+---@field DeleteTeamBattleResultGenItem:fun(TypeSpecificID:int32,Count:int32)
+---@field AddTeamBattleResultGenItem:fun(TypeSpecificID:int32,Count:int32)
+---@field GetPlayerBattleResultGenItems:fun():ULuaMapHelper
+---@field GetPlayerBattleResultGenItemCount:fun(TypeSpecificID:int32):int32
+---@field DeletePlayerBattleResultGenItem:fun(TypeSpecificID:int32,Count:int32)
+---@field AddPlayerBattleResultGenItem:fun(TypeSpecificID:int32,Count:int32)
+---@field OnRep_EnableNewFPPMode:fun()
+---@field CheckToRecordDeadTime:fun():bool
+---@field GetInValidCircleFixedRevivalLoc:fun():FVector
+---@field GetPlayerLocation:fun():FVector
+---@field IsPlayerReconnected:fun():bool
+---@field IsPlayerLostConnection:fun():bool
+---@field ServerSetCampToolNumValue:fun(count:int32)
+---@field ClientSetCampToolNumValue:fun(count:int32)
+---@field OnRep_UGCPlayerInfo:fun()
+---@field OnRep_LeaveScenePos:fun()
+---@field SetRealTimeOrder:fun(InOrder:int32)
+---@field OnRep_PlayerCurWeaponRecord:fun()
+---@field OnShieldTakeDamage:fun(Shield:AActor,Damage:float)
+---@field Client_ResponseKillThanks:fun(Context:FRequestResponseKillThanksContext)
+---@field Server_KillThanksTo:fun(Context:FRequestResponseKillThanksContext)
+---@field CanKillThanksTo:fun(Context:FRequestResponseKillThanksContext):bool
+---@field Client_ResponseCanShowKillThanksUI:fun(Context:FRequestResponseCanShowKillThanksUIContext)
+---@field Server_RequestCanShowKillThanksUI:fun(Context:FRequestResponseCanShowKillThanksUIContext)
+---@field ParseKillFlowIntoArray:fun(RecorIndex:int32):ULuaArrayHelper
+---@field RefreshWeaponDamageRecordList:fun()
+---@field GetPlatID:fun():int32
+---@field OnRep_AreaID:fun()
+---@field GetAreaID:fun():int32
+---@field GetAliveTeammates:fun():ULuaArrayHelper
+---@field ReportClientNetStateInfo:fun(FPS:float)
+---@field ClientRPC_ClientRespawnCompleteForReplay:fun()
+---@field IsCollectedEventMatchingType:fun(EventId:uint8):bool
+---@field SetLogOutStamp:fun(Stamp:FString)
+---@field AddGiftReceivedData:fun(SenderPlayerState:AUAEPlayerState,GiftID:int32,Count:int32)
+---@field AddGiftSentData:fun(ReceiverPlayerState:AUAEPlayerState,GiftID:int32,Count:int32)
+---@field OnRep_CanBeWatchedByOB:fun()
+---@field OnRep_Owner:fun()
+---@field OnRep_Assists:fun()
+---@field OnRep_WolfKillNumChange:fun()
+---@field OnRep_PlayerKillsChange:fun()
+---@field OnRep_UDPSenderAddress:fun()
+---@field IsRobotMember:fun(memberID:int32):bool
+---@field GetUserIDByMemberID:fun(memberID:int32):uint32
+---@field ServerSetShowNicknameValue:fun(flag:bool)
+---@field ClientSetShowNicknameValue:fun(flag:bool)
+---@field SetGVMemberIDServerCall:fun(memberID:int32)
+---@field SetGVMemberID:fun(memberID:int32)
+---@field OnRep_WeaponSkinHistoryKillCounter:fun()
+---@field IsEscapeReasonable:fun():bool
+---@field CollectTrainingStatisticsData:fun()
+---@field GetTrainingStatisticsData:fun():FTrainingStatisticsData
+---@field GetTeammateBattleResultData_Hero:fun():FTeammateHeroData
+---@field GetHunterRevivalDataFlow:fun():FHunterRevivalDataFlow
+---@field GetPlayerBattleResultData_GunMaster:fun(Reason:FString):FGameModePlayerBattleResultData_GunMaster
+---@field GetPlayerBattleResultData_BountyHunter:fun():FGameModePlayerBattleResultData_BountyHunter
+---@field GetPlayerBattleResultData_Hero:fun():FGameModePlayerBattleResultData_Hero
+---@field GetPlayerFlowResultData:fun():FGameModePlayerFlowResultData
+---@field GetPlayerBattleResultData_SuperCold:fun():FGameModePlayerBattleResultData_SuperCold
+---@field GetBackpackLobbyItem:fun():ULuaMapHelper
+---@field OnPostGetPlayerBattleResultData:fun(data:FGameModePlayerBattleResultData)
+---@field GetPlayerBattleResultData:fun():FGameModePlayerBattleResultData
+---@field GetTeammateBattleResultData:fun():FGameModeTeammateBattleResultData
+---@field OnRep_UseVoiceChange:fun()
+---@field OnRep_RobotVoiceMemberId:fun()
+---@field OnRep_MemberIdInVoiceRoom:fun()
+---@field OnRep_ShowNicknameChange:fun()
+---@field ReportActivityEventDataExt:fun(EventID:int32,InCount:int32,ExtraParam:int32,Loc:FVector,Str:FString)
+---@field ReportActivityEventData:fun(InEventType:FTLog_ActivityEventType,InCount:int32)
+---@field ChangeCollectItemRecord:fun(InItemID:int32,InNewState:bool)
+---@field OnRep_CollectItemRecord:fun()
+---@field ReportLandArea:fun(TouchDownArea:int32)
+---@field ReportLandLocType:fun(TouchDownLocType:int32,TouchDownLocName:FString)
+---@field ReportSpecialCollection:fun(ItemID:int32,Count:int32)
+---@field ReportTriggerAreaData:fun(TriggerAreaType:uint8,TriggerAreaID:int32)
+---@field ReportSecretAreaID:fun(SecretAreaID:int32)
+---@field ReportTaskExtInfo:fun(TaskID:int32,ExtInfo:FString)
+---@field OnReportTaskData:fun(TaskID:int32)
+---@field ReportTaskData:fun(TaskID:int32,Process:int32,IsCumulative:bool)
+---@field IsSpecialPickItem:fun(ItemID:int32):bool
+---@field IsSpecialPickItemCollectionCompleted:fun(ItemID:int32):bool
+---@field OnReportSpecificBulletUsed:fun(ItemID:int32,Count:int32)
+---@field RecordCharmRankInfo:fun(RankIndex:uint8)
+---@field RecordUseDragonBoat:fun(UseDragonBoatId:uint32)
+---@field RecordUseHelicoper:fun(UseHelicoperId:uint32)
+---@field AddGrenadeDamageAmount:fun(GrenadeID:int32,InDamageAmount:float)
+---@field AddGrenadeKillNum:fun(GrenadeID:int32,KillNum:int32)
+---@field AddWeaponDamageAmount:fun(WeaponID:int32,InDamageAmount:float)
+---@field AddWeaponKillNum:fun(WeaponID:int32,KillNum:int32)
+---@field GetActivityEventTimes:fun(EventID:int32):int32
+---@field GetCharmRankIndex:fun():int32
+---@field GetTriggerTimesByAreaID:fun(AreaID:int32):int32
+---@field GetTriggerTimesByAreaType:fun(AreaType:int32):int32
+---@field IsAlive:fun():bool
+---@field OnRep_MatchLabel:fun()
+---@field OnRep_IsBanPublicMic:fun()
+---@field OnRep_PrivacyDetail:fun()
+---@field ModifyMapMarkParticleActor:fun()
+---@field IsTeamMate:fun(PlayerState:AUAEPlayerState):bool
+---@field OnRep_HasSendTeamBattleResult:fun()
+---@field OnRep_TeamID:fun()
+---@field OnRep_imprint_info:fun()
+---@field OnRep_LiveStatus:fun()
+---@field OnPlayerControllerReady:fun(InPC:AUAEPlayerController)
+---@field OnRep_ChangedNameByDS:fun()
+---@field OnRep_RemarkName:fun()
+---@field OnRep_TopSegmentTimes:fun()
+---@field OnRep_OpenID:fun()
+---@field OnRep_UID:fun()
+---@field GetInt64UID:fun():int64
+---@field GetTypeChatCount:fun():int32
+---@field GetInt64PlayerKey:fun():int64
+---@field GetPlayerKey:fun():FString
+---@field ReceiveInitWithExtraParams:fun(Params:FGameModePlayerExtraParams)
+---@field ReceiveInitWithParams:fun(Params:FGameModePlayerParams)
+---@field IsPureSpectator:fun():bool
+---@field binitializedData bool
+---@field PlayerRestartConfig FPlayerRestartConfig
+---@field ProneTime float
+---@field BeInWaterTime float
+---@field SwimmingDistance float
+---@field marchDistance float
+---@field MarchTime float
+---@field travelDistance float
+---@field driveDistance float
+---@field destroyVehicleNum int32
+---@field rescueTimes int32
+---@field bIgnoreCampRescue bool
+---@field RescueStartCnt int32
+---@field NightMarchDistance float
+---@field KillWolfNum int32
+---@field GVMemberID int32
+---@field bIsPureSpectator bool
+---@field PlayerType FName
+---@field FinalTeamleaderUID uint64
+---@field PlayerKey uint32
+---@field RealPlayerName FString
+---@field UID uint64
+---@field PlayerUID FString
+---@field PlayerOpenID FString
+---@field bAIPlayer bool
+---@field IconURL FString
+---@field Gender int32
+---@field PlayerLevel int32
+---@field SegmentLevel int32
+---@field TopSegmentTimes int32
+---@field CurModeRating int32
+---@field OnTopSegmentTimesChange ULuaMulticastDelegateOnTopSegmentTimesChange
+---@field RemarkName FString
+---@field ChangedNameByDS bool
+---@field LiveID FString
+---@field LiveType int32
+---@field imprint_info int32
+---@field AvatarBoxId int32
+---@field TeamID int32
+---@field IdxInTeam uint8
+---@field bHasSendTeamBattleResult bool
+---@field bIsPureWatcherReplay bool
+---@field RoomTeammatesID uint64
+---@field bForbidReportTeammate bool
+---@field ReportUncivilizedCount int32
+---@field bWarningForUncivilizedBehavior bool
+---@field RemainTeammateHurtCount int32
+---@field RemainTeammateKillCount int32
+---@field RemainTeammateCarInterruptSaveCount int32
+---@field OnTeamIDChange ULuaMulticastDelegateOnTeamIDChange
+---@field OnLiveStatusChange ULuaMulticastDelegateOnLiveStatusChange
+---@field UDPSenderAddress FString
+---@field PlayerBornPointID int32
+---@field Kills int32
+---@field LastHitted AActor
+---@field Assists int32
+---@field PlatformGender uint8
+---@field bIsFireworksActOpen bool
+---@field MatchLabel int32
+---@field IsBanPublicMic bool
+---@field JumpSegmentID int32
+---@field PrivacyDetail FPrivacyProtectDetail
+---@field OnPrivacyDataReady ULuaMulticastDelegateOnPrivacyDataReady
+---@field Killer uint32
+---@field KillerName FString
+---@field HitdownPlayersInfoData ULuaArrayHelper
+---@field HitDownOther int32
+---@field is_regress int8
+---@field not_counter_ai int8
+---@field KillerWeaponId int32
+---@field KillerDistance float
+---@field KillerMLPlayerType int32
+---@field KnockDownMLPlayerType int32
+---@field KilledByMLAI bool
+---@field ShootWeaponShotNum int32
+---@field OnAddWeaponShootNum ULuaMulticastDelegateOnAddWeaponShootNum
+---@field ShootWeaponShotAndHitPlayerNum int32
+---@field HeadShotNum int32
+---@field HealTimes int32
+---@field DamageAmount float
+---@field DamageAmountExceptAI float
+---@field ShootWeaponDamageAmount float
+---@field HealAmount float
+---@field WeaponKillsMap ULuaMapHelper
+---@field WeaponSkinHistoryKillCounter ULuaMapHelper
+---@field RepWeaponSkinHistoryKillCounter ULuaArrayHelper
+---@field KillFlow ULuaArrayHelper
+---@field suitSkinFlow FSuitSkinFlow
+---@field TLog_PickUpItemFlowData ULuaArrayHelper
+---@field UseItemFlow ULuaArrayHelper
+---@field TLog_PropEquipUnequipFlowData ULuaArrayHelper
+---@field OutsideBlueCircleTime float
+---@field TotalBlueCircleTime float
+---@field VehicleDriveDisDataArray ULuaArrayHelper
+---@field FirstOpenedTombBoxNum int32
+---@field FirstOpenedAirDropBoxNum int32
+---@field FirstOpenedMonsterTombBoxNum int32
+---@field PickupMonsterTombBoxNum int32
+---@field FirstOpenedSuperWeaponBoxNum int32
+---@field HitEnemyHeadAmount float
+---@field BuildFlow ULuaArrayHelper
+---@field DestroyShelterFlow ULuaArrayHelper
+---@field ZombieKilledUsingTraps int32
+---@field HitShelterDamage float
+---@field ShelterTakeDamage float
+---@field PlayerSetLevel int32
+---@field PlayerSetExp float
+---@field FlareGunReport FFlareGunReport
+---@field LandLocation FVector
+---@field bHasPopupTopFiveTips bool
+---@field TopFiveTipsUseResponse int32
+---@field SignalHealAmount float
+---@field SignalHealCount int32
+---@field DeadLocation FVector
+---@field DeadDamangeType FString
+---@field DeadTimeStr FString
+---@field DeadTime FDateTime
+---@field DeadTimeUnixTimestampMS int64
+---@field LeftAlivePlayersWhenDead int32
+---@field DeadTimes int32
+---@field KillerUIDs ULuaArrayHelper
+---@field KillersInfo ULuaArrayHelper
+---@field BeDownTimes int32
+---@field KnockDownTimes int32
+---@field GeneralKnockDownTimes int32
+---@field TerminateTeamKillNum int32
+---@field CurBeKnockDownPlayer uint32
+---@field BeSavedTimes int32
+---@field BeSavedStartTimes int32
+---@field EquipmentData FEquipmentData
+---@field TotalScore int32
+---@field bIsGameTerminator bool
+---@field GamePlayingTime int32
+---@field ObserverTime int32
+---@field TouchDownAreaID int32
+---@field TouchDownLocTypeID int32
+---@field TouchDownObjectName FString
+---@field CompletedTaskList ULuaArrayHelper
+---@field SpecialCollectionList ULuaArrayHelper
+---@field WeaponDamageRecordList ULuaArrayHelper
+---@field SecretAreaIDList ULuaArrayHelper
+---@field CollectItemRecord ULuaArrayHelper
+---@field DrivingHelicopterTime float
+---@field InHelicopterTime float
+---@field RevivalNum int32
+---@field BeRevivedNum int32
+---@field SelfRevivedNum int32
+---@field KillNumInVehicle int32
+---@field KillPlayerNum int32
+---@field KillPlayerNum_Logical int32
+---@field KillAINum int32
+---@field KillAINum_Logical int32
+---@field KOMLAINum int32
+---@field KillMLAINum int32
+---@field TotalSprintDistance float
+---@field TotalBeenDamageAmount float
+---@field TotalBeenDamageAmountByAI float
+---@field DestroyVehicleWheelNum float
+---@field BreakDoorNum int32
+---@field OnBreakDoor ULuaMulticastDelegateOnBreakDoor
+---@field AreaTriggerRecordList ULuaArrayHelper
+---@field UseSpecificBulletFlow ULuaArrayHelper
+---@field ActivityEventRecordList ULuaArrayHelper
+---@field WeaponLobbyInitialData FWeaponLobbyInitialData
+---@field WeaponCreateStuckAutoRecoverNum int32
+---@field DestroyVehicleFlow ULuaArrayHelper
+---@field UseHelicoperNum int32
+---@field UseHelicoperDistance float
+---@field UseDragonBoatNum int32
+---@field CharmRankIndex uint8
+---@field UseHelicoperRecord ULuaSetHelper
+---@field TotalDamageShieldTake float
+---@field GlidingDistance float
+---@field BreakGlassNum int32
+---@field OnBreakGlass ULuaMulticastDelegateOnBreakGlass
+---@field SlidingTackleNum int32
+---@field ClimbObstacleNum int32
+---@field FireworksRedpackData ULuaMapHelper
+---@field WeaponDamageKillDataMap ULuaMapHelper
+---@field GrenadeDamageKillDataMap ULuaMapHelper
+---@field EmoteAnimIDataArray ULuaArrayHelper
+---@field showNickname bool
+---@field MemberIdInVoiceRoom int32
+---@field RobotVoiceMemberId int32
+---@field bUseVoiceChange bool
+---@field PlayerVoiceEnable bool
+---@field FollowState int32
+---@field InviteTimes int32
+---@field NoFollowState bool
+---@field bCanBeWatchedByFriend bool
+---@field bCanBeWatchedByOB bool
+---@field OpnedMosnterBoxNum int32
+---@field IsInspector bool
+---@field IsOnline bool
+---@field LogoutTimeStamp FString
+---@field OnWolfKillNumChange ULuaMulticastDelegateOnWolfKillNumChange
+---@field GiftSentData ULuaArrayHelper
+---@field GiftReceivedData ULuaArrayHelper
+---@field InactiveZombieCount int32
+---@field DeactiveZombieCount int32
+---@field bCollectedEventDataReportingEnabled bool
+---@field CollectedEventType int32
+---@field bLiveVideoReplay bool
+---@field bLiveSecurityReplay bool
+---@field bNeedLiveReplayParser bool
+---@field bNeedCampLiveReplay bool
+---@field CollectedEventTable UUAEDataTable
+---@field bCollectedEVLiveEventDataReportingEnabled bool
+---@field ClientFPS float
+---@field ServerFPS float
+---@field InLostPacketRate float
+---@field OutLostPacketRate float
+---@field GameBaseInfo FGameBaseInfo
+---@field AreaID int8
+---@field PlatID int8
+---@field PlayerLandedTimeStamp float
+---@field Promotion int32
+---@field IsRescueAllTeam bool
+---@field PendingBecomeRescuer bool
+---@field KillKingNum int32
+---@field MutualAid ULuaMapHelper
+---@field WhoRescuedMe ULuaMapHelper
+---@field IRescuedWhom ULuaMapHelper
+---@field WhoRevivedMe ULuaMapHelper
+---@field IRevivedWhom ULuaMapHelper
+---@field EmotionalMemoryData FEmotionalMemoryData
+---@field RespawnTimes int32
+---@field RevengeEvent FRevengeEvent
+---@field MinimalLevelOfKillThanks int32
+---@field KillThanksCount int32
+---@field bPartiallyKillThanksToOthersEnabled bool
+---@field bPartiallyKillThanksFromOthersEnabled bool
+---@field ResponseCanShowKillThanksUIDelegate ULuaMulticastDelegateResponseCanShowKillThanksUIDelegate
+---@field ResponseKillThanksDelegate ULuaMulticastDelegateResponseKillThanksDelegate
+---@field OnRepWeaponSkinHistoryKillCounterDelegate ULuaMulticastDelegateOnRepWeaponSkinHistoryKillCounterDelegate
+---@field CurWeaponRecord FWeaponRecord
+---@field bRepRealTimeOrder bool
+---@field RealTimeOrder int32
+---@field OnRealTimeOrderChanged ULuaMulticastDelegateOnRealTimeOrderChanged
+---@field BattleRecord FPlayerStageBattleRecord
+---@field ClubTeamInfo FPlayerClubTeamInfo
+---@field LeaveScenePos FVector
+---@field UGCPlayerInfo FUGCPlayerInfo
+---@field CampToolNum int32
+---@field bUseInValidCircleFixedRevivalLoc bool
+---@field EnableNewFPPMode bool
+---@field OnPlayerStateNewFPPModeChange ULuaMulticastDelegateOnPlayerStateNewFPPModeChange
+---@field PlayerBattleResultGenItems ULuaMapHelper
+---@field TeamBattleResultGenItems ULuaMapHelper
+---@field RatingScore float

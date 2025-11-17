@@ -1,0 +1,10 @@
+---@class FCurveEdEntry
+---@field CurveObject UObject
+---@field CurveColor FColor
+---@field CurveName FString
+---@field bHideCurve int32
+---@field bColorCurve int32
+---@field bFloatingPointColorCurve int32
+---@field bClamp int32
+---@field ClampLow float
+---@field ClampHigh float

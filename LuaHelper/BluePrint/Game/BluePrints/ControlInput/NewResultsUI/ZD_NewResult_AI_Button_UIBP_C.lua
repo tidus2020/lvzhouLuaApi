@@ -1,0 +1,5 @@
+---@class ZD_NewResult_AI_Button_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_AI UCanvasPanel
+---@field NewButton_Ai UNewButton
+---@field ShowPanelUIListStr FString

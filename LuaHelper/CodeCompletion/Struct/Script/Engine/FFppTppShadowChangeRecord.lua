@@ -1,0 +1,9 @@
+---@class FFppTppShadowChangeRecord
+---@field PrimitiveKey UPrimitiveComponent
+---@field bLightAttachmentsAsGroup bool
+---@field bSelfShadowOnly bool
+---@field bCastDynamicShadow bool
+---@field bCastInsetShadow bool
+---@field bCastShadow bool
+---@field bFppLayer bool
+---@field bTppLayer bool

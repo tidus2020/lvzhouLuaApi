@@ -1,0 +1,1 @@
+---@class UUAESkillAction_SwitchToSameSlotWeapon:UUAESkillAction

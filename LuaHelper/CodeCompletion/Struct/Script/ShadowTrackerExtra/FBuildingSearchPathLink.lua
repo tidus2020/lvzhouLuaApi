@@ -1,0 +1,3 @@
+---@class FBuildingSearchPathLink
+---@field WayPointList ULuaArrayHelper
+---@field targetSpotIndex int32

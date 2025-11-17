@@ -1,0 +1,11 @@
+---@class EPESkillActivatableReason
+---@field E_PESKILL_ActivatableReason_OK int32
+---@field E_PESKILL_ActivatableReason_Failed_InvalidParam int32
+---@field E_PESKILL_ActivatableReason_Failed_CD int32
+---@field E_PESKILL_ActivatableReason_Failed_Cost int32
+---@field E_PESKILL_ActivatableReason_Failed_ActiveTag int32
+---@field E_PESKILL_ActivatableReason_Failed_Blueprint int32
+---@field E_PESKILL_ActivatableReason_Failed_Disable int32
+---@field E_PESKILL_ActivatableReason_Failed_Activating int32
+---@field E_PESKILL_ActivatableReason_Failed_CustomCheck int32
+---@field E_PESKILL_ActivatableReason_Failed_Unknown int32

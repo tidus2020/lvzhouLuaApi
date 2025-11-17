@@ -1,0 +1,4 @@
+---@class UKillTableInterface:UInterface
+---@field GetKillWhiteIcon:fun(ItemID:int32,Found:bool):FString,bool
+---@field GetDeadBox:fun(BoxID:int32,Found:bool,ReturnValue:FDeadlistAndBox_Data):bool
+---@field GetAnchorPlatPath:fun(ResID:int32,Found:bool):FString,bool

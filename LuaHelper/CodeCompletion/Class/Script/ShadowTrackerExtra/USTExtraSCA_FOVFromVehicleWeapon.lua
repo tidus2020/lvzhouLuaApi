@@ -1,0 +1,7 @@
+---@class USTExtraSCA_FOVFromVehicleWeapon:USightActionLerpNode
+---@field UpdateFOV:fun(NodeOwner:USTextraSightScopeMgr,InLerpAlpha:float):bool
+---@field LerpFOVStart float
+---@field LerpFOVCurrent float
+---@field LerpFOVCurrentEnd float
+---@field bReportFOV bool
+---@field CurrentVehicleWeapon AVehicleShootWeapon

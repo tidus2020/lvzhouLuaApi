@@ -1,0 +1,19 @@
+---@class FPlaneData
+---@field FlightNo int32
+---@field bStarted bool
+---@field ThePlane AActor
+---@field bCanJump bool
+---@field bForceJumped bool
+---@field PlaneVelocity FVector
+---@field PlaneStartLoc FVector
+---@field PlaneEndLoc FVector
+---@field CanJumpLoc FVector2D
+---@field ForceJumpLoc FVector2D
+---@field TotalPlayerNum int32
+---@field TotalPlayers ULuaArrayHelper
+---@field CurPlayers ULuaArrayHelper
+---@field TotalAINum int32
+---@field TotalAIs ULuaArrayHelper
+---@field CurAIs ULuaArrayHelper
+---@field CurAINum int32
+---@field bHasEscortPlanes bool

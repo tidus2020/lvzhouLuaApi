@@ -1,0 +1,6 @@
+---@class FReplayParser_WeaponShootFlow
+---@field EventTime float
+---@field UID int64
+---@field ResID int32
+---@field FireNum int32
+---@field HitNum int32

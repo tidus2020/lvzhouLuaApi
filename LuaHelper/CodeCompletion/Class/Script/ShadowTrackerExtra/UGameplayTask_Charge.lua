@@ -1,0 +1,13 @@
+---@class UGameplayTask_Charge:UUAEGameplayTask
+---@field DoCharge fun(TaskOwner:UObject,InChargeData:FGameplayTask_Charge_Data):UGameplayTask_Charge
+---@field TaskChargeDelegate__DelegateSignature:fun(CurChargeTime:float,CurChargePercent:float)
+---@field ChargeSuccessDelegate ULuaMulticastDelegateChargeSuccessDelegate
+---@field ChargeFailedDelegate ULuaMulticastDelegateChargeFailedDelegate
+---@field ChargeFullDelegate ULuaMulticastDelegateChargeFullDelegate
+---@field ChargeMaxDelegate ULuaMulticastDelegateChargeMaxDelegate
+---@field UpdateChargeDelegate ULuaMulticastDelegateUpdateChargeDelegate
+---@field CurChargeTime float
+---@field ChargeData FGameplayTask_Charge_Data
+---@field bChargeSuccess bool
+---@field bChargeFull bool
+---@field bChargeMax bool

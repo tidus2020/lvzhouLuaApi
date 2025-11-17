@@ -1,0 +1,4 @@
+---@class UUTSkillCD_CastEnergyBySkill:UUTSkillCD_EnergyOfSkill
+---@field thresCompare ECDCompare
+---@field threshold float
+---@field castEnergy float

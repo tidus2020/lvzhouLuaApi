@@ -1,0 +1,7 @@
+---@class FSpawnWhirlTargetData
+---@field R float
+---@field EndDegree float
+---@field Speed float
+---@field BeginSpeed float
+---@field BeginDir int32
+---@field LoopType ETargetLoopType

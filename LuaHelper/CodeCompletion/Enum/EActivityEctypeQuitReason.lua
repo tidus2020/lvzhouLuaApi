@@ -1,0 +1,3 @@
+---@class EActivityEctypeQuitReason
+---@field Normal int32
+---@field Interrupt int32

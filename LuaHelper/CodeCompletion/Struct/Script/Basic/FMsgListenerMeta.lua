@@ -1,0 +1,3 @@
+---@class FMsgListenerMeta
+---@field MsgCallbackFuncName FName
+---@field MsgListenerObj UObject

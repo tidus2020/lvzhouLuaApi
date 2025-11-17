@@ -1,0 +1,4 @@
+---@class FDPProfileMatchItem
+---@field SourceType EDPSourceType
+---@field CompareType EDPCompareType
+---@field MatchString FString

@@ -1,0 +1,6 @@
+---@class UAreaEffectInterface:UInterface
+---@field GetEffectID:fun():FName
+---@field CanApplyToActor:fun(TargetActor:AActor,AreaController:ACustomAreaControllerActor):bool
+---@field OnAreaTick:fun(DeltaTime:float,AreaController:ACustomAreaControllerActor,ActorsInArea:ULuaArrayHelper)
+---@field OnActorLeaveArea:fun(LeavingActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaController:ACustomAreaControllerActor)
+---@field OnActorEnterArea:fun(EnteringActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaController:ACustomAreaControllerActor)

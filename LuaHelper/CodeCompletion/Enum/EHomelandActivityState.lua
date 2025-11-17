@@ -1,0 +1,6 @@
+---@class EHomelandActivityState
+---@field Default int32
+---@field Active_State_One int32
+---@field Active_State_Two int32
+---@field Active_State_Three int32
+---@field Active_State_Four int32

@@ -1,0 +1,3 @@
+---@class FDPMPairData
+---@field PlayerOne ASTExtraPlayerCharacter
+---@field PlayerTwo ASTExtraPlayerCharacter

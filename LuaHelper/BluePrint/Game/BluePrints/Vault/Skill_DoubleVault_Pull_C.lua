@@ -1,0 +1,30 @@
+---@class Skill_DoubleVault_Pull_C:AUAESkill
+---@field SetDoubleVaultState:fun(NewState:EDoubleVaultState)
+---@field UserConstructionScript:fun()
+---@field UTSkillEventEffectMapForEditor4 UUTSkillEventEffectMapForEditor
+---@field BP_SkillAction_SetupUIStyle BP_SkillAction_SetupUIStyle_C
+---@field STExtraBuffAction_DisablePawnState1 USTExtraBuffAction_DisablePawnState
+---@field UAESkillEventEffectMapForEditor1 UUAESkillEventEffectMapForEditor
+---@field UAESkillEventEffectMapForEditor UUAESkillEventEffectMapForEditor
+---@field STExtraBuffAction_DisablePawnState USTExtraBuffAction_DisablePawnState
+---@field UAESkillAction_LockCameraViewType UUAESkillAction_LockCameraViewType
+---@field UAESkillAction_SwitchWeapon UUAESkillAction_SwitchWeapon
+---@field UAESkillAction_SetMoveable UUAESkillAction_SetMoveable
+---@field UAESkillStringEventEffectMapForEditor1 UUAESkillStringEventEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor3 UUTSkillEventEffectMapForEditor
+---@field UAESkillPhase3 UUAESkillPhase
+---@field UAESkillAction_SetPlayerState UUAESkillAction_SetPlayerState
+---@field UTSkillEventEffectMapForEditor2 UUTSkillEventEffectMapForEditor
+---@field UAESkillAction_ChangePoseState UUAESkillAction_ChangePoseState
+---@field UAESkillStringEventEffectMapForEditor UUAESkillStringEventEffectMapForEditor
+---@field UAESkillAction_DoubleVault UUAESkillAction_DoubleVault
+---@field UTSkillSpecificAction UUTSkillSpecificAction
+---@field UAESkillAction_PlayMontage2 UUAESkillAction_PlayMontage
+---@field UAESkillPhase2 UUAESkillPhase
+---@field UTSkillEventEffectMapForEditor1 UUTSkillEventEffectMapForEditor
+---@field UAESkillAction_PlayMontage1 UUAESkillAction_PlayMontage
+---@field UAESkillAction_PlayMontage UUAESkillAction_PlayMontage
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UTSkillEventEffectMapForEditor UUTSkillEventEffectMapForEditor
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

@@ -1,0 +1,4 @@
+---@class FPendingDeleteEntity
+---@field PendingDeleteEntity UAvatarEntity
+---@field NeedPutDefault bool
+---@field SlotID int32

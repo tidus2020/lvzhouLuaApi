@@ -1,0 +1,7 @@
+---@class USTExtraPhotonDestructibleInstancedSurfaceComponent:UPhotonDestructibleInstancedSurfaceComponent
+---@field SurfaceHitType EPhotonDestructibleSurfaceHitType
+---@field SurfaceHitParam int32
+---@field SurfaceHitParam2 int32
+---@field SurfaceHitType4Check EPhotonDestructibleSurfaceHitType
+---@field SurfaceHitParam4Check int32
+---@field SurfaceHitParam24Check int32

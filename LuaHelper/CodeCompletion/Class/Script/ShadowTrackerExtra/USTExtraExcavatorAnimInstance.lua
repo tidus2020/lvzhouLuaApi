@@ -1,0 +1,27 @@
+---@class USTExtraExcavatorAnimInstance:USTExtraVehicleAnimInstance
+---@field bIsExcavatorComp bool
+---@field LODThreshold int32
+---@field Foot_FB_Range FVector2D
+---@field Hand_LR_Range FVector2D
+---@field Hand_FB_Range FVector2D
+---@field OutputRange FVector2D
+---@field InterpSpeed float
+---@field HandL_FB float
+---@field HandL_LR float
+---@field HandR_FB float
+---@field HandR_LR float
+---@field Foot_FB float
+---@field HandL_FB_Target float
+---@field HandL_LR_Target float
+---@field HandR_FB_Target float
+---@field HandR_LR_Target float
+---@field Foot_FB_Target float
+---@field HandL_FB_TargetValue float
+---@field HandL_LR_TargetValue float
+---@field HandR_FB_TargetValue float
+---@field HandR_LR_TargetValue float
+---@field Foot_FB_TargetValue float
+---@field bIsPassengerControl bool
+---@field PassengerRootRotator FRotator
+---@field FixADSScopeAnimRotationYaw FRotator
+---@field ParentSTExtraAnimInstance USTExtraAnimInstanceBase

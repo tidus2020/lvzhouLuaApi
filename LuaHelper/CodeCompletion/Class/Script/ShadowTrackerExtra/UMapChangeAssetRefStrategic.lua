@@ -1,0 +1,1 @@
+---@class UMapChangeAssetRefStrategic:UAssetRefStrategicBase

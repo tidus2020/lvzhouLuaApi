@@ -1,0 +1,3 @@
+---@class FStructSerializerObjectTestStruct
+---@field Class UClass
+---@field ObjectPtr UObject

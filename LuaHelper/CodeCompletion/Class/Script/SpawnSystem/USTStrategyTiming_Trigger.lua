@@ -1,0 +1,7 @@
+---@class USTStrategyTiming_Trigger:USTStrategyTiming
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field VolumeType ESTSpawnerVolume
+---@field CenterLocation FVector
+---@field SphereRadius float
+---@field BoxExtent FVector

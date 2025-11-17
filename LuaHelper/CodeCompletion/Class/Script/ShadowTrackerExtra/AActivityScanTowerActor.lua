@@ -1,0 +1,8 @@
+---@class AActivityScanTowerActor:AActivityBaseActor
+---@field OnPCListChange:fun(OutPCList:ULuaArrayHelper,CurrPCList:ULuaArrayHelper,PlayerScanDataList:ULuaArrayHelper)
+---@field TickPlayersInSquareRegion:fun(bNeedPlayerLocData:bool)
+---@field CachePCList ULuaArrayHelper
+---@field PlayerMarkLifeTime float
+---@field MinVector FVector
+---@field MaxVector FVector
+---@field MaxPlayerMarkNum int32

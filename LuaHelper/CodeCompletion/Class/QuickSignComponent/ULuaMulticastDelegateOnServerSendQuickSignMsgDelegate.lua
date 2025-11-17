@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerSendQuickSignMsgDelegate
+---@field Add:fun(Callback:fun(MarkInfo:FQuickSignMsg),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MarkInfo:FQuickSignMsg),DelegateWrapper:UObject)

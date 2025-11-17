@@ -1,0 +1,7 @@
+---@class UUAESkillAction_HeroSkillRecorder:UUAESkillAction
+---@field HeroID int32
+---@field SkillID int32
+---@field RecordName FString
+---@field bUseBlackBoardKeyValue bool
+---@field RecordValue int32
+---@field BlackBoardKey FUAEBlackboardKeySelector

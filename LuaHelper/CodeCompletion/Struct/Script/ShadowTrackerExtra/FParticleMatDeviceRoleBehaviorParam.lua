@@ -1,0 +1,2 @@
+---@class FParticleMatDeviceRoleBehaviorParam
+---@field ParticleMatSelectorList ULuaArrayHelper

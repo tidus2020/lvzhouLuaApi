@@ -1,0 +1,9 @@
+---@class UMaterialExpressionIf:UMaterialExpression
+---@field A FExpressionInput
+---@field B FExpressionInput
+---@field AGreaterThanB FExpressionInput
+---@field AEqualsB FExpressionInput
+---@field ALessThanB FExpressionInput
+---@field EqualsThreshold float
+---@field ConstB float
+---@field ConstAEqualsB_DEPRECATED float

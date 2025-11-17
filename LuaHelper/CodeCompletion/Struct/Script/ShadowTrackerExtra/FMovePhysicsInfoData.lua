@@ -1,0 +1,4 @@
+---@class FMovePhysicsInfoData
+---@field bEnablePhysicsInteraction uint8
+---@field InitialPushForceFactor float
+---@field PushForceFactor float

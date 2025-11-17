@@ -1,0 +1,3 @@
+---@class ETaskType
+---@field ETT_Common int32
+---@field ETT_PureCollection int32

@@ -1,0 +1,19 @@
+---@class USeasonTaskWidget:UUAEUserWidget
+---@field RefreshTracingTask:fun()
+---@field OnReceiveReelTaskInfo:fun(TaskInfo:ULuaArrayHelper)
+---@field RefreshCurOpenPage:fun(isOnTracingPage:bool)
+---@field SetupAutoRefreshUITimer:fun(isOnTracingPage:bool)
+---@field NotifyWidgetBeginPlay:fun()
+---@field CheckReOpenRefreshUI:fun(IsUpperOnTracingPage:bool):bool,bool
+---@field CheckIsReelTask:fun(TaskID:int32):bool
+---@field GetReelTaskDescByTaskID:fun(TaskID:int32,Desc:FString):bool,FString
+---@field RefreshUIByEditTracing:fun(TaskID:int32,isTracing:bool,inWeekIndex:int32)
+---@field OnMarkItemTracing:fun(TaskID:int32,isTracing:bool,inWeekIndex:int32,ItemIndex:int32)
+---@field OnShowWeekItems:fun(inWeekIndex:int32,isShow:bool)
+---@field OnSwitchUpperPage:fun(isOnTracingPage:bool,isKeepCurState:bool)
+---@field SwitchUpperPage:fun(isOnTracingPage:bool,isKeepCurState:bool)
+---@field OnUIStateUpdate:fun(isRefreshChildrens:bool,WeekIndex:int32,isCreateList:bool)
+---@field SetUIState:fun(inPageType:ESeasonTaskUIPage,isRefreshChildrens:bool,WeekIndex:int32,isCreateList:bool)
+---@field UIPageType ESeasonTaskUIPage
+---@field pOwningUISource USeasonTaskUISource
+---@field AutoRefreshUIHandle FTimerHandle

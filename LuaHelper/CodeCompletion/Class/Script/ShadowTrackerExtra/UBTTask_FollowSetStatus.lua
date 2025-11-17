@@ -1,0 +1,3 @@
+---@class UBTTask_FollowSetStatus:UBTTaskNode
+---@field TargetStatus EAIFollowStatus
+---@field InTargetStatusKey FBlackboardKeySelector

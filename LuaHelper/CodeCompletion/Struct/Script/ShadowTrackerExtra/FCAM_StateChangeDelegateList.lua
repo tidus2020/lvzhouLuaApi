@@ -1,0 +1,2 @@
+---@class FCAM_StateChangeDelegateList
+---@field DelegateList ULuaArrayHelper

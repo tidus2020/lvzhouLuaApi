@@ -1,0 +1,3 @@
+---@class UArtInsightDetailViewObject:UObject
+---@field DefaultPoints ULuaArrayHelper
+---@field CustomPoints ULuaArrayHelper

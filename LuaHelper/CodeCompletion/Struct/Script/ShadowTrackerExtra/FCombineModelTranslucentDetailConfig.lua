@@ -1,0 +1,2 @@
+---@class FCombineModelTranslucentDetailConfig
+---@field bEnableTranslucentDepthWrite bool

@@ -1,0 +1,1 @@
+---@class UAnimNotify_ResetClipAmmo:UAnimNotify

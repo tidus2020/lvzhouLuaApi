@@ -1,0 +1,7 @@
+---@class UGameplayTask_SetLevelSequenceView:UUAEGameplayTask
+---@field OnEndBlendViewTarget:fun(PC:APlayerController)
+---@field OnBecomeOBViewTarget:fun(LandedCharacter:ASTExtraBaseCharacter)
+---@field BlendViewTargetBackToPersonThirdCamera:fun(BlendOutTime:float,BlendFunction:EViewTargetBlendFunction,LockOutgoing:bool)
+---@field SetupLevelSequenceView fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,CanTouch:bool,BlendTime:float,LockOutgoing:bool,BlendFunction:EViewTargetBlendFunction):UGameplayTask_SetLevelSequenceView
+---@field Character ASTExtraBaseCharacter
+---@field SequenceCamera UFocusCineCameraComp

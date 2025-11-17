@@ -1,0 +1,6 @@
+---@class FViewLimitRange
+---@field LimitName FName
+---@field ViewLimitType EViewLimitType
+---@field bIsAdditive bool
+---@field LimitMin float
+---@field LimitMax float

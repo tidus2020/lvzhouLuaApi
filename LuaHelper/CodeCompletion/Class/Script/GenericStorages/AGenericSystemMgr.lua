@@ -1,0 +1,2 @@
+---@class AGenericSystemMgr:AActor
+---@field SystemSettings ULuaArrayHelper

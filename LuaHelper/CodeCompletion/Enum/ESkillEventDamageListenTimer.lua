@@ -1,0 +1,3 @@
+---@class ESkillEventDamageListenTimer
+---@field ESkillEventDamageListenTimer_Before int32
+---@field ESkillEventDamageListenTimer_After int32

@@ -1,0 +1,2 @@
+---@class UBTTask_UGC_MeleeAttack:UBTTaskNode
+---@field InTargetActor FBlackboardKeySelector

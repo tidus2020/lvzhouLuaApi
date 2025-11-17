@@ -1,0 +1,4 @@
+---@class UDeleteBlockUI:UObject
+---@field Rect FBlockRect
+---@field BrushBG UBrushData
+---@field IsInArrange bool

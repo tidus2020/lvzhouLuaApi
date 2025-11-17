@@ -1,0 +1,4 @@
+---@class UDefaultLevelSequenceInstanceData:UObject
+---@field TransformOriginActor AActor
+---@field TransformOrigin FTransform
+---@field ShouldIgnoreScale bool

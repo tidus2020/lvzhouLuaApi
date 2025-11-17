@@ -1,0 +1,4 @@
+---@class EWeaponReloadMethod
+---@field ALL int32
+---@field Tactical int32
+---@field WeaponReloadMethod_Maximum int32

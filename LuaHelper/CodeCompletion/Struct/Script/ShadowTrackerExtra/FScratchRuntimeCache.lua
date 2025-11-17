@@ -1,0 +1,8 @@
+---@class FScratchRuntimeCache
+---@field SpawnTime float
+---@field LatestTime float
+---@field HitterPosition FVector
+---@field TargetActor AActor
+---@field ScratchPoints ULuaArrayHelper
+---@field ScratchDecals ULuaArrayHelper
+---@field ScratchSetting FScratchSetting

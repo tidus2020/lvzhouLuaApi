@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_ModifyMaterialParam:UAnimNotifyState_AvatarPlayMontage
+---@field CheckCanPlay:fun(InMeshComponent:UMeshComponent):bool
+---@field GetMaterialInstanceDynamicByMesh:fun(InMeshComponent:UMeshComponent,MatSlotName:FName,MatParamName:FName):UMaterialInstanceDynamic
+---@field AddModifyMaterialParam:fun(MeshComp:USkeletalMeshComponent,MaterialInstanceDynamic:UMaterialInstanceDynamic,MatParamName:FName,ValueFloatCurve:UCurveFloat,bEnablePingPong:bool,bEnableLooping:bool)
+---@field EmoteID int32
+---@field bContinueMaterialEffectSystem bool

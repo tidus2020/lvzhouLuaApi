@@ -1,0 +1,3 @@
+---@class FAT_Object
+---@field ClassName FString
+---@field ATObjects ULuaMapHelper

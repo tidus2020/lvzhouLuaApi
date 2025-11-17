@@ -1,0 +1,1 @@
+---@class ChangeNameEffect_Wingman_IPAB_C:ULobbyParticleHandle

@@ -1,0 +1,36 @@
+---@class UQuickSignMarkWidget:UUAEUserWidget
+---@field GetLimit:fun():FVector4
+---@field DealWithEdge:fun(InPosition:FVector2D,WorldLocation:FVector):FVector2D
+---@field CheckPawnState:fun()
+---@field SetMarkLineHeight:fun(TargetDistance:int32)
+---@field HandleNonAim:fun()
+---@field HandleAimFire:fun()
+---@field HandleOnlyAim:fun()
+---@field OnWidgetAlphaChange:fun(NewAlpha:float)
+---@field OnCenterOffsetChange:fun(CenterOffset:FVector2D)
+---@field ResetStatus:fun()
+---@field SetWorldPos:fun(Loc:FVector,InAttachedActor:AActor,InAttachOffset:FVector)
+---@field IsSelfMark bool
+---@field MaxAlpha float
+---@field MinAlpha float
+---@field Limit FVector4
+---@field Limit_PC FVector4
+---@field UIOffset FVector2D
+---@field ActiveCenterRect FVector4
+---@field DistAppendix FString
+---@field curve UCurveFloat
+---@field IsInActiveCenter bool
+---@field TextBlock_Distance UTextBlock
+---@field SelfCanvasSlot UCanvasPanelSlot
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field ProfiledScreenValue int32
+---@field IsUsingNewMarkStyle bool
+---@field LongMarkLineHeight float
+---@field ShortMarkLineHeight float
+---@field DistanceThreshold float
+---@field IsOutScreen bool
+---@field EdgeOffset_Top FVector2D
+---@field EdgeOffset_Down FVector2D
+---@field EdgeOffset_Left FVector2D
+---@field EdgeOffset_Right FVector2D
+---@field DistanceShowCoolDownTime float

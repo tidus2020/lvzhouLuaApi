@@ -1,0 +1,2 @@
+---@class UMobaGameModeStateActive:UGameModeStateActive
+---@field SpawnAllPlayer:fun()

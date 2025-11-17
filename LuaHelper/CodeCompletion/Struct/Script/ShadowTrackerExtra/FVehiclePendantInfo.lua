@@ -1,0 +1,3 @@
+---@class FVehiclePendantInfo
+---@field SlotID int32
+---@field PendantID int32

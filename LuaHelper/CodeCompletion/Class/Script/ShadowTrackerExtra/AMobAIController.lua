@@ -1,0 +1,26 @@
+---@class AMobAIController:ABasicAIController
+---@field SwitchCrowdFollowing:fun(bEnable:bool)
+---@field SetForceUpdateRotation:fun(bForce:bool)
+---@field SetMoveTargetLoc:fun(TargetLoc:FVector)
+---@field BPSetControlRotation:fun(NewRotation:FRotator)
+---@field ControlledMobPawn ASTExtraSimpleCharacter
+---@field AIAttackCenterOffset FVector
+---@field PlayerDisplayName FString
+---@field OwnerPlayerController AUAEPlayerController
+---@field OwnerTeamID int32
+---@field bUseDynamicNAV bool
+---@field bUseInterpMove bool
+---@field newFollowingComponent UNewPathFollowingComponent
+---@field CrowdFollowingComp UCustomCrowdFollowingComponent
+---@field ShootTargetLocation FVector
+---@field OuterActor AActor
+---@field bUseOutActorForAIPath bool
+---@field CurAIPathActor AActor
+---@field TickControlComp UTickControlComponent
+---@field NotHurtTargetTimeOfAccelerate float
+---@field FindSpawnPointZUpOffset float
+---@field FindSpawnPointZDownOffset float
+---@field FindSpawnPointTraceChannel ECollisionChannel
+---@field bUseCrowdFollowing bool
+---@field bRetainGamePlayTasks bool
+---@field CurFortress AFortress

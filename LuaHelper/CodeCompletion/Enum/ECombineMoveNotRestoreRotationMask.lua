@@ -1,0 +1,2 @@
+---@class ECombineMoveNotRestoreRotationMask
+---@field DyingShooting int32

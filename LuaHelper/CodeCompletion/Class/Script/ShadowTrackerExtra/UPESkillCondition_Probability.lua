@@ -1,0 +1,3 @@
+---@class UPESkillCondition_Probability:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field Probability FFloatGetter

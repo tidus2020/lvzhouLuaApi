@@ -1,0 +1,139 @@
+---@class AEscapeGameMode:ABattleRoyaleGameModeTeam
+---@field GetItemValue:fun(Item:FBattleItemData):int64
+---@field IsWarmGame:fun():bool
+---@field IsEnableEscapeFakePlayer:fun():bool
+---@field IsSupportEscapeIfInRange:fun():bool
+---@field GetLockBoxPassword:fun():FString
+---@field CheckIsDisableDropEquippmentInstanceID:fun(ItemInstanceID:uint64):bool
+---@field AddRemoveDisableDropEquippmentInstanceID:fun(bIsAdd:bool,ItemDefineID:FItemDefineID)
+---@field GetEnableFailurePlayerSettleWithBagItems:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field GetWFAAirDropLoaction:fun(OriginalAirdropLocation:FVector):FVector
+---@field RefreshNetArrayItem:fun(InOutNetItems:FIncNetArrayNew,NewItems:ULuaArrayHelper,OldItems:ULuaArrayHelper):FIncNetArrayNew
+---@field IsEnableOverrideGameSettlementComponent:fun():bool
+---@field GetPlayerValuableItemList:fun(InPlayerController:ASTExtraPlayerController):ULuaArrayHelper
+---@field CheckUIDsAreTeammate:fun(UID1:FString,UID2:FString):bool
+---@field CheckIsTeammateSvrItem:fun(InPlayerController:ASTExtraPlayerController,InItemDefineID:FItemDefineID):bool
+---@field ReportPlayerBattleResultToReplay:fun(InPlayerController:ASTExtraPlayerController,InReason:EESPlayerSettleReason)
+---@field ReportPlayerInComeToReplay:fun(InPlayerController:ASTExtraPlayerController,InComeValue:int64)
+---@field OnPlayerSettled:fun(InPlayerController:ASTExtraPlayerController,InReason:EESPlayerSettleReason)
+---@field UpdatePlayerInCome:fun(InPlayerController:ASTExtraPlayerController,InComeValue:int64)
+---@field UpdatePlayerItemValue:fun(InPlayerController:ASTExtraPlayerController)
+---@field SetPlayerInitialItemValue:fun(InPlayerController:ASTExtraPlayerController)
+---@field CanCalculateItemValue:fun(InBattleItemData:FBattleItemData):bool
+---@field OnPlayerItemChanged:fun(InItemHandle:UItemHandleBase)
+---@field ReportItemFlow:fun(BackpackComp:UBackpackComponent,PlayerRs:FESPlayerRst,CachedItemDatas:ULuaArrayHelper)
+---@field ExceptionReport:fun(Type:FString,StackStr:FString,ExtraStr:FString)
+---@field GetValueOfBulletInClip:fun(InPlayerController:ASTExtraPlayerController):int64
+---@field IsPlayerKilledByMatchedTeammate:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field ItemDefineIDToString:fun(InId:FItemDefineID):FString
+---@field DoSomethingAfterPickup:fun(Handle:UBattleItemHandleBase,Reason:EBattleItemUseReason,ToBackpack:bool)
+---@field DoSomethingBeforeDrop:fun(Handle:UBattleItemHandleBase,Reason:EBattleItemDropReason)
+---@field FindItemTableRes:fun(InId:FItemDefineID,out:FEscapePlayerDropRuleTable_TabRes):bool,FEscapePlayerDropRuleTable_TabRes
+---@field GetItemReserveChance:fun(Itemdata:FPickUpItemData,InController:AController):int32
+---@field CustomFilterNeedSavePickupItem:fun(Itemdata:FPickUpItemData,InController:AController):bool
+---@field CustomFilterNeedSaveBattleItem:fun(ItemHandle:UItemHandleBase):bool
+---@field IsAttachmentParentEquipping:fun(BID:FBattleItemData,CachedData:ULuaArrayHelper,outbEquipping:bool):bool,bool
+---@field CacheItemDropTableInf:fun()
+---@field BPGetItemStoreArea:fun(PickupData:FPickUpItemData,CachedData:ULuaArrayHelper):EItemStoreArea
+---@field IsEquippedMainItem:fun(Item:FPickUpItemData,CachedData:ULuaArrayHelper,OutAttachments:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetTalentReserveOneItemChance:fun(InController:AController):int32
+---@field CalcReserveOneItemChance:fun(DropItemCount:int32):int32
+---@field CheckNeedGenerateDogTag:fun(CauserTeamId:int32,InController:AController):bool
+---@field GetEquipmentAndAttachs:fun(InDefaultItemList:ULuaArrayHelper,AttachIds:ULuaArrayHelper,Out:ULuaArrayHelper):ULuaArrayHelper
+---@field GetEquipedItems:fun(Caches:ULuaArrayHelper,Equipments:ULuaArrayHelper):ULuaArrayHelper
+---@field FlagFirstPlayerTombBoxPickupForReturn:fun(PlayerController:ASTExtraPlayerController,InDropItemList:ULuaArrayHelper,CachedHandles:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAttachmentsFromGiveList:fun(TarID:FItemDefineID,CachedBattledItemDatas:ULuaArrayHelper,OutList:ULuaArrayHelper):ULuaArrayHelper
+---@field PreFilterWrappersForTombBox:fun(InDefaultItemList:ULuaArrayHelper,CachedBattleItemData:ULuaArrayHelper,OutDropItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field PackWrappers:fun(InDefaultItemList:ULuaArrayHelper,CachedBattleItemData:ULuaArrayHelper,OutDropItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field DumpItemInfo:fun(PlayerName:FString,InDefaultItemList:ULuaArrayHelper,CachedBattleItemDatas:ULuaArrayHelper)
+---@field GetPlayerNameByController:fun(InController:AController):FString
+---@field PlayerCustomTombBoxItemList:fun(InPc:AController,bItemHasInsurance:bool,CauserTeamId:int32,InDefaultItemList:ULuaArrayHelper,Caches:ULuaArrayHelper,PlayerRst:FESPlayerRst,OutDropItemList:ULuaArrayHelper):FESPlayerRst:ULuaArrayHelper
+---@field MechaCustomTombBoxItemList:fun(InDefaultItemList:ULuaArrayHelper,CachedItemDatas:ULuaArrayHelper,OutDropItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field ShadowEquipmentProtected:fun(InPc:ASTExtraPlayerController,InTempDropListForEqiuped:ULuaArrayHelper,OutLobyItemList:ULuaArrayHelper,OutLobyItemFlagList:ULuaArrayHelper,Drop_shadow_itemids:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field FinalEquipmentProtected:fun(InTempDropListForEqiuped:ULuaArrayHelper,OutLobyItemList:ULuaArrayHelper,OutLobyItemFlagList:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field UpdateEscapeGameType:fun()
+---@field GetDefaultMechaPawnClass:fun():UClass
+---@field TakeForceDeadDamage:fun(InCharacter:ASTExtraBaseCharacter)
+---@field GetMaxModifiersNum:fun():int32
+---@field SetCheckGameEndWhenPlayerKilled:fun(bCanCheck:bool)
+---@field BP_OnAirDropBoxLanded:fun(Box:AAirDropBoxActor,InPos:FVector)
+---@field CheckForSettleDamage:fun(Damage:float,FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor):float
+---@field NotifyOnlySyncedPlayerExit:fun(PlayerKeyStr:FString,PlyerType:FName)
+---@field HandlePlayerReconnecting:fun(Player:APlayerController)
+---@field ReceivePostLogin:fun(NewPlayer:APlayerController)
+---@field EscapeGameModeExtraInit:fun()
+---@field DogTagId int32
+---@field DogTagCount int32
+---@field GameDifficulty int32
+---@field ItemTypesToPack ULuaMapHelper
+---@field ItemTypesForbitToTombBox ULuaArrayHelper
+---@field ItemTypesForbitToReturn ULuaArrayHelper
+---@field CachedCurModeItemInf ULuaMapHelper
+---@field EscapeGameItemReporter UEscapeGameItemReporter
+---@field EscapeItemConsumeReporter UEscapeItemConsumeReporter
+---@field EspSpecicalEvtTriggerClass UClass
+---@field EspSpecicalEvtTrigger UEscapeSpecialEvtTrigger
+---@field OverrideGameSettlementComponentClass UClass
+---@field GameSettlementComponent UEscapeSettlementBaseComponent
+---@field EscapeRoomMatchComponentClass UClass
+---@field EscapeRoomMatchComponent UEscapeRoomMatchComponent
+---@field EscapeTNMComponentClass UClass
+---@field EscapeTNMComponent UGameModeBaseComponent
+---@field EscapeBloodDiamondComponentClass UClass
+---@field EscapeBloodDiamondComponent UGameModeBaseComponent
+---@field EscapeOccupyEvacuationComponentClass UClass
+---@field EscapeOccupyEvacuationComponent UGameModeBaseComponent
+---@field EscapeMissionComponentClass UClass
+---@field EscapeMissionComponent UGameModeBaseComponent
+---@field LightManager AEscapeTunnelLightManager
+---@field DefaultMechaPawnClassPath FString
+---@field bCheckGameEndWhenPlayerKilled bool
+---@field bIsNormalMode bool
+---@field bIsAdvanceMode bool
+---@field bIsPeakMode bool
+---@field bIsBountyMode bool
+---@field bIsTutorialMode bool
+---@field bIsGoldRaceBattle bool
+---@field EscapeGameType EEscapeGameType
+---@field EscapeTnmRuleConfig FEscapeTnmRuleConfig
+---@field ItemGenerationTlogStatisticsID int32
+---@field LockBoxPassword FString
+---@field bTriggerBloodDiamond bool
+---@field PlayerDataList ULuaMapHelper
+---@field DebugSpecialBossID int32
+---@field DebugSpecialWeatherID int32
+---@field ValidItemStoreAreaToCalPlayerItemValue ULuaArrayHelper
+---@field bIgnoreServerItemValue bool
+---@field bOnlyCalSpecificItemType bool
+---@field OnlyCalSpecificItemTypeList ULuaArrayHelper
+---@field ItemValueRelatedModifierIDList ULuaArrayHelper
+---@field bEnableWFAAirdrop bool
+---@field WFACandidatePointStep int32
+---@field WFACandidatePointStepLength float
+---@field DefaultKillDamage float
+---@field MaxEvacuateTime float
+---@field DeathEquipFallNum int32
+---@field DisableDropEquippmentInstanceIDs ULuaArrayHelper
+---@field bNeedShadowEquipmentProtected bool
+---@field bNeedEquipmentInsuranceProtected bool
+---@field bNeedTalentEquipmentProtected bool
+---@field bNeedUnspokenEquipmentProtect bool
+---@field bDontDropEquipmentsIfKilledByMatchedTeammate bool
+---@field bShouldFlagItemForBringBack bool
+---@field bShouldSettleIgnoreBulletInClip bool
+---@field OnESPlayerFinishLoginDelegate ULuaMulticastDelegateOnESPlayerFinishLoginDelegate
+---@field NotifyPlayerSettleDelegate ULuaMulticastDelegateNotifyPlayerSettleDelegate
+---@field OnESPlayerSettleDelegate ULuaMulticastDelegateOnESPlayerSettleDelegate
+---@field OnESOnlySyncedPlayerSettleDelegate ULuaMulticastDelegateOnESOnlySyncedPlayerSettleDelegate
+---@field OnESTeamSettleDelegate ULuaMulticastDelegateOnESTeamSettleDelegate
+---@field OnESPlayerKillNumUpdateDelegate ULuaMulticastDelegateOnESPlayerKillNumUpdateDelegate
+---@field OnESPlayerKillPlayerNumUpdateDelegate ULuaMulticastDelegateOnESPlayerKillPlayerNumUpdateDelegate
+---@field OnESPlayerKillMonsterDelegate ULuaMulticastDelegateOnESPlayerKillMonsterDelegate
+---@field OnESPlayerItemValueChangedDelegate ULuaMulticastDelegateOnESPlayerItemValueChangedDelegate
+---@field OnESPlayerInComeChangedDelegate ULuaMulticastDelegateOnESPlayerInComeChangedDelegate
+---@field OnBountyBossFinishSpawnDelegate ULuaMulticastDelegateOnBountyBossFinishSpawnDelegate
+---@field OnEscapeGameEnterPlayOffDelegate ULuaMulticastDelegateOnEscapeGameEnterPlayOffDelegate
+---@field OnEscapeBloodDiamondTriggeredDelegate ULuaMulticastDelegateOnEscapeBloodDiamondTriggeredDelegate
+---@field OnEscapeAcidRainLevelLoadedDelegate ULuaMulticastDelegateOnEscapeAcidRainLevelLoadedDelegate
+---@field OnEscapeTeamTaskEndDelegate ULuaMulticastDelegateOnEscapeTeamTaskEndDelegate
+---@field OnEscapeTaskEndDelegate ULuaMulticastDelegateOnEscapeTaskEndDelegate

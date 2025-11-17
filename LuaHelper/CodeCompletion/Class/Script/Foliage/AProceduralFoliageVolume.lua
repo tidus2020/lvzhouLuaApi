@@ -1,0 +1,2 @@
+---@class AProceduralFoliageVolume:AVolume
+---@field ProceduralComponent UProceduralFoliageComponent

@@ -1,0 +1,3 @@
+---@class UFreeCombinationVoiceWaitConflictRule:UObject
+---@field BP_MatchConflictType:fun(OldVoicePriority:int32,NewVoicePriority:int32,Params:ULuaArrayHelper):EFreeCombinationVoiceWaitConflictType
+---@field MatchConflictType:fun(OldVoicePriority:int32,NewVoicePriority:int32,Params:ULuaArrayHelper):EFreeCombinationVoiceWaitConflictType

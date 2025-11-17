@@ -1,0 +1,6 @@
+---@class UROCToolsConfig:UObject
+---@field WhitelistedPaths ULuaArrayHelper
+---@field BlacklistedPaths ULuaArrayHelper
+---@field LowerValidRate float
+---@field UpperErrorRate float
+---@field UpperFaceNum int32

@@ -1,0 +1,4 @@
+---@class UFileMediaSource:UBaseMediaSource
+---@field SetFilePath:fun(Path:FString)
+---@field FilePath FString
+---@field PrecacheFile bool

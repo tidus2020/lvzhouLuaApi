@@ -1,0 +1,2 @@
+---@class UFontImportOptions:UObject
+---@field Data FFontImportOptionsData

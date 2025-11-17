@@ -1,0 +1,14 @@
+---@class FNoticeInfo
+---@field MsgId FString
+---@field OpenId FString
+---@field MsgUrl FString
+---@field MsgType ENoticeType
+---@field MsgScene FString
+---@field StartTime FString
+---@field EndTime FString
+---@field MsgContentType EContentType
+---@field MsgOrder FString
+---@field ContentUrl FString
+---@field PicArray ULuaArrayHelper
+---@field MsgTitle FString
+---@field MsgContent FString

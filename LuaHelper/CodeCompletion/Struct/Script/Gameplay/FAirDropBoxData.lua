@@ -1,0 +1,7 @@
+---@class FAirDropBoxData
+---@field AirDropBoxID int32
+---@field DataList ULuaArrayHelper
+---@field Reason int32
+---@field CallerPlayerID uint64
+---@field Location FVector
+---@field DropTime float

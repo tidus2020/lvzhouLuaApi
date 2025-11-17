@@ -1,0 +1,4 @@
+---@class FEscapeItemSlot_TabRes
+---@field ItemID int32
+---@field SlotIDList_a ULuaArrayHelper
+---@field ClassicBulletId int32

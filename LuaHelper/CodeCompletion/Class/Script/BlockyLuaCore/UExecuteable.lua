@@ -1,0 +1,7 @@
+---@class UExecuteable:UBlockBase
+---@field DeleteFuncVar:fun(var:UNamedVar)
+---@field ReEditFuncVar:fun(var:UNamedVar)
+---@field CreateFuncVar:fun()
+---@field SupportFuncVar:fun():bool
+---@field BlockParams ULuaMapHelper
+---@field FuncVars ULuaArrayHelper

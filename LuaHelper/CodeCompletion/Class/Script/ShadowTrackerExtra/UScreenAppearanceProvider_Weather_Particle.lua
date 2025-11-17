@@ -1,0 +1,3 @@
+---@class UScreenAppearanceProvider_Weather_Particle:UScreenAppearanceProvider_Particle
+---@field WeatherEffects ULuaArrayHelper
+---@field CurrentWeatherType EEnvironmentType

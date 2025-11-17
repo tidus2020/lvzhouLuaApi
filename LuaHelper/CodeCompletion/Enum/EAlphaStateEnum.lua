@@ -1,0 +1,5 @@
+---@class EAlphaStateEnum
+---@field EAlphaStateEnum_Rotating int32
+---@field EAlphaStateEnum_IdleState int32
+---@field EAlphaStateEnum_EmoteBegin int32
+---@field EAlphaStateEnum_RotatingWhenEmote int32

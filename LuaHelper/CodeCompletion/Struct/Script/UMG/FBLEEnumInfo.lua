@@ -1,0 +1,2 @@
+---@class FBLEEnumInfo
+---@field BLEValue int32

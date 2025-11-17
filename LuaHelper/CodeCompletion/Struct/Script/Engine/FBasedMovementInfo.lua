@@ -1,0 +1,9 @@
+---@class FBasedMovementInfo
+---@field MovementBase UPrimitiveComponent
+---@field MovementBaseActor AActor
+---@field BoneName FName
+---@field Location FVector_NetQuantize100
+---@field Rotation FRotator
+---@field bServerHasBaseComponent bool
+---@field bRelativeRotation bool
+---@field bServerHasVelocity bool

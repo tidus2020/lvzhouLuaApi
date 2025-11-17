@@ -1,0 +1,3 @@
+---@class FSuperAirDropBoxDataItem
+---@field GenerateRate float
+---@field Table UDataTable

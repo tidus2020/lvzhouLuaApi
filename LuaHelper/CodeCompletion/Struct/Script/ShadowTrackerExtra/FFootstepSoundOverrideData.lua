@@ -1,0 +1,3 @@
+---@class FFootstepSoundOverrideData
+---@field bOverride bool
+---@field AkEvent UAkAudioEvent

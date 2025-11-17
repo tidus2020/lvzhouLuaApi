@@ -1,0 +1,3 @@
+---@class FCompareActionInstance
+---@field ParamIndex int32
+---@field ActionInstance UCompareBaseActionNode

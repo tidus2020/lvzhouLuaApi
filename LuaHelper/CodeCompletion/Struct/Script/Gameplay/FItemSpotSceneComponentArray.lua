@@ -1,0 +1,3 @@
+---@class FItemSpotSceneComponentArray
+---@field SpotType ESpotType
+---@field AllSpots ULuaArrayHelper

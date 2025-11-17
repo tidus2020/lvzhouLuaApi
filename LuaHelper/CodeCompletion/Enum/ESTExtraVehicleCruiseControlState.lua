@@ -1,0 +1,5 @@
+---@class ESTExtraVehicleCruiseControlState
+---@field VCCS_None int32
+---@field VCCS_ShowUI int32
+---@field VCCS_NormalCruise int32
+---@field VCCS_BoostCruise int32

@@ -1,0 +1,1 @@
+---@class UWTMovableBaseSettingInMap:UWTItemBase

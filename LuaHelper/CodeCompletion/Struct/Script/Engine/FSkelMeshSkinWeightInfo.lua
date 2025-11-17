@@ -1,0 +1,3 @@
+---@class FSkelMeshSkinWeightInfo
+---@field Bones int32
+---@field Weights uint8

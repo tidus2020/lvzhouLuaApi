@@ -1,0 +1,2 @@
+---@class USpectatorPawnMovement:UFloatingPawnMovement
+---@field bIgnoreTimeDilation uint8

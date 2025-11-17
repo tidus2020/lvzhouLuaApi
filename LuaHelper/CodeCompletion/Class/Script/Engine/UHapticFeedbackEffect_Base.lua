@@ -1,0 +1,1 @@
+---@class UHapticFeedbackEffect_Base:UObject

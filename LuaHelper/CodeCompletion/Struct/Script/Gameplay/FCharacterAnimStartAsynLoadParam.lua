@@ -1,0 +1,3 @@
+---@class FCharacterAnimStartAsynLoadParam
+---@field AnimType ECharacterAnimTypeAsynLoaded
+---@field CharacterViewType ECharacterViewType

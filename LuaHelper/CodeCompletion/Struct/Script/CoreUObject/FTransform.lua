@@ -1,0 +1,4 @@
+---@class FTransform
+---@field Rotation FQuat
+---@field Translation FVector
+---@field Scale3D FVector

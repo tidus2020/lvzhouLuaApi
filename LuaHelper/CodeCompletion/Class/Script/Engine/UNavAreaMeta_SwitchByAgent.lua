@@ -1,0 +1,17 @@
+---@class UNavAreaMeta_SwitchByAgent:UNavAreaMeta
+---@field Agent0Area UClass
+---@field Agent1Area UClass
+---@field Agent2Area UClass
+---@field Agent3Area UClass
+---@field Agent4Area UClass
+---@field Agent5Area UClass
+---@field Agent6Area UClass
+---@field Agent7Area UClass
+---@field Agent8Area UClass
+---@field Agent9Area UClass
+---@field Agent10Area UClass
+---@field Agent11Area UClass
+---@field Agent12Area UClass
+---@field Agent13Area UClass
+---@field Agent14Area UClass
+---@field Agent15Area UClass

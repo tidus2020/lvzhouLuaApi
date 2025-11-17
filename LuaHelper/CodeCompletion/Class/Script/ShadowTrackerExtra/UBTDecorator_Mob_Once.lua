@@ -1,0 +1,2 @@
+---@class UBTDecorator_Mob_Once:UBTDecorator
+---@field AllowTimes int32

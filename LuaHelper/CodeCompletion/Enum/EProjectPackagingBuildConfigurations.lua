@@ -1,0 +1,7 @@
+---@class EProjectPackagingBuildConfigurations
+---@field PPBC_DebugGame int32
+---@field PPBC_DebugGameClient int32
+---@field PPBC_Development int32
+---@field PPBC_DevelopmentClient int32
+---@field PPBC_Shipping int32
+---@field PPBC_ShippingClient int32

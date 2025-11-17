@@ -1,0 +1,3 @@
+---@class EMapRotateMode
+---@field RotateAsTargetPoint int32
+---@field Invalid int32

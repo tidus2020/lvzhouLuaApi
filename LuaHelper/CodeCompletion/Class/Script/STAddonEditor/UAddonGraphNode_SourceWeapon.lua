@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_SourceWeapon:UAddonGraphNode_Source
+---@field Source FAddonNode_SourceWeapon

@@ -1,0 +1,10 @@
+---@class FSTExtraAnimFM_Vehicle
+---@field f_ComponentRotationRelToControlRotationSpeed_Spector float
+---@field IKBlendPreTriggerTime float
+---@field DynamicBlendTime float
+---@field b_IsLeanOutVehicle bool
+---@field e_SeatSpecialType EVHSeatSpecialType
+---@field b_ShouldBlendForegripAnimInVehicle bool
+---@field b_ShouldBlendForegripIKInVehicle bool
+---@field b_IsHelicoptorDirver bool
+---@field r_ComponentRotationRelToControlRotation FRotator

@@ -1,0 +1,1 @@
+---@class UDynamicAtlasBatchManager:UObject

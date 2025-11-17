@@ -1,0 +1,3 @@
+---@class UAnimNotify_EmoteEventBroadCast:UAnimNotify
+---@field bUseForMagicEmoteBroadCast bool
+---@field bUseForPaintTrayEventBroadCast bool

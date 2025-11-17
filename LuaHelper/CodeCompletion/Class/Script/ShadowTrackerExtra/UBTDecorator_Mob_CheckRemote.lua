@@ -1,0 +1,3 @@
+---@class UBTDecorator_Mob_CheckRemote:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field HighPosZOffset int32

@@ -1,0 +1,4 @@
+---@class FReleaseVersionEntry
+---@field Name FString
+---@field Key FGuid
+---@field Version int32

@@ -1,0 +1,3 @@
+---@class UBackgroundMusicRegister:UObject
+---@field PostEvent:fun()
+---@field GetBGM:fun():UAkAudioEvent

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHardPointTeamScoreDatasChangeDelegate
+---@field Add:fun(Callback:fun(HardPointActor:AHardPointActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HardPointActor:AHardPointActor),DelegateWrapper:UObject)

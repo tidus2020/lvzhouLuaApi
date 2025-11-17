@@ -1,0 +1,7 @@
+---@class FBicycleSprintData
+---@field ThrottleMax float
+---@field MaxThrottleBoostLowerValue float
+---@field SprintPushScale float
+---@field AverageSprintPushTime float
+---@field LastSprintPushGT float
+---@field LastForwardSign float

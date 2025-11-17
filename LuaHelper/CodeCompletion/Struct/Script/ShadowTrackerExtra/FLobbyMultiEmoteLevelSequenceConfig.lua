@@ -1,0 +1,9 @@
+---@class FLobbyMultiEmoteLevelSequenceConfig
+---@field bIsLoop bool
+---@field bSetTransformOriginActor bool
+---@field bShouldSpawnTeammateToFillGap bool
+---@field bPlayIgnoreAnimation bool
+---@field bUseEmoteComponentPlayCharacterAnimation bool
+---@field bRefineCharacterMeshLocation bool
+---@field CharacterOffset FVector
+---@field LevelSequencePlayTransform FTransform

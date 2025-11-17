@@ -1,0 +1,6 @@
+---@class FNavigationSystemRunMode
+---@field InvalidMode int32
+---@field GameMode int32
+---@field EditorMode int32
+---@field SimulationMode int32
+---@field PIEMode int32

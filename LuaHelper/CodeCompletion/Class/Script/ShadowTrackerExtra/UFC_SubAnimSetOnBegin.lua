@@ -1,0 +1,5 @@
+---@class UFC_SubAnimSetOnBegin:UFeatureCustomModuleBP
+---@field OnAnimInstanceChange:fun(ChangeCharacter:ASTExtraBaseCharacter)
+---@field CheckAndReplaceSubAnim:fun()
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field SubAnimConfigs ULuaArrayHelper

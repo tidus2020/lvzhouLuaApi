@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRootCurveInterrupted
+---@field Add:fun(Callback:fun(MCPlayInfo:FRootCurvePlayer,HitResults:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MCPlayInfo:FRootCurvePlayer,HitResults:ULuaArrayHelper),DelegateWrapper:UObject)

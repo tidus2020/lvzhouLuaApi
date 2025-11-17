@@ -1,0 +1,6 @@
+---@class FProcMeshVertex
+---@field Position FVector
+---@field Normal FVector
+---@field Tangent FProcMeshTangent
+---@field Color FColor
+---@field UV0 FVector2D

@@ -1,0 +1,2 @@
+---@class FRSHBodyInstance
+---@field Transforms ULuaArrayHelper

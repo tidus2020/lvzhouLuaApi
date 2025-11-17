@@ -1,0 +1,3 @@
+---@class ULuaCompressionLibrary:UCompressionLibrary
+---@field UncompressMemory fun():int32
+---@field CompressMemory fun():int32

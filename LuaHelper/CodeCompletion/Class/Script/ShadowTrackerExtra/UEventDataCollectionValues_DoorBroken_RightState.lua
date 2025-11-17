@@ -1,0 +1,1 @@
+---@class UEventDataCollectionValues_DoorBroken_RightState:UEventDataCollectionValues_OpenCloseDoor_RightState

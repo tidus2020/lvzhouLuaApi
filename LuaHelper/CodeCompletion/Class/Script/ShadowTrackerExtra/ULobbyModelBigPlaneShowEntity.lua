@@ -1,0 +1,25 @@
+---@class ULobbyModelBigPlaneShowEntity:ULobbyModelShowEntity
+---@field ResetLevelSequenceData:fun()
+---@field ReleaseLevelSequenceResources:fun()
+---@field AttachParticleByName:fun(InBattleItemHandle:UBattleItemHandleBase,InParticleName:FString,bIsLoop:bool)
+---@field SetDecalComponentMaterialWithString:fun(InDecalComponent:UDecalComponent,InBattleItemHandle:UBattleItemHandleBase,InParameterName:FString,InDecalContent:FString)
+---@field SetDecalComponentParams:fun(InDecalComponent:UDecalComponent,InBattleItemHandle:UBattleItemHandleBase,InDecalName:FString,InExtraData:ULuaMapHelper)
+---@field IsLevelSequenceTypeValid:fun(InBattleItemHandle:UBattleItemHandleBase,InLevelSequenceType:uint8):bool
+---@field ClearEntity:fun()
+---@field ShowModel:fun(InBattleItemHandle:UBattleItemHandleBase)
+---@field Init:fun(InShowActor:ALobbyItemShowActor)
+---@field LevelSequenceData FLobbyBigPlaneLevelSequenceData
+---@field CharacterData ULuaArrayHelper
+---@field bRefineCharacterMeshLocation bool
+---@field CharacterOffset FVector
+---@field AsyncLoadIndex int32
+---@field SequenceActor ALevelSequenceActor
+---@field SequencePlayer ULevelSequencePlayer
+---@field LevelSequence ULevelSequence
+---@field LobbyAnchorActor AActor
+---@field LobbyCharacter AActor
+---@field ItemShowActorBindingGuid FGuid
+---@field LoadedMaterialObjects ULuaArrayHelper
+---@field LoadedAnimationObjects ULuaArrayHelper
+---@field AnimationObjectPaths ULuaArrayHelper
+---@field TeammatesCachePool ULuaMapHelper

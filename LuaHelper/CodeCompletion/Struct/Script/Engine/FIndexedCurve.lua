@@ -1,0 +1,2 @@
+---@class FIndexedCurve
+---@field KeyHandlesToIndices FKeyHandleMap

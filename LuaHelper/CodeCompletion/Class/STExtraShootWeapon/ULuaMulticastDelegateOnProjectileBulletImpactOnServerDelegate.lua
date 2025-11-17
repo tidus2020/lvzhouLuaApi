@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnProjectileBulletImpactOnServerDelegate
+---@field Add:fun(Callback:fun(HitInfo:FHitResult,Bullet:AProjectileBulletBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitInfo:FHitResult,Bullet:AProjectileBulletBase),DelegateWrapper:UObject)

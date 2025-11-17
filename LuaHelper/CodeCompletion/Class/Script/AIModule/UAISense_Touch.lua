@@ -1,0 +1,2 @@
+---@class UAISense_Touch:UAISense
+---@field RegisteredEvents ULuaArrayHelper

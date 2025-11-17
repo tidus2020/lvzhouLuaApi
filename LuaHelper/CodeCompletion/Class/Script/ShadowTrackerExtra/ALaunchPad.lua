@@ -1,0 +1,27 @@
+---@class ALaunchPad:AActivityBaseActor
+---@field RefreshCanShowButton:fun()
+---@field OnRep_AearCharacter:fun()
+---@field bHaveBeTrigger bool
+---@field Characters ULuaArrayHelper
+---@field ScoreHitState ULuaArrayHelper
+---@field UIParam FImmediateUIParam
+---@field MountTarget FString
+---@field ButtonIcon FSoftObjectPath
+---@field ButtonText FString
+---@field MapIcon int32
+---@field PlayingLastTime float
+---@field FreeShootLastTime float
+---@field RandomTime float
+---@field ScoreLastTime float
+---@field MaxCmpNum int32
+---@field ScoreTop int32
+---@field DropIDTop int32
+---@field DropIDNormal int32
+---@field EventID int32
+---@field CheckGunID int32
+---@field bDebug bool
+---@field BoxTrigger UBoxComponent
+---@field EnterPlayTimeStamp float
+---@field EnterFreeShootTimeStamp float
+---@field CurrentScore int32
+---@field LastRandomScore float

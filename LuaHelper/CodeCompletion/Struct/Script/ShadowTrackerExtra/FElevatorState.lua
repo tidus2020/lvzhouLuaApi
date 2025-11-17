@@ -1,0 +1,4 @@
+---@class FElevatorState
+---@field State uint8
+---@field Floor int32
+---@field Position FVector

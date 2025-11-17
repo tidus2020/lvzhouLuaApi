@@ -1,0 +1,5 @@
+---@class UPhysicsCollisionHandler:UObject
+---@field ImpactThreshold float
+---@field ImpactReFireDelay float
+---@field DefaultImpactSound USoundBase
+---@field LastImpactSoundTime float

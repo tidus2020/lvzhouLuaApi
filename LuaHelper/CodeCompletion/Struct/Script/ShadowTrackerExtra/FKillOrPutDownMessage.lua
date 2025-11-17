@@ -1,0 +1,17 @@
+---@class FKillOrPutDownMessage
+---@field MsgType EKillOrPutDownMessageType
+---@field AttackActionName FString
+---@field AttackName FString
+---@field bIsHeadShot bool
+---@field KillNum int32
+---@field bShowKillNum bool
+---@field FullMsg FString
+---@field VictimAnchorPlatformResID int32
+---@field CauserPlayerName FString
+---@field VictimPlayerName FString
+---@field NumberMsg FString
+---@field ExcellentOperationInfos ULuaArrayHelper
+---@field bNeedShow bool
+---@field KillTipsData FExtractDamageParamKillTipsData
+---@field ExtraData ULuaMapHelper
+---@field AdditionalParams ULuaArrayHelper

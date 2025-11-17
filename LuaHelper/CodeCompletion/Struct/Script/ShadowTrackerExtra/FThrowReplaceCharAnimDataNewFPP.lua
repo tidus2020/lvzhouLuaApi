@@ -1,0 +1,3 @@
+---@class FThrowReplaceCharAnimDataNewFPP
+---@field CharacterAnimType ECharacterNewFPPAnimType
+---@field PoseAnimList ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class UEntranceManagerComponent:UActorComponent
+---@field GetRegionModeIDList:fun(RegionIDList:ULuaArrayHelper,ModeIDList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field CheckEntranceValidity:fun(GameEntranceActor:AGameEntranceActor):bool
+---@field GetEntranceParams:fun(ReturnValue:ULuaArrayHelper)
+---@field TrigEntranceFunction:fun(GameEntranceActor:AGameEntranceActor,bBegin:bool):bool
+---@field NotifyEntranceParamsChange ULuaMulticastDelegateNotifyEntranceParamsChange
+---@field NotifyValidModeListChange ULuaMulticastDelegateNotifyValidModeListChange
+---@field NotifyMainWorldIndexModeMapChange ULuaMulticastDelegateNotifyMainWorldIndexModeMapChange
+---@field EntranceParams ULuaArrayHelper
+---@field MainWorldIndexModeMap ULuaArrayHelper
+---@field ValidModeList ULuaArrayHelper
+---@field RegionModePairList ULuaArrayHelper

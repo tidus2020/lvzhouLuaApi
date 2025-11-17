@@ -1,0 +1,4 @@
+---@class EPopKartSeatState
+---@field None int32
+---@field NoDriver int32
+---@field HaveDriver int32

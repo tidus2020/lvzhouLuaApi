@@ -1,0 +1,4 @@
+---@class EICreateUserLoginType
+---@field QQ int32
+---@field WeChat int32
+---@field Unknown int32

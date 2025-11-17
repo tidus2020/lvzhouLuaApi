@@ -1,0 +1,6 @@
+---@class FTreasureBeastInfo
+---@field TotalBeastNum int32
+---@field TotalBeKilledBeastNum int32
+---@field TotalBeKilledConsumablesBeastNum int32
+---@field TotalBeKilledWeaponBeastNum int32
+---@field TotalBeKilledEquipmentBeastNum int32

@@ -1,0 +1,6 @@
+---@class EFlowNodeType
+---@field None int32
+---@field Sequence int32
+---@field Or int32
+---@field And int32
+---@field SubBranch int32

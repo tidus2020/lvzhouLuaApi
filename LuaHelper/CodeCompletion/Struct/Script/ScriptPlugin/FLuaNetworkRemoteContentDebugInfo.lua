@@ -1,0 +1,4 @@
+---@class FLuaNetworkRemoteContentDebugInfo
+---@field FunctionName FString
+---@field SequenceNumber uint32
+---@field FrameCounter uint64

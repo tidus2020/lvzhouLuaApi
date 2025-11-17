@@ -1,0 +1,2 @@
+---@class USlateWidgetStyleAsset:UObject
+---@field CustomStyle USlateWidgetStyleContainerBase

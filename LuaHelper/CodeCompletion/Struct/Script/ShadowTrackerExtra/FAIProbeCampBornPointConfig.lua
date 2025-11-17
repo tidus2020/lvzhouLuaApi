@@ -1,0 +1,3 @@
+---@class FAIProbeCampBornPointConfig
+---@field CampID int32
+---@field BornPointID int32

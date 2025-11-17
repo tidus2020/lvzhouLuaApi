@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_PeekScopeBolt
+---@field f_TargetForgripWeight_Right int32

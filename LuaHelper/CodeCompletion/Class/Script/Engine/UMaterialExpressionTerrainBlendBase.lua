@@ -1,0 +1,2 @@
+---@class UMaterialExpressionTerrainBlendBase:UMaterialExpression
+---@field DDxDDyTiling float

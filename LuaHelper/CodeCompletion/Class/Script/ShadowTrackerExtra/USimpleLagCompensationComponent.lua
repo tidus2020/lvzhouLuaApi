@@ -1,0 +1,2 @@
+---@class USimpleLagCompensationComponent:ULagCompensationComponentBase
+---@field bUsePhysVelocity bool

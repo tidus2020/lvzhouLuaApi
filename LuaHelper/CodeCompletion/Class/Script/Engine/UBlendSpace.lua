@@ -1,0 +1,2 @@
+---@class UBlendSpace:UBlendSpaceBase
+---@field AxisToScaleAnimation EBlendSpaceAxis

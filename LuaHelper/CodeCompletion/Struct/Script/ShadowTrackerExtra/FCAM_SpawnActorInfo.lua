@@ -1,0 +1,4 @@
+---@class FCAM_SpawnActorInfo
+---@field ActorClass UClass
+---@field Transform FTransform
+---@field ActorHandle FCAM_ActorHandle

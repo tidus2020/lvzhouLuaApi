@@ -1,0 +1,17 @@
+---@class ERecordType
+---@field Invalid int32
+---@field RescuedPlayer int32
+---@field FollowParachutePlayer int32
+---@field VoiceTypeID int32
+---@field TotalDamage int32
+---@field KillNum int32
+---@field CrawlTime int32
+---@field DeathType int32
+---@field DestroyedVehicleType int32
+---@field KillDistance int32
+---@field TreatmentAmount int32
+---@field KillType int32
+---@field KnockDownTimes int32
+---@field RemainingPlayer int32
+---@field DestroyedObject int32
+---@field WinnerTeammates int32

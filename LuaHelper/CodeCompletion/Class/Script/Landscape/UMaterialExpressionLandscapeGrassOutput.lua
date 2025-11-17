@@ -1,0 +1,2 @@
+---@class UMaterialExpressionLandscapeGrassOutput:UMaterialExpressionCustomOutput
+---@field GrassTypes ULuaArrayHelper

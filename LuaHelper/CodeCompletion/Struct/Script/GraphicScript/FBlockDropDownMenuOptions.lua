@@ -1,0 +1,3 @@
+---@class FBlockDropDownMenuOptions
+---@field OptionName FString
+---@field OptionValue FString

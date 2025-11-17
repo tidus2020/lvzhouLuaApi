@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BoneDrivenController:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_BoneDrivenController

@@ -1,0 +1,6 @@
+---@class ECheckPointType
+---@field ECheckPointType_None int32
+---@field ECheckPointType_Start int32
+---@field ECheckPointType_End int32
+---@field ECheckPointType_Guide int32
+---@field ECheckPointType_CheckScore int32

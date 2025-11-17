@@ -1,0 +1,5 @@
+---@class ECarRacingRoadManagerState
+---@field None int32
+---@field GameStart int32
+---@field Running int32
+---@field GameOver int32

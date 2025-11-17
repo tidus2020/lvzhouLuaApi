@@ -1,0 +1,7 @@
+---@class UTexture2DArray:UTexture
+---@field FixTexture2dArrayData:fun()
+---@field bApplySingleImageAdjustSetting bool
+---@field AddressX TextureAddress
+---@field AddressY TextureAddress
+---@field AddressZ TextureAddress
+---@field SourceTextures ULuaArrayHelper

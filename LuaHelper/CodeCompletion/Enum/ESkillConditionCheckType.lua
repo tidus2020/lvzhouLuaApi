@@ -1,0 +1,3 @@
+---@class ESkillConditionCheckType
+---@field ECheck_Once int32
+---@field ECheck_Continuous int32

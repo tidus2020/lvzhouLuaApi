@@ -1,0 +1,3 @@
+---@class UPlayerTestDataSettings:UObject
+---@field bEnabled bool
+---@field InitCount int32

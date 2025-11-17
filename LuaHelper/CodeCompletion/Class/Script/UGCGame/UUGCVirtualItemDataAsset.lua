@@ -1,0 +1,2 @@
+---@class UUGCVirtualItemDataAsset:UUGCBigWorldTableDataAsset
+---@field VirtualItems ULuaMapHelper

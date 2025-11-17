@@ -1,0 +1,3 @@
+---@class UBTService_IsNearBuilding:UBTService
+---@field SearchRadius float
+---@field Extend FVector

@@ -1,0 +1,2 @@
+---@class UBTService_OpenDoor:UBTService
+---@field OpenDoorRange float

@@ -1,0 +1,3 @@
+---@class EMaxFlyHeightType
+---@field RelativeToInitialHeight int32
+---@field WorldAbsoluteHeight int32

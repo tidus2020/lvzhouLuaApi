@@ -1,0 +1,22 @@
+---@class UPlanarReflectionComponent:USceneCaptureComponent
+---@field PreviewBox UBoxComponent
+---@field NormalDistortionStrength float
+---@field PrefilterRoughnessY float
+---@field PrefilterRoughnessDistanceY float
+---@field ScreenPercentage int32
+---@field ExtraFOV float
+---@field DistanceFromPlaneFadeStart_DEPRECATED float
+---@field DistanceFromPlaneFadeEnd_DEPRECATED float
+---@field DistanceFromPlaneFadeoutStart float
+---@field DistanceFromPlaneFadeoutEnd float
+---@field AngleFromPlaneFadeStart float
+---@field AngleFromPlaneFadeEnd float
+---@field bRenderSceneTwoSided bool
+---@field bBlurHorizontal bool
+---@field PrefilterRoughnessX float
+---@field PrefilterRoughnessDistanceX float
+---@field PrefilterRoughnessLowerBound float
+---@field ScreenSizeCullScale float
+---@field FrustumOptim bool
+---@field NoReflectionShadow bool
+---@field FrameBufferCache bool

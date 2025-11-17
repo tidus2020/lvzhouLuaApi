@@ -1,0 +1,6 @@
+---@class UFaithfulReplicationComponent:UActorComponent
+---@field GetObjectReplica:fun(TargetObject:UObject):UObject
+---@field WriteBackProperty:fun(TargetObject:UObject,InPropertyName:FString)
+---@field DisableObjectReplication:fun(TargetObject:UObject)
+---@field EnableObjectReplication:fun(TargetObject:UObject)
+---@field FaithfulReplicationObjectStates ULuaArrayHelper

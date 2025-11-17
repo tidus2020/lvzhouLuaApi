@@ -1,0 +1,2 @@
+---@class FEMPZoneEXCfg
+---@field RandomPercent float

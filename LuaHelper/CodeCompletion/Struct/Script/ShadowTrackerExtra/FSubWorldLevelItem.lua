@@ -1,0 +1,9 @@
+---@class FSubWorldLevelItem
+---@field SubWorldID FString
+---@field LevelType FString
+---@field bOpened bool
+---@field StartTimeStr FString
+---@field EndTimeStr FString
+---@field StartTime FDateTime
+---@field EndTime FDateTime
+---@field LevelPath FString

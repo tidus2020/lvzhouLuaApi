@@ -1,0 +1,4 @@
+---@class FMikuRhythmGameCompressedActionData
+---@field NoteType uint8
+---@field NoteID uint16
+---@field Score uint16

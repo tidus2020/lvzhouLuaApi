@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Pendant_Bag_IPKSJ_C:BattleItemHandle_VolAvaBP_C

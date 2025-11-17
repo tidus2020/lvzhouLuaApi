@@ -1,0 +1,2 @@
+---@class FSplitProjectileRingData
+---@field Radius float

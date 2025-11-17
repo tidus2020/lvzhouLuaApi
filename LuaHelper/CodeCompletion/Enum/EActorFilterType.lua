@@ -1,0 +1,5 @@
+---@class EActorFilterType
+---@field PreFilter int32
+---@field Deprecated int32
+---@field CheckHitInfo int32
+---@field CheckAllInfo int32

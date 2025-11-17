@@ -1,0 +1,6 @@
+---@class UUnaryOperatorExpression:UExpressionBase
+---@field GetValue fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetOperation fun(ptr:FBlockyLuaHandle):EBlockyUnaryOperation
+---@field SetValue fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field SetOperation fun(ptr:FBlockyLuaHandle,op:EBlockyUnaryOperation)
+---@field CreateUnaryOperatorExpression fun():FBlockyLuaHandle

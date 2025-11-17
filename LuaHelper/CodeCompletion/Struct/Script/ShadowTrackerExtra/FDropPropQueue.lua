@@ -1,0 +1,3 @@
+---@class FDropPropQueue
+---@field DropQueue ULuaArrayHelper
+---@field OwnerComp UProduceDropItemComponent

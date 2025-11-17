@@ -1,0 +1,16 @@
+---@class FEdGraphSchemaAction
+---@field MenuDescription FText
+---@field TooltipDescription FText
+---@field Category FText
+---@field Keywords FText
+---@field Grouping int32
+---@field SectionID int32
+---@field MenuDescriptionArray ULuaArrayHelper
+---@field FullSearchTitlesArray ULuaArrayHelper
+---@field FullSearchKeywordsArray ULuaArrayHelper
+---@field FullSearchCategoryArray ULuaArrayHelper
+---@field LocalizedMenuDescriptionArray ULuaArrayHelper
+---@field LocalizedFullSearchTitlesArray ULuaArrayHelper
+---@field LocalizedFullSearchKeywordsArray ULuaArrayHelper
+---@field LocalizedFullSearchCategoryArray ULuaArrayHelper
+---@field SearchText FString

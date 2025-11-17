@@ -1,0 +1,4 @@
+---@class UBTTask_Generic_CastSkill:UBTTaskNode
+---@field SlotGameplayTag FGameplayTag
+---@field SkillTarget FBlackboardKeySelector
+---@field bCanCastWithoutTarget bool

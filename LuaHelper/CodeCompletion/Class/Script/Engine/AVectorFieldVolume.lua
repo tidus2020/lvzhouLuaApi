@@ -1,0 +1,3 @@
+---@class AVectorFieldVolume:AActor
+---@field VectorFieldComponent UVectorFieldComponent
+---@field SpriteComponent UBillboardComponent

@@ -1,0 +1,4 @@
+---@class FPredictProjectilePathPointData
+---@field Location FVector
+---@field Velocity FVector
+---@field Time float

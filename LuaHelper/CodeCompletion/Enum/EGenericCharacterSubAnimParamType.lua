@@ -1,0 +1,5 @@
+---@class EGenericCharacterSubAnimParamType
+---@field FloatType int32
+---@field IntType int32
+---@field BoolType int32
+---@field VectorType int32

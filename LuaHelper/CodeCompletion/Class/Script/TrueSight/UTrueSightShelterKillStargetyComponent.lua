@@ -1,0 +1,4 @@
+---@class UTrueSightShelterKillStargetyComponent:UTrueSightBaseStragetyComponent
+---@field PredictRadius float
+---@field OverLapTestCnt int32
+---@field BorderExtendSize float

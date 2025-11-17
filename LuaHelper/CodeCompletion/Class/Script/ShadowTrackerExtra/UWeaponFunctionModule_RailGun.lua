@@ -1,0 +1,19 @@
+---@class UWeaponFunctionModule_RailGun:UWeaponFunctionModuleBase
+---@field InitMatParam:fun()
+---@field HandleWeaponPartsEquipped:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field HandleWeaponChangeState:fun(LastState:EFreshWeaponStateType,NewState:EFreshWeaponStateType)
+---@field HandleMatParamChange:fun(Type:ERailGunMatParamChangingType)
+---@field HandleWeaponShoot:fun()
+---@field RadiatingCurve UCurveFloat
+---@field ChargingCurve UCurveFloat
+---@field RadiatingTime float
+---@field ChargingTime float
+---@field RadiatingDelay float
+---@field BoltChargingDelay float
+---@field ReloadChargingDelay float
+---@field TacticalReloadChargingDelay float
+---@field DefaultMatParam float
+---@field MatParamName FString
+---@field MatSlotName FString
+---@field MatParamChangeBeginning float
+---@field DynamicMatInst UMaterialInstanceDynamic

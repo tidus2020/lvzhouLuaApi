@@ -1,0 +1,9 @@
+---@class UEngineMessage:ULocalMessage
+---@field FailedPlaceMessage FString
+---@field MaxedOutMessage FString
+---@field EnteredMessage FString
+---@field LeftMessage FString
+---@field GlobalNameChange FString
+---@field SpecEnteredMessage FString
+---@field NewPlayerMessage FString
+---@field NewSpecMessage FString

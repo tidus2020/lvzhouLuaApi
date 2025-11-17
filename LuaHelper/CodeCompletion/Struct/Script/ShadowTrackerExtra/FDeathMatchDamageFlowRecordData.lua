@@ -1,0 +1,10 @@
+---@class FDeathMatchDamageFlowRecordData
+---@field VictimKey uint32
+---@field VictimName FString
+---@field CauserKey uint32
+---@field CauserName FString
+---@field Time float
+---@field Damage float
+---@field DamageType int32
+---@field MurderWeaponID int32
+---@field bIsDead bool

@@ -1,0 +1,4 @@
+---@class UBTTask_VehicleHandBrake:UBTTaskNode
+---@field bControlVehicle bool
+---@field bCallHandBrake bool
+---@field bStopMoveImmediately bool

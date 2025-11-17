@@ -1,0 +1,5 @@
+---@class EPawnStateSettingValueType
+---@field Custom int32
+---@field DefaultSkill int32
+---@field PassiveSkill int32
+---@field MovementModeSkill int32

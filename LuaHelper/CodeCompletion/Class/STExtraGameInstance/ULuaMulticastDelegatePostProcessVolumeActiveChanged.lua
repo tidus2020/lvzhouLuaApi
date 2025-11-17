@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostProcessVolumeActiveChanged
+---@field Add:fun(Callback:fun(InOld:APostProcessVolume,InNew:APostProcessVolume),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InOld:APostProcessVolume,InNew:APostProcessVolume),DelegateWrapper:UObject)

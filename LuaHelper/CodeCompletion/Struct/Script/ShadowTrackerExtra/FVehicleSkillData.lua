@@ -1,0 +1,5 @@
+---@class FVehicleSkillData
+---@field SkillID int32
+---@field IntArray ULuaArrayHelper
+---@field FloatArray ULuaArrayHelper
+---@field SkillHandle UVehicleSkillBaseHandle

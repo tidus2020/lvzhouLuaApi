@@ -1,0 +1,7 @@
+---@class AUAEGroupEntity:AGroupEntity
+---@field bCheckTargetVisibility bool
+---@field DBAttackRadiusScalar float
+---@field bUseGpuAnim bool
+---@field bGPUAnim bool
+---@field ReachWayPointRadius float
+---@field MoveWayPointArr ULuaArrayHelper

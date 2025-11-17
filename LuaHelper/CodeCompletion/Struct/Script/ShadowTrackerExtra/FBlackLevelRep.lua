@@ -1,0 +1,2 @@
+---@class FBlackLevelRep
+---@field LevelIDList ULuaArrayHelper

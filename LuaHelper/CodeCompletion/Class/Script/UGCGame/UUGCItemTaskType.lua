@@ -1,0 +1,3 @@
+---@class UUGCItemTaskType:UUGCTaskTypeBase
+---@field GetTaskNode:fun():UUGCTaskBase
+---@field TaskNode UUGCItemTask

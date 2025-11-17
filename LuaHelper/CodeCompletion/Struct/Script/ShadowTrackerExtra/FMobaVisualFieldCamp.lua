@@ -1,0 +1,4 @@
+---@class FMobaVisualFieldCamp
+---@field VisiblePlayerList ULuaMapHelper
+---@field VisibleMinionList ULuaSetHelper
+---@field VisibleMonsterList ULuaMapHelper

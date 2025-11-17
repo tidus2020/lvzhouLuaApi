@@ -1,0 +1,21 @@
+---@class FUTSkillCreateData
+---@field bSkillActived bool
+---@field Interval float
+---@field IntervalSincePrevFinish float
+---@field SkillCDs ULuaArrayHelper
+---@field SkillUIs ULuaMapHelper
+---@field SkillUIPathToHandle ULuaMapHelper
+---@field SkillMainWidget FSoftClassPath
+---@field bInitMainSkillUI bool
+---@field bShowOrHideSkillUIWhenVTChange bool
+---@field bShowForReplay bool
+---@field SkillIcons ULuaMapHelper
+---@field SkillMainWidgetHandle int32
+---@field UIElemType int32
+---@field Range float
+---@field Phases ULuaArrayHelper
+---@field bIgnoreDamage bool
+---@field CoolDownMessageID int32
+---@field AsyncLoadingSkillUI ULuaArrayHelper
+---@field EditorEventEffectMap ULuaArrayHelper
+---@field bIsUsing bool

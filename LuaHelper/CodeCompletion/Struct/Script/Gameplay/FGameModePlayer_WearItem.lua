@@ -1,0 +1,3 @@
+---@class FGameModePlayer_WearItem
+---@field WearPart_ItemID int32
+---@field WearItemID int32

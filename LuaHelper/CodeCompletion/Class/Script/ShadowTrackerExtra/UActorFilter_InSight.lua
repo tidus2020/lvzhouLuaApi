@@ -1,0 +1,4 @@
+---@class UActorFilter_InSight:UActorFilter
+---@field InSightAngle float
+---@field VisibilityParamsInFilter FVisibilityParams
+---@field bUseCameraEither bool

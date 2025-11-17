@@ -1,0 +1,5 @@
+---@class UStunGrenadeAssistComponent:UActorComponent
+---@field StunGrenadeAssistDelegate ULuaMulticastDelegateStunGrenadeAssistDelegate
+---@field StunBuffName FName
+---@field bShouldAddAssistCount bool
+---@field TempStunInstigators ULuaArrayHelper

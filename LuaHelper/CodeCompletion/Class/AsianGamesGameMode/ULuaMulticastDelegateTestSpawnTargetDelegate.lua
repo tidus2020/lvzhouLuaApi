@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTestSpawnTargetDelegate
+---@field Add:fun(Callback:fun(OldStage:uint8,NewStage:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldStage:uint8,NewStage:uint8),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class FAIDeliveryNumMappingConfig_TabRes
+---@field TeamSize int32
+---@field AIType int32
+---@field DeliveryWeight_a ULuaArrayHelper
+---@field DeliveryNum_a ULuaArrayHelper
+---@field ID int32

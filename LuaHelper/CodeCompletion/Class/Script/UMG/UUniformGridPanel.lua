@@ -1,0 +1,8 @@
+---@class UUniformGridPanel:UPanelWidget
+---@field AddChildToUniformGrid:fun(Content:UWidget):UUniformGridSlot
+---@field SetMinDesiredSlotHeight:fun(InMinDesiredSlotHeight:float)
+---@field SetMinDesiredSlotWidth:fun(InMinDesiredSlotWidth:float)
+---@field SetSlotPadding:fun(InSlotPadding:FMargin)
+---@field SlotPadding FMargin
+---@field MinDesiredSlotWidth float
+---@field MinDesiredSlotHeight float

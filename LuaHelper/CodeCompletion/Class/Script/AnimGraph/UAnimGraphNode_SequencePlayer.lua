@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_SequencePlayer:UAnimGraphNode_AssetPlayerBase
+---@field Node FAnimNode_SequencePlayer

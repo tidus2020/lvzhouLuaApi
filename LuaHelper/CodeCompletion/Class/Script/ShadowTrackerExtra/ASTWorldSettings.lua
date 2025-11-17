@@ -1,0 +1,2 @@
+---@class ASTWorldSettings:AWorldSettings
+---@field WorldBounds FBox

@@ -1,0 +1,3 @@
+---@class ULuaDelegateInCreatedDelegate
+---@field Add:fun(Callback:fun(Path:FString,CreatedWidget:UUserWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Path:FString,CreatedWidget:UUserWidget),DelegateWrapper:UObject)

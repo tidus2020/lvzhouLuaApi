@@ -1,0 +1,4 @@
+---@class EMarkGetAllType
+---@field EMAGET_ALL int32
+---@field EMAGET_REP int32
+---@field EMAGET_LOCAL int32

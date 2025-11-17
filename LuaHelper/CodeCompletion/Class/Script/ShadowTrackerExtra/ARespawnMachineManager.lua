@@ -1,0 +1,35 @@
+---@class ARespawnMachineManager:AActor
+---@field GetRespawnMachines:fun(Path:FString,GroupName:FString)
+---@field CheckPlayerPendingRevival fun(PlayerController:ASTExtraPlayerController):bool
+---@field GetManager fun():ARespawnMachineManager
+---@field GetRevivalCmpPath fun():FString
+---@field FindOrAddNextRevivalTime fun(WaitingTime:int32):int32
+---@field GetNextRevivalPhaseCountDown fun():int32
+---@field GetRespawnMachineVariable fun(Variable:FRespawnMachineVariable):bool,FRespawnMachineVariable
+---@field FindTeammatesWithBlueCells fun(RevivePlayerController:ASTExtraPlayerController,Teammates:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field StaticReviveTeammates fun(PlayerState:ASTExtraPlayerState)
+---@field NotifyPendingRevival:fun(RevivalComp:USuperPeopleRevivalComponent)
+---@field UpdateRevivalCmpsParam:fun(RevivalCmps:ULuaArrayHelper)
+---@field UpdateRevivalCmpParam:fun(RevivalComp:USuperPeopleRevivalComponent)
+---@field ModifyRevivalParam:fun(RevivalComp:USuperPeopleRevivalComponent,RevivalLoc:FVector):FVector
+---@field FinishRevive:fun()
+---@field RegisterRevivePlayer:fun(BeRevivedController:ASTExtraPlayerController,RevivalComp:USuperPeopleRevivalComponent,RevivePlayerController:ASTExtraPlayerController):bool
+---@field OnPlayerControllerRespawned:fun(PlayerController:AUAEPlayerController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field RespawnMachineVariable FRespawnMachineVariable
+---@field RevivalTime ULuaArrayHelper
+---@field NumPerGroup int32
+---@field bNotifyAllPlayers bool
+---@field bAlwaysCreateAirline bool
+---@field PlayerRevivalLimitNum int32
+---@field RespawnMachinesGroup ULuaMapHelper
+---@field NextRevivalPhaseCountDown int32
+---@field PendingRevivalComponents ULuaMapHelper
+---@field AllRevivalComponents ULuaArrayHelper
+---@field bGlobalForbidden bool
+---@field MetaphaseCreateAirplaneParamBackup FCreateAirplaneParam
+---@field RevivalCmpPath FString
+---@field PermitAreaMax FVector2D
+---@field PermitAreaMin FVector2D
+---@field FractionR2ToR1 float
+---@field FractionR3ToR1 float

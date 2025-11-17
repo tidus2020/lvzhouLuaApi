@@ -1,0 +1,1 @@
+---@class UTriggerEvent_KillPlayer:UTriggerEvent_Task

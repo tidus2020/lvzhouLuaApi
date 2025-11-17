@@ -1,0 +1,6 @@
+---@class ESubtitleKeyType
+---@field Animation int32
+---@field Anchor int32
+---@field RichText int32
+---@field BackGround int32
+---@field CustomUI int32

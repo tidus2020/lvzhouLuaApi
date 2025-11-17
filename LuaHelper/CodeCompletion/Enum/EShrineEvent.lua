@@ -1,0 +1,6 @@
+---@class EShrineEvent
+---@field SE_ShrineActivation int32
+---@field SE_ShrineActivated int32
+---@field SE_ShrineDeActivation int32
+---@field SE_ShrineAirdrop int32
+---@field SE_ShrineSanctuaryActivation int32

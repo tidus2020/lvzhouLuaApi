@@ -1,0 +1,10 @@
+---@class UVehiclePendantAnimInstance:UAnimInstance
+---@field AnimStateUpdateInterval float
+---@field IsMovingDeterminSpeedThreshold float
+---@field bConsiderAnimUpdateRate bool
+---@field DynamicSpeedControlAlpha float
+---@field MaxSpeedControlAlpha float
+---@field MaxDynamicSpeed float
+---@field bIsMoving bool
+---@field OwnerVehicleAvatarComp UObject
+---@field AnimStateUpdateCounter float

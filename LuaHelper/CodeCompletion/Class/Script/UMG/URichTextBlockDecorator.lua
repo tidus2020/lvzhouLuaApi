@@ -1,0 +1,3 @@
+---@class URichTextBlockDecorator:UObject
+---@field bReveal bool
+---@field RevealedIndex int32

@@ -1,0 +1,26 @@
+---@class ESRMaterial
+---@field Transparent int32
+---@field AcousticCeilingTiles int32
+---@field BrickBare int32
+---@field BrickPainted int32
+---@field ConcreteBlockCoarse int32
+---@field ConcreteBlockPainted int32
+---@field CurtainHeavy int32
+---@field FiberGlassInsulation int32
+---@field GlassThin int32
+---@field GlassThick int32
+---@field Grass int32
+---@field LinoleumOnConcrete int32
+---@field Marble int32
+---@field Metal int32
+---@field ParquetOnConcrete int32
+---@field PlasterRough int32
+---@field PlasterSmooth int32
+---@field PlywoodPanel int32
+---@field PolishedConcreteOrTile int32
+---@field Sheetrock int32
+---@field WaterOrIceSurface int32
+---@field WoodCeiling int32
+---@field WoodPanel int32
+---@field Uniform int32
+---@field Custom int32

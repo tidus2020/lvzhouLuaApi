@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangeCheckState
+---@field Add:fun(Callback:fun(NowCheckState:EAreaOverlapCheckState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NowCheckState:EAreaOverlapCheckState),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class EFarmPlantState
+---@field Empty int32
+---@field Seed int32
+---@field Seedling int32
+---@field Ripe int32

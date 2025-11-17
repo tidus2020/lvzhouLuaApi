@@ -1,0 +1,7 @@
+---@class FReplayParser_ItemUseFlow
+---@field EventTime float
+---@field UID int64
+---@field ResID int32
+---@field ResNum int32
+---@field Status FString
+---@field LeftNum int32

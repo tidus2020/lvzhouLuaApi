@@ -1,0 +1,3 @@
+---@class FCarMusicWrapper
+---@field AssetPath FSoftObjectPath
+---@field Music UAkAudioEvent

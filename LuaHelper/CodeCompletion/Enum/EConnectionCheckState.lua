@@ -1,0 +1,10 @@
+---@class EConnectionCheckState
+---@field CAN_CONNECT int32
+---@field REASON_SELF_CONNECTION int32
+---@field REASON_WRONG_TYPE int32
+---@field REASON_TARGET_NULL int32
+---@field REASON_CHECKS_FAILED int32
+---@field REASON_DIFFERENT_WORKSPACES int32
+---@field REASON_SHADOW_PARENT int32
+---@field REASON_DRAG_CHECKS_FAILED int32
+---@field REASON_PREVIOUS_AND_OUTPUT int32

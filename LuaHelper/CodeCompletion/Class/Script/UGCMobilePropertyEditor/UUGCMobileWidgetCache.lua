@@ -1,0 +1,16 @@
+---@class UUGCMobileWidgetCache:UObject
+---@field StopAutoRecycleNonUserWidget:fun()
+---@field StartAutoRecycleNonUserWidget:fun(Widget:UWidget)
+---@field ClearRecycleWidgets:fun()
+---@field RequestRecycleWidget:fun(Widget:UWidget)
+---@field GetOrCreateWidget:fun(WidgetClass:UClass):UWidget
+---@field GetOrCreateWidgetAsync_PassedByString:fun(WidgetClassString:FString,OnGetOrCreateWidgetAsyncDelegate:ULuaDelegateOnGetOrCreateWidgetAsyncDelegate):bool
+---@field OnGetOrCreateWidgetAsyncDelegate__DelegateSignature:fun(Widget:UWidget,WidgetCache:UUGCMobileWidgetCache,WidgetSoftClass:FString)
+---@field MaxNumWidgetsPerClass int32
+---@field WidgetSoftClassToWidgetSetStructs ULuaMapHelper
+---@field PendingRecycledWidgets ULuaSetHelper
+---@field PendingRecycledWidgetsTimerHandle FTimerHandle
+---@field bRecyclingWidgets bool
+---@field PendingAutoRecycledNonUserWidgets ULuaSetHelper
+---@field PendingAutoRecycledNonUserWidgetsTimerHandle FTimerHandle
+---@field bAutoRecyclingNonUserWidgets bool

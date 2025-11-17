@@ -1,0 +1,45 @@
+---@class UMovieSceneSequencePlayer:UObject
+---@field GetBoundObjects:fun(ObjectBinding:FMovieSceneObjectBindingID):ULuaArrayHelper
+---@field GetPlaybackEndSeconds:fun():float
+---@field GetPlaybackEnd:fun():float
+---@field GetPlaybackStartSeconds:fun():float
+---@field GetPlaybackStart:fun():float
+---@field SetPlaybackRange:fun(NewStartTime:float,NewEndTime:float)
+---@field SetPlayLoopCount:fun(NumLoops:int32)
+---@field SetPlayRate:fun(PlayRate:float)
+---@field IsEvaluating:fun():bool
+---@field GetPlayRate:fun():float
+---@field GetLength:fun():float
+---@field IsPaused:fun():bool
+---@field IsPlaying:fun():bool
+---@field JumpToPositionEx:fun(NewPlaybackPosition:float)
+---@field JumpToPosition:fun(NewPlaybackPosition:float)
+---@field GetTargetTimePostionWithloop:fun(NewTime:float):float
+---@field SetPlaybackPostionWithloop:fun(NewTime:float)
+---@field SetPlaybackPosition:fun(NewPlaybackPosition:float)
+---@field GetPlaybackPosition:fun():float
+---@field GoToEndAndStop:fun()
+---@field Stop:fun()
+---@field Scrub:fun()
+---@field Pause:fun()
+---@field StartPlayingNextTick:fun()
+---@field PlayLooping:fun(NumLoops:int32)
+---@field ChangePlaybackDirection:fun()
+---@field PlayReverse:fun()
+---@field Play:fun()
+---@field OnPlay ULuaMulticastDelegateOnPlay
+---@field OnPlayReverse ULuaMulticastDelegateOnPlayReverse
+---@field OnStop ULuaMulticastDelegateOnStop
+---@field OnPause ULuaMulticastDelegateOnPause
+---@field OnFinished ULuaMulticastDelegateOnFinished
+---@field OnObjectSpawnedEvent ULuaMulticastDelegateOnObjectSpawnedEvent
+---@field Status EMovieScenePlayerStatus
+---@field bReversePlayback uint8
+---@field bPendingFirstUpdate uint8
+---@field Sequence UMovieSceneSequence
+---@field TimeCursorPosition float
+---@field StartTime float
+---@field EndTime float
+---@field CurrentNumLoops int32
+---@field PlaybackSettings FMovieSceneSequencePlaybackSettings
+---@field RootTemplateInstance FMovieSceneRootEvaluationTemplateInstance

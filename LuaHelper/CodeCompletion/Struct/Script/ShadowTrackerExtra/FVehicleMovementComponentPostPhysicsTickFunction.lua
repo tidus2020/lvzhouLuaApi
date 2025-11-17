@@ -1,0 +1,2 @@
+---@class FVehicleMovementComponentPostPhysicsTickFunction
+---@field Target UFlyingVehicleMovementComponent

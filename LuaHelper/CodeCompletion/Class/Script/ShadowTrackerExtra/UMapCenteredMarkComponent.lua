@@ -1,0 +1,26 @@
+---@class UMapCenteredMarkComponent:UActorComponent
+---@field RestoreMiniMapFromTargeting:fun()
+---@field AdjustMiniMapForTargeting:fun(Location:FVector)
+---@field RestoreMiniMapScale:fun(MiniMap:UUserWidget)
+---@field AdjustMiniMapScale:fun(MiniMap:UUserWidget)
+---@field RestoreMiniMapLayout:fun()
+---@field AdjustMiniMapLayout:fun()
+---@field HideMinimapCenteredMark:fun()
+---@field SetTargetPointLoc:fun(Location:FVector)
+---@field ShowMiniMapCenteredMark:fun(Location:FVector)
+---@field TargetPointWidgetPath FString
+---@field NewMoveAdjustValue float
+---@field CircleMiniMapRadius float
+---@field bAdjustMiniMapScale bool
+---@field MiniMapScale float
+---@field bLerpToTargetPoint bool
+---@field LerpToTargetPointSpeed float
+---@field LerpToTargetPointTolerance float
+---@field TargetUIStyle UUserWidgetStyle
+---@field CacheTargetLoc FVector
+---@field TargetPointWidget UUserWidget
+---@field LastMiniMapLayout FAnchorData
+---@field LastMoveAdjustValue float
+---@field bMoveAdjustValueModified bool
+---@field bMiniMapAdjusted bool
+---@field bCenterMiniMapAtTargetPoint bool

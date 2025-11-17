@@ -1,0 +1,9 @@
+---@class ULandscapeGrassType:UObject
+---@field GrassVarieties ULuaArrayHelper
+---@field GrassMesh_DEPRECATED UStaticMesh
+---@field GrassDensity_DEPRECATED float
+---@field PlacementJitter_DEPRECATED float
+---@field StartCullDistance_DEPRECATED int32
+---@field EndCullDistance_DEPRECATED int32
+---@field RandomRotation_DEPRECATED bool
+---@field AlignToSurface_DEPRECATED bool

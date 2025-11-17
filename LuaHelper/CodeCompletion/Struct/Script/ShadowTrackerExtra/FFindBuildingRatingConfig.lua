@@ -1,0 +1,3 @@
+---@class FFindBuildingRatingConfig
+---@field Rating int32
+---@field SearchRadius float

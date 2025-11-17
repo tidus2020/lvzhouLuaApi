@@ -1,0 +1,3 @@
+---@class FBackpackWeaponAbilityTableConfig
+---@field NeedKillNum int32
+---@field TypeSpecificID int32

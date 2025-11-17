@@ -1,0 +1,9 @@
+---@class UAvatarBehaviorFeature_ReplaceAnim:UAvatarBehaviorFeature
+---@field AnimListComponentClass UClass
+---@field bOverrideThrowAnim bool
+---@field HighThrowTPP FCharacterThrowData
+---@field HighThrowFPP FCharacterThrowData
+---@field LowThrowTPP FCharacterThrowData
+---@field LowThrowFPP FCharacterThrowData
+---@field ReplaceAnimDataList_HighThrow ULuaArrayHelper
+---@field ReplaceAnimDataList_LowThrow ULuaArrayHelper

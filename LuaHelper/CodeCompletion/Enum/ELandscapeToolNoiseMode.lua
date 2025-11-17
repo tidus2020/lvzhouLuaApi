@@ -1,0 +1,5 @@
+---@class ELandscapeToolNoiseMode
+---@field Invalid int32
+---@field Both int32
+---@field Add int32
+---@field Sub int32

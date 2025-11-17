@@ -1,0 +1,6 @@
+---@class UMovieSceneFolder:UObject
+---@field FolderName FName
+---@field ChildFolders ULuaArrayHelper
+---@field ChildMasterTracks ULuaArrayHelper
+---@field ChildObjectBindingStrings ULuaArrayHelper
+---@field FolderColor FColor

@@ -1,0 +1,11 @@
+---@class AMagicBattleRoyaleTreasureSubsystem:AActivityBaseActor
+---@field ShowTipsWithOneParam:fun(TipsID:int32,param:FString)
+---@field ShowTips:fun(TipsID:int32)
+---@field ActiveTreasuresJumpingToState:fun(State:FName)
+---@field ShuffleAndSelectTreasure:fun()
+---@field RegisterTreasure:fun(Treasure:AMagicBattleRoyaleTreasureBase)
+---@field AppearCount float
+---@field OpenCount float
+---@field BoxNum int32
+---@field AllTreasureArray ULuaArrayHelper
+---@field ActiveTreasureArray ULuaArrayHelper

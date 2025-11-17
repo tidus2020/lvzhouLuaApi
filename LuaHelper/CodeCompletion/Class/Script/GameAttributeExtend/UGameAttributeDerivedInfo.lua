@@ -1,0 +1,4 @@
+---@class UGameAttributeDerivedInfo:UObject
+---@field EditorNoteInfo FText
+---@field DerivedGameAttributeConfigs ULuaMapHelper
+---@field DerivedGameAttributeFuncs ULuaMapHelper

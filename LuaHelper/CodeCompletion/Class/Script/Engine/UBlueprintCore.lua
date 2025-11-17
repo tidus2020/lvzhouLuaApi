@@ -1,0 +1,6 @@
+---@class UBlueprintCore:UObject
+---@field SkeletonGeneratedClass UClass
+---@field GeneratedClass UClass
+---@field bLegacyNeedToPurgeSkelRefs bool
+---@field bLegacyGeneratedClassIsAuthoritative bool
+---@field BlueprintGuid FGuid

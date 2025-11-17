@@ -1,0 +1,3 @@
+---@class UParticleModuleMeshRotationRateOverLife:UParticleModuleRotationRateBase
+---@field RotRate FRawDistributionVector
+---@field bScaleRotRate uint8

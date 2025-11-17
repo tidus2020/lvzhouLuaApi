@@ -1,0 +1,3 @@
+---@class UCompareFunctionCondition:UComparePropertyCondition
+---@field FunctionName FName
+---@field FunctionParamList ULuaArrayHelper

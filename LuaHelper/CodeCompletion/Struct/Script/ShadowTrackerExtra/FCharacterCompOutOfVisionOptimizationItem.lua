@@ -1,0 +1,7 @@
+---@class FCharacterCompOutOfVisionOptimizationItem
+---@field bAbsoluteLocation bool
+---@field bAbsoluteRotation bool
+---@field bAbsoluteScale bool
+---@field bShouldUpdateOverLaps bool
+---@field bNoSkeletonUpdate bool
+---@field bVisible bool

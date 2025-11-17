@@ -1,0 +1,6 @@
+---@class UAnimInstanceUpdateCondition:UObject
+---@field NeedUpdate_Internal:fun(AnimInstance:UAnimInstance,DeltaTime:float):bool
+---@field NeedUpdate:fun(AnimInstance:UAnimInstance,DeltaTime:float):bool
+---@field CheckCondition:fun(AnimInstance:UAnimInstance,DeltaTime:float):bool
+---@field SetEnable:fun(InEnable:bool)
+---@field Enable bool

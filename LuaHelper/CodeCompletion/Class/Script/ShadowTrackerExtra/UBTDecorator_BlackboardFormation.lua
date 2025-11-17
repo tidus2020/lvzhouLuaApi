@@ -1,0 +1,4 @@
+---@class UBTDecorator_BlackboardFormation:UBTDecorator_Blackboard
+---@field InSearchFormationMemberRadius float
+---@field InSearchFormationMemberTag FName
+---@field InBlackboardTestLogic EBlackboardFormationTestLogic

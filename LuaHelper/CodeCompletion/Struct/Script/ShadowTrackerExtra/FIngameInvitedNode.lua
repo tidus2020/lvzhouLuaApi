@@ -1,0 +1,3 @@
+---@class FIngameInvitedNode
+---@field playerName FString
+---@field gid FString

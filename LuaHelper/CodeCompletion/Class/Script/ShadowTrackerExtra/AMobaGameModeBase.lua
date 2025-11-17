@@ -1,0 +1,7 @@
+---@class AMobaGameModeBase:ASTExtraGameFramework
+---@field LuaPreCreatePlayerController:fun(PlayerKey:FString)
+---@field OnDirectRecoveryHealth_Moba:fun(FinalRecoverValue:float,CauserInstigator:AController,TargetController:AController,RecoveryCauser:AActor,TargetActor:AActor)
+---@field NotifyNewAIPlayerEnter:fun(PlayerKey:uint32)
+---@field ModifyFinalRecoverHealth:fun(RecoverValue:float,CauserInstigator:AController,TargetController:AController,RecoveryCauser:AActor,TargetActor:AActor,ExtraRecoverTags:ULuaArrayHelper,ExtraResult:FExtraDamageCalculationResult):float,FExtraDamageCalculationResult
+---@field TaskConfigComponent UTaskConfigComponent
+---@field AIActingComp UAIActingComponent

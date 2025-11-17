@@ -1,0 +1,3 @@
+---@class USkillFlowConditionNode:USkillFlowNode
+---@field IsConditionSatisfy:fun():bool
+---@field NodeShowName FString

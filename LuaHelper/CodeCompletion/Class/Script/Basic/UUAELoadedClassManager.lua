@@ -1,0 +1,35 @@
+---@class UUAELoadedClassManager:UObject
+---@field GetPath:fun(BPTableName:FString,ID:int32):FString
+---@field GetClass:fun(BPTableName:FString,ID:int32):UClass
+---@field InitBPTableMap:fun()
+---@field ReInitialize fun()
+---@field Get fun():UUAELoadedClassManager
+---@field GetEditorBlackLevels:fun():ULuaArrayHelper
+---@field GetEditorNotLoadLevels:fun():ULuaArrayHelper
+---@field GetBPClass:fun(InPathStr:FString):UClass
+---@field GetPickupWrapperPathByItemID:fun(InItemID:int32):FString
+---@field GetPickupWrapperPathByBPID:fun(BPID:int32):FString
+---@field GetBPClassByItemTypeID:fun(InItemTypeID:int32):UClass
+---@field GetBPPathByItemTypeID:fun(InItemTypeID:int32):FString
+---@field GetBPPathByItemBPID:fun(BPID:int32):FString
+---@field GetBPPathByItemBPIDFromCache:fun(BPID:int32,OutPath:FString):bool,FString
+---@field OverrideItemBPPath:fun(BPID:int32):FString
+---@field CollectOverrideItemTypeID2BPPathMap:fun(InBPID2AssetPathMap:ULuaMapHelper)
+---@field InitOverrideBPID2BPPathMap:fun()
+---@field CollectItemTypeID2BPPathMap:fun(InItemTypeID2BPIDMap:ULuaMapHelper,InBPID2AssetPathMap:ULuaMapHelper)
+---@field SupportItemTypeID2BPPathMapCollection:fun():bool
+---@field InitTableData:fun()
+---@field ClearAllAsyncLoadRef:fun()
+---@field ClearAllData:fun()
+---@field Init:fun()
+---@field m_CachClass ULuaArrayHelper
+---@field m_CookClass ULuaMapHelper
+---@field m_ResTableData ULuaMapHelper
+---@field ItemTypeID2BPIDMap ULuaMapHelper
+---@field BPID2BPPathMap ULuaMapHelper
+---@field OverrideBPID2BPPathMap ULuaMapHelper
+---@field BPTablePathMap ULuaMapHelper
+---@field BPTableMap ULuaMapHelper
+---@field LoadedClassManagerClassName FString
+---@field AsyncLoadDict ULuaMapHelper
+---@field AsyncLoadClassDict ULuaMapHelper

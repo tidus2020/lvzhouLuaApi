@@ -1,0 +1,9 @@
+---@class UTrueSightGeneratorConfig:UObject
+---@field LastDataType ETrueSightDataType
+---@field GridConfigMap ULuaMapHelper
+---@field GridTesterMap ULuaMapHelper
+---@field GridConfigOverrideInfos ULuaArrayHelper
+---@field ActorClassesForAutoExpand ULuaArrayHelper
+---@field AutoExpandDistance float
+---@field AutoExpandActorSize float
+---@field LevelAutoFillExpandDistance float

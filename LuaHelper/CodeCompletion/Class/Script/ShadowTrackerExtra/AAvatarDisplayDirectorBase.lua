@@ -1,0 +1,6 @@
+---@class AAvatarDisplayDirectorBase:AActor
+---@field DisplayDataCache ULuaMapHelper
+---@field AvatarDisplayPoseList ULuaArrayHelper
+---@field WeaponDisplayComponent UWeaponDisplayDirectorComponent
+---@field IsUseLodControl bool
+---@field DirectorTag FString

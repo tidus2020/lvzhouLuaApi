@@ -1,0 +1,67 @@
+---@class ASTExtraBattleshipVehicle:ASTExtraVehicleBase
+---@field GetRotationInputDir:fun():FVector
+---@field OnDeformFinished:fun(bToHighSpeed:bool)
+---@field OnDeformStarted:fun(bToHighSpeed:bool)
+---@field OnHighSpeedModeChanged:fun(bIsHighSpeed:bool)
+---@field OnShieldDestroyed:fun()
+---@field TlogStatistics:fun(ID:int32,Value1:FString,Value2:FString,PlayerKey:int64,Position:FVector)
+---@field RspChangeHighSpeedMode:fun(isHighSpeedMode:bool)
+---@field ReqChangeHighSpeedMode:fun(isHighSpeedMode:bool)
+---@field SendToAllChangeCameraMode:fun(isFreeMode:bool)
+---@field SendToServerChangeCameraMode:fun(isFreeMode:bool)
+---@field IsHighSpeedMode:fun():bool
+---@field OnPlayerEnterVehicle:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnVehicleExplosion:fun()
+---@field SetHighSpeedModeCDTimer:fun(cdtimer:float)
+---@field BattleshipVehicleMovement USTExtraBattleshipMovementComponent
+---@field CameraComponent UCameraComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field ShieldComponent UStaticMeshComponent
+---@field LeftRightMinInput float
+---@field WingAccelerateMaxTime float
+---@field NormalCameraLength float
+---@field HighSpeedCameraLength float
+---@field CameraSwitchTime float
+---@field HighSpeedModeTime float
+---@field HighSpeedModeCD float
+---@field ShieldMaxHP float
+---@field ShieldTime float
+---@field NormalPhysicsAsset UPhysicsAsset
+---@field HighSpeedPhysicsAsset UPhysicsAsset
+---@field ShieldHP float
+---@field ServerInHighSpeedMode bool
+---@field ServerDeformTime float
+---@field TopWingsEffectName FName
+---@field TopWingsLeftBoneName FName
+---@field TopWingsRightBoneName FName
+---@field BackWingsEffectName FName
+---@field BackWingsBoneName FName
+---@field DustEffectName FName
+---@field WaterDustEffectName FName
+---@field SandDustEffectName FName
+---@field GrassDustEffectName FName
+---@field SnowDustEffectName FName
+---@field WaterPlaneEffectName FName
+---@field showWaterPlaneffectHeight float
+---@field WaterPlaneffectHeigh float
+---@field TopWinsfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Start_Local UAkAudioEvent
+---@field Sfx_Stop_Local UAkAudioEvent
+---@field Sfx_Start_Remote UAkAudioEvent
+---@field Sfx_Stop_Remote UAkAudioEvent
+---@field TopWinsEnginefxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Battleship_Topsloop_local UAkAudioEvent
+---@field Sfx_Battleship_Topsloop_Remote UAkAudioEvent
+---@field Sfx_Battleship_TopsloopStop_local UAkAudioEvent
+---@field Sfx_Battleship_TopsloopStop_Remote UAkAudioEvent
+---@field Sfx_Battleship_burning UAkAudioEvent
+---@field Sfx_Battleship_burningStop UAkAudioEvent
+---@field BattleshipBurningfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_Battleship_Burst UAkAudioEvent
+---@field Sfx_Battleship_BurstClose UAkAudioEvent
+---@field EnterShipID int32
+---@field ShieldBrokenID int32
+---@field ShipBrokenID int32
+---@field HighSpeedModeTimer float
+---@field HighSpeedModeCDTimer float
+---@field ClientShieldHPChangedDelegate ULuaMulticastDelegateClientShieldHPChangedDelegate

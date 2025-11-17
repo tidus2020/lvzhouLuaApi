@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHouseBrokenClient
+---@field Add:fun(Callback:fun(LogicAreaLoc:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LogicAreaLoc:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FComponentPicker
+---@field ComponentName FName
+---@field ComponentClass UClass

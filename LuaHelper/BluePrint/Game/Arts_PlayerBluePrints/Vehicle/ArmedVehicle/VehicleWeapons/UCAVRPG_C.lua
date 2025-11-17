@@ -1,0 +1,27 @@
+---@class UCAVRPG_C:BP_VehicleShootWeapon_C
+---@field K2_GetWeaponMeshComp:fun():UMeshComponent
+---@field UserConstructionScript:fun()
+---@field BPPreHandleLocalNotifyServerShootProjectile:fun(ShootID:int32,LaunchPos:FVector,LaunchRot:FRotator)
+---@field SkeletalMesh USkeletalMeshComponent
+---@field UAEChaVehAnimList UUAEChaVehAnimListComponent
+---@field NormalProjectile UNormalProjectileComponent
+---@field WeaponWarmUpState UWeaponWarmUpState
+---@field ShootWeaponEntity UShootWeaponEntity
+---@field WeaponSpecificHandler UWeaponSpecificHandler
+---@field BulletHitInfoUpload UBulletHitInfoUploadComponent
+---@field CrossHair UCrossHairComponent
+---@field WeaponStateDefault UWeaponStateDefault
+---@field NoBulletWeaponState UNoBulletWeaponState
+---@field ReloadWeaponState UReloadWeaponState
+---@field IdleWeaponState UIdleWeaponState
+---@field InactiveWeaponState UInactiveWeaponState
+---@field ShootWeaponStateManager UShootWeaponStateManager
+---@field ShootWeaponEffect UShootWeaponEffectComponent
+---@field BulletTrack UBulletTrackComponent
+---@field FireWeaponState UFireWeaponState
+---@field AKCompRef UAkComponent
+---@field BulletTrackRef UBulletTrackComponent
+---@field CrossHairRef UCrossHairComponent
+---@field ShootWeaponEffectRef UShootWeaponEffectComponent
+---@field ShootWeaponEntityRef UShootWeaponEntity
+---@field ShootWeaponStateManagerRef UShootWeaponStateManager

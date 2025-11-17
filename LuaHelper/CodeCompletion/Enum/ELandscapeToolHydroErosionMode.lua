@@ -1,0 +1,4 @@
+---@class ELandscapeToolHydroErosionMode
+---@field Invalid int32
+---@field Both int32
+---@field Positive int32

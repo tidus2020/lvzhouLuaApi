@@ -1,0 +1,18 @@
+---@class UFracturedStaticMeshComponent:UStaticMeshComponent
+---@field CheckConnectionType EFracturedMeshConnectionType
+---@field FracturedMesh UFracturedStaticMesh
+---@field NormalCollisionEnabled ECollisionEnabled
+---@field NormalCollisionProfileName FName
+---@field AllBrokenCollisionEnabled ECollisionEnabled
+---@field AllBrokenCollisionProfileName FName
+---@field ShowFracturedMaxDistance float
+---@field ShowFracturedMaxDistanceBuffer float
+---@field EnableFracturedMeshDecal uint8
+---@field FracturedMeshDecalFactor float
+---@field FracturedMeshDecalMaterialIndex int32
+---@field FracturedMeshDecalMaterial UMaterialInterface
+---@field FracturedMeshDecalNormalMaterial UMaterialInterface
+---@field ShowDecalMaxDistance float
+---@field ShowDecalMaxDistanceBuffer float
+---@field ThisBodySetup UBodySetup
+---@field DecalTexture2D UTextureRenderTarget2D

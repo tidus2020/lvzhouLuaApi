@@ -1,0 +1,55 @@
+---@class MobileEditor_AdvancedSetTab_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field PreConstruct:fun(IsDesignTime:bool)
+---@field ActorDetailViewWidget UGCMobileDetailViewWidget_C
+---@field ActorDetailViewWidget_11 UGCMobileDetailViewWidget_C
+---@field CanvasPanel_0 UCanvasPanel
+---@field CanvasPanel_Advanced UCanvasPanel
+---@field CanvasPanel_Base UCanvasPanel
+---@field CanvasPanel_Edit UCanvasPanel
+---@field CanvasPanel_Event UCanvasPanel
+---@field CanvasPanel_Motion UCanvasPanel
+---@field CanvasPanel_Subscript UCanvasPanel
+---@field CustomScrollBox_1 UCustomScrollBox
+---@field EditableText_name UEditableText
+---@field HorizontalBox_But UHorizontalBox
+---@field HorizontalBox_Combination UHorizontalBox
+---@field HorizontalBox_Custom UHorizontalBox
+---@field Image_Icon UImage
+---@field MobileEditor_AdvName MobileEditor_AdvName_UIBP_C
+---@field MotionDetailViewWidget MobileEditor_AdvancedSet_AniEvent_UIBP_C
+---@field MotionDetailViewWidget_11 MobileEditor_AdvancedSet_AniEvent_UIBP_C
+---@field NewButton_Base UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_Disband UNewButton
+---@field NewButton_Display UNewButton
+---@field NewButton_Event UNewButton
+---@field NewButton_Exterior UNewButton
+---@field NewButton_Lock UNewButton
+---@field NewButton_Mack UNewButton
+---@field NewButton_Motion UNewButton
+---@field NewButton_Return UNewButton
+---@field NewButton_SaveCombo UNewButton
+---@field NewButton_StartTest UNewButton
+---@field NewButton_StopTest UNewButton
+---@field NewButton_TextHelp UNewButton
+---@field ReuseList2_Lable ReuseList2_C
+---@field SendReceiveEvent_TabBut SendReceiveEvent_TabBut_UIBP_C
+---@field SetAdvanced_HelpTips_UIBP SetAdvanced_HelpTips_UIBP_C
+---@field Switcher_CloseMode UWidgetSwitcher
+---@field Text_ExteriorNumber UTextBlock
+---@field TextBlock_Capacity UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But03_UIBP_C_0 UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UGCM_But04_UIBP_C_0 UGCM_But04_UIBP_C
+---@field UGCMobilePropertyBindableWidget_HiddenManually UUGCMobilePropertyBindableWidget
+---@field UGCMobilePropertyBindableWidget_Lock UUGCMobilePropertyBindableWidget
+---@field WidgetSwitcher_Base UWidgetSwitcher
+---@field WidgetSwitcher_Display UWidgetSwitcher
+---@field WidgetSwitcher_Event UWidgetSwitcher
+---@field WidgetSwitcher_Lock UWidgetSwitcher
+---@field WidgetSwitcher_Motion UWidgetSwitcher
+---@field WidgetSwitcher_Tab UWidgetSwitcher
+---@field WidgetSwitcher_Test UWidgetSwitcher

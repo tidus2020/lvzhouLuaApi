@@ -1,0 +1,9 @@
+---@class FMatPlayerStateSelector
+---@field MatResourceReference UMaterialInterface
+---@field MatSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field bMatchAllCondition bool
+---@field MatchBuffList ULuaArrayHelper
+---@field BuffFastShapeParamMap ULuaMapHelper
+---@field MatchStateList ULuaArrayHelper
+---@field bIsEnterWater bool

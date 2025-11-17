@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShield_P1911_C:UUAECharacterAnimListComponent

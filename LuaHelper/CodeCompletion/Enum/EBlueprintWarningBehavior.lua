@@ -1,0 +1,4 @@
+---@class EBlueprintWarningBehavior
+---@field Warn int32
+---@field Error int32
+---@field Suppress int32

@@ -1,0 +1,3 @@
+---@class FWeaponReloadEffectConfig_TabRes
+---@field IndexID int32
+---@field EffectPath FString

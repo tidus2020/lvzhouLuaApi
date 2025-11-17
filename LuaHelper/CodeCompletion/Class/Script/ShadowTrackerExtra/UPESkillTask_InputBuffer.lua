@@ -1,0 +1,2 @@
+---@class UPESkillTask_InputBuffer:UPESkillTaskPeriod
+---@field InputActionsWithPriority ULuaArrayHelper

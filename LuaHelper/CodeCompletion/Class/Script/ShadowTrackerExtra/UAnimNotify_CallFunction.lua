@@ -1,0 +1,9 @@
+---@class UAnimNotify_CallFunction:UAnimNotify
+---@field FunctionName FName
+---@field bAbortWhenFunctionCalled uint8
+---@field bCallFunctionOnOwner uint8
+---@field bCallFunctionOnParentActorOfOwner uint8
+---@field bCallFunctionOnChildActors uint8
+---@field bCallFunctionOnAttachedChildren uint8
+---@field bCallFunctionOnActorsWithOwner uint8
+---@field bCallFunctionOnAllActors uint8

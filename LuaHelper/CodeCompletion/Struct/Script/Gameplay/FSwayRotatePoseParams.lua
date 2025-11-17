@@ -1,0 +1,5 @@
+---@class FSwayRotatePoseParams
+---@field Left FSwayBlendSample
+---@field Right FSwayBlendSample
+---@field Up FSwayBlendSample
+---@field Down FSwayBlendSample

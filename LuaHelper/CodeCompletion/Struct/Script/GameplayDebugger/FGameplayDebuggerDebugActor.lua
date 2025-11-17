@@ -1,0 +1,4 @@
+---@class FGameplayDebuggerDebugActor
+---@field Actor AActor
+---@field ActorName FName
+---@field SyncCounter int32

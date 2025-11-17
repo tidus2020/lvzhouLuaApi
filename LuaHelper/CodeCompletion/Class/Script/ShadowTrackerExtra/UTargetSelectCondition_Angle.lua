@@ -1,0 +1,3 @@
+---@class UTargetSelectCondition_Angle:UTargetSelectConditionBase
+---@field AbsorbMaxAngleCurve UCurveFloat
+---@field RootOffset FVector

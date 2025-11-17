@@ -1,0 +1,3 @@
+---@class UBTTask_PxgReplaceAvatar:UBTTaskNode
+---@field ReplaceUnitList ULuaArrayHelper
+---@field bPutOn bool

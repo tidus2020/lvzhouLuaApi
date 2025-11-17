@@ -1,0 +1,2 @@
+---@class USoundSurroundFactory:UFactory
+---@field CueVolume float

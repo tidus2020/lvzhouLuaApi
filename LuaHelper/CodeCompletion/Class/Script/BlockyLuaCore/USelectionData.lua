@@ -1,0 +1,2 @@
+---@class USelectionData:UObject
+---@field Block UBlockBase

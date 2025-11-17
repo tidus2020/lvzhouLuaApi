@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerKilledDelegate_String
+---@field Add:fun(Callback:fun(InPlayerKey:FString,KillerKey:FString,bIsAI:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPlayerKey:FString,KillerKey:FString,bIsAI:bool),DelegateWrapper:UObject)

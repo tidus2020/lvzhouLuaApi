@@ -1,0 +1,9 @@
+---@class UArmsRaceWeaponManagerComponent:UActorComponent
+---@field GetSelectWeaponListNum:fun():int32
+---@field IsSpecialWeaponGroup:fun():bool
+---@field GetSelectedWeaponGroupID:fun():int32
+---@field GenerateArmsRaceWeapon:fun(Player:AController,WeaponLevel:int32)
+---@field InitWeaponConfigDataByGroupID:fun(InWeaponGroupID:int32)
+---@field ArmsRaceWeaponConfigTableName FString
+---@field ArmsRaceWeaponGroupWeightConfigs ULuaArrayHelper
+---@field bSelectByGameModeID bool

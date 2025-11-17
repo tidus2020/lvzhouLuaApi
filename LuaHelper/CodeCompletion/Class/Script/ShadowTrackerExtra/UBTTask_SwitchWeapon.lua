@@ -1,0 +1,4 @@
+---@class UBTTask_SwitchWeapon:UBTTaskNode
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field bUseAnimation bool
+---@field bForceFinishPreviousSwitch bool

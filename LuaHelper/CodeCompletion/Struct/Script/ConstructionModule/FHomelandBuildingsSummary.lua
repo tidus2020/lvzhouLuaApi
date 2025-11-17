@@ -1,0 +1,6 @@
+---@class FHomelandBuildingsSummary
+---@field Luxury int32
+---@field StructureNum int32
+---@field DecorationNum int32
+---@field PaintNum int32
+---@field ConstructionHeight int32

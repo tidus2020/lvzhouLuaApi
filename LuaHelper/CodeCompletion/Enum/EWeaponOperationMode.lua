@@ -1,0 +1,5 @@
+---@class EWeaponOperationMode
+---@field None int32
+---@field Shoot int32
+---@field Skill int32
+---@field Throw int32

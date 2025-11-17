@@ -1,0 +1,7 @@
+---@class UPaintBrushSettings:UObject
+---@field BrushRadius float
+---@field BrushStrength float
+---@field BrushFalloffAmount float
+---@field bEnableFlow bool
+---@field bOnlyFrontFacingTriangles bool
+---@field ColorViewMode EMeshPaintColorViewMode

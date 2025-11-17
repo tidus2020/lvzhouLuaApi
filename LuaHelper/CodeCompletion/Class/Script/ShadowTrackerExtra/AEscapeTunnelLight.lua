@@ -1,0 +1,9 @@
+---@class AEscapeTunnelLight:AActivityBaseActor
+---@field CloseLight:fun(bShouldDelayOpen:bool)
+---@field BP_LightBroken:fun(isBeginPlay:bool)
+---@field OnRep_LightBroken:fun()
+---@field SetLightBroken:fun(brokenCauser:AActor)
+---@field ForceNetUpdate:fun()
+---@field bLightBroken bool
+---@field LightGropID int32
+---@field NormalLightMesh UStaticMesh

@@ -1,0 +1,5 @@
+---@class EReleaseToFireType
+---@field RELEASEFIRE_NONE int32
+---@field RELEASEFIRE_SHOTGUN int32
+---@field RELEASEFIRE_SNIPER int32
+---@field RELEASEFIRE_BRUST int32

@@ -1,0 +1,5 @@
+---@class ELockTargetState
+---@field None int32
+---@field HitTarget int32
+---@field PreLock int32
+---@field Locking int32

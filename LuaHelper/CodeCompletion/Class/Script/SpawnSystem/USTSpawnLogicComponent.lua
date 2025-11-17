@@ -1,0 +1,5 @@
+---@class USTSpawnLogicComponent:UActorComponent
+---@field InitUnit:fun(AIPawn:APawn,Configs:ULuaArrayHelper)
+---@field PreCheck:fun():bool
+---@field InitUnitAttr:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam)
+---@field SpawnUnitInternal:fun(SpawnParam:FSTSpawnParam):AActor

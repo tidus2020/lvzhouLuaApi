@@ -1,0 +1,2 @@
+---@class FHLBytesBlock
+---@field Bytes ULuaArrayHelper

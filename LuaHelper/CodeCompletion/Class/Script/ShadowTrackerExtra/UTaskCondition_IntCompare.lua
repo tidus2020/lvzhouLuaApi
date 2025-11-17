@@ -1,0 +1,5 @@
+---@class UTaskCondition_IntCompare:UTaskCondition_Base
+---@field ParamKeySelector FTriggerEventParamKeySelector
+---@field CompareType EParamCompareType
+---@field IntParam int32
+---@field TaskTableParamType EUniversalTaskTableParamType

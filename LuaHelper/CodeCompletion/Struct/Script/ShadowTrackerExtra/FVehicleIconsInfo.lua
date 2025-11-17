@@ -1,0 +1,3 @@
+---@class FVehicleIconsInfo
+---@field IconID int32
+---@field IconPriority int32

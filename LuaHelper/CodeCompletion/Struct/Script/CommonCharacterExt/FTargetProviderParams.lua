@@ -1,0 +1,7 @@
+---@class FTargetProviderParams
+---@field FilterCampRelations ULuaArrayHelper
+---@field FilterEntityTypeTags FGameplayTagContainer
+---@field FilterIncludeTags FGameplayTagContainer
+---@field FilterExcludeTags FGameplayTagContainer
+---@field LockTargetRange FCustomBlackboardProperty_Float
+---@field RangeLimit FCustomBlackboardProperty_Float

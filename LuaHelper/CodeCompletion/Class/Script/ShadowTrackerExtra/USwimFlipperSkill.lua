@@ -1,0 +1,66 @@
+---@class USwimFlipperSkill:UPersistEffectWithState
+---@field UpdateSwimDepthRTPC:fun(DeltaTime:float)
+---@field TickSwimFlipperJump:fun(DeltaTime:float)
+---@field GetSwimFlipperPlayerData:fun():USwimFlipperPlayerData
+---@field SetUpdateSwimUpRateDisabled:fun(bIsDisable:bool,Reason:FName)
+---@field SetUpdateSwimFlipperYawInputDisabled:fun(bIsDisable:bool,Reason:FName)
+---@field UpdateSwimFlipperYawInput:fun(DeltaTime:float)
+---@field LerpSwimJumpEndControlRotation:fun(DeltaTime:float)
+---@field UpdateBubbleParticleQuantity:fun()
+---@field LerpSwimToWaterSurfaceCamera:fun(DeltaTime:float)
+---@field CheckEquipSwimFlipper:fun()
+---@field OnRep_NetSyncData:fun()
+---@field DebugDrawCharacterLocationAndRotation:fun()
+---@field AfterJumpIntoWaterForceFloatUp:fun()
+---@field StopDash:fun()
+---@field StartDash:fun()
+---@field PutOffSwimFlipper:fun()
+---@field PutOnSwimFlipper:fun()
+---@field CanEquipSwimFlipper:fun():bool
+---@field ShouldEquipFlipper:fun():bool
+---@field OnCharacterUnderWaterStateChanged:fun(bNewUpWater:bool,bNewCanJump:bool,bNewIsAlmostOnWaterSurface:bool)
+---@field TickCharacterUnderWaterState:fun()
+---@field UpdateCurrentDashVelocity:fun(DeltaTime:float)
+---@field UpdateSwimUpRate:fun(DeltaTime:float)
+---@field NetSyncData FSwimFlipperNetSyncData
+---@field bIsDashing bool
+---@field bLastIsUpWater bool
+---@field bLastCanJump bool
+---@field bLastIsAlmostOnWaterSurface bool
+---@field ConsiderCanJumpHeight float
+---@field ConsiderAlmostOnWaterSurfaceHeight float
+---@field bLerpSwimJumpControlRotation bool
+---@field bLerpSwimToWaterSurfaceCamera bool
+---@field bTickStopDash bool
+---@field bDebugDrawLocAndRot bool
+---@field bZeroMoveInputDontUpdateSwimUpRate bool
+---@field bLerpJumpEndCameraDontUpdateSwimUpRate bool
+---@field DashTotalTime float
+---@field CurrentDashTime float
+---@field CurrentDashVelocity float
+---@field DashCurve UCurveFloat
+---@field SpeedBubbleQuantityCurve UCurveFloat
+---@field SwimJumpBeginPitch float
+---@field SwimJumpEndPitch float
+---@field SwimJumpLerpControlRotationBeginTime float
+---@field SwimJumpLerpControlRotationTotalTime float
+---@field SwimJumpBeginLerpControlRotation FRotator
+---@field SwimJumpTargetLerpControlRotation FRotator
+---@field ConsiderFloatUpPitch float
+---@field ConsiderDiveDownPitch float
+---@field EquipPossessConfig FRegistPossessValue
+---@field BubbleParticleComponent UParticleSystemComponent
+---@field BeginSpawnBubbleParticleDepth float
+---@field SwimFlipperAddYawInputSpeed float
+---@field SwimFlipperAddYawInputDegreeThreshold float
+---@field bMoveRightAddForwardInput bool
+---@field PlayerDataClass UClass
+---@field SwimFlipperJumpCustomMovementMode ECustomMovmentMode
+---@field bShouldUpdateSwimDepthRTPC bool
+---@field SwimDepthRTPCName FString
+---@field SwimAkComponentAttachSocket FName
+---@field SwimDepthRTPCValueMin float
+---@field UpdateSwimDepthRTPCInterval float
+---@field SwimDepthRTPCInterpTime int32
+---@field bAutonomousUpdateSwimDepthRTPC bool
+---@field CachedPlayerData USwimFlipperPlayerData

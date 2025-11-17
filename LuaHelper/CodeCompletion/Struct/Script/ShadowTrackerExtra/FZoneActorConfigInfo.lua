@@ -1,0 +1,11 @@
+---@class FZoneActorConfigInfo
+---@field SetOwnerToPlayer bool
+---@field OnlyNetRelevantForPlayer bool
+---@field ZoneActorDelayDestroyTime float
+---@field TotalPlayerCount int32
+---@field ZoneX int32
+---@field ZoneY int32
+---@field ZoneZ int32
+---@field ZoneOffset FVector
+---@field OriginPos FVector
+---@field OriginRot FRotator

@@ -1,0 +1,3 @@
+---@class UTextureLightProfile:UTexture2D
+---@field Brightness float
+---@field TextureMultiplier float

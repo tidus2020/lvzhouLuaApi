@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerBuildingBreakByPawnState
+---@field Add:fun(Callback:fun(Actor:AActor,PawnState:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Actor:AActor,PawnState:EPawnState),DelegateWrapper:UObject)

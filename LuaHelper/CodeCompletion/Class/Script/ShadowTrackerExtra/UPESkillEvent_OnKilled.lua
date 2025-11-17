@@ -1,0 +1,7 @@
+---@class UPESkillEvent_OnKilled:UPESkillEventBase
+---@field eRestrictedDamage ERestrictedDamageType
+---@field MatchTags ULuaArrayHelper
+---@field DamagePosition EPSkillEventWeaponHitPartType
+---@field TargetCamp ESkillEventTargetCampType
+---@field TargetActor FActorSetter
+---@field TargetHitPart FFloatSetter

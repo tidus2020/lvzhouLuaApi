@@ -1,0 +1,3 @@
+---@class FAirDropBoxDataItem
+---@field ItemSpesificID int32
+---@field Count int32

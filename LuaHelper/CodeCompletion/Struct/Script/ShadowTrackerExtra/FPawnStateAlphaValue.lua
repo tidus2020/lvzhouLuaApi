@@ -1,0 +1,13 @@
+---@class FPawnStateAlphaValue
+---@field bVectorParam bool
+---@field bUseCurveFloat bool
+---@field TargetAlphaValue float
+---@field TargetAlphaVectorValue FVector
+---@field bUniformSpeed bool
+---@field LerpSpeed float
+---@field LerpDuration float
+---@field AlphaCurveFloat UCurveFloat
+---@field AlphaCurveVector UCurveVector
+---@field CurveFloatLength float
+---@field EventName FString
+---@field SlotID int32

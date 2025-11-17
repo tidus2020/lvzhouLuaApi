@@ -1,0 +1,3 @@
+---@class USTExtraSaveGame:USaveGame
+---@field GetPropertiesByCategory:fun(Categories:ULuaArrayHelper):ULuaArrayHelper
+---@field ReceivePreSave:fun()

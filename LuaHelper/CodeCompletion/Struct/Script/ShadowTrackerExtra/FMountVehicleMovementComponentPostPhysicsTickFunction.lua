@@ -1,0 +1,2 @@
+---@class FMountVehicleMovementComponentPostPhysicsTickFunction
+---@field Target UMountMovementComponent

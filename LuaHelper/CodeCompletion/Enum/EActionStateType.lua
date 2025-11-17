@@ -1,0 +1,6 @@
+---@class EActionStateType
+---@field EActionState_None int32
+---@field EActionState_AddAction int32
+---@field EActionState_StartAction int32
+---@field EActionState_EndAction int32
+---@field EActionState_DeleteAction int32

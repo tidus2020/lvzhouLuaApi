@@ -1,0 +1,18 @@
+---@class UMikuRhythmGameSkill:UPersistEffectWithState
+---@field OnCharacterTransformUpdated_BP:fun(InRootComponent:USceneComponent,UpdateTransformFlags:int32,Teleport:int32)
+---@field NotifyPlayerCooperateResultUnreliable_BP:fun(SequenceNumber:int32,bSuccessA:bool,bSuccessB:bool,AdditionalDataList:ULuaArrayHelper)
+---@field NotifyPlayerCooperateResult_BP:fun(bSuccessA:bool,bSuccessB:bool,AdditionalDataList:ULuaArrayHelper)
+---@field NotifyPlayerCooperateResultUnreliable:fun(SequenceNumber:uint16,bSelfSuccess:bool,bPartnerSuccess:bool,AdditionalDataList:ULuaArrayHelper)
+---@field NotifyPlayerCooperateResult:fun(bSelfSuccess:bool,bPartnerSuccess:bool,AdditionalDataList:ULuaArrayHelper)
+---@field GetOwningPlayerController:fun():ASTExtraPlayerController
+---@field SendPartialTeamScoreToServer:fun(PartialTeamScore:int32)
+---@field SendFinalPersonalStatisticsToServer:fun(LocalStatistics:FMikuRhythmGameLocalPlayerStatistics)
+---@field RequestTeamBonus:fun(Bonus:int32)
+---@field SendCompressedActionToServer:fun(ActionData:FMikuRhythmGameCompressedActionData)
+---@field SendCompressedActionListToServer:fun(ActionDataList:ULuaArrayHelper)
+---@field SendCompressedActionListWithExtraMsgToServer:fun(ActionDataList:ULuaArrayHelper,ExtraMsg:ULuaArrayHelper)
+---@field SendCooperateActionListToServer:fun(ActionDataList:ULuaArrayHelper,ExtraMsg:ULuaArrayHelper)
+---@field RequestQuitRhythmGame:fun()
+---@field DefaultCompressedAction FMikuRhythmGameCompressedActionData
+---@field OwnerEctypeData UMikuRhythmGameEctypeData
+---@field bListenCharacterTransformUpdate bool

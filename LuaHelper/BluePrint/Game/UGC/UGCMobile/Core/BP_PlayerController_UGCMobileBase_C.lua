@@ -1,0 +1,32 @@
+---@class BP_PlayerController_UGCMobileBase_C:BP_UGCPlayerController_C
+---@field GetLuaModule:fun():FString
+---@field OnMouseWheelValueChanged:fun(InAxisValue:float)
+---@field SetViewMoveRight:fun(IsRight:bool)
+---@field SetViewMoveLeft:fun(IsLeft:bool)
+---@field SetViewMoveBack:fun(IsBack:bool)
+---@field SetViewMoveForward:fun(IsForward:bool)
+---@field SetViewMoveDown:fun(IsDown:bool)
+---@field SetViewMoveUp:fun(IsUp:bool)
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field PostReInitUIAfterReCreatePawn:fun()
+---@field BP_UGCMobileBGMComponent BP_UGCMobileBGMComponent_C
+---@field AkComponent UAkComponent
+---@field CustomAlignTime_0 UCustomAlignTimeComponent
+---@field BP_UGCMobileUIEditComponent BP_UGCMobileUIEditComponent_C
+---@field KeyboardInputComponent BP_UGCMobileKeyboardInputComponent_C
+---@field NetBridgeComponent BP_UGCMobileNetBridgeComponent_C
+---@field UGCMobile_RTEGM UUGCMobile_RTEGM
+---@field UGCMobilePropertyEditorComponent UGCMobilePropertyEditorComponent_C
+---@field BP_RuntimeTransformercomponent1 BP_RuntimeTransformercomponent_C
+---@field BP_RTEManager BP_RTEManager_C
+---@field PropertyEditorCompClass UClass
+---@field DirQ int32
+---@field DirE int32
+---@field DirW int32
+---@field DirA int32
+---@field DirS int32
+---@field DirD int32
+---@field bCanInpute bool
+---@field IsWinRelease bool
+---@field InfiniteBackpackBulletsMap ULuaMapHelper

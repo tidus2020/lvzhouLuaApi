@@ -1,0 +1,9 @@
+---@class FCustomPickupAdditionalInfo
+---@field EnableCustomPickUp bool
+---@field NeedDistanceCheck bool
+---@field NeedWeaponCheck bool
+---@field PickupType EBattleItemClientPickupType
+---@field UseTargetItem FItemDefineID
+---@field SelectOverrideSlot int32
+---@field OverrideAmorSlotDefineID FItemDefineID
+---@field EscapePickupInfo FEscapePickupAdditionalInfo

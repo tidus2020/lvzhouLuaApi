@@ -1,0 +1,2 @@
+---@class FDynamicBlockActor
+---@field DynamicActor AActor

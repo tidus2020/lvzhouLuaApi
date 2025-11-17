@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnActor
+---@field Add:fun(Callback:fun(SpawnedActor:AActor,SpawnInstigator:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SpawnedActor:AActor,SpawnInstigator:APawn),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class UDataTable:UObject
+---@field RowStruct UScriptStruct
+---@field RowNameToCategoryMap ULuaMapHelper
+---@field CategoryMap ULuaMapHelper
+---@field AssetImportData UAssetImportData
+---@field ImportPath_DEPRECATED FString
+---@field RowStructName FName
+---@field IgnoreEmptyRowError bool

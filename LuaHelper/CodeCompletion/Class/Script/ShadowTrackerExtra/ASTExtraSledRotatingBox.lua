@@ -1,0 +1,9 @@
+---@class ASTExtraSledRotatingBox:AUAERegionActor
+---@field AddSignalToDamageCauser:fun(DamageCauser:AActor)
+---@field MaxOrbitTime float
+---@field Score float
+---@field OrbitRadius float
+---@field OrbitSpeed float
+---@field ParentSled AActor
+---@field SigValue float
+---@field RotateDir int32

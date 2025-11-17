@@ -1,0 +1,4 @@
+---@class FAnimalAnimData
+---@field PoseType AnimalAnimListType
+---@field AnimSoftPtr UAnimationAsset
+---@field AnimHardPtr UAnimationAsset

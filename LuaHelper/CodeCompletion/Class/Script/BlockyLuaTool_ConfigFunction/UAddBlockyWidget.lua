@@ -1,0 +1,14 @@
+---@class UAddBlockyWidget:UUserWidget
+---@field Button_Add UButton
+---@field Button_Cancel UButton
+---@field ComboBoxString_MenuType UComboBoxString
+---@field EditableTextBox_Category UEditableTextBox
+---@field EditableTextBox_KeyName UEditableTextBox
+---@field EditableTextBox_Name UEditableTextBox
+---@field EditableTextBox_CodeName UEditableTextBox
+---@field EditableTextBox_TypeName UEditableTextBox
+---@field TextBlock_FilePath UTextBlock
+---@field HorizontalBox_Tip UHorizontalBox
+---@field TextBlock_Error UTextBlock
+---@field VerticalBox_Preset UVerticalBox
+---@field Main UMainWidget

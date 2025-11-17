@@ -1,0 +1,7 @@
+---@class UAnimNotifyState_MeleeAttackSceneScratch:UAnimNotifyState
+---@field ScratchDecalTrackConfig FScratchDecalTrackConfig
+---@field SceneScratchSetting FScratchSetting
+---@field ScratchDecalTrackPointCount int32
+---@field ForwardTraceLength float
+---@field RemainHitResults ULuaArrayHelper
+---@field CachedHitterPosition FVector

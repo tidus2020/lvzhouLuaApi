@@ -1,0 +1,10 @@
+---@class UTeammateInPlaneWidget:UUAEUserWidget
+---@field IsWidgetShouldBeVisible:fun():bool
+---@field Init:fun()
+---@field BigPlaneScreenOffset FVector2D
+---@field WingPlaneScreenOffset FVector2D
+---@field HideDynamicPawnState FGameplayTag
+---@field WidgetSlot UCanvasPanelSlot
+---@field CanvasPanel_Total UCanvasPanel
+---@field PassagerTeamIDList ULuaArrayHelper
+---@field PlaneType EPlaneType

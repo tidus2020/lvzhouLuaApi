@@ -1,0 +1,3 @@
+---@class FDynamicMergeSkeletalGroup
+---@field MergeMaterialInstanceDynamic UMaterialInstanceDynamic
+---@field AtlasTexturesMap ULuaArrayHelper

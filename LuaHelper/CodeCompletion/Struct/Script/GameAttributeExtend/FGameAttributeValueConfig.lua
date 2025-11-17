@@ -1,0 +1,3 @@
+---@class FGameAttributeValueConfig
+---@field GameAttribute FGameAttributeContainer
+---@field InitialValue float

@@ -1,0 +1,2 @@
+---@class UUIAuxiliaryConfig:UObject
+---@field UISwitchConfig ULuaArrayHelper

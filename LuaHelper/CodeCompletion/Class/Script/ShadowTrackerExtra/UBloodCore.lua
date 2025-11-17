@@ -1,0 +1,17 @@
+---@class UBloodCore:UActorComponent
+---@field Clear:fun()
+---@field Create:fun(Victim:AActor)
+---@field FX UParticleSystem
+---@field SpawnFX UParticleSystem
+---@field LifeTime float
+---@field PickRadius float
+---@field MoveSpeed float
+---@field MinSpawnNum int32
+---@field MaxSpawnNum int32
+---@field MaxCount int32
+---@field SpawnInterval float
+---@field SpawnRadius float
+---@field NetData ULuaArrayHelper
+---@field PrevNetData ULuaArrayHelper
+---@field PSCs ULuaArrayHelper
+---@field Victims ULuaSetHelper

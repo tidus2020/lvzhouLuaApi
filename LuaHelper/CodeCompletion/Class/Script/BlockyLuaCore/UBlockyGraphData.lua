@@ -1,0 +1,186 @@
+---@class UBlockyGraphData:UObject
+---@field CreateCustomConfig:fun():UCustomConfig
+---@field GetQuoteVariableItem:fun(graph:UBlockyGraph):ULuaArrayHelper
+---@field GetQuoteVariableGraph:fun(Index:int32):ULuaArrayHelper
+---@field OpenGuideWebUrl:fun()
+---@field IsBlockGuideButton:fun():bool
+---@field GetIsDisableComment:fun():bool
+---@field CurSelectSubBlockyGraphs:fun():ULuaArrayHelper
+---@field ItemHasOpend:fun(ItemStringName:FString):bool
+---@field Compile:fun()
+---@field Load:fun()
+---@field AddOpendNameToArr:fun(ItemStringName:FString)
+---@field TryCloseItemList:fun()
+---@field FinishBlockSetting:fun(bSaveVar:bool)
+---@field FinishCustomEdit:fun(bSave:bool)
+---@field FinishVariableEdit:fun(bSaveVar:bool,bReEdit:bool)
+---@field ClearBlockLog:fun()
+---@field SetBlockLogText:fun(Mode:EBlockyLogMsgMode,BlockSource:UBlockBase,slotId:FString,Info:FString)
+---@field SetBlockLogTabNum:fun(Mode:int32,Num:int32)
+---@field SetBlockLogNum:fun(Mode:int32,Num:int32)
+---@field ShowBlockSettingPop:fun()
+---@field FocusToSlot:fun(TargetBlock:UBlockBase,TargetSlotIdStr:FString)
+---@field FocusTo:fun(TargetBlock:UBlockBase)
+---@field SaveCustom:fun()
+---@field DefineCustom:fun()
+---@field FindCustomRootBlock:fun()
+---@field QuoteCustom:fun()
+---@field EditCustom:fun()
+---@field DeleteCustom:fun()
+---@field ShowTips:fun(tips:FText)
+---@field RefreshFont:fun()
+---@field ClearTextSizeCache:fun()
+---@field ClearUndoRedoDatas:fun()
+---@field Redo:fun()
+---@field Undo:fun()
+---@field EditCustumBlockGraph:fun()
+---@field AddGlobalComment:fun()
+---@field Quote:fun()
+---@field Comment:fun()
+---@field Disable:fun()
+---@field Define:fun()
+---@field Eject:fun()
+---@field Paste:fun()
+---@field Clone:fun()
+---@field Copy:fun()
+---@field QuoteVariable:fun(Index:int32)
+---@field EditVariable:fun()
+---@field ReEditVariable:fun(Index:int32)
+---@field DeleteVariableListItem:fun(Index:int32)
+---@field DeleteSelected:fun()
+---@field DuplicateBlock:fun(block:UBlockBase)
+---@field GetTriggerList:fun():ULuaArrayHelper
+---@field GetGraphMap:fun():ULuaMapHelper
+---@field IsFirstGraph:fun():bool
+---@field ReturnToMainGraph:fun()
+---@field ReturnToPreviewGraph:fun()
+---@field SetCurrentSubGraph:fun(InName:FString)
+---@field DuplicateSubGraph:fun(SrcName:FString)
+---@field RemoveSubGraph:fun(InName:FString)
+---@field AddGraph:fun(InName:FString,InType:FString):UBlockyGraph
+---@field AddSubGraph:fun(InName:FString,InType:FString)
+---@field GetCurrentGraph:fun():UBlockyGraph
+---@field EmptyListItemSeleceted:fun()
+---@field UseTemplate:fun(templateGraph:UBlockyGraph)
+---@field GetCurrentGraphBlockyNumberByType:fun(type:EBlockyCurrentGraphBlockyNumberType):int32
+---@field GetCurrentBlockyNumByMune:fun(menu:FString,category:FString):int32
+---@field CheckReports:fun():bool
+---@field GetBlocks:fun():ULuaArrayHelper
+---@field JumpToFocusSlotByIdStr:fun(blockId:FString,TargetSlotIdStr:FString):UBlockBase
+---@field JumpToFocusBlockByIdStr:fun(blockId:FString):UBlockBase
+---@field FindBlockByIdStr:fun(blockId:FString):UBlockBase
+---@field IsGraphChanged:fun():bool
+---@field FocusToSlotByBlockySlotId:fun(SlotId:FBlockySlotString):UBlockBase
+---@field GetBlockyStringDatasInPair:fun():ULuaArrayHelper
+---@field SetSlotString:fun(slotStr:FBlockySlotString)
+---@field SetGraphStrings:fun(graphStr:FGraphString)
+---@field GetGraphStrings:fun():ULuaArrayHelper
+---@field SetCustomConfigString:fun(configStr:FCustomConfigString)
+---@field GetCustomConfigStrings:fun():ULuaArrayHelper
+---@field SetCustomVariableString:fun(variableStr:FCustomVariableString)
+---@field GetCustomVariableStrings:fun():ULuaArrayHelper
+---@field HasExecutableCode:fun():bool
+---@field GetPresetDescArray:fun():ULuaArrayHelper
+---@field GetFunctionDescArray:fun():ULuaArrayHelper
+---@field SaveGlobalVarToBin:fun():ULuaArrayHelper
+---@field LoadGlobalVarFromBinFile:fun(filePath:FString)
+---@field SaveGlobalVarToBinFile:fun(filePath:FString)
+---@field LoadGraphFromBin:fun(data:ULuaArrayHelper)
+---@field SaveGraphToBin:fun():ULuaArrayHelper
+---@field OnLoadFinished:fun()
+---@field LoadGraphFromBinFile:fun(filePath:FString)
+---@field SaveGraphToBinFile:fun(filePath:FString)
+---@field ResetGraph:fun()
+---@field LoadGlobalVarFromJsonText:fun(JsonStr:FString)
+---@field SaveGlobalVarToJsonText:fun():FString
+---@field LoadGraphFromJsonText:fun(JsonStr:FString)
+---@field SaveGraphToJsonText:fun():FString
+---@field DeleteBlockAndNextInGraph:fun(InGraph:UBlockyGraph,Block:UBlockBase)
+---@field DeleteBlockInGraph:fun(InGraph:UBlockyGraph,block:UBlockBase)
+---@field DeleteBlockAndNext:fun(Block:UBlockBase)
+---@field DeleteBlocks:fun()
+---@field DeleteBlock:fun(block:UBlockBase)
+---@field GetDeleteBlockUIRect:fun(InRectWidth:float)
+---@field SetImageBrushAsync:fun(Image:UImage,BrushName:FString)
+---@field ClearCopyBlock:fun()
+---@field ClearSelection:fun()
+---@field SelectionBlock:fun(block:UBlockBase)
+---@field ClosePopups:fun()
+---@field UpdateCustomItemNames:fun():ULuaArrayHelper
+---@field UpdateCustomPresets:fun()
+---@field UpdateCustomMenu:fun()
+---@field GetCustomNames:fun():ULuaArrayHelper
+---@field UpdateVariableItemNames:fun():ULuaArrayHelper
+---@field UpdateVariableMenu:fun()
+---@field ClearGraphDirty:fun()
+---@field MarkGraphDirty:fun()
+---@field GraphWidgetInterface TScriptInterface
+---@field bUseWrappedCodeCompileMode bool
+---@field ViewPosition FVector2D
+---@field SavedGraph UBlockyGraph
+---@field ViewSize FBlockPoint
+---@field ViewScale float
+---@field DisplayBlockSize FVector2D
+---@field GeneratedCodes ULuaMapHelper
+---@field bShowDeleteBlockUI bool
+---@field EditingVar UNamedVar
+---@field GlobalVars ULuaArrayHelper
+---@field EditingCustomConfig UCustomConfig
+---@field TemplateCustomConfigs ULuaMapHelper
+---@field CurrExeBlock UExecuteable
+---@field EditingExeBlock UExecuteable
+---@field SubBlockyGraphs ULuaArrayHelper
+---@field BlockyGraphsCallStack ULuaArrayHelper
+---@field SearchHistories ULuaArrayHelper
+---@field Name FText
+---@field CurrentPutSlotHostBlock UBlockBase
+---@field CurrentPutSlotReplacedBlock UBlockBase
+---@field CurrentTopPutBlock UBlockBase
+---@field CurrentSettingBlock UBlockBase
+---@field CurrentSelection USelectionData
+---@field CurrentPointAt USelectionData
+---@field BlockPreview UExecuteablePreview
+---@field OnSaveProgress ULuaMulticastDelegateOnSaveProgress
+---@field IsGraphDirty bool
+---@field IsLoading bool
+---@field DefaultRectBrush UBrushData
+---@field PreViewMaterial UMaterial
+---@field PreViewBrush UBrushData
+---@field AnimateBrush UBrushData
+---@field DeleteUIDynamicMaterial UMaterialInstanceDynamic
+---@field DeleteRangeUIDynamicMaterial UMaterialInstanceDynamic
+---@field DeleteUIBgDynamicMaterial UMaterialInstanceDynamic
+---@field DeleteRangeUIDockingBrush UBrushData
+---@field DeleteUIDockingBrush UBrushData
+---@field DeleteUIBgBrush UBrushData
+---@field TouchBlockHostSlotHost UBlockBase
+---@field OnOpenCustomPanel ULuaDelegateOnOpenCustomPanel
+---@field OnOpenCustomPopup ULuaDelegateOnOpenCustomPopup
+---@field OnOpenCustomSavePopup ULuaDelegateOnOpenCustomSavePopup
+---@field OnCloseCustomPopup ULuaDelegateOnCloseCustomPopup
+---@field OnOpenVariablePopup ULuaDelegateOnOpenVariablePopup
+---@field OnOpenBlackboardPopup ULuaDelegateOnOpenBlackboardPopup
+---@field OnCloseVariablePopup ULuaDelegateOnCloseVariablePopup
+---@field OnUpdateUndoRedoState ULuaDelegateOnUpdateUndoRedoState
+---@field OnShowTips ULuaDelegateOnShowTips
+---@field OnShowInitUI ULuaDelegateOnShowInitUI
+---@field OnOpenVariablePanel ULuaDelegateOnOpenVariablePanel
+---@field OnOpenCreateBlackboardPanel ULuaDelegateOnOpenCreateBlackboardPanel
+---@field OnOpenEditBlackboardPanel ULuaDelegateOnOpenEditBlackboardPanel
+---@field OnQuoteBlock ULuaDelegateOnQuoteBlock
+---@field OnFindCustomRootBlocks ULuaDelegateOnFindCustomRootBlocks
+---@field OnShowBlockSettingPop ULuaDelegateOnShowBlockSettingPop
+---@field OnOpenCommentPopup ULuaDelegateOnOpenCommentPopup
+---@field OnCloseCommentPopup ULuaDelegateOnCloseCommentPopup
+---@field OnSetBlockLogNum ULuaDelegateOnSetBlockLogNum
+---@field OnSetBlockLogTabNum ULuaDelegateOnSetBlockLogTabNum
+---@field OnSetBlockLogText ULuaDelegateOnSetBlockLogText
+---@field OnClearBlockLog ULuaDelegateOnClearBlockLog
+---@field OnOpenAnimationPopup ULuaDelegateOnOpenAnimationPopup
+---@field OnCloseAnimationPopup ULuaDelegateOnCloseAnimationPopup
+---@field OnShowBlockVariablePopup ULuaDelegateOnShowBlockVariablePopup
+---@field OnReceivePresetFromCustomSelection ULuaDelegateOnReceivePresetFromCustomSelection
+---@field OnSetCurrentSubGraph ULuaDelegateOnSetCurrentSubGraph
+---@field OpendItemStrings ULuaArrayHelper
+---@field CurSelectTriggerType FString
+---@field IsOpenedCaption bool

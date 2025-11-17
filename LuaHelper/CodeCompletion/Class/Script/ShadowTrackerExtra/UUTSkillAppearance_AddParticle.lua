@@ -1,0 +1,18 @@
+---@class UUTSkillAppearance_AddParticle:USTExtraBuffAction
+---@field Reset_Internal:fun()
+---@field UndoAction_Internal:fun()
+---@field TemplateParticle_Effect UParticleSystem
+---@field HangMeshTagName FName
+---@field ParticleCompTagName FName
+---@field AttachSocketName FName
+---@field bAttachRootCompNoMesh bool
+---@field bAttachRootCapsuleBottom bool
+---@field LocationPosition FVector
+---@field LocationRotation FRotator
+---@field LocationScale FVector
+---@field IsAbsoluteRotation uint8
+---@field FPPScale FVector
+---@field FPPLocationPosition FVector
+---@field bPhaseFinishRemove bool
+---@field bUndoRemove bool
+---@field bKeepComp bool

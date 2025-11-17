@@ -1,0 +1,5 @@
+---@class ETakeDamageRunState
+---@field None int32
+---@field CanTurn int32
+---@field Turning int32
+---@field RunStraight int32

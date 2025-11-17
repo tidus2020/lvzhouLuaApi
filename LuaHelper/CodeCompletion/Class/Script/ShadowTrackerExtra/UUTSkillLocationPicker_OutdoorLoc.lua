@@ -1,0 +1,4 @@
+---@class UUTSkillLocationPicker_OutdoorLoc:UUTSkillLocationPicker
+---@field OffsetFromCenter float
+---@field bUseOwnerAsCenter bool
+---@field bIsEnableDebug bool

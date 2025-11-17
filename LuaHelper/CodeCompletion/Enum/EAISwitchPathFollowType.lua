@@ -1,0 +1,3 @@
+---@class EAISwitchPathFollowType
+---@field Grid int32
+---@field Crowd int32

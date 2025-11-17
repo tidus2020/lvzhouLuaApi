@@ -1,0 +1,3 @@
+---@class URearrangeDropStrategyBase:UObject
+---@field TraceGroundDeep float
+---@field OwnerComp URearrangeDropComponent

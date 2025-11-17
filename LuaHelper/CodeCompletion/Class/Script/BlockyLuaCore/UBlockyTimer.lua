@@ -1,0 +1,2 @@
+---@class UBlockyTimer:UExeSequencerBase
+---@field IconBrush UBrushData

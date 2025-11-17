@@ -1,0 +1,2 @@
+---@class UAvatarModuleCreator:UObject
+---@field ModuleList ULuaMapHelper

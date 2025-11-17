@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_Infection:USTExtraBuffAction
+---@field InfectBuffName FName
+---@field CheckPeriod float
+---@field CheckRadius float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpectatingEnemyChanged
+---@field Add:fun(Callback:fun(bisInSpecatatingEnemy:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bisInSpecatatingEnemy:bool),DelegateWrapper:UObject)

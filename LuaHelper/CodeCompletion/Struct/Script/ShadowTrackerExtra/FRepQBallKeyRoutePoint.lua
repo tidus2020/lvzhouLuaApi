@@ -1,0 +1,6 @@
+---@class FRepQBallKeyRoutePoint
+---@field KeyServerTime float
+---@field Position FVector
+---@field Rotator FRotator
+---@field RealTimeVelocity FVector
+---@field BallState EQuatumBallState

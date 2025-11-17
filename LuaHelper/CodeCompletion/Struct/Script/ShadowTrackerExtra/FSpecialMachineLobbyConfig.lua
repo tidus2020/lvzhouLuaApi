@@ -1,0 +1,3 @@
+---@class FSpecialMachineLobbyConfig
+---@field MaterialSettingArray ULuaArrayHelper
+---@field SpecialMachineCondition FRoleAndQualityLobbySelector

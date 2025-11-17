@@ -1,0 +1,5 @@
+---@class FUGCSeasonRankInfo
+---@field SeasonID int32
+---@field RankID int32
+---@field LastRankRate int32
+---@field CurrentRankRate int32

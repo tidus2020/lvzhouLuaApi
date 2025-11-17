@@ -1,0 +1,5 @@
+---@class FCharacterVehAnimModifyData
+---@field VehicleType ESVehAnimVehicleType
+---@field SeatIdx int32
+---@field VehicleAnimType ECharacterVehicleAnimType
+---@field VehicleAnimSoftPtr UAnimationAsset

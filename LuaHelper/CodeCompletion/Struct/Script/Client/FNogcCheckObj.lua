@@ -1,0 +1,4 @@
+---@class FNogcCheckObj
+---@field InternalIndex uint32
+---@field Name FString
+---@field Outer FString

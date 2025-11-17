@@ -1,0 +1,3 @@
+---@class UBTTask_Mob_FindOilBarrel:UBTTaskNode
+---@field OutOilBarrel FBlackboardKeySelector
+---@field Range float

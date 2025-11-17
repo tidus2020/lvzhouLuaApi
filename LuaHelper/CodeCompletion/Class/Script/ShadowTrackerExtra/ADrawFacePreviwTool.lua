@@ -1,0 +1,11 @@
+---@class ADrawFacePreviwTool:AActor
+---@field SaveTwopassHairMat:fun()
+---@field AddAdditionCmdToConfig:fun(config:ULuaArrayHelper,cmd:FString,mat:UMaterialInstance,texId:FString):ULuaArrayHelper
+---@field GetTextureID:fun(path:FString):ULuaArrayHelper
+---@field ReadTexTable:fun()
+---@field SaveToConfigSingle:fun(saveMat:UMaterialInstance,previewMat:UMaterialInstanceDynamic,cmds:ULuaArrayHelper,configPath:FString,saveMatKey:FString,saveKey:FString)
+---@field SaveToConfig:fun(saveMat:UMaterialInstance,previewMat:UMaterialInstanceDynamic,previewRoughmat:UMaterialInstanceDynamic,makeupName:ULuaArrayHelper,cmds:ULuaArrayHelper,configPath:FString,saveMatKey:FString)
+---@field TextureMapDataTable UUAEDataTable
+---@field loadMat UPackage
+---@field MakeupAdditionData UGalaxyFaceMakeupDataConfig
+---@field texMap ULuaMapHelper

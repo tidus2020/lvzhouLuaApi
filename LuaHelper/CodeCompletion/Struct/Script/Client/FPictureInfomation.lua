@@ -1,0 +1,4 @@
+---@class FPictureInfomation
+---@field PicScreenDir EScreenDir
+---@field PicPath FString
+---@field HashValue FString

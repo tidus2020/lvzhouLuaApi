@@ -1,0 +1,10 @@
+---@class UBTTask_UGC_GetRandomLocation:UBTTaskNode
+---@field DirectionTypes ULuaArrayHelper
+---@field RadiusMin float
+---@field RadiusMax float
+---@field InOriginLoc FBlackboardKeySelector
+---@field Distance float
+---@field bProjectTargetToFloor bool
+---@field TraceFloorChannel ECollisionChannel
+---@field bTestPathExist bool
+---@field OutTargetRandomLoc FBlackboardKeySelector

@@ -1,0 +1,21 @@
+---@class FCamMaster_TabRes
+---@field bVertical bool
+---@field ID int32
+---@field DisplayName FString
+---@field Description FString
+---@field AnimPath FString
+---@field ThumbnailPath FString
+---@field bAdditivePawnLocation bool
+---@field bAdditivePawnRotation bool
+---@field Category int32
+---@field bIgnoreMoveInput bool
+---@field bIgnoreLookInput bool
+---@field bDisplayCountDown bool
+---@field TemplateIntroType int32
+---@field LoopCount int32
+---@field bMotionBlur bool
+---@field MotionBlurAmount int32
+---@field MotionBlurMax int32
+---@field MotionBlurPerObjSize int32
+---@field GamemodeID FString
+---@field bEnableAdaptation bool

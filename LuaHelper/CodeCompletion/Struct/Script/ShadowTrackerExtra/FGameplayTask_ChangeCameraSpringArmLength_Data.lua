@@ -1,0 +1,10 @@
+---@class FGameplayTask_ChangeCameraSpringArmLength_Data
+---@field NewSpringArm float
+---@field bModifyEnableCameraLag bool
+---@field bEnableCameraLag bool
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field bOverrideSocket bool
+---@field bOverrideTarget bool
+---@field CameraDataName FName
+---@field bForceUndo bool

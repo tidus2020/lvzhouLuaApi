@@ -1,0 +1,6 @@
+---@class UPESkillTask_SpawnActor:UPESkillTaskPeriod
+---@field ActorClass UClass
+---@field SpawnTarget EPESkillSpawnTargetType
+---@field Offset FTransform
+---@field DestroyOnTaskEnd bool
+---@field SpawnedActors ULuaArrayHelper

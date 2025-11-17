@@ -1,0 +1,28 @@
+---@class UUTSkillAction:UUTSkillEffect
+---@field OnFinalizeBeforeDestruct:fun()
+---@field OnReset:fun()
+---@field OnUpdateAction:fun(DeltaSeconds:float)
+---@field OnUndoAction:fun()
+---@field OnPreCloseSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field OnPostActiveSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field OnPostInitSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field OnRealDoAction:fun():bool
+---@field Reset_Internal:fun()
+---@field UpdateAction_Internal:fun(DeltaSeconds:float)
+---@field UndoAction_Internal:fun()
+---@field RealDoAction_Internal:fun():bool
+---@field JudgeNeedPhaseWait:fun():bool
+---@field BlueprintRemoveLayer:fun()
+---@field Reset:fun(InstanceNodeContainer:UObject)
+---@field UpdateAction:fun(InstanceNodeContainer:UObject,DeltaSeconds:float)
+---@field UndoAction:fun(InstanceNodeContainer:UObject)
+---@field RealDoAction:fun(InstanceNodeContainer:UObject):bool
+---@field DoAction:fun(InstanceNodeContainer:UObject):bool
+---@field BaseData FUTSkillActionCreateData
+---@field bFinalizeBeforeDestructToggle bool
+---@field bClearTimerAfterReset bool
+---@field ActionFlags uint8
+---@field bOpenAsynchronousLock_Realdo bool
+---@field bOpenAsynchronousLock_Undo bool
+---@field bOpenAsynchronousLock_Update bool
+---@field bOpenAsynchronousLock_Reset bool

@@ -1,0 +1,5 @@
+---@class UTriggerAction_ShowHideUI:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field OperateType EUIOperateType
+---@field IsDestroy bool
+---@field UIInfo FTriggerAction_ShowHideUIInfo

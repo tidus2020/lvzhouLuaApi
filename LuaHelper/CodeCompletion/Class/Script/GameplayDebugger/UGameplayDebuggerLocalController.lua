@@ -1,0 +1,4 @@
+---@class UGameplayDebuggerLocalController:UObject
+---@field CachedReplicator AGameplayDebuggerCategoryReplicator
+---@field CachedPlayerManager AGameplayDebuggerPlayerManager
+---@field DebugActorCandidate AActor

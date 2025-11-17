@@ -1,0 +1,4 @@
+---@class AVolume:ABrush
+---@field EditBrushColor FColor
+---@field bEditColored uint8
+---@field bEditSolidWhenSelected uint8

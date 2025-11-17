@@ -1,0 +1,19 @@
+---@class AFocusCineCameraActor:ACineCameraActor
+---@field InputTouchRepeat:fun(TouchIndex:ETouchIndex,Location:FVector,Force:float)
+---@field InputTouchEnd:fun(TouchIndex:ETouchIndex,Location:FVector,Force:float)
+---@field InputTouchBegin:fun(TouchIndex:ETouchIndex,Location:FVector,Force:float)
+---@field SetInputEnabled:fun(bEnable:bool)
+---@field UpdateCameraRotation:fun(RotationInput:FRotator)
+---@field FocusScene USceneComponent
+---@field CameraScene USceneComponent
+---@field TouchInputSpeed FVector2D
+---@field CameraRecoverSpeed float
+---@field bManualAdjustArmLength bool
+---@field ManualArmLength float
+---@field PitchMin float
+---@field PitchMax float
+---@field YawMin float
+---@field YawMax float
+---@field bEnableInput bool
+---@field bFocusCharacter bool
+---@field bArmForCamera bool

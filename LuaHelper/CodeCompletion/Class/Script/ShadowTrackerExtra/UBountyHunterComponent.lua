@@ -1,0 +1,3 @@
+---@class UBountyHunterComponent:UShowcaseBoardModeComponent
+---@field GetPlaneClassPath:fun():FString
+---@field BountyHunterPlaneClassPath FString

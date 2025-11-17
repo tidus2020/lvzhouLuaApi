@@ -1,0 +1,3 @@
+---@class USTStrategyCond:USTStrategyBase
+---@field LuaCheckCondition:fun():bool
+---@field CheckCondition:fun():bool

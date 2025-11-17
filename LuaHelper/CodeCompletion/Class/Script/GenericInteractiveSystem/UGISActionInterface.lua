@@ -1,0 +1,4 @@
+---@class UGISActionInterface:UInterface
+---@field OnReceiveCUstomMessage:fun(InController:APlayerController,param:ULuaArrayHelper)
+---@field OnExecute:fun(InController:APlayerController,param:ULuaArrayHelper)
+---@field CanTrigger:fun(InController:APlayerController,param:ULuaArrayHelper):bool

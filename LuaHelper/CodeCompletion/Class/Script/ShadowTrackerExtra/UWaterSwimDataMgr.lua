@@ -1,0 +1,6 @@
+---@class UWaterSwimDataMgr:UObject
+---@field GetCurOverlapWaterSwimActor:fun(TestLocation:FVector):AWaterSwimActor
+---@field IsLocationInWater:fun(TestLocation:FVector):bool
+---@field UnRegisterWaterSwimActor:fun(WaterSwimActor:AWaterSwimActor)
+---@field RegisterWaterSwimActor:fun(WaterSwimActor:AWaterSwimActor)
+---@field GetInstance fun(World:UWorld,bCreateIfNull:bool):UWaterSwimDataMgr

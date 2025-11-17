@@ -1,0 +1,7 @@
+---@class UAkSurfaceReflectorSetComponent:USceneComponent
+---@field UpdateSurfaceReflectorSet:fun()
+---@field RemoveSurfaceReflectorSet:fun()
+---@field SendSurfaceReflectorSet:fun()
+---@field bEnableSurfaceReflectors uint8
+---@field AcousticPolys ULuaArrayHelper
+---@field TextVisualizers ULuaArrayHelper

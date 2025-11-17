@@ -1,0 +1,17 @@
+---@class UEscapeGameModeStateFightingTeam:UGameModeStateFightingTeam
+---@field UpdateLeftStateTime:fun(NewStateTime:float)
+---@field EnterPlayOffReadyState:fun(NewStateTime:float)
+---@field EnterPlayOffState:fun(NewStateTime:float)
+---@field LuaExecute:fun()
+---@field LuaExit:fun()
+---@field LuaEnter:fun()
+---@field ClientCountDownTipIntervel float
+---@field bEnableEnterPlayOffState bool
+---@field PlayOffTime_Ready float
+---@field PlayOffTime float
+---@field bAlreadyEnterPlayOffState bool
+---@field bAlreadyEnterPlayOffReadyState bool
+---@field InternalEscapeFightingState EEscapeFightingState
+---@field OnEscapeCountDownEventDelegate ULuaMulticastDelegateOnEscapeCountDownEventDelegate
+---@field OnEscapeGameEnterPlayOffDelegate ULuaMulticastDelegateOnEscapeGameEnterPlayOffDelegate
+---@field OnEscapeGameEnterPlayOffReadyDelegate ULuaMulticastDelegateOnEscapeGameEnterPlayOffReadyDelegate

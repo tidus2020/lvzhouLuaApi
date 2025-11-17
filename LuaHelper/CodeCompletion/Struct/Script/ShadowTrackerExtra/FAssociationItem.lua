@@ -1,0 +1,2 @@
+---@class FAssociationItem
+---@field AssociationItems ULuaArrayHelper

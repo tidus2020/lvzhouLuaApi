@@ -1,0 +1,2 @@
+---@class FActivityAnimationRepData
+---@field AnimMontage UAnimMontage

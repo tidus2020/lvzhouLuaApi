@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDynamicMulticastDelegate_OnFinalizeBoneTransform
+---@field Add:fun(Callback:fun(InTargetSkelComp:USkeletalMeshComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InTargetSkelComp:USkeletalMeshComponent),DelegateWrapper:UObject)

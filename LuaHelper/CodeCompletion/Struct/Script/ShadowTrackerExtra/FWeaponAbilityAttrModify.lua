@@ -1,0 +1,6 @@
+---@class FWeaponAbilityAttrModify
+---@field ModifyAttr FString
+---@field ResPath FSoftObjectPath
+---@field bUseClientOverride bool
+---@field OverrideResPath FSoftObjectPath
+---@field ResObj UObject

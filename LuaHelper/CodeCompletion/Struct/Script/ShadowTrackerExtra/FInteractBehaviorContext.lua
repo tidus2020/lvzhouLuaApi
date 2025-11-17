@@ -1,0 +1,9 @@
+---@class FInteractBehaviorContext
+---@field PlayerController APlayerController
+---@field Interactor UObject
+---@field InteractorPrimitive UPrimitiveComponent
+---@field BehaviorName FName
+---@field BehaviorOwner UObject
+---@field InteractionAdapter UPreciseInteractionAdapter
+---@field InteractionDataType EInteractionDataType
+---@field CheckPhase ECheckInteractPhase

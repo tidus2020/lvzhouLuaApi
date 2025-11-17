@@ -1,0 +1,9 @@
+---@class EWeatherType
+---@field EWeatherType_None int32
+---@field EWeatherType_Sunday int32
+---@field EWeatherType_Rainy int32
+---@field EWeatherType_Foggy int32
+---@field EWeatherType_Dark int32
+---@field EWeatherType_Night int32
+---@field EWeatherType_DayToNight int32
+---@field EWeatherType_Max int32

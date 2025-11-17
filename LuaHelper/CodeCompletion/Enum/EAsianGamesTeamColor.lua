@@ -1,0 +1,6 @@
+---@class EAsianGamesTeamColor
+---@field Invalid int32
+---@field Purple int32
+---@field Azure int32
+---@field Yellow int32
+---@field Red int32

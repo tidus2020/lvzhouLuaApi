@@ -1,0 +1,3 @@
+---@class UAIOrder_AttackTarget:UAIOrder
+---@field TargetPawn AActor
+---@field MaxTime float

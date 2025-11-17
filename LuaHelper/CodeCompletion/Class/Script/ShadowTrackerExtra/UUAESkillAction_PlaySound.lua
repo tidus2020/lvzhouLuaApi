@@ -1,0 +1,5 @@
+---@class UUAESkillAction_PlaySound:USTExtraBuffAction
+---@field AkAudioEvnet UAkAudioEvent
+---@field bOnlySimulation uint8
+---@field bStopWhenReset uint8
+---@field bStopWhenUndo uint8

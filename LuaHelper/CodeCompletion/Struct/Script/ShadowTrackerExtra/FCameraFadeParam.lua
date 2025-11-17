@@ -1,0 +1,7 @@
+---@class FCameraFadeParam
+---@field FromAlpha float
+---@field ToAlpha float
+---@field Duration float
+---@field Color FLinearColor
+---@field bShouldFadeAudio bool
+---@field bHoldWhenFinished bool

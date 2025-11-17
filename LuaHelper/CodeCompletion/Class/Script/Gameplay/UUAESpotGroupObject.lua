@@ -1,0 +1,2 @@
+---@class UUAESpotGroupObject:UObject
+---@field Host UObject

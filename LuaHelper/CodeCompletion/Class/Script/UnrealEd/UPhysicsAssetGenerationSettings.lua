@@ -1,0 +1,2 @@
+---@class UPhysicsAssetGenerationSettings:UObject
+---@field CreateParams FPhysAssetCreateParams

@@ -1,0 +1,1 @@
+---@class UDamageNumberStyle_Vehicle:UDamageNumberStyle

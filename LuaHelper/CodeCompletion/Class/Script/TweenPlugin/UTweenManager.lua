@@ -1,0 +1,2 @@
+---@class UTweenManager:UObject
+---@field GetInstance fun():UTweenManager

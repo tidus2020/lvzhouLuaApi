@@ -1,0 +1,14 @@
+---@class ALaunchGuideActor:AUAERegionActor
+---@field TriggerEntryEvent:fun(EntryEvent:EUTSkillEntry):bool
+---@field TriggerCustomEvent:fun(EventType:EUAESkillEvent)
+---@field HandleSkillEnd:fun(SkillID:int32,Reason:UTSkillStopReason)
+---@field HandleSkillStart:fun(SkillID:int32)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType)
+---@field PickedLocationKeyName FName
+---@field HitActorMaxMoveDistLimit float
+---@field bStopUseControllerRotationYaw bool
+---@field bWaistFollowingController bool
+---@field MaxDeltaYawBetweenControlAndActor float
+---@field SphereComponent USphereComponent
+---@field OwnerSkill AUTSkill
+---@field CurrentSkillGUID uint32

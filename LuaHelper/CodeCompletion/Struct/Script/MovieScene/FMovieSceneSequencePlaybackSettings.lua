@@ -1,0 +1,12 @@
+---@class FMovieSceneSequencePlaybackSettings
+---@field LoopCount int32
+---@field PlayRate float
+---@field bRandomStartTime bool
+---@field StartTime float
+---@field bRestoreState bool
+---@field bDisableMovementInput bool
+---@field bDisableLookAtInput bool
+---@field bHidePlayer bool
+---@field bHideHud bool
+---@field bEnableHDR bool
+---@field BindingOverrides TScriptInterface

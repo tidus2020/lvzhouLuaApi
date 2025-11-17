@@ -1,0 +1,9 @@
+---@class EAiGMParamType
+---@field AiGMParamType_None int32
+---@field AiGMParamType_Text int32
+---@field AiGMParamType_Boolean int32
+---@field AiGMParamType_Enum int32
+---@field AiGMParamType_BitEnum int32
+---@field AiGMParamType_ActorProperty int32
+---@field AiGMParamType_FVector int32
+---@field AiGMParamType_FRotator int32

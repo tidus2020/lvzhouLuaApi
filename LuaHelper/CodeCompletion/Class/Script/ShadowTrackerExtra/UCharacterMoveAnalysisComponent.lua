@@ -1,0 +1,7 @@
+---@class UCharacterMoveAnalysisComponent:UPlayerMoveAnalysisComponent
+---@field StopMoveAnalysis:fun()
+---@field StartMoveAnalysisWithReplayId:fun(InReplayId:int32,InReplayDesc:FString)
+---@field StartMoveAnalysisWithRecord:fun(InReplayDesc:FString)
+---@field OwnerController ASTExtraPlayerController
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field OwnerMoveComponent USTCharacterMovementComponentBase

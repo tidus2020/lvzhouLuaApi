@@ -1,0 +1,4 @@
+---@class ECheckResult
+---@field Good int32
+---@field CouldHasProblem int32
+---@field HasProblem int32

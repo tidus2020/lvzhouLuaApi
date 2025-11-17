@@ -1,0 +1,6 @@
+---@class EDamageModifyMethodType
+---@field Nothing int32
+---@field WeaponDamageAttenuation int32
+---@field WeaponHitPartCoff int32
+---@field BodyHurtDamage int32
+---@field BodyPartDamageScale int32

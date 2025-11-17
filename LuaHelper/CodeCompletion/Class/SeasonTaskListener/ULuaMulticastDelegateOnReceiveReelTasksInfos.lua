@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveReelTasksInfos
+---@field Add:fun(Callback:fun(TaskDetialInfos:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskDetialInfos:ULuaArrayHelper),DelegateWrapper:UObject)

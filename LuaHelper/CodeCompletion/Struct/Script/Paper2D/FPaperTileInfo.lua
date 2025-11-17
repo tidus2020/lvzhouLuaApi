@@ -1,0 +1,3 @@
+---@class FPaperTileInfo
+---@field TileSet UPaperTileSet
+---@field PackedTileIndex int32

@@ -1,0 +1,7 @@
+---@class UTaskAction_PlayerAchievementChanged:UTaskAction_Base
+---@field IsTaskOwner bool
+---@field IsNotifyOwnerClient bool
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field ChangedState ETaskPlayerAchievementType
+---@field IsRemoveAchievement bool
+---@field TaskTableParamType EUniversalTaskTableParamType

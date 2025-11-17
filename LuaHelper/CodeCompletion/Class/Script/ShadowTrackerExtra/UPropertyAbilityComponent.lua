@@ -1,0 +1,16 @@
+---@class UPropertyAbilityComponent:UActorComponent
+---@field IsAlive:fun():bool
+---@field AddHealthSafety:fun(AddHealth:float):float
+---@field GetHealthSafety:fun():float
+---@field SetHealthSafety:fun(InHealth:float):float
+---@field GetSpeedScale:fun():float
+---@field SetSpeedScale:fun(InSpeedScale:float):float
+---@field OwnerAttrComp UAttrModifyComponent
+---@field Health float
+---@field HealthMax float
+---@field SpeedScale float
+---@field DamageScale float
+---@field TakeDamageScale float
+---@field AttrId int32
+---@field AIAttrInfoTableName FString
+---@field ListenAttrValueChanged ULuaArrayHelper

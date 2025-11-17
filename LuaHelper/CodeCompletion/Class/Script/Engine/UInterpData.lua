@@ -1,0 +1,13 @@
+---@class UInterpData:UObject
+---@field InterpLength float
+---@field PathBuildTime float
+---@field InterpGroups ULuaArrayHelper
+---@field CurveEdSetup UInterpCurveEdSetup
+---@field InterpFilters ULuaArrayHelper
+---@field SelectedFilter UInterpFilter
+---@field DefaultFilters ULuaArrayHelper
+---@field EdSectionStart float
+---@field EdSectionEnd float
+---@field bShouldBakeAndPrune uint8
+---@field CachedDirectorGroup UInterpGroupDirector
+---@field AllEventNames ULuaArrayHelper

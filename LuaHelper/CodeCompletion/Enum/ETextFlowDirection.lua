@@ -1,0 +1,4 @@
+---@class ETextFlowDirection
+---@field Auto int32
+---@field LeftToRight int32
+---@field RightToLeft int32

@@ -1,0 +1,2 @@
+---@class FMovieSceneEventPayloadVariable
+---@field Value FString

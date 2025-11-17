@@ -1,0 +1,2 @@
+---@class FSkippedActorTracker
+---@field Connection UNetConnection

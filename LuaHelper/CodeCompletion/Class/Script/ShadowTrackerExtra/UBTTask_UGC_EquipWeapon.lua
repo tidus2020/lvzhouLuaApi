@@ -1,0 +1,4 @@
+---@class UBTTask_UGC_EquipWeapon:UBTTaskNode
+---@field ItemTableID int32
+---@field bAutoUse bool
+---@field bResetBulletNum bool

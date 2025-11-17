@@ -1,0 +1,2 @@
+---@class UK2Node_MakeVariable:UK2Node
+---@field VariableType FBPVariableDescription

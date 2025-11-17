@@ -1,0 +1,5 @@
+---@class AShipRouteSplineActor:AActor
+---@field Route USplineComponent
+---@field bUseRouteOwnerRelevant bool
+---@field RouteEvents ULuaArrayHelper
+---@field RouteOwner AActor

@@ -1,0 +1,2 @@
+---@class UBackendUtils:UObject
+---@field OwningBackendHUD UBackendHUD

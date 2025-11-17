@@ -1,0 +1,3 @@
+---@class AOnlineBeaconHost:AOnlineBeacon
+---@field ListenPort int32
+---@field ClientActors ULuaArrayHelper

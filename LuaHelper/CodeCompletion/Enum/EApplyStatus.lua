@@ -1,0 +1,4 @@
+---@class EApplyStatus
+---@field REVERT int32
+---@field NO_APPLY int32
+---@field APPLY int32

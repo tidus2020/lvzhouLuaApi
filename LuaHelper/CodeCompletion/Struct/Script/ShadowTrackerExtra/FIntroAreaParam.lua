@@ -1,0 +1,3 @@
+---@class FIntroAreaParam
+---@field Location FVector
+---@field Scale FVector

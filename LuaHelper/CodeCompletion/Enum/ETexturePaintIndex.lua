@@ -1,0 +1,6 @@
+---@class ETexturePaintIndex
+---@field TextureOne int32
+---@field TextureTwo int32
+---@field TextureThree int32
+---@field TextureFour int32
+---@field TextureFive int32

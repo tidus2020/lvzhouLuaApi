@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_WeaponElectronicFault:USTExtraBuffAction
+---@field LaserEntityBBK FUAEBlackboardKeySelector

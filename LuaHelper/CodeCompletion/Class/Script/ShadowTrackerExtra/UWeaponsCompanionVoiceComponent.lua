@@ -1,0 +1,52 @@
+---@class UWeaponsCompanionVoiceComponent:UActorComponent
+---@field SetCarryWeapon:fun(propSlot:ESurviveWeaponPropSlot,weapon:ASTExtraWeapon)
+---@field ProbabilityFightingSample:fun()
+---@field RefreshAbility:fun()
+---@field FightingHoldChange:fun(fightingRuleID:int32,holdEnable:bool)
+---@field ExtendFightingTime:fun(extendEndTime:float)
+---@field GetDebugInfo:fun():ULuaArrayHelper
+---@field ReportErrorMessage:fun(errorMessage:FString)
+---@field OnPlayVoiceSwitchChange:fun(play:bool)
+---@field OnWeaponEquipOrUnEuip:fun(del:UWeaponsCompanionEquipDelegate)
+---@field RemoveRule:fun(rule:UWeaponsCompanionVoiceRule,forever:bool)
+---@field PlayRuleVoice:fun(rule:UWeaponsCompanionVoiceRule)
+---@field RemoveEventListener:fun(eventType:EWeaponsCompanionVoiceEvent,rule:UWeaponsCompanionVoiceRuleBase)
+---@field AddEventListener:fun(eventType:EWeaponsCompanionVoiceEvent,rule:UWeaponsCompanionVoiceRuleBase)
+---@field OnTriggerEventAlone:fun(eventType:EWeaponsCompanionVoiceEvent,rule:UWeaponsCompanionVoiceRuleBase,eventParam:UObject)
+---@field OnTriggerEvent:fun(eventType:EWeaponsCompanionVoiceEvent,eventParam:UObject)
+---@field GetWeaponAbilityID fun(weapon:ASTExtraWeapon,playerController:ASTExtraPlayerController):int32
+---@field ActiveStartFightingRules:fun()
+---@field DSInit:fun(gameModeComp:UWeaponsCompanionGameModeComponent,teamPlayerList:ULuaArrayHelper)
+---@field GameModeComponent UWeaponsCompanionGameModeComponent
+---@field UsingWeapon ASTExtraWeapon
+---@field WeaponDropTimes ULuaMapHelper
+---@field WeaponsCompanionSkinTable UUAEDataTable
+---@field WeaponsCompanionRulesTable UUAEDataTable
+---@field WeaponsCompanionFightingRulesTable UUAEDataTable
+---@field WeaponsCompanionVoicePackTable UUAEDataTable
+---@field TeamPlayers ULuaArrayHelper
+---@field WeaponManager UWeaponManagerComponent
+---@field UsingWeaponID int32
+---@field CarryWeaponID ULuaMapHelper
+---@field CarryWeapon_ID ULuaMapHelper
+---@field CarryWeaponEquipDelegate ULuaMapHelper
+---@field ActiveRules ULuaMapHelper
+---@field EventMap ULuaMapHelper
+---@field ExcludeRules ULuaSetHelper
+---@field NeedActiveRules ULuaMapHelper
+---@field AsyncLoadIDs ULuaSetHelper
+---@field AsyncLoadSerialNumber int32
+---@field PlayedVoiceRules ULuaSetHelper
+---@field TickParam UWeaponCompanionTickParam
+---@field RulePlayVoiceTime ULuaMapHelper
+---@field DelayVoiceList ULuaArrayHelper
+---@field ErrorMessageSet ULuaSetHelper
+---@field PlayVoiceRecord ULuaMapHelper
+---@field DelayVoiceRecord ULuaArrayHelper
+---@field DSReportTimer FTimerHandle
+---@field FightingRules ULuaMapHelper
+---@field FightingExtendTime float
+---@field FightingHold ULuaSetHelper
+---@field CheckErrorCountDown float
+---@field CheckErrorCount int32
+---@field StopErrorCheck bool

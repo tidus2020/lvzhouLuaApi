@@ -1,0 +1,4 @@
+---@class UOpenHarmonySDKSettings:UObject
+---@field SDKPath FDirectoryPath
+---@field NDKPath FDirectoryPath
+---@field DevEcoPath FDirectoryPath

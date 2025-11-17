@@ -1,0 +1,4 @@
+---@class EHardPoinRegionType
+---@field Default int32
+---@field MachineGunner int32
+---@field Sniper int32

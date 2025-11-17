@@ -1,0 +1,12 @@
+---@class UBackpackBattleItemV2:UBackpackCommonBattleItem
+---@field ValidEquipment:fun(Equipment:FItemDefineID)
+---@field InvalidEquipment:fun(Equipment:FItemDefineID)
+---@field ApplyAttachData:fun(Equipment:FItemDefineID)
+---@field DetachEquipmentToTargetItem:fun(TargetItem:FItemDefineID,SlotName:FName):bool
+---@field AttachEquipmentToTargetItem:fun(Equipment:FItemDefineID,TargetItem:FItemDefineID,SlotName:FName):bool
+---@field SwapEquipSlot:fun(SlotNameA:FName,SlotNameB:FName):bool
+---@field UnEquipItem:fun(SlotName:FName,DefineID:FItemDefineID):bool
+---@field EquipItem:fun(SlotName:FName,DefineID:FItemDefineID):bool
+---@field DeleteBattleItem:fun(TypeSpecificID:int32,InstanceID:uint64,Count:int32,CreatePickupWrapper:bool,bOnlyCheck:bool,bForce:bool):bool,int32,bool
+---@field MergeBattleItemV2:fun(TryMergeDefineID:FItemDefineID,Count:int32,SortOut:bool):int32
+---@field AddBattleItem:fun(TypeSpecificID:int32,InstanceID:uint64,Count:int32,ExpireTime:int32,IsNew:bool,OnlyCheck:bool):bool

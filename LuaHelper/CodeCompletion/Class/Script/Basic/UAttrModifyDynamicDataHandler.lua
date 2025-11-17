@@ -1,0 +1,2 @@
+---@class UAttrModifyDynamicDataHandler:UObject
+---@field InnerOwnerActor AActor

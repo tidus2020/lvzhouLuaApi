@@ -1,0 +1,6 @@
+---@class FMLAIWeaponEquipSpawnItem
+---@field ItemID int32
+---@field ItemNum int32
+---@field WeaponAttachments ULuaArrayHelper
+---@field BulletID int32
+---@field BulletNum int32

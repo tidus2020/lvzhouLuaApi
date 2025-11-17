@@ -1,0 +1,3 @@
+---@class UTriggerAction_SpawnItemByItemId:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils

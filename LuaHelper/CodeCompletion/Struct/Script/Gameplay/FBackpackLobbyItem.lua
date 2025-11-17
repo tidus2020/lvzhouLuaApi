@@ -1,0 +1,2 @@
+---@class FBackpackLobbyItem
+---@field count int32

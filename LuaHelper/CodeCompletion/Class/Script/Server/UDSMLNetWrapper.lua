@@ -1,0 +1,6 @@
+---@class UDSMLNetWrapper:UObject
+---@field SendDataToMLAIAgent:fun(InData:ULuaArrayHelper):bool
+---@field OnPostLoadMapWithMLTraining:fun(World:UWorld)
+---@field MLAIAgentHost FString
+---@field MLAIAgentPort int32
+---@field OwningDSHUD UDSHUD

@@ -1,0 +1,3 @@
+---@class UUAETriggerObject_CollectItem:UUAETriggerObject_Task
+---@field ReportTaskCollectionProcess:fun()
+---@field GetTaskCollectionProcess:fun():int32

@@ -1,0 +1,7 @@
+---@class FSubSystemConfig
+---@field SubSystemId ESubSystemType
+---@field bEnable bool
+---@field ConstructType EConstructType
+---@field SubSystemClass UClass
+---@field DCC_PlayerController FDynamicCompConfig
+---@field DCC_PlayerPawn FDynamicCompConfig

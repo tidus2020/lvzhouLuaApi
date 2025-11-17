@@ -1,0 +1,10 @@
+---@class EParticleSysParamType
+---@field PSPT_None int32
+---@field PSPT_Scalar int32
+---@field PSPT_ScalarRand int32
+---@field PSPT_Vector int32
+---@field PSPT_VectorRand int32
+---@field PSPT_Color int32
+---@field PSPT_Actor int32
+---@field PSPT_Material int32
+---@field PSPT_MAX int32

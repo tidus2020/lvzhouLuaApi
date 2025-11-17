@@ -1,0 +1,5 @@
+---@class AAIPathNavLink:APxgNavLink
+---@field AIPathComp UAIPathComponent
+---@field RelativeActor AActor
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator

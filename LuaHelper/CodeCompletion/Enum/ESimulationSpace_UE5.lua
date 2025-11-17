@@ -1,0 +1,4 @@
+---@class ESimulationSpace_UE5
+---@field ComponentSpace int32
+---@field WorldSpace int32
+---@field BaseBoneSpace int32

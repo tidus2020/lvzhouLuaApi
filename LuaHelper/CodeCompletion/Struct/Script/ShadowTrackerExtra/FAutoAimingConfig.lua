@@ -1,0 +1,4 @@
+---@class FAutoAimingConfig
+---@field OuterRange FAutoAimingRangeConfig
+---@field InnerRange FAutoAimingRangeConfig
+---@field followTimeMax float

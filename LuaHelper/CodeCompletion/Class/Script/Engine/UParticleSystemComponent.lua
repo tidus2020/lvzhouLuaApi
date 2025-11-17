@@ -1,0 +1,82 @@
+---@class UParticleSystemComponent:UPrimitiveComponent
+---@field RewindEmitterInstances:fun()
+---@field SetFloatRandParameter:fun(ParameterName:FName,param:float,ParamLow:float)
+---@field SetVectorRandParameter:fun(ParameterName:FName,param:FVector,ParamLow:FVector)
+---@field GenerateParticleEvent:fun(InEventName:FName,InEmitterTime:float,InLocation:FVector,InDirection:FVector,InVelocity:FVector)
+---@field GetNamedMaterial:fun(InName:FName):UMaterialInterface
+---@field CreateNamedDynamicMaterialInstance:fun(InName:FName,SourceMaterial:UMaterialInterface):UMaterialInstanceDynamic
+---@field K2_DeactivateSystem:fun()
+---@field K2_Deactivate:fun()
+---@field K2_ActivateSystem:fun(bFlagAsJustAttached:bool)
+---@field K2_Activate:fun(bReset:bool)
+---@field ManuallyTickComponent:fun(DeltaTime:float)
+---@field SetSocketName:fun(InSocketName:FName)
+---@field SetTrailSourceData:fun(InFirstSocketName:FName,InSecondSocketName:FName,InWidthMode:ETrailWidthMode,InWidth:float)
+---@field EndTrails:fun()
+---@field BeginTrails:fun(InFirstSocketName:FName,InSecondSocketName:FName,InWidthMode:ETrailWidthMode,InWidth:float)
+---@field GetNumActiveParticles:fun():int32
+---@field SetTemplate:fun(NewTemplate:UParticleSystem)
+---@field SetMaterialParameter:fun(ParameterName:FName,param:UMaterialInterface)
+---@field SetActorParameter:fun(ParameterName:FName,param:AActor)
+---@field SetColorParameter:fun(ParameterName:FName,param:FLinearColor)
+---@field SetVectorParameter:fun(ParameterName:FName,param:FVector)
+---@field SetFloatParameter:fun(ParameterName:FName,param:float)
+---@field SetEmitterEnable:fun(EmitterName:FName,bNewEnableState:bool)
+---@field GetBeamTargetStrength:fun(EmitterIndex:int32,TargetIndex:int32,OutTargetStrength:float):bool,float
+---@field GetBeamTargetTangent:fun(EmitterIndex:int32,TargetIndex:int32,OutTangentPoint:FVector):bool,FVector
+---@field GetBeamTargetPoint:fun(EmitterIndex:int32,TargetIndex:int32,OutTargetPoint:FVector):bool,FVector
+---@field GetBeamSourceStrength:fun(EmitterIndex:int32,SourceIndex:int32,OutSourceStrength:float):bool,float
+---@field GetBeamSourceTangent:fun(EmitterIndex:int32,SourceIndex:int32,OutTangentPoint:FVector):bool,FVector
+---@field GetBeamSourcePoint:fun(EmitterIndex:int32,SourceIndex:int32,OutSourcePoint:FVector):bool,FVector
+---@field GetBeamEndPoint:fun(EmitterIndex:int32,OutEndPoint:FVector):bool,FVector
+---@field SetBeamTargetStrength:fun(EmitterIndex:int32,NewTargetStrength:float,TargetIndex:int32)
+---@field SetBeamTargetTangent:fun(EmitterIndex:int32,NewTangentPoint:FVector,TargetIndex:int32)
+---@field SetBeamTargetPoint:fun(EmitterIndex:int32,NewTargetPoint:FVector,TargetIndex:int32)
+---@field SetBeamSourceStrength:fun(EmitterIndex:int32,NewSourceStrength:float,SourceIndex:int32)
+---@field SetBeamSourceTangent:fun(EmitterIndex:int32,NewTangentPoint:FVector,SourceIndex:int32)
+---@field SetBeamSourcePoint:fun(EmitterIndex:int32,NewSourcePoint:FVector,SourceIndex:int32)
+---@field SetBeamEndPoint:fun(EmitterIndex:int32,NewEndPoint:FVector)
+---@field SetAutoAttachmentParameters:fun(Parent:USceneComponent,SocketName:FName,LocationRule:EAttachmentRule,RotationRule:EAttachmentRule,ScaleRule:EAttachmentRule)
+---@field SetAutoAttachParams:fun(Parent:USceneComponent,SocketName:FName,LocationType:EAttachLocation)
+---@field SetWarmUp:fun(WarmUpTime:float,WarmUpRate:float)
+---@field GetDuration:fun():float
+---@field TemplateBindingType EParticleTemplateBindingType
+---@field Template UParticleSystem
+---@field SoftTemplate UParticleSystem
+---@field EmitterMaterials ULuaArrayHelper
+---@field SkelMeshComponents ULuaArrayHelper
+---@field bResetOnDetach uint8
+---@field bUpdateOnDedicatedServer uint8
+---@field bAllowRecycling uint8
+---@field bAutoManageAttachment uint8
+---@field bWarmingUp uint8
+---@field bOverrideLODMethod uint8
+---@field bSkipUpdateDynamicDataDuringTick uint8
+---@field LODMethod ParticleSystemLODMethod
+---@field RequiredSignificance EParticleSignificanceLevel
+---@field bShouldUseTagGetSkeletalMesh bool
+---@field SkeletalMeshTagName FName
+---@field InstanceParameters ULuaArrayHelper
+---@field OnParticleSpawn ULuaMulticastDelegateOnParticleSpawn
+---@field OnParticleBurst ULuaMulticastDelegateOnParticleBurst
+---@field OnParticleDeath ULuaMulticastDelegateOnParticleDeath
+---@field OnParticleCollide ULuaMulticastDelegateOnParticleCollide
+---@field OldPosition FVector
+---@field PartSysVelocity FVector
+---@field WarmupTime float
+---@field WarmupTickRate float
+---@field SecondsBeforeInactive float
+---@field MaxTimeBeforeForceUpdateTransform float
+---@field EditorLODLevel int32
+---@field EditorDetailMode int32
+---@field ReplayClips ULuaArrayHelper
+---@field CustomTimeDilation float
+---@field bIsPCPlatformResource bool
+---@field AutoAttachParent USceneComponent
+---@field AutoAttachSocketName FName
+---@field AutoAttachLocationType_DEPRECATED EAttachLocation
+---@field AutoAttachLocationRule EAttachmentRule
+---@field AutoAttachRotationRule EAttachmentRule
+---@field AutoAttachScaleRule EAttachmentRule
+---@field OnSystemFinished ULuaMulticastDelegateOnSystemFinished
+---@field bForceNoAsync bool

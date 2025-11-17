@@ -1,0 +1,12 @@
+---@class FWatchingInBattleCharacterInfo
+---@field bShowWatchingUI bool
+---@field bLockTrans bool
+---@field bWatchingTeammate bool
+---@field WatchingTeammateIndex int32
+---@field WatchingTeammatePlayerID int32
+---@field WatchingTeammatePlayerKey uint32
+---@field WatchingTeammateRank int32
+---@field WatchingTeammatePlayerName FString
+---@field WatchingTeammatePlatformGender int32
+---@field StartWatchingRotation FRotator
+---@field bFreeView bool

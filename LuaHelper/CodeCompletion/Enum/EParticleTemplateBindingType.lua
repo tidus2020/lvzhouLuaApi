@@ -1,0 +1,3 @@
+---@class EParticleTemplateBindingType
+---@field ParticleSystem int32
+---@field SoftParticleSystem int32

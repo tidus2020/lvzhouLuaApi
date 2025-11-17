@@ -1,0 +1,2 @@
+---@class UBTTaskNode_ClearCurrentEnemy:UBTTaskNode
+---@field bClearLastAttackMeActor bool

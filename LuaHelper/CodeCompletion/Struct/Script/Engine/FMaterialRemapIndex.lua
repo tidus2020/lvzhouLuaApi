@@ -1,0 +1,3 @@
+---@class FMaterialRemapIndex
+---@field ImportVersionKey uint32
+---@field MaterialRemap ULuaArrayHelper

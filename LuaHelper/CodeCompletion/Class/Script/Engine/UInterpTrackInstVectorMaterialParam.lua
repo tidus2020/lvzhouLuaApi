@@ -1,0 +1,5 @@
+---@class UInterpTrackInstVectorMaterialParam:UInterpTrackInst
+---@field MaterialInstances ULuaArrayHelper
+---@field ResetVectors ULuaArrayHelper
+---@field PrimitiveMaterialRefs ULuaArrayHelper
+---@field InstancedTrack UInterpTrackVectorMaterialParam

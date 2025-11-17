@@ -1,0 +1,5 @@
+---@class EClosure_RunSide
+---@field RunSide_None int32
+---@field RunSide_DS int32
+---@field RunSide_Client int32
+---@field RunSide_Both int32

@@ -1,0 +1,7 @@
+---@class AAIWayPointActor:AActor
+---@field ID int32
+---@field TeamLinks ULuaArrayHelper
+---@field CapsuleComponent UCapsuleComponent
+---@field ShowSprite UBillboardComponent
+---@field EdRenderComp UAIWayPointRenderingComponent
+---@field ArrowComponent UArrowComponent

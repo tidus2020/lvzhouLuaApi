@@ -1,0 +1,6 @@
+---@class EAvatarLobbySettingType
+---@field Default int32
+---@field DSNoAvatar int32
+---@field DSAvatar int32
+---@field ClientNoAvatar int32
+---@field ClientAvatar int32

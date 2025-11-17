@@ -1,0 +1,4 @@
+---@class USubExtraAnimInstanceTPP:USubExtraAnimInstanceBase
+---@field PlayPlayerDeadAnimation:fun()
+---@field OnPawnDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field HandlePlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName,MontagePlayType:EMainCharMontagePlayType,StartPosition:float,PlayDirectly:bool)

@@ -1,0 +1,6 @@
+---@class FMovementProperties
+---@field bCanCrouch uint8
+---@field bCanJump uint8
+---@field bCanWalk uint8
+---@field bCanSwim uint8
+---@field bCanFly uint8

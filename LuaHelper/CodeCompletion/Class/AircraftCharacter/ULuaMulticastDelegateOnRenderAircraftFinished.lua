@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRenderAircraftFinished
+---@field Add:fun(Callback:fun(AircraftCharacter:AAircraftCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AircraftCharacter:AAircraftCharacter),DelegateWrapper:UObject)

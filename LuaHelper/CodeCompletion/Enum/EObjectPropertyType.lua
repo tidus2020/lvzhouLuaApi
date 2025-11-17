@@ -1,0 +1,7 @@
+---@class EObjectPropertyType
+---@field Object int32
+---@field Array int32
+---@field Struct int32
+---@field Set int32
+---@field Map int32
+---@field Other int32

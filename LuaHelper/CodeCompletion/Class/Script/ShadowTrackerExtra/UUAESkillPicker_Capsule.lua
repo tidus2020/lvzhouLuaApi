@@ -1,0 +1,2 @@
+---@class UUAESkillPicker_Capsule:UUAESkillPicker
+---@field CapsuleData FUTSkillPicker_CapsuleCreateData

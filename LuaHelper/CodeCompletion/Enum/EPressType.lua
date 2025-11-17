@@ -1,0 +1,4 @@
+---@class EPressType
+---@field PressNone int32
+---@field PressFireBtn int32
+---@field PressMax int32

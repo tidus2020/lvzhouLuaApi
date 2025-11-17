@@ -1,0 +1,2 @@
+---@class AAreaTagVolume:AVolume
+---@field BPCheckPointInVolume:fun(Point:FVector):bool

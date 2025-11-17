@@ -1,0 +1,2 @@
+---@class FMovieSceneBoolPropertySectionTemplate
+---@field BoolCurve FIntegralCurve

@@ -1,0 +1,3 @@
+---@class FFarmGridData
+---@field GridID int32
+---@field SeedId int32

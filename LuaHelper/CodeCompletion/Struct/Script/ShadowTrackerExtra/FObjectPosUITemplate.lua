@@ -1,0 +1,4 @@
+---@class FObjectPosUITemplate
+---@field TemplateID int32
+---@field Describe FString
+---@field ObjectPosUIInfo FObjectPosUIInfo

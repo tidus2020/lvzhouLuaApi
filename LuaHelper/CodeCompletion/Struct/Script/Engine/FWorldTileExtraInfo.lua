@@ -1,0 +1,2 @@
+---@class FWorldTileExtraInfo
+---@field ExpectedQualityInfo FExpectedQuality

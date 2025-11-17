@@ -1,0 +1,4 @@
+---@class FSpawnTableData
+---@field PawnID int32
+---@field PathName FString
+---@field MetaData FString

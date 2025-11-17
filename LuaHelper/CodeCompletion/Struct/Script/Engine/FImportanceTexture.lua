@@ -1,0 +1,8 @@
+---@class FImportanceTexture
+---@field Size FIntPoint
+---@field NumMips int32
+---@field MarginalCDF ULuaArrayHelper
+---@field ConditionalCDF ULuaArrayHelper
+---@field TextureData ULuaArrayHelper
+---@field Texture UTexture2D
+---@field Weighting EImportanceWeight

@@ -1,0 +1,12 @@
+---@class UActivityEventState_NAD:UNetAlienationData
+---@field OnTimerChangeState:fun(StateMachineName:FName,TargetState:FName)
+---@field OnRep_StateRepBP:fun()
+---@field OnRep_StateRep:fun()
+---@field OnStateChange:fun(NewState:FActivityEventStateData,PreState:FName)
+---@field GetCurTimeStamp:fun():float
+---@field GetCurrentState:fun(StateMachineName:FName):FActivityEventStateData
+---@field ChangeState:fun(StateMachineName:FName,TargetState:FName)
+---@field StateRep ULuaArrayHelper
+---@field ActivityEventStateConfig FActivityEventStateConfig
+---@field OnActivityEventStateChange ULuaMulticastDelegateOnActivityEventStateChange
+---@field StateTHMap ULuaMapHelper

@@ -1,0 +1,9 @@
+---@class FRespawnKeepItemsConfig
+---@field bEffectiveForAI bool
+---@field bDeathAutoRecord bool
+---@field bAllPlayerRespawnRecord bool
+---@field bUseKeepItemTypeWhiteList bool
+---@field KeepItemTypeWhiteList ULuaArrayHelper
+---@field KeepItemTypeBlackList ULuaArrayHelper
+---@field KeepItemIDWhiteList ULuaArrayHelper
+---@field KeepItemIDBlackList ULuaArrayHelper

@@ -1,0 +1,9 @@
+---@class FSimulateMovementCurveBaseRepData
+---@field JumpedCount uint8
+---@field CurveTime float
+---@field CurveIdx int32
+---@field BaseLocation FVector
+---@field BaseRotation FRotator
+---@field RelativeYaw float
+---@field MovementBase UPrimitiveComponent
+---@field BoneName FName

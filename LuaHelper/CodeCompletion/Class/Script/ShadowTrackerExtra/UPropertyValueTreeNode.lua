@@ -1,0 +1,6 @@
+---@class UPropertyValueTreeNode:UObject
+---@field NodeValid bool
+---@field NodeType FString
+---@field NodeName FString
+---@field NodeValue FString
+---@field ChildNodes ULuaArrayHelper

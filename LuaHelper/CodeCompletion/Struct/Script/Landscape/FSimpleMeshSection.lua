@@ -1,0 +1,5 @@
+---@class FSimpleMeshSection
+---@field VertexBuffer ULuaArrayHelper
+---@field IndexBuffer ULuaArrayHelper
+---@field BoundingBox FBox
+---@field Visible bool

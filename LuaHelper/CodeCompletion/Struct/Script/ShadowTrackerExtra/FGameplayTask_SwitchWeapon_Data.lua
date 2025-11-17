@@ -1,0 +1,7 @@
+---@class FGameplayTask_SwitchWeapon_Data
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field SwitchBackWhenFinish bool
+---@field bUseAnimation bool
+---@field bForceFinishPreviousSwitch bool
+---@field bIgnoreState bool
+---@field bDSForceSwitch bool

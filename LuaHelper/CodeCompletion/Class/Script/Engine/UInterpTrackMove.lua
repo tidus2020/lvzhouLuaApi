@@ -1,0 +1,14 @@
+---@class UInterpTrackMove:UInterpTrack
+---@field PosTrack FInterpCurveVector
+---@field EulerTrack FInterpCurveVector
+---@field LookupTrack FInterpLookupTrack
+---@field LookAtGroupName FName
+---@field LinCurveTension float
+---@field AngCurveTension float
+---@field bUseQuatInterpolation uint8
+---@field bShowArrowAtKeys uint8
+---@field bDisableMovement uint8
+---@field bShowTranslationOnCurveEd uint8
+---@field bShowRotationOnCurveEd uint8
+---@field bHide3DTrack uint8
+---@field RotMode EInterpTrackMoveRotMode

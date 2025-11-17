@@ -1,0 +1,5 @@
+---@class EVisibilityTrackCondition
+---@field EVTC_Always int32
+---@field EVTC_GoreEnabled int32
+---@field EVTC_GoreDisabled int32
+---@field EVTC_MAX int32

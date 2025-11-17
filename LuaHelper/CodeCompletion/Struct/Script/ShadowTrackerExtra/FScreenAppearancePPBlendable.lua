@@ -1,0 +1,3 @@
+---@class FScreenAppearancePPBlendable
+---@field PP FPostProcessSettings
+---@field SortedBlendables ULuaArrayHelper

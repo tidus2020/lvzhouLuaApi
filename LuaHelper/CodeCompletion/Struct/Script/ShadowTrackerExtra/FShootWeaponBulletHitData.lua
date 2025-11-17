@@ -1,0 +1,4 @@
+---@class FShootWeaponBulletHitData
+---@field ShootWeaponWeakPtr ASTExtraShootWeapon
+---@field BulletHitDataRepArray ULuaArrayHelper
+---@field WeaponIndex uint32

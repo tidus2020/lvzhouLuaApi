@@ -1,0 +1,4 @@
+---@class UAnimNotifyState_SetCustomCameraData:UAnimNotifyState
+---@field CustomCameraDataModifer FCameraOffsetData
+---@field CustomCameraArmLengthCurve UCurveFloat
+---@field bOnlyAutonomousActivate bool

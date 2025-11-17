@@ -1,0 +1,4 @@
+---@class EEnvTestPathfinding
+---@field PathExist int32
+---@field PathCost int32
+---@field PathLength int32

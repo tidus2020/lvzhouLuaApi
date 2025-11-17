@@ -1,0 +1,5 @@
+---@class FSuitSkinData
+---@field Open bool
+---@field SuitSkinList ULuaArrayHelper
+---@field GlidSkinList ULuaArrayHelper
+---@field SuitDefaultHeadID int32

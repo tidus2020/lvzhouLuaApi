@@ -1,0 +1,5 @@
+---@class FSymmetricalOneSplineMeshGenerationData
+---@field Roll float
+---@field Scale FVector2D
+---@field bDrawLeft uint8
+---@field bDrawRight uint8

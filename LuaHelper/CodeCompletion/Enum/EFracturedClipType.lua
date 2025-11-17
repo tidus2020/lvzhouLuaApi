@@ -1,0 +1,4 @@
+---@class EFracturedClipType
+---@field FracturedClipType_Plane int32
+---@field FracturedClipType_Simple int32
+---@field FracturedClipType_Complex int32

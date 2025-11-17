@@ -1,0 +1,2 @@
+---@class FVehicleLagVerifyConfig
+---@field TolerateCharacterImpactOffsetDistSqured uint32

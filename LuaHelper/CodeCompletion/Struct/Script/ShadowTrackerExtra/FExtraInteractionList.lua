@@ -1,0 +1,2 @@
+---@class FExtraInteractionList
+---@field InteractionList ULuaArrayHelper

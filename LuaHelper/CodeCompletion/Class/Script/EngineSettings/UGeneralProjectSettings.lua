@@ -1,0 +1,22 @@
+---@class UGeneralProjectSettings:UObject
+---@field CompanyName FString
+---@field CompanyDistinguishedName FString
+---@field CopyrightNotice FString
+---@field Description FString
+---@field Homepage FString
+---@field LicensingTerms FString
+---@field PrivacyPolicy FString
+---@field ProjectID FGuid
+---@field ProjectName FString
+---@field ProjectVersion FString
+---@field SupportContact FString
+---@field ProjectDisplayedTitle FText
+---@field ProjectDebugTitleInfo FText
+---@field bShouldWindowPreserveAspectRatio bool
+---@field bUseBorderlessWindow bool
+---@field bStartInVR bool
+---@field bStartInAR bool
+---@field bAllowWindowResize bool
+---@field bAllowClose bool
+---@field bAllowMaximize bool
+---@field bAllowMinimize bool

@@ -1,0 +1,9 @@
+---@class FSkinWeightProfileConfig
+---@field UseSkinWeightProfileStatus ULuaArrayHelper
+---@field ExcludeVehicleTypeList ULuaArrayHelper
+---@field UseSkinWeightMultiPawnStates ULuaArrayHelper
+---@field UseSWPStates ULuaArrayHelper
+---@field LobbyStandAloneSetting bool
+---@field LobbyUseSWPStates ULuaArrayHelper
+---@field LobbyIgnore_SkirtPose_Lobby_Paragliding bool
+---@field LobbyIgnore_Fashion_Show bool

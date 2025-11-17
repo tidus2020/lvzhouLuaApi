@@ -1,0 +1,11 @@
+---@class FTankTransmissionData
+---@field bUseGearAutoBox bool
+---@field GearSwitchTime float
+---@field GearAutoBoxLatency float
+---@field FinalRatio float
+---@field ForwardGears ULuaArrayHelper
+---@field BackwardGears ULuaArrayHelper
+---@field ReverseGearRatio float
+---@field NeutralGearUpRatio float
+---@field NeutralGearDownRatio float
+---@field ClutchStrength float

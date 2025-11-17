@@ -1,0 +1,55 @@
+---@class UWidgetComponent:UMeshComponent
+---@field SetTintColorAndOpacity:fun(NewTintColorAndOpacity:FLinearColor)
+---@field SetBackgroundColor:fun(NewBackgroundColor:FLinearColor)
+---@field SetTickWhenOffscreen:fun(bWantTickWhenOffscreen:bool)
+---@field GetTickWhenOffscreen:fun():bool
+---@field RequestRedraw:fun()
+---@field SetDrawSize:fun(Size:FVector2D)
+---@field GetCurrentDrawSize:fun():FVector2D
+---@field GetDrawSize:fun():FVector2D
+---@field GetOwnerPlayer:fun():ULocalPlayer
+---@field SetOwnerPlayer:fun(LocalPlayer:ULocalPlayer)
+---@field SetWidget:fun(Widget:UUserWidget)
+---@field GetMaterialInstance:fun():UMaterialInstanceDynamic
+---@field ForceUpdateRenderTarget:fun()
+---@field ForceWidgetUpdateImmediately:fun()
+---@field ForceWidgetUpdateImmediate:fun()
+---@field GetRenderTarget:fun():UTextureRenderTarget2D
+---@field GetUserWidgetObject:fun():UUserWidget
+---@field Space EWidgetSpace
+---@field TimingPolicy EWidgetTimingPolicy
+---@field WidgetClass UClass
+---@field DrawSize FIntPoint
+---@field bManuallyRedraw bool
+---@field bCheckLowDeviceQualityLevel bool
+---@field bRedrawRequested bool
+---@field RedrawTime float
+---@field CurrentDrawSize FIntPoint
+---@field bDrawAtDesiredSize bool
+---@field Pivot FVector2D
+---@field bReceiveHardwareInput bool
+---@field bWindowFocusable bool
+---@field OwnerPlayer ULocalPlayer
+---@field BackgroundColor FLinearColor
+---@field TintColorAndOpacity FLinearColor
+---@field OpacityFromTexture float
+---@field BlendMode EWidgetBlendMode
+---@field bIsTwoSided bool
+---@field TickWhenOffscreen bool
+---@field Widget UUserWidget
+---@field BodySetup UBodySetup
+---@field TranslucentMaterial UMaterialInterface
+---@field TranslucentMaterial_OneSided UMaterialInterface
+---@field OpaqueMaterial UMaterialInterface
+---@field OpaqueMaterial_OneSided UMaterialInterface
+---@field MaskedMaterial UMaterialInterface
+---@field MaskedMaterial_OneSided UMaterialInterface
+---@field RenderTarget UTextureRenderTarget2D
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field bAddedToScreen bool
+---@field bEditTimeUsable bool
+---@field SharedLayerName FName
+---@field LayerZOrder int32
+---@field GeometryMode EWidgetGeometryMode
+---@field CylinderArcAngle float
+---@field FlipVector FVector

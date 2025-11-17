@@ -1,0 +1,6 @@
+---@class AComponentPoolActor:AActor
+---@field GetFromPool:fun(InClass:UClass,InNewOuter:AActor,IsNewOne:bool):USceneComponent,bool
+---@field AddToPool:fun(InComponent:USceneComponent):bool
+---@field InitPoolActor:fun(InPoolCount:int32)
+---@field PoolMap ULuaMapHelper
+---@field PoolCount int32

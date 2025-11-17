@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFlyingStartChange
+---@field Add:fun(Callback:fun(bIsStartFlying:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsStartFlying:bool),DelegateWrapper:UObject)

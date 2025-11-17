@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDoubleClickCheck
+---@field Add:fun(Callback:fun(FingerIndex:ETouchIndex),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FingerIndex:ETouchIndex),DelegateWrapper:UObject)

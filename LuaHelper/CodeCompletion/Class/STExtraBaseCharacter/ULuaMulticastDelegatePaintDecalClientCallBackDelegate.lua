@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePaintDecalClientCallBackDelegate
+---@field Add:fun(Callback:fun(DecalID:int32,FancyDecalDyeNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DecalID:int32,FancyDecalDyeNum:int32),DelegateWrapper:UObject)

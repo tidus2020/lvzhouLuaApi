@@ -1,0 +1,32 @@
+---@class AOperatorHomeActor:AHomeActor
+---@field ClearSpawedActors:fun()
+---@field GetHomeAnchor:fun():FVector
+---@field GetHomeRotatorYaw:fun():float
+---@field SetSpaceType:fun(InSpaceType:FString)
+---@field SetVisitType:fun(NewVisitType:int32)
+---@field SendGetHomeAuthDataReq:fun()
+---@field CallGameStateReady:fun()
+---@field RefreshBuildAuthList:fun()
+---@field Init:fun(InHomeID:int64,InLevel:int32,InVisitType:int32,InHomeRotateYaw:float,InHomeAnchor:FVector,SpaceType:FString)
+---@field NetMulticast_ConstructStatementNotify:fun(ConstructStatements:ULuaArrayHelper)
+---@field NetMulticast_CancelEmptyConstructData:fun(nSeqId:int32)
+---@field NetMulticast_RemovePendingState:fun(bOnlyClient:bool)
+---@field NetMulticast_EmptyConstructData:fun(nSeqId:int32)
+---@field NetMulticast_UpdateHomeConstructData:fun(ConstructDataInfo:FSyncHomeBuildingRspCompressedDatas)
+---@field NetMulticast_ClientHomelandBlueprintOperationResponse:fun(HomelandBlueprintOperationStruct:FHomelandBlueprintOperationResponseStruct)
+---@field NetMulticast_HandleHomelandOperationResponse:fun(HomelandOperationResponseStruct:FHomelandOperationResponseStruct)
+---@field SetHomelandData:fun(InHomelandData:UHomelandData)
+---@field Client_InitHomelandData:fun(InHomeID:int64,Data:ULuaMapHelper):ULuaMapHelper
+---@field GetLuaModule:fun():FString
+---@field HomeID int64
+---@field OnHomelandVisitTypeChange ULuaMulticastDelegateOnHomelandVisitTypeChange
+---@field ConstructStatementNotify ULuaMulticastDelegateConstructStatementNotify
+---@field HomelandData UHomelandData
+---@field HomelandDataManager UHomelandDataManager
+---@field PendingNetMulticastList ULuaArrayHelper
+---@field PendingHomeInitData ULuaMapHelper
+---@field bClientInitialized bool
+---@field HomeRotateYaw float
+---@field HomeAnchorLocation FVector
+---@field VisitType int32
+---@field SpaceType FString

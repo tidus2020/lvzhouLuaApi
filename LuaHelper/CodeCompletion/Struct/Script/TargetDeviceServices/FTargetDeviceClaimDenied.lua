@@ -1,0 +1,4 @@
+---@class FTargetDeviceClaimDenied
+---@field DeviceName FString
+---@field HostName FString
+---@field HostUser FString

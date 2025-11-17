@@ -1,0 +1,3 @@
+---@class UEnvQueryOption:UObject
+---@field Generator UEnvQueryGenerator
+---@field Tests ULuaArrayHelper

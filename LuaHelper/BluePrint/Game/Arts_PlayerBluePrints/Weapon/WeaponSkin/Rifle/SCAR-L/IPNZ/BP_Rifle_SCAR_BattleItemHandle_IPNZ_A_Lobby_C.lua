@@ -1,0 +1,1 @@
+---@class BP_Rifle_SCAR_BattleItemHandle_IPNZ_A_Lobby_C:UBackpackWeaponHandle

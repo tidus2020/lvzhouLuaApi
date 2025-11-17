@@ -1,0 +1,12 @@
+---@class UUAESkillAction_AttachToRangedActor:UUAESkillAction
+---@field Range float
+---@field ActorClass UClass
+---@field DebugActorClass UClass
+---@field AttachRotationOffset FRotator
+---@field AttachLocationOffset FVector
+---@field AttachSocket FName
+---@field DetachLocationPredictRad float
+---@field DetachTraceStartingHeightOffset float
+---@field DetachLandHeightOffset float
+---@field DetachTraceDepth float
+---@field bDoTraceWhenDetach bool

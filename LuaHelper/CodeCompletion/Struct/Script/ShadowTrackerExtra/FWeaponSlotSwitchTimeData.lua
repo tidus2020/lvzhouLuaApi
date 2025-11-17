@@ -1,0 +1,4 @@
+---@class FWeaponSlotSwitchTimeData
+---@field EquipSlot ESurviveWeaponPropSlot
+---@field TotalTime float
+---@field AttachWeaponTime float

@@ -1,0 +1,6 @@
+---@class FLobbyCharacterGenderWeaponAnimData
+---@field GenderType ELobbyCharacterAnimType
+---@field GenderTypeName FString
+---@field WeaponAnimSoftPtr UAnimationAsset
+---@field WeaponAddAnimSoftPtr UAnimationAsset
+---@field WeaponAddAnimSoftPtr_Adapt UAnimationAsset

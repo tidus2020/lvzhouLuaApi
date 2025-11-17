@@ -1,0 +1,7 @@
+---@class FSwaySpringDamperParams
+---@field DampingRatioStart float
+---@field SmoothTimeStart float
+---@field DampingRatioStop float
+---@field SmoothTimeStop float
+---@field MinRotationSpeed float
+---@field MaxRotationSpeed float

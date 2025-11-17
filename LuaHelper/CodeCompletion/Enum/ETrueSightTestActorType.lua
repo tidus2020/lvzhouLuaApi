@@ -1,0 +1,5 @@
+---@class ETrueSightTestActorType
+---@field Viewer int32
+---@field Target int32
+---@field ViewerClient int32
+---@field TargetClient int32

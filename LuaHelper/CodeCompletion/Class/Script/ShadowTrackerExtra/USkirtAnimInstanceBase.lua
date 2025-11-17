@@ -1,0 +1,197 @@
+---@class USkirtAnimInstanceBase:UAvatarDynamicAnimInstance
+---@field UpdateIsAutonomousCharacter:fun()
+---@field UpdateHasGunADSState:fun()
+---@field UpdateCurrentWeaponID:fun()
+---@field UpdateBagLevel:fun()
+---@field HandleMontageEnded:fun(FinishedMontage:UAnimMontage,bInterrupted:bool)
+---@field HandleMontageStarted:fun(StartedMontage:UAnimMontage)
+---@field UpdateExtraPartIdleAnim:fun(bClear:bool,BoyAnim:UAnimSequence,GirlAnim:UAnimSequence)
+---@field CheckMontageSlotIsMatch:fun(CurMontage:UAnimMontage,InMontageSlotNameArray:ULuaArrayHelper):bool
+---@field CheckIsAnySelectedSlotMontageIsPlaying:fun(InMontageSlotNameArray:ULuaArrayHelper):bool
+---@field TickUpdateKawaiiAlphaInternal:fun(DeltaSeconds:float,InKawaiiAlphaConfig:ULuaMapHelper,InKawaiiAlphaRuntimeInfo:FKawaiiAlphaRuntimeRecorder,InCurrentKawaiiAlphaValue:float,InCurrentKawaiiAlphaVectorValue:FVector,bVectorParam:bool):float,ULuaMapHelper,FKawaiiAlphaRuntimeRecorder,float,FVector
+---@field TickUpdateKawaiiAlpha:fun(DeltaSeconds:float)
+---@field FindKawaiiAlphaCachedPropertyByName:fun(InPropertyName:FName):UProperty
+---@field HandleAnimSinglePlayDelegate:fun(AnimAsset:UAnimationAsset,bWantsPlay:bool)
+---@field HandleAnimPlaySlotAnimDelegate:fun(AnimSequence:UAnimSequenceBase,bWantsPlay:bool,SlotName:FName,PlayRate:float,BlendTime:float)
+---@field HandlePlayerAnimMontageJumpSectionDelegate:fun(StartSection:FName,MontageToPlay:UAnimMontage)
+---@field HandleLobbyPlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName)
+---@field HandlePlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName,MontagePlayType:EMainCharMontagePlayType,StartPosition:float,PlayDirectly:bool)
+---@field RefreshBoneRetargetMeshShiftCompensation:fun(InTargetState:EPawnState)
+---@field RefreshBoneRetargetState_UGC:fun(InTargetState:EPawnState,InInterruptState:EPawnState)
+---@field RefreshBoneRetargetState:fun(InTargetState:EPawnState,InInterruptState:EPawnState)
+---@field CheckTriggerIKAnimCurveValue:fun()
+---@field SetNonAnimCurveTriggerIsInIKState:fun(InIsInIKState:bool)
+---@field AnimNotifyForceIgnoreIKState:fun(InIsForce:bool,InForceResetAllIKVariable_Battle:bool,InForceResetAllIKVariable_Lobby:bool)
+---@field AnimNotifyForceIKState:fun(InIsForce:bool,InTriggerAsset:UObject,InForceIKParam:FAnimNotifyForceIKStateParam)
+---@field IsEnableCustomIK:fun():bool
+---@field RefreshIKVariableState:fun(InTargetState:EPawnState,InInterruptState:EPawnState)
+---@field OnWeaponAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnOwnerLobbyCharChangeWeapon:fun()
+---@field OnOwnerCharChangeWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field OnOwnerCharUnEquipWeapon_BigWorld:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter)
+---@field IsBPInterceptOnOwnerCharUnEquipWeapon_BigWorld:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter):bool
+---@field OnOwnerCharEquipWeapon_BigWorld:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter)
+---@field IsBPInterceptOnOwnerCharEquipWeapon_BigWorld:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter):bool
+---@field OnSimulateCharStateChanged:fun(InCurrentStates:uint64,InPrevStates:uint64)
+---@field SetExtraPartRedWeaponIdleState:fun(bOpenExtraPartRedWeaponIdle:bool,Idle_Girl:UAnimSequence,Idle_Boy:UAnimSequence)
+---@field SetGripWeaponIdleState:fun(bOpenGripWeaponIdle:bool,Idle_Girl:UAnimSequence,Idle_Boy:UAnimSequence)
+---@field UpdateRandomExtraPartIdleAnim:fun(InSeq:UAnimSequence)
+---@field UpdateRandomIdleAnim:fun(InSeq:UAnimSequence)
+---@field UpdateSpecialIdleAnim:fun(InSlotType:int32,bIsClear:bool)
+---@field UpdateWingRedWeaponState:fun()
+---@field GripWeaponIdleStateUpdate:fun()
+---@field HasOpenEnterSpecialIdleDelegate:fun():bool
+---@field CheckForceIgnoreBoneRetargetCurveValue:fun()
+---@field GetOverrideAnim:fun(InMontageToPlay:UAnimMontage):UAnimMontage
+---@field TrySwitchLobbyEmotePlayAdaptOff:fun(InPlayEmoteID:int32)
+---@field CheckCurMontageIsEmoteTemp:fun():bool
+---@field TrySwitchLobbyEmotePlayAdaptOn:fun(InPlayEmoteID:int32)
+---@field IsEnableLobbyEmotePlayAdapt:fun():bool
+---@field OnOwnerMontageChanged:fun(CurMontage:UAnimMontage)
+---@field OnLobbyCharStopEmote:fun(InPlayEmoteID:int32)
+---@field OnLobbyCharPlayEmote:fun(InPlayEmoteID:int32)
+---@field TrySwitchEmotePlayAdaptOff:fun(ChangedState:EPawnState)
+---@field TrySwitchEmotePlayAdaptOn:fun(ChangedState:EPawnState)
+---@field IsEnableEmotePlayAdapt:fun():bool
+---@field HandleParachuteSubTypeEnumLoaded:fun()
+---@field IsAnyMontagePlayingOnOwner:fun():bool
+---@field IsPlayingSlotAnim:fun(SlotNodeName:FName):bool
+---@field IsMale:fun():bool
+---@field IsLobbyPoseType:fun(InPoseType:ESkirtPoseType):bool
+---@field CheckScopeOutAdapt:fun(InActionStart:bool)
+---@field CheckScopeInAdapt:fun(InActionStart:bool)
+---@field EndAnimAdapt:fun(InAdaptParam:FAvatarAnimAdaptParam)
+---@field BeginAnimAdapt:fun(InAdaptParam:FAvatarAnimAdaptParam)
+---@field OnCharacterAttachedToVehicle:fun(InLastVehicle:ASTExtraVehicleBase)
+---@field OnCharacterDetachedFromVehicle:fun(InLastVehicle:ASTExtraVehicleBase)
+---@field SetCurVehicleType:fun(InVehicleType:ESTExtraVehicleType)
+---@field TryGetDisplayActor:fun():AActor
+---@field GetAvatarComponent:fun():UCharacterAvatarComponent
+---@field SetSlotIdleAnim:fun()
+---@field HandleOnMasterAnimInstChanged:fun()
+---@field HandleOnAnimInitialized:fun()
+---@field SetAllSelfSkinWeightProfile:fun(ProfileName:FName,bUseSkinWeightProfile:bool,bSetAll:bool)
+---@field StopOverridePoseType:fun()
+---@field StartOverridePoseType:fun(TargetType:ESkirtPoseType)
+---@field OnRefreshBackHavingItem:fun(IsReallyChanged:bool)
+---@field RegisterSkinWeightProfile:fun(bUseSkinWeightProfile:bool)
+---@field RefreshBackHavingItem:fun(bForceRefresh:bool)
+---@field OnStateInterrupted:fun(stateID:int32,interruptedBy:int32)
+---@field HandleStateChanged:fun(EnteredState:EPawnState)
+---@field HandlePoseStateChanged:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field OnPoseStateChanged:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field bPoseTypeOverridedByAnimBP bool
+---@field bPoseTypeOverridedByAnimAdapt bool
+---@field CurrentPoseType ESkirtPoseType
+---@field DefaultPoseType ESkirtPoseType
+---@field WingAdaptType EAvatarAnimAdapt_WingType
+---@field bIgnoreBodyTypeVariant bool
+---@field ScopeIgnoreBodyTypeVariantWeaponBPIDList ULuaArrayHelper
+---@field CurrentAvatarAnimVehicleType ESTExtraVehicleType
+---@field SlotType EAvatarSlotType
+---@field IsOnMotorbike bool
+---@field bIsRidingVechicle bool
+---@field RidingVechicleTypeList ULuaArrayHelper
+---@field IsMaleGender bool
+---@field IsBackHavingItem bool
+---@field checkFrameCount int32
+---@field checkBackItemFrameCount int32
+---@field bEquippedHelmet uint8
+---@field avatarComp UCharacterAvatarComponent
+---@field OnSkirtPoseEnter ULuaMulticastDelegateOnSkirtPoseEnter
+---@field OnSkirtPoseLeave ULuaMulticastDelegateOnSkirtPoseLeave
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field OwnerLobbyCharacter ASTExtraLobbyCharacter
+---@field bIsLobby bool
+---@field LobbyIdleAnim UAnimSequence
+---@field CurLobbyCom ULuaArrayHelper
+---@field LobbyAnimBlendAlpha float
+---@field RotaionX float
+---@field MontageIsPlaying bool
+---@field AnyMontageIsPlaying bool
+---@field ParachuteSubType int32
+---@field ParachuteSubTypeEnumName FName
+---@field ParachuteSubTypeEnumPtr UEnum
+---@field LoadedParachuteSubTypeEnumPtr UEnum
+---@field bUseEmotePLayAdapt bool
+---@field EmotePLayAdaptPoseType ESkirtPoseType
+---@field EmoteAdaptList ULuaArrayHelper
+---@field bUseLobbyEmotePLayAdapt bool
+---@field LobbyEmotePLayAdaptPoseType ESkirtPoseType
+---@field LobbyEmoteAdaptList ULuaArrayHelper
+---@field OverrideAnimMap ULuaMapHelper
+---@field IgnoreBoneRetargetCurveFeature_Lobby FAnimCurveValueFeature
+---@field IgnoreBoneRetargetCurveFeature_Battle FAnimCurveValueFeature
+---@field bForceIgnoreBoneRetarget bool
+---@field bUseOldLogic bool
+---@field bIsInSpecialIdle bool
+---@field bRedWeapon_Wing bool
+---@field SpeicialIdle_Boy UAnimSequence
+---@field SpeicialIdle_Girl UAnimSequence
+---@field ExtraPartIdle_Boy UAnimSequence
+---@field ExtraPartIdle_Girl UAnimSequence
+---@field ExtraPartRedWeaponIdle_Boy UAnimSequence
+---@field ExtraPartRedWeaponIdle_Girl UAnimSequence
+---@field bRed_Weapon bool
+---@field GripWeaponIdle_Girl UAnimSequence
+---@field GripWeaponIdle_Boy UAnimSequence
+---@field bUseMultipleForceIKNotifyFeature bool
+---@field ForceIKStateTriggerCollection ULuaSetHelper
+---@field bTriggerIKWhenHoldWeapon bool
+---@field TriggerIKIgnoreWeaponIDList ULuaArrayHelper
+---@field DynamicForceIgnoreIKWeaponIDList ULuaArrayHelper
+---@field TriggerIKStateList ULuaArrayHelper
+---@field bUseExtendIKParam bool
+---@field ExtendIKParamMap ULuaMapHelper
+---@field TriggerIKEmoteIDParamMap ULuaMapHelper
+---@field LobbyTriggerIKEmoteIDParamMap ULuaMapHelper
+---@field bIsInIKState bool
+---@field bHandOrFootInIKState bool
+---@field bLeftHandIK bool
+---@field bRightHandIK bool
+---@field bLeftFootIK bool
+---@field bRightFootIK bool
+---@field bLobbyLeftHandIK bool
+---@field bLobbyRightHandIK bool
+---@field bLobbyLeftFootIK bool
+---@field bLobbyRightFootIK bool
+---@field bAnimNotifyForceIKState bool
+---@field bAnimNotifyForceIgnoreIKState bool
+---@field bNonAnimCurveTriggerIKState bool
+---@field TriggerIKAnimCurveSet_Lobby ULuaArrayHelper
+---@field TriggerIKAnimCurveSet_Battle ULuaArrayHelper
+---@field EnableSkirtCollisionDetectRoles uint8
+---@field bSkirtInCollision uint8
+---@field SkirtCollisionDetectRadius float
+---@field SkirtCollisionDetectRange FFloatRange
+---@field bUseDynamicDisableBoneRetargetFeature bool
+---@field AnimKeepBoneRetargetFeatureConfigType EAnimKeepBoneRetargetFeatureConfigType
+---@field AnimKeepBoneRetargetFeatureConfigList ULuaArrayHelper
+---@field bUseDynamicDisableBoneRetargetFeature_UGC bool
+---@field AnimKeepBoneRetargetFeatureConfigType_UGC EAnimKeepBoneRetargetFeatureConfigType
+---@field AnimKeepBoneRetargetFeatureConfigList_UGC ULuaArrayHelper
+---@field BoneRetargetMeshShiftCompensation FBoneRetargetMeshShiftCompensation
+---@field bNeedUpdateOnSimStateChange bool
+---@field bUpdateSimOnHighEndOnly bool
+---@field DisableBoneSolver bool
+---@field bEnableRotateInHighSpeed bool
+---@field DynAlphaConfig FAlphaValueConfig
+---@field RigidAlphaConfig FAlphaValueConfig
+---@field AlphaMapConfig ULuaMapHelper
+---@field KawaiiAlphaConfig ULuaMapHelper
+---@field DynamicKawaiiAlphaConfig ULuaMapHelper
+---@field KawaiiAlphaRuntimeInfos ULuaArrayHelper
+---@field CurrentKawaiiAlphaValue float
+---@field KawaiiAlphaCachedProperties ULuaArrayHelper
+---@field SelectedMontageSlotNameArray ULuaArrayHelper
+---@field bIsPlayingSelectedMontageSlotNames bool
+---@field ConcernedBackSocketList ULuaArrayHelper
+---@field bUsePDKawaiiMethod_Static bool
+---@field bUsePDKawaiiMethod_Runtime bool
+---@field BagLevel int32
+---@field DynamicMontageCached ULuaSetHelper
+---@field bEnableAnimSeqNotifyIgnore bool
+---@field bAvatarAnimBP bool
+---@field CurrentWeaponID int32
+---@field bHasGunADSState bool
+---@field bIsAutonomouseCharacter bool

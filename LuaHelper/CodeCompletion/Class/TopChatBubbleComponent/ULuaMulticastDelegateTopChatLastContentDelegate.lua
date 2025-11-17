@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTopChatLastContentDelegate
+---@field Add:fun(Callback:fun(NewContent:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewContent:FString),DelegateWrapper:UObject)

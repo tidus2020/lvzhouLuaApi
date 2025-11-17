@@ -1,0 +1,3 @@
+---@class FMovieSceneEvaluationGroup
+---@field LUTIndices ULuaArrayHelper
+---@field SegmentPtrLUT ULuaArrayHelper

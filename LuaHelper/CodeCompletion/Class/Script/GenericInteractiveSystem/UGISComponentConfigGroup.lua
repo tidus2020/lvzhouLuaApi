@@ -1,0 +1,4 @@
+---@class UGISComponentConfigGroup:UDataAsset
+---@field ConfigName FString
+---@field ConfigDesc FString
+---@field ActionData FGISActorRangeData

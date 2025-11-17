@@ -1,0 +1,5 @@
+---@class EProjectPackagingBuild
+---@field Always int32
+---@field Never int32
+---@field IfProjectHasCode int32
+---@field IfEditorWasBuiltLocally int32

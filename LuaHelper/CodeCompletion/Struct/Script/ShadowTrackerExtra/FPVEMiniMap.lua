@@ -1,0 +1,7 @@
+---@class FPVEMiniMap
+---@field MapPath FString
+---@field MapCentre FVector
+---@field MapSize int32
+---@field BoundsCenter FVector
+---@field BoundsBox FBox
+---@field MapScale int32

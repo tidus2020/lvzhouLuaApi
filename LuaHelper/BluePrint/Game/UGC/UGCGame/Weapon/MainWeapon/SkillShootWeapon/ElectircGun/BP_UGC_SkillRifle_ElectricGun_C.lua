@@ -1,0 +1,7 @@
+---@class BP_UGC_SkillRifle_ElectricGun_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_UGC_SkillRifle_ElectricGun WeaponAnimList_UGC_SkillRifle_ElectricGun_C
+---@field bUseIdleAnim_0_0 bool
+---@field OffsetRotation FRotator
+---@field OffsetLocation FVector
+---@field idlist ULuaArrayHelper

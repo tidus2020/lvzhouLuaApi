@@ -1,0 +1,4 @@
+---@class FAddonNode_Base
+---@field NodeId int32
+---@field SourceIds ULuaArrayHelper
+---@field PropertyBindings ULuaArrayHelper

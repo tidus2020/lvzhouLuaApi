@@ -1,0 +1,7 @@
+---@class FFlakeSubOccluder_Serialize
+---@field Center FVector
+---@field RefMin float
+---@field RefMax float
+---@field BoundsMin float
+---@field BoundsMax float
+---@field QuadVertexData ULuaArrayHelper

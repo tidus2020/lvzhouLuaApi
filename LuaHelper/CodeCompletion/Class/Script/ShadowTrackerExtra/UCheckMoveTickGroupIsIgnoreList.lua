@@ -1,0 +1,3 @@
+---@class UCheckMoveTickGroupIsIgnoreList:UBlueprintFunctionLibrary
+---@field CheckMoveTickGroupIsIgnore fun(MoveScene:USceneComponent):bool
+---@field InitCheckMoveTickGroupIgnoreClasses fun(Actor:AActor)

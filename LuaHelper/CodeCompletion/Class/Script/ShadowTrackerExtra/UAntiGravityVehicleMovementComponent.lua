@@ -1,0 +1,92 @@
+---@class UAntiGravityVehicleMovementComponent:UPawnMovementComponent
+---@field CheckShouldDsControl:fun():bool
+---@field IsHasPower:fun():bool
+---@field GetNowSpeed:fun():float
+---@field UpdateDistanceToLand:fun()
+---@field ServerUpdateInput:fun(FowardInput:float,RightInput:float,UpInput:float,nowcameraRationYaw:float)
+---@field GetFinalBalanceRotator:fun(DeltaTime:float):FRotator
+---@field UpdateSelfBalance:fun(DeltaTime:float):FRotator
+---@field NewtonFixedRate float
+---@field ForwardAccelerationCurve UCurveFloat
+---@field AccelerationCurveByPitch UCurveFloat
+---@field bUseVehicleUpVector bool
+---@field AccelerationCurveByDisToLand UCurveFloat
+---@field PowerSmokeScale float
+---@field PowerburnningScale float
+---@field VerticalMaxAcceleration float
+---@field OffGravityRate float
+---@field KeepHeightDampingForce float
+---@field MaxDistanceToLand float
+---@field MaxDampingDistance float
+---@field ComponentLocationOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field bUseTraceChannel bool
+---@field LandTraceChannel ECollisionChannel
+---@field SelfBalanceTestPoints ULuaArrayHelper
+---@field SelfBalanceTestPointDistance float
+---@field bBalanceUseTraceChannel bool
+---@field ClampMaxBodyRoll float
+---@field MaxTurnAngularSpeedByLinearSpeed UCurveFloat
+---@field TurnTorqueBySpeed UCurveFloat
+---@field TurningTorque float
+---@field DampingAngularVelocitySpeedAdherence float
+---@field MaxSpeed float
+---@field Adherence float
+---@field AdherenceOnNoInput float
+---@field AdherenceOnNoInputVelocityThreshold float
+---@field AdherenceOnNoInputSpeedFactor float
+---@field DragCoefficient float
+---@field DragArea float
+---@field StopVelocityThreshold float
+---@field ApplyFastDampingForwardRateThreshold float
+---@field DragForceCurveOnNoAccelerate UCurveFloat
+---@field ValidHeight float
+---@field UnderValidHeightZSpeedDampingPercent float
+---@field UnderHeightDampingZSpeed float
+---@field ValidHeightOffset float
+---@field bUseSurfaceTypeCheckInWater bool
+---@field WaterSurfaceType EPhysicalSurface
+---@field HeightToTopWingsOutputCurve UCurveFloat
+---@field upInputRate float
+---@field forWardInputRate float
+---@field rightInputRate float
+---@field cameraRationYaw float
+---@field SteeringWheelRate float
+---@field SteeringRightInput float
+---@field STUpInputRate float
+---@field STForWardInputRate float
+---@field STRightInputRate float
+---@field STcameraRationYaw float
+---@field STverticalUpDis float
+---@field bInWater bool
+---@field bNoPower bool
+---@field CurHitLandResult FHitResult
+---@field JoystickDir FVector2D
+---@field RightOutput float
+---@field UpOutput float
+---@field UpAdaptOutput float
+---@field NowDisToLand float
+---@field LastNowDisToLand float
+---@field CurDampingDis float
+---@field EngineIsRunning bool
+---@field PrePosZ float
+---@field isShouldDsControl bool
+---@field DefaultGravityZ float
+---@field DefaultGravityDelta float
+---@field DeltaAngle float
+---@field AdjustPitchThreshold float
+---@field AdjustPitchRate float
+---@field LastDeltaAngle float
+---@field BalanceWorkByCurDistoland float
+---@field bCurDistolandGreatZero bool
+---@field OriginBlockValidDistance float
+---@field MaxPitch float
+---@field PostPhysxComponentTick FAntiGravityVehiclePostPhysxTick
+---@field bOpenSelfBalance bool
+---@field bOpenTurn bool
+---@field bOpenAdherence bool
+---@field bOpenDamping bool
+---@field bOpenAcc bool
+---@field bOpenTick bool
+---@field bOpenPostTick bool
+---@field bOpenDynamicDamping bool

@@ -1,0 +1,2 @@
+---@class UTargetSelectConditionBase:UObject
+---@field Weight float

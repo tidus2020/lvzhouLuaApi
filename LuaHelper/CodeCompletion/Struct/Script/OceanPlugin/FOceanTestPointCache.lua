@@ -1,0 +1,5 @@
+---@class FOceanTestPointCache
+---@field State int32
+---@field CachedSeaLevel float
+---@field WorldPosition FVector
+---@field Radius float

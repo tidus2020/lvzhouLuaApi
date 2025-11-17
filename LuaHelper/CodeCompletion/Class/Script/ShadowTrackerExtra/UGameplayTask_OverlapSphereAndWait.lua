@@ -1,0 +1,12 @@
+---@class UGameplayTask_OverlapSphereAndWait:UUAEGameplayTask
+---@field GameplayTask_OverlapSphereAndWait fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,OverlapAndWaitData:FGameplayTask_OverlapAndWait_Data,CacheDirection:FVector):UGameplayTask_OverlapSphereAndWait
+---@field OverlapCheck:fun():bool
+---@field InitialNotOverlapDelegate__DelegateSignature:fun()
+---@field OverlapSphereFinishedDelegate__DelegateSignature:fun(HittedActorList:ULuaArrayHelper)
+---@field OnHittedActor ULuaMulticastDelegateOnHittedActor
+---@field OnInitialNotOverlapEvent ULuaMulticastDelegateOnInitialNotOverlapEvent
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ExtraPlayerController ASTExtraPlayerController
+---@field CacheDirection FVector
+---@field HittedActorList ULuaArrayHelper
+---@field OverlapAndWaitData FGameplayTask_OverlapAndWait_Data

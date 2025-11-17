@@ -1,0 +1,4 @@
+---@class FPropertySerialize
+---@field Name FString
+---@field Type int32
+---@field Value FString

@@ -1,0 +1,4 @@
+---@class FABTV_BaseVariant_Param
+---@field SkeletalMeshVariantMap ULuaMapHelper
+---@field AnimBPClassVariantMap ULuaMapHelper
+---@field StaticMeshVariantMap ULuaMapHelper

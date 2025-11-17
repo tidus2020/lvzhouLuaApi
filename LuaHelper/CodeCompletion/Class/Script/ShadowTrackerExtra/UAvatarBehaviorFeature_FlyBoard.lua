@@ -1,0 +1,5 @@
+---@class UAvatarBehaviorFeature_FlyBoard:UAvatarBehaviorFeature
+---@field IsNeedTick:fun():bool
+---@field TickBehavior:fun()
+---@field ParticlesMapBehavior FFlyBoardBehaviorParam
+---@field CachedChar ASTExtraBaseCharacter

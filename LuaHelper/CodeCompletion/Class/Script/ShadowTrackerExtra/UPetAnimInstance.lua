@@ -1,0 +1,20 @@
+---@class UPetAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field CacheAnimDataList:fun(ForceRefreshVar:bool)
+---@field CacheAnimState:fun(DeltaSeconds:float)
+---@field MoveForwardSpeed float
+---@field IsMove bool
+---@field b_Swimming bool
+---@field SellCutePeriod float
+---@field SellCuteAnimLeaveOffset float
+---@field bEnableSellCute bool
+---@field b_SellCute bool
+---@field b_IsCute2 bool
+---@field b_Hit bool
+---@field v_HitVector FVector
+---@field A_Idle UAnimSequence
+---@field A_Cute UAnimSequence
+---@field A_Cute2 UAnimSequence
+---@field A_Locomotion UBlendSpaceBase
+---@field A_MoveAnim_Swimming UAnimSequence
+---@field A_HitAnim UAnimSequence
+---@field A_DeadAnim UAnimMontage

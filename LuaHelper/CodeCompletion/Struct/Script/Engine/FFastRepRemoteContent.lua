@@ -1,0 +1,7 @@
+---@class FFastRepRemoteContent
+---@field ContentBlockCount uint16
+---@field ContentNumBytes uint16
+---@field Content ULuaArrayHelper
+---@field ObjPtrs ULuaArrayHelper
+---@field DebugInfo FString
+---@field DSFrameCounter uint16

@@ -1,0 +1,2 @@
+---@class UInterpTrackInstAkAudioEvent:UInterpTrackInst
+---@field LastUpdatePosition float

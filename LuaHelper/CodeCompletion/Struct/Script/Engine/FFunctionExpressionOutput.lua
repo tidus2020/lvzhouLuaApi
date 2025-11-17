@@ -1,0 +1,4 @@
+---@class FFunctionExpressionOutput
+---@field ExpressionOutput UMaterialExpressionFunctionOutput
+---@field ExpressionOutputId FGuid
+---@field Output FExpressionOutput

@@ -1,0 +1,5 @@
+---@class EUGCMobileModeType
+---@field None int32
+---@field DeathMatch int32
+---@field Race int32
+---@field Any int32

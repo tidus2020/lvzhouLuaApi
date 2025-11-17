@@ -1,0 +1,7 @@
+---@class FCurveEdTab
+---@field TabName FString
+---@field Curves ULuaArrayHelper
+---@field ViewStartInput float
+---@field ViewEndInput float
+---@field ViewStartOutput float
+---@field ViewEndOutput float

@@ -1,0 +1,7 @@
+---@class FExplosionCameraShakeFunction
+---@field FrontShake UClass
+---@field BackShake UClass
+---@field RightShake UClass
+---@field LeftShake UClass
+---@field ShakeIntensityCurve UCurveFloat
+---@field CameraAnimPlaySpace ECameraAnimPlaySpace

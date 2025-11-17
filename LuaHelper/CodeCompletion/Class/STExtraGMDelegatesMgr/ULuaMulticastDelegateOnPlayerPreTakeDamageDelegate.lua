@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerPreTakeDamageDelegate
+---@field Add:fun(Callback:fun(VictimKey:int64,InstigatorKey:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(VictimKey:int64,InstigatorKey:int64),DelegateWrapper:UObject)

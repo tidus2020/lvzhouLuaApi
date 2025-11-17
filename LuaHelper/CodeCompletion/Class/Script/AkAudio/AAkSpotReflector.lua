@@ -1,0 +1,6 @@
+---@class AAkSpotReflector:AActor
+---@field AuxBus UAkAuxBus
+---@field AuxBusName FString
+---@field AcousticTexture UAkAcousticTexture
+---@field DistanceScalingFactor float
+---@field Level float

@@ -1,0 +1,3 @@
+---@class FPendingTaskData
+---@field AssetPendingCount ULuaMapHelper
+---@field LeftCount int32

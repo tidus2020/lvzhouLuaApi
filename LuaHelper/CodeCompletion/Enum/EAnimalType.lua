@@ -1,0 +1,8 @@
+---@class EAnimalType
+---@field NONE int32
+---@field CHICKEN int32
+---@field DEER int32
+---@field ROE_DEER int32
+---@field RABBIT int32
+---@field GOBLIN int32
+---@field ICE int32

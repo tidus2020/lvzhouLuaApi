@@ -1,0 +1,9 @@
+---@class EMeshShiftCompensationType
+---@field EMSCT_None int32
+---@field EMSCT_X int32
+---@field EMSCT_Y int32
+---@field EMSCT_Z int32
+---@field EMSCT_XY int32
+---@field EMSCT_XZ int32
+---@field EMSCT_YZ int32
+---@field EMSCT_XYZ int32

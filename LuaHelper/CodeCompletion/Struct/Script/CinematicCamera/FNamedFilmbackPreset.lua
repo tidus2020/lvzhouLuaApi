@@ -1,0 +1,3 @@
+---@class FNamedFilmbackPreset
+---@field Name FString
+---@field FilmbackSettings FCameraFilmbackSettings

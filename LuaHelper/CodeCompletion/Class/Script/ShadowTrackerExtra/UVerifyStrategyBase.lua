@@ -1,0 +1,4 @@
+---@class UVerifyStrategyBase:UObject
+---@field Apply:fun(RecordData:FClientWeaponAntiCheatShootRecordData,OutVerifyRet:FString):bool,FString
+---@field bIgnoreVolleyFireWeapon bool
+---@field bIgnoreMultiShootWeapon bool

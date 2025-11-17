@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerHandFoldedChanged
+---@field Add:fun(Callback:fun(CollisonState:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CollisonState:bool),DelegateWrapper:UObject)

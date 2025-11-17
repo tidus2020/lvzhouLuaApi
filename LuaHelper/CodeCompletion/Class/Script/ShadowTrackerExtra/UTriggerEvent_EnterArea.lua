@@ -1,0 +1,1 @@
+---@class UTriggerEvent_EnterArea:UTriggerEvent_Task

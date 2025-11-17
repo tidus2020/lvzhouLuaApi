@@ -1,0 +1,1 @@
+---@class FSoundClassGraphSchemaAction_NewNode

@@ -1,0 +1,17 @@
+---@class USettingTripletStateButton:UUAEUserWidget
+---@field state1Name FText
+---@field state2Name FText
+---@field state3Name FText
+---@field relatedSettingKey FString
+---@field stateOn1 UWidget
+---@field stateOn1Delegate ULuaDelegatestateOn1Delegate
+---@field stateOff1 UWidget
+---@field stateOff1Delegate ULuaDelegatestateOff1Delegate
+---@field stateOn2 UWidget
+---@field stateOn2Delegate ULuaDelegatestateOn2Delegate
+---@field stateOff2 UWidget
+---@field stateOff2Delegate ULuaDelegatestateOff2Delegate
+---@field stateOn3 UWidget
+---@field stateOn3Delegate ULuaDelegatestateOn3Delegate
+---@field stateOff3 UWidget
+---@field stateOff3Delegate ULuaDelegatestateOff3Delegate

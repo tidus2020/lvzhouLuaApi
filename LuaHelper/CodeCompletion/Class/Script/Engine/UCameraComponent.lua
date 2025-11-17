@@ -1,0 +1,45 @@
+---@class UCameraComponent:USceneComponent
+---@field ClearAdditiveOffset:fun()
+---@field AddAdditiveOffset:fun(Transform:FTransform,FOV:float)
+---@field RemoveBlendable:fun(InBlendableObject:TScriptInterface)
+---@field AddOrUpdateBlendable:fun(InBlendableObject:TScriptInterface,InWeight:float)
+---@field GetCameraView:fun(DeltaTime:float,DesiredView:FMinimalViewInfo):FMinimalViewInfo
+---@field SetPostProcessBlendWeight:fun(InPostProcessBlendWeight:float)
+---@field SetProjectionMode:fun(InProjectionMode:ECameraProjectionMode)
+---@field SetUseFieldOfViewForLOD:fun(bInUseFieldOfViewForLOD:bool)
+---@field SetConstraintAspectRatio:fun(bInConstrainAspectRatio:bool)
+---@field SetWidthHeight:fun(InWidthHeight:FVector2D)
+---@field SetAspectRatio:fun(InAspectRatio:float)
+---@field SetOrthoFarClipPlane:fun(InOrthoFarClipPlane:float)
+---@field SetOrthoNearClipPlane:fun(InOrthoNearClipPlane:float)
+---@field SetOrthoWidth:fun(InOrthoWidth:float)
+---@field ApplyDrawDistanceOffset:fun(InFieldOfView:float)
+---@field SetActive:fun(bNewActive:bool,bReset:bool)
+---@field SetEnableFirstPersonScale:fun(bInEnableFirstPersonScale:bool)
+---@field SetEnableFirstPersonFieldOfView:fun(bInEnableFirstPersonFieldOfView:bool)
+---@field SetFirstPersonScaleParams:fun(InFirstPersonScale:float,InFPScaleCurveNearValue:float,InFPScaleMaxLen:float,InFPScaleCurvePow:float)
+---@field SetFirstPersonScale:fun(InFirstPersonScale:float)
+---@field SetFirstPersonFieldOfView:fun(InFirstPersonFieldOfView:float)
+---@field SetFieldOfView:fun(InFieldOfView:float)
+---@field FieldOfView float
+---@field FirstPersonFieldOfView float
+---@field FirstPersonScale float
+---@field FirstPersonScaleCurveNearValue float
+---@field FirstPersonScaleMaxLength float
+---@field FirstPersonScaleCurvePow float
+---@field bEnableFirstPersonFieldOfView uint8
+---@field bEnableFirstPersonScale uint8
+---@field OrthoWidth float
+---@field OrthoNearClipPlane float
+---@field OrthoFarClipPlane float
+---@field AspectRatio float
+---@field WidthHeight FVector2D
+---@field bConstrainAspectRatio uint8
+---@field bUseFieldOfViewForLOD uint8
+---@field bLockToHmd uint8
+---@field bUsePawnControlRotation uint8
+---@field ProjectionMode ECameraProjectionMode
+---@field PostProcessBlendWeight float
+---@field PostProcessSettings FPostProcessSettings
+---@field CameraMesh UStaticMesh
+---@field bUseControllerViewRotation_DEPRECATED uint8

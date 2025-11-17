@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTrySelectPreviewActorDelegate
+---@field Add:fun(Callback:fun(InActor:AActor,IsSelected:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,IsSelected:bool),DelegateWrapper:UObject)

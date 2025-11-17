@@ -1,0 +1,177 @@
+---@class ALobbyItemShowActor:AActor
+---@field GetLobbyModelFeatureConfigComp:fun():ULobbyModelFeatureConfigComp
+---@field OnFpsChanged:fun()
+---@field GetCurrentRotateThreshold:fun():float
+---@field UpdateCurrentRotateThreshold:fun()
+---@field GetParticleAttachRule:fun():EAttachLocation
+---@field String2Trans:fun(InString:FString):FTransform
+---@field PlayModelParticleAndAudio:fun(id:int32,IsAudioPlay:bool):int32
+---@field IsBehaviorStillDoing:fun(behaveType:EItemBehaviorType):bool
+---@field StopEntityAllBehave:fun()
+---@field StopEntityBehave:fun(behaveType:EItemBehaviorType)
+---@field PlayEntityBehave:fun(behaveType:EItemBehaviorType,additionParams:ULuaMapHelper):bool
+---@field StopPlayVehiclePengAnim:fun()
+---@field PlayVehiclePengAnim:fun(animPath:FString,isOpen:bool,isForce:bool):bool
+---@field VehiclePengStateChange:fun()
+---@field SetVehicleTireState:fun(TireS:EVehicleTireState,seq:UAnimSequence)
+---@field SetVehiclePengState:fun(PengS:EVehiclePengState,seq:UAnimSequence)
+---@field GetVehicleTireState:fun():EVehicleTireState
+---@field GetVehiclePengState:fun():EVehiclePengState
+---@field OnRotateStoppedEventTrigger:fun()
+---@field OnRotatingEventTrigger:fun()
+---@field StopGeneradeParticle:fun()
+---@field PlayGeneradeParticle:fun()
+---@field StopTrailSeq:fun()
+---@field PlayTrailSeq:fun()
+---@field CheckLod00QualityIsMatch:fun(InMeshPackage:FMeshPackage):bool
+---@field GetLOD00State:fun():bool
+---@field ItemHasAnimBpOrNot:fun():bool
+---@field CollectItemHandleRes:fun(InHandle:UBattleItemHandleBase):ULuaArrayHelper
+---@field GetHandleByPath:fun(Path:FString):UBattleItemHandleBase
+---@field CompleteAllResLoadAndCallCB:fun(SystemTag:FString,ResId:int32,InDelegate:ULuaMulticastDelegateInDelegate,AsyncLoadItemIndex:int32)
+---@field GetAllResPathesAfterLoadAllHandle:fun(SystemTag:FString,ResId:int32,InHandles:ULuaArrayHelper,InDelegate:ULuaMulticastDelegateInDelegate,AsyncLoadItemIndex:int32)
+---@field LoadChildHandle:fun(SystemTag:FString,ResId:int32,ParentHandle:FSoftObjectPath,InDelegate:ULuaMulticastDelegateInDelegate,AsyncLoadItemIndex:int32)
+---@field AsyncLoadHandlesByResId:fun(SystemTag:FString,ResId:int32,InDelegate:ULuaMulticastDelegateInDelegate)
+---@field GetCurHandleMeshBounds:fun(ResId:int32):FBoxSphereBounds
+---@field VehicleCanUTurn:fun():bool
+---@field VehicleBeginRotateDegree:fun(degre:float)
+---@field VehicleUTurnReset:fun()
+---@field StopVehicleUTurn:fun()
+---@field PlayVehicleUTurn:fun(deltaTime:float,bReverse:bool,bOnlyOne:bool):bool
+---@field DoModelChange:fun()
+---@field CanBurnTire:fun():bool
+---@field BurnTire:fun(deltaTime:float,beBurn:bool):bool
+---@field SetVehicleAnimEnd:fun()
+---@field SetMontageLength:fun(InMontageLength:float)
+---@field SetAnimLength:fun(InAnimLength:float)
+---@field AsyncLoadFinishAndPlayAnim:fun(InAnimSequence:UAnimSequence,AnimType:int32,AnimState:ELobbyNPCAnimState)
+---@field AsyncLoadCallBack:fun(Index:int32,InPath:FSoftObjectPath,AnimType:int32,AnimState:ELobbyNPCAnimState)
+---@field AsyncLoadRes:fun(InObjectPtr:UObject,AnimType:int32,AnimState:ELobbyNPCAnimState)
+---@field GetClass:fun(path:FString):UClass
+---@field GetCurItemResId:fun():int32
+---@field GetSceneComponent:fun():USceneComponent
+---@field GetWeaponComponentSkeletalMesh:fun(weaponAttachHandle:UBackpackWeaponAttachHandle):USkeletalMesh
+---@field ReleaseLevelSequenceResources:fun()
+---@field AttachParticleByName:fun(InParticleName:FString,bIsLoop:bool)
+---@field SetDecalComponentContent:fun(DecalComponentName:FString,InParameterName:FString,InDecalContent:FString)
+---@field SetDecalComponentParams:fun(DecalComponentName:FString,InExtraData:ULuaMapHelper)
+---@field CreateDecalComponent:fun(DecalComponentName:FString)
+---@field StopLevelSequence:fun():bool
+---@field PlayLevelSequence:fun(InLevelSequenceType:uint8,InLobbyCharacter:AActor,InPlayLevelSequenceMode:uint8):bool
+---@field PrivateUpdateDynamicCollision:fun()
+---@field StopVehicleIntro:fun()
+---@field ShowVehicleIntroByResId:fun(resId:int32)
+---@field GetObjectFromSoftObject:fun(softObj:UObject):UObject
+---@field SetItemMaterialBySlotName:fun(InMaterialInst:UMaterialInstance,InSlotName:FName)
+---@field SetItemMaterialByIndex:fun(InMaterialInst:UMaterialInstance,InIndex:int32)
+---@field SetItemMaterialTextureParameter:fun(InTexture:UTexture,ParameterName:FString,SlotName:FName)
+---@field SetItemMaterialScalarParameter:fun(Value:float,ParameterName:FString,idx:int32)
+---@field ApplyItemNameMaterial:fun(name:FString,ParameterName:FString,idx:int32,plateNumber:FString,styleId:int32,VehicleParameterName:FString)
+---@field GetMeshType:fun(meshPackage:FMeshPackage):EMeshType
+---@field GenRenderTarget:fun(VehicleNameWidget:UUserWidget):UTextureRenderTarget2D
+---@field GenVehicleItemNameRT:fun(name:FString,plateNumber:FString,styleId:int32,VehicleNameWidget:UUserWidget,CarPlateEntity:ULobbyModelCarplateShowEntity):UTextureRenderTarget2D
+---@field GenItemNameRT:fun(name:FString):UTextureRenderTarget2D
+---@field GetLobbyParticleHandle:fun(resId:int32):ULobbyParticleHandle
+---@field SetParticleShowTimeBySlotResID:fun(showTime:float,SlotResID:int32)
+---@field ClearParticleBySlotResID:fun(SlotResID:int32)
+---@field ClearParticleBySlotID:fun(SlotID:int32)
+---@field AttachParticleBySlotID:fun(SlotID:int32,ParticleID:int32)
+---@field StopItemAnimBySlotID:fun(slotID:int32)
+---@field PlayItemMontageBySlotResID:fun(slotResID:int32,animPath:FString,animType:int32)
+---@field PlayItemMontageBySlotID:fun(slotID:int32,animPath:FString,animType:int32)
+---@field SetParticleShowTime:fun(showTime:float)
+---@field ClearParticle:fun()
+---@field AttachParticle:fun(id:int32,bIsLoop:bool)
+---@field StopItemMontage:fun()
+---@field ResumeItemMontage:fun()
+---@field PauseItemMontage:fun()
+---@field SetItemAnimPos:fun(ratio:float)
+---@field StopPlayItemAnim:fun()
+---@field PlayItemMontage:fun(animPath:FString,animType:int32)
+---@field StopItemSound:fun()
+---@field PlayItemAnim:fun(animPath:FString,animType:int32)
+---@field GetTransformBySlotId:fun(slotId:int32,entity:ULobbyModelShowEntity):FTransform
+---@field ShowFlightSuitByResId:fun(resId:int32,component:UMeshComponent)
+---@field SetByPassSystemQuality:fun(matBase:UMaterialInterface,matOrigion:UMaterialInstance):UMaterialInterface
+---@field ApplyMaterialByIdx:fun(meshComp:UMeshComponent,material:UMaterialInstance,idx:int32)
+---@field ApplyMaterial:fun(meshComp:UMeshComponent,material:UMaterialInstance)
+---@field SetStreamingLOD:fun(mat:UMaterialInterface,isOpen:bool)
+---@field GetMaterial:fun(meshPack:FMeshPackage):UMaterialInstance
+---@field ReceiveGetStaticMesh:fun(meshPack:FMeshPackage,InAssetRef:FSoftObjectPath):FSoftObjectPath
+---@field GetStaticMesh:fun(meshPack:FMeshPackage):UStaticMesh
+---@field GetAvatarMeshConfig:fun(meshPack:FMeshPackage):FAvatarMeshConfig
+---@field ReceiveGetSkeletalMesh:fun(meshPack:FMeshPackage,InAssetRef:FSoftObjectPath):FSoftObjectPath
+---@field GetSkeletalMesh:fun(meshPack:FMeshPackage):USkeletalMesh
+---@field ApplyMesh:fun(component:UMeshComponent,skeletalMesh:USkeletalMesh,staticMesh:UStaticMesh)
+---@field GetHighQualityBaseMaterial:fun(MatIns:UMaterialInstance,AdvancedMat:UMaterialInterface):UMaterialInterface
+---@field ItemPengAnimEnd:fun()
+---@field ItemIntroAnimEnd:fun()
+---@field SetupBaseMatMap:fun()
+---@field MontageEnd:fun()
+---@field MontageStart:fun()
+---@field ItemAnimEnd:fun()
+---@field ItemAnimStart:fun()
+---@field GetSlotSocketName:fun(slot:int32):FName
+---@field PreLoadBattleItemHandle:fun(resId:int32,TableName:FString):UBattleItemHandleBase
+---@field GetWeaponAttachHandleByResId:fun(resId:int32):UBackpackWeaponAttachHandle
+---@field GetBackpackAvatarHandleByResId:fun(resId:int32):UBackpackAvatarHandle
+---@field GetBattleItemHandleByResId:fun(resId:int32,bpTableName:FString):UBattleItemHandleBase
+---@field SetMeshAndMatarial:fun(meshPack:FMeshPackage,skComponent:UMeshComponent,stComponent:UMeshComponent)
+---@field GetCurLobbyShowEntity:fun():ULobbyModelShowEntity
+---@field CreateLobbyShowEntity:fun():ULobbyModelShowEntity
+---@field GetLobbyModelShowFactory:fun(battleHandle:UBattleItemHandleBase):ULobbyModelShowFactory
+---@field GetCurMeshComponert:fun():UMeshComponent
+---@field GetCurResID:fun():int32
+---@field GetCurEntity:fun():ULobbyModelShowEntity
+---@field GetCurHandle:fun():UBattleItemHandleBase
+---@field GetAnimInstance:fun():UAnimInstance
+---@field GetItemAdditionData:fun():FString
+---@field SetParticleVisiblity:fun(show:bool)
+---@field GetDstTag:fun():FString
+---@field SetDstTag:fun(tag:FString)
+---@field ClickModel:fun()
+---@field ClearModel:fun()
+---@field SetModelLocalTransform:fun(trans:FTransform)
+---@field PutOffComponentBySlotId:fun(slotId:int32)
+---@field PutOffComponentByResId:fun(resId:int32)
+---@field PutOnComponentByResId:fun(resId:int32)
+---@field GetVehicleTwinsId:fun():int32
+---@field ShowTwinsAppearanceById:fun(streamerid:int32)
+---@field ShowStreamerByResId:fun(dstTag:FString,resId:int32,streamerid:int32)
+---@field ShowItemModelByResId:fun(resId:int32,sceneComponentIn:USceneComponent):bool
+---@field EffectTimer FTimerHandle
+---@field VehicleCommonNameWidget UUserWidget
+---@field BoatAircraftCommonNameWidget UUserWidget
+---@field RT UTextureRenderTarget2D
+---@field SceneComponent USceneComponent
+---@field DecalComponentsMap ULuaMapHelper
+---@field LobbyModelFactory ULobbyModelShowFactory
+---@field CurHandle UBattleItemHandleBase
+---@field CurEntity ULobbyModelShowEntity
+---@field CurResId int32
+---@field AvatarModelTransform ULuaMapHelper
+---@field VehicleModelTransform ULuaMapHelper
+---@field AnimLength float
+---@field BaseMatMapping ULuaMapHelper
+---@field avatarComp UCharacterAvatarComponent
+---@field GenNameWidgetSwitcherIndex uint8
+---@field CurrentNameWidget UUAEUserWidget
+---@field PrevNameWidget UUAEUserWidget
+---@field DstTag FString
+---@field AsyncLoadIndex int32
+---@field MontageLength float
+---@field OnMyModelChangeDelegate ULuaMulticastDelegateOnMyModelChangeDelegate
+---@field TotalResPath ULuaArrayHelper
+---@field AsyncLoadBigWorldModelIndex int32
+---@field VehicleSubAnimSlotName FName
+---@field Lod00MatEndWith FString
+---@field RotatingEvent ULuaMulticastDelegateRotatingEvent
+---@field RotateEndEvent ULuaMulticastDelegateRotateEndEvent
+---@field AnimVehiclePengLength float
+---@field CurrentRotateThreshold float
+---@field RotatedPixProduct float
+---@field RotateThresholdMin float
+---@field RotateThresholdMax float
+---@field CurFPSMax float
+---@field CurFPSMin float
+---@field CacheLobbyModelFeatureConfigComp ULobbyModelFeatureConfigComp

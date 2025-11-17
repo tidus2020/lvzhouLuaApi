@@ -1,0 +1,46 @@
+---@class UAkComponent:USceneComponent
+---@field IsStart:fun():bool
+---@field EnableSpatialAudio:fun(bNewEnable:bool)
+---@field HasActiveEvents:fun():bool
+---@field GetAttenuationRadius:fun():float
+---@field SetAttenuationScalingFactor:fun(Value:float)
+---@field SetOutputBusVolume:fun(BusVolume:float)
+---@field UseEarlyReflections:fun(AuxBus:UAkAuxBus,Left:bool,Right:bool,Floor:bool,Ceiling:bool,Back:bool,Front:bool,SpotReflectors:bool,AuxBusName:FString)
+---@field UseReverbVolumes:fun(inUseReverbVolumes:bool)
+---@field SetListeners:fun(Listeners:ULuaArrayHelper)
+---@field SetStopWhenOwnerDestroyed:fun(bStopWhenOwnerDestroyed:bool)
+---@field SetSwitch:fun(SwitchGroup:FString,SwitchState:FString)
+---@field PostTrigger:fun(Trigger:FString)
+---@field SetRTPCValueGlobally:fun(RTPC:FString,Value:float)
+---@field SetRTPCValue:fun(RTPC:FString,Value:float,InterpolationTimeMs:int32)
+---@field Stop:fun()
+---@field StopPlayingID:fun(StopEventID:int32)
+---@field UpdateTransAndPostAkEvent:fun(AkEvent:UAkAudioEvent):int32
+---@field PostAkEventByName:fun(in_EventName:FString):int32
+---@field AKSeekOnEvent:fun(in_EventName:FString,in_iPosition:int32,in_bSeekToNearestMarker:bool)
+---@field PostAkEvent:fun(AkEvent:UAkAudioEvent,in_EventName:FString,flag:int32):int32
+---@field PostAssociatedAkEvent:fun():int32
+---@field SetAutoDestroy:fun(in_AutoDestroy:bool)
+---@field SetEarlyReflectionOrder:fun(NewEarlyReflectionOrder:int32)
+---@field EarlyReflectionAuxBus UAkAuxBus
+---@field EarlyReflectionAuxBusName FString
+---@field EarlyReflectionOrder int32
+---@field EarlyReflectionBusSendGain float
+---@field EarlyReflectionMaxPathLength float
+---@field EnableSpotReflectors uint8
+---@field DrawFirstOrderReflections uint8
+---@field DrawSecondOrderReflections uint8
+---@field DrawHigherOrderReflections uint8
+---@field StopWhenOwnerDestroyed bool
+---@field bIsUpdateEmmiterTransform uint8
+---@field bForceUpdateEmmiterTransform uint8
+---@field bAllIsInstanceSound uint8
+---@field bNeverInstanceSound uint8
+---@field bPlaySoundOnBeginPlay uint8
+---@field bNotInstanceSoundNeedCallBack uint8
+---@field AttenuationScalingFactor float
+---@field OcclusionRefreshInterval float
+---@field AkAudioEvent UAkAudioEvent
+---@field EventName FString
+---@field bEnableSpatialAudio bool
+---@field Emitters ULuaSetHelper

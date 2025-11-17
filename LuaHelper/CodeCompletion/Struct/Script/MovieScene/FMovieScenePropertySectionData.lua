@@ -1,0 +1,5 @@
+---@class FMovieScenePropertySectionData
+---@field PropertyName FName
+---@field PropertyPath FString
+---@field FunctionName FName
+---@field NotifyFunctionName FName

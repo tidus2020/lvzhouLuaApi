@@ -1,0 +1,3 @@
+---@class FAreaTriggerRecord
+---@field AreaType uint8
+---@field AreaID int32

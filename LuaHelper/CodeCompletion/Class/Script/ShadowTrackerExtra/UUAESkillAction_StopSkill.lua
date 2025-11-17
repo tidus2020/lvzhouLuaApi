@@ -1,0 +1,7 @@
+---@class UUAESkillAction_StopSkill:UUAESkillAction
+---@field IsStopAllSkill bool
+---@field bButThisSkill bool
+---@field bStopPassiveSkill bool
+---@field IsStopSelf bool
+---@field OtherSkillClassName FString
+---@field StopReason UTSkillStopReason

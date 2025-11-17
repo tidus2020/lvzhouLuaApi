@@ -1,0 +1,13 @@
+---@class UMapUIMarkDrawingWidget:UMapUIMarkBaseWidget
+---@field ClearTexture:fun()
+---@field DrawLineOnTexture:fun(Start:FVector2D,End:FVector2D,InColor:FColor,LineWidth:int32,bRecolorOrBlending:bool)
+---@field DrawCircleOnTexture:fun(CenterPoint:FVector2D,Radius:int32,InColor:FColor,EdgeWidth:int32,bRecolorOrBlending:bool)
+---@field DrawPolygonOnTexture:fun(TextureCorners:ULuaArrayHelper,InColor:FColor,RadiusOrLineWidth:int32,bRecolorOrBlending:bool)
+---@field DrawGraphOnTexture:fun(WorldCorners:ULuaArrayHelper,InColor:FColor,RadiusOrLineWidth:float,bRecolorOrBlending:bool)
+---@field MakeMapMarkGraph fun(WorldContext:UObject,WorldCorners:ULuaArrayHelper,InColor:FColor,RadiusOrLineWidth:float,bRecolorOrBlending:bool,AddMarkFlag:EAddMarkFlag)
+---@field TextureWidth int32
+---@field TextureHeight int32
+---@field DrawingTexture UTexture2D
+---@field DrawingImage UImage
+---@field Border UBorder
+---@field CanvasPanel UCanvasPanel

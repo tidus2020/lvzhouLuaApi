@@ -1,0 +1,6 @@
+---@class FUGCMotionSplinePointData
+---@field PointTransform FTransform
+---@field PathType EUGCMobileMotionSplinePathType
+---@field SpendTime float
+---@field MoveToNextRequiredAction FUGCMobileSplineMotionAction
+---@field ArrivedBroadcastEvent FUGCMobileSplineMotionEvent

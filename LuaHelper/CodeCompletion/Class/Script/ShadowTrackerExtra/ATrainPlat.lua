@@ -1,0 +1,5 @@
+---@class ATrainPlat:ABigAirShipActor
+---@field OnRep_State:fun()
+---@field BP_State:fun()
+---@field State int32
+---@field BisRight bool

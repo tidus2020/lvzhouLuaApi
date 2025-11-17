@@ -1,0 +1,2 @@
+---@class UHorizontalBox:UPanelWidget
+---@field AddChildToHorizontalBox:fun(Content:UWidget):UHorizontalBoxSlot

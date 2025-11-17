@@ -1,0 +1,99 @@
+---@class UDynamicWeatherController:UActorComponent
+---@field RestoreMaterialWeatherStatus:fun()
+---@field SetMaterialWeatherStatus:fun()
+---@field RestoreLensFlareActor:fun()
+---@field SetLensFlareActor:fun()
+---@field SetSkySphereStaticMaterial:fun()
+---@field SetSkySphereDynamicMaterial:fun()
+---@field HandleLerp:fun(LerpVal:float)
+---@field SetCurrentBlendValue:fun()
+---@field RestoreSkySphereActorLocation:fun()
+---@field SetSkySphereActorLocation:fun()
+---@field RestoreSkySwitchActorLocation:fun()
+---@field SetSkySwitchActorLocation:fun()
+---@field RestoreFogActorLocation:fun()
+---@field SetFogActorLocation:fun()
+---@field DelegateOnWeatherChangeStarted ULuaMulticastDelegateDelegateOnWeatherChangeStarted
+---@field DelegateOnWeatherChangeSaturated ULuaMulticastDelegateDelegateOnWeatherChangeSaturated
+---@field DelegateOnWeatherChangeRestoreStarted ULuaMulticastDelegateDelegateOnWeatherChangeRestoreStarted
+---@field DelegateOnWeatherChangeRestoreEnded ULuaMulticastDelegateDelegateOnWeatherChangeRestoreEnded
+---@field WeatherRecover ULuaMulticastDelegateWeatherRecover
+---@field DelegateOnWeatherTickLerp ULuaMulticastDelegateDelegateOnWeatherTickLerp
+---@field DynamicWeatherType EWeatherStatusType
+---@field DyanmicWeatherCollection UMaterialParameterCollection
+---@field LightCurve UCurveFloat
+---@field TargetLightValue float
+---@field bNotUseCurve bool
+---@field FinalAdditionalColor FLinearColor
+---@field bUseFinalAdditionalColor bool
+---@field FogBlendInCurve UCurveFloat
+---@field FogBlendOutCurve UCurveFloat
+---@field ForbidTickLerp bool
+---@field ForbidTickLerpSkySwitch bool
+---@field ForbidTickLerpSkySwitchColor bool
+---@field ForbidLerpFog bool
+---@field ForbidLerpFogStartDistance bool
+---@field ForbidLerpMainLight bool
+---@field ForbidLerpSkyLight bool
+---@field UseLerpSkySwitch bool
+---@field UseLerpSkySwitchColor bool
+---@field UseLerpFog bool
+---@field UseMainLight bool
+---@field UseSkyLight bool
+---@field UseSetFogActorLocation bool
+---@field UseSetSkySwitchActorLocation bool
+---@field UseSetSkySphereActorLocation bool
+---@field DirectionLightRotYBlendInCurve UCurveFloat
+---@field DirectionLightRotZBlendInCurve UCurveFloat
+---@field DirectionLightRotYBlendOutCurve UCurveFloat
+---@field DirectionLightRotZBlendOutCurve UCurveFloat
+---@field UINotifyTimeBeforeStart float
+---@field UINotifyModuleName FString
+---@field UINotifyIDBeforeStart int32
+---@field ChangeStartUINotifyID int32
+---@field ChangeQuitUINotifyID int32
+---@field ChangeStartUINotifyAnimPlayRate float
+---@field UINotifyAKEventBeforeStart UAkAudioEvent
+---@field ChangeStartUINotifyAKEvent UAkAudioEvent
+---@field ChangeQuitUINotifyAKEvent UAkAudioEvent
+---@field bUseLowEffect bool
+---@field PreViewEnable bool
+---@field LocalControlData FWeatherControllerRepData
+---@field RuningDirection float
+---@field RuningTime float
+---@field LerpTotalTime float
+---@field WeatherName FString
+---@field MainLight ADirectionalLight
+---@field SkyLight ASkyLight
+---@field fog AExponentialHeightFog
+---@field SkySphere AActor
+---@field LensFlare ALensFlareActor
+---@field ObjectValues FWeatherObject
+---@field WeatherObjectSrc FWeatherObject
+---@field SrcLightValue float
+---@field WeatherObjectLerp FWeatherObject
+---@field SrcFinalAdditionalColor FLinearColor
+---@field SrcDefaultLightValue float
+---@field SrcDefaultFinalAdditionalColor FLinearColor
+---@field SrcCurrentLightValue float
+---@field SrcCurrentFinalAdditionalColor FLinearColor
+---@field CurrentWeatherStatus FWeatherDetailStatus
+---@field FogActorDefaultLoc FVector
+---@field FogActorRelativeLoc FVector
+---@field MainLightActorDefaultLoc FVector
+---@field MainLightActorRelativeLoc FVector
+---@field SkyLightActorDefaultLoc FVector
+---@field SkyLightActorRelativeLoc FVector
+---@field SkySphereActorDefaultLoc FVector
+---@field SkySphereActorRelativeLoc FVector
+---@field UseSetSkySphereMaterial bool
+---@field SkySphereDynamicMaterial UMaterialInterface
+---@field SkySphereStaticMaterial UMaterialInterface
+---@field bUseDynamicLensFlare bool
+---@field bHideLensFlare bool
+---@field LensFlareHaloMaterial UMaterialInterface
+---@field bHideLensFlareDefault bool
+---@field LensFlareHaloMaterialDefault UMaterialInterface
+---@field bSyncWeatherStatusToMaterial bool
+---@field TargetEmissiveIntensity float
+---@field EmissiveIntensityDefault float

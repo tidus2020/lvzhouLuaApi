@@ -1,0 +1,2 @@
+---@class ATrackActor:AActor
+---@field TrackMovement UTrackProjectileMovementComponent

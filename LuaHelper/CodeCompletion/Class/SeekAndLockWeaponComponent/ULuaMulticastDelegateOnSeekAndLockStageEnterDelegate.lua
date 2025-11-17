@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSeekAndLockStageEnterDelegate
+---@field Add:fun(Callback:fun(Stage:ESeekAndLockStage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Stage:ESeekAndLockStage),DelegateWrapper:UObject)

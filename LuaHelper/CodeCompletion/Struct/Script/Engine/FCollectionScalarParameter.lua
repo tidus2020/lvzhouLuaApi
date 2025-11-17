@@ -1,0 +1,2 @@
+---@class FCollectionScalarParameter
+---@field DefaultValue float

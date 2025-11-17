@@ -1,0 +1,4 @@
+---@class AStaticMeshActor:AActor
+---@field StaticMeshComponent UStaticMeshComponent
+---@field bStaticMeshReplicateMovement bool
+---@field NavigationGeometryGatheringMode ENavDataGatheringMode

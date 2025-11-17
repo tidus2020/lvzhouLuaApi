@@ -1,0 +1,4 @@
+---@class UEndTurnCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field EndTurn fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchID:FString,TurnBasedMatchInterface:TScriptInterface):UEndTurnCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

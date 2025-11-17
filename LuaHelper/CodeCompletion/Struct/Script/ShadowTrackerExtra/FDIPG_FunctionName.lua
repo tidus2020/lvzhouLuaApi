@@ -1,0 +1,2 @@
+---@class FDIPG_FunctionName
+---@field CustomFunctionName FName

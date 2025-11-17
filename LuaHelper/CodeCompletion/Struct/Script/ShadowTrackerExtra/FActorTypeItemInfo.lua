@@ -1,0 +1,3 @@
+---@class FActorTypeItemInfo
+---@field MapCenterToTarget FVector
+---@field IsOutOfRange bool

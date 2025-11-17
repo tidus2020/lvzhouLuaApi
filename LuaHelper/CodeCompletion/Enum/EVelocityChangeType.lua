@@ -1,0 +1,4 @@
+---@class EVelocityChangeType
+---@field ESpeed_Up int32
+---@field ESpeed_Down int32
+---@field ESpeed_Both int32

@@ -1,0 +1,13 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_BeHurtPosture:UEventDataCollectionValues
+---@field GetDying fun(ReturnValue:FString)
+---@field GetCarriging fun(ReturnValue:FString)
+---@field GetDriving fun(ReturnValue:FString)
+---@field GetTurningHead fun(ReturnValue:FString)
+---@field GetJumping fun(ReturnValue:FString)
+---@field GetProning fun(ReturnValue:FString)
+---@field GetCrouching fun(ReturnValue:FString)
+---@field GetRunning fun(ReturnValue:FString)
+---@field GetWalking fun(ReturnValue:FString)
+---@field GetStanding fun(ReturnValue:FString)
+---@field FromPawnStates fun(PawnStates:int64,ReturnValue:FString)
+---@field FromPawnState fun(PawnState:EPawnState,ReturnValue:FString)

@@ -1,0 +1,2 @@
+---@class UWST_ScrollBoxStyle:UWigetSkinType
+---@field Value FScrollBoxStyle

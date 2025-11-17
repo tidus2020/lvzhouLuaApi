@@ -1,0 +1,7 @@
+---@class FMovieSceneEvaluationTemplate
+---@field Tracks ULuaMapHelper
+---@field EvaluationField FMovieSceneEvaluationField
+---@field Hierarchy FMovieSceneSequenceHierarchy
+---@field TemplateLedger FMovieSceneTemplateGenerationLedger
+---@field bHasLegacyTrackInstances uint8
+---@field bKeepStaleTracks uint8

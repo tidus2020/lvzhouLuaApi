@@ -1,0 +1,3 @@
+---@class ULuaDelegateBrushDelegate
+---@field Add:fun(Callback:fun(ReturnValue:FSlateBrush),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:FSlateBrush),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UWaypointParam_DestroyApexCamp:UWaypointParamBase
+---@field SkillIndex int32

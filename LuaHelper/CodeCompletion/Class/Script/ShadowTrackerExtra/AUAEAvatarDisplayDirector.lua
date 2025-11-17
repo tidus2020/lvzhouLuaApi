@@ -1,0 +1,22 @@
+---@class AUAEAvatarDisplayDirector:AActor
+---@field GetWeatherLevelName:fun():FString
+---@field BP_OnWeaponItemHandleListLoaded:fun()
+---@field OnWeaponItemHandleListLoaded:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field AsyncPrepareWeaponItem:fun(InWeaponItemList:ULuaArrayHelper)
+---@field AsyncEquipWeapon:fun()
+---@field SendScreenPosEvent:fun()
+---@field CalcCharacterScreenPos:fun(pos:int32,CharComp:UCharacterAvatarComponent)
+---@field UnloadWeatherLevel:fun()
+---@field SpawnCeremonyDirector:fun()
+---@field SetCeremonyDirector:fun(MaxTeammateNum:int32,MaxTeamNum:int32)
+---@field SpawnAvatar:fun()
+---@field SetMainCamera:fun(camera:ACameraActor)
+---@field poseNum int32
+---@field avatarCamera ACameraActor
+---@field avatarPoseList ULuaArrayHelper
+---@field ScreenPos ULuaArrayHelper
+---@field Limit FVector4
+---@field OnCoordCalculated ULuaMulticastDelegateOnCoordCalculated
+---@field CeremonyDirector AAwardCeremonyDirector
+---@field bAsyncEquipWeapon bool
+---@field OnWeaponItemListLoaded ULuaDelegateOnWeaponItemListLoaded

@@ -1,0 +1,13 @@
+---@class UFortressComponent:UActorComponent
+---@field IsInnerDoorOpen:fun():bool
+---@field IsOuterDoorOpen:fun():bool
+---@field ToggleFortressDoor:fun(Type:int32,bOpen:bool,DoorLocations:ULuaArrayHelper):bool
+---@field GetNavigationQueryFilterClass:fun(bEnableGotoWater:bool,AIC:AAIController):UClass
+---@field IsFortressMode:fun():bool
+---@field GetActiveAreaID:fun():int32
+---@field EnableArea:fun(AreaID:int32):bool
+---@field bEnableNavigationConfig bool
+---@field DistanceLimitForRestartBehaviorTree float
+---@field FortressNavMeshPathes ULuaArrayHelper
+---@field FortressNavLinkPathes ULuaArrayHelper
+---@field FortressFilters ULuaArrayHelper

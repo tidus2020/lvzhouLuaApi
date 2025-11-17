@@ -1,0 +1,6 @@
+---@class FUGCCircleStepConfig
+---@field Pain float
+---@field SafeZoneAppearTime float
+---@field WhiteRadius float
+---@field LastTime float
+---@field PreWarningTime float

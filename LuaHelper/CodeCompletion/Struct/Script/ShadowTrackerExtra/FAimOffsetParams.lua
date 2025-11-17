@@ -1,0 +1,11 @@
+---@class FAimOffsetParams
+---@field MaxValueX float
+---@field MaxValueY float
+---@field InterpSpeedX float
+---@field InterpSpeedY float
+---@field RotatonSpeedX float
+---@field ScopeRotatonSpeedX float
+---@field MoveDecayX float
+---@field AORatio_Stand float
+---@field AORatio_Crouch float
+---@field AORatio_Prone float

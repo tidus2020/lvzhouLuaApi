@@ -1,0 +1,2 @@
+---@class FBlockTypeNameList
+---@field NameList ULuaArrayHelper

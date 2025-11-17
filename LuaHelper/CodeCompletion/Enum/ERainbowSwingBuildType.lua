@@ -1,0 +1,7 @@
+---@class ERainbowSwingBuildType
+---@field None int32
+---@field Left int32
+---@field LeftMiddle int32
+---@field RightMiddle int32
+---@field Right int32
+---@field LeftAndRight int32

@@ -1,0 +1,3 @@
+---@class ESpriteExtractMode
+---@field Auto int32
+---@field Grid int32

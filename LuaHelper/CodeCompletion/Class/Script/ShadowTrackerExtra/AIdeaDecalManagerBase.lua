@@ -1,0 +1,7 @@
+---@class AIdeaDecalManagerBase:AActor
+---@field RemoveDecal:fun(Id:int32,NeedUpdate:bool):bool
+---@field CreateNewDecal:fun(DecalTrans:FTransform,DecalMaterialInstance:UMaterialInstanceDynamic,DecalUVOffset:FVector2D,DecalUVScale:FVector2D,AutoDisappearTime:float,TraceAxis:uint8,bNegativeDir:bool,bIgnoreTransForEndPosition:bool):ULuaArrayHelper
+---@field DecalMaterialsLookupTable ULuaMapHelper
+---@field MaterialInstances UMaterialInterface
+---@field BoxTestMat UMaterialInterface
+---@field DecalComponents ULuaArrayHelper

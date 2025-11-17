@@ -1,0 +1,2 @@
+---@class FWayPointRandomEvent
+---@field RandomEvents ULuaArrayHelper

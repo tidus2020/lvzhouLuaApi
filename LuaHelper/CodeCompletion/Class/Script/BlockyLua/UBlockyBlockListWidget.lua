@@ -1,0 +1,9 @@
+---@class UBlockyBlockListWidget:UUAEUserWidget
+---@field OnClickedListItem:fun(InItem:UBlockyBlockListItemObject)
+---@field HostWindow UBlockyBlockWindowWidget
+---@field HorizontalMoveCheckDelta float
+---@field VerticalMoveCheckDelta float
+---@field bClickAddBlock bool
+---@field IsOpenComment bool
+---@field PointAtListItem UBlockyBlockListItemObject
+---@field PointAtListItemIndex int32

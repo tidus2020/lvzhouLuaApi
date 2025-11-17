@@ -1,0 +1,7 @@
+---@class FRoleUpgradeTable_TabRes
+---@field KeyID int32
+---@field PawnName FString
+---@field Level int32
+---@field HealthMax_f float
+---@field MeleeDamage_f float
+---@field MovingSpeed_f float

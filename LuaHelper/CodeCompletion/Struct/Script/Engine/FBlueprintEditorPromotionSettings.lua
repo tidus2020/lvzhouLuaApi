@@ -1,0 +1,4 @@
+---@class FBlueprintEditorPromotionSettings
+---@field FirstMeshPath FFilePath
+---@field SecondMeshPath FFilePath
+---@field DefaultParticleAsset FFilePath

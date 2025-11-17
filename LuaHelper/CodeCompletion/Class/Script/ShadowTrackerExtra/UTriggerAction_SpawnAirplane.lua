@@ -1,0 +1,14 @@
+---@class UTriggerAction_SpawnAirplane:UTriggerAction
+---@field PlaneParam FAirplaneParam
+---@field bWithBackpackItem bool
+---@field bUseInitialPlane bool
+---@field bUseCircleCenterForPlane bool
+---@field bPermitJump bool
+---@field bUseRevivalFollow bool
+---@field bRevivalFollowNeedJumpPermission bool
+---@field ParachuteFollowPercent float
+---@field bOptimizeSequence bool
+---@field RevivalBackbackCfgs ULuaArrayHelper
+---@field CurPlaneData FAirplaneData
+---@field AirplaneControllerMap ULuaMapHelper
+---@field AirplaneAICMap ULuaMapHelper

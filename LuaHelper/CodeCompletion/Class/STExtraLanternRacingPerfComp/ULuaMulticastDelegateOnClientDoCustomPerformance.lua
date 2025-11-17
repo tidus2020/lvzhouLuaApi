@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientDoCustomPerformance
+---@field Add:fun(Callback:fun(EActionPerf:ESLanternRacingPerf),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EActionPerf:ESLanternRacingPerf),DelegateWrapper:UObject)

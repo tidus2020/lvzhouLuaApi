@@ -1,0 +1,3 @@
+---@class FFollowTrailerVehicleDeltaAngleToAngularVelFollowStratagy
+---@field DeltaAngle float
+---@field AngularAcceleration float

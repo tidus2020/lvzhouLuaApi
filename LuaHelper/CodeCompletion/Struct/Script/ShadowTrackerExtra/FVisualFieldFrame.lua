@@ -1,0 +1,2 @@
+---@class FVisualFieldFrame
+---@field VisualFieldFrameMap ULuaMapHelper

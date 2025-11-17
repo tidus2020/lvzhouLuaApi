@@ -1,0 +1,2 @@
+---@class UExplosionEffectApplier_AddBuffByDistance:UExplosionEffectApplier
+---@field BuffApplyFunctionByConfigs ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class ULandscapeMeshCollisionComponent:ULandscapeHeightfieldCollisionComponent
+---@field MeshGuid FGuid

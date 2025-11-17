@@ -1,0 +1,8 @@
+---@class AHomeNoPawnDisplayActor:AActor
+---@field SetTargetLocation:fun(TargetLocation:FVector)
+---@field InitActor:fun(LerpTime:float,Location:FVector,bEnableLerp:bool,PlayerUID:int64)
+---@field PlayerUID int64
+---@field TargetLerpLocation FVector
+---@field BeforeLerpLocation FVector
+---@field CacheLerpTime float
+---@field LerpTime float

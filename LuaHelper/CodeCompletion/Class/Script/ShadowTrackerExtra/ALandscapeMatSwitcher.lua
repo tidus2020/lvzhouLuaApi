@@ -1,0 +1,5 @@
+---@class ALandscapeMatSwitcher:AActor
+---@field LandscapeProxy ALandscapeProxy
+---@field SwitchDistance float
+---@field SwitchMatName FName
+---@field HoleBounds ULuaArrayHelper

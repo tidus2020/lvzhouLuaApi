@@ -1,0 +1,28 @@
+---@class USTExtraSCA_InViewPort:USightActionNode
+---@field Event_HandleGetWeaponWeapon:fun(Weapon:ASTExtraWeapon,HandleIn:bool)
+---@field Event_HandleAvatarLoadingFinished:fun(LoadAvatar:UAvatarComponent)
+---@field Event_OutScreenRange:fun(OutScreenCharacters:ULuaArrayHelper)
+---@field Event_InScreenRange:fun(InScreenCharacters:ULuaArrayHelper)
+---@field Event_AngleChange:fun(InIsAngle:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field BindSameEvent:fun(NodeOwner:USTextraSightScopeMgr,IsBind:bool)
+---@field SetDiableEffect:fun(InDisable:bool)
+---@field ClearInViewportPawnList:fun()
+---@field HandleWeaponWeapon:fun(Weapon:ASTExtraWeapon,HandleIn:bool)
+---@field HandleGetWeaponWeapon:fun(Weapon:ASTExtraWeapon)
+---@field HandleAvatarLoadingFinished:fun(AsyncLoadID:int32,LoadAvatar:UAvatarComponent)
+---@field PointInScreenRange:fun(InPlayer:ASTExtraPlayerController,WorldLocation:FVector,ScreenLeftBottom:FVector2D,ScreenRightTop:FVector2D):bool
+---@field UpdateViewportPawnList:fun(InPlayer:ASTExtraPlayerController,DeltaTime:float)
+---@field bDisableEffect bool
+---@field CurrentIsAngleSight bool
+---@field bCheckInScreen bool
+---@field bBindAvatarLoadEvent bool
+---@field bBindWeaponUseEvent bool
+---@field AffectSightType EAffectSightType
+---@field MaxValueOnFrame int32
+---@field ViewPortLeftBottom FVector2D
+---@field ViewPortRightTop FVector2D
+---@field TargetClass UClass
+---@field InViewportPawnList ULuaArrayHelper
+---@field TempViewportNewPawnList ULuaArrayHelper
+---@field NewList ULuaArrayHelper

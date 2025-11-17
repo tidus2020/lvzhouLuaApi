@@ -1,0 +1,5 @@
+---@class FDuoActionPerformanceLobbyConfig
+---@field PositionEmoteHandleMap ULuaMapHelper
+---@field DuoActionPositionLevelSequence ULevelSequence
+---@field DuoActionPositionIgnoreLevelSequence ULevelSequence
+---@field AnimationOffset FVector

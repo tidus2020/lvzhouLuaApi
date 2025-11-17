@@ -1,0 +1,6 @@
+---@class BP_UGC_Other_PKM_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field ReplaceMesh_Mag UStaticMeshComponent
+---@field ReplaceMesh_Main UStaticMeshComponent
+---@field WeaponAnimList_Rifle_PKM WeaponAnimList_Rifle_PKM_C
+---@field bUseIdleAnim_0_0 bool

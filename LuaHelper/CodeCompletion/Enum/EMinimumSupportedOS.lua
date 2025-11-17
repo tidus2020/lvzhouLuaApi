@@ -1,0 +1,2 @@
+---@class EMinimumSupportedOS
+---@field MSOS_Vista int32

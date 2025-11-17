@@ -1,0 +1,7 @@
+---@class AGameProjectAreaVolume:ATriggerBox
+---@field OnPlayerLeaveGameProjectArea:fun(PC:APlayerController)
+---@field OnPlayerEnterGameProjectArea:fun(PC:APlayerController)
+---@field IsPlayerInVolume:fun(InPlayerKey:uint32,InAreaID:int32):bool
+---@field OnTriggerExit:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field AreaID int32

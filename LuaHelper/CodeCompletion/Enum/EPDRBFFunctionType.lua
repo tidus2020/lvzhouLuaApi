@@ -1,0 +1,7 @@
+---@class EPDRBFFunctionType
+---@field Gaussian int32
+---@field Exponential int32
+---@field Linear int32
+---@field Cubic int32
+---@field Quintic int32
+---@field DefaultFunction int32

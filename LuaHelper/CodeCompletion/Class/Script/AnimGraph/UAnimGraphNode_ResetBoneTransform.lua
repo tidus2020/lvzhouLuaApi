@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ResetBoneTransform:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_ResetBoneTransform

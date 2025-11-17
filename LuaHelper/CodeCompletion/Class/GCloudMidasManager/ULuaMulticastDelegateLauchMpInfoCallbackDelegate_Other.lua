@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLauchMpInfoCallbackDelegate_Other
+---@field Add:fun(Callback:fun(resultCode:int32,resultString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(resultCode:int32,resultString:FString),DelegateWrapper:UObject)

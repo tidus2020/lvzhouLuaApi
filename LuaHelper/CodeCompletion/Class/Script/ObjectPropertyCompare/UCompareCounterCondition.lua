@@ -1,0 +1,5 @@
+---@class UCompareCounterCondition:UCompareBaseCondition
+---@field bNeedReset bool
+---@field MaxCount int32
+---@field CurrentCount int32
+---@field ParamList ULuaArrayHelper

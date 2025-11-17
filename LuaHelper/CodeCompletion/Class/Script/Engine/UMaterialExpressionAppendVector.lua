@@ -1,0 +1,3 @@
+---@class UMaterialExpressionAppendVector:UMaterialExpression
+---@field A FExpressionInput
+---@field B FExpressionInput

@@ -1,0 +1,8 @@
+---@class UTickControlComponent:UActorComponent
+---@field IsControlling:fun(Comp:UActorComponent):bool
+---@field RemoveFromTickComponentList:fun(TickItem:UActorComponent)
+---@field AddToTickComponentList:fun(TickItem:UActorComponent,NeedCheckExist:bool)
+---@field CustomTickType ECustomTickType
+---@field NeedTickComponentClassList ULuaMapHelper
+---@field NeedTickComponentList ULuaArrayHelper
+---@field RoleBits uint8

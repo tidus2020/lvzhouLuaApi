@@ -1,0 +1,3 @@
+---@class ARSHActor:AActor
+---@field LODGroups ULuaArrayHelper
+---@field OriginComponents ULuaArrayHelper

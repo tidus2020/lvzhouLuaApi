@@ -1,0 +1,4 @@
+---@class ESimulationOverlap
+---@field CollisionOverlap int32
+---@field ShadeOverlap int32
+---@field None int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientChangeDamageScale
+---@field Add:fun(Callback:fun(DamageBox:UVehiclePartDamageBox),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageBox:UVehiclePartDamageBox),DelegateWrapper:UObject)

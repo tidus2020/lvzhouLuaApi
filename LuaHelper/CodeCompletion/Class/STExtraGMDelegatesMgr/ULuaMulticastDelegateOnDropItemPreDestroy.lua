@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDropItemPreDestroy
+---@field Add:fun(Callback:fun(InItem:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InItem:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,22 @@
+---@class UGMCheckObjectPool:UGMCheatObjBase
+---@field OnCharacterRecycled:fun(InActor:AActor,bToPersistentPool:bool)
+---@field RespawnAutonomousPawn_Server:fun()
+---@field RespawnAutonomousPawn:fun()
+---@field RecycleAutonomousPawn_Server:fun()
+---@field RecycleAutonomousPawn:fun()
+---@field KeepRecycledSimulatePawn:fun()
+---@field SwitchRecycledSimulatePawn:fun()
+---@field RespawnSimulatePawn_Server:fun(NetGUIDs:ULuaArrayHelper)
+---@field RespawnSimulatePawn:fun()
+---@field RecycleSimulatePawn_Server:fun(NetGUIDs:ULuaArrayHelper)
+---@field RecycleSimulatePawn:fun()
+---@field WaitingForGC bool
+---@field QueryTimeCounter float
+---@field Switch_SpawnActorNetGUIDAndObject ULuaMapHelper
+---@field Keep_SpawnActorNetGUIDAndObject ULuaMapHelper
+---@field QueryTime float
+---@field QueryTimeUpdateOnce int32
+---@field QueryPlayerList ULuaArrayHelper
+---@field PendingGCCharacters ULuaArrayHelper
+---@field PendingReadyCharacters ULuaArrayHelper
+---@field ReadyCharacters ULuaArrayHelper

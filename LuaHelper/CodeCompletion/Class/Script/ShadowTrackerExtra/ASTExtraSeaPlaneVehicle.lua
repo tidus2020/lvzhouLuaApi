@@ -1,0 +1,25 @@
+---@class ASTExtraSeaPlaneVehicle:ASTExtraMotorgliderVehicle
+---@field SetFlyState:fun(NewState:bool)
+---@field SetAvatarMID:fun(MatDMI:UMaterialInterface)
+---@field VehicleMultiMovementManagerComponent USTExtraMultiMovementManagerComponent
+---@field FlyStateHeight_Low float
+---@field FlyStateHeight_High float
+---@field bManualLiftLogic bool
+---@field bNeedManualLiftFromGround bool
+---@field bNeedManualLiftFromWater bool
+---@field bGroundEffectNeedManualLift bool
+---@field bFlyState bool
+---@field Client_DontDamageEffectTime float
+---@field Sfx_WaterLoop UAkAudioEvent
+---@field SeaPlane_GearBack UAkAudioEvent
+---@field SeaPlane_GearOpen UAkAudioEvent
+---@field InWaterSfxLoop FSTExtraVehicleSfxLoop
+---@field WaterEffectVelocityRange FVector2D
+---@field WaterEffectScaleRange FVector2D
+---@field WaterEffectScalingSpeed float
+---@field CurWaterEffectScaleValue float
+---@field CurWaterEffectEnabled bool
+---@field bHasPlayedWaterSlideSound bool
+---@field VehicleWaterEffect FName
+---@field VehicleWaterEffectScaleParam FName
+---@field bCurFoldState bool

@@ -1,0 +1,5 @@
+---@class FAIRatingDamage
+---@field RatingDamageScale float
+---@field FiringAccuracyRadius float
+---@field AIFeedLimit int32
+---@field SectionRightValue float

@@ -1,0 +1,5 @@
+---@class FInTroubleTeleportConfig
+---@field SrcCheckRadius float
+---@field DstCheckRadius float
+---@field TryFindDstLocNum uint32
+---@field OnlyTeleportToLand bool

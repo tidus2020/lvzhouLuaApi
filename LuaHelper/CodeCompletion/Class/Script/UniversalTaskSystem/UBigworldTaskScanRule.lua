@@ -1,0 +1,6 @@
+---@class UBigworldTaskScanRule:UObject
+---@field CheckTaskWarning:fun(Task:UUniversalTask):FString
+---@field CheckTaskError:fun(Task:UUniversalTask):FString
+---@field CheckWarning:fun(Task:UUniversalTask,Node:UUniversalTaskNode):FString
+---@field CheckError:fun(Task:UUniversalTask,Node:UUniversalTaskNode):FString
+---@field TaskTypeWithNoAction ULuaMapHelper

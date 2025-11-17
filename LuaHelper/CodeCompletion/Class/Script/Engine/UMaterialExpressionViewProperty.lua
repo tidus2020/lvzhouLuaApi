@@ -1,0 +1,2 @@
+---@class UMaterialExpressionViewProperty:UMaterialExpression
+---@field Property EMaterialExposedViewProperty

@@ -1,0 +1,3 @@
+---@class FGlidSkinUnit
+---@field glid_item_id int32
+---@field cost_list ULuaArrayHelper

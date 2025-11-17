@@ -1,0 +1,15 @@
+---@class UGMDataSource_AirAttack:UGMDataSource
+---@field MapOriginal FVector
+---@field MapRadius float
+---@field FlightHeight float
+---@field SeaLevelHeight float
+---@field bUseAirAttackLocator bool
+---@field DelayTime float
+---@field WaveCount int32
+---@field DefaultAirAttackGenerateType EAirAttackGenerateType
+---@field AirAttackGenerateTypeList ULuaArrayHelper
+---@field bAirAttackUseModifier bool
+---@field AttackAreaSizeModifierCurve UCurveFloat
+---@field BombCountModifierCurve UCurveFloat
+---@field WaveInternal int32
+---@field AirAttackConfig FAirAttackCfg

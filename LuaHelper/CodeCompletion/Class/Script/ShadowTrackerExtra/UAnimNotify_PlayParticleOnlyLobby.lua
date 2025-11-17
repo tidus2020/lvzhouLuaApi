@@ -1,0 +1,1 @@
+---@class UAnimNotify_PlayParticleOnlyLobby:UAnimNotifyState_TimedParticleEffect

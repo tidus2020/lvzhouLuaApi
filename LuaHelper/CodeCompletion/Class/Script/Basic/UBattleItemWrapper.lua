@@ -1,0 +1,6 @@
+---@class UBattleItemWrapper:UObject
+---@field GetItemRes:fun(ReturnValue:FBattleItem_TabRes)
+---@field GetItemData:fun():FBattleItemData
+---@field SetItemData:fun(ItemData:FBattleItemData)
+---@field MarkItemNewFlagRemoved:fun()
+---@field mItemData FBattleItemData

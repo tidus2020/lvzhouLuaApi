@@ -1,0 +1,13 @@
+---@class ANavigationData:AActor
+---@field RenderingComp UPrimitiveComponent
+---@field NavDataConfig FNavDataConfig
+---@field bEnableDrawing uint8
+---@field bForceRebuildOnLoad uint8
+---@field bCanBeMainNavData uint8
+---@field bCanSpawnOnRebuild uint8
+---@field bRebuildAtRuntime_DEPRECATED uint8
+---@field RuntimeGeneration ERuntimeGenerationType
+---@field ObservedPathsTickInterval float
+---@field AgentType int32
+---@field DataVersion uint32
+---@field SupportedAreas ULuaArrayHelper

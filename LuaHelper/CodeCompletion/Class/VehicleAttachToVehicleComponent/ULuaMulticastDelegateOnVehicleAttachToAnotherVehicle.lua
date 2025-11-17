@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleAttachToAnotherVehicle
+---@field Add:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,VehicleAttachedTo:ASTExtraVehicleBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Vehicle:ASTExtraVehicleBase,VehicleAttachedTo:ASTExtraVehicleBase),DelegateWrapper:UObject)

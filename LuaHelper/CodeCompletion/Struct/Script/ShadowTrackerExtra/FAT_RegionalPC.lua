@@ -1,0 +1,5 @@
+---@class FAT_RegionalPC
+---@field AreaIndex int32
+---@field PCList ULuaArrayHelper
+---@field IdleIndexes ULuaArrayHelper
+---@field OccupiedIndexes ULuaArrayHelper

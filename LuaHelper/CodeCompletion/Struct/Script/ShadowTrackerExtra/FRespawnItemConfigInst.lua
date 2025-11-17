@@ -1,0 +1,4 @@
+---@class FRespawnItemConfigInst
+---@field RandomWeight int32
+---@field RespawnItemConfigClass UClass
+---@field bSpecialUsage bool

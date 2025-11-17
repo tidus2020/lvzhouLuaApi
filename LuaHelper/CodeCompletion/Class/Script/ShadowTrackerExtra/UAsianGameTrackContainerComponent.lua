@@ -1,0 +1,7 @@
+---@class UAsianGameTrackContainerComponent:UActorComponent
+---@field RetriveAsianGameTracksToSet:fun(SetOfAsianGameTracks:ULuaSetHelper):bool,ULuaSetHelper
+---@field RootTrack AActor
+---@field TrimmedLinks ULuaArrayHelper
+---@field CustomTrimConfig ULuaArrayHelper
+---@field bUseCustomTrimConfig uint8
+---@field bHasTrimmed uint8

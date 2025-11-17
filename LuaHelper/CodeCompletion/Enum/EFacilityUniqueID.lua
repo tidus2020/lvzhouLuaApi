@@ -1,0 +1,27 @@
+---@class EFacilityUniqueID
+---@field EFacility_A int32
+---@field EFacility_B int32
+---@field EFacility_C int32
+---@field EFacility_D int32
+---@field EFacility_E int32
+---@field EFacility_F int32
+---@field EFacility_G int32
+---@field EFacility_H int32
+---@field EFacility_I int32
+---@field EFacility_J int32
+---@field EFacility_K int32
+---@field EFacility_L int32
+---@field EFacility_M int32
+---@field EFacility_N int32
+---@field EFacility_O int32
+---@field EFacility_P int32
+---@field EFacility_Q int32
+---@field EFacility_R int32
+---@field EFacility_S int32
+---@field EFacility_T int32
+---@field EFacility_U int32
+---@field EFacility_V int32
+---@field EFacility_W int32
+---@field EFacility_X int32
+---@field EFacility_Y int32
+---@field EFacility_Z int32

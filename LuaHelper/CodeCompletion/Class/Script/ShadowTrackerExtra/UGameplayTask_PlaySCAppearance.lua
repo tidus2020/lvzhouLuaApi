@@ -1,0 +1,4 @@
+---@class UGameplayTask_PlaySCAppearance:UUAEGameplayTask
+---@field PlaySCAppearance fun(TaskOwner:UObject,AppearanceOwner:AActor,SCAppearanceData:FGameplayTask_SCAppearanceData):UGameplayTask_PlaySCAppearance
+---@field GameplayTask_AppearanceOwner AActor
+---@field Data FGameplayTask_SCAppearanceData

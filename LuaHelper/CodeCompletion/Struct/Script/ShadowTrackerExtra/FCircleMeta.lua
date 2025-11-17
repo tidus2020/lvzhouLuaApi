@@ -1,0 +1,3 @@
+---@class FCircleMeta
+---@field Location FVector
+---@field bTerminated bool

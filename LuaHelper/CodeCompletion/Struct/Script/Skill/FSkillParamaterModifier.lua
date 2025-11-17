@@ -1,0 +1,3 @@
+---@class FSkillParamaterModifier
+---@field CDRecoveryScaleOP ESkillAttrOperator
+---@field SkillRuntimeScaleOp ESkillAttrOperator

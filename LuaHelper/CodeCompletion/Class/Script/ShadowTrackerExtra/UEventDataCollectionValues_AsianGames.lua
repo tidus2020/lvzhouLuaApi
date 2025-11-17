@@ -1,0 +1,10 @@
+---@class UEventDataCollectionValues_AsianGames:UEventDataCollectionValues
+---@field GetVehicleLocation fun(ReturnValue:FString)
+---@field GetPlayerLocation fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetPlayerUID fun(ReturnValue:FString)
+---@field GetGuidePointName fun(ReturnValue:FString)
+---@field GetActualTime fun(ReturnValue:FString)
+---@field GetMatchTime fun(ReturnValue:FString)
+---@field GetTeamID fun(ReturnValue:FString)
+---@field GetVehicleFuel fun(ReturnValue:FString)

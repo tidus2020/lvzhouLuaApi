@@ -1,0 +1,12 @@
+---@class ASTExtraVehicleAISpawner:AActor
+---@field PostSpawnAI:fun(SpawnedVehicle:APawn)
+---@field OnSpawnAI:fun(SpawnedVehicle:APawn)
+---@field Id FGuid
+---@field SpawnTag FString
+---@field bIsSingleUse bool
+---@field SpawnPoint USceneComponent
+---@field StartingPath FWaypointNetworkConnection
+---@field InitializeVehicleBehaviorDelay float
+---@field bUsed bool
+---@field spawnWayPaths ULuaArrayHelper
+---@field VehicleAIManager ASTExtraVehicleAIManager

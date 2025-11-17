@@ -1,0 +1,2 @@
+---@class UBTComposite_SimpleParallel:UBTCompositeNode
+---@field FinishMode EBTParallelMode

@@ -1,0 +1,5 @@
+---@class UAiGmPlayerPanel:UUserWidget
+---@field PlayerInfoList UScrollBox
+---@field BtnClose UButton
+---@field PawnInfoClass UClass
+---@field InfoWidgets ULuaMapHelper

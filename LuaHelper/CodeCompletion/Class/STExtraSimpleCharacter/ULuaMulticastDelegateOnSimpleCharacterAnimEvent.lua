@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSimpleCharacterAnimEvent
+---@field Add:fun(Callback:fun(EventMsg:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventMsg:FString),DelegateWrapper:UObject)

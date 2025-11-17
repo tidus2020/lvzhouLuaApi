@@ -1,0 +1,6 @@
+---@class FIdentityInfoParams
+---@field UID uint64
+---@field PlayerName FString
+---@field PlayerKey uint32
+---@field TeamID int32
+---@field CampID int32

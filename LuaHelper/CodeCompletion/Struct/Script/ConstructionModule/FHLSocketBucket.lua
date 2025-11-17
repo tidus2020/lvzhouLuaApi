@@ -1,0 +1,2 @@
+---@class FHLSocketBucket
+---@field Sockets ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UAutoAimSelectorConfigInterface:UInterface
+---@field GetSelectorConfig:fun():ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class UBlockyBooleanWidget:UUAEUserWidget
+---@field SetResult:fun(displayValue:FString,value:FString)
+---@field SetText:fun(value:FString)
+---@field LinkedSlotHost UBlockBase
+---@field GraphData UBlockyGraphData

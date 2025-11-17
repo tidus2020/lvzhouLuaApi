@@ -1,0 +1,27 @@
+---@class EUAESpotType
+---@field EUAESpotType_A int32
+---@field EUAESpotType_B int32
+---@field EUAESpotType_C int32
+---@field EUAESpotType_D int32
+---@field EUAESpotType_E int32
+---@field EUAESpotType_F int32
+---@field EUAESpotType_G int32
+---@field EUAESpotType_H int32
+---@field EUAESpotType_I int32
+---@field EUAESpotType_J int32
+---@field EUAESpotType_K int32
+---@field EUAESpotType_L int32
+---@field EUAESpotType_M int32
+---@field EUAESpotType_N int32
+---@field EUAESpotType_O int32
+---@field EUAESpotType_P int32
+---@field EUAESpotType_Q int32
+---@field EUAESpotType_R int32
+---@field EUAESpotType_S int32
+---@field EUAESpotType_T int32
+---@field EUAESpotType_U int32
+---@field EUAESpotType_V int32
+---@field EUAESpotType_W int32
+---@field EUAESpotType_X int32
+---@field EUAESpotType_Y int32
+---@field EUAESpotType_Z int32

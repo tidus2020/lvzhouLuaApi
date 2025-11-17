@@ -1,0 +1,3 @@
+---@class FAIVehicleMoveGiveWayItem
+---@field GiveWayType EAIVehicleMoveGiveWayType
+---@field Weight int32

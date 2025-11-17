@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerNumInCheckerChanged
+---@field Add:fun(Callback:fun(Checker:ARevivalChecker,Num:int32,DeltaNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Checker:ARevivalChecker,Num:int32,DeltaNum:int32),DelegateWrapper:UObject)

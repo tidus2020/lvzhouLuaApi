@@ -1,0 +1,10 @@
+---@class FShowItemInfo
+---@field Trans FTransform
+---@field ClassPath FString
+---@field ShowStartTime int32
+---@field ShowEndTime int32
+---@field ShowType int32
+---@field ItemID int32
+---@field DefaultClass FString
+---@field SubType EHomeStoreItemType
+---@field ShowItemInfoIndex int32

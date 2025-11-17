@@ -1,0 +1,4 @@
+---@class EHMDWornState
+---@field Unknown int32
+---@field Worn int32
+---@field NotWorn int32

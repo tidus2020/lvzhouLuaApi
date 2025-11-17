@@ -1,0 +1,2 @@
+---@class FVehicleDamageEvent
+---@field bHitOtherDamage bool

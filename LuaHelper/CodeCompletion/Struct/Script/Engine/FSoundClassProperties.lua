@@ -1,0 +1,17 @@
+---@class FSoundClassProperties
+---@field Volume float
+---@field Pitch float
+---@field StereoBleed float
+---@field LFEBleed float
+---@field VoiceCenterChannelVolume float
+---@field RadioFilterVolume float
+---@field RadioFilterVolumeThreshold float
+---@field bApplyEffects uint8
+---@field bAlwaysPlay uint8
+---@field bIsUISound uint8
+---@field bIsMusic uint8
+---@field bReverb uint8
+---@field Default2DReverbSendAmount float
+---@field bCenterChannelOnly uint8
+---@field bApplyAmbientVolumes uint8
+---@field OutputTarget EAudioOutputTarget

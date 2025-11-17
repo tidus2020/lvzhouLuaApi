@@ -1,0 +1,6 @@
+---@class UQuadTraceRule:UConstructionModuleRuleBase
+---@field SingleLineTrace:fun(TraceStart:FVector,TraceEnd:FVector,outHeight:float,InOutConstructData:FConstructData):bool,float,FConstructData
+---@field ExceedMaxHeightEx:fun(NewHeight:float,heights:ULuaArrayHelper,MaxDepth:float):bool
+---@field ExceedMaxHeight:fun(heights:ULuaArrayHelper,MaxDepth:float):bool
+---@field ApplyRuleEx:fun(ConstructData:FConstructData):FConstructData
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

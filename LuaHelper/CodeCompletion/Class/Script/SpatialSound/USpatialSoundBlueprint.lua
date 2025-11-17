@@ -1,0 +1,3 @@
+---@class USpatialSoundBlueprint:UBlueprintFunctionLibrary
+---@field EnableRecord fun(bEnable:bool)
+---@field EnableProfile fun(bEnable:bool)

@@ -1,0 +1,1 @@
+---@class UGameTableCheck_MatchField:UGameTableCheck_OuterCheckBase

@@ -1,0 +1,4 @@
+---@class EAnimToTextureNumBoneInfluences
+---@field One int32
+---@field Two int32
+---@field Four int32

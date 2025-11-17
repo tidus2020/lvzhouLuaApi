@@ -1,0 +1,2 @@
+---@class ULightspeedPolyAssetUserData:UAssetUserData
+---@field MetaTag ELightspeedPolyMetaTagType

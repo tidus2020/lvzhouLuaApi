@@ -1,0 +1,79 @@
+---@class ACharacter:APawn
+---@field OnRep_GeneralCampID:fun()
+---@field SetReplicateBasedMovement:fun(bInReplicateBasedMovement:bool)
+---@field GetAnimRootMotionTranslationScale:fun():float
+---@field IsPlayingNetworkedRootMotionMontage:fun():bool
+---@field IsPlayingRootMotion:fun():bool
+---@field OnRep_RootMotion:fun()
+---@field RootMotionDebugClientPrintOnScreen:fun(InString:FString)
+---@field ClientCheatGhost:fun()
+---@field ClientCheatFly:fun()
+---@field ClientCheatWalk:fun()
+---@field K2_UpdateCustomMovement:fun(DeltaTime:float)
+---@field K2_OnMovementModeChanged:fun(PrevMovementMode:EMovementMode,NewMovementMode:EMovementMode,PrevCustomMode:uint8,NewCustomMode:uint8)
+---@field K2_OnStartCrouch:fun(HalfHeightAdjust:float,ScaledHalfHeightAdjust:float)
+---@field K2_OnEndCrouch:fun(HalfHeightAdjust:float,ScaledHalfHeightAdjust:float)
+---@field UnCrouch:fun(bClientSimulation:bool)
+---@field Crouch:fun(bClientSimulation:bool)
+---@field OnWalkingOffLedge:fun(PreviousFloorImpactNormal:FVector,PreviousFloorContactNormal:FVector,PreviousLocation:FVector,TimeDelta:float)
+---@field OnLanded:fun(Hit:FHitResult)
+---@field OnJumped:fun()
+---@field OnLaunched:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field LaunchCharacter:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field GetCurrentMontage:fun():UAnimMontage
+---@field StopAnimMontage:fun(AnimMontage:UAnimMontage)
+---@field PlayAnimMontage:fun(AnimMontage:UAnimMontage,InPlayRate:float,StartSectionName:FName,TPP:bool,FPP:bool,NewFPP:bool):float
+---@field IsJumpProvidingForce:fun():bool
+---@field CanJump:fun():bool
+---@field StopJumping:fun()
+---@field Jump:fun()
+---@field GetReplicatedMovementBase:fun():UPrimitiveComponent
+---@field GetMovementBase:fun():UPrimitiveComponent
+---@field OnRep_IsCrouched:fun()
+---@field GetBaseRotationOffsetRotator:fun():FRotator
+---@field GetBaseTranslationOffset:fun():FVector
+---@field GetReplicatedMovementMode:fun():uint8
+---@field OnRep_ReplicatedMovementMode:fun(LastReplicatedMovementMode:uint8)
+---@field SetReplicateMovement:fun(bInReplicateMovement:bool)
+---@field OnRep_ReplicatedBasedMovement:fun()
+---@field CacheInitialMeshOffset:fun(MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator)
+---@field Mesh USkeletalMeshComponent
+---@field ArrowComponent UArrowComponent
+---@field CharacterMovement UCharacterMovementComponent
+---@field CapsuleComponent UCapsuleComponent
+---@field BasedMovement FBasedMovementInfo
+---@field ReplicatedBasedMovement FBasedMovementInfo
+---@field AnimRootMotionTranslationScale float
+---@field NetworkPredictionInterface TScriptInterface
+---@field BaseTranslationOffset FVector
+---@field BaseRotationOffset FQuat
+---@field ReplicatedServerLastTransformUpdateTimeStamp float
+---@field ReplicatedMovementMode uint8
+---@field bInBaseReplication bool
+---@field CrouchedEyeHeight float
+---@field bIsCrouched uint8
+---@field bPressedJump uint8
+---@field bClientUpdating uint8
+---@field bClientWasFalling uint8
+---@field bClientResimulateRootMotion uint8
+---@field bClientResimulateRootMotionSources uint8
+---@field bSimGravityDisabled uint8
+---@field bClientCheckEncroachmentOnNetUpdate uint8
+---@field bServerMoveIgnoreRootMotion uint8
+---@field JumpKeyHoldTime float
+---@field JumpMaxHoldTime float
+---@field JumpMaxCount int32
+---@field JumpCurrentCount int32
+---@field bWasJumping uint8
+---@field bUseReplaySampleRot uint8
+---@field OnReachedJumpApex ULuaMulticastDelegateOnReachedJumpApex
+---@field MovementModeChangedDelegate ULuaMulticastDelegateMovementModeChangedDelegate
+---@field OnCharacterMovementUpdated ULuaMulticastDelegateOnCharacterMovementUpdated
+---@field SavedRootMotion FRootMotionSourceGroup
+---@field ClientRootMotionParams FRootMotionMovementParams
+---@field RootMotionRepMoves ULuaArrayHelper
+---@field RepRootMotion FRepRootMotionMontage
+---@field bReplicateBasedMovement uint8
+---@field DisableParticleNames ULuaArrayHelper
+---@field GeneralCampID int32
+---@field EnableApplyMomentumInRadialDamage bool

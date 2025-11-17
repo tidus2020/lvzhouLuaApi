@@ -1,0 +1,5 @@
+---@class UMovieSceneMarginSection:UMovieSceneSection
+---@field TopCurve FRichCurve
+---@field LeftCurve FRichCurve
+---@field RightCurve FRichCurve
+---@field BottomCurve FRichCurve

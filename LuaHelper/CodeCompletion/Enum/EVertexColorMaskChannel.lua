@@ -1,0 +1,6 @@
+---@class EVertexColorMaskChannel
+---@field Red int32
+---@field Green int32
+---@field Blue int32
+---@field Alpha int32
+---@field MAX_None int32

@@ -1,0 +1,11 @@
+---@class ASceneInteractionActor:AActor
+---@field OnRep_InteractionCount:fun()
+---@field SimulateServer bool
+---@field TickIntervalTime float
+---@field LifeSpan float
+---@field InteractionInterval float
+---@field ServerCheckInteractionInterval bool
+---@field InteractionCount int32
+---@field ActorStaticMesh UStaticMeshComponent
+---@field ConditionList ULuaArrayHelper
+---@field ActionList ULuaArrayHelper

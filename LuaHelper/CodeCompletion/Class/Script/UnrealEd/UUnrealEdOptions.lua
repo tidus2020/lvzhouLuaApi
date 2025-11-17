@@ -1,0 +1,6 @@
+---@class UUnrealEdOptions:UObject
+---@field EditorCategories ULuaArrayHelper
+---@field EditorCommands ULuaArrayHelper
+---@field EditorKeyBindings UUnrealEdKeyBindings
+---@field bExpandClassPickerClassList bool
+---@field NewAssetDefaultClasses ULuaArrayHelper

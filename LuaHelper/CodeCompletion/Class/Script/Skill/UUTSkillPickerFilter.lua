@@ -1,0 +1,4 @@
+---@class UUTSkillPickerFilter:UObject
+---@field IsActorFiltered:fun(TargetActor:AActor,Owner:AActor):bool
+---@field HandleFilterArrayExtra:fun(InArray:ULuaArrayHelper,Owner:AActor,OutArray:ULuaArrayHelper):ULuaArrayHelper
+---@field HandleFilterArray:fun(InArray:ULuaArrayHelper,Owner:AActor)

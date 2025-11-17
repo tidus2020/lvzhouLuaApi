@@ -1,0 +1,8 @@
+---@class EAvatarIdleState
+---@field EOnGroundIdle int32
+---@field EJumping int32
+---@field EMove int32
+---@field ESprint int32
+---@field EFalling int32
+---@field ECrouch int32
+---@field EProne int32

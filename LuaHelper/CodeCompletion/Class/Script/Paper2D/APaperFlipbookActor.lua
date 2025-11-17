@@ -1,0 +1,2 @@
+---@class APaperFlipbookActor:AActor
+---@field RenderComponent UPaperFlipbookComponent

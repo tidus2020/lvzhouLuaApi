@@ -1,0 +1,2 @@
+---@class FAnimNode_ModifyBoneTransforms
+---@field BoneTransforms FBonesTransfroms

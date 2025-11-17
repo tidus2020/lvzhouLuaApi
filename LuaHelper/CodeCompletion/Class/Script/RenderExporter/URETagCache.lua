@@ -1,0 +1,4 @@
+---@class URETagCache:UObject
+---@field Tags ULuaSetHelper
+---@field MeshTagMap ULuaMapHelper
+---@field Version int32

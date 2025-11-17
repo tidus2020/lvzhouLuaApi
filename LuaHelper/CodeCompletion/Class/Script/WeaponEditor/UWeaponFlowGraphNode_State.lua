@@ -1,0 +1,3 @@
+---@class UWeaponFlowGraphNode_State:UWeaponFlowGraphNode
+---@field BoundGraph UEdGraph
+---@field bIsEndStateNode bool

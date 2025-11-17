@@ -1,0 +1,3 @@
+---@class FNavigationFilterConfigItem
+---@field Tag FName
+---@field ExcludeAreas ULuaArrayHelper

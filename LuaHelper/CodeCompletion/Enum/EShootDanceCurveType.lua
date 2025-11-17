@@ -1,0 +1,6 @@
+---@class EShootDanceCurveType
+---@field None int32
+---@field Pitch int32
+---@field Yaw int32
+---@field Z int32
+---@field Y int32

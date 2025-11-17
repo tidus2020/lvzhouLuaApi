@@ -1,0 +1,6 @@
+---@class USTExtraBuffAction_RecoverCD:UUAESkillActionBP
+---@field SkillName FString
+---@field cdIndex int32
+---@field op ESkillAttrOperator
+---@field ModifierValue float
+---@field CharPicker UUAESkillPicker

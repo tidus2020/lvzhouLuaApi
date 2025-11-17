@@ -1,0 +1,23 @@
+---@class UGCBackpackAvatarHandle_BP_C:UUGCBackpackAvatarHandle
+---@field GetLuaModule:fun():FString
+---@field DeactivateSkill:fun(SkillClass:UClass)
+---@field BP_GetCharacterItemHandle:fun():UBattleItemHandleBase
+---@field BP_GetOwningCharacter:fun():ASTExtraBaseCharacter
+---@field BP_GetOwningBackpack:fun():UBackpackComponent
+---@field ExtractItemData:fun():FBattleItemData
+---@field LocalHandleDisuse:fun()
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field PrintDebugMessage:fun(Msg:FString)
+---@field IsPunishmentDrop:fun():bool
+---@field GetPlayerCharacterSafetyInternal:fun():ASTExtraBaseCharacter
+---@field SpawnWrapperOnGround:fun(WrapperClass:UClass,bUseRandomLoc:bool,Reason:EBattleItemDropReason)
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field OwningPC UObject
+---@field WrapperPutdownTrans FTransform
+---@field bPunishmentDrop bool
+---@field PunishmentDropOffset float
+---@field CharacterItemHandle UBattleItemHandleBase
+---@field OwningBackpackComponent UBackpackComponent
+---@field OwningCharacter ASTExtraBaseCharacter

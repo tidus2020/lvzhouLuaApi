@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSwitchAngledSightEventDelegate
+---@field Add:fun(Callback:fun(rot:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(rot:FRotator),DelegateWrapper:UObject)

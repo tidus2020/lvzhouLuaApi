@@ -1,0 +1,9 @@
+---@class USoccerMovementComponent:UProjectileMovementComponent
+---@field StopSimulating:fun(HitResult:FHitResult)
+---@field AddImpulse:fun(Impulse:FVector,bOverrideXY:bool,bOverrideZ:bool)
+---@field bEnableHitAccelerate bool
+---@field CharacterImpulseThreshold float
+---@field BouncinessCurve UCurveFloat
+---@field CanHitCollisionChannel ULuaArrayHelper
+---@field bEnableAccelerateCorrection bool
+---@field AccelerateCorrection float

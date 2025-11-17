@@ -1,0 +1,3 @@
+---@class UOnlineSessionClient:UOnlineSession
+---@field bIsFromInvite bool
+---@field bHandlingDisconnect bool

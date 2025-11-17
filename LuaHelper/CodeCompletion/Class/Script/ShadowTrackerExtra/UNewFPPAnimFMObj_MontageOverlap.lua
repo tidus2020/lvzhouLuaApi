@@ -1,0 +1,6 @@
+---@class UNewFPPAnimFMObj_MontageOverlap:UAnimFunctionModule_ObjInstance
+---@field LeftArmMontageWeight float
+---@field RightArmMontageWeight float
+---@field CurrentBlendInTime float
+---@field VaultBlendInTime float
+---@field NormalBlendInTime float

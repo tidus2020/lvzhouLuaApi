@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnStackNumChange
+---@field Add:fun(Callback:fun(ChangeNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChangeNum:int32),DelegateWrapper:UObject)

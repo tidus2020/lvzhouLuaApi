@@ -1,0 +1,1 @@
+---@class UCustomNetRelevantIgnoreObTransform:UCustomNetRelevantBase

@@ -1,0 +1,6 @@
+---@class UGameTableCheck_FieldCheckBase:UObject
+---@field GetObjString:fun(Value:FString):FString
+---@field AddMsg:fun(Msg:FString,Verbosity:uint8)
+---@field bLogValue bool
+---@field RemarkName FString
+---@field FieldName FString

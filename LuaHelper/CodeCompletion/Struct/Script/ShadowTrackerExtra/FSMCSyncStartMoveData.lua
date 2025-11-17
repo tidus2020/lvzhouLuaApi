@@ -1,0 +1,5 @@
+---@class FSMCSyncStartMoveData
+---@field OpIdex int32
+---@field bIsMoving bool
+---@field RouteSplineActor AActor
+---@field ServerMoveDis float

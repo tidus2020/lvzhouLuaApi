@@ -1,0 +1,5 @@
+---@class ASTExtraGiftBox:AUAERegionActor
+---@field bStartVanish bool
+---@field VanishTotalTime float
+---@field SK_GiftBox USkeletalMeshComponent
+---@field LandCollision UBoxComponent

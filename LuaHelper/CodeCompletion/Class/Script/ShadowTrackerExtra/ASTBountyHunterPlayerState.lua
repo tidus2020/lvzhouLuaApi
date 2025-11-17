@@ -1,0 +1,4 @@
+---@class ASTBountyHunterPlayerState:ASTExtraPlayerState
+---@field GetBountyGoldCount:fun():int32
+---@field DragonBreathCastTimes int32
+---@field HunterRevivalDataFlow FHunterRevivalDataFlow

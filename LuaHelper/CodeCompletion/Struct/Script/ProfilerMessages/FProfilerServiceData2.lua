@@ -1,0 +1,6 @@
+---@class FProfilerServiceData2
+---@field InstanceId FGuid
+---@field Frame int64
+---@field CompressedSize int32
+---@field UncompressedSize int32
+---@field HexData FString

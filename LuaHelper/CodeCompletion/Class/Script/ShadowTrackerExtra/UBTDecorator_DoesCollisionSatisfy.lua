@@ -1,0 +1,11 @@
+---@class UBTDecorator_DoesCollisionSatisfy:UBTDecorator
+---@field TickInterval float
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field TraceCapsuleRadius float
+---@field TraceCapsuleHalfHeight float
+---@field TraceObjectTypes ULuaArrayHelper
+---@field AndTraceHeightDistance ULuaArrayHelper
+---@field OrTraceHeightDistance ULuaArrayHelper
+---@field bDrawDebugLine bool
+---@field DrawDebugLineDuration float
+---@field DrawDebugLineThickness float

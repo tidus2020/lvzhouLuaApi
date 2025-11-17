@@ -1,0 +1,4 @@
+---@class ERailGunMatParamChangingType
+---@field None int32
+---@field Radiating int32
+---@field Charging int32

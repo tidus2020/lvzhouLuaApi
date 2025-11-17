@@ -1,0 +1,3 @@
+---@class AProceduralMeshActor:AActor
+---@field ProceduralMeshComponent UProceduralMeshComponent
+---@field UVScale ULuaArrayHelper

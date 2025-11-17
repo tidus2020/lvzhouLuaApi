@@ -1,0 +1,8 @@
+---@class ERTEFingerMotionType
+---@field FingerMotion_None int32
+---@field FingerMotion_MoveCamera int32
+---@field FingerMotion_ScaleCamera int32
+---@field FingerMotion_SelectActor int32
+---@field FingerMotion_MoveSelectActor int32
+---@field FingerMotion_SelectBaseGizmo int32
+---@field FingerMotion_Cancel int32

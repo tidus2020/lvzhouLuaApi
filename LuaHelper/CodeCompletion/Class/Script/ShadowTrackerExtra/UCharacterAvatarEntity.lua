@@ -1,0 +1,99 @@
+---@class UCharacterAvatarEntity:UAvatarEntity
+---@field MarkAnimBPIsAvatarBP:fun(InAnimIns:UAnimInstance)
+---@field UpdateEntityChildOfProperty:fun()
+---@field OnMeshHideParticle:fun(InSkMeshComp:USkeletalMeshComponent)
+---@field AfterClearUnHideBoneForOverrider:fun(BoneNameArray:ULuaArrayHelper,CurSlotId:int32)
+---@field CheckOverrideHideBoneConfigMatch:fun(OverrideSlot:int32):bool
+---@field HandleBackWeaponOffsetTransform:fun()
+---@field LobbyGetLod00State:fun():bool
+---@field CheckAvatarMeshError:fun(InShouldAlwaysShow:bool)
+---@field CheckAvatarMeshCompatibleWithMaster:fun()
+---@field RefreshForAvatarVisibilityFreature:fun(InTargetVisibility:bool)
+---@field TryDeactiveEmotionFeature:fun()
+---@field TryActiveEmotionFeature:fun()
+---@field IsEmotionFeatureDeactived:fun():bool
+---@field DetectAvatarSickLOD:fun()
+---@field OnRefreshParticles:fun()
+---@field OnLoadParticles:fun()
+---@field GetDefineID:fun():FItemDefineID
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field GetReplacingSlots:fun(DoReplaceSlots:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateLobbyAvatarFeature:fun()
+---@field UpdateRenderQualityApply:fun()
+---@field PreMeshCompDestroy_Implementation:fun(InTargetSlotID:int32)
+---@field IsChildEntity:fun():bool
+---@field ClearSelfFromAdditionalItem:fun(InClearHandle:UBattleItemHandleBase)
+---@field ParseAdditionalItem:fun(SyncData:FSyncAdditionDataArray)
+---@field ExtractExtraPartInfo:fun()
+---@field GetAdditionalData:fun():FSyncAdditionDataArray
+---@field DealHideBone:fun()
+---@field SetParticleVisiblity:fun(Visible:bool)
+---@field SetVisibilityProcess:fun(Inner:bool,Outer:bool)
+---@field UpdateVisibility:fun()
+---@field RefreshVisable:fun()
+---@field ClearEquipmentRenderData:fun(CurrSlotID:int32,PutDefault:bool)
+---@field ApplyOverrideMaterial:fun()
+---@field ApplyAnimation:fun()
+---@field EnterRenderPipeline:fun()
+---@field TryClearDirtyMeshComp:fun(InTargetMeshType:EMeshType)
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field GetChangeTwinsAssetWithAbilityHandle:fun(InTwinsAbilityHandle:UBackpackCharacterAvatarTwinsAbilityHandle,Type:EResourceType,Gender:int32):ULuaArrayHelper
+---@field GetActionEffectAssetPathWithAbilityHandle:fun(InPawnState:EPawnState,InGender:int32,CharacterAvatarActionEffectsDataItemInHandle:FCharacterAvatarActionEffectsDataItem,Type:EResourceType,AvatarActionEffectAbilityHandles:ULuaArrayHelper):ULuaArrayHelper
+---@field CollectParticleResourceForClothingUpgrade:fun():ULuaArrayHelper
+---@field CollectAudioResourceForClothingUpgrade:fun():ULuaArrayHelper
+---@field CollectAudioResource:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field CollectParticleResource:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field CollectAnimResource:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field CollectMeshResource:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field CollectMaterialResource:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field ApplyMeshCompCollision:fun()
+---@field DealWithSelfReplaceMaterial:fun()
+---@field ReplaceTargetMaterial:fun(SourceSlot:int32,DestSlot:int32,IsReplace:bool)
+---@field ProcessReplaceMaterial:fun(NeedReplace:bool)
+---@field CheckMultiReplaceDataUpdate:fun(InNewPutonSlot:int32)
+---@field AddMultiReplacedData:fun(ID:int32,OtherSlot:ULuaArrayHelper):ULuaArrayHelper
+---@field RefreshMultiReplaceData:fun(ReplaceMark:bool)
+---@field ReplaceTargetSlotMesh:fun(SourceSlot:int32,DestSlot:int32,ReplaceMark:bool):bool
+---@field SetSlotMeshByReplacedMark:fun(ReplacedMark:bool)
+---@field ProcessSelfBoneVisbility:fun()
+---@field ProcessBoneVisibility:fun(HideMark:bool)
+---@field DealSelfReplaced:fun()
+---@field DealSelfHide:fun()
+---@field SetInnerVisibility:fun(IsShow:bool)
+---@field SetSlotHidden:fun(Slot:int32,DoHiddenSlot:int32,ShouldHide:bool):bool
+---@field DealSlotHidden:fun(ShouldHide:bool)
+---@field ApplySocketRelativeTransform:fun(AvatarHandle:UBackpackAvatarHandle)
+---@field CheckClothingUpgradeCondition:fun()
+---@field CheckPendantForEquipmentPutOff:fun()
+---@field CheckDefaultPendantForEquipmentPutOn:fun(InItemHandle:UBackpackAvatarHandle)
+---@field CheckPendantForEquipmentPutOn:fun(InItemHandle:UBackpackAvatarHandle)
+---@field DoPostLogic:fun()
+---@field CheckExcludeSlotFeatureTag:fun()
+---@field AvatarBodyTypeDirty:fun(InOldBodyType:int32)
+---@field ReleaseAvatarBodyTypeVariant:fun()
+---@field InitAvatarBodyTypeVariant:fun()
+---@field ReleaseAvatarBehaviorFeature:fun()
+---@field InitAvatarBehaviorFeature:fun()
+---@field PutOnFallbackItem:fun(InFallbackSlot:EAvatarSlotType,InOldItemHandle:UBattleItemHandleBase):bool
+---@field PutOnDefaultEquipment:fun(SlotType:EAvatarSlotType)
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field EnterLogicPipeline:fun()
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field IsConsiderAnimHiddenByLOD:fun():bool
+---@field IsAnimHiddenByLODEnable:fun():bool
+---@field IsAnimHiddenByLOD:fun():bool
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ClearEntity:fun(ForceClear:bool)
+---@field PendingRenderFlag bool
+---@field EquipedPendantSlotID int32
+---@field EquipedDefaultPendantSlotID int32
+---@field ExcludeUseMasterLODList ULuaArrayHelper
+---@field NeedUnHideBone ULuaArrayHelper
+---@field ForceHide bool
+---@field ChildOf ULuaArrayHelper
+---@field MarkMatOverride bool
+---@field bEmotionFeatureExcluded bool
+---@field bRecordPendingReplacedAvatarHandle bool
+---@field PendingReplacedAvatarHandle UBackpackAvatarHandle

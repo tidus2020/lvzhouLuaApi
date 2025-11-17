@@ -1,0 +1,4 @@
+---@class EHelicopterHeightCorrectType
+---@field E_LineTrace_Single int32
+---@field E_LineTrace_Multiple int32
+---@field E_Sweep_Single int32

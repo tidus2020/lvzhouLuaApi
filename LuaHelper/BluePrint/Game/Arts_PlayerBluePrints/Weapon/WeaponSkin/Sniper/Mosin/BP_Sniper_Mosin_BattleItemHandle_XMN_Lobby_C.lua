@@ -1,0 +1,1 @@
+---@class BP_Sniper_Mosin_BattleItemHandle_XMN_Lobby_C:UBackpackWeaponHandle

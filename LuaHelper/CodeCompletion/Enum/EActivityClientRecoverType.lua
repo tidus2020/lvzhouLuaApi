@@ -1,0 +1,8 @@
+---@class EActivityClientRecoverType
+---@field Recover_None int32
+---@field Recover_NewActor int32
+---@field Recover_NetLoss int32
+---@field Recover_ApplicationReactivated int32
+---@field Recover_ObChange int32
+---@field Recover_ReInitForReplay int32
+---@field Recover_RelvantForReplay int32

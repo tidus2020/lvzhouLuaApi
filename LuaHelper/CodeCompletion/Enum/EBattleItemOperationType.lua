@@ -1,0 +1,8 @@
+---@class EBattleItemOperationType
+---@field Pickup int32 @ 战斗道具
+---@field Drop int32 @ 战斗道具
+---@field Use int32 @ 战斗道具
+---@field Disuse int32 @ 战斗道具
+---@field Enable int32 @ 战斗道具
+---@field Disable int32 @ 战斗道具
+---@field Remove int32 @ 战斗道具

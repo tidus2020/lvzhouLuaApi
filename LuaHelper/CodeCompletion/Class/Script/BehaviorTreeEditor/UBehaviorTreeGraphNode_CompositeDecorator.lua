@@ -1,0 +1,7 @@
+---@class UBehaviorTreeGraphNode_CompositeDecorator:UBehaviorTreeGraphNode
+---@field BoundGraph UEdGraph
+---@field CompositeName FString
+---@field bShowOperations uint8
+---@field bCanAbortFlow uint8
+---@field ParentNodeInstance UBTCompositeNode
+---@field CachedDescription FString

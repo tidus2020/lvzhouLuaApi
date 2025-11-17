@@ -1,0 +1,5 @@
+---@class UMetaDataAssetLoader:UObject
+---@field GetInstance fun():UMetaDataAssetLoader
+---@field MapPathToMetaDataAssetLoaderSoftClasses ULuaMapHelper
+---@field MetaDataAssetLoaderClassesForLoading ULuaSetHelper
+---@field MetaDataAssets ULuaSetHelper

@@ -1,0 +1,23 @@
+---@class UAnimStateTransitionNode:UAnimStateNodeBase
+---@field BoundGraph UEdGraph
+---@field CustomTransitionGraph UEdGraph
+---@field PriorityOrder int32
+---@field CrossfadeDuration float
+---@field CrossfadeMode_DEPRECATED ETransitionBlendMode
+---@field BlendMode EAlphaBlendOption
+---@field CustomBlendCurve UCurveFloat
+---@field BlendProfile UBlendProfile
+---@field bAutomaticRuleBasedOnSequencePlayerInState bool
+---@field LogicType ETransitionLogicType
+---@field TransitionStart FAnimNotifyEvent
+---@field TransitionEnd FAnimNotifyEvent
+---@field TransitionInterrupt FAnimNotifyEvent
+---@field Bidirectional bool
+---@field bSharedRules bool
+---@field bSharedCrossfade bool
+---@field SharedRulesName FString
+---@field SharedRulesGuid FGuid
+---@field SharedColor FLinearColor
+---@field SharedCrossfadeName FString
+---@field SharedCrossfadeGuid FGuid
+---@field SharedCrossfadeIdx int32

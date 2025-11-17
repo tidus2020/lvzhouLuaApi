@@ -1,0 +1,3 @@
+---@class FWeaponAttrValueCheckInfo
+---@field Paths ULuaArrayHelper
+---@field AttrName FString

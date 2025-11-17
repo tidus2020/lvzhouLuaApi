@@ -1,0 +1,7 @@
+---@class EExplosionTrigger
+---@field None int32
+---@field Immediately int32
+---@field StopDelay int32
+---@field OnBounceDelay int32
+---@field OnImpactDelay int32
+---@field OnCustomDelay int32

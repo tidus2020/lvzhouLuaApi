@@ -1,0 +1,9 @@
+---@class UUGCItemContainerInterface:UUGCItemTransferInterface
+---@field GetItemRemoveDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemUpdateDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemAddDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemChangeDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetAllItemDefineIDsV2:fun():ULuaArrayHelper
+---@field GetItemCountByDefineIDV2:fun(ItemDefineID:FItemDefineID):int32
+---@field RemoveItemByDefineIDV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32
+---@field AddItemV2:fun(ItemID:int32,Count:int32,NewItemDefineIDs:ULuaArrayHelper,AllowMerge:bool):int32,ULuaArrayHelper

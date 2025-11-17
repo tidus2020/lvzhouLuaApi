@@ -1,0 +1,9 @@
+---@class USeekAndLockCrossHairComponent:UCrossHairComponent
+---@field DrawHUD:fun(WeaponHudWidget:UHUDWidgetBase,Canvas:UCanvas)
+---@field BoxFrameUIPath FString
+---@field LockFrameCornerLineSize FVector2D
+---@field LockFrameColorConfig ULuaMapHelper
+---@field bDrawDebugSeekAndLockFrame bool
+---@field bHasShowSeekAndLock3DUI bool
+---@field SeekAndLockWeaponComponent USeekAndLockWeaponComponent
+---@field BoxFrameTexture UTexture2D

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnKnockDownCharacterDelegate
+---@field Add:fun(Callback:fun(SelfController:ASTExtraPlayerController,KnockDownCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfController:ASTExtraPlayerController,KnockDownCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

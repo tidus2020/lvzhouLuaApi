@@ -1,0 +1,17 @@
+---@class AUGCMobileMotionCenterActor:AActor
+---@field UpdateMotionCenterLocation:fun()
+---@field SetMotionCenterLocation:fun(InLocation:FVector,bSnap:bool)
+---@field GetMotionCenterLocation:fun(InSnapValue:float):FVector
+---@field GetMotionCenterOffset fun(InTargetActor:AActor,InMotionComponent:UUGCMobileMotionComponent,InSnapValue:float):FVector
+---@field GetTranslationGizmo:fun():AMotionCenterTranslationGizmo
+---@field OnGizmoVisibilityChange:fun(bVisibility:bool)
+---@field SetVisibility:fun(bVisible:bool,PropagateToChildren:bool)
+---@field ClearTarget:fun()
+---@field GetTarget:fun():AActor
+---@field SetTarget:fun(InTargetActor:AActor,InMotionComponent:UUGCMobileMotionComponent)
+---@field TargetActor AActor
+---@field TargetMotionComponent UUGCMobileMotionComponent
+---@field TranslationGizmoClass UClass
+---@field TranslationGizmo AMotionCenterTranslationGizmo
+---@field MotionCenterUpperBound FVector
+---@field MotionCenterLowerBound FVector

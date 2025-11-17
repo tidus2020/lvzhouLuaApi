@@ -1,0 +1,4 @@
+---@class UBlockField_Variable:UBlockField_DropDown
+---@field GetVariableTypes:fun():ULuaArrayHelper
+---@field VariableTypes ULuaArrayHelper
+---@field DefaultType FString

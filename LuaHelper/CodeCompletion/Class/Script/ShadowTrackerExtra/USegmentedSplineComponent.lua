@@ -1,0 +1,21 @@
+---@class USegmentedSplineComponent:USplineComponent
+---@field GetQuadTreeUnionWorldBox:fun():FBox
+---@field GetQuadTreeUnionWorldBox2D:fun():FBox2D
+---@field GetQuadTreeUnionBox:fun(ReturnValue:FBox)
+---@field GetQuadTreeUnionBox2D:fun(ReturnValue:FBox2D)
+---@field FindLocationAndDistanceClosestToWorldLocation_Segmented:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace,OutLocation:FVector,OutDistance:float):ESegmentedSplineFindResult
+---@field FindLocationClosestToWorldLocation_Segmented:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace,OutLocation:FVector):ESegmentedSplineFindResult
+---@field NumKeysToSegmentSplineCurve int32
+---@field SplineWidth float
+---@field bRestritedAtStartEndPoint uint8
+---@field bResultEventIfRestrited uint8
+---@field RestritedCosine2DFloatRange FFloatRange
+---@field QuadTreeBoxOffset2D FVector2D
+---@field SegmentedSplineCurves ULuaArrayHelper
+---@field QuadTreeBox2Ds ULuaArrayHelper
+---@field QuadTreeBox2DExtents ULuaArrayHelper
+---@field QuadTreeUnionBox2D FBox2D
+---@field QuadTreeBoxes ULuaArrayHelper
+---@field QuadTreeBoxExtents ULuaArrayHelper
+---@field QuadTreeUnionBox FBox
+---@field LastInputKey float

@@ -1,0 +1,19 @@
+---@class UHLConstrain:UObject
+---@field IsMaximumDecoQuantity:fun():bool
+---@field IsMaximumStructureQuantity:fun():bool
+---@field IsMaximumHeight:fun():bool
+---@field IsMaximumArea:fun():bool
+---@field GetCurrentMaxHeight:fun():float
+---@field GetHomeConstrain:fun(InLevel:int32,RectMin:FVector2D,RectMax:FVector2D):FVector2D:FVector2D
+---@field SetHomeRotate:fun(NewHomeRotate:float)
+---@field SetAnchor:fun(NewAnchor:FVector)
+---@field SetHomelandLevel:fun(NewLevel:int32)
+---@field IsNumPermited:fun(ObjectNum:int32,bStructure:bool):EHLErrorCode
+---@field IsOperationPermited:fun(Location:FVector,Height:float,ObjectNum:int32,bStructure:bool,bOperationCreate:bool):EHLErrorCode
+---@field Init:fun(InWorld:UWorld)
+---@field MaxLevel int32
+---@field Level int32
+---@field WorldParallelismID int64
+---@field Anchor FVector
+---@field HomeRotate float
+---@field Level2Constrain ULuaMapHelper

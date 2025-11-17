@@ -1,0 +1,2 @@
+---@class FCheckPointArea
+---@field CheckPointBoxExtent FVector

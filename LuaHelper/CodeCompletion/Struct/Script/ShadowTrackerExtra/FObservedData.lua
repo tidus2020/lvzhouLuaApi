@@ -1,0 +1,11 @@
+---@class FObservedData
+---@field PlayerName FString
+---@field PicUrl FString
+---@field ShowPicUrl bool
+---@field TeamID int32
+---@field PlayerUID FString
+---@field PosList ULuaArrayHelper
+---@field CanJumpLocInMapSelf float
+---@field ForceJumpLocInMapSelf float
+---@field CurViewChar ASTExtraBaseCharacter
+---@field CurPlayerState ASTExtraPlayerState

@@ -1,0 +1,6 @@
+---@class FTestActivityLink
+---@field LinkName FName
+---@field LinkConditionFunctionName FName
+---@field bNotCondition bool
+---@field LinkStateIndex int32
+---@field LinkStateName FName

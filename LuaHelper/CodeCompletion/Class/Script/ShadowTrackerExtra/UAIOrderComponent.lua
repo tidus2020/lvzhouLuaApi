@@ -1,0 +1,8 @@
+---@class UAIOrderComponent:UActorComponent
+---@field HasAnyOrder:fun():bool
+---@field ClearOrderQueue:fun()
+---@field EndCurrentOrder:fun(bCallOnFinish:bool)
+---@field TryExecuteNextOrder:fun():bool
+---@field OrderQueue ULuaArrayHelper
+---@field CurrentOrder UAIOrder
+---@field QueueMaxSize int32

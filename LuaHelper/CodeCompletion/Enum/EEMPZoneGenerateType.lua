@@ -1,0 +1,4 @@
+---@class EEMPZoneGenerateType
+---@field None int32
+---@field Ringtaw int32
+---@field Ringtaw1 int32

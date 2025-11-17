@@ -1,0 +1,23 @@
+---@class AFireworksActor:AActor
+---@field FinishFireworks:fun()
+---@field SetEffectScale:fun(SizeScale:float,OffsetScale:float)
+---@field PlayFireworks:fun()
+---@field OnFireworksFinishDelegate__DelegateSignature:fun(Actor:AFireworksActor)
+---@field EmitEffectParticle UParticleSystem
+---@field TrailingEffectParticle UParticleSystem
+---@field ExplosionEffectParticle UParticleSystem
+---@field EmitEffectAudio UAkAudioEvent
+---@field TrailingEffectAudio UAkAudioEvent
+---@field ExplosionEffectAudio UAkAudioEvent
+---@field TrailingSpeed float
+---@field TrailingTime float
+---@field TrailingHeight float
+---@field TrailingGravity float
+---@field TotalPlayTime float
+---@field CurPlayTime float
+---@field StartPos FVector
+---@field ExplosionOffset FVector
+---@field OffsetSpeed FVector
+---@field OffsetAccle FVector
+---@field AreaHeight float
+---@field FireworksFinishDelegate ULuaMulticastDelegateFireworksFinishDelegate

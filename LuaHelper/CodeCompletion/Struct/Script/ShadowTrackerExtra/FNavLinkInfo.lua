@@ -1,0 +1,7 @@
+---@class FNavLinkInfo
+---@field ActorTransform FTransform
+---@field Left FVector
+---@field Right FVector
+---@field LeftHighPoint FVector
+---@field RightHighPoint FVector
+---@field LinkDis float

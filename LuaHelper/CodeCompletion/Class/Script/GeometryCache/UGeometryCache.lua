@@ -1,0 +1,5 @@
+---@class UGeometryCache:UObject
+---@field AssetImportData UAssetImportData
+---@field ThumbnailInfo UThumbnailInfo
+---@field Materials ULuaArrayHelper
+---@field Tracks ULuaArrayHelper

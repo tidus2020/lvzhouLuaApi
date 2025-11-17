@@ -1,0 +1,5 @@
+---@class USoundNodeModulator:USoundNode
+---@field PitchMin float
+---@field PitchMax float
+---@field VolumeMin float
+---@field VolumeMax float

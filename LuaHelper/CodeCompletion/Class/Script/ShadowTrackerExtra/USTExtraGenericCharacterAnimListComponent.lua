@@ -1,0 +1,11 @@
+---@class USTExtraGenericCharacterAnimListComponent:UUAEAnimListComponentBase
+---@field PlaySharingOnDemandStateAnim:fun(State:EGenericCharacterAnimSharingState,InPlayRate:float)
+---@field ResetAnim:fun()
+---@field RuntimeSubAnimData UGenericCharacterRuntimeSubAnimData
+---@field GameplayTagAnimDataListDefault ULuaArrayHelper
+---@field GameplayTagAnimDataListExtend ULuaArrayHelper
+---@field SubAnimParamList ULuaArrayHelper
+---@field SerializationDataAnimLength ULuaMapHelper
+---@field RuntimeAnimMap ULuaMapHelper
+---@field RuntimeAnimOverrideList ULuaArrayHelper
+---@field GenericCharacterAnimInstance USTExtraGenericCharacterAnimInstanceBase

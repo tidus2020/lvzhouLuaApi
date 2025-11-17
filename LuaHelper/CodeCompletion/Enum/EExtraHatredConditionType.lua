@@ -1,0 +1,10 @@
+---@class EExtraHatredConditionType
+---@field EUsingM2G int32
+---@field EInVehicle int32
+---@field EInWater int32
+---@field ERescuing int32
+---@field EOccupying int32
+---@field ENearDeath int32
+---@field EAspirine int32
+---@field EFullLocked int32
+---@field EAttackMe int32

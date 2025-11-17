@@ -1,0 +1,88 @@
+---@class ASTExtraTankVehicle:ASTExtraBaseWheeledVehicle
+---@field GetCurrentGear:fun(MinSpeed:float):int32
+---@field GetTankBodyRotYaw:fun():float
+---@field GetVehicleSlip:fun():float
+---@field GetVehicleSpeed:fun():float
+---@field GetRotationInputDir:fun():FVector
+---@field UnregisterTurretWeaponEvent:fun()
+---@field CacheVehAnimTurret:fun(TankTurret:AVehicleShootWeapon)
+---@field RegisterTurretWeaponEvent:fun(TankTurret:AVehicleShootWeapon)
+---@field SetTurretWeapon:fun(TankTurret:AVehicleShootWeapon)
+---@field TurretSocketName FName
+---@field TankTurretCache AVehicleShootWeapon
+---@field bTurretIsBlocked bool
+---@field ExhaustEffectName FName
+---@field BoostExhaustEffectName FName
+---@field FireAfterExplodeEffectName FName
+---@field bUseVehicleWeaponCollsion bool
+---@field VehicleWeaponCollisionConfigs ULuaArrayHelper
+---@field VehicleWeaponCollision_VehicleRootBoneName FName
+---@field AnimateWeaponCollisionTickInterval float
+---@field bEnableTurretPenetrateTick bool
+---@field bEnableSphereSweep bool
+---@field SweepSphereRadius float
+---@field PreventTurretPenetrateTickInterval float
+---@field TurretLength float
+---@field PreventTurretPenetrateStartSocket FName
+---@field PreventTurretPenetrateEndSocket FName
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field TurretAkComponentCache UAkComponent
+---@field TurretCrossHairComponentCache UTurretCrossHairComponent
+---@field PlayTankTurretTurnSfx UAkAudioEvent
+---@field StopTankTurretTurnSfx UAkAudioEvent
+---@field PlayTankBrokenTurretTurnSfx UAkAudioEvent
+---@field StopTankBrokenTurretTurnSfx UAkAudioEvent
+---@field LowHealthWarningSfx UAkAudioEvent
+---@field HitByPowerGun UAkAudioEvent
+---@field CurrentTurretSfx UAkAudioEvent
+---@field TankLowHealthWraningLoop FSTExtraVehicleSfxLoop
+---@field bEnableMultiTrack bool
+---@field LeftTracksInfo ULuaArrayHelper
+---@field RightTracksInfo ULuaArrayHelper
+---@field Sfx_TrackLoop UAkAudioEvent
+---@field Sfx_TrackLoop_Team UAkAudioEvent
+---@field Sfx_BrokenTrackLoop UAkAudioEvent
+---@field TrackSfxLoop FSTExtraVehicleSfxLoop
+---@field BrokenTrackSfxLoop FSTExtraVehicleSfxLoop
+---@field MaxTrackSpeed float
+---@field UseNewTrackUpdateStratage bool
+---@field DMI_Track_Left UMaterialInstanceDynamic
+---@field DMI_Track_Right UMaterialInstanceDynamic
+---@field LeftTrackMaterialIndex int32
+---@field RightTrackMaterialIndex int32
+---@field CustomTrackUVFactorL float
+---@field CustomTrackUVFactorR float
+---@field CustomTrackUVOffsetL float
+---@field CustomTrackUVOffsetR float
+---@field LastFrameLeftTrackSpeed float
+---@field LastFrameRightTrackSpeed float
+---@field SpeedDiffZeroTolerance float
+---@field TrackDMIUpdateSpeedChangeRatio float
+---@field MaxTrackDMIOffsetSpeed float
+---@field TrackCalcDMIOffsetSpeedThreshold float
+---@field CurrentLeftTrackDMIOffset float
+---@field CurrentRightTrackDMIOffset float
+---@field PostLoadMeshRefreshTrackDMI bool
+---@field bEnableSplineTrack bool
+---@field bUpdateTrackSimple bool
+---@field TrackInstancedMesh UInstancedStaticMeshComponent
+---@field LeftTrackSpline USplineComponent
+---@field RightTrackSpline USplineComponent
+---@field NumOfTrack int32
+---@field TrackMoveTime ULuaArrayHelper
+---@field WheelSplinePointsKey ULuaArrayHelper
+---@field TrackPointsLoc ULuaArrayHelper
+---@field DriveWheelsName ULuaArrayHelper
+---@field DriveRightWheelsName ULuaArrayHelper
+---@field WheelRadius float
+---@field TrackUpdateSpeed float
+---@field SightUI UWidget
+---@field SecondaryWeaponSightUI UWidget
+---@field BrokenTrackEffectVelocity float
+---@field LeftTrackBrokenEffectName FName
+---@field RightTrackBrokenEffectName FName
+---@field LeftTrackBroken bool
+---@field RightTrackBroken bool
+---@field TurretBroken bool
+---@field VehicleMovementTank USTExtraVehicleMovementComponentTank

@@ -1,0 +1,8 @@
+---@class EMainCharMontagePlayType
+---@field EMainCharMontagePlay_All int32
+---@field EMainCharMontagePlay_TPP int32
+---@field EMainCharMontagePlay_FPP int32
+---@field EMainCharMontagePlay_TPPVeh int32
+---@field EMainCharMontagePlay_FPPVeh int32
+---@field EMainCharMontagePlay_NewFPP int32
+---@field EMainCharMontagePlay_Max int32

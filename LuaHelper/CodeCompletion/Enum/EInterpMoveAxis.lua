@@ -1,0 +1,7 @@
+---@class EInterpMoveAxis
+---@field AXIS_TranslationX int32
+---@field AXIS_TranslationY int32
+---@field AXIS_TranslationZ int32
+---@field AXIS_RotationX int32
+---@field AXIS_RotationY int32
+---@field AXIS_RotationZ int32

@@ -1,0 +1,6 @@
+---@class ELostTombPlayerRole
+---@field ERole_None int32
+---@field ERole_Warrior int32
+---@field ERole_Monk int32
+---@field ERole_Wanderer int32
+---@field ERole_Assistant int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientChangeWeaponInspectDelegate
+---@field Add:fun(Callback:fun(Weapon:ASTExtraWeapon,bEnableInspect:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Weapon:ASTExtraWeapon,bEnableInspect:bool),DelegateWrapper:UObject)

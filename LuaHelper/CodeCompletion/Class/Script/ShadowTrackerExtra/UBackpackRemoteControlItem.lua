@@ -1,0 +1,33 @@
+---@class UBackpackRemoteControlItem:UBattleItemHandleBase
+---@field CheckCanSpawnOnPosition:fun():bool
+---@field OnEnterRemoteControl:fun(IsSucc:bool)
+---@field DelayShowRemoteControl:fun()
+---@field TryEnterRemoteControl:fun()
+---@field CheckCanEnable:fun():bool
+---@field OnAttrChange:fun(dura:float,elec:float)
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field pBackpackComp UBackpackComponent
+---@field IsEnabled bool
+---@field electricity int32
+---@field durability int32
+---@field RemoteControlClassID int32
+---@field enterremotecontroldelaytime float
+---@field NeedIgnoreSnowBoard bool
+---@field remotecontrolcreatepos FVector
+---@field ProneOffset FVector
+---@field DontHaveEnoughTips int32
+---@field CantUseRemoteControlTips int32
+---@field CantDrop int32
+---@field CantUseWhenRecall int32
+---@field YawOffet int32
+---@field CreatedVehicleClassPath FString
+---@field bForceNotAutoPossessAI bool
+---@field CreatedRemoteControl URemoteControlComponent
+---@field spawnValidHeight float
+---@field RemoteControlVehicleType ESTExtraVehicleType
+---@field CheckSpawnPosition bool
+---@field CheckSpawnPositionHeight float

@@ -1,0 +1,3 @@
+---@class FScreenAppearanceTextureParameter
+---@field ParameterName FName
+---@field ParameterValue UTexture

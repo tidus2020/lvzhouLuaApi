@@ -1,0 +1,4 @@
+---@class UBattleDamageHUDComponent:UActorComponent
+---@field HandleShowDamageNumber:fun(Damage:float,DamageFlags:uint8,DamageType:uint8,InstigatorController:AController)
+---@field ProcessCharacterTakeDamageHUD:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field ActorHealthAttrName FName

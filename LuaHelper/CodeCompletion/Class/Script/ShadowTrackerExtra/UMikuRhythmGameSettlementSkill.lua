@@ -1,0 +1,4 @@
+---@class UMikuRhythmGameSettlementSkill:UPersistEffectBase
+---@field ReceiveSettlementDataAck:fun()
+---@field ClientDisplaySettlementUI_BP:fun(MusicID:int32,PlayerName:FString,FinalTeamScore:int32,PartnerSettlementData:FMikuRhythmGamePlayerSettlementData,AdditionalDataList:ULuaArrayHelper)
+---@field ClientDisplaySettlementUI:fun(MusicID:int32,PlayerName:FString,FinalTeamScore:int32,PartnerSettlementData:FMikuRhythmGamePlayerSettlementData,AdditionalDataList:ULuaArrayHelper)

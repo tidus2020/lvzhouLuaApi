@@ -1,0 +1,4 @@
+---@class FNightBeginEndTime
+---@field ElapsedSeconds float
+---@field bDoorClose bool
+---@field FUITipsConfigList ULuaArrayHelper

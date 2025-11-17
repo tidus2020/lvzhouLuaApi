@@ -1,0 +1,4 @@
+---@class FUCACRule_UploadAimOutVisionRecordData
+---@field ScopeAimTime float
+---@field NotScopeAimTime float
+---@field AimCounter int32

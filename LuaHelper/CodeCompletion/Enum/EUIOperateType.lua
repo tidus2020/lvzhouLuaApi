@@ -1,0 +1,3 @@
+---@class EUIOperateType
+---@field Show int32
+---@field Hide int32

@@ -1,0 +1,4 @@
+---@class EPatrolCarBackDoorState
+---@field Closed int32
+---@field Opening int32
+---@field Opened int32

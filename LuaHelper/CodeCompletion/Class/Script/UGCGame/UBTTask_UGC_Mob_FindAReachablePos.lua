@@ -1,0 +1,6 @@
+---@class UBTTask_UGC_Mob_FindAReachablePos:UBTTaskNode
+---@field FindCenter FBlackboardKeySelector
+---@field OutFindLoc FBlackboardKeySelector
+---@field MaxSearchTime float
+---@field SearchDistance_Min FCustomBlackboardProperty_Float
+---@field SearchDistance_Max FCustomBlackboardProperty_Float

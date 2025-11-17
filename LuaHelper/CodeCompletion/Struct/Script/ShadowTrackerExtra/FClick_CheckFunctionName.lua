@@ -1,0 +1,3 @@
+---@class FClick_CheckFunctionName
+---@field CustomFunctionName FName
+---@field Function UFunction

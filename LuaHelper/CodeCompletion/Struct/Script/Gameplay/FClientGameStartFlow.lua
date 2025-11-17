@@ -1,0 +1,17 @@
+---@class FClientGameStartFlow
+---@field ClientStartTime uint32
+---@field MrpcsFlow ULuaArrayHelper
+---@field MapName FString
+---@field Weatherid int8
+---@field ItemList FString
+---@field TeamType int8
+---@field TeamID int8
+---@field TeamPlayer1 FString
+---@field TeamPlayer2 FString
+---@field TeamPlayer3 FString
+---@field SecGameStartFlowFlowID uint8
+---@field GVoiceTeamID FString
+---@field GVoiceRoomID FString
+---@field GVoiceTeamMemberID int32
+---@field GVoiceRoomMemberID int32
+---@field MrpcsFlowData ULuaArrayHelper

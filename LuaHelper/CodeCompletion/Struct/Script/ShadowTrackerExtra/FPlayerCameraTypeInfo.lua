@@ -1,0 +1,3 @@
+---@class FPlayerCameraTypeInfo
+---@field CameraTypeName FName
+---@field bIsEnable bool

@@ -1,0 +1,7 @@
+---@class DragonBoatMatchState
+---@field NoteReady int32
+---@field Standby int32
+---@field InMatch int32
+---@field Win int32
+---@field End int32
+---@field TimeOut int32

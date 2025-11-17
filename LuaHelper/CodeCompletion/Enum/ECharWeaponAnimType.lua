@@ -1,0 +1,15 @@
+---@class ECharWeaponAnimType
+---@field ECharWeaponAnim_Idle int32
+---@field ECharWeaponAnim_ChargeReload int32
+---@field ECharWeaponAnim_TacticalReload int32
+---@field ECharWeaponAnim_ChargeReload_Type1 int32
+---@field ECharWeaponAnim_TacticalReload_Type1 int32
+---@field ECharWeaponAnim_Bolt int32
+---@field ECharWeaponAnim_Fire int32
+---@field ECharWeaponAnim_Drop int32
+---@field ECharWeaponAnim_BackPackToIdle int32
+---@field ECharWeaponAnim_BackPackToIdle_First int32
+---@field ECharWeaponAnim_IdleToBackPack int32
+---@field ECharWeaponAnim_Inspect int32
+---@field ECharWeaponAnim_SlideLock int32
+---@field ECharWeaponAnim_Max int32

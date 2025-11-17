@@ -1,0 +1,7 @@
+---@class UParameterWidget:UUserWidget
+---@field Button_ADD UButton
+---@field Button_Empty UButton
+---@field TextBlock_TipName UTextBlock
+---@field ScrollBox_Parameters UScrollBox
+---@field FunctionDesc UFunctionDesc
+---@field Main UMainWidget

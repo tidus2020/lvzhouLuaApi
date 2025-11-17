@@ -1,0 +1,17 @@
+---@class UPushingCharacterComponent:UActorComponent
+---@field SetMoveSceneAndShape:fun(InMoveScene:USceneComponent,InShape:UShapeComponent)
+---@field GetToString:fun():FString
+---@field TestPushingCharacterIndex int32
+---@field bIsOpenTickDependency bool
+---@field RoleFrontAxis ERoleFrontAxis
+---@field bIsPushInMovingCharacter bool
+---@field bMoveActorRotationFollowMoveDir bool
+---@field PushCharacterChannels ULuaArrayHelper
+---@field PushCharacterShapeType EPushingCharacterShapeFlag
+---@field PushCharacterComponentMatchTag FName
+---@field PushActorSpeed float
+---@field PushActorUpSpeed float
+---@field CurPos FVector
+---@field LastPos FVector
+---@field BoxExtent FVector
+---@field MoveScene USceneComponent

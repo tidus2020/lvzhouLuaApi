@@ -1,0 +1,47 @@
+---@class ASyncOBDataActor:AActor
+---@field OnPlayerTakeDamage:fun(VictimKey:uint32,InstigatorKey:uint32,InFinalDamage:float)
+---@field OnRep_TotalPlayerOBFlowMap:fun()
+---@field OnRep_TotalPlayerOBUIDMap:fun()
+---@field OnPlayerRespawned:fun(PlayerKey:uint32,bIsAI:bool)
+---@field UpdateTotalPlayerListForEagleWatch:fun(IsEagleWatch:bool)
+---@field OnLoadKnockoutCameraCompleted:fun()
+---@field HandleOnGameStateInit:fun(GameState:ASTExtraGameStateBase)
+---@field OnRep_ObservedItemList_OnReplay:fun()
+---@field OnObservedPlayerAssistChangedDelegate__DelegateSignature:fun(Assists:int32)
+---@field OnObservedPlayerDamageAmountChangedDelegate__DelegateSignature:fun(DamageAmount:float)
+---@field ReplayObservedItemChangedDelegate__DelegateSignature:fun()
+---@field GetAllMultiItemList:fun():ULuaArrayHelper
+---@field GetMultiItemFromItemList:fun(ItemSpecifiedID:ULuaArrayHelper):ULuaArrayHelper
+---@field OnRep_ObservedItemList:fun()
+---@field GetNewestAirDropBoxPos:fun():FVector
+---@field OnRep_RefreshAirDropBox:fun()
+---@field SyncStopFirePlayers:fun(InPlayerList:ULuaArrayHelper)
+---@field SyncStartFirePlayers:fun(InPlayerList:ULuaArrayHelper)
+---@field OnRep_TotalPlayerWeatherMap:fun()
+---@field OnRep_RefreshTotalPlayers:fun()
+---@field OnRep_RouteSegmentList:fun()
+---@field TotalPlayers ULuaArrayHelper
+---@field TotalPlayerWeatherMap ULuaArrayHelper
+---@field AirDropBoxList ULuaArrayHelper
+---@field OBPlayerInfoList ULuaArrayHelper
+---@field OnReplayObservedItemChanged ULuaMulticastDelegateOnReplayObservedItemChanged
+---@field OnObservedPlayerDamageAmountChanged ULuaMulticastDelegateOnObservedPlayerDamageAmountChanged
+---@field OnObservedPlayerAssistChanged ULuaMulticastDelegateOnObservedPlayerAssistChanged
+---@field CacheObservedItemListOnReplay ULuaArrayHelper
+---@field CacheOBItemOnReplay FIncNetArrayNew
+---@field RouteSegmentData ULuaArrayHelper
+---@field RouteSegmentList ULuaMapHelper
+---@field TotalPlayerList ULuaArrayHelper
+---@field TotalPlayerList_SortedByTeamID ULuaArrayHelper
+---@field NearPlayerList ULuaArrayHelper
+---@field SameTeamPlayerList ULuaArrayHelper
+---@field TeamInfoMap ULuaMapHelper
+---@field bShowClubLogoInOB bool
+---@field EagleWatchDistance float
+---@field EagleWatchListLevel uint8
+---@field ReportedPlayers ULuaArrayHelper
+---@field WinOBLocalRecordInfo FTimerHandle
+---@field TotalPlayerOBUIDMap ULuaArrayHelper
+---@field TotalPlayerOBFlowMap ULuaArrayHelper
+---@field EmergencyCallerItemID int32
+---@field KnockoutCameraActorPath FString

@@ -1,0 +1,3 @@
+---@class UHomeGameModeActor_ChildActorRepCallback:UObject
+---@field OnChildActorRep:fun()
+---@field ListeningChildActorComponent UChildActorComponent

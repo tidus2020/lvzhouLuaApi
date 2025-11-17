@@ -1,0 +1,3 @@
+---@class EGT_LockPPType
+---@field GT_FPP int32
+---@field GT_TPP int32

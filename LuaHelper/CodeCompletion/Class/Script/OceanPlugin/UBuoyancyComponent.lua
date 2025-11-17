@@ -1,0 +1,19 @@
+---@class UBuoyancyComponent:UMovementComponent
+---@field OceanManager AOceanManager
+---@field MeshDensity float
+---@field FluidDensity float
+---@field FluidLinearDamping float
+---@field FluidAngularDamping float
+---@field VelocityDamper FVector
+---@field ClampMaxVelocity bool
+---@field MaxUnderwaterVelocity float
+---@field TestPointRadius float
+---@field TestPoints ULuaArrayHelper
+---@field PointDensityOverride ULuaArrayHelper
+---@field DrawDebugPoints bool
+---@field EnableStayUprightConstraint bool
+---@field StayUprightStiffness float
+---@field StayUprightDamping float
+---@field StayUprightDesiredRotation FRotator
+---@field EnableWaveForces bool
+---@field WaveForceMultiplier float

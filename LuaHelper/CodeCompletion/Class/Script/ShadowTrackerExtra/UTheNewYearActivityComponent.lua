@@ -1,0 +1,35 @@
+---@class UTheNewYearActivityComponent:UActorComponent
+---@field SendConcertStartEventToUI:fun(time_offset:float)
+---@field EnableStandbyAnim:fun(IsEnable:bool)
+---@field SetActorPositionWithoutCheck:fun(TargetPosition:FVector)
+---@field HideQTEUI:fun()
+---@field ChangeHeightCheck:fun(bIsCheck:bool)
+---@field StopActorMontage:fun(Character:AActor)
+---@field SpawnStarActor:fun()
+---@field ClientEndStarActivity:fun()
+---@field SendActivityResult:fun(Reson:FString)
+---@field ClientAsyncSequence:fun(CurrentSequenceTime:float,Index:int32,TriggerEventList:ULuaArrayHelper)
+---@field RequestAsyncSequence:fun(index:int32)
+---@field ClientRequestAsyncSequence:fun()
+---@field OnApplicationactivated:fun(IsActive:bool)
+---@field DropLastItem:fun()
+---@field PickUpOrDropItem:fun(IsPickUp:bool,ItemID:int32)
+---@field StartWTunnelFlying:fun(SubConfig:FTWindFlyingConfig)
+---@field ChangeCharacterGravity:fun(TargetGravity:float,FlyTime:float,JoystickSensitivity:float,LaunchVelocity:FVector)
+---@field RequestGameEnd:fun()
+---@field RPC_PossessNewYearActivityEvent:fun(EventType:ENewYearActivityEventType)
+---@field PossessNewYearActivityEvent:fun(EventType:ENewYearActivityEventType)
+---@field ReceiveNewYearActivityEvent:fun(EventType:ENewYearActivityEventType)
+---@field FallingVelocityZFactor float
+---@field bWTFlyingStart bool
+---@field WTFlyingLaunchVelocityZ float
+---@field bWTFlyingUp bool
+---@field WTFlyingUpDownVelocityZ float
+---@field StarActivityData FStarActivityData
+---@field ClientStarUIIndex int32
+---@field OnApplicationactivatedDelegate ULuaMulticastDelegateOnApplicationactivatedDelegate
+---@field OnRequestAsyncSequenceDelegate ULuaMulticastDelegateOnRequestAsyncSequenceDelegate
+---@field OnSetSequenceTimeDelegate ULuaMulticastDelegateOnSetSequenceTimeDelegate
+---@field OnSpawnActorDelegate ULuaMulticastDelegateOnSpawnActorDelegate
+---@field OnEndQTEDelegate ULuaMulticastDelegateOnEndQTEDelegate
+---@field OnEndStarDelegate ULuaMulticastDelegateOnEndStarDelegate

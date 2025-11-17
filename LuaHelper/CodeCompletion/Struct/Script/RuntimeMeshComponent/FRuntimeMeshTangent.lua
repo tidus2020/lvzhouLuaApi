@@ -1,0 +1,3 @@
+---@class FRuntimeMeshTangent
+---@field TangentX FVector
+---@field bFlipTangentY bool

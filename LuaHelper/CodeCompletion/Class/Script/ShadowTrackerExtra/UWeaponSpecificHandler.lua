@@ -1,0 +1,10 @@
+---@class UWeaponSpecificHandler:UWeaponLogicBaseComponent
+---@field GetAvailableBulletsNumInBackpack:fun():int32
+---@field GetBackpackItemHandle:fun():UItemHandleBase
+---@field ItemDefineID FItemDefineID
+---@field LogicSocket FName
+---@field AttachSocket FName
+---@field SurviveWeaponPropSlot ESurviveWeaponPropSlot
+---@field AIMinAttackDist float
+---@field AIMaxAttackDist float
+---@field AIAttackDist float

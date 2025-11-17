@@ -1,0 +1,5 @@
+---@class FDropItemRule
+---@field ItemDropPercent int32
+---@field ItemDropRuleStartID int32
+---@field ItemDropRuleEndID int32
+---@field ItemDropMode int32

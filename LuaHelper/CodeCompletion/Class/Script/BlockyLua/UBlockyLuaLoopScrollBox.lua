@@ -1,0 +1,5 @@
+---@class UBlockyLuaLoopScrollBox:UBlockyLuaLoopScrollBase
+---@field ScrollToItem:fun(Index:int32)
+---@field ItemSize float
+---@field Padding float
+---@field bAlignMagnetic bool

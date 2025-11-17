@@ -1,0 +1,2 @@
+---@class UWST_TextBlockStyle:UWigetSkinType
+---@field Value FTextBlockStyle

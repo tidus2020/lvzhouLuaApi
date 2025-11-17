@@ -1,0 +1,6 @@
+---@class EFatalDamageMaxKillStatus
+---@field ENormal int32
+---@field EFirstKill int32
+---@field ENewKill int32
+---@field EMaxKillerBeKilled int32
+---@field ENoExistMaxKiller int32

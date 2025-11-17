@@ -1,0 +1,5 @@
+---@class ULevelEditor2DSettings:UDeveloperSettings
+---@field bEnable2DWidget bool
+---@field bEnableSnapLayers bool
+---@field SnapAxis ELevelEditor2DAxis
+---@field SnapLayers ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class ESceneDepthPriorityGroup
+---@field SDPG_World int32
+---@field SDPG_Foreground int32
+---@field SDPG_MAX int32

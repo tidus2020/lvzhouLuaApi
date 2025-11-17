@@ -1,0 +1,4 @@
+---@class FSplicedTrainShapes
+---@field SplicedTrain ASTExtraSplicedTrain
+---@field ShapeLocalTrans ULuaArrayHelper
+---@field SunRoofShapeIndex int32

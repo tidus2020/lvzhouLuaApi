@@ -1,0 +1,7 @@
+---@class FAssetData
+---@field ObjectPath FName
+---@field PackageName FName
+---@field PackagePath FName
+---@field AssetName FName
+---@field AssetClass FName
+---@field AssetTags ULuaArrayHelper

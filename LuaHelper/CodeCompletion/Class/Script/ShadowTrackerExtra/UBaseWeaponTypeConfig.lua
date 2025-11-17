@@ -1,0 +1,2 @@
+---@class UBaseWeaponTypeConfig:UDataAsset
+---@field WeaponTypeIdArray ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FABF_ParticleUnit
+---@field ParticleAsset UParticleSystem
+---@field SocketName FName
+---@field bUseRelativeTransform bool
+---@field RelativeTransform FTransform

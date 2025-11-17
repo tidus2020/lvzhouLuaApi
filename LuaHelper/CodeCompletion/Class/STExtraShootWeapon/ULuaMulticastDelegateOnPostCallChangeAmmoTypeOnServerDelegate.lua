@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostCallChangeAmmoTypeOnServerDelegate
+---@field Add:fun(Callback:fun(AmmoID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AmmoID:int32),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class UBatchOperation_ModifyTag:UBatchOperationCommandlet
+---@field AddTags ULuaArrayHelper
+---@field RemoveTags ULuaArrayHelper

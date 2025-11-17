@@ -1,0 +1,68 @@
+---@class APlayerCameraManager:AActor
+---@field StopAllCameraAnims:fun(bImmediate:bool)
+---@field StopCameraAnimInst:fun(AnimInst:UCameraAnimInst,bImmediate:bool)
+---@field StopAllInstancesOfCameraAnim:fun(Anim:UCameraAnim,bImmediate:bool)
+---@field PlayCameraAnim:fun(Anim:UCameraAnim,Rate:float,Scale:float,BlendInTime:float,BlendOutTime:float,bLoop:bool,bRandomStartTime:bool,Duration:float,PlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator):UCameraAnimInst
+---@field SetManualCameraFade:fun(InFadeAmount:float,Color:FLinearColor,bInFadeAudio:bool)
+---@field StopCameraFade:fun()
+---@field StartCameraFade:fun(FromAlpha:float,ToAlpha:float,Duration:float,Color:FLinearColor,bShouldFadeAudio:bool,bHoldWhenFinished:bool)
+---@field StopAllCameraShakes:fun(bImmediately:bool)
+---@field StopAllInstancesOfCameraShake:fun(Shake:UClass,bImmediately:bool)
+---@field StopCameraShake:fun(ShakeInstance:UCameraShake,bImmediately:bool)
+---@field PlayCameraShakeWithWorldLocation:fun(ShakeClass:UClass,WorldLocation:FVector,Scale:float,PlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator):UCameraShake
+---@field PlayCameraShake:fun(ShakeClass:UClass,Scale:float,PlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator):UCameraShake
+---@field ClearCameraLensEffects:fun()
+---@field RemoveCameraLensEffect:fun(Emitter:AEmitterCameraLensEffectBase)
+---@field AddCameraLensEffect:fun(LensEffectEmitterClass:UClass):AEmitterCameraLensEffectBase
+---@field GetCameraLocation:fun():FVector
+---@field GetCameraRotation:fun():FRotator
+---@field UnlockFOV:fun()
+---@field SetFOV:fun(NewFOV:float)
+---@field GetFOVAngle:fun():float
+---@field RemoveCameraModifier:fun(ModifierToRemove:UCameraModifier):bool
+---@field FindCameraModifierByClass:fun(ModifierClass:UClass,bIncludeSuper:bool):UCameraModifier
+---@field AddNewCameraModifier:fun(ModifierClass:UClass):UCameraModifier
+---@field GetViewTarget:fun():AActor
+---@field SetCachedViewPOV:fun(Setup:bool)
+---@field GetOwningPlayerController:fun():APlayerController
+---@field BlueprintUpdateCamera:fun(CameraTarget:AActor,NewCameraLocation:FVector,NewCameraRotation:FRotator,NewCameraFOV:float):bool,FVector,FRotator,float
+---@field OnPhotographyMultiPartCaptureEnd:fun()
+---@field OnPhotographyMultiPartCaptureStart:fun()
+---@field OnPhotographySessionEnd:fun()
+---@field OnPhotographySessionStart:fun()
+---@field PhotographyCameraModify:fun(NewCameraLocation:FVector,PreviousCameraLocation:FVector,OriginalCameraLocation:FVector,ResultCameraLocation:FVector):FVector
+---@field PCOwner APlayerController
+---@field TransformComponent USceneComponent
+---@field DefaultFOV float
+---@field DefaultOrthoWidth float
+---@field DefaultAspectRatio float
+---@field CameraCache FCameraCacheEntry
+---@field LastFrameCameraCache FCameraCacheEntry
+---@field ViewTarget FTViewTarget
+---@field PendingViewTarget FTViewTarget
+---@field CachedViewPOV FMinimalViewInfo
+---@field ModifierList ULuaArrayHelper
+---@field DefaultModifiers ULuaArrayHelper
+---@field FreeCamDistance float
+---@field FreeCamOffset FVector
+---@field ViewTargetOffset FVector
+---@field CameraLensEffects ULuaArrayHelper
+---@field CachedCameraShakeMod UCameraModifier_CameraShake
+---@field AnimInstPool UCameraAnimInst
+---@field PostProcessBlendCache ULuaArrayHelper
+---@field ActiveAnims ULuaArrayHelper
+---@field FreeAnims ULuaArrayHelper
+---@field AnimCameraActor ACameraActor
+---@field bIsOrthographic uint8
+---@field bDefaultConstrainAspectRatio uint8
+---@field bUseClientSideCameraUpdates uint8
+---@field bGameCameraCutThisFrame uint8
+---@field SendServerUpdateCameraInterval float
+---@field ViewPitchMin float
+---@field ViewPitchMax float
+---@field ViewYawMin float
+---@field ViewYawMax float
+---@field ViewRollMin float
+---@field ViewRollMax float
+---@field BaseCamAnimTrans FTransform
+---@field NotifyCameraActor ACameraActor

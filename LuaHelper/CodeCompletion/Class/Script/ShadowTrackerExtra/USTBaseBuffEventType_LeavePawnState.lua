@@ -1,0 +1,2 @@
+---@class USTBaseBuffEventType_LeavePawnState:USTBaseBuffEventType
+---@field PawnStates ULuaArrayHelper

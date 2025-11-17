@@ -1,0 +1,4 @@
+---@class EEscapeModePlayerType
+---@field NONE int32
+---@field BOSS int32
+---@field SOLDIER int32

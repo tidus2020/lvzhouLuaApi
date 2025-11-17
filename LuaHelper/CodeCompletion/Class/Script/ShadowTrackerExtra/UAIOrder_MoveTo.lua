@@ -1,0 +1,3 @@
+---@class UAIOrder_MoveTo:UAIOrder
+---@field Position FVector
+---@field MaxTime float

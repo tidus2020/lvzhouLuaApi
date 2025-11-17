@@ -1,0 +1,13 @@
+---@class FMeleeAttackExtractData
+---@field MontageTotalTime float
+---@field OriginSampleRate float
+---@field ComboJumpEnableTime float
+---@field ComboJumpDisableTime float
+---@field ActualDamageFrameTime float
+---@field ApplyDamageEnableTime float
+---@field ApplyDamageDisableTime float
+---@field ChargeJumpEnableTime float
+---@field ShapeRelativeToRootsFrames ULuaArrayHelper
+---@field ShapeRadiusList ULuaArrayHelper
+---@field DamageSampleRate float
+---@field DamageFrameSocketRelativeToRoots ULuaMapHelper

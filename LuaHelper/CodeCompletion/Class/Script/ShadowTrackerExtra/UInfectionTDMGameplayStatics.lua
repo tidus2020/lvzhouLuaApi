@@ -1,0 +1,3 @@
+---@class UInfectionTDMGameplayStatics:UBlueprintFunctionLibrary
+---@field IsSameInfectionTDMCamp fun(A:AActor,B:AActor):bool
+---@field GetInfectionTDMCampMaskFilter fun(Actor:AActor):uint8

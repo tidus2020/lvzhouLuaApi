@@ -1,0 +1,3 @@
+---@class FLODRecipeSettings
+---@field NumLODs int32
+---@field PerLODSettings ULuaArrayHelper

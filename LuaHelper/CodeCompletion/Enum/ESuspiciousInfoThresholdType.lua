@@ -1,0 +1,17 @@
+---@class ESuspiciousInfoThresholdType
+---@field ESusThresHold_ToLobby int32
+---@field ESusThresHold_ToRecord int32
+---@field ESusThresHold_ToPunish int32
+---@field ESusThresHold_ToPunish2 int32
+---@field ESusThresHold_ToPunish3 int32
+---@field ESusThresHold_ToXpCall int32
+---@field ESusThresHold_ToLobbyRestrict int32
+---@field ESusThresHold_ToRecordRestrict int32
+---@field ESusThresHold_ToPunishRestrict int32
+---@field ESusThresHold_ToPunish2Restrict int32
+---@field ESusThresHold_ToPunish3Restrict int32
+---@field ESusThresHold_ToXpCallRestrict int32
+---@field ESusThresHold_ToPunishExtremelyRestrict int32
+---@field ESusThresHold_ToSkynet int32
+---@field ESusThresHold_ToSkynetRestrict int32
+---@field ESusThresHold_Max int32

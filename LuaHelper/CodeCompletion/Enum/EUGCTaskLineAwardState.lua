@@ -1,0 +1,4 @@
+---@class EUGCTaskLineAwardState
+---@field Lock int32 @ 任务线奖励状态枚举
+---@field NotClaimed int32 @ 任务线奖励状态枚举
+---@field HasClaimed int32 @ 任务线奖励状态枚举

@@ -1,0 +1,14 @@
+---@class AJumpPad:AActor
+---@field BP_OnGameStateChanged:fun(InNewGameState:FName)
+---@field OnGameStateChanged:fun(InNewGameState:FName)
+---@field CheckGameStateChangeEventBind:fun()
+---@field ForceStopAll:fun()
+---@field RemovePlayer:fun(NewChar:ACharacter)
+---@field AddPlayer:fun(NewChar:ACharacter)
+---@field CalculateJumpVelocity:fun(JumpActor:AActor):FVector
+---@field SceneRoot USceneComponent
+---@field JumpTarget FVector
+---@field JumpTime float
+---@field bMaintainVelocity bool
+---@field bJumpToAbsoluteLocation bool
+---@field PendingJumpActors ULuaArrayHelper

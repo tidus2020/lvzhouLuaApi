@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateWeaponEquipAttachment
+---@field Add:fun(Callback:fun(weapon:ASTExtraShootWeapon,type:EWeaponAttachmentSocketType,bEquip:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(weapon:ASTExtraShootWeapon,type:EWeaponAttachmentSocketType,bEquip:bool),DelegateWrapper:UObject)

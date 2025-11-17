@@ -1,0 +1,8 @@
+---@class UParticleModuleLocationEmitter:UParticleModuleLocationBase
+---@field EmitterName FName
+---@field SelectionMethod ELocationEmitterSelectionMethod
+---@field InheritSourceVelocity uint8
+---@field InheritSourceVelocityScale float
+---@field bInheritSourceRotation uint8
+---@field InheritSourceRotationScale float
+---@field bApplySourceOrbitOffset uint8

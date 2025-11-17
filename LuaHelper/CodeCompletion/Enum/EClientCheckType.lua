@@ -1,0 +1,4 @@
+---@class EClientCheckType
+---@field None int32
+---@field SoftLevelSequence int32
+---@field ActivityUIInfo int32

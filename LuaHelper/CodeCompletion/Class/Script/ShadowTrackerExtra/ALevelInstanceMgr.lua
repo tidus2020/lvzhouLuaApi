@@ -1,0 +1,16 @@
+---@class ALevelInstanceMgr:AActor
+---@field GetLevelShortName fun(InLevel:ULevel):FString
+---@field GetLevelPackageName fun(InLevel:ULevel):FString
+---@field PrintInstanceLevels:fun()
+---@field PrintWorldStreamingLevels:fun()
+---@field IsLevelInstanceActive:fun(InInfo:FLevelInstanceInfo):bool
+---@field CheckLevelInfo:fun(InInfo:FLevelInstanceInfo)
+---@field FindOrCreateLevelInstance:fun(InInfo:FLevelInstanceInfo):ULevelStreamingKismet
+---@field FindLevelInstance:fun(InInfo:FLevelInstanceInfo):ULevelStreamingKismet
+---@field GenerateUniqueName fun(LevelName:FString):FString,FString
+---@field RemoveLevelInstances:fun(InInfos:ULuaArrayHelper)
+---@field ToggleLevelInstances:fun(InInfos:ULuaArrayHelper,bActive:bool,bFlush:bool)
+---@field ToggleLevelInstance:fun(InInfo:FLevelInstanceInfo,bActive:bool,bFlush:bool)
+---@field Get fun(WorldContextObject:UObject):ALevelInstanceMgr
+---@field LevelInstanceAddedToWorld ULuaMulticastDelegateLevelInstanceAddedToWorld
+---@field LevelInstanceRemovedFromWorld ULuaMulticastDelegateLevelInstanceRemovedFromWorld

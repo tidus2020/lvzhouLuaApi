@@ -1,0 +1,4 @@
+---@class UTransformTangYongGlobalData:UDsGlobalNetAlienationData
+---@field ResetPlayerLaunchCD:fun(InPlayerKey:int64)
+---@field PlayerEnterLaunchCD:fun(InPlayerKey:int64,TotalTime:float,FinishedTime:float)
+---@field PlayerLaunchCDMap ULuaMapHelper

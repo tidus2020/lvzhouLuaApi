@@ -1,0 +1,3 @@
+---@class ULuaLog:UObject
+---@field SetReportCrashSightType fun(ExType:FString,bEnable:bool)
+---@field OnLuaException fun(StackType:ECallStackType,ExType:FString,ExMsg:FString,ExInfo:FString,bReport:bool)

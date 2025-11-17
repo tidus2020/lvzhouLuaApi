@@ -1,0 +1,4 @@
+---@class ESceneCapturePrimitiveRenderMode
+---@field PRM_LegacySceneCapture int32
+---@field PRM_RenderScenePrimitives int32
+---@field PRM_UseShowOnlyList int32

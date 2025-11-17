@@ -1,0 +1,35 @@
+---@class AAirDropPlane:AFlightVehicle
+---@field GetFirstDroppingLoc:fun():FVector
+---@field GetDropStrategyArray:fun():ULuaArrayHelper
+---@field CheckShowAirDropTipOnServer:fun()
+---@field GetDropStrategy:fun():UDropStuffStrategy
+---@field SetDropStrategy:fun(Strategy:UDropStuffStrategy)
+---@field OnRep_AirDropOrder:fun()
+---@field OnRep_FlyingParams:fun()
+---@field ShowAirDropTip:fun(TipID:int32)
+---@field SetOrder:fun(Order:FAirDropOrder)
+---@field FlyingParam FFlyingParam
+---@field OverrideFlyingSpeed float
+---@field DroppingStuffLocation FVector
+---@field DroppingSpeed float
+---@field LifeSpanAfterDrop float
+---@field LifeSpanDrawAirDropPath float
+---@field AirDropIconID int32
+---@field AirDropMarkDistance int32
+---@field AirDropOrder FAirDropOrder
+---@field DropStrategyArray ULuaArrayHelper
+---@field DropStrategy UDropStuffStrategy
+---@field PMComp UProjectileMovementComponent
+---@field CustomActorMoveComp UCustomActorMoveComponent
+---@field CustomActorMoveRepTime float
+---@field CustomActorMoveJumpIntervalTime float
+---@field CustomActorMoveScaleRange FVector2D
+---@field CustomActorMoveDistance float
+---@field GSB AGameStateBase
+---@field AirDropMarkIds ULuaArrayHelper
+---@field bIsAirDropPlane bool
+---@field SnowAearDistance float
+---@field OnPlaneNearSnowArea ULuaMulticastDelegateOnPlaneNearSnowArea
+---@field AirDropPlaneID int32
+---@field PlaneSpawnTime float
+---@field IsFlareGunAirDrop bool

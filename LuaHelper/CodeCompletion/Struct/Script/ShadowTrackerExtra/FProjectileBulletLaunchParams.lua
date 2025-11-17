@@ -1,0 +1,7 @@
+---@class FProjectileBulletLaunchParams
+---@field Speed float
+---@field Trans FTransform
+---@field OwningWeapon AActor
+---@field Instigator AActor
+---@field ShootID uint32
+---@field ExtraData FString

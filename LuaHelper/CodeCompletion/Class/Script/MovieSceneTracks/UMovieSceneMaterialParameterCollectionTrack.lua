@@ -1,0 +1,2 @@
+---@class UMovieSceneMaterialParameterCollectionTrack:UMovieSceneMaterialTrack
+---@field MPC UMaterialParameterCollection

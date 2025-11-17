@@ -1,0 +1,14 @@
+---@class UAIPriorityChooseTargetComponent:UAIAbilityComponent
+---@field ViewInfoConfig ULuaArrayHelper
+---@field LockOnTargetTime float
+---@field bLockOnTargetCheckInViewRange bool
+---@field bLockOnTargetCheckVisibile bool
+---@field bIgnoreAIMonster bool
+---@field bIgnoreParentCheckVisible bool
+---@field VisibilityTraceChannel ECollisionChannel
+---@field VisibilityTraceOwnerOffset FVector
+---@field VisibilityTraceTargetOffset FVector
+---@field VisibilityTraceTargetOffsetOverride ULuaArrayHelper
+---@field PriorityChooseConfig ULuaArrayHelper
+---@field LastTargetChooseConfig UPriorityChooseTargetConfig
+---@field TargetPriorityList ULuaArrayHelper

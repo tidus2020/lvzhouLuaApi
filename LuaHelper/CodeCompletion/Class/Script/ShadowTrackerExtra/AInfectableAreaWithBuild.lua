@@ -1,0 +1,38 @@
+---@class AInfectableAreaWithBuild:AVNInfectableArea
+---@field GetDamageableGameObjectType:fun():ULuaArrayHelper
+---@field OnBuildingActorDamaged:fun(health:float)
+---@field HandleBuildingTakeAnyDamage:fun(DamagedActor:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field DamageableGameObjectTypeList ULuaArrayHelper
+---@field WorldSnapSetup FBuildingActorWorldSnapSetup
+---@field bDeadAsShit bool
+---@field bImmuneToTeammate bool
+---@field bShouldSnapToWorldGrid bool
+---@field ReturnRate float
+---@field ProhibitedActorTemplateList ULuaArrayHelper
+---@field ProhibitedActorTags ULuaArrayHelper
+---@field ProhibitedComponentTags ULuaArrayHelper
+---@field PickLocationIgnoreActorTags ULuaArrayHelper
+---@field PickLocationIgnoreComponentTags ULuaArrayHelper
+---@field bIsOverlapIgnoreOwner bool
+---@field OverlapIgnoreActorTags ULuaArrayHelper
+---@field OverlapIgnoreComponentTags ULuaArrayHelper
+---@field CanBuildUnderWater bool
+---@field bEnableUnderWaterDetection bool
+---@field VisibilitySkipTypes ULuaArrayHelper
+---@field UnderWaterMaxBuildDepth float
+---@field DestroyedParticleTransformOffset FTransform
+---@field PreBuildingEffectPath FSoftObjectPath
+---@field PreBuildingEffectOffset FTransform
+---@field DestroyBuildingEffectPath FSoftObjectPath
+---@field PlacementBoxCenter FVector
+---@field PlacementBoxExtent FVector
+---@field Health float
+---@field TraceStartOffset FVector
+---@field MaxDeviation float
+---@field MaxTraceDepth float
+---@field bDoQuadTrace bool
+---@field bCollisionChannelCheck bool
+---@field AttachSocket FName
+---@field CheckCollisionChannel ECollisionChannel
+---@field CheckCollisionRespon ULuaMapHelper
+---@field ConstructingMode EBuildingActorConstructingMode

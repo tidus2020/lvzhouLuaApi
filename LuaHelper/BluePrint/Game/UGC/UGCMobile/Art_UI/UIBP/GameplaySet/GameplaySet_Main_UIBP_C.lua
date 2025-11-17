@@ -1,0 +1,18 @@
+---@class GameplaySet_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field Button_help UNewButton
+---@field CanvasPanel_Close UCanvasPanel
+---@field CanvasPanel_Navigation UCanvasPanel
+---@field CanvasPanel_SubTab UCanvasPanel
+---@field GameplaySet_HelpTips_UIBP GameplaySet_HelpTips_UIBP_C
+---@field NewButton_Close UNewButton
+---@field NewButton_Save UNewButton
+---@field ReuseList2_Navigation ReuseList2_C
+---@field ReuseList2_SubTab ReuseList2_C
+---@field ReuseList_Btn ReuseList2_C
+---@field ScaleBox_IPX UScaleBox
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCMobileDetailViewScrollWidget UGCMobileDetailViewScrollWidget_C
+---@field WidgetSwitcher_Detail UWidgetSwitcher
+---@field WidgetSwitcher_Save UWidgetSwitcher

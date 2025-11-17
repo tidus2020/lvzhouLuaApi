@@ -1,0 +1,5 @@
+---@class UAvatarDynamicCacheDefaultStrategy:UAvatarDynamicCacheStrategy
+---@field CheckUniqueCacheTrigger:fun(InAvatarCompObj:UObject)
+---@field CacheTargetObj UObject
+---@field DynamicCacheHandleMap ULuaMapHelper
+---@field DynamicCacheRenderResMap ULuaMapHelper

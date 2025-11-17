@@ -1,0 +1,2 @@
+---@class USAUCondition_Not:USubAnimUpdateCondition
+---@field SubCondition USubAnimUpdateCondition

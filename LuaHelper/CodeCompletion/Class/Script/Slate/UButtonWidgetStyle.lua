@@ -1,0 +1,2 @@
+---@class UButtonWidgetStyle:USlateWidgetStyleContainerBase
+---@field ButtonStyle FButtonStyle

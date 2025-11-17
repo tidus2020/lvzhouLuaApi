@@ -1,0 +1,2 @@
+---@class FCustomCndIns
+---@field Cnd UCustomCondition

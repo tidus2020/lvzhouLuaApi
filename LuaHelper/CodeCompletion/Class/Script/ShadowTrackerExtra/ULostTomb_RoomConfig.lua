@@ -1,0 +1,6 @@
+---@class ULostTomb_RoomConfig:UDataAsset
+---@field MiniMapConfig FLostTomb_MiniMapConfig
+---@field RoomSize FVector2D
+---@field RoomData ULuaArrayHelper
+---@field GroupConfig ULuaMapHelper
+---@field CacheData ULuaMapHelper

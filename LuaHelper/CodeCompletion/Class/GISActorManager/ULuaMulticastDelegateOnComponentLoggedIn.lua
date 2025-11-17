@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentLoggedIn
+---@field Add:fun(Callback:fun(InNewComponent:UGISActorComponentBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InNewComponent:UGISActorComponentBase),DelegateWrapper:UObject)

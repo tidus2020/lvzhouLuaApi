@@ -1,0 +1,2 @@
+---@class FUGCWeaponAttachmentsTableExtraSource_ExtraSourceItemId
+---@field SourceItemId int32

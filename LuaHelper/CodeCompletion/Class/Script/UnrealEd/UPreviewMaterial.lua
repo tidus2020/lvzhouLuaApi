@@ -1,0 +1,1 @@
+---@class UPreViewMaterial:UMaterial

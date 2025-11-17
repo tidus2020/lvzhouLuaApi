@@ -1,0 +1,9 @@
+---@class FSingleMeshSocketInfo
+---@field bSk bool
+---@field SocketName FName
+---@field BoneName FName
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field RelativeScale FVector
+---@field Tag FString
+---@field bForceAlwaysAnimated bool

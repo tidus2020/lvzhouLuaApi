@@ -1,0 +1,3 @@
+---@class UParticleModuleAcceleration:UParticleModuleAccelerationBase
+---@field Acceleration FRawDistributionVector
+---@field bApplyOwnerScale uint8

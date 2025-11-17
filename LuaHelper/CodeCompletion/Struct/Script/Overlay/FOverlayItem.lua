@@ -1,0 +1,5 @@
+---@class FOverlayItem
+---@field StartTime FTimespan
+---@field EndTime FTimespan
+---@field Text FString
+---@field Position FVector2D

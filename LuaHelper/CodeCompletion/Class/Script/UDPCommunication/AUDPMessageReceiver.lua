@@ -1,0 +1,8 @@
+---@class AUDPMessageReceiver:AActor
+---@field InitializeReceiver:fun(RemoteAddressIP:FString,RemoteAddressPort:int32):bool
+---@field DefaultIP FString
+---@field DefaultPort int32
+---@field DefaultServerPort int32
+---@field DefaultSocketName FString
+---@field DefaultBufferSize int32
+---@field CurrentPort int32

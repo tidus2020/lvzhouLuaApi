@@ -1,0 +1,2 @@
+---@class FAnimNode_SingleNode
+---@field SourcePose FPoseLink

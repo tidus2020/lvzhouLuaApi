@@ -1,0 +1,6 @@
+---@class USTBuildingOcclusionPointComponent:USceneComponent
+---@field QueryFloorExtent FVector
+---@field HorizontalAngle float
+---@field VerticalAngle float
+---@field bOpenDebugDraw bool
+---@field bOpenDebugDrawAngle bool

@@ -1,0 +1,3 @@
+---@class FUGCMobileMotionWaitHandleEvent
+---@field MotionStartTime float
+---@field WaitHandleEvent ULuaArrayHelper

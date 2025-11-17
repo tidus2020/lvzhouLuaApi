@@ -1,0 +1,2 @@
+---@class BP_buggy_BattleItemHandle_Default_C:UBackpackVehicleHandle
+---@field PS_EngineStartEffect FParticleSoftWrapper

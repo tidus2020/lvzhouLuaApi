@@ -1,0 +1,1 @@
+---@class UNewFPPAnimFMObj_Shoveling:USTExtraAnimFMObj_Shoveling

@@ -1,0 +1,4 @@
+---@class UBTDecorator_Loop:UBTDecorator
+---@field NumLoops int32
+---@field bInfiniteLoop bool
+---@field InfiniteLoopTimeoutTime float

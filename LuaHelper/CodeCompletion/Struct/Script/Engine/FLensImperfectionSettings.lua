@@ -1,0 +1,4 @@
+---@class FLensImperfectionSettings
+---@field DirtMask UTexture
+---@field DirtMaskIntensity float
+---@field DirtMaskTint FLinearColor

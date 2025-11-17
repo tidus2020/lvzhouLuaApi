@@ -1,0 +1,8 @@
+---@class UUGCFloatingVehicleComponent:UUGCVehicleComponent
+---@field SetBoostModifier:fun(AttrName:FName,Value:float)
+---@field SetMaxRotationYawAngle:fun(AttrName:FName,Value:float)
+---@field SetBackwardForceScale:fun(AttrName:FName,Value:float)
+---@field SetStartAccelerationRate:fun(AttrName:FName,Value:float)
+---@field SetMaxAcceleration:fun(AttrName:FName,Value:float)
+---@field SetMaxVelocity:fun(AttrName:FName,Value:float)
+---@field FloatingMovementComponent USTExtraFloatingVehicleMovementComponent

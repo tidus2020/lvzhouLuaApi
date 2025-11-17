@@ -1,0 +1,8 @@
+---@class FAutoSwitchDSPipeline
+---@field State EAutoSwitchDSState
+---@field Message FString
+---@field TimeInterval float
+---@field Collector UAutoSwitchDSCollector
+---@field Filter UAutoSwitchDSFilter
+---@field Executor UAutoSwitchDSExecutor
+---@field Timer float

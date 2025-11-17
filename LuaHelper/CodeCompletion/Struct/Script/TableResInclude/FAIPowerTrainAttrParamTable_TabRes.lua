@@ -1,0 +1,3 @@
+---@class FAIPowerTrainAttrParamTable_TabRes
+---@field ID int32
+---@field Value_f float

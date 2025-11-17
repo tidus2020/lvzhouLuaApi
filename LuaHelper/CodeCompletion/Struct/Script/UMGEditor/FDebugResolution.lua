@@ -1,0 +1,5 @@
+---@class FDebugResolution
+---@field Width int32
+---@field Height int32
+---@field Description FString
+---@field Color FLinearColor

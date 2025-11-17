@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnItemHandleListLoadedFinishedWithWeaponDelegate
+---@field Add:fun(Callback:fun(InWeapon:ASTExtraWeapon,InItemHandleList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InWeapon:ASTExtraWeapon,InItemHandleList:ULuaArrayHelper),DelegateWrapper:UObject)

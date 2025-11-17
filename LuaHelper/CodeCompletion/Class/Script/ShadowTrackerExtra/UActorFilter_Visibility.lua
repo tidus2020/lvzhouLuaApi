@@ -1,0 +1,7 @@
+---@class UActorFilter_Visibility:UActorFilter
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field bTraceEyes uint8
+---@field bTraceChannel uint8
+---@field BlockChannel ECollisionChannel
+---@field BlockObjectTypes ULuaArrayHelper
+---@field MultiTestGrid FIntPoint

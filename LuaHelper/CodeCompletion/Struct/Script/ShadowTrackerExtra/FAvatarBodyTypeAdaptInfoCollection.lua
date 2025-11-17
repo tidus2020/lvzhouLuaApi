@@ -1,0 +1,2 @@
+---@class FAvatarBodyTypeAdaptInfoCollection
+---@field BodyTypeAdaptInfoMap ULuaMapHelper

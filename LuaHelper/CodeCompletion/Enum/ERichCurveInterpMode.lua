@@ -1,0 +1,5 @@
+---@class ERichCurveInterpMode
+---@field RCIM_Linear int32
+---@field RCIM_Constant int32
+---@field RCIM_Cubic int32
+---@field RCIM_None int32

@@ -1,0 +1,3 @@
+---@class UUGCLuaInterface:UInterface
+---@field GetChildrenToBind:fun(ObjectToBind:ULuaArrayHelper):ULuaArrayHelper
+---@field HadLuaBind:fun():bool

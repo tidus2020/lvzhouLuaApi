@@ -1,0 +1,5 @@
+---@class FSubmixEffectEQBand
+---@field Frequency float
+---@field Bandwidth float
+---@field GainDb float
+---@field bEnabled uint8

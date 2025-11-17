@@ -1,0 +1,3 @@
+---@class FInGameWidgetData
+---@field GameWidgetConfig FGameWidgetConfig
+---@field WidgetMountData FWidgetMountData

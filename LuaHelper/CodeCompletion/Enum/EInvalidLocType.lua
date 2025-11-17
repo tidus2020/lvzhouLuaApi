@@ -1,0 +1,7 @@
+---@class EInvalidLocType
+---@field NoReason int32
+---@field PawnBlock int32
+---@field PlatformBlock int32
+---@field SceneBlock int32
+---@field BeyongArea int32
+---@field PlatformFloating int32

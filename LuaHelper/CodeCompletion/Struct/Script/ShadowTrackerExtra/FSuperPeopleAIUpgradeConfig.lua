@@ -1,0 +1,3 @@
+---@class FSuperPeopleAIUpgradeConfig
+---@field UpgradeTime float
+---@field UpgradeItemList ULuaArrayHelper

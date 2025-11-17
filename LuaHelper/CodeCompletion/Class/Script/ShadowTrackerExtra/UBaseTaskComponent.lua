@@ -1,0 +1,25 @@
+---@class UBaseTaskComponent:UActorComponent
+---@field FetchSpecifiedAreaIDByCache:fun(PlayerLocation:FVector):int32
+---@field IsCacheAreaParam:fun():bool
+---@field GetMapName:fun():FString
+---@field IsInSpecifiedArea:fun(PlayerLocation:FVector,outAreaAnchorsStr:FString,InMapName:FString,InTargetName:FString,AreaID:int32):bool
+---@field GetTaskParamsFromDataTable:fun(InTaskID:int32,outMainConditionParam:FString,outTargetProcess:int32):bool,FString,int32
+---@field GetTaskAreaIDFromDataTable:fun(InPlayerLocation:FVector):int32
+---@field GetLandLocIDFromDataTable:fun(InTargetName:FString):int32
+---@field GetTaskSubTypeFromDataTable:fun(InTaskID:int32):int32
+---@field ReportTaskAndSpecialCollection:fun(TaskType:ETaskType,TaskID:int32,Process:int32)
+---@field FireEvent:fun(TaskEventType:ETaskEventType,param:int32,ExtMsg:FString)
+---@field GetTriggerObject:fun(InTaskID:int32):UUAETriggerObject
+---@field IsSpecialPickItem:fun(InItemID:int32):bool
+---@field IsTriggerActive:fun(InTaskID:int32):bool
+---@field DeactiveCondition:fun(InTaskConditionType:ETaskConditionType,InDataSource:UVariableSet)
+---@field ActiveCondition:fun(InTaskConditionType:ETaskConditionType,InDataSource:UVariableSet)
+---@field AddTrigger:fun(TaskType:ETaskType,TaskID:int32,Process:int32,Ext_Info:FString):bool
+---@field CreateTriggerObject:fun(TaskType:ETaskType,TaskID:int32):UUAETriggerObject_Task
+---@field GetOwningPlayerName:fun():FString
+---@field OwningPC ASTExtraPlayerController
+---@field OwningPlayerName FString
+---@field TaskTriggerObjects ULuaArrayHelper
+---@field TriggerEvents ULuaMapHelper
+---@field AreaParamCache ULuaMapHelper
+---@field LastAreaID int32

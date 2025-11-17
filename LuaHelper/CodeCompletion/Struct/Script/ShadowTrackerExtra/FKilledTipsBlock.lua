@@ -1,0 +1,5 @@
+---@class FKilledTipsBlock
+---@field damageType EDamageType
+---@field attackerName FString
+---@field WeaponName FString
+---@field DeadName FString

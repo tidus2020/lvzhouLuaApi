@@ -1,0 +1,5 @@
+---@class FMatVehicleStateSelector
+---@field MatResourceReference UMaterialInterface
+---@field MatSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field MatchBuffList ULuaArrayHelper

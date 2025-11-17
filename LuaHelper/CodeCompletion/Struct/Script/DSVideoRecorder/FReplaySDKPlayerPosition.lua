@@ -1,0 +1,7 @@
+---@class FReplaySDKPlayerPosition
+---@field world_pos_x float
+---@field world_pos_y float
+---@field world_pos_z float
+---@field yaw float
+---@field roll float
+---@field pitch float

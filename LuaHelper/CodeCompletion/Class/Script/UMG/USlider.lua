@@ -1,0 +1,24 @@
+---@class USlider:UWidget
+---@field SetSliderHandleColor:fun(InValue:FLinearColor)
+---@field SetSliderBarColor:fun(InValue:FLinearColor)
+---@field SetStepSize:fun(InValue:float)
+---@field SetLocked:fun(InValue:bool)
+---@field SetIndentHandle:fun(InValue:bool)
+---@field SetValue:fun(InValue:float)
+---@field GetValue:fun():float
+---@field Value float
+---@field ValueDelegate ULuaDelegateValueDelegate
+---@field WidgetStyle FSliderStyle
+---@field Orientation EOrientation
+---@field SliderBarColor FLinearColor
+---@field SliderHandleColor FLinearColor
+---@field IndentHandle bool
+---@field Locked bool
+---@field StepSize float
+---@field IsFocusable bool
+---@field SupportClickChange bool
+---@field OnMouseCaptureBegin ULuaMulticastDelegateOnMouseCaptureBegin
+---@field OnMouseCaptureEnd ULuaMulticastDelegateOnMouseCaptureEnd
+---@field OnControllerCaptureBegin ULuaMulticastDelegateOnControllerCaptureBegin
+---@field OnControllerCaptureEnd ULuaMulticastDelegateOnControllerCaptureEnd
+---@field OnValueChanged ULuaMulticastDelegateOnValueChanged

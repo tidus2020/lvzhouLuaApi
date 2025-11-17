@@ -1,0 +1,3 @@
+---@class ENewbieGuideType
+---@field Op int32
+---@field Rule int32

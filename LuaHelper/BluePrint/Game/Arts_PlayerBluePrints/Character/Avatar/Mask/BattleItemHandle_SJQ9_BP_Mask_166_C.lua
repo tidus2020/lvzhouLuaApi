@@ -1,0 +1,1 @@
+---@class BattleItemHandle_SJQ9_BP_Mask_166_C:BattleItemHandle_AvatarBP_C

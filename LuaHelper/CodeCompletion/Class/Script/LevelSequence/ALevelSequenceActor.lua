@@ -1,0 +1,28 @@
+---@class ALevelSequenceActor:AActor
+---@field SetOwnCharacter:fun(Actor:AActor)
+---@field ReceiveInitailizePlayer:fun()
+---@field UGCRemoveBinding:fun(Actor:AActor,TrackName:FString):FMovieSceneObjectBindingID
+---@field UGCAddBinding:fun(Actor:AActor,TrackName:FString):FMovieSceneObjectBindingID
+---@field ResetBindings:fun()
+---@field ResetBinding:fun(Binding:FMovieSceneObjectBindingID)
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Actor:AActor)
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Actor:AActor,bAllowBindingsFromAsset:bool)
+---@field SetBinding:fun(Binding:FMovieSceneObjectBindingID,Actors:ULuaArrayHelper,bAllowBindingsFromAsset:bool)
+---@field SetEventReceivers:fun(AdditionalReceivers:ULuaArrayHelper)
+---@field SetSequence:fun(InSequence:ULevelSequence)
+---@field GetSequence:fun(bLoad:bool,bInitializePlayer:bool):ULevelSequence
+---@field bAutoPlay bool
+---@field PlaybackSettings FMovieSceneSequencePlaybackSettings
+---@field SequencePlayer ULevelSequencePlayer
+---@field LevelSequence FSoftObjectPath
+---@field TempLevelSequence ULevelSequence
+---@field AdditionalEventReceivers ULuaArrayHelper
+---@field BurnInOptions ULevelSequenceBurnInOptions
+---@field BindingOverrides UMovieSceneBindingOverrides
+---@field bReduceFrequency bool
+---@field ReduceFrameCount int32
+---@field IgnoreFrameTolerance float
+---@field bOverrideInstanceData uint8
+---@field DefaultInstanceData UObject
+---@field BurnInInstance ULevelSequenceBurnIn
+---@field OwnCharacter AActor

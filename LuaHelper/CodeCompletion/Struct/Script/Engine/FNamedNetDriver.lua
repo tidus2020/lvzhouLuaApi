@@ -1,0 +1,2 @@
+---@class FNamedNetDriver
+---@field NetDriver UNetDriver

@@ -1,0 +1,4 @@
+---@class EBuildingMode
+---@field OutsideAndInside int32
+---@field InsideOnly int32
+---@field Custom int32

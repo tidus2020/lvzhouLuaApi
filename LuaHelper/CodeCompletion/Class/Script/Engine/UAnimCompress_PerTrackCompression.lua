@@ -1,0 +1,22 @@
+---@class UAnimCompress_PerTrackCompression:UAnimCompress_RemoveLinearKeys
+---@field MaxZeroingThreshold float
+---@field MaxPosDiffBitwise float
+---@field MaxAngleDiffBitwise float
+---@field MaxScaleDiffBitwise float
+---@field AllowedRotationFormats ULuaArrayHelper
+---@field AllowedTranslationFormats ULuaArrayHelper
+---@field AllowedScaleFormats ULuaArrayHelper
+---@field bResampleAnimation uint8
+---@field ResampledFramerate float
+---@field MinKeysForResampling int32
+---@field bUseAdaptiveError uint8
+---@field bUseOverrideForEndEffectors uint8
+---@field TrackHeightBias int32
+---@field ParentingDivisor float
+---@field ParentingDivisorExponent float
+---@field bUseAdaptiveError2 uint8
+---@field RotationErrorSourceRatio float
+---@field TranslationErrorSourceRatio float
+---@field ScaleErrorSourceRatio float
+---@field MaxErrorPerTrackRatio float
+---@field PerturbationProbeSize float

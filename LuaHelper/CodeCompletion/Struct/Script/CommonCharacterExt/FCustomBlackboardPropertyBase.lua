@@ -1,0 +1,3 @@
+---@class FCustomBlackboardPropertyBase
+---@field ValueKey FBlackboardKeySelector
+---@field ValueType ECustomBlackboardPropertyValueType

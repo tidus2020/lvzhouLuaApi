@@ -1,0 +1,17 @@
+---@class USTTrackVehAnimInstance:UVehicleAnimInstance
+---@field DriveMainStateChange:fun(bHasInput:bool)
+---@field DriveAnimLength float
+---@field AssistAnimLength float
+---@field VehRunAkEvent UAkAudioEvent
+---@field VehStopAkEvent UAkAudioEvent
+---@field DriveMainAlpha bool
+---@field DriveAssistAlpha bool
+---@field DriveMainAccumTime float
+---@field DriveMainFramePos float
+---@field DriveAssistAccumTime float
+---@field DriveAssistFramePos float
+---@field WheelAddRot float
+---@field WheelRotRate float
+---@field MoveAKEventID int32
+---@field StopMoveAKEventID int32
+---@field StopAkEventSpeed float

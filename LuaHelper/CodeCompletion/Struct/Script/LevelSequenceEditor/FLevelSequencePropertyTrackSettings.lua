@@ -1,0 +1,3 @@
+---@class FLevelSequencePropertyTrackSettings
+---@field ComponentPath FString
+---@field PropertyPath FString

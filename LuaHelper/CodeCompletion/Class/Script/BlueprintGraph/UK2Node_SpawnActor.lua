@@ -1,0 +1,1 @@
+---@class UK2Node_SpawnActor:UK2Node

@@ -1,0 +1,49 @@
+---@class UConcertPlayerComponent:UActorComponent
+---@field GetIsPlaying:fun():bool
+---@field GetIsNeedJumpEvent:fun():bool
+---@field GetLastTriggerEventNameTime:fun(EventTypeName:FName,InParam:FString):float
+---@field GetLastTriggerEventTime:fun(EventType:EConcertEventType):float
+---@field GetTriggerIntEventDuraction:fun(EventType:int32,InParam:FString,UseEventTime:bool):float
+---@field GetTriggerEventNameDuraction:fun(EventTypeName:FName,InParam:FString):float
+---@field GetTriggerEventDuraction:fun(EventType:EConcertEventType):float
+---@field SetActivityEnable:fun(InEnable:bool)
+---@field GetConcertPlayerState:fun():EConcertPlayerState
+---@field GetSequenceCurrentTime:fun():float
+---@field GetTimeSpanFromSecond:fun(InSecond:float):FTimespan
+---@field GetTime:fun(isServerTime:bool):float
+---@field GetGameState:fun():ASTExtraGameStateBase
+---@field JumpToPos:fun(InPos:float)
+---@field OnDelayLoopSetup:fun()
+---@field OnSequenceObjectSpawned:fun(InObject:UObject,InBindingID:FGuid,InSequenceID:FMovieSceneSequenceID)
+---@field OnSequenceStop:fun()
+---@field OnSequenceFinish:fun()
+---@field StopConcert:fun(NetPlayAgain:bool)
+---@field StartConcert:fun()
+---@field OnDelayStart:fun()
+---@field SetupConcert:fun(Index:int32)
+---@field OnLoadSequenceDone:fun(Index:int32,AssetRef:FSoftObjectPath)
+---@field InitConcertConfig:fun(Index:int32):bool
+---@field UnRegisterActivity:fun(InActivity:AActor)
+---@field RegisterActivity:fun(InActivity:AActor)
+---@field ReceiveConcertEvent:fun(IsSyncData:bool,InParamData:FConcertSequenceEventData)
+---@field SequenceIsClientMode bool
+---@field SequenceLoadedNeedSync bool
+---@field PlayNextIfFinish bool
+---@field LevelConfigList ULuaArrayHelper
+---@field CurrentLevelConfig FConcertLevelHardConfig
+---@field SequencePlayer ULevelSequencePlayer
+---@field OnReceiveConcertEventBegin ULuaMulticastDelegateOnReceiveConcertEventBegin
+---@field OnReceiveConcertEventEnd ULuaMulticastDelegateOnReceiveConcertEventEnd
+---@field OnSequencePlayOrStopEvent ULuaMulticastDelegateOnSequencePlayOrStopEvent
+---@field OnSequencePlayEnd ULuaMulticastDelegateOnSequencePlayEnd
+---@field OnSequenceRequestSync ULuaMulticastDelegateOnSequenceRequestSync
+---@field OnSequenceSyncEnd ULuaMulticastDelegateOnSequenceSyncEnd
+---@field ActivityList ULuaArrayHelper
+---@field SequenceActor ALevelSequenceActor
+---@field DelayStartHandle FTimerHandle
+---@field GameState ASTExtraGameStateBase
+---@field NeedMemoryEventList ULuaArrayHelper
+---@field TriggerEventList ULuaArrayHelper
+---@field LastConcertSyncData FConcertSyncData
+---@field NeedMemoryEventNameList ULuaArrayHelper
+---@field NeedMemoryEventTypeList ULuaArrayHelper

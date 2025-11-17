@@ -1,0 +1,7 @@
+---@class FAPTCSocketAttachmentNameTable
+---@field SocketName FName
+---@field OffsetLoc FVector
+---@field OffsetRot FRotator
+---@field AnimMontage UAnimMontage
+---@field bFemaleUseDiffAnim bool
+---@field FemaleAnimMontage UAnimMontage

@@ -1,0 +1,9 @@
+---@class Buff_Invisible_C:UPersistEffectBuff
+---@field GetLuaModule:fun():FString
+---@field InvisibleMaterial UMaterialInterface
+---@field SelfAlpha float
+---@field EnemyAlpha float
+---@field FriendlyApha float
+---@field InvisibleColor FLinearColor
+---@field EnemyVisibleDistance float
+---@field SelfSoundVolumeRate float

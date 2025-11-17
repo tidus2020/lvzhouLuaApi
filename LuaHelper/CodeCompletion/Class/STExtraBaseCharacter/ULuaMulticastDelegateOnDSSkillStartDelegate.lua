@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDSSkillStartDelegate
+---@field Add:fun(Callback:fun(SkillCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

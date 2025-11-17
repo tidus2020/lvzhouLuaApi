@@ -1,0 +1,34 @@
+---@class ASceneDisplayDirectorPeak:ASceneDisplayDirectorRep
+---@field IsCoolDownTimeOver:fun():bool
+---@field BP_DestroyPeakPlatform:fun()
+---@field DestroyPeakPlatform:fun()
+---@field BP_OnActorChannelOpen:fun()
+---@field BP_OnRepCoolDownTime:fun()
+---@field OnRep_CoolDownTime:fun()
+---@field BP_OnRepPeakTeamInfo:fun()
+---@field OnRep_PeakTeamInfo:fun()
+---@field BP_OnRepPeakPawnInfo:fun()
+---@field OnRep_PeakPawnInfo:fun()
+---@field SortPeakInfoList:fun(PeakSortInfoList:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveGameStateReadyTimeChangedDelegate:fun()
+---@field AddGameStateReadyTimeChangedDelegate:fun()
+---@field GetTeamPeakPlayerParamsList:fun(OwningGameMode:ABattleRoyaleGameMode,PlayerParamsList:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field PutOnAvatar:fun(WearList:ULuaArrayHelper,index:int32):ULuaArrayHelper
+---@field CollectionAvatar:fun(WearList:ULuaArrayHelper,index:int32,ItemTableID:int32,Gender:uint8):ULuaArrayHelper
+---@field RefreshAvatarInfo:fun(PeakPlayerParamsList:ULuaArrayHelper,index:int32):ULuaArrayHelper
+---@field RefreshPlayerModelList:fun()
+---@field OnGameStateReadyTimeChanged:fun(ReadyStateTime:int32)
+---@field MaxDisplayPlayerNumber int32
+---@field bIntervalRefreshPlayer bool
+---@field RefreshTimeInterval int32
+---@field PeakPawnInfo ULuaArrayHelper
+---@field PeakTeamInfo FPeakTeamDisplayInfo
+---@field bAddTestData bool
+---@field bShowAllPlayerListData bool
+---@field bShowRemovePlayerReason bool
+---@field GetPlayerInfoListParamsTime int32
+---@field TotalCoolDownTime int32
+---@field CoolDownTime int32
+---@field bHasRefreshPlayer bool
+---@field LastPassReadyIndex int32
+---@field bHasDestroy bool

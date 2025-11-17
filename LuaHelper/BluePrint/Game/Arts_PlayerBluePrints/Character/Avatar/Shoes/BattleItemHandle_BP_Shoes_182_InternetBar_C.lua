@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Shoes_182_InternetBar_C:BattleItemHandle_AvatarBP_C

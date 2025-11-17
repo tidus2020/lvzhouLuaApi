@@ -1,0 +1,427 @@
+---@class AUAEPlayerController:APlayerController
+---@field ForBidDropItemByPlayerController:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field ForBidDisUseItemByPlayerController:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field ForBidUseItemByPlayerController:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field ReceiveAddPlaneItemsFromLobby:fun(ItemID:int32,ItemNum:int32)
+---@field ReceiveAddFuelItemsFromLobby:fun(ItemID:int32,ItemNum:int32)
+---@field CheckCanSafeQuit:fun():bool
+---@field ClientRPC_NetAddr:fun(RemoteIP:FString,RemotePort:int32)
+---@field ClientDumpDeathPlayBack:fun()
+---@field ClientReportMsg:fun(ControlMsg:FString)
+---@field ServerHandleClientMsgReport:fun(MsgCount:uint8,InMsgData:ULuaArrayHelper,Index:uint8)
+---@field TrackPlayerDiagnosticInfo:fun(TargetPlayerName:FString)
+---@field RPC_Server_GetPawnReplicatedComponentsNumber:fun(ClientComponentName:ULuaArrayHelper)
+---@field Client_GetPawnReplicatedComponentsNumber:fun()
+---@field RPC_Server_DumpActorParams:fun()
+---@field Client_DumpActorParams:fun()
+---@field ClientAckGoodMoveCompressed:fun()
+---@field ClientAckGoodMove:fun(TimeStamp:float)
+---@field ClearAllFRRUserData:fun()
+---@field ClearFRRUserData:fun(BridgeIndex:int32)
+---@field SetFRRUserData:fun(BridgeIndex:int32,InData:ULuaArrayHelper)
+---@field OnRep_FastRemoteReplicationCarrier:fun()
+---@field ClientSendFastRepRemoteContent:fun(Content:FFastRepRemoteContent)
+---@field ClientSendFastRemoteReplication:fun(BridgeList_Changed:ULuaArrayHelper)
+---@field GetItemsNeedSwitchDS:fun():ULuaArrayHelper
+---@field BPOnSwitchDSFailed:fun()
+---@field OnSwitchDSFailed:fun()
+---@field BPOnSwitchDSLogin:fun()
+---@field OnSwitchDSLogin:fun()
+---@field BPOnSwitchedInDS:fun()
+---@field OnSwitchedInDS:fun()
+---@field BPOnSwitchingInDS:fun()
+---@field OnSwitchingInDS:fun()
+---@field BPOnSwitchDSExit:fun()
+---@field OnSwitchDSExit:fun()
+---@field BPOnSwitchedOutDS:fun()
+---@field OnSwitchedOutDS:fun()
+---@field BPOnSwitchingOutDS:fun()
+---@field OnSwitchingOutDS:fun()
+---@field BPOnTryingSwitchOutDS:fun()
+---@field OnTryingSwitchOutDS:fun()
+---@field SetPlayerSwitchDSState:fun(NewPlayerSwitchDSState:EPlayerSwitchDSState)
+---@field GetPlayerSwitchDSState:fun():EPlayerSwitchDSState
+---@field GetPlayerNetworkPing:fun():float
+---@field ServerCheckPathNameMapVersion:fun(VersionID:int32)
+---@field OnRep_PathNameMappingConfig:fun()
+---@field DumpPlayerLiteStatsEvent:fun(Content:FString)
+---@field DumpPlayerReplicationDetails:fun()
+---@field RPC_ServerNegotiateDHKey:fun(ClientPublicKey:FString,CRC:FString,KeyIndex:int8,Seq:int32)
+---@field RPC_ClientNegotiateDHKey:fun(Gen:FString,Prime:FString,ServerPublicKey:FString,KeyIndex:int8,Seq:int32)
+---@field ClientHandleClassFieldAccessDenied:fun(InClassName:FName,InFieldName:FName)
+---@field ServerHandleClassFieldAccessDenied:fun(InPlayerKey:uint32,InClassName:FName,InFieldName:FName)
+---@field TestLuaNetwork:fun()
+---@field ReportCollectedEventDataWithPlayerValidation:fun(EventId:uint8,CollectReportedEventDataCallback:ULuaDelegateCollectReportedEventDataCallback):bool
+---@field ReportCollectedEventData:fun(EventId:uint8,Data:FCollectedEventData):bool
+---@field IsPlayerCollectedEventDataReportingEnabled:fun(EventId:uint8):bool
+---@field CollectReportedEventDataCallback__DelegateSignature:fun(UAEGameState:AUAEGameState,UAEPlayerController:AUAEPlayerController,EventId:uint8):FCollectedEventData
+---@field CanConsumeItem:fun(ItemID:int32):bool
+---@field CanPickupItemInDeath:fun():bool
+---@field HandleBreakUAEWindow:fun(WinNum:int32)
+---@field GetWidgetByName:fun(WidgetName:FString,OuterName:FString,bUseContains:bool,LogicManager:FName,bUseStartWith:bool):UWidget
+---@field OnLocalSettingChanged:fun()
+---@field NotifyFakeLandscapeCreated:fun()
+---@field ServerLoadAllLevels:fun(bEnterFight:bool)
+---@field ExecDSCommand:fun(DSCommand:FString)
+---@field IsRoomMode:fun():bool
+---@field PrintStatistics:fun()
+---@field DoCrash:fun()
+---@field DumpViewTargetCriticalLevels:fun()
+---@field UnloadAllLandscape:fun()
+---@field LoadAllLandscape:fun()
+---@field DumpUAENetActors:fun()
+---@field DumpCharacters:fun()
+---@field DumpRegions:fun()
+---@field ForceNetReady:fun()
+---@field ExhaustCPU:fun()
+---@field DumpDemoNetActors:fun()
+---@field DumpNetActors:fun()
+---@field DumpAllActors:fun()
+---@field DumpAllUI:fun()
+---@field DumpAllGCObjects:fun()
+---@field DumpAllObjects:fun(bStepDump:bool,DumpStep:int32,InClass:UClass)
+---@field ExcuteIntRecord:fun(key:FString,count:int32)
+---@field ExcuteIntCounterRecord:fun(key:FString,count:int32)
+---@field SendRawDataToClient:fun(InData:ULuaArrayHelper)
+---@field SendRawDataToServer:fun(InData:ULuaArrayHelper)
+---@field ClientAcknowledgeReconnection_3:fun(Token:uint32)
+---@field ServerAcknowledgeReconnection_1:fun(Token:uint32)
+---@field ClientRPC_BroadcastRespawnComplete:fun()
+---@field BroadcastRespawnComplete:fun()
+---@field ClientShowTeammateEscapeNotice:fun()
+---@field ClientReconnectingInPaused:fun()
+---@field ClientBroadcastReconnectionSuccessful:fun()
+---@field NotifyClientNetworkLost:fun()
+---@field OnCharacterPositionUpdatedByServer:fun(Distance:float)
+---@field EnableInGameUI:fun()
+---@field DisableInGameUI:fun()
+---@field ServerExitGame:fun()
+---@field ExitGame:fun()
+---@field ServerTestLogout:fun(bDestroyController:bool,bDestroyCharacter:bool)
+---@field TestLogout:fun(destroyController:int32,destroyCharacter:int32)
+---@field ServerKickSelf:fun()
+---@field KickSelf:fun()
+---@field GetIngameUIRoot:fun():UUAEUserWidget
+---@field OnPreInitWatchUI:fun()
+---@field OnPreInitOBUI:fun()
+---@field OnPreInitInGameUI:fun()
+---@field IsInTeamerSpeacting:fun():bool
+---@field IsInSpectatingEnemy:fun():bool
+---@field IsInSpectatingSameCamp:fun():bool
+---@field GetWeaponModuleListWithOutParam:fun(WeaponId:int32,OutList:ULuaArrayHelper,ModeID:int32):bool,ULuaArrayHelper
+---@field GetWeaponModuleList:fun(WeaponId:int32,ModeID:int32):ULuaArrayHelper
+---@field GetWeaponPandentReflect:fun(wraponID:int32,pendantID:int32):bool,int32
+---@field IsReplaySightUseWeaponYaw:fun():bool
+---@field IsSpectatorOrReplaying:fun():bool
+---@field IsDemoPlaySpectator:fun():bool
+---@field IsDemoRecSpectator:fun():bool
+---@field IsFriendOrEnemySpectator:fun():bool
+---@field IsPureSpectator:fun():bool
+---@field IsSpectator:fun():bool
+---@field HandleCampFriendObserverList:fun(NewCampFriendObserverList:ULuaArrayHelper):ULuaArrayHelper
+---@field Client_AddCampFriendObserverList:fun(NewCampFriendObserverList:ULuaArrayHelper)
+---@field HandleReconnectingFriendObservers:fun()
+---@field HandleFriendObserverEnter:fun()
+---@field Client_DelFriendObservers:fun(InPlayerName:FString)
+---@field Client_AddFriendObservers:fun(InPlayerName:FString)
+---@field OnRep_OBGM:fun()
+---@field OnRep_WatchPlayerKey:fun()
+---@field ClearWatchPlayerKey:fun()
+---@field GetSpectatingPlayerUID:fun():uint64
+---@field GetSpectatingPlayerKey:fun():uint32
+---@field IsFriendObserver:fun():bool
+---@field OnRep_NeedCloseLoading:fun()
+---@field GetSpecialWatchType:fun():uint8
+---@field OnRep_SpecialWatchType:fun()
+---@field IsInSpectating:fun():bool
+---@field OnRep_IsSpectating:fun()
+---@field ClientReceiveBanSucceed:fun(BadPlayerKey:uint32,BanPlayerUID:uint64,SecMarkType:uint8,ReportedByMe:bool,TimeStamp:int64)
+---@field ServerReportViolationUID:fun(ReportUID:FString)
+---@field ServerReportUID:fun(ReportUID:FString,InType:int32)
+---@field OnRep_WatchPlayerUID:fun()
+---@field IsSupportTPPFreeView:fun():bool
+---@field IsEagleWatch:fun():bool
+---@field OnRep_EagleWatch:fun()
+---@field IsGMWatcher:fun():bool
+---@field OnRep_IsGMWatcher:fun()
+---@field IsOBGM:fun():bool
+---@field IsObserverHost:fun():bool
+---@field CanPause:fun():bool
+---@field OnRep_IsObserverHost:fun()
+---@field OnLogoutCustom:fun()
+---@field IsCanEnterFreeView:fun():bool
+---@field IsGlobalObserverOrReplaying:fun():bool
+---@field IsGlobalObserver:fun():bool
+---@field ServerGlobalObserverExeCmd:fun(cmd:FString)
+---@field IsObserver:fun():bool
+---@field IsExited:fun():bool
+---@field OnRep_IsObserver:fun()
+---@field OnRep_LastGameResultTime:fun()
+---@field OnSetVoiceId:fun(VoiceID:int32)
+---@field ServerSetVoiceChangerSwitch:fun(isOpen:bool)
+---@field ServerSetRobotVoiceId:fun(VoiceID:int32)
+---@field ServerSetVoiceId:fun(VoiceID:int32)
+---@field GetSpecialOBViewTarget:fun():AActor
+---@field CanObserveOtherPlayer:fun(InOther:TScriptInterface):bool
+---@field PlayerWillBeRevival:fun():bool
+---@field SetShowIslandNicknameValue:fun(flag:bool)
+---@field CheckAcknowledgedPawn:fun(InPawn:APawn):bool
+---@field ClientEnterSpectatorFreeView:fun(InPos:FVector)
+---@field AutoSelectObservedTargetByServer:fun()
+---@field GotoSpectating:fun(PlayerId:int32):int32
+---@field ClearRecordControlPawn:fun()
+---@field ResetToControlPawn:fun()
+---@field RecordControlPawn:fun()
+---@field ClientRPC_CastUIMsgTwoParams:fun(strMsg:FString,module:FString,param1:FString,param2:FString)
+---@field ClientRPC_CastUIMsgParams:fun(strMsg:FString,module:FString,type:int32)
+---@field ClientRPC_CastUIMsg:fun(strMsg:FString,module:FString)
+---@field TestRemoveMapItem:fun(type:int32,id:int32)
+---@field TestAddMapItem:fun(type:int32,id:int32)
+---@field TestShowLiveTime:fun()
+---@field TestRemoveLiveMapItem:fun(id:int32)
+---@field TestAddLiveMapItem:fun(id:int32)
+---@field TestLiveTips:fun(Type:int32)
+---@field CastUIMsgWithTarget:fun(strMsg:FString,module:FString,TargetName:FName)
+---@field ClearUIFunctionCacheByUIMsg:fun(strMsg:FString,module:FString)
+---@field CastUIMsg:fun(strMsg:FString,module:FString)
+---@field CastUIMsgWithActorParam:fun(strMsg:FString,actor:AActor,module:FString)
+---@field SetPanels:fun(panels:ULuaArrayHelper)
+---@field ReleaseInGameUI:fun()
+---@field CallLuaGlobalFunction:fun(FunctionName:FString)
+---@field CallLuaTableFunction:fun(TableName:FString,FunctionName:FString)
+---@field InitInGameUI:fun(respawn:bool,bIsNetRecover:bool)
+---@field OnRep_KillerYouCanReportBecauseOfMeleeDeath:fun()
+---@field GetReportFlagByTeammateName:fun(TeammateName:FString):int32
+---@field CustomCanPickUpItem:fun(Target:AActor,AdditionalParam:int32,pickCount:int32):bool
+---@field GetIsForbitPickUpItem:fun(DefineID:FItemDefineID,expectedPickupCount:int32):bool,int32
+---@field GetPlayerOBInfoListReference:fun(ReturnValue:ULuaArrayHelper)
+---@field GetPlayerOBInfoItemNum:fun():int32
+---@field OnRep_PlayerOBInfoList:fun()
+---@field GetOBPlayerUIDString:fun(PlayerOBInfo:FPlayerOBInfo):FString
+---@field UpdatePlayerOBBattleInfo:fun(UIDString:FString,NewBattleInfo:FPlayerOBBattleInfo)
+---@field GetValidVehicleAvatarKey:fun(AllVehicleTypeList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllVehicleAvatarKey:fun():ULuaArrayHelper
+---@field GetAllVehicleAvatarSkinListByType:fun(AllVehicleTypeList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllVehicleAvatarSkinList:fun():ULuaArrayHelper
+---@field GetVehicleAvatarSkinList:fun(InTargetVehicleID:int32):ULuaArrayHelper
+---@field OnRep_VehicleAvatarItemList:fun()
+---@field OnRep_WeaponAvatarItemList:fun()
+---@field OnRep_IsUGCGMEnabled:fun()
+---@field OnRep_IsUGCGM:fun()
+---@field OnRep_ISGM:fun()
+---@field ResetUsedSimulationCVar:fun()
+---@field SetUsedSimulationCVar:fun(Value:bool)
+---@field OnRep_UsedSimulation:fun()
+---@field OnRep_RoomMode:fun()
+---@field OnRep_CharacterLocation:fun()
+---@field GetCurrentOBPlayerKey:fun():uint32
+---@field GetCurrentOBPlayerInfoIndex:fun():int32
+---@field InitPlayerWearInfo:fun()
+---@field CheckPlayerOBInfoButtonInit:fun()
+---@field ClientInitPlayerOBInfoButton:fun()
+---@field TestPushOneOBInfo:fun()
+---@field ClientPushOneOBInfo:fun(Info:FPlayerOBInfo)
+---@field ServerGetOneOBInfo:fun(uid:FString)
+---@field ServerRevClientPrintLog:fun(InLogTypeID:int32,ClientTime:int64,InVector:FVector,InVector2:FVector,InInt:int32,InExtendStr:FString)
+---@field ClientSendDSPrintLog:fun(InLogTypeID:int32,InVector:FVector,InVector2:FVector,InInt:int32,InExtendStr:FString)
+---@field ClientGetDSLog:fun(InDSLog:FString)
+---@field InitVehicleAvatarItems:fun()
+---@field InitWeaponAttachmentAvatarItems:fun()
+---@field InitWeaponAvatarItems:fun()
+---@field InitWithPlayerParams:fun(Params:FGameModePlayerParams)
+---@field PostLoginInit:fun(GameMode:AUAEGameMode)
+---@field ServerReportDynaConfigMiss:fun(DynaConfigInfo:FDynaConfigInfo)
+---@field GetIndexInTeam:fun():uint8
+---@field GetInstanceID:fun():int64
+---@field OnRep_IsCampModeCaptain:fun()
+---@field OnRep_CachedCampID:fun()
+---@field OnRep_TeamID:fun()
+---@field GetInt64PlayerKey:fun():int64
+---@field GetInt64UID:fun():int64
+---@field OnRep_PlayerUID:fun()
+---@field GetLastPing:fun():float
+---@field DumpObjectRelations:fun()
+---@field ServerAuthenticatePlayer:fun(AuthKey:FString)
+---@field IsInDead:fun():bool
+---@field GetNetRelevancyGroup:fun():FNetRelevancyGroup
+---@field DelayedNotifyBattleBeginPlay:fun()
+---@field GetPawnFinally:fun():APawn
+---@field PrintExtendInfoHasMiddleSimply:fun(Title:FString,Subtitle:FString,MiddleSimplyStr:FString,EndStr:FString)
+---@field GetToString:fun():FString
+---@field DoReponceVehicleAvatarItemList:fun()
+---@field DelayNotifyBattleBeginPlay float
+---@field TimerHandle_DelayedNotifyBattleBeginPlay FTimerHandle
+---@field PlayerType FName
+---@field PlayerName FString
+---@field PlayerKey uint32
+---@field PlayerUID FString
+---@field PlayerOpenID FString
+---@field TeamID int32
+---@field OriginTeamID int32
+---@field CachedCampID uint8
+---@field bIsCampModeCaptain bool
+---@field CachedCampPlayerIndex int32
+---@field OnCachedCampIDDelegate ULuaMulticastDelegateOnCachedCampIDDelegate
+---@field CharacterLocation FVector
+---@field RoomMode int32
+---@field WeatherInfo FWeatherInfo
+---@field PlayerStartID int32
+---@field bUsedSimulation bool
+---@field bDestoryResetUsedSimulation bool
+---@field NetStats FPlayerNetStats
+---@field bIsForReplay bool
+---@field bIsForFakePCTest bool
+---@field bReplaySightUseWeaponYaw bool
+---@field MainCharacter ACharacter
+---@field ClientSendDSPrintLogCDConfig float
+---@field OnDSSendMessageDelegate ULuaMulticastDelegateOnDSSendMessageDelegate
+---@field bIsGM bool
+---@field bIsEnableUGCGM bool
+---@field bUGCGMEnabled bool
+---@field bIsTeammateEscaped bool
+---@field CastUIMsgTempActorParam AActor
+---@field DefaultCharacterGender ECharacterGender
+---@field InitialItemList ULuaArrayHelper
+---@field ItemListInServerDepot ULuaArrayHelper
+---@field ItemPropertiesInServerDepot ULuaArrayHelper
+---@field playerFaceHandleID int32
+---@field SuitSkinData FSuitSkinData
+---@field ConfessionMessage ULuaArrayHelper
+---@field WeaponModDatas ULuaArrayHelper
+---@field InitialWeaponAvatarList ULuaArrayHelper
+---@field InitialWearInfo FGameModePlayer_WearInfo
+---@field WeaponAvatarItemList ULuaMapHelper
+---@field RepWeaponAvatarItemArray ULuaArrayHelper
+---@field WeaponAttachmentItemList ULuaMapHelper
+---@field VehicleAvatarItemList ULuaMapHelper
+---@field HasVehicleOnBornLand bool
+---@field bHasVehicleDazzlingAppearanceAbility bool
+---@field bHasAlreadyCallVehicleOnBornLand bool
+---@field bHasAlreadyCallAircraftOnBornLand bool
+---@field RepVehicleAvatarItemList ULuaArrayHelper
+---@field InitialExpressionItemList ULuaArrayHelper
+---@field PlayerOBInfoList ULuaArrayHelper
+---@field LobbyShowWeaponID int32
+---@field InitialDecalItemList ULuaArrayHelper
+---@field InitialTaskDataList ULuaArrayHelper
+---@field InitialSpecialPickItemList ULuaArrayHelper
+---@field AnchorPlatResID int32
+---@field AnchorPlatColorID int32
+---@field PassCardBuyType int32
+---@field PassCardBuyLevel int32
+---@field NeedShowEnjoyCard bool
+---@field LikeLevel int32
+---@field CommonFlagData ULuaArrayHelper
+---@field InitDropId int32
+---@field InitDropIdList ULuaArrayHelper
+---@field SeasonWeekIndex int32
+---@field JoinSourceType int32
+---@field LobbyTeammates ULuaArrayHelper
+---@field RatingScoreDiffID int32
+---@field OnPlayerGotoSpectatingDelegate ULuaMulticastDelegateOnPlayerGotoSpectatingDelegate
+---@field OnPlayerQuitSpectatingDelegate ULuaMulticastDelegateOnPlayerQuitSpectatingDelegate
+---@field OnHasBegunPlay ULuaMulticastDelegateOnHasBegunPlay
+---@field AllImprisonTeammateName ULuaArrayHelper
+---@field DS_ReportTeammateNameByTeamHurt ULuaArrayHelper
+---@field HurtYouTeammateInfo ULuaMapHelper
+---@field KillerYouCanReportBecauseOfMeleeDeath ULuaArrayHelper
+---@field MilitarySupPoint float
+---@field DefaultControlPawn APawn
+---@field LastGameResultTime int64
+---@field bIsObserver bool
+---@field bIsObserverInBattle bool
+---@field bIsObserverHost bool
+---@field OBGM int32
+---@field bHasPausePrivilege bool
+---@field bIsGMWatcher bool
+---@field bEagleWatch bool
+---@field EagleWatchType int32
+---@field OnRepIsEagleWatchDelegate ULuaMulticastDelegateOnRepIsEagleWatchDelegate
+---@field WatchPlayerUID FString
+---@field AutoChangeViewTargetWhileTargetIsDead bool
+---@field OnRepWatchPlayerUIDDelegate ULuaMulticastDelegateOnRepWatchPlayerUIDDelegate
+---@field OnEagleWatchEndDelegate ULuaMulticastDelegateOnEagleWatchEndDelegate
+---@field OnTotalPlayerListUpdateDelegate ULuaMulticastDelegateOnTotalPlayerListUpdateDelegate
+---@field OnReceiveSucceedDelegate ULuaMulticastDelegateOnReceiveSucceedDelegate
+---@field bIsSpectating bool
+---@field SpecialWatchType uint8
+---@field OnRepSpecialWatchTypeDelegate ULuaMulticastDelegateOnRepSpecialWatchTypeDelegate
+---@field bNeedCloseLoading bool
+---@field CloseLoadingSecond float
+---@field bIsAliveSpectator bool
+---@field OnRepIsSpectatingDelegate ULuaMulticastDelegateOnRepIsSpectatingDelegate
+---@field WatchPlayerKey uint32
+---@field OnRepWatchPlayerKey ULuaMulticastDelegateOnRepWatchPlayerKey
+---@field OnRepIsGlobalObserverDelegate ULuaMulticastDelegateOnRepIsGlobalObserverDelegate
+---@field OnRepIsGlobalObserverHostDelegate ULuaMulticastDelegateOnRepIsGlobalObserverHostDelegate
+---@field OnRepIsGM ULuaMulticastDelegateOnRepIsGM
+---@field ObserverEnemyDistSquare int32
+---@field bIsWatchEnd bool
+---@field bCanBeLikedByOther bool
+---@field bCanBeLikedByFriend bool
+---@field bCanBeLikedByTeammate bool
+---@field bCanBePositiveLikeByTeammate bool
+---@field bIsSpectatingSameCamp bool
+---@field bIsSpectatingEnemy bool
+---@field OnInitInGameUICompleted ULuaMulticastDelegateOnInitInGameUICompleted
+---@field OnWatchGameUIInitCompleted ULuaMulticastDelegateOnWatchGameUIInitCompleted
+---@field InGameUIRoot UUAEUserWidget
+---@field bReconnected bool
+---@field bReconnecting bool
+---@field ViewTargetCriticalLevelsLoadThreshold float
+---@field PlayerControllerLostDelegate ULuaMulticastDelegatePlayerControllerLostDelegate
+---@field PlayerControllerLostWithTimeDelegate ULuaMulticastDelegatePlayerControllerLostWithTimeDelegate
+---@field PlayerControllerRecoveredDelegate ULuaMulticastDelegatePlayerControllerRecoveredDelegate
+---@field ClientPlayerControllerRecoveredDelegate ULuaMulticastDelegateClientPlayerControllerRecoveredDelegate
+---@field PlayerControllerAboutToReconnectDelegate ULuaMulticastDelegatePlayerControllerAboutToReconnectDelegate
+---@field PlayerControllerReconnectedDelegate ULuaMulticastDelegatePlayerControllerReconnectedDelegate
+---@field PlayerControllerRespawnedDelegate ULuaMulticastDelegatePlayerControllerRespawnedDelegate
+---@field PlayerControllerAboutToExitDelegate ULuaMulticastDelegatePlayerControllerAboutToExitDelegate
+---@field PlayerControllerReceivedExitMsgDelegate ULuaMulticastDelegatePlayerControllerReceivedExitMsgDelegate
+---@field PlayerControllerOnSerializeNewActorDelegate ULuaMulticastDelegatePlayerControllerOnSerializeNewActorDelegate
+---@field PlayerControllerClientHasReactivatedDelegate ULuaMulticastDelegatePlayerControllerClientHasReactivatedDelegate
+---@field AvatarEditorTestList ULuaArrayHelper
+---@field bDSNeedTickHouse bool
+---@field KillTipMinLevel uint8
+---@field ClientAllPlayerFixInfo FAllPlayerFixInfo
+---@field MedalClubID FString
+---@field MedalClubLevel int32
+---@field NegotiateDHKeyTimer float
+---@field NegotiateDHKeyTimeout float
+---@field DumpPlayerReplicationDetails_MaxCount int32
+---@field DumpPlayerReplicationDetails_RatioOfMax int32
+---@field DumpPlayerReplicationDetails_Threshold int32
+---@field DumpPlayerReplicationDetails_TriggerFrames int32
+---@field DumpPlayerParachuting_Interval float
+---@field DumpPlayerParachuting_TriggerFrames int32
+---@field bCanAutoForceOpenParachute bool
+---@field LastRetCodeZeroAndLenZeroThreshold int32
+---@field ContinueRetCodeZeroAndLenZeroThreshold int32
+---@field ReportedLongTimeNoReceived bool
+---@field LongTimeNoReceivedCount int32
+---@field PathNameMappingConfig int32
+---@field PlayerSwitchDSStateChangedDelegate ULuaMulticastDelegatePlayerSwitchDSStateChangedDelegate
+---@field TryingSwitchOutTimeoutSeconds float
+---@field SwitchingOutTimeoutSeconds float
+---@field SwitchedOutTimeoutSeconds float
+---@field bIsSwitchingDS bool
+---@field bIsSwitchDSPlayer bool
+---@field PlayerSwitchDSStatePrivate EPlayerSwitchDSState
+---@field FastRemoteReplicationCarrier FFastRemoteReplicationCarrier
+---@field bHasBindFRRClientPendingNGuid bool
+---@field GoodmoveAckTimeStamp float
+---@field GoodmoveAckTimeStampCompressed FClientAckTimeStamp
+---@field DeathPlaybackFileSavedDelegate ULuaMulticastDelegateDeathPlaybackFileSavedDelegate
+---@field BattleAvatarStageActionUIMsgDelegate ULuaMulticastDelegateBattleAvatarStageActionUIMsgDelegate
+---@field ServerCheckClientPossessionCount int32
+---@field IntP int32
+---@field FltP float
+---@field ObjP UObject
+---@field StrP FString
+---@field NameP FName
+---@field StructP1 FTestFastRep
+---@field StructP2 FTestFastRep_Custom
+---@field StructP3 FTestFastRep_Composite
+---@field bOpenBackpackExtendFeature bool
+---@field TwinsMap ULuaMapHelper
+---@field GenItemsTakeOutLimitMap ULuaMapHelper

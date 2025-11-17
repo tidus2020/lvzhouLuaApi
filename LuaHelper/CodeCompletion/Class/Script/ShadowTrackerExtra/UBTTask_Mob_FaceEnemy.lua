@@ -1,0 +1,4 @@
+---@class UBTTask_Mob_FaceEnemy:UBTTask_BlackboardBase
+---@field AcceptableAngle float
+---@field TurnSpeed float
+---@field bUseRotation bool

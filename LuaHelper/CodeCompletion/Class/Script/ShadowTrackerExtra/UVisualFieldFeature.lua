@@ -1,0 +1,7 @@
+---@class UVisualFieldFeature:UObject
+---@field GetVisualFieldFrame:fun(ReturnValue:FVisualFieldFrame)
+---@field UpdateVisualFieldMeta:fun()
+---@field VisualFieldFeatureParam FVisualFieldFeatureParam
+---@field VisualFieldTickTimerHandle FTimerHandle
+---@field VisualFieldFrame FVisualFieldFrame
+---@field VisualAngleLimitMap ULuaMapHelper

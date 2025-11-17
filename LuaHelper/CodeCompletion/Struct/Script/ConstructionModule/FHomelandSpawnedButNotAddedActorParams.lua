@@ -1,0 +1,4 @@
+---@class FHomelandSpawnedButNotAddedActorParams
+---@field Actor AActor
+---@field HomeIndex FHomeIndexParams
+---@field PositionPolicy EHomelandAddActorPositionPolicy

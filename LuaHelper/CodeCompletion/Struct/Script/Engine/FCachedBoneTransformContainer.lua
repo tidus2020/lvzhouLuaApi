@@ -1,0 +1,4 @@
+---@class FCachedBoneTransformContainer
+---@field SaveFrameCounte uint64
+---@field SaveIndex int64
+---@field BoneTransform FTransform

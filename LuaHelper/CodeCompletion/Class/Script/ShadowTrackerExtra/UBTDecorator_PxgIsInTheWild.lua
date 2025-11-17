@@ -1,0 +1,3 @@
+---@class UBTDecorator_PxgIsInTheWild:UBTDecorator
+---@field BlackboardKeyWho FBlackboardKeySelector
+---@field bInTheWildIfInWater bool

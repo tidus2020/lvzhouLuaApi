@@ -1,0 +1,4 @@
+---@class UUniversalTaskGraphNode:UEdGraphNode
+---@field ClassData FUniversalTaskGraphNodeClassData
+---@field NodeInstance UObject
+---@field ParentNode UUniversalTaskGraphNode

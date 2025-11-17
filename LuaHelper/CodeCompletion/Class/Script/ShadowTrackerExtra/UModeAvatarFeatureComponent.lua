@@ -1,0 +1,10 @@
+---@class UModeAvatarFeatureComponent:UGameModeBaseComponent
+---@field TryRevertFeature:fun(InTaragetCAC:UCharacterAvatarComponent,InTargetAvatarHandle:UBackpackAvatarHandle):bool
+---@field TryActivateFeature:fun(InTaragetCAC:UCharacterAvatarComponent,InTargetAvatarHandle:UBackpackAvatarHandle):bool
+---@field TryRevertFeature_AutonomousType:fun(InTaragetCAC:UCharacterAvatarComponent,InTargetAvatarHandle:UBackpackAvatarHandle):bool
+---@field TryActivateFeature_AutonomousType:fun(InTaragetCAC:UCharacterAvatarComponent,InTargetAvatarHandle:UBackpackAvatarHandle):bool
+---@field TryRevertFeature_AuthorityType:fun(InTargetController:ASTExtraPlayerController,InFeatureNetMetaData:FModeAvatarFeatureNetMetaData)
+---@field TryActivateFeature_AuthorityType:fun(InTargetController:ASTExtraPlayerController,InFeatureNetMetaData:FModeAvatarFeatureNetMetaData)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field ModeAvatarFeatureMap ULuaMapHelper

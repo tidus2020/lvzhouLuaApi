@@ -1,0 +1,2 @@
+---@class FGenericCharacterAvatarItemConfig
+---@field Mesh USkeletalMesh

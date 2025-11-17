@@ -1,0 +1,11 @@
+---@class UGameTestTaskAction:UUniversalTaskNode
+---@field GetViewportClientIndex:fun():int32
+---@field IsAssetExist:fun(InPathStr:FString):bool
+---@field LoadClassByPath:fun(InPathStr:FString):UClass
+---@field PrintLog:fun(Log:FString)
+---@field OnExecute:fun()
+---@field bControlFlow bool
+---@field NodeOutPinNumber int32
+---@field OutPinNames ULuaArrayHelper
+---@field NodeShowName FString
+---@field NodeCategory FString

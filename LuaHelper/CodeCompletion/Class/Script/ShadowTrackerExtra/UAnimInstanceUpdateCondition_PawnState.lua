@@ -1,0 +1,3 @@
+---@class UAnimInstanceUpdateCondition_PawnState:UAnimInstanceUpdateCondition
+---@field HasAllStates ULuaArrayHelper
+---@field HasAnyStates ULuaArrayHelper

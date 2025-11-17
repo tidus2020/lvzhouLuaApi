@@ -1,0 +1,13 @@
+---@class ULandscapeInfo:UObject
+---@field LandscapeActor ALandscape
+---@field LandscapeGuid FGuid
+---@field ComponentSizeQuads int32
+---@field SubsectionSizeQuads int32
+---@field ComponentNumSubsections int32
+---@field DrawScale FVector
+---@field Layers ULuaArrayHelper
+---@field RChannelLayer ULandscapeLayerInfoObject
+---@field GChannelLayer ULandscapeLayerInfoObject
+---@field BChannelLayer ULandscapeLayerInfoObject
+---@field AChannelLayer ULandscapeLayerInfoObject
+---@field Proxies ULuaSetHelper

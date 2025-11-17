@@ -1,0 +1,60 @@
+---@class UMinimapWidget:UMapWidgetBase
+---@field RotatePlayerMarksToAngle:fun(Angle:float)
+---@field RotateMiniMapToAngle:fun(Angle:float)
+---@field TickRotateMiniMap:fun(DeltaTime:float)
+---@field SetRotateMiniMap:fun(bRotate:bool,InMapRotateMode:EMapRotateMode)
+---@field GetMapImageSize:fun():float
+---@field SetEnableDynamicScale:fun(bEnable:bool)
+---@field RotateAngleC float
+---@field MapImageExtentC float
+---@field MapWindowExtentC float
+---@field MapAndCircleCanvas UCanvasPanel
+---@field PlayerInfoBPArrayC ULuaArrayHelper
+---@field LevelToMapScaleC float
+---@field LevelLandScapeCenterC FVector
+---@field MapAdjustOffsetC FVector2D
+---@field PlayerInfoRotWidgetArrayC ULuaArrayHelper
+---@field Border_RingFX UBorder
+---@field Border_FullRing UBorder
+---@field ImageBlueCircleScale float
+---@field SpeedLowerLimitListC ULuaArrayHelper
+---@field DynamicScaleFactorListC ULuaArrayHelper
+---@field ScaleElapsedLerpTimeC float
+---@field ScaleTotalLerpTimeC float
+---@field LastTargetMapDynamicScaleC float
+---@field TargetMapDynamicScaleC float
+---@field CurMapDynamicScaleC float
+---@field CachePawnVelocityC float
+---@field CurrentVelocityC float
+---@field MapRealTimeInfo FMapRealTimeInfo
+---@field CacheMapRealTimeInfo FMapRealTimeInfo
+---@field Image_AirIcon UImage
+---@field Image_PassedRoute UImage
+---@field Image_LineUV UImage
+---@field OutOfRangeTeammateIndexArray ULuaArrayHelper
+---@field DynamicScaleSpeedTolerance float
+---@field EnableTeamArrowIndicator bool
+---@field DegreeThresholdArray ULuaArrayHelper
+---@field BasicTeamArrowAngle int32
+---@field OutOfRangePostionOffset float
+---@field AirDropIconID int32
+---@field AirDropMarkDistance int32
+---@field bOnlyGetVelocityFromPawn bool
+---@field PlayerIconInMapHalfExtent float
+---@field LastArrowDegreeMap ULuaMapHelper
+---@field bIsDrawAirDropFlightPathBackup bool
+---@field AirDropIndex int32
+---@field bEnableDynamicScale bool
+---@field MapAdjustLocation FVector2D
+---@field bCenteredAtTargetPoint bool
+---@field bLerpToTargetPoint bool
+---@field TargetLocation FVector
+---@field LerpCurLocation FVector
+---@field LerpSpeed float
+---@field LerpTolerance float
+---@field bCircleMiniMap bool
+---@field CircleMiniMapRadius float
+---@field bRotateMiniMap bool
+---@field MapRotateMode EMapRotateMode
+---@field bOrigPivotSaved bool
+---@field OrigPivot FVector2D

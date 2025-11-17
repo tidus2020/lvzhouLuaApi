@@ -1,0 +1,5 @@
+---@class FCharacterBodyOffset
+---@field HeadOffset FVector
+---@field PitchOffset FVector
+---@field FootOffset FVector
+---@field TPPSpringArmOffset FVector

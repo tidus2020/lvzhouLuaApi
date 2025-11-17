@@ -1,0 +1,24 @@
+---@class ALobbyAirCraftActor:AActor
+---@field GetHighQualityBaseMaterial:fun(MatIns:UMaterialInstance,AdvancedMat:UMaterialInterface,meshPack:FMeshPackage,FindBaseMat:bool):UMaterialInterface
+---@field GetAdvancedParentMaterial:fun(meshPack:FMeshPackage):UMaterialInterface
+---@field ApplyPlayerMaterial:fun()
+---@field ApplyTranslucentConfig:fun()
+---@field SetParticle:fun()
+---@field PlayFakeManAnim:fun(emoteHandle:UBackpackEmoteHandle)
+---@field PlayAirCraftAnim:fun(emoteHandle:UBackpackEmoteHandle)
+---@field CheckLod00ShouldApply:fun():bool
+---@field HideManAndParticle:fun()
+---@field ShowManAndParticle:fun()
+---@field DestroyFakeMan:fun()
+---@field SetSkeletalMeshComp:fun()
+---@field SetAirCraftTrans:fun(Location:FVector,Rotation:FRotator)
+---@field Init:fun(AirCraftId:int32,Character:ASTExtraLobbyCharacter)
+---@field FillAirCraftPath fun(softPathList:ULuaArrayHelper,AirCraftId:int32):bool,ULuaArrayHelper
+---@field GetAirCraftHanldeById fun(AirCraftId:int32):UBackpackAvatarHandle
+---@field DefaultRoot USkeletalMeshComponent
+---@field CurId int32
+---@field GenderType ELobbyCharacterAnimType
+---@field AirCraftHandle UBackpackAvatarHandle
+---@field OwningCharacter ASTExtraLobbyCharacter
+---@field FakeCharacters ULuaArrayHelper
+---@field AirCraftParticles ULuaArrayHelper

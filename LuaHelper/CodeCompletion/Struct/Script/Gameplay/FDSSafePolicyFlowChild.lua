@@ -1,0 +1,2 @@
+---@class FDSSafePolicyFlowChild
+---@field CheckTimesString ULuaArrayHelper

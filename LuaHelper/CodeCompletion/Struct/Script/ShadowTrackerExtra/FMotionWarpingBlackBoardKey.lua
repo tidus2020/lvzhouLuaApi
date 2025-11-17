@@ -1,0 +1,9 @@
+---@class FMotionWarpingBlackBoardKey
+---@field EnableRotationWarping bool
+---@field RotationKey FBlackboardKeySelector
+---@field EnableTranslationWarping bool
+---@field UseActorLocation bool
+---@field TranslationKey FBlackboardKeySelector
+---@field WarpingTargetActorKey FBlackboardKeySelector
+---@field WarpingTargetOffset FVector
+---@field AdaptOffsetRelative bool

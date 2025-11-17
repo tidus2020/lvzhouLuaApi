@@ -1,0 +1,8 @@
+---@class FRemoteDecoratorSinglePropertySetting
+---@field PropertyFullPath FString
+---@field PropertyValue FString
+---@field bReplicated bool
+---@field GameModeIDs ULuaArrayHelper
+---@field Filters ULuaArrayHelper
+---@field Rtx FString
+---@field bIsClass bool

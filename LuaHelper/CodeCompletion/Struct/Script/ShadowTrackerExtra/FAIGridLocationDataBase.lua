@@ -1,0 +1,2 @@
+---@class FAIGridLocationDataBase
+---@field GridSize float

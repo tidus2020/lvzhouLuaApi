@@ -1,0 +1,2 @@
+---@class AVehicleNoEntryRegion:AActor
+---@field NoEntryRegionComponent UVehicleNoEntryRegionComponent

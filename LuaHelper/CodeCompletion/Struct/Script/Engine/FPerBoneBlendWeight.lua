@@ -1,0 +1,3 @@
+---@class FPerBoneBlendWeight
+---@field SourceIndex int32
+---@field BlendWeight float

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CCDIK:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_CCDIK

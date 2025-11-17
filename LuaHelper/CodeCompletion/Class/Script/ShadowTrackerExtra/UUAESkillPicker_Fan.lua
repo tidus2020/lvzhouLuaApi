@@ -1,0 +1,3 @@
+---@class UUAESkillPicker_Fan:UUAESkillPicker
+---@field FanData FUTSkillPicker_FanCreateData
+---@field bIgnoreTestAttachedParent bool

@@ -1,0 +1,4 @@
+---@class FUTSkillEntryConfig
+---@field Entry EUTSkillEntry
+---@field SkillIndex int32
+---@field Interrupts FString

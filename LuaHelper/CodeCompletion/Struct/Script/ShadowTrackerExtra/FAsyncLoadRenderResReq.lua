@@ -1,0 +1,6 @@
+---@class FAsyncLoadRenderResReq
+---@field RenderResList ULuaArrayHelper
+---@field AvatarHandleList ULuaArrayHelper
+---@field ResListBySlot ULuaMapHelper
+---@field IsAutonomousAvatar int32
+---@field NeedReAsyncMeshList bool

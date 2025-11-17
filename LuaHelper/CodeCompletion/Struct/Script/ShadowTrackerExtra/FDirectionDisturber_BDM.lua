@@ -1,0 +1,2 @@
+---@class FDirectionDisturber_BDM
+---@field AddedDirectionCurve UCurveVector

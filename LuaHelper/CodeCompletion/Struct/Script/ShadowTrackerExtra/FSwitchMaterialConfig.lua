@@ -1,0 +1,4 @@
+---@class FSwitchMaterialConfig
+---@field MaterialSlotName FName
+---@field NewMaterialOnNotifyBegin UMaterialInterface
+---@field NewMaterialOnNotifyEnd UMaterialInterface

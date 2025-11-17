@@ -1,0 +1,3 @@
+---@class AMBPListOfFurnit:AActor
+---@field Room FFuArray
+---@field Attrib_Array ULuaArrayHelper

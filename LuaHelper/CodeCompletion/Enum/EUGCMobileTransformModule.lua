@@ -1,0 +1,3 @@
+---@class EUGCMobileTransformModule
+---@field NORMAL int32
+---@field BIND int32

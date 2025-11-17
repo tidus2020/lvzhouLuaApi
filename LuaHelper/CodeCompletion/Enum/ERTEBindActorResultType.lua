@@ -1,0 +1,14 @@
+---@class ERTEBindActorResultType
+---@field BindActor_Success int32
+---@field BindActor_IsSelf int32
+---@field BindActor_IsBeBinded int32
+---@field BindActor_IsChild int32
+---@field BindActor_BindSource int32
+---@field BindActor_OutMaxCount int32
+---@field BindActor_NotRoot int32
+---@field BindActor_CanNotLink int32
+---@field BindActor_CanNotCombine int32
+---@field BindActor_CanNotLinkCombine int32
+---@field BindActor_OutDistance int32
+---@field BindActor_OutDepth int32
+---@field BindActor_Error int32

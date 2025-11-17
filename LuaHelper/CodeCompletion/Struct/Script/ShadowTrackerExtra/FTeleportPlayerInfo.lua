@@ -1,0 +1,6 @@
+---@class FTeleportPlayerInfo
+---@field Players ULuaArrayHelper
+---@field Vehicle ASTExtraVehicleBase
+---@field TeleportTime float
+---@field bChecked bool
+---@field bRecovered bool

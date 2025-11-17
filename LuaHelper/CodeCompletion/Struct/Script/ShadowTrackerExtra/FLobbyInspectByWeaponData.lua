@@ -1,0 +1,3 @@
+---@class FLobbyInspectByWeaponData
+---@field WeaponName FString
+---@field MoveSceneInfo ULuaMapHelper

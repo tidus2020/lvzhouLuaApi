@@ -1,0 +1,2 @@
+---@class FKey
+---@field KeyName FName

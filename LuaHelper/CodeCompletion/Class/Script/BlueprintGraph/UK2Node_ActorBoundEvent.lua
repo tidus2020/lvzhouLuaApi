@@ -1,0 +1,4 @@
+---@class UK2Node_ActorBoundEvent:UK2Node_Event
+---@field DelegatePropertyName FName
+---@field DelegateOwnerClass UClass
+---@field EventOwner AActor

@@ -1,0 +1,42 @@
+---@class USTExtraHorseMovementCom:USTExtraMyriapodVehMovementCom
+---@field GetAngularVelocityByCurve:fun(Speed:float,AsForce:bool):float
+---@field GetPredictVelocity:fun(PredictTime:float):FVector
+---@field GetMaxAcceleration:fun():float
+---@field GetDesireAcceleration:fun():float
+---@field CalculateVelocityWithResistance_HorseCarriageStationarySideStep:fun(DeltaTime:float)
+---@field CalculateVelocityWithResistance_TurnRateConstraint:fun(TurnRate:FRotator,DeltaTime:float):FRotator
+---@field CalculateVelocityWithResistance_HorseCarriageSidewayBacking:fun(DeltaTime:float)
+---@field CalculateVelocityWithResistance_HorseCarriageStraightBacking:fun(DeltaTime:float)
+---@field CalculateVelocityWithResistance_HorseCarriageCacheCalculation:fun(DeltaTime:float)
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field ServerSetWalkType:fun(walkType1:EWalkType)
+---@field SetWalkType:fun(InwalkType:EWalkType)
+---@field WalkType EWalkType
+---@field MaxRunAcceleration float
+---@field MaxCanterAcceleration float
+---@field MaxWalkAcceleration float
+---@field MaxSwimAcceleration float
+---@field MaxRunSpeed float
+---@field MaxCanterSpeed float
+---@field MaxSlowWalkSpeed float
+---@field fBrakeToStopTime float
+---@field fBrakeMinSpeedToCleanSpeed float
+---@field fAllowStandByJumpSpeed float
+---@field FallAngularSpeedFactor float
+---@field TurnSpeedAttenuateFactor float
+---@field bHandJumpUseCurve bool
+---@field bCalcVelocityUseActorForward bool
+---@field bPhysRotationSucceed bool
+---@field BeforeRotationActorForward FVector
+---@field fSerioueInjurySpeed float
+---@field fTurnStartLerpSpeed float
+---@field fTurnEndLerpSpeed float
+---@field JumpRotBoneName FName
+---@field bJumpRotUpdateComponent bool
+---@field fMaxVelocityAndForwardAngle float
+---@field bUseNewRotator bool
+---@field bDrawDebugPhysicsRotation bool
+---@field CarriageModeSideStepAcceleration float
+---@field CarriageModeVelocityDotProduceToConsiderDoingSideStep float
+---@field CarriageModeAngularVelocityCurve UCurveFloat
+---@field fAngularSpeedScaleWithTaril float

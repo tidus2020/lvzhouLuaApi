@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateReplayEmoteStartEvent
+---@field Add:fun(Callback:fun(EmoteIndex:int32,LobbyPawn:ASTExtraLobbyCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EmoteIndex:int32,LobbyPawn:ASTExtraLobbyCharacter),DelegateWrapper:UObject)

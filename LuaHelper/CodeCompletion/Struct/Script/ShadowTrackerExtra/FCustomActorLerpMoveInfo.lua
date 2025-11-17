@@ -1,0 +1,16 @@
+---@class FCustomActorLerpMoveInfo
+---@field ActorStartLookToForward bool
+---@field UseAcceleration bool
+---@field IsStartMove bool
+---@field ActorForwardDir ECustomActorForwardDir
+---@field CustomCurveIndex int32
+---@field LerpTime float
+---@field CurrentMoveTime float
+---@field AccelerationTime float
+---@field MoveSpeed float
+---@field Acceleration float
+---@field StartPos FVector
+---@field EndPos FVector
+---@field StartRotator FRotator
+---@field MoveStartTime float
+---@field SplineComp USplineComponent

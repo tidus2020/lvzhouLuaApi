@@ -1,0 +1,5 @@
+---@class FRepSnapshot
+---@field Rotation FRotator
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field ToleranceYaw float

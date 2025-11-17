@@ -1,0 +1,5 @@
+---@class ERandomRocketExplosionType
+---@field ERRET_COLLIDE int32
+---@field ERRET_BOMBARMENT int32
+---@field ERRET_DESTRUCTED int32
+---@field ERRET_MAX int32

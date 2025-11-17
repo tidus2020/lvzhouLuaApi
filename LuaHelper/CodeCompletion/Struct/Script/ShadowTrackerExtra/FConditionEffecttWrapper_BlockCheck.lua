@@ -1,0 +1,2 @@
+---@class FConditionEffecttWrapper_BlockCheck
+---@field ConditionEffect UConditionEffect_BlockCheckBase

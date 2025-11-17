@@ -1,0 +1,3 @@
+---@class FSuperStoreLevel
+---@field GunItems ULuaArrayHelper
+---@field NotGunItems ULuaArrayHelper

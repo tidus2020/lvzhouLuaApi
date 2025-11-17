@@ -1,0 +1,6 @@
+---@class USTEShootWeaponProjectComponent:USTExtraShootWeaponComponent
+---@field RecycleBullet:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field OverrideShootBulletLogic:fun(StartLoc:FVector,StartRot:FRotator,ShootID:int32,Pellet:int32):bool
+---@field bUseBulletCache bool
+---@field BulletLifeTimeAfterImpact float
+---@field BulletCacheList ULuaArrayHelper

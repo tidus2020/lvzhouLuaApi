@@ -1,0 +1,26 @@
+---@class ABaseAIController:ABasicAIController
+---@field OnReportExtendTaskEvent:fun(EventID:int32,ObjList:ULuaArrayHelper,StrList:ULuaArrayHelper)
+---@field ModifyDamage:fun(Damage:float,VictimActor:AActor,DamageCauser:AActor):float
+---@field Respawn:fun()
+---@field OnBulletHit:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field GetBackPackComp:fun():UBackpackComponent
+---@field OnPlayerItemListUpdate:fun()
+---@field OnPlayerItemUpdate:fun(handle:UItemHandleBase)
+---@field OnItemOperation:fun(DefineID:FItemDefineID,OperationType:EBattleItemOperationType,Reason:uint8)
+---@field CheckPeriod float
+---@field RandomDeviation float
+---@field ProtectCountdownTime float
+---@field SpawnEquipDelayTime float
+---@field SpawnEquipFreezeRadius float
+---@field ProtectShootRadius FVector2D
+---@field bUseDifficultyLevel bool
+---@field DifficultyTurnVelocityCfg ULuaMapHelper
+---@field DarkMaxAttackDistRange FVector2D
+---@field WeatherToAttackDist ULuaMapHelper
+---@field bDestroyPlayerStateWhenPawnPendingDestroy bool
+---@field BackpackComponent UBackpackComponent
+---@field AIControllerCachedData FAIControllerCachedData
+---@field AIHoleUpComponent UAIHoleUpComponent
+---@field AIBuildingComponent UAIBuildingComponent
+---@field CacheExtendTaskComp ULuaArrayHelper

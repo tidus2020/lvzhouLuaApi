@@ -1,0 +1,8 @@
+---@class FBehaviorTreeReflectSetting
+---@field BehaviorTreePath UBehaviorTree
+---@field BTReflectProp_Int ULuaMapHelper
+---@field BTReflectProp_Float ULuaMapHelper
+---@field BTReflectProp_Bool ULuaMapHelper
+---@field BTReflectProp_String ULuaMapHelper
+---@field GeneratedPropStruct UScriptStruct
+---@field RegenerateStruct bool

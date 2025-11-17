@@ -1,0 +1,23 @@
+---@class UAkAudioDebugData:UObject
+---@field IsOnlyShowOutOfCropEvent:fun():bool
+---@field IsOnlyShowLoopEvent:fun():bool
+---@field IsNeedDrawDebugVisualizeInfo:fun():bool
+---@field IsOnlyShowPlayingAk:fun():bool
+---@field IsShowRecycledAk:fun():bool
+---@field OnlyShowOutOfCropEvent:fun(OnlyShow:bool)
+---@field OnlyShowLoopEvent:fun(OnlyShow:bool)
+---@field SetDrawDebugVisualizeInfo:fun(NeedDraw:bool)
+---@field OnlyShowPlayingAk:fun(OnlyShow:bool)
+---@field ShowRecycledAk:fun(Show:bool)
+---@field Debug_PlayEventByName:fun(EventName:FString,AkComp:UAkComponent)
+---@field GetAkComponentByName:fun(AkName:FString):UAkComponent
+---@field GetAllPlayComponentByActor:fun(Owner:AActor,AllAkComp:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllPlayActorByClass:fun(Class:UClass,AllActor:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllPlayAkClass:fun(AllClass:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllGlobalDebugInfo:fun(outString:ULuaArrayHelper):ULuaArrayHelper
+---@field Update:fun(DeltaTime:float)
+---@field TickGap float
+---@field bNeedUpDate bool
+---@field AllAkDebugData ULuaMapHelper
+---@field AkCompInfoMapClass ULuaMapHelper
+---@field AkEventInfos ULuaMapHelper

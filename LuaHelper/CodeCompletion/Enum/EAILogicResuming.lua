@@ -1,0 +1,3 @@
+---@class EAILogicResuming
+---@field Continue int32
+---@field RestartedInstead int32

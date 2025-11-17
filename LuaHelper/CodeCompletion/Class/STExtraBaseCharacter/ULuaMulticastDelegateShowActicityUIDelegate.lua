@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateShowActicityUIDelegate
+---@field Add:fun(Callback:fun(bShow:bool,ActivityUIName:FName,ActivityActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bShow:bool,ActivityUIName:FName,ActivityActor:AActor),DelegateWrapper:UObject)

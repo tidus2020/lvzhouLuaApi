@@ -1,0 +1,7 @@
+---@class FWeaponHitPartCoff
+---@field Head float
+---@field Body float
+---@field Limbs float
+---@field Hand float
+---@field Foot float
+---@field Tail float

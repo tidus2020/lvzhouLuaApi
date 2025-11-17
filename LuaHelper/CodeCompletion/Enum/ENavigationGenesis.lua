@@ -1,0 +1,4 @@
+---@class ENavigationGenesis
+---@field Keyboard int32
+---@field Controller int32
+---@field User int32

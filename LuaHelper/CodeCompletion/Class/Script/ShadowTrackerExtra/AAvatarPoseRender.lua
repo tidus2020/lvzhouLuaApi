@@ -1,0 +1,15 @@
+---@class AAvatarPoseRender:AActor
+---@field OnAvatarEquipped:fun(SlotID:int32,IsEquipped:bool)
+---@field SpawnAvatarWeapon:fun()
+---@field SpawnAvatarPlayer:fun()
+---@field CopyAvatarPose:fun(CopyPoseCharacter:ASTExtraBaseCharacter)
+---@field ApplyAnim:fun(RenderMeshComp:USkeletalMeshComponent,TargetPoseMesh:USkeletalMeshComponent)
+---@field ApplyMaterial:fun(MeshComp:UMeshComponent)
+---@field CreateHeadComp:fun(HeadComp:USkeletalMeshComponent)
+---@field CreateMeshComponent:fun(MeshComp:UMeshComponent,MasterMeshComp:UMeshComponent,SlotID:int32)
+---@field InitStaticMeshComp:fun(StMesh:UStaticMesh,Outer:UMeshComponent):UStaticMeshComponent
+---@field InitSkeletalMeshComp:fun(SkMesh:USkeletalMesh,Outer:UMeshComponent):USkinnedMeshComponent
+---@field CopyPoseCharacter ASTExtraBaseCharacter
+---@field MasterBoneComponent UPoseableMeshComponent
+---@field MatOverride UMaterialInterface
+---@field PawnAvatarList ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class UPlayerMoveAnalysisComponent:UActorComponent
+---@field SendReliableMessageToClient:fun(MessageType:int32,TransactionHandle:uint32,SessionId:int32,Data:ULuaArrayHelper)
+---@field SendReliableMessageToServer:fun(MessageType:int32,TransactionHandle:uint32,SessionId:int32,Data:ULuaArrayHelper)
+---@field SendUnReliableMessageToClient:fun(MessageType:int32,TransactionHandle:uint32,SessionId:int32,Data:ULuaArrayHelper)
+---@field SendUnReliableMessageToServer:fun(MessageType:int32,TransactionHandle:uint32,SessionId:int32,Data:ULuaArrayHelper)

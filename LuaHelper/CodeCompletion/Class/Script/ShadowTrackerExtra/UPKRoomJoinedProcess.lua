@@ -1,0 +1,3 @@
+---@class UPKRoomJoinedProcess:UObject
+---@field ProcessAfterPlayerJoinedInRoom:fun(PC:ASTExtraPlayerController)
+---@field OwnerRoom UPKRoomObj

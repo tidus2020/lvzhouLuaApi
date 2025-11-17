@@ -1,0 +1,34 @@
+---@class ADragonBreathProjectile:AActor
+---@field OnCauseDamage:fun(Damage:float,HitActor:AActor)
+---@field InitalLife float
+---@field bUseCustomSpread bool
+---@field EnableEffectOpDeviceLevel int32
+---@field OffsetRotations ULuaArrayHelper
+---@field FirstCircleNums int32
+---@field TotalCircleNums int32
+---@field ShowHitEffectMaxCircleIdxOp int32
+---@field ProjectileVelocitySpread float
+---@field ProjectileVerticalSpread float
+---@field ProjectileHorizontalSpread float
+---@field MaxTraceDistance float
+---@field MaxFlyingDistanceSquared float
+---@field CapsuleSize FVector2D
+---@field DamageValue float
+---@field DamageTypeClass UClass
+---@field MaxValidHitTime float
+---@field bNeedDrawDebug bool
+---@field bForceHitAddBuff bool
+---@field BuffApplyRadius float
+---@field BuffNameArray ULuaArrayHelper
+---@field AvailableApplyDamageActorClassList ULuaArrayHelper
+---@field HitParticle UParticleSystem
+---@field bDisableSimulateHitEffect bool
+---@field HitSound UAkAudioEvent
+---@field HitSoundInterval float
+---@field CauserActor AActor
+---@field bHitSomething bool
+---@field bShowHitEffect bool
+---@field DragonBreathRepMovement FDragonBreathRepMovement
+---@field RootCollision UCapsuleComponent
+---@field ProjectileMovement UEliteProjectileMovementComponent
+---@field ParticleSystemComponent UParticleSystemComponent

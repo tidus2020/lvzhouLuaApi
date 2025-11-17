@@ -1,0 +1,5 @@
+---@class UEnvQueryGenerator_Composite:UEnvQueryGenerator
+---@field Generators ULuaArrayHelper
+---@field bAllowDifferentItemTypes uint8
+---@field bHasMatchingItemType uint8
+---@field ForcedItemType UClass

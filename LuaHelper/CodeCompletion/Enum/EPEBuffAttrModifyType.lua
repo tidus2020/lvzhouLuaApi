@@ -1,0 +1,3 @@
+---@class EPEBuffAttrModifyType
+---@field PEBuffAttrModifyType_Pawn int32
+---@field PEBuffAttrModifyType_Weapon int32

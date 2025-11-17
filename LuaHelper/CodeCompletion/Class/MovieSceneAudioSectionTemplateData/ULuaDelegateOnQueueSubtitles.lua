@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnQueueSubtitles
+---@field Add:fun(Callback:fun(Subtitles:ULuaArrayHelper,CueDuration:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Subtitles:ULuaArrayHelper,CueDuration:float),DelegateWrapper:UObject)

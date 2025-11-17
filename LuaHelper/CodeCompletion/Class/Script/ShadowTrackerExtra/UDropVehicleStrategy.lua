@@ -1,0 +1,2 @@
+---@class UDropVehicleStrategy:UDropStuffStrategy
+---@field Apply:fun(Plane:AAirDropPlane):bool

@@ -1,0 +1,2 @@
+---@class ACarRacingRoadVergeCelebrationActor:AActor
+---@field BroadcastCelebration:fun()

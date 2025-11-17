@@ -1,0 +1,11 @@
+---@class UAT_ExampleNode_Activity:UAT_ExampleNodeBase
+---@field NoHurtTeleportCharacter:fun(PlayerController:ASTExtraPlayerController,Location:FVector)
+---@field TestActivityActor fun(TaskOwner:TScriptInterface,ActivityTestInfoConfig:ULuaArrayHelper):UAT_ExampleNode_Activity
+---@field AT_TestActivityEvent__DelegateSignature:fun(ActivityEvent:EGT_TestActivityEvent)
+---@field TestActivityEvent ULuaMulticastDelegateTestActivityEvent
+---@field CacheActivityTestInfoConfig ULuaArrayHelper
+---@field ActivityTestInfo FAT_ActivityTestInfo
+---@field cachePC ULuaArrayHelper
+---@field cachePCID ULuaArrayHelper
+---@field cacheActivity AActor
+---@field OwnerExample UAT_ExampleBase

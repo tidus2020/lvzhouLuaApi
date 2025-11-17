@@ -1,0 +1,3 @@
+---@class FSkillModifyTarget
+---@field TargetType FString
+---@field TargetIndex int32

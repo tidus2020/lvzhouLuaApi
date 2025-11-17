@@ -1,0 +1,4 @@
+---@class UMediaBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field EnumerateWebcamCaptureDevices fun(OutDevices:ULuaArrayHelper,Filter:int32):ULuaArrayHelper
+---@field EnumerateVideoCaptureDevices fun(OutDevices:ULuaArrayHelper,Filter:int32):ULuaArrayHelper
+---@field EnumerateAudioCaptureDevices fun(OutDevices:ULuaArrayHelper,Filter:int32):ULuaArrayHelper

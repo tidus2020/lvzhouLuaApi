@@ -1,0 +1,7 @@
+---@class FScreenIndicatorUIConfig
+---@field MountTarget FString
+---@field UIOffset FVector2D
+---@field Limit FVector4
+---@field TickInterval float
+---@field bHiddenOutOfScreen bool
+---@field MountTargetWidget UWidget

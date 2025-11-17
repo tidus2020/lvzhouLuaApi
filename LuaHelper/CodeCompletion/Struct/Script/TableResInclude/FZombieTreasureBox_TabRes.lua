@@ -1,0 +1,6 @@
+---@class FZombieTreasureBox_TabRes
+---@field ID int32
+---@field BoxPath FString
+---@field BoxHealth int32
+---@field TimeToCount int32
+---@field BoxDropPlan int32

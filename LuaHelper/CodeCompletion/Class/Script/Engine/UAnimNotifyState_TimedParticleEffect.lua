@@ -1,0 +1,32 @@
+---@class UAnimNotifyState_TimedParticleEffect:UAnimNotifyState
+---@field CheckParticleParentVisibility fun(InComponent:USkeletalMeshComponent)
+---@field InnerCheckParticleParentVisibility:fun(skComp:USkeletalMeshComponent,InPSC:UParticleSystemComponent)
+---@field IsTrackingObj:fun(InTargetSkelMeshComp:USkeletalMeshComponent):bool
+---@field TryClearSpawnObjTracker:fun(InTargetSkelMeshComp:USkeletalMeshComponent)
+---@field TryMarkSpawnObjTracker:fun(InTargetSkelMeshComp:USkeletalMeshComponent,InSpawnedObj:UObject)
+---@field IsEnableSpawnObjTrackFeature:fun():bool
+---@field PSTemplate UParticleSystem
+---@field bIsPlayInWorld bool
+---@field bIsRelativeToMeshSocketInWorld bool
+---@field SocketName FName
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field RotationOffsetDisable uint8
+---@field ScaleDisable uint8
+---@field ScaleMultiplier FVector
+---@field bDestroyAtEnd bool
+---@field bEnableAttachMeshChangeIgnoreSocketCheck bool
+---@field bAdaptToNewFPP bool
+---@field CacheAttachAdaptMeshComp USkeletalMeshComponent
+---@field PreviousPSTemplates ULuaArrayHelper
+---@field PreviousSocketNames ULuaArrayHelper
+---@field bEnableSpawnObjTrackFeature bool
+---@field bAddAnotherBone_Z_Delta bool
+---@field Z_Delta_BoneName FName
+---@field ParticleTag FName
+---@field SpawnedObjCacheMap ULuaMapHelper
+---@field bInDebugMode bool
+---@field CurrentLocationOffset FVector
+---@field CurrentRotationOffset FRotator
+---@field CurrentScaleMultiplier FVector
+---@field CachedSpawnedParticleComponent UParticleSystemComponent

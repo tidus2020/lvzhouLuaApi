@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_SwitchingPersonPerspective:UEventDataCollectionKeys
+---@field GetType fun(ReturnValue:FString)

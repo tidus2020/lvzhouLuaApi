@@ -1,0 +1,3 @@
+---@class FVerifySwitch
+---@field PunishThresHold int32
+---@field bShouldPunish bool

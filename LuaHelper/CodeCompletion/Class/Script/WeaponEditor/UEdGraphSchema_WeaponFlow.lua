@@ -1,0 +1,1 @@
+---@class UEdGraphSchema_WeaponFlow:UEdGraphSchema

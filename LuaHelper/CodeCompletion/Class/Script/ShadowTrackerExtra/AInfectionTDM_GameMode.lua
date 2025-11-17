@@ -1,0 +1,6 @@
+---@class AInfectionTDM_GameMode:ABRGameModeTeam_DeathMatch
+---@field EnvolveToAdvancedInfected:fun(Player:APlayerController)
+---@field NotifyPrePlayerExit:fun(PlayerKey:uint32,PlayerType:FName)
+---@field RestartPlayer:fun(NewPlayer:AController)
+---@field bSelfRadialDamageEnabled bool
+---@field bSendEscapeBattleResultWhenPrePlayerExit bool

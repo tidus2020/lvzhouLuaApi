@@ -1,0 +1,6 @@
+---@class FImmediateUIParam
+---@field MountTarget UWidget
+---@field AnchorsData FAnchors
+---@field MarginData FMargin
+---@field Position FVector2D
+---@field ZOrder int32

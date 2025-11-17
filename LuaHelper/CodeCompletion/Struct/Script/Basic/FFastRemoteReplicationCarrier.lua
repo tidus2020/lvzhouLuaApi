@@ -1,0 +1,4 @@
+---@class FFastRemoteReplicationCarrier
+---@field BridgeList ULuaArrayHelper
+---@field ClientAckedRep int32
+---@field BaseRepKey int32

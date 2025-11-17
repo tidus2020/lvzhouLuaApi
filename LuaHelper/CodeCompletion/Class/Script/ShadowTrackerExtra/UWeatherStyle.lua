@@ -1,0 +1,3 @@
+---@class UWeatherStyle:UDataAsset
+---@field Parameters FWeatherParameters
+---@field Curves FWeatherParameterCurves

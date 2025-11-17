@@ -1,0 +1,21 @@
+---@class AMoonViewPlatform:AUAERegionActor
+---@field IsInWeatherArea:fun(Player:ASTExtraBaseCharacter):bool
+---@field OnWeatherAreaLeave:fun(OverlapActor:AActor)
+---@field OnWeatherAreaEnter:fun(OverlapActor:AActor)
+---@field OnDriverAreaLeave:fun(OverlapActor:AActor)
+---@field OnDriverAreaEnter:fun(OverlapActor:AActor)
+---@field OnActivityAreaLeave:fun(OverlapActor:AActor)
+---@field OnActivityAreaEnter:fun(OverlapActor:AActor)
+---@field OnOnpenParachute:fun(Player:ASTExtraBaseCharacter)
+---@field UpdateBGMParam:fun(DeltaTime:float)
+---@field ActivityAreaBox UBoxComponent
+---@field DriverAreaBox UBoxComponent
+---@field WeatherAreaBox UBoxComponent
+---@field CheckOverlapInterval float
+---@field CheckWeatherOverlapInterval float
+---@field ParachuteMinHeight float
+---@field ParachuteMaxHeight float
+---@field ParachuteSpeed float
+---@field CheckOpenParachuteInterval float
+---@field UpdateBGMParamInterval float
+---@field IsEnableUpdateBGMParam bool

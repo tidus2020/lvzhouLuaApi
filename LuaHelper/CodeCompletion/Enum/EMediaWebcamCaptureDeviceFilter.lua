@@ -1,0 +1,5 @@
+---@class EMediaWebcamCaptureDeviceFilter
+---@field DepthSensor int32
+---@field Front int32
+---@field Rear int32
+---@field Unknown int32

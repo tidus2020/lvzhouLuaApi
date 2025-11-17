@@ -1,0 +1,4 @@
+---@class ESkillEventTargetCampType
+---@field ESkillEventCampRelationType_Same int32
+---@field ESkillEventCampRelationType_Enemy int32
+---@field ESkillEventCampRelationType_All int32

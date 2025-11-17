@@ -1,0 +1,2 @@
+---@class BP_CoupeRB_BattleItemHandle_C:UBackpackVehicleHandle
+---@field PS_EngineStartEffect FParticleSoftWrapper

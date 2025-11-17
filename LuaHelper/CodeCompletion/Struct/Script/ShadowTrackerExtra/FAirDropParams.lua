@@ -1,0 +1,6 @@
+---@class FAirDropParams
+---@field DropLocation FVector2D
+---@field DropType ECheatCommandAirDropType
+---@field DropDelay float
+---@field bValidParams bool
+---@field TriggerPlayerKey uint32

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionAtmosphericFogColor:UMaterialExpression
+---@field WorldPosition FExpressionInput

@@ -1,0 +1,3 @@
+---@class FLRAggregate
+---@field Location FVector
+---@field Rotation FRotator

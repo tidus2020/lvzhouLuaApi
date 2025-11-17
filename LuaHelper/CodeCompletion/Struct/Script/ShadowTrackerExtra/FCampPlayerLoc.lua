@@ -1,0 +1,5 @@
+---@class FCampPlayerLoc
+---@field Index int32
+---@field X int32
+---@field Y int32
+---@field Z int32

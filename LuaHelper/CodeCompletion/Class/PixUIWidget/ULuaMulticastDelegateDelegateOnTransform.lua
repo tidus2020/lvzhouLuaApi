@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnTransform
+---@field Add:fun(Callback:fun(ePxTransformType:EPxWidgetTransformType,Param1:int32,Param2:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ePxTransformType:EPxWidgetTransformType,Param1:int32,Param2:int32),DelegateWrapper:UObject)

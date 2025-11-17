@@ -1,0 +1,7 @@
+---@class UActorRecording:UObject
+---@field ActorSettings FActorRecordingSettings
+---@field bSpecifyTargetAnimation bool
+---@field TargetAnimation UAnimSequence
+---@field AnimationSettings FAnimationRecordingSettings
+---@field bRecordToPossessable bool
+---@field ActorToRecord AActor

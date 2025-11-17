@@ -1,0 +1,3 @@
+---@class UPriorityChooseTargetConfig_Building:UPriorityChooseTargetConfig
+---@field TurretBuildingPriority int32
+---@field TurretBuildingClass UClass

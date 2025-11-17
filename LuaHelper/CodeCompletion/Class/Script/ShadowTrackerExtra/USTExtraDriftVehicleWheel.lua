@@ -1,0 +1,6 @@
+---@class USTExtraDriftVehicleWheel:USTExtraVehicleWheel
+---@field HermiteEval:fun(Curve:FWheelFrictionCurve,t:float):float
+---@field ForwardFriction FWheelFrictionCurve
+---@field SidewaysFriction FWheelFrictionCurve
+---@field bThrottleWheel bool
+---@field bSteerWheel bool

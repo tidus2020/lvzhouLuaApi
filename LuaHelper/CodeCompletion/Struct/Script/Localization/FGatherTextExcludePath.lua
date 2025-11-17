@@ -1,0 +1,2 @@
+---@class FGatherTextExcludePath
+---@field Pattern FString

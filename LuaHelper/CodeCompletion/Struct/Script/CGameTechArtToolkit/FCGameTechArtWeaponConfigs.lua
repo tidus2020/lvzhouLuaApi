@@ -1,0 +1,4 @@
+---@class FCGameTechArtWeaponConfigs
+---@field Base FString
+---@field Accessory ULuaMapHelper
+---@field AccessoryExtend ULuaMapHelper

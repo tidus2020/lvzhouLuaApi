@@ -1,0 +1,3 @@
+---@class FUAETriggerEventConditionActionConfig
+---@field DisplayName FText
+---@field ParameterDisplayNames ULuaMapHelper

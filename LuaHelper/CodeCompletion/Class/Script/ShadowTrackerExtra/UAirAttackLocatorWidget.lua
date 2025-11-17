@@ -1,0 +1,5 @@
+---@class UAirAttackLocatorWidget:UUAEUserWidget
+---@field TextBlock_Distance1 UTextBlock
+---@field Image_DisableTips1 UImage
+---@field Panel_Frame UCanvasPanel
+---@field Panel_Text UCanvasPanel

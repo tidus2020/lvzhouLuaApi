@@ -1,0 +1,8 @@
+---@class UOccupationCardAvatarEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field CreateHandleCallback:fun(DefineID:FItemDefineID,BattleItemHandle:UBattleItemHandleBase)
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field BackPackCom UBackpackComponent
+---@field PlayerState ASTOccupationPlayerState
+---@field CardItemDefineID FItemDefineID
+---@field occupationItem UOccupationCardItemHandle

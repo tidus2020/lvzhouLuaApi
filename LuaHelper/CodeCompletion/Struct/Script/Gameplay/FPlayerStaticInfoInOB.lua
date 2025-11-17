@@ -1,0 +1,9 @@
+---@class FPlayerStaticInfoInOB
+---@field PlayerName FString
+---@field PlayerOpenID FString
+---@field PicUrl FString
+---@field TeamID int32
+---@field IdxInTeam uint8
+---@field PlayerKey uint32
+---@field PlayerUID FString
+---@field JumpSegmentID int32

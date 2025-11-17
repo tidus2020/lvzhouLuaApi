@@ -1,0 +1,3 @@
+---@class FMovieSceneCvarTemplate
+---@field ConsoleMap ULuaMapHelper
+---@field SwitchRender ERenderQuality

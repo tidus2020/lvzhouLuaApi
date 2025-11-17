@@ -1,0 +1,3 @@
+---@class AAtmosphericFog:AInfo
+---@field AtmosphericFogComponent UAtmosphericFogComponent
+---@field ArrowComponent UArrowComponent

@@ -1,0 +1,3 @@
+---@class FStExtraUserAndPointer
+---@field UserIndex uint32
+---@field PointerIndex uint32

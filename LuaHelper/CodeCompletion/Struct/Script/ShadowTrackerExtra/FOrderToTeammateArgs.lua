@@ -1,0 +1,3 @@
+---@class FOrderToTeammateArgs
+---@field SrcArgBlackboardKey FBlackboardKeySelector
+---@field DstArgBlackboardKey FBlackboardKeySelector

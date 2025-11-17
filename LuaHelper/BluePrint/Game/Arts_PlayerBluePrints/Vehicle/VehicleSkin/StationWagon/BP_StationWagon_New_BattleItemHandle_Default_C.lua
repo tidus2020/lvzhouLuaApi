@@ -1,0 +1,2 @@
+---@class BP_StationWagon_New_BattleItemHandle_Default_C:UBackpackVehicleHandle
+---@field PS_EngineStartEffect bool

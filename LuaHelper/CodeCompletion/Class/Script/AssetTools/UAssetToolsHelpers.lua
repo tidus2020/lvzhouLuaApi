@@ -1,0 +1,2 @@
+---@class UAssetToolsHelpers:UObject
+---@field GetAssetTools fun():TScriptInterface

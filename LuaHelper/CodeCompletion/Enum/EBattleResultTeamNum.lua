@@ -1,0 +1,5 @@
+---@class EBattleResultTeamNum
+---@field TeamNum_Single int32
+---@field TeamNum_Double int32
+---@field TeamNum_Triple int32
+---@field TeamNum_Que int32

@@ -1,0 +1,16 @@
+---@class UWeaponStateBase:UWeaponLogicBaseComponent
+---@field TryChangeToSpesificTargetState:fun():bool
+---@field BPTick:fun(DeltaTime:float)
+---@field BPEndState:fun()
+---@field EndState:fun():bool
+---@field BPBeginState:fun(LastStateType:EFreshWeaponStateType)
+---@field BeginState:fun(LastStateType:EFreshWeaponStateType):bool
+---@field CheckCondition:fun(LastState:EFreshWeaponStateType):bool
+---@field FreshWeaponStateType EFreshWeaponStateType
+---@field bCanEnterAnyState bool
+---@field bNeedConditionGateCheck bool
+---@field ConditionGateMap ULuaArrayHelper
+---@field SpesificTargetState EFreshWeaponStateType
+---@field bSyncSpesificStateToServer bool
+---@field OnBeginState ULuaMulticastDelegateOnBeginState
+---@field OnEndState ULuaMulticastDelegateOnEndState

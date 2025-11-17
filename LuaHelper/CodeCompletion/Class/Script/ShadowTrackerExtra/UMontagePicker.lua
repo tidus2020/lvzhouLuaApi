@@ -1,0 +1,4 @@
+---@class UMontagePicker:UObject
+---@field GetOwningBuffAction:fun():USTExtraBuffAction
+---@field GetOwningPawn:fun():APawn
+---@field K2_GetMontage:fun():UAnimMontage

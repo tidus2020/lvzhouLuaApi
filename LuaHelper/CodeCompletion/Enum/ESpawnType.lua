@@ -1,0 +1,4 @@
+---@class ESpawnType
+---@field Single int32
+---@field ContinuousOnTimer int32
+---@field ContinuousOnDeath int32

@@ -1,0 +1,5 @@
+---@class ABasicGameMode:AGameMode
+---@field GetGameModeGenericAbilityTypes:fun(ReturnValue:ULuaArrayHelper)
+---@field IsGameModeEnableGenericAbility:fun():bool
+---@field bGameModeEnableGenericAbility bool
+---@field GameModeGenericAbilityTypeWhiteList ULuaArrayHelper

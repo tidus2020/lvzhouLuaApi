@@ -1,0 +1,3 @@
+---@class FAnimNode_UseCachedPose
+---@field LinkToCachingNode FPoseLink
+---@field CachePoseName FName

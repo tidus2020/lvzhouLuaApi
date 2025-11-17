@@ -1,0 +1,14 @@
+---@class FFolkSimulateSmooth
+---@field SmoothNetUpdateTime float
+---@field SmoothNetUpdateRotationTime float
+---@field bAllowForwardPredict bool
+---@field bSmoothLocation bool
+---@field bSmoothRotation bool
+---@field MaxDistanceCustomSmooth float
+---@field MaxDistanceForwardPredict float
+---@field MaxDeltaTime float
+---@field MaxPredictTime float
+---@field CurrentState FFolkSimulateSnapshot
+---@field PredictState FFolkSimulateSnapshot
+---@field ServerState FFolkSimulateSnapshot
+---@field OriginState FFolkSimulateSnapshot

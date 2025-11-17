@@ -1,0 +1,5 @@
+---@class ECollisionResponse
+---@field ECR_Ignore int32
+---@field ECR_Overlap int32
+---@field ECR_Block int32
+---@field ECR_MAX int32

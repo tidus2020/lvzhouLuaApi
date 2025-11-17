@@ -1,0 +1,30 @@
+---@class UAtmosphericSkyBoxComponent:USceneComponent
+---@field GetMaterialInstancesDynamic:fun():UMaterialInstanceDynamic
+---@field SetFixedTimeOfDay:fun(IsFiexd:bool)
+---@field SetFixedCurrTime:fun(time:float)
+---@field RenderDynamicSky bool
+---@field Material UMaterialInterface
+---@field NoiseTexture UTexture2D
+---@field StaticMesh UStaticMesh
+---@field RadiusScale float
+---@field MeshRotation FRotator
+---@field RainyDegree float
+---@field Atmosphere FTOD_AtmosphereParameters
+---@field Day FTOD_DayParameters
+---@field Light FTOD_LightParameters
+---@field CloudsPbr FTOD_CloudPBRParameters
+---@field Cycle FTOD_CycleParameters
+---@field TodTime FTOD_Time
+---@field TodAnimation FTOD_Animation
+---@field TodSunParams FTOD_Sun
+---@field TodMoonParams FTOD_Moon
+---@field TodSunAndMoonParams FTOD_SunAndMoon
+---@field TodStarsParams FTOD_Stars
+---@field TodSpecialSkyParams FTOD_SpecialSky
+---@field SunActor AActor
+---@field MoonActor AActor
+---@field LightingChannels FLightingChannels
+---@field MaterialInstancesDynamic UMaterialInstanceDynamic
+---@field bIsMaterialInstanceDirty bool
+---@field FixedTimeOfDay bool
+---@field FixedCurrTime float

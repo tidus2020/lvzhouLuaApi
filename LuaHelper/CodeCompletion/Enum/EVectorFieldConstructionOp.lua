@@ -1,0 +1,4 @@
+---@class EVectorFieldConstructionOp
+---@field VFCO_Extrude int32
+---@field VFCO_Revolve int32
+---@field VFCO_MAX int32

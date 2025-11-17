@@ -1,0 +1,5 @@
+---@class AHomeStorePlayerState:AHomeBasePlayerState
+---@field OnRep_StoreID:fun()
+---@field GetStoreID:fun():uint64
+---@field SetStoreID:fun(InStoreID:uint64)
+---@field StoreID uint64

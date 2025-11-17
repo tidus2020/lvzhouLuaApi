@@ -1,0 +1,8 @@
+---@class FGenericCharacterSubAnimParamConfigData
+---@field ParamTag FGameplayTag
+---@field DisplayInfo FString
+---@field ParamType EGenericCharacterSubAnimParamType
+---@field FloatParam float
+---@field IntParam int32
+---@field BoolParam bool
+---@field VectorParam FVector

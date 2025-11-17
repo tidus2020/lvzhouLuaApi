@@ -1,0 +1,7 @@
+---@class UAIPerceptionSystem:UObject
+---@field GetSenseClassForStimulus fun(WorldContextObject:UObject,Stimulus:FAIStimulus):UClass
+---@field RegisterPerceptionStimuliSource fun(WorldContextObject:UObject,Sense:UClass,Target:AActor):bool
+---@field ReportPerceptionEvent fun(WorldContextObject:UObject,PerceptionEvent:UAISenseEvent)
+---@field ReportEvent:fun(PerceptionEvent:UAISenseEvent)
+---@field Senses ULuaArrayHelper
+---@field PerceptionAgingRate float

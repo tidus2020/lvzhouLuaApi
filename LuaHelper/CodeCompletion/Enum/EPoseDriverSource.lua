@@ -1,0 +1,3 @@
+---@class EPoseDriverSource
+---@field Rotation int32
+---@field Translation int32

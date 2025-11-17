@@ -1,0 +1,3 @@
+---@class FUGCMobileEventActionProxy
+---@field OwnerObject UObject
+---@field bRegistered bool

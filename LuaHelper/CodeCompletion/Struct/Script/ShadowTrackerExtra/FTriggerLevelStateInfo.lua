@@ -1,0 +1,4 @@
+---@class FTriggerLevelStateInfo
+---@field TriggerLevelID int32
+---@field SyncInfo FTriggerLevelSyncInfo
+---@field LoadState ETriggerLevelLoadState

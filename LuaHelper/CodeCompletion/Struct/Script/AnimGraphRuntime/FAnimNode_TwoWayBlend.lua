@@ -1,0 +1,11 @@
+---@class FAnimNode_TwoWayBlend
+---@field A FPoseLink
+---@field B FPoseLink
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field InternalBlendAlpha float
+---@field bAIsRelevant bool
+---@field bBIsRelevant bool
+---@field bResetChildOnActivation bool
+---@field AlwaysUpdateInputPose bool
+---@field AlwaysEvaluateInputPose bool

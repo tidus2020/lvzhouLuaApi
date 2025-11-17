@@ -1,0 +1,8 @@
+---@class FSTFlyingMoveState
+---@field bIsReady bool
+---@field ThrottleInput float
+---@field SteerInput float
+---@field ControlRotation FRotator
+---@field Location FVector_NetQuantize100
+---@field Rotation FRotator
+---@field Velocity FVector_NetQuantize100

@@ -1,0 +1,3 @@
+---@class FMovieSceneSkeletalAnimationSectionTemplateParameters
+---@field SectionStartTime float
+---@field SectionEndTime float

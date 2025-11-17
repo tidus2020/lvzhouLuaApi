@@ -1,0 +1,16 @@
+---@class FCACRule_CheckAimMoveSameDirTimesTouchList
+---@field MoveTouchIndex int32
+---@field MoveTouchCount int32
+---@field StartRealTime float
+---@field EndRealTime float
+---@field StartTouchLocation FVector
+---@field bHasBeenMoveScreenFinger bool
+---@field PlayerStartPosition FVector
+---@field PlayerStartRotation FRotator
+---@field PlayerHitedPosition FVector
+---@field PlayerHitStartRotation FRotator
+---@field HitRealTime float
+---@field bIsScopeWhenHit bool
+---@field FingerTouchLocationList ULuaArrayHelper
+---@field ControlRotationList ULuaArrayHelper
+---@field RealTimeList ULuaArrayHelper

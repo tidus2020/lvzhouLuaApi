@@ -1,0 +1,4 @@
+---@class EOcclusionCombineMode
+---@field OCM_Minimum int32
+---@field OCM_Multiply int32
+---@field OCM_MAX int32

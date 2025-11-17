@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCompareDataFinish
+---@field Add:fun(Callback:fun(bIsEqual:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsEqual:bool),DelegateWrapper:UObject)

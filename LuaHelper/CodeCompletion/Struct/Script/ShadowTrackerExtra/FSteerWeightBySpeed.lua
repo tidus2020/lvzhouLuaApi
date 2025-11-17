@@ -1,0 +1,3 @@
+---@class FSteerWeightBySpeed
+---@field Speed float
+---@field Weight float

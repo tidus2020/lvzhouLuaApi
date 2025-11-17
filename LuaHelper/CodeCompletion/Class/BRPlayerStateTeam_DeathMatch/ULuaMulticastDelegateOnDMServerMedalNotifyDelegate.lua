@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDMServerMedalNotifyDelegate
+---@field Add:fun(Callback:fun(MedalIDList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MedalIDList:ULuaArrayHelper),DelegateWrapper:UObject)

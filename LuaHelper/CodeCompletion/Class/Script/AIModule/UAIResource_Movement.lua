@@ -1,0 +1,1 @@
+---@class UAIResource_Movement:UGameplayTaskResource

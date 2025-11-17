@@ -1,0 +1,8 @@
+---@class FDynamicFeatureConfig
+---@field FeatureType ESubSystemType
+---@field CompClassPath FString
+---@field PCCompAttachType ECompAttachType
+---@field PawnCompAttachType ECompAttachType
+---@field PCCompClassPath FString
+---@field PawnCompClassPath FString
+---@field bUseStableCompName bool

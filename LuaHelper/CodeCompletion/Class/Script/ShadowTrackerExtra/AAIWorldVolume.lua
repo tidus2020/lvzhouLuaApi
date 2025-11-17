@@ -1,0 +1,30 @@
+---@class AAIWorldVolume:AAIWorldVolumeBase
+---@field IsInAITeleportForbiddenAreaXY:fun(TestLoc:FVector):bool
+---@field RemoveAITeleportForbiddenArea:fun(Area:FBoxSphereBounds)
+---@field AddAITeleportForbiddenArea:fun(Area:FBoxSphereBounds)
+---@field RemoveYearBeastMagicCircle:fun(MagicCircleActor:AActor)
+---@field AddYearBeastMagicCircle:fun(MagicCircleActor:AActor)
+---@field RemoveSuperPeopleCargoShipWrapper:fun(CargoShip:AActor)
+---@field AddSuperPeopleCargoShipWrapper:fun(CargoShip:AActor)
+---@field RemoveEscapeElevatorWrappers:fun(ElevatorWrapper:AActivityBaseActor)
+---@field AddEscapeElevatorWrappers:fun(ElevatorWrapper:AActivityBaseActor)
+---@field RemoveEscapeSupplyBoxWrappers:fun(PickUpListWrapper:APickUpListWrapperActor)
+---@field AddEscapeSupplyBoxWrappers:fun(PickUpListWrapper:APickUpListWrapperActor)
+---@field RemoveActivityBaseActor:fun(ActivityBaseActor:AActivityBaseActor)
+---@field AddActivityBaseActor:fun(ActivityBaseActor:AActivityBaseActor)
+---@field RemoveDamageableActor:fun(DamageableActor:ADamageableActor)
+---@field AddDamageableActor:fun(DamageableActor:ADamageableActor)
+---@field QueryAIWayPoints:fun(Center:FVector,Radius:float,OutWayPoints:ULuaArrayHelper,MaxAllowNum:int32):int32,ULuaArrayHelper
+---@field UpdateDroppedPickupItem:fun(DropedActor:APickUpWrapperActor,bAdd:bool)
+---@field AIOcclusionFilePath FString
+---@field HousePathFilePath FString
+---@field AIGunLocsFilePath FString
+---@field LogicAreaFilePath FString
+---@field bDebugOnClient bool
+---@field bDebugLogAIOcclusionData bool
+---@field bDebugLoadAIOcclusionFileNoSM bool
+---@field AIWayPointShowTeam EAIWayPointDebugLineShowTeam
+---@field AIWayPointShowType EAIWayPointDebugLineShowType
+---@field bTestOccupiedOcclusionPoint bool
+---@field bDrawNavModifierProxy bool
+---@field bOpenDebugDraw bool

@@ -1,0 +1,5 @@
+---@class FDrawTexturesDataStruct
+---@field Offset FVector2D
+---@field Icon FCanvasIcon2D
+---@field Scale FVector2D
+---@field PCScale float

@@ -1,0 +1,4 @@
+---@class FBlueprintWatchedPin
+---@field OwningNode UEdGraphNode
+---@field PinId FGuid
+---@field PathToProperty ULuaArrayHelper

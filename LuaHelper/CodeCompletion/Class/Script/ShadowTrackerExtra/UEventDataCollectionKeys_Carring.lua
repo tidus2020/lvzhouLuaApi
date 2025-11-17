@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_Carring:UEventDataCollectionKeys
+---@field GetStatus fun(ReturnValue:FString)
+---@field GetCarriedPosition fun(ReturnValue:FString)
+---@field GetCarrierPosition fun(ReturnValue:FString)
+---@field GetCarriedUId fun(ReturnValue:FString)
+---@field GetCarrierUId fun(ReturnValue:FString)

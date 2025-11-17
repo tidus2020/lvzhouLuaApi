@@ -1,0 +1,4 @@
+---@class FBuildingActorWorldSnapSetup
+---@field GridSizeScale FVector
+---@field Pivot FVector
+---@field SnapRotation FRotator

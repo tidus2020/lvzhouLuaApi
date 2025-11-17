@@ -1,0 +1,22 @@
+---@class GMAIDebugPanel_C:UAIDebugPanelWidget
+---@field GetLuaModule:fun():FString
+---@field OnTick:fun()
+---@field FocusButtonOnClicked:fun()
+---@field LogButtonOnClicked:fun()
+---@field AISelectorOnOpening:fun()
+---@field Tick:fun(MyGeometry:FGeometry,InDeltaTime:float)
+---@field BaseInfoText UTextBlock
+---@field BBInfoBox UScrollBox
+---@field BBInfoText UTextBlock
+---@field BTInfoBox UScrollBox
+---@field BTInfoText UTextBlock
+---@field ContentBox UVerticalBox
+---@field ExtraInfoText UTextBlock
+---@field FocusButton UButton
+---@field FocusButtonText UTextBlock
+---@field GlobalModeInfoText UTextBlock
+---@field LogButton UButton
+---@field LogButtonText UTextBlock
+---@field MLInfoBox UScrollBox
+---@field MLInfoText UTextBlock
+---@field ModeInfoText UTextBlock

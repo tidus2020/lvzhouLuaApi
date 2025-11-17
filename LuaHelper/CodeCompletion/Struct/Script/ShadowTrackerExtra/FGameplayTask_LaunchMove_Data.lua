@@ -1,0 +1,26 @@
+---@class FGameplayTask_LaunchMove_Data
+---@field bIsNotMoveable bool
+---@field bUseCustomDestLocation bool
+---@field CustomDestDir FVector
+---@field CustomDestDistance float
+---@field bUseGravity bool
+---@field GravityScale float
+---@field bNotUseCurveSpeed bool
+---@field LaunchSpeed float
+---@field LaunchSpeedCurves ULuaArrayHelper
+---@field AcceptableRadius float
+---@field bReachTargetStop bool
+---@field bReachRangeStop bool
+---@field bCalTargetDisContainZ bool
+---@field OverrideZOrder bool
+---@field OverrideZOrderRecoveredMovementMode EMovementMode
+---@field bAddGroundMoveProtection bool
+---@field GroundMaxInclination float
+---@field bSlowDownWhenStopLaunch bool
+---@field bDrawDebugLine bool
+---@field bAlongCharacterDir bool
+---@field ZSpeedCurve UCurveFloat
+---@field AlongLaunchSpeedCurve UCurveFloat
+---@field bUndoForceSetMovementToFalling bool
+---@field bTriggerStringEventWhenStopLaunch bool
+---@field StringEventWhenStopLaunch FString

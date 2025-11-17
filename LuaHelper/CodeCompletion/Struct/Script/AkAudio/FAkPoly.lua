@@ -1,0 +1,3 @@
+---@class FAkPoly
+---@field Texture UAkAcousticTexture
+---@field EnableSurface bool

@@ -1,0 +1,2 @@
+---@class FBurnTirePSArray
+---@field BurnTirePsArray ULuaArrayHelper

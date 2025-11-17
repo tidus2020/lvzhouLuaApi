@@ -1,0 +1,3 @@
+---@class FBattleItemSortingInfo
+---@field ItemDefineID FItemDefineID
+---@field bHighPriority bool

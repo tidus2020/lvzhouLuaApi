@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnSetCurrentSubGraph
+---@field Add:fun(Callback:fun(GraphName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GraphName:FString),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ECompareLogicAndOr
+---@field And int32
+---@field Or int32

@@ -1,0 +1,4 @@
+---@class EVehicleMultiMoveStateChangeReason
+---@field VehicleMultiMoveStateReason_None int32
+---@field VehicleMultiMoveStateReason_PassiveDetection int32
+---@field VehicleMultiMoveStateReason_ActiveChange int32

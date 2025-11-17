@@ -1,0 +1,4 @@
+---@class FEscapeTaskInfo
+---@field TaskID int32
+---@field CurrentProcess int32
+---@field TaskState FExtendTaskState

@@ -1,0 +1,10 @@
+---@class FWarDogFastTurnRootMotionConfig
+---@field MoveTurnRMOppositeAngle_FollowLocation float
+---@field MoveTurnRMOppositeAngle_Follower float
+---@field FollowLocationBehindRange FVector2D
+---@field TurnAngleRange FVector2D
+---@field ConsiderTurnLen float
+---@field NextSegmentLenMin float
+---@field FastTurnRootMotionConfig ULuaMapHelper
+---@field FastTurnRootMotionConfig_Alert ULuaMapHelper
+---@field FastTurnRootMotionConfig_Alert_Prone ULuaMapHelper

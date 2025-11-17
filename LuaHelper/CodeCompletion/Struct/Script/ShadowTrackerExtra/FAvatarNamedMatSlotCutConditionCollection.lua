@@ -1,0 +1,2 @@
+---@class FAvatarNamedMatSlotCutConditionCollection
+---@field NamedMatSlotCutConditionList ULuaArrayHelper

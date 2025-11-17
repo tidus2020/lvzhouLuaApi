@@ -1,0 +1,9 @@
+---@class ESimplygonTextureResolution
+---@field TextureResolution_64 int32
+---@field TextureResolution_128 int32
+---@field TextureResolution_256 int32
+---@field TextureResolution_512 int32
+---@field TextureResolution_1024 int32
+---@field TextureResolution_2048 int32
+---@field TextureResolution_4096 int32
+---@field TextureResolution_8192 int32

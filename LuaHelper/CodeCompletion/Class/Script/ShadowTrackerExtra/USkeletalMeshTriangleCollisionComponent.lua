@@ -1,0 +1,10 @@
+---@class USkeletalMeshTriangleCollisionComponent:UActorComponent
+---@field OnCollisionUpdated:fun()
+---@field runTimeMeshCom UTestRuntimeMeshComponent
+---@field noCollisionMeshCom URuntimeMeshComponent
+---@field MeshList ULuaArrayHelper
+---@field Masterbone USkeletalMeshComponent
+---@field MeshComInitOnce bool
+---@field MaterialInstance UMaterialInstance
+---@field NoCollisionMaterialInstance UMaterialInstance
+---@field TestBoneVertexType ETestBoneVertexType

@@ -1,0 +1,5 @@
+---@class AAirForceEscort:AActor
+---@field FlyAway:fun()
+---@field Escort:fun()
+---@field Mesh USkeletalMeshComponent
+---@field MontageToPlay UAnimMontage

@@ -1,0 +1,2 @@
+---@class UEditorSubsystemBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetEditorSubsystem fun(Class:UClass):UEditorSubsystem

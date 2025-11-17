@@ -1,0 +1,7 @@
+---@class ESTExtraHammerSharkRepairCheckResult
+---@field EHSRCR_Success int32
+---@field EHSRCR_Already int32
+---@field EHSRCR_CD int32
+---@field EHSRCR_OverSpeed int32
+---@field EHSRCR_FullyHP int32
+---@field EHSRCR_BP int32

@@ -1,0 +1,3 @@
+---@class UClothPaintTool_FillSettings:UObject
+---@field Threshold float
+---@field FillValue float

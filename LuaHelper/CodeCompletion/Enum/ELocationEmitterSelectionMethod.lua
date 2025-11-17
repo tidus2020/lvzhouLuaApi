@@ -1,0 +1,4 @@
+---@class ELocationEmitterSelectionMethod
+---@field ELESM_Random int32
+---@field ELESM_Sequential int32
+---@field ELESM_MAX int32

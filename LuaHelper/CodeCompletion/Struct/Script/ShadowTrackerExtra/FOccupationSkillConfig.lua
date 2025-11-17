@@ -1,0 +1,4 @@
+---@class FOccupationSkillConfig
+---@field SkillUIHandle int32
+---@field SkillActiveLevel uint8
+---@field SkillGroupIndex int32

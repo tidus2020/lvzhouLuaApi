@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemUseForbiddenDelegate
+---@field Add:fun(Callback:fun(ID:int32,PlayerController:AUAEPlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ID:int32,PlayerController:AUAEPlayerController),DelegateWrapper:UObject)

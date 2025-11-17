@@ -1,0 +1,3 @@
+---@class EParticleSystemUpdateMode
+---@field EPSUM_RealTime int32
+---@field EPSUM_FixedTime int32

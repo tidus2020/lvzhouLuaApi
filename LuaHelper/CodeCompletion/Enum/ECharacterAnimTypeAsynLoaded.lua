@@ -1,0 +1,4 @@
+---@class ECharacterAnimTypeAsynLoaded
+---@field ECharAnimAsyn_Swim_Up int32
+---@field ECharAnimAsyn_Swim_Down int32
+---@field ECharAnimAsyn_Max int32

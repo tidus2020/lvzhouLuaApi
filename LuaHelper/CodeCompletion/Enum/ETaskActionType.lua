@@ -1,0 +1,5 @@
+---@class ETaskActionType
+---@field ETAT_Common int32
+---@field ETAT_CollectItem int32
+---@field ETAT_RedoCollectItem int32
+---@field ETAT_KillPlayer int32

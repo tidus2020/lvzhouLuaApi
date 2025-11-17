@@ -1,0 +1,1 @@
+---@class BP_MachineGun_PP19_BattleItemHandle_Skin13_Lobby_C:UBackpackWeaponHandle

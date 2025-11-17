@@ -1,0 +1,3 @@
+---@class UGMDataSource_PoisonCircle:UGMDataSource
+---@field CircleConfigs ULuaArrayHelper
+---@field DestinyThreshold float

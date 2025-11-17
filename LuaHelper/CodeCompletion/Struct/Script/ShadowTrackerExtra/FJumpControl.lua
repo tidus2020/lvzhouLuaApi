@@ -1,0 +1,3 @@
+---@class FJumpControl
+---@field bOpen bool
+---@field bShouldPull bool

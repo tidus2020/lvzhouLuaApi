@@ -1,0 +1,3 @@
+---@class FRecordOtherPawnInfo
+---@field OtherPawn ASTExtraBaseCharacter
+---@field RecordTime float

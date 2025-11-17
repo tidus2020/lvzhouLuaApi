@@ -1,0 +1,4 @@
+---@class FUGCPercentTaskPlayerData
+---@field AwardStateList ULuaArrayHelper
+---@field TaskInfoList ULuaArrayHelper
+---@field LastResetTime int64

@@ -1,0 +1,12 @@
+---@class UBTTask_FindDirectedPoint:UBTTaskNode
+---@field DistanceRange FVector2D
+---@field AngleRange FVector2D
+---@field TraceHeightOffset float
+---@field TryFindLocNum uint32
+---@field bDoWaterTest bool
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bDoVisibilityTest bool
+---@field TargetLocRelativeHeight float
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector

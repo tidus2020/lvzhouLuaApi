@@ -1,0 +1,49 @@
+---@class BP_UGCMPCKeyConfigManagerActor_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field OnBindClicked:fun()
+---@field MakeKeyMappingByKeyInput:fun(InActionName:FString,InKeyInput:UGCMobileKeyInputStruct,InKeySeq:int32):FInputActionKeyMapping
+---@field MakeKeyInputByKeyMapping:fun(InKeyMapping:FInputActionKeyMapping,IsNeedData:bool):UGCMobileKeyInputStruct
+---@field MakeInputActionKeyMappingByInputEvent:fun(ActionName:FString,InKey:FKey,InInputEvent:FInputEvent,KeySeq:int32):FInputActionKeyMapping
+---@field OnEditorMoveSelectClicked:fun()
+---@field OnEditorMoveDownReleased:fun()
+---@field OnEditorMoveUpReleased:fun()
+---@field OnEditorMoveRightReleased:fun()
+---@field OnEditorMoveLeftReleased:fun()
+---@field OnEditorMoveBackReleased:fun()
+---@field OnEditorMoveForwardReleased:fun()
+---@field OnEditorMoveRotationClicked:fun()
+---@field OnEditorMoveReduceClicked:fun()
+---@field OnEditorMoveEnlargeClicked:fun()
+---@field OnEditorMoveDownClicked:fun()
+---@field OnEditorMoveUpClicked:fun()
+---@field OnEditorMoveRightClicked:fun()
+---@field OnEditorMoveLeftClicked:fun()
+---@field OnEditorMoveBackClicked:fun()
+---@field OnEditorMoveForwardClicked:fun()
+---@field OnAssetCommunityClicked:fun()
+---@field OnTeachingClicked:fun()
+---@field OnLogConsoleClicked:fun()
+---@field OnGameParametersClicked:fun()
+---@field OnExitTryPlayClicked:fun()
+---@field OnTryPlayClicked:fun()
+---@field OnCloseClicked:fun()
+---@field OnSettingClicked:fun()
+---@field OnSaveClicked:fun()
+---@field OnFocusItemClicked:fun()
+---@field OnAssetListClicked:fun()
+---@field OnPropertyClicked:fun()
+---@field OnDeleteClicked:fun()
+---@field OnUnCombineClicked:fun()
+---@field OnCombineClicked:fun()
+---@field OnScaleClicked:fun()
+---@field OnRotationClicked:fun()
+---@field OnMoveClicked:fun()
+---@field OnRedoClicked:fun()
+---@field OnUndoClicked:fun()
+---@field OnCopyClicked:fun()
+---@field OnMultiSelectClicked:fun()
+---@field UserConstructionScript:fun()
+---@field PCKeyConfig UGCMobilePCKeyStruct
+---@field PCKeyConfig_Edit UGCMobilePCKeyStruct_Edit
+---@field PCKeyConfig_System UGCMobilePCKeyStruct_System
+---@field PCKeyConfig_View UGCMobilePCKeyStruct_View

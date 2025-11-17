@@ -1,0 +1,3 @@
+---@class FAreaTagSpotNameToNumStruct
+---@field SpotTypeNameToNum ULuaMapHelper
+---@field TotalNum int32

@@ -1,0 +1,7 @@
+---@class CopyState
+---@field EditAnywhere int32
+---@field VisibleAnywhere int32
+---@field EditDefaultsOnly int32
+---@field VisibleDefaultsOnly int32
+---@field BlueprintReadOnly int32
+---@field BlueprintReadWrite int32

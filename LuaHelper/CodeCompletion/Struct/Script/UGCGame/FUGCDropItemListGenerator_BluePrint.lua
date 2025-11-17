@@ -1,0 +1,2 @@
+---@class FUGCDropItemListGenerator_BluePrint
+---@field CachedConfig ULuaArrayHelper

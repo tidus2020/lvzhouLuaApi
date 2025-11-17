@@ -1,0 +1,5 @@
+---@class FShotGunDamageCacheData
+---@field TotalDamage float
+---@field LeftHealth float
+---@field bIsHeadShot bool
+---@field DamageEvent FShootWeaponDamageEvent

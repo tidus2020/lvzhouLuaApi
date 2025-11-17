@@ -1,0 +1,2 @@
+---@class FRevivalSaveItemLimitInfoCollection
+---@field RevivalSaveItemLimitList ULuaArrayHelper

@@ -1,0 +1,40 @@
+---@class UAnimSeqRootCurveComponent:UActorComponent
+---@field VehicleIsOnMoveBase:fun(MyriapodVehicle:ASTExtraMyriapodVehicle):bool
+---@field ClearServerFinishCurve_Client:fun()
+---@field HandleEndCurve:fun(PlayerInfo:FRootCurvePlayer,EndType:ECurvePlayerEndType):FRootCurvePlayer
+---@field OnRep_RootCurveChange:fun()
+---@field FindSkeletalMeshComponent:fun(RootComponent:USceneComponent):USkeletalMeshComponent
+---@field TickCheckBP_Client:fun(CurveIndex:int32,DeltaTime:float)
+---@field TickCheckBP_Server:fun(CurveIndex:int32,DeltaTime:float)
+---@field TickTimer:fun(MCPlayInfo:FRootCurvePlayer):FRootCurvePlayer
+---@field TickCurve:fun(MCPlayInfo:FRootCurvePlayer):FRootCurvePlayer
+---@field TickMontage:fun(MCPlayInfo:FRootCurvePlayer):FRootCurvePlayer
+---@field CheckValidUsePlayRootCurve:fun():bool
+---@field StopPlayRootCurve_Client_Native:fun(UniqueID:int32,EndType:ECurvePlayerEndType)
+---@field StopPlayRootCurve_Client:fun(UniqueID:int32,EndType:ECurvePlayerEndType)
+---@field StopPlayRootCurve_Server_Native:fun(UniqueID:int32,EndType:ECurvePlayerEndType,bIsNotifyClient:bool)
+---@field StopPlayRootCurve_Server:fun(UniqueID:int32,EndType:ECurvePlayerEndType,bIsNotifyClient:bool)
+---@field PlayRootCurve_Multi_Native:fun(MCPlayInfo:FRootCurvePlayer):FRootCurvePlayer
+---@field PlayRootCurve_Multi:fun(RootCurvePlayerInfo:FRootCurvePlayer)
+---@field PlayRootCurve_Server_Native:fun(MCPlayInfo:FRootCurvePlayer):FRootCurvePlayer
+---@field PlayRootCurve_Server:fun(RootCurvePlayerInfo:FRootCurvePlayer)
+---@field FillDataToClientCurve:fun(RootCurvePlayerInfo:FRootCurvePlayer):bool,FRootCurvePlayer
+---@field MaxDurationTime float
+---@field RootCurveDataConfig ULuaArrayHelper
+---@field AdditionalRootCurveDataConfig ULuaArrayHelper
+---@field RootCurvePlayers_Server ULuaArrayHelper
+---@field RootCurvePlayers_Client ULuaArrayHelper
+---@field DeviationBetweenCS float
+---@field OnRootCurveBeginPlaying ULuaMulticastDelegateOnRootCurveBeginPlaying
+---@field OnRootCurveInterrupted ULuaMulticastDelegateOnRootCurveInterrupted
+---@field OnRootCurveInterruptNotNormalEnd ULuaMulticastDelegateOnRootCurveInterruptNotNormalEnd
+---@field OnRootCurveFinishPlaying ULuaMulticastDelegateOnRootCurveFinishPlaying
+---@field OnRootCurvePlayingTimerEvent ULuaMulticastDelegateOnRootCurvePlayingTimerEvent
+---@field OnRootCurveStopPlaying ULuaMulticastDelegateOnRootCurveStopPlaying
+---@field CacheDeltaTickTime float
+---@field bEnableTickCheckBP_Server bool
+---@field bEnableTickCheckBP_Client bool
+---@field bDisableRepeatCurvesPlay bool
+---@field MaxCachePlayedCurveUID int32
+---@field bFindSpecificSkeletalMesh bool
+---@field SpecificSkeletalMeshTag FName

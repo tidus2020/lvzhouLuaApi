@@ -1,0 +1,5 @@
+---@class EMonsterJumpExPhase
+---@field None int32
+---@field Start int32
+---@field Loop int32
+---@field End int32

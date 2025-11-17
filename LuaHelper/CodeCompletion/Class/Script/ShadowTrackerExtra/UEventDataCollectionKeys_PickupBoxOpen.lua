@@ -1,0 +1,5 @@
+---@class UEventDataCollectionKeys_PickupBoxOpen:UEventDataCollectionKeys
+---@field GetUniqueIdentifiers fun(ReturnValue:FString)
+---@field GetUniqueIds fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)
+---@field GetUId fun(ReturnValue:FString)

@@ -1,0 +1,5 @@
+---@class APixelProjectedReflection:ASceneCapture
+---@field OnInterpToggle:fun(bEnable:bool)
+---@field PixelProjectedReflectionComponent UPixelProjectedReflectionComponent
+---@field SpriteComponent UBillboardComponent
+---@field bShowPreviewPlane bool

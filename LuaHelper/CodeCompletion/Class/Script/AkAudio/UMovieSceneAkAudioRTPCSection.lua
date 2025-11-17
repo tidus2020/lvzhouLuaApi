@@ -1,0 +1,3 @@
+---@class UMovieSceneAkAudioRTPCSection:UMovieSceneSection
+---@field Name FString
+---@field FloatCurve FRichCurve

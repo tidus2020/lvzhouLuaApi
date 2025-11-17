@@ -1,0 +1,108 @@
+---@class UAvatarFuncBranch_NewFPP:UObject
+---@field OnDebugMeshHiddenInGameChanged:fun(DebugMeshComp:USkeletalMeshComponent)
+---@field ApplyMaterialByMeshConfig:fun(InMeshConfig:FAvatarMeshConfig,InTargetSlot:EAvatarSlotType,InNewFPPMeshComp:USkeletalMeshComponent,InTPPMeshComp:USkeletalMeshComponent)
+---@field GetFPPSkeletalMeshBySlot:fun(InTargetSlotType:EAvatarSlotType):USkeletalMesh
+---@field GetFPPMeshCompBySlot:fun(InTargetSlotType:EAvatarSlotType):USkeletalMeshComponent
+---@field IsAvatarUseNewFPPMeshFeature:fun(InAvatarID:int32):bool
+---@field GetSkeletonMappingMeshComp:fun(InNewFPPMasterMesh:USkeletalMeshComponent):USkeletalMeshComponent
+---@field CloneBoneVisibility:fun(InTargetSlotType:EAvatarSlotType,InSourceSkelMeshComp:USkeletalMeshComponent,InTargetSkelMeshComp:USkeletalMeshComponent)
+---@field CloneRenderSettings:fun(InTargetSlotType:EAvatarSlotType,InSourceSkelMeshComp:USkeletalMeshComponent,InTargetSkelMeshComp:USkeletalMeshComponent)
+---@field CloneParticle:fun(InTargetSlotType:EAvatarSlotType,InSourceSkelMeshComp:USkeletalMeshComponent,InTargetSkelMeshComp:USkeletalMeshComponent)
+---@field UnHideBoneList:fun(InTargetSkelMeshComp:USkeletalMeshComponent,InBoneNameList:ULuaArrayHelper)
+---@field HideBoneList:fun(InTargetSkelMeshComp:USkeletalMeshComponent,InBoneNameList:ULuaArrayHelper)
+---@field ReferenceResList:fun()
+---@field CollectFuncBranchResBySlot:fun(InSlaveSlotType:EAvatarSlotType,OutFuncBranchResList:ULuaArrayHelper)
+---@field CollectFuncBranchRes:fun(OutFuncBranchResList:ULuaArrayHelper)
+---@field IsCollectNewFPPResPermitted:fun():bool
+---@field CopyMatFromTPPToFPP:fun(InTPPMeshComp:UMeshComponent,InNewFPPMeshComp:UMeshComponent)
+---@field IsSwitchingIntoNewFPPPermitted:fun():bool
+---@field IsSwitchingIntoNewFPP:fun():bool
+---@field GetNewFPPMasterComp:fun():UMeshComponent
+---@field GetNewFPPMatMasterComp:fun():UMeshComponent
+---@field CheckBodyTypeVariantForNewFPP_MasterMesh:fun(InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field SetNewFPPMeshTickEnable:fun(InIsEnable:bool)
+---@field SetNewFPPMeshVisibility:fun(InSlaveSlotType:EAvatarSlotType,InIsVisible:bool)
+---@field ReleaseNewFPPMesh:fun(InSlaveSlotType:EAvatarSlotType)
+---@field SwitchOutNewFPP_NonAvatar:fun(InNonAvatarSlotType:EAvatarSlotType,InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field SwitchOutNewFPP_SlaveMesh:fun(InSlaveSlotType:EAvatarSlotType,InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field SwitchOutNewFPP_MasterMesh:fun(InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field RefreshMaterials:fun()
+---@field RefreshMeshCutBySlot:fun(InSlaveSlotType:EAvatarSlotType,InCusIsMale:bool,InIsEnableCheck:bool,Visible:bool,InCameraMode:EPlayerCameraMode):FString
+---@field RefreshMeshCut:fun(InCusIsMale:bool,InIsEnableCheck:bool,Visible:bool,InCameraMode:EPlayerCameraMode)
+---@field SwitchIntoNewFPP_NonAvatar:fun(InNonAvatarSlotType:EAvatarSlotType,InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field SwitchIntoNewFPP_SlaveMesh:fun(InSlaveSlotType:EAvatarSlotType,InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field SwitchIntoNewFPP_MasterMesh:fun(InNewFPPMasterMesh:USkeletalMeshComponent,InSkeletonMappingMesh:USkeletalMeshComponent,InIsNeedSkeletonMapping:bool)
+---@field ExtractSwitchInfo:fun():FAFB_NewFPP_SwitchInfo
+---@field PostAvatarRenderCheck:fun()
+---@field PreAvatarMeshAsyncLoadCheck:fun()
+---@field TrySwitchOutFPPAvatar:fun(InNewFPPMasterMesh:USkeletalMeshComponent)
+---@field TrySwitchIntoNewFPPAvatar:fun(InNewFPPMasterMesh:USkeletalMeshComponent)
+---@field ReleaseFuncBranch:fun(InOwnerCAC:UCharacterAvatarComponent)
+---@field InitFuncBranch:fun(InOwnerCAC:UCharacterAvatarComponent)
+---@field OnNewFPPAvatarMeshChangeDelegate ULuaMulticastDelegateOnNewFPPAvatarMeshChangeDelegate
+---@field bOverride_InitFuncBranch bool
+---@field bOverride_ReleaseFuncBranch bool
+---@field bOverride_TrySwitchIntoNewFPPAvatar bool
+---@field bOverride_TrySwitchOutFPPAvatar bool
+---@field bOverride_IsSwitchingIntoNewFPPPermitted bool
+---@field bOverride_CopyMatFromTPPToFPP bool
+---@field bOverride_IsCollectNewFPPResPermitted bool
+---@field bOverride_PreAvatarMeshAsyncLoadCheck bool
+---@field bOverride_PostAvatarRenderCheck bool
+---@field bOverride_ExtractSwitchInfo bool
+---@field bOverride_SwitchIntoNewFPP_MasterMesh bool
+---@field bOverride_SwitchIntoNewFPP_SlaveMesh bool
+---@field bOverride_SwitchIntoNewFPP_NonAvatar bool
+---@field bOverride_RefreshMeshCut bool
+---@field bOverride_RefreshMeshCutBySlot bool
+---@field bOverride_RefreshMaterials bool
+---@field bOverride_SwitchOutNewFPP_MasterMesh bool
+---@field bOverride_SwitchOutNewFPP_SlaveMesh bool
+---@field bOverride_SwitchOutNewFPP_NonAvatar bool
+---@field bOverride_ReleaseNewFPPMesh bool
+---@field bOverride_SetNewFPPMeshVisibility bool
+---@field bOverride_SetNewFPPMeshTickEnable bool
+---@field bOverride_CheckBodyTypeVariantForNewFPP_MasterMesh bool
+---@field bOverride_GetNewFPPMatMasterComp bool
+---@field bOverride_GetNewFPPMasterComp bool
+---@field bOverride_CloneParticle bool
+---@field bOverride_CloneRenderSettings bool
+---@field bOverride_CloneBoneVisibility bool
+---@field bOverride_GetSkeletonMappingMeshComp bool
+---@field bOverride_IsAvatarUseNewFPPMeshFeature bool
+---@field OwnerCAC UCharacterAvatarComponent
+---@field NewFPPMasterMeshComp USkeletalMeshComponent
+---@field SkeletonMappingComp USkeletalMeshComponent
+---@field LatestUsingMasterComp USkeletalMeshComponent
+---@field LatestUsingMasterSkeletalMesh USkeletalMesh
+---@field bSwitchingMasterAnimDirty bool
+---@field LatestSwitchInfo FAFB_NewFPP_SwitchInfo
+---@field NewFPPSlotInfoMap ULuaMapHelper
+---@field FuncBranchResRefList ULuaArrayHelper
+---@field FuncBranchResList ULuaArrayHelper
+---@field HeadVarientParam FABTV_HeadVariant_Param
+---@field bSwitchingToNewFPP bool
+---@field bOverrideClothWithNonAvatarSetting bool
+---@field bIgnoreSetMeshCutVisibleOp bool
+---@field bCheckHiddenInGame bool
+---@field bFPPMeshCastShadow bool
+---@field bMarkDirtyWhenCopyAnyTppRenderSetting bool
+---@field bCopyRenderSetting_BoneVisibility bool
+---@field bCopyRenderSetting_ForceIBL bool
+---@field bCopyRenderSetting_CastTranslucentShadowAsMask bool
+---@field bCopyRenderSetting_TranslucentDepthWrite bool
+---@field bCopyRenderSetting_TwoPassTranslucent bool
+---@field bCopyRenderSetting_RenderInTwoPass bool
+---@field bCopyRenderSetting_TranslucentDepthWriteInTwoPass bool
+---@field bIsNonTPPMeshUseTPPCutInfoPermitted bool
+---@field bOptWhenItemAndMeshNotChange bool
+---@field bForceRecreateMeshComp bool
+---@field NewFPPGenerateMeshSlotList ULuaArrayHelper
+---@field NewFPPMeshHideBoneNameList ULuaArrayHelper
+---@field TppMeshHideBoneNameList ULuaArrayHelper
+---@field CloneParticleBoneNameList ULuaArrayHelper
+---@field bEnableAvatarNewFPPIndividualControl bool
+---@field IndividuallyControlIDList ULuaArrayHelper
+---@field NewFPPSkeletalMeshRef_Male USkeletalMesh
+---@field NewFPPSkeletalMeshRef_Female USkeletalMesh
+---@field bEnableNewFPPUseBodyType bool

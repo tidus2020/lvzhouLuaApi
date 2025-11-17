@@ -1,0 +1,6 @@
+---@class EUserDefinedStructureStatus
+---@field UDSS_UpToDate int32
+---@field UDSS_Dirty int32
+---@field UDSS_Error int32
+---@field UDSS_Duplicate int32
+---@field UDSS_MAX int32

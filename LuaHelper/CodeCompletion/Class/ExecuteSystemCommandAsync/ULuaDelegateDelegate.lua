@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(bSucceeded:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSucceeded:int32),DelegateWrapper:UObject)

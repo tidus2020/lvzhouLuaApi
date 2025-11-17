@@ -1,0 +1,6 @@
+---@class EMovieSceneKeyInterpolation
+---@field Auto int32
+---@field User int32
+---@field Break int32
+---@field Linear int32
+---@field Constant int32

@@ -1,0 +1,3 @@
+---@class FEasyParticleChildEmitterArray
+---@field ChildrenAsset UUIParticleEmitterAsset
+---@field EmitterStartTime FDateTime

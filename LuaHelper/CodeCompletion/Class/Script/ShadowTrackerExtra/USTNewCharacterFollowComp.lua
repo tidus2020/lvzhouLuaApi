@@ -1,0 +1,12 @@
+---@class USTNewCharacterFollowComp:UActorComponent
+---@field RPC_Client_PreFollow:fun(followPos:FVector)
+---@field RPC_Server_StartFollowWithPlayerKey:fun(PlayerKey:uint32)
+---@field FollowStopDist int32
+---@field TurnaroundSpeedScale int32
+---@field TurnaroundAngleThreshold int32
+---@field bStartTurnInstantly bool
+---@field bNeedCorrectDirWhenFollowing bool
+---@field FollowTargetTransferAreaList ULuaArrayHelper
+---@field SelfFollowLimitAreaList ULuaArrayHelper
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerController ASTExtraPlayerController

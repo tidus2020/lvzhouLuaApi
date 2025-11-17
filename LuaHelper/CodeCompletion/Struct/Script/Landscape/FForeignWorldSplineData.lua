@@ -1,0 +1,5 @@
+---@class FForeignWorldSplineData
+---@field ForeignControlPointDataMap_DEPRECATED ULuaMapHelper
+---@field ForeignControlPointData ULuaArrayHelper
+---@field ForeignSplineSegmentDataMap_DEPRECATED ULuaMapHelper
+---@field ForeignSplineSegmentData ULuaArrayHelper

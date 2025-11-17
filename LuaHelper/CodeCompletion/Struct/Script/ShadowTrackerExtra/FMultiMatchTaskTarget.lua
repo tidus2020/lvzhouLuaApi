@@ -1,0 +1,3 @@
+---@class FMultiMatchTaskTarget
+---@field TargetKillNum int32
+---@field TargetOrder int32

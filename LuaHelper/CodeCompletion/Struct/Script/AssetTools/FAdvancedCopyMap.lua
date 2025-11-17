@@ -1,0 +1,3 @@
+---@class FAdvancedCopyMap
+---@field ClassToCopy FSoftClassPath
+---@field AdvancedCopyCustomization FSoftClassPath

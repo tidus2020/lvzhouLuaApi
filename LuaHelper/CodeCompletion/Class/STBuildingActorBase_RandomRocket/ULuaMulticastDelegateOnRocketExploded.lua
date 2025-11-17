@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRocketExploded
+---@field Add:fun(Callback:fun(ExplosionType:ERandomRocketExplosionType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ExplosionType:ERandomRocketExplosionType),DelegateWrapper:UObject)

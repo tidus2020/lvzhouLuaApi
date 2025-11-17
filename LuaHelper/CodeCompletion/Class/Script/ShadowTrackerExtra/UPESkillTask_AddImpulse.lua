@@ -1,0 +1,3 @@
+---@class UPESkillTask_AddImpulse:UPESkillTaskBase
+---@field ImpulseDir EPESkillImpulseDir
+---@field HitBackParam FOnHurtEffect_HitBack

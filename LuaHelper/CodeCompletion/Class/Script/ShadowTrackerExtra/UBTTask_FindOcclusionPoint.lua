@@ -1,0 +1,2 @@
+---@class UBTTask_FindOcclusionPoint:UBTTask_BlackboardBase
+---@field SearchRadius float

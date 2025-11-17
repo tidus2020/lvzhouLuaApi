@@ -1,0 +1,4 @@
+---@class EVehicleBurnTireMode
+---@field FrontWheelDrive int32
+---@field RearWheelDrive int32
+---@field FourWheelDrive int32

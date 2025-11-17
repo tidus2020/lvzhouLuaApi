@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerGlassVoiceCheckDelegate
+---@field Add:fun(Callback:fun(posVector:FVector,showTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(posVector:FVector,showTime:float),DelegateWrapper:UObject)

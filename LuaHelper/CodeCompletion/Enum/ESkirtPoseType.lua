@@ -1,0 +1,15 @@
+---@class ESkirtPoseType
+---@field ESkirtPose_Lobby int32
+---@field ESkirtPose_Lobby_Paragliding int32
+---@field ESkirtPose_Stand int32
+---@field ESkirtPose_Crouch int32
+---@field ESkirtPose_Prone int32
+---@field ESkirtPose_InVehicle int32
+---@field ESkirtPose_Swim int32
+---@field ESkirtPose_Parachute int32
+---@field ESkirtPose_GlobalMVP int32
+---@field ESkirtPose_Dying int32
+---@field ESkirtPose_Carrying int32
+---@field ESkirtPose_PlayEmote int32
+---@field ESkirtPose_Other int32
+---@field ESkirtPose_MAX int32

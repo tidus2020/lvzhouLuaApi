@@ -1,0 +1,89 @@
+---@class AFolkCustomsBaseActor:ACharacter
+---@field GetSeatIndex:fun(InCharacter:ASTExtraBaseCharacter):int32
+---@field HasMasterPlayer:fun(InIndex:int32):bool
+---@field HasFillPlayer:fun(InIndex:int32):bool
+---@field UpdateClientMovePath_BP:fun(DSMovePath:ULuaArrayHelper,UpdateServerTime:float)
+---@field UpdateClientMovePath:fun(DSMovePath:ULuaArrayHelper,UpdateServerTime:float)
+---@field RequestServerMovePath:fun()
+---@field UpdateVoiceCheck:fun(delatTime:float)
+---@field ServerCloseFolk_CPP:fun()
+---@field SyncShowAnim:fun()
+---@field HandleReplaceAnimInstances:fun()
+---@field GetFreePlayerConfigIndex:fun():int32
+---@field GetTriggerComponent:fun():UActorComponent
+---@field GetShowActorAttachComp:fun():USceneComponent
+---@field PostCharLeaveShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field DoLeaveShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field PreCharLeaveShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field CanLeaveShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController):bool
+---@field LeaveShow:fun(InParticipatePlayer:AActor,PlayerController:ASTExtraPlayerController)
+---@field PostCharEnterShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field DoEnterShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field PreCharEnterShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController)
+---@field CanEnterShow:fun(InTargetChar:ASTExtraBaseCharacter,PlayerController:ASTExtraPlayerController):bool
+---@field EnterShow:fun(InParticipatePlayer:AActor,PlayerController:ASTExtraPlayerController)
+---@field TriggerPlayerLeaveShow:fun(InTriggerController:ASTExtraPlayerController)
+---@field TriggerPlayerEnterShow:fun(InTriggerController:ASTExtraPlayerController)
+---@field MoveUp_BP:fun(rate:float)
+---@field MoveRight_BP:fun(rate:float)
+---@field MoveForward_BP:fun(rate:float)
+---@field ServerUpdateRightInput:fun(InRightInput:float)
+---@field ServerUpdateRotation:fun(InTargetYaw:float)
+---@field EatMovementInput:fun()
+---@field UpdateSimulatedRotation:fun(DeltaSeconds:float)
+---@field UpdateMovementInput:fun(DeltaSeconds:float)
+---@field OnRep_PlayerInfoList_BP:fun()
+---@field OnRep_PlayerInfoList:fun()
+---@field RightInputData_Server float
+---@field bUseControllerRotation bool
+---@field bMoveWhenHasForawdInput bool
+---@field ForwardInputRate_Min float
+---@field ForwardInputRate_Max float
+---@field ForwardInputRate float
+---@field ForwardInputRateOrigin float
+---@field RightInputRate_Min float
+---@field RightInputRate_Max float
+---@field RightInputRate float
+---@field LastRightInputRate float
+---@field UpInputRate float
+---@field MaxFallSpeed float
+---@field bHasMoveInput bool
+---@field bHasForwardInput bool
+---@field bHasRightInput bool
+---@field bHasUpInput bool
+---@field bHasMovedStart bool
+---@field FirstMoveEvent ULuaMulticastDelegateFirstMoveEvent
+---@field FolkMovement UFolkCustomsMovementComponent
+---@field FolkSimulateSmooth FFolkSimulateSmooth
+---@field FinalDir FVector
+---@field MoveDirectionSensitivity FVector
+---@field MoveRotationSensitivity float
+---@field RouteFrameCount int32
+---@field RouteFrameList ULuaArrayHelper
+---@field MaxParticipatePlayerNum int32
+---@field CustomShowMovementMode EMovementMode
+---@field ForbiddenPawnStateList ULuaArrayHelper
+---@field EnterShowClearPawnStateList ULuaArrayHelper
+---@field bIgnoreEmptyPlayerInfo bool
+---@field bIgnoreEmptyPlayerInfoClient bool
+---@field bNeedTickRefresh bool
+---@field bIgnoreMasterPlayerInfo bool
+---@field PlayerConfigList ULuaArrayHelper
+---@field MasterPlayer AActor
+---@field PlayerInfoList ULuaArrayHelper
+---@field PlayerInfoList_Sync ULuaArrayHelper
+---@field ParticipatePlayerList ULuaArrayHelper
+---@field ParticipatePlayerList_LastRep ULuaArrayHelper
+---@field DragonSyncAnimMontageList ULuaArrayHelper
+---@field bEnableVoiceCheck bool
+---@field voiceCheckCD float
+---@field voiceCheckShowCD float
+---@field voiceCheckDis float
+---@field voiceCheckLeaveTime float
+---@field voiceCheckVector FVector
+---@field voiceDelayTime float
+---@field isInVoiceDelayTime bool
+---@field MaxRecordNum int32
+---@field RecordDeltaTime float
+---@field MaxUpdateDelayTime float
+---@field MinLocationStepDistance float

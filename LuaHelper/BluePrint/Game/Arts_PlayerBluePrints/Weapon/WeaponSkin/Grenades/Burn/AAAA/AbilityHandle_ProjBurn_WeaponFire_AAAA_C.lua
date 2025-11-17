@@ -1,0 +1,1 @@
+---@class AbilityHandle_ProjBurn_WeaponFire_AAAA_C:AbilityHandle_ProjBurn_WeaponFire_Base_C

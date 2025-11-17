@@ -1,0 +1,5 @@
+---@class UMeleeAttackDamageStrategy_ClientCalcPeriodicSamplingTransSkillV1:UMeleeAttackDamageStrategy_ClientCalcPeriodicSamplingTrans
+---@field bEnableAttackRepeatTarget bool
+---@field AttackInterval float
+---@field CachedHitActorMap ULuaMapHelper
+---@field ServerHitCombosMap ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class UWeaponFlowConditionNode:UWeaponFlowNode
+---@field IsConditionSatisfy:fun():bool
+---@field NodeShowName FString

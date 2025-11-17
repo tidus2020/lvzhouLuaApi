@@ -1,0 +1,45 @@
+---@class AAvatarCapture:AActor
+---@field ApplyGripOrGunPointAnim:fun(InBattleItemHandleBase:UBattleItemHandleBase)
+---@field RefreshClothAdaptAnimParam:fun(InAdaptAvatarComp:UCharacterAvatarComponent)
+---@field RefreshWeaponAnimAdaptParam:fun(InWeaponAvatarBPID:int32,InWeaponAvatarID:int32,InAdaptAvatarComp:UCharacterAvatarComponent)
+---@field GetWeaponAnimAsset:fun(TargetWeaponID:int32,AnimType:EAvatarDisplayAnimType):UAnimationAsset
+---@field GetOBAvatarComponent:fun():UCharacterAvatarComponent
+---@field SetEnable:fun(IsEnable:bool)
+---@field CreateWeapon:fun(IsSkeletalMesh:bool)
+---@field GetAnimSeqAsset:fun(AnimResRef:FSoftObjectPath):UAnimationAsset
+---@field RefreshAvatar:fun(SlotType:int32,isEquipped:bool)
+---@field EquipWeapon:fun(PlayerKey:int32)
+---@field MergeMesh:fun(SkMeshList:ULuaArrayHelper,RefMesh:USkeletalMesh):USkeletalMesh,ULuaArrayHelper
+---@field ApplyAnimation:fun()
+---@field EquipPlayerAvatar:fun(AvatarComponent:UCharacterAvatarComponent,IsRefrsh:bool)
+---@field RenderCaptureScene:fun()
+---@field SetTrainingRangePlayerOBInfo:fun(InPlayerOBInfo:FPlayerOBInfo)
+---@field SetOBTarget:fun(PlayerPawn:ASTExtraCharacter,AvatarComp:UCharacterAvatarComponent):bool
+---@field DisplayAvatar:fun(IsEnable:bool,PlayerPawn:ASTExtraCharacter)
+---@field DisplayMesh USkeletalMeshComponent
+---@field WeaponMesh UMeshComponent
+---@field ASTPC ASTExtraPlayerController
+---@field WeaponAnimList ULuaMapHelper
+---@field DisplayWeaponAnimInfoMap ULuaMapHelper
+---@field WeaponAnimData FWeaponAnimAsset
+---@field TargetTexture UTextureRenderTarget2D
+---@field OnWeaponBlendAnim ULuaMulticastDelegateOnWeaponBlendAnim
+---@field ExcludeHiddenAvatarSlotList ULuaArrayHelper
+---@field IsUseWeaponDebug bool
+---@field DebugWeaponID int32
+---@field DebugWeaponID2 int32
+---@field slotToSocket ULuaMapHelper
+---@field OBPlayerName FName
+---@field OBPlayerPawn ASTExtraCharacter
+---@field OBAvatar UCharacterAvatarComponent
+---@field StMeshList ULuaArrayHelper
+---@field SkMeshList ULuaArrayHelper
+---@field HideBoneNames ULuaArrayHelper
+---@field SkMeshResList ULuaArrayHelper
+---@field WeaponAttachmentList ULuaArrayHelper
+---@field Capture2D USceneCaptureComponent2D
+---@field SkMeshUseOwnAnimBP ULuaMapHelper
+---@field IsCaptureEnabled bool
+---@field bUseNewDisplay bool
+---@field bCheckGender bool
+---@field NeedAdaptLocWeaponSubTypeList ULuaArrayHelper

@@ -1,0 +1,1 @@
+---@class ULuaStaticCheckTool:UObject

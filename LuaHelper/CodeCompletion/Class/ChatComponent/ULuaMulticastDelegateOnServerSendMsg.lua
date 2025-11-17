@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerSendMsg
+---@field Add:fun(Callback:fun(msgItem:FInGameChatMsg,PlayerKey:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(msgItem:FInGameChatMsg,PlayerKey:FString),DelegateWrapper:UObject)

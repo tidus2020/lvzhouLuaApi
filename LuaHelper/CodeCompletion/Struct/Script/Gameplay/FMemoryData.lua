@@ -1,0 +1,4 @@
+---@class FMemoryData
+---@field RecordType ERecordType
+---@field Value ULuaArrayHelper
+---@field Num ULuaArrayHelper

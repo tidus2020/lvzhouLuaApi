@@ -1,0 +1,5 @@
+---@class FTargetLineTrace_BDM
+---@field bIgnoreTarget bool
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field TraceChannel ECollisionChannel
+---@field ExtraTraceLength float

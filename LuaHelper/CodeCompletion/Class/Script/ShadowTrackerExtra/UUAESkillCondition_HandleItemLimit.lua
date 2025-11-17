@@ -1,0 +1,11 @@
+---@class UUAESkillCondition_HandleItemLimit:UUAESkillCondition
+---@field bUseItemKey bool
+---@field ItemIDKey FUAEBlackboardKeySelector
+---@field OperatorType EOperatorType
+---@field NeedItemNum int32
+---@field ItemID int32
+---@field Type int32
+---@field bCheckBothSide bool
+---@field bCheckForbidden bool
+---@field ShowPrompt bool
+---@field PromptID int32

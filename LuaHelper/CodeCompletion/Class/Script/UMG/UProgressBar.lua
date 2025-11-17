@@ -1,0 +1,21 @@
+---@class UProgressBar:UWidget
+---@field PercentChangeDelegate__DelegateSignature:fun(ChangedPercent:float)
+---@field GetOppositePercent:fun():float
+---@field GetPercent:fun():float
+---@field SetIsMarquee:fun(InbIsMarquee:bool)
+---@field SetFillColorAndOpacity:fun(InColor:FLinearColor)
+---@field SetOppositePercent:fun(InPercent:float)
+---@field SetPercent:fun(InPercent:float)
+---@field WidgetStyle FProgressBarStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field BackgroundImage_DEPRECATED USlateBrushAsset
+---@field FillImage_DEPRECATED USlateBrushAsset
+---@field MarqueeImage_DEPRECATED USlateBrushAsset
+---@field Percent float
+---@field BarFillType EProgressBarFillType
+---@field bIsMarquee bool
+---@field BorderPadding FVector2D
+---@field PercentDelegate ULuaDelegatePercentDelegate
+---@field FillColorAndOpacity FLinearColor
+---@field FillColorAndOpacityDelegate ULuaDelegateFillColorAndOpacityDelegate
+---@field OnPercentChangeDelegate ULuaMulticastDelegateOnPercentChangeDelegate

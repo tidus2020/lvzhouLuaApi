@@ -1,0 +1,11 @@
+---@class ULobbyMultiEmoteManager:UObject
+---@field SetFinishCallbackArgs:fun(InLeaderUID:FString,InDstTag:FString,InInviterUid:FString,InInviteeUid:ULuaArrayHelper,InEmoteHandleID:int32,InPlayIgnoreAnimation:bool)
+---@field StopMultiEmoteAction:fun(InLeaderUID:FString):bool
+---@field ExecuteMultiEmoteAction:fun(InLeaderUID:FString):bool
+---@field ResetData:fun(InLeaderUID:FString)
+---@field AddCharacterAndEmoteHandle:fun(InLeaderUID:FString,LocationKey:EDuoActionPerformanceLocation,InCharacter:AActor,InEmoteHandle:UBackpackEmoteHandle)
+---@field SetEmoteHandle:fun(InLeaderUID:FString,InEmoteID:int32,InEmoteHandle:UBackpackEmoteHandle):bool
+---@field RemoveLobbyMultiEmoteDirector:fun(InLeaderUID:FString):bool
+---@field SpawnLobbyMultiEmoteDirector:fun(InLeaderUID:FString,InWorld:UWorld):bool
+---@field GetLobbyMultiEmoteDirector:fun(InLeaderUID:FString):ALobbyMultiEmoteDirector
+---@field MultiEmoteDirectorMap ULuaMapHelper

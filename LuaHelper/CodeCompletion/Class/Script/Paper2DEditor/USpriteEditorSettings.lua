@@ -1,0 +1,3 @@
+---@class USpriteEditorSettings:UObject
+---@field BackgroundColor FColor
+---@field bShowGridByDefault bool

@@ -1,0 +1,3 @@
+---@class FAIStatNearbyDoorState
+---@field Position FVector
+---@field State int32

@@ -1,0 +1,7 @@
+---@class UAkLateReverbComponent:USceneComponent
+---@field bEnable uint8
+---@field AuxBus UAkAuxBus
+---@field AuxBusName FString
+---@field SendLevel float
+---@field FadeRate float
+---@field Priority float

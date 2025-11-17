@@ -1,0 +1,3 @@
+---@class FPufferDownloadStates
+---@field speeds ULuaArrayHelper
+---@field filename FString

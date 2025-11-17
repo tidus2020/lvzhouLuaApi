@@ -1,0 +1,4 @@
+---@class FUGCGamePartPlayerComponentConfig
+---@field PlayerComponentName FName @PlayerComponent名称
+---@field PlayerComponentClass UClass @PlayerComponent类配置
+---@field bAllowPlayerComponentClassOverride bool

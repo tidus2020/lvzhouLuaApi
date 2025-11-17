@@ -1,0 +1,6 @@
+---@class FDamageNumberWrapperItem
+---@field Damage float
+---@field DamageFlags uint8
+---@field DamageType uint8
+---@field DamageTypeTags ULuaArrayHelper
+---@field DamageInstigatorPawn APawn

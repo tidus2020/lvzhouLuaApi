@@ -1,0 +1,3 @@
+---@class UMergeBehaviorTree:UBehaviorTree
+---@field bUseMerge bool
+---@field MergeBlackboardData UBlackboardData

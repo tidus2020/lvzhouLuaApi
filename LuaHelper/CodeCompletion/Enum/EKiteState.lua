@@ -1,0 +1,4 @@
+---@class EKiteState
+---@field EKS_Close int32
+---@field EKS_Idle int32
+---@field EKS_Open int32

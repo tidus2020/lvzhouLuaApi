@@ -1,0 +1,4 @@
+---@class FBlockValue
+---@field ValueName FString
+---@field DisplayName FString
+---@field ValueTypes ULuaArrayHelper

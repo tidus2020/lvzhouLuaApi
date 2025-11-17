@@ -1,0 +1,3 @@
+---@class FStaticSimpleMaterial
+---@field MaterialIndex int32
+---@field SimpleMaterial UMaterialInterface

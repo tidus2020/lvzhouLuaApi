@@ -1,0 +1,12 @@
+---@class UVehicleAnimInstance:UAnimInstance
+---@field GetVehicle:fun():AWheeledVehicle
+---@field ShouldUseLocalPitch bool
+---@field OnlyUseLocalPitch bool
+---@field WheelAngleRollOffset ULuaArrayHelper
+---@field bCheckWheelSteerAngle bool
+---@field bMaxWheelSteerAngle float
+---@field WheeledVehicleMovementComponent UWheeledVehicleMovementComponent
+---@field bUseSupsensionInterpolation bool
+---@field VehicleSuspensionInterpSpeed_ContactUpwards float
+---@field VehicleSuspensionInterpSpeed_Contact float
+---@field VehicleSuspensionInterpSpeed_NoContact float

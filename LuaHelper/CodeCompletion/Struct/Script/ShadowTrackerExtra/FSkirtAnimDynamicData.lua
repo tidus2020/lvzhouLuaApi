@@ -1,0 +1,11 @@
+---@class FSkirtAnimDynamicData
+---@field SimulationSpace AnimPhysSimSpaceType
+---@field GravityScale float
+---@field bOverrideLinearDamping bool
+---@field LinearDampingOverride float
+---@field bOverrideAngularDamping bool
+---@field AngularDampingOverride float
+---@field AngularLimitsMin FVector
+---@field AngularLimitsMax FVector
+---@field PlanarLimits ULuaArrayHelper
+---@field SphericalLimits ULuaArrayHelper

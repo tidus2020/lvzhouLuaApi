@@ -1,0 +1,6 @@
+---@class FResBatchItem
+---@field AttrModifyComp UAttrModifyComponent
+---@field AttrName FString
+---@field ResPath FSoftObjectPath
+---@field ComponentClassName FString
+---@field ComponentTag FName

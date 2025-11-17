@@ -1,0 +1,4 @@
+---@class EFieldLogicSerializationType
+---@field FieldNode_Null int32
+---@field FieldNode_FVector int32
+---@field FieldNode_FSpotVector int32

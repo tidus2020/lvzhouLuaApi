@@ -1,0 +1,3 @@
+---@class UUAEDumpExportMapCommandlet:UCommandlet
+---@field PackageFilenameList ULuaArrayHelper
+---@field CheckPath ULuaArrayHelper

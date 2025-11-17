@@ -1,0 +1,36 @@
+---@class URuntimeMeshComponent:UMeshComponent
+---@field RuntimeMeshCollisionUpdatedDelegate__DelegateSignature:fun()
+---@field CookCollisionNow:fun()
+---@field EndBatchUpdates:fun()
+---@field BeginBatchUpdates:fun()
+---@field ClearCollisionConvexMeshes:fun()
+---@field AddCollisionConvexMesh:fun(ConvexVerts:ULuaArrayHelper)
+---@field ClearAllMeshCollisionSections:fun()
+---@field ClearMeshCollisionSection:fun(CollisionSectionIndex:int32)
+---@field SetMeshCollisionSection:fun(CollisionSectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper)
+---@field GetLastSectionIndex:fun():int32
+---@field FirstAvailableMeshSectionIndex:fun():int32
+---@field DoesSectionExist:fun(SectionIndex:int32):bool
+---@field GetNumSections:fun():int32
+---@field IsMeshSectionCollisionEnabled:fun(SectionIndex:int32):bool
+---@field SetMeshSectionCollisionEnabled:fun(SectionIndex:int32,bNewCollisionEnabled:bool)
+---@field IsMeshSectionCastingShadows:fun(SectionIndex:int32):bool
+---@field SetMeshSectionCastsShadow:fun(SectionIndex:int32,bNewCastsShadow:bool)
+---@field IsMeshSectionVisible:fun(SectionIndex:int32):bool
+---@field SetMeshSectionVisible:fun(SectionIndex:int32,bNewVisibility:bool)
+---@field SetSectionTessellationTriangles:fun(SectionIndex:int32,TessellationTriangles:ULuaArrayHelper,bShouldMoveArray:bool)
+---@field ClearAllMeshSections:fun()
+---@field ClearMeshSection:fun(SectionIndex:int32)
+---@field UpdateMeshSection_Blueprint:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,Tangents:ULuaArrayHelper,UV0:ULuaArrayHelper,UV1:ULuaArrayHelper,Colors:ULuaArrayHelper,bCalculateNormalTangent:bool,bGenerateTessellationTriangles:bool)
+---@field CreateMeshSection_Blueprint:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,Tangents:ULuaArrayHelper,UV0:ULuaArrayHelper,UV1:ULuaArrayHelper,Colors:ULuaArrayHelper,bCreateCollision:bool,bCalculateNormalTangent:bool,bGenerateTessellationTriangles:bool,UpdateFrequency:EUpdateFrequency)
+---@field CollisionUpdated ULuaMulticastDelegateCollisionUpdated
+---@field bUseComplexAsSimpleCollision bool
+---@field bUseAsyncCooking bool
+---@field bShouldSerializeMeshData bool
+---@field CollisionMode ERuntimeMeshCollisionCookingMode
+---@field BodySetup UBodySetup
+---@field MeshCollisionSections ULuaArrayHelper
+---@field ConvexCollisionSections ULuaArrayHelper
+---@field LocalBounds FBoxSphereBounds
+---@field PrePhysicsTick FRuntimeMeshComponentPrePhysicsTickFunction
+---@field AsyncBodySetupQueue ULuaArrayHelper

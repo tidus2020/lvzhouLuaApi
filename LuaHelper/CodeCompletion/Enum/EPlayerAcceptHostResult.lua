@@ -1,0 +1,7 @@
+---@class EPlayerAcceptHostResult
+---@field EPlayerAcceptHostResult_None int32
+---@field EPlayerAcceptHostResult_Success int32
+---@field EPlayerAcceptHostResult_SelfDie int32
+---@field EPlayerAcceptHostResult_Die int32
+---@field EPlayerAcceptHostResult_TooFar int32
+---@field EPlayerAcceptHostResult_InHosting int32

@@ -1,0 +1,5 @@
+---@class EFollowState
+---@field None int32
+---@field Leader int32
+---@field Follower int32
+---@field Passenger int32

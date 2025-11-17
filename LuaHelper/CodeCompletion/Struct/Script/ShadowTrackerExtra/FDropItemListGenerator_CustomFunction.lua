@@ -1,0 +1,2 @@
+---@class FDropItemListGenerator_CustomFunction
+---@field CustomFunction FDILG_FunctionName

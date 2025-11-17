@@ -1,0 +1,6 @@
+---@class UBTTask_FindSnowfallHoleUpPoint:UBTTaskNode
+---@field FindOriginBlackboardKey FBlackboardKeySelector
+---@field HoleUpPointBlackboardKey FBlackboardKeySelector
+---@field IsFindHoleUpSnowfallBlackboardKey FBlackboardKeySelector
+---@field MaxMoveSpeed float
+---@field SearchRadius float

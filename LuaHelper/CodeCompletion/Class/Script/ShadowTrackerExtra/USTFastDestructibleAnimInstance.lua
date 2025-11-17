@@ -1,0 +1,4 @@
+---@class USTFastDestructibleAnimInstance:UAnimInstance
+---@field FallDirectionInLocalSpace FVector
+---@field PlayRate float
+---@field MaxRotX float

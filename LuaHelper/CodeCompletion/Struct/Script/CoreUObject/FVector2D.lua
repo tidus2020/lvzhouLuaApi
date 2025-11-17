@@ -1,0 +1,3 @@
+---@class FVector2D
+---@field X float
+---@field Y float

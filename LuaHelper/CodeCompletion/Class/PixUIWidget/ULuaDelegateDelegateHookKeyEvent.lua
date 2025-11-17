@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegateHookKeyEvent
+---@field Add:fun(Callback:fun(InBeKeyDown:bool,InGeometry:FGeometry,InKeyEvent:FKeyEvent,InAnalogInputEvent:FAnalogInputEvent,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InBeKeyDown:bool,InGeometry:FGeometry,InKeyEvent:FKeyEvent,InAnalogInputEvent:FAnalogInputEvent,ReturnValue:bool),DelegateWrapper:UObject)

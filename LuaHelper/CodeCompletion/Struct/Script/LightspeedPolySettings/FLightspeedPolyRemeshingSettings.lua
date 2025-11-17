@@ -1,0 +1,14 @@
+---@class FLightspeedPolyRemeshingSettings
+---@field OperationPreference ELightspeedPolyOperationPreference
+---@field Quality FRemeshingQualitySettings
+---@field TargetPSNR float
+---@field TargetMSE float
+---@field TextureSize FIntPoint
+---@field TextureBaking bool
+---@field UVPacking bool
+---@field OptimizeUV bool
+---@field OptimizeVerts bool
+---@field EnableMeshSimplification bool
+---@field EnableHalfIsoValue bool
+---@field EnableSplitHardAngles bool
+---@field HardAngleThreshold float

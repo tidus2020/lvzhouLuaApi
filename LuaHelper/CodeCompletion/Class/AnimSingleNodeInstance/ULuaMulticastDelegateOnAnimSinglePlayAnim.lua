@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAnimSinglePlayAnim
+---@field Add:fun(Callback:fun(AnimAsset:UAnimationAsset,bPlay:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AnimAsset:UAnimationAsset,bPlay:bool),DelegateWrapper:UObject)

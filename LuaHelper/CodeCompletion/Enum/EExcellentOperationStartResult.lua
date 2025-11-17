@@ -1,0 +1,5 @@
+---@class EExcellentOperationStartResult
+---@field Success int32
+---@field PosError int32
+---@field StateError int32
+---@field InvalidData int32

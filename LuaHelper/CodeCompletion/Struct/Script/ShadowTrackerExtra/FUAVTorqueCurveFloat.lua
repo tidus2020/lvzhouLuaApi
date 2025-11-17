@@ -1,0 +1,3 @@
+---@class FUAVTorqueCurveFloat
+---@field TorqueCurveFloat UCurveFloat
+---@field CurveTime float

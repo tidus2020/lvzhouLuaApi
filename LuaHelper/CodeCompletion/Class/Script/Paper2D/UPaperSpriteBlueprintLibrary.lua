@@ -1,0 +1,2 @@
+---@class UPaperSpriteBlueprintLibrary:UBlueprintFunctionLibrary
+---@field MakeBrushFromSprite fun(Sprite:UPaperSprite,Width:int32,Height:int32):FSlateBrush

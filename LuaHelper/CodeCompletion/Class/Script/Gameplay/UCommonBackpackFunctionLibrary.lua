@@ -1,0 +1,16 @@
+---@class UCommonBackpackFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetElapsedTimeForItemTimelimit fun(GameState:AUAEGameState):float
+---@field GetAllItems fun(GetCommonBackpackInterface:TScriptInterface):ULuaArrayHelper
+---@field GetItem fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID):TScriptInterface
+---@field GetItemsByItemID fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32):ULuaArrayHelper
+---@field DisUseItem fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID,Reason:EBattleItemDisuseReason)
+---@field UseItem fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID,Target:FBattleItemUseTarget,Reason:EBattleItemUseReason)
+---@field IsItemExpired fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID):bool
+---@field IsItemCanUse fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID):bool
+---@field GetItemCountByDefineID fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID):int32
+---@field GetItemCount fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32):int32
+---@field ContainsItem fun(GetCommonBackpackInterface:TScriptInterface,DefineID:FItemDefineID):bool
+---@field ConsumeItem fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32,Count:int32):bool
+---@field DeleteItem fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32,Count:int32):bool
+---@field AddServerItem fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32,Count:int32,ValidHours:int32,Reason:int32,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):FItemDefineID
+---@field AddItem fun(GetCommonBackpackInterface:TScriptInterface,TypeSpecificID:int32,Count:int32,GenerateReason:EGenerateItemReason,ValidateConfigId:int32):FItemDefineID

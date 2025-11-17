@@ -1,0 +1,5 @@
+---@class FGameplayTagGroups
+---@field BlockTag FGameplayTagContainer
+---@field ActiveTag FGameplayTagContainer
+---@field InterruptTag FGameplayTagContainer
+---@field DisableTag FGameplayTagContainer

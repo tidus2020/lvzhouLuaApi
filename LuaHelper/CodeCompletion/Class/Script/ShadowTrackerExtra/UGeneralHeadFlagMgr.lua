@@ -1,0 +1,10 @@
+---@class UGeneralHeadFlagMgr:UUAEUserWidget
+---@field RemoveFlagPS:fun(PS:AUAEPlayerState)
+---@field RemoveFlag:fun(BC:ASTExtraBaseCharacter)
+---@field FindFlag:fun(BC:ASTExtraBaseCharacter):UUserWidget
+---@field AddFlagPS:fun(PS:AUAEPlayerState,headFlagType:FString):UUserWidget
+---@field AddFlag:fun(BC:ASTExtraBaseCharacter,headFlagType:FString):UUserWidget
+---@field CanvasPanel UCanvasPanel
+---@field Pool UUIDuplicatedItemPool
+---@field HeadFlagPath FString
+---@field PawnFlagList ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class FPerformanceSnapshot
+---@field TriangleCount int32
+---@field DrawCallCount int32

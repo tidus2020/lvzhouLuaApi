@@ -1,0 +1,1 @@
+---@class UDataShadowLibrary:UObject

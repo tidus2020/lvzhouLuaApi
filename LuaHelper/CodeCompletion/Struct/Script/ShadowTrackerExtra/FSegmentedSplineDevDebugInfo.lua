@@ -1,0 +1,3 @@
+---@class FSegmentedSplineDevDebugInfo
+---@field bDrawDebug bool
+---@field Box FBox

@@ -1,0 +1,8 @@
+---@class FClientReceiveData
+---@field LocalPC APlayerController
+---@field MessageType FName
+---@field MessageIndex int32
+---@field MessageString FString
+---@field RelatedPlayerState_1 APlayerState
+---@field RelatedPlayerState_2 APlayerState
+---@field OptionalObject UObject

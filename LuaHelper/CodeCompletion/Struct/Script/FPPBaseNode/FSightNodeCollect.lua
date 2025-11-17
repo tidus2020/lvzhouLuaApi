@@ -1,0 +1,3 @@
+---@class FSightNodeCollect
+---@field CollectNodeMap ULuaMapHelper
+---@field ScopeMgr USightScopeMgr

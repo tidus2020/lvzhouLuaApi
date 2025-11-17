@@ -1,0 +1,26 @@
+---@class UGIFTexture:UTexture
+---@field AsyncLoad:fun():bool
+---@field SupportsTransparency:fun():bool
+---@field GetSize:fun():FVector2D
+---@field GetDuration:fun():float
+---@field GetTotalFrames:fun():int32
+---@field GetPlayStrategy:fun():EGIFPlayStrategy
+---@field SetPlayStrategy:fun(NewPlayStrategy:EGIFPlayStrategy):bool
+---@field GetTag:fun():FString
+---@field SetTag:fun(InTag:FString)
+---@field GetPlayRate:fun():float
+---@field SetPlayRate:fun(NewRate:float)
+---@field IsLoop:fun():bool
+---@field SetLoop:fun(isLoop:bool)
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field PlayFromStart:fun():bool
+---@field Play:fun():bool
+---@field AddressX TextureAddress
+---@field AddressY TextureAddress
+---@field DefaultFrameDelay int32
+---@field PlayRate float
+---@field bLoop bool
+---@field OnAnimationFinished ULuaMulticastDelegateOnAnimationFinished
+---@field OnAsyncLoadFinish ULuaMulticastDelegateOnAsyncLoadFinish
+---@field FileBlob ULuaArrayHelper

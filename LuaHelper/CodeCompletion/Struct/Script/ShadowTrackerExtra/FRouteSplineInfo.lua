@@ -1,0 +1,3 @@
+---@class FRouteSplineInfo
+---@field SplineTrans FTransform
+---@field SplinePoints ULuaArrayHelper

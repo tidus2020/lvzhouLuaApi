@@ -1,0 +1,12 @@
+---@class ESnowBoardState
+---@field ESBS_InLand int32
+---@field ESBS_FLYING0 int32
+---@field ESBS_FLYING1 int32
+---@field ESBS_FLYING2 int32
+---@field ESBS_FLYING3 int32
+---@field ESBS_SUPERJUMP int32
+---@field ESBS_AIRSTUNT0 int32
+---@field ESBS_AIRSTUNT1 int32
+---@field ESBS_AIRSTUNT2 int32
+---@field ESBS_AIRSTUNT3 int32
+---@field ESBS_FALLING int32

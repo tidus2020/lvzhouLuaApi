@@ -1,0 +1,8 @@
+---@class FTrueSightVolumeOverrideConfig
+---@field DataType ETrueSightDataType
+---@field bEnable bool
+---@field Distance float
+---@field ExtendDistance float
+---@field DistToBuilding float
+---@field DistanceToShelterMax float
+---@field SplitPrecision float

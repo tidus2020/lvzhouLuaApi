@@ -1,0 +1,14 @@
+---@class UHomelandConfigOverrider:UObject
+---@field GetLuaModule:fun():FString
+---@field OnPostSetRenderQuality:fun()
+---@field RecoverHomeConfigs:fun()
+---@field SetHomeConfigs:fun()
+---@field AddHomeOverrideConfig:fun(Setting:FHomeOverrideSetting)
+---@field AddHomeConfig:fun(Setting:FHomeSetting)
+---@field InitHomeConfigs:fun()
+---@field Init fun(HomelandGamestate:AHomelandGamestate):UHomelandConfigOverrider
+---@field HomeSettings ULuaArrayHelper
+---@field HomeOverrideSettings ULuaArrayHelper
+---@field STEGameInstance USTExtraGameInstance
+---@field bHadSetHomeConfigs bool
+---@field HomeConsoleCVars ULuaArrayHelper

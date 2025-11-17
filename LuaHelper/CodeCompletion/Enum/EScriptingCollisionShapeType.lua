@@ -1,0 +1,9 @@
+---@class EScriptingCollisionShapeType
+---@field Box int32
+---@field Sphere int32
+---@field Capsule int32
+---@field NDOP10_X int32
+---@field NDOP10_Y int32
+---@field NDOP10_Z int32
+---@field NDOP18 int32
+---@field NDOP26 int32

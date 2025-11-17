@@ -1,0 +1,13 @@
+---@class UUGCMobileItemInterface:UInterface
+---@field GetScaleLowerBound:fun():FVector
+---@field GetScaleUpperBound:fun():FVector
+---@field GetItemTipID:fun():int32
+---@field GetItemIsShowInCamera:fun():int32
+---@field GetItemThumbnailPath:fun():FString
+---@field GetInitItemOccupancy:fun():int32
+---@field GetItemDefaultName:fun():FString
+---@field GetItemSubCategoryID:fun():int32
+---@field IsItemAllowMerge:fun():bool
+---@field GetItemCategoryID:fun():int32
+---@field GetItemMaxCount:fun():int32
+---@field GetItemTableID:fun():int32

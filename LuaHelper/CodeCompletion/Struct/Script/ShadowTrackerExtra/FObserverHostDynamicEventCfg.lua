@@ -1,0 +1,6 @@
+---@class FObserverHostDynamicEventCfg
+---@field EventType int32
+---@field StartTime float
+---@field LastTime float
+---@field BExcuteImmediately bool
+---@field BIgnorSelectedEvent bool

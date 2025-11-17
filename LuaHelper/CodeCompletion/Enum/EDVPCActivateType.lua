@@ -1,0 +1,3 @@
+---@class EDVPCActivateType
+---@field DVPCAT_BY_RANGE int32
+---@field DVPCAT_MANUAL int32

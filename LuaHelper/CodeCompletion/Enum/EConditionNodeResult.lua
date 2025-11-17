@@ -1,0 +1,5 @@
+---@class EConditionNodeResult
+---@field Success int32
+---@field Fail_Temporary int32
+---@field Fail_FadeOut int32
+---@field Fail_All int32

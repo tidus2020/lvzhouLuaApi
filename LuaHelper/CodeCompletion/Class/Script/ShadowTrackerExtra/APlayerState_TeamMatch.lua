@@ -1,0 +1,19 @@
+---@class APlayerState_TeamMatch:ASTExtraPlayerState
+---@field OnCompleteAchievementTaskAction:fun(PlayerState:ASTExtraPlayerState,Achievement:int32)
+---@field LuaTeamMatePlayerStateList:fun()
+---@field LuaTakeDamageFromCharacter:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,DamagePostion:int32)
+---@field IsCampTeammate:fun(InPlayerKey:uint32):bool
+---@field GetCampTeamMatePlayerStateByName:fun(TeammateName:FString):APlayerState_TeamMatch
+---@field GetCampTeamMatePlayerStateByKey:fun(InPlayerKey:uint32):APlayerState_TeamMatch
+---@field GetCampTeamMatePlayerStateList:fun(OutList:ULuaArrayHelper,ExcludeMyself:bool):ULuaArrayHelper
+---@field UpdateCampTeamMatePlayerStateList:fun()
+---@field OnRep_CampType:fun()
+---@field SaveCurrentUsingWeapon:fun()
+---@field GetSelectedGenerateWeaponConfigData:fun():URespawnItemConfig
+---@field IsTeamMate:fun(PlayerState:AUAEPlayerState):bool
+---@field PlayerWeaponsConfigList ULuaArrayHelper
+---@field DeathMatchGenerateWeaponConfigList ULuaArrayHelper
+---@field SelectedWeaponConfigIndex int32
+---@field CampType ETeamMatchCampType
+---@field CampTeamMatePlayerStateList ULuaArrayHelper
+---@field bSpawnTestItems bool

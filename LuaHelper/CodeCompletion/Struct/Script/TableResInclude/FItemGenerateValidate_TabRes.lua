@@ -1,0 +1,4 @@
+---@class FItemGenerateValidate_TabRes
+---@field GenerateID int32
+---@field AllowItemTypes FString
+---@field AllowItems FString

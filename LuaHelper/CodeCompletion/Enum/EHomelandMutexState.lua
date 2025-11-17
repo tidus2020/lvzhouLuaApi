@@ -1,0 +1,5 @@
+---@class EHomelandMutexState
+---@field HOME_MUTEX_NONE int32
+---@field HOME_MUTEX_INTERACT int32
+---@field HOME_MUTEX_BUILDING int32
+---@field HOME_MUTEX_MAX int32

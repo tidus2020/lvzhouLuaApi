@@ -1,0 +1,2 @@
+---@class FPropertyCheckBaseContainer
+---@field PropertyChecker UGameTableCheck_PropertyCheckBase

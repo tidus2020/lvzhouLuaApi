@@ -1,0 +1,33 @@
+---@class USTExtraTrainRouteMovementComponent:UActorComponent
+---@field BP_PostCppTick:fun(DeltaTime:float)
+---@field GetServerTime:fun():float
+---@field GetSplinePointByDistance:fun(Distance:float):FVector
+---@field GetSplineDistToDistance:fun(OriginDistance:float,Dist:float):float
+---@field UpdateTrainTrans:fun(DistanceValue:float,DeltaTime:float)
+---@field ControlStopMove:fun()
+---@field ControlStartMove:fun()
+---@field InitTrainStartLocation:fun()
+---@field InitTrainActorList:fun(TrainActors:ULuaArrayHelper)
+---@field InitRouteSpline:fun()
+---@field TrainFrontPointTag FName
+---@field TrainBackPointTag FName
+---@field TrainSpaceDist float
+---@field TrainStartOffset float
+---@field TrainStartInterspace float
+---@field bMoveSweep bool
+---@field bNeedForceUpdateChild bool
+---@field MoveMaxSpeed float
+---@field MoveStartAcc float
+---@field MoveStopAcc float
+---@field SplineTracePrecision float
+---@field SplineTraceStartStep float
+---@field bEnableCppMoveLogic bool
+---@field bEnableBlueprintPostCppTick bool
+---@field bHasInit bool
+---@field bHasToEnd bool
+---@field LocalDistance float
+---@field LocalSpeed float
+---@field RepTimeDelta float
+---@field TrainMoveInfo FTrainRouteMoveInfo
+---@field TrainActorList ULuaArrayHelper
+---@field TrainRouteSpline ATrainRouteSpline

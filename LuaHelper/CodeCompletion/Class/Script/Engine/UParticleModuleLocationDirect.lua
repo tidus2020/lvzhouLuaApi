@@ -1,0 +1,5 @@
+---@class UParticleModuleLocationDirect:UParticleModuleLocationBase
+---@field Location FRawDistributionVector
+---@field LocationOffset FRawDistributionVector
+---@field ScaleFactor FRawDistributionVector
+---@field Direction FRawDistributionVector

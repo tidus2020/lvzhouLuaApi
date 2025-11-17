@@ -1,0 +1,6 @@
+---@class UGameplayTask_DetectActorWhileMoving:UUAEGameplayTask
+---@field GameplayTask_DetectActorWhileMoving fun(TaskOwner:UObject,InBaseCharacter:ACharacter,InDetectActorData:FGameplayTask_DetectActorWhileMoving_Data):UGameplayTask_DetectActorWhileMoving
+---@field DetectActorDelegate__DelegateSignature:fun(SelfRef:ASTExtraCharacter,OtherActor:AActor,HitResult:FHitResult)
+---@field OnDetectActorDelegate ULuaMulticastDelegateOnDetectActorDelegate
+---@field OwnerCharacter ACharacter
+---@field DetectActorData FGameplayTask_DetectActorWhileMoving_Data

@@ -1,0 +1,2 @@
+---@class EBackpackItemOperateMsgType
+---@field EBIMT_DropItem int32

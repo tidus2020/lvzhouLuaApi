@@ -1,0 +1,3 @@
+---@class UAutoAimScaleInterface:UInterface
+---@field GetOuterScale:fun():float
+---@field GetInnerScale:fun():float

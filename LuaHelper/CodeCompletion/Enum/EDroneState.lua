@@ -1,0 +1,9 @@
+---@class EDroneState
+---@field ENone int32
+---@field ESpawned int32
+---@field EFlyToCharacter int32
+---@field EGoDown int32
+---@field EHover int32
+---@field EGoUp int32
+---@field EFlyToForever int32
+---@field EToDestory int32

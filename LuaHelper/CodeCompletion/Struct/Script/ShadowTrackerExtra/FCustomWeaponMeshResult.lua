@@ -1,0 +1,3 @@
+---@class FCustomWeaponMeshResult
+---@field MeshType EMeshType
+---@field AssetPath FSoftObjectPath

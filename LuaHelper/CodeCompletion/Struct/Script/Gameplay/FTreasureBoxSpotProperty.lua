@@ -1,0 +1,5 @@
+---@class FTreasureBoxSpotProperty
+---@field SpotType ESpotType
+---@field WeightsPerCategory ULuaArrayHelper
+---@field TotalCountRangeMin int32
+---@field TotalCountRangeMax int32

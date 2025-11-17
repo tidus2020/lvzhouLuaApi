@@ -1,0 +1,9 @@
+---@class FInteractBehaviorList
+---@field Interactor UObject
+---@field InteractorPrimitive UPrimitiveComponent
+---@field bUseVisibilityDetection bool
+---@field Behaviors ULuaArrayHelper
+---@field InteractionDataType EInteractionDataType
+---@field InteractionAdapter UPreciseInteractionAdapter
+---@field UISlot int32
+---@field UniqueID int32

@@ -1,0 +1,20 @@
+---@class UGenericCharacterPositionWidget:UObjectPositionWidget
+---@field BP_CharacterNameChange:fun(Name:FName)
+---@field BP_CharacterHPChange:fun(InHPCurrent:float,InHPMax:float)
+---@field OnCharacterNameChange:fun(Name:FName)
+---@field OnCharacterHPChange:fun(AttrName:FName,InNewValue:float)
+---@field OwnerCharacter AGenericCharacter
+---@field bBindHPChange bool
+---@field bBindNameChange bool
+---@field LocOffset FVector
+---@field bDeadHide bool
+---@field DeadLocOffset FVector
+---@field BeHitShowDuration float
+---@field bUseHelmetSocket bool
+---@field HelmetSocketName FName
+---@field HelmetSocketOffset FVector
+---@field OcclusionSocketName FName
+---@field bOcclusionPostEvent bool
+---@field IsCurActorOcclusion bool
+---@field OnHPChangeDelegate ULuaDelegateOnHPChangeDelegate
+---@field MeshComponent UMeshComponent

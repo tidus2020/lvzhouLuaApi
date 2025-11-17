@@ -1,0 +1,21 @@
+---@class AOceanManager:AActor
+---@field GetHeightmapPixel:fun(U:float,V:float):FLinearColor
+---@field LoadLandscapeHeightmap:fun(Tex2D:UTexture2D)
+---@field EnableGerstnerWaves bool
+---@field GlobalWaveDirection FVector
+---@field GlobalWaveSpeed float
+---@field GlobalWaveAmplitude float
+---@field DistanceCheckAbove float
+---@field DistanceCheckBelow float
+---@field WaveClusters ULuaArrayHelper
+---@field WaveSetOffsetsOverride ULuaArrayHelper
+---@field NetWorkTimeOffset float
+---@field bEnableLandscapeModulation bool
+---@field ModulationStartHeight float
+---@field ModulationMaxHeight float
+---@field ModulationPower float
+---@field Landscape ALandscape
+---@field HeightmapTexture UTexture2D
+---@field bShouldCorrectTime bool
+---@field bEnableWaterBoxModulation bool
+---@field bEnableWaterTransformModulation bool

@@ -1,0 +1,3 @@
+---@class FMonsterViewData
+---@field ViewPitchYaw uint32
+---@field ViewTargetLocation FVector

@@ -1,0 +1,4 @@
+---@class FPlayerRacingRecord
+---@field PlayerKey uint32
+---@field Score int32
+---@field Duration float

@@ -1,0 +1,3 @@
+---@class FGameplayTask_SetMovable_Data
+---@field DistanceThreshold float
+---@field LaunchSpeedCurve UCurveFloat

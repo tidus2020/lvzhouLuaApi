@@ -1,0 +1,2 @@
+---@class FWeaponSkinEffectResearchMisc
+---@field acc_kill_counter int32

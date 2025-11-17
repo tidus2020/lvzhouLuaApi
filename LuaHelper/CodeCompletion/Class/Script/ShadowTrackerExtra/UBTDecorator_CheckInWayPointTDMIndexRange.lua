@@ -1,0 +1,4 @@
+---@class UBTDecorator_CheckInWayPointTDMIndexRange:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field CheckInIndexRangeStart int32
+---@field CheckInIndexRangeEnd int32

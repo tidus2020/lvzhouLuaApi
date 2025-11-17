@@ -1,0 +1,5 @@
+---@class UVREditorPlacement:UObject
+---@field VRMode UVREditorMode
+---@field ViewportWorldInteraction UViewportWorldInteraction
+---@field FloatingUIAssetDraggedFrom UWidgetComponent
+---@field PlacingMaterialOrTextureAsset UObject

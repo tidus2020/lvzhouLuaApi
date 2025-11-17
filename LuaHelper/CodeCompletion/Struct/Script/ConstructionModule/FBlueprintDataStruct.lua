@@ -1,0 +1,3 @@
+---@class FBlueprintDataStruct
+---@field OldInstanceID uint16
+---@field NewRealInstanceID uint16

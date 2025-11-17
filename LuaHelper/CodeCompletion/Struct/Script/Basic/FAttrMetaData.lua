@@ -1,0 +1,4 @@
+---@class FAttrMetaData
+---@field AttrMin FString
+---@field AttrMax FString
+---@field AttrFunc FString

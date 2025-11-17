@@ -1,0 +1,8 @@
+---@class FCheatCommandItem
+---@field CommandType ECheatCommandType
+---@field CoolDownInterval float
+---@field ExecuteCountThreshold int32
+---@field GlobalCoolDownInterval float
+---@field GlobalExecuteCountThreshold int32
+---@field CheatCommandClassRef UClass
+---@field CheatCommand UCheatCommand

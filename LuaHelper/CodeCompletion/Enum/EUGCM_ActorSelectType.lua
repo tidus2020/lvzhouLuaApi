@@ -1,0 +1,6 @@
+---@class EUGCM_ActorSelectType
+---@field SkipChild int32
+---@field ReplaceChildToRoot int32
+---@field EnableChild int32
+---@field EnableChildOnlyWhenRootNotSelected int32
+---@field Default int32

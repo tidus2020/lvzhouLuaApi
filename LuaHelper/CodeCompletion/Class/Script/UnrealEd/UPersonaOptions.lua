@@ -1,0 +1,23 @@
+---@class UPersonaOptions:UObject
+---@field bShowFloor uint8
+---@field bShowSky uint8
+---@field bAutoAlignFloorToMesh uint8
+---@field bShowGrid uint8
+---@field bHighlightOrigin uint8
+---@field bMuteAudio uint8
+---@field bUseAudioAttenuation uint8
+---@field ShowMeshStats int32
+---@field GridSize int32
+---@field ViewModeIndex EViewModeIndex
+---@field ViewFOV float
+---@field DefaultLocalAxesSelection uint32
+---@field DefaultBoneDrawSelection uint32
+---@field SectionTimingNodeColor FLinearColor
+---@field NotifyTimingNodeColor FLinearColor
+---@field BranchingPointTimingNodeColor FLinearColor
+---@field bUseInlineSocketEditor bool
+---@field bFlattenSkeletonHierarchyWhenFiltering bool
+---@field bHideParentsWhenFiltering bool
+---@field bAllowPreviewMeshCollectionsToSelectFromDifferentSkeletons bool
+---@field bAllowMeshSectionSelection bool
+---@field NumFolderFiltersInAssetBrowser uint32

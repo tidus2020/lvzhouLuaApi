@@ -1,0 +1,2 @@
+---@class UQuickSignTypeInterface:UInterface
+---@field GetQuickSignConfigKey:fun(ConfigKey:FString):FString

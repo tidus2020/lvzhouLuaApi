@@ -1,0 +1,13 @@
+---@class EMechanicalArmType
+---@field MAT_Default int32
+---@field MAT_FrontUpperArm int32
+---@field MAT_LeftHindLeg int32
+---@field MAT_RightHindLeg int32
+---@field MAT_FrontForeArm int32
+---@field MAT_Bucket int32
+---@field MAT_LeftBehindClaw int32
+---@field MAT_RightBehindClaw int32
+---@field MAT_Base int32
+---@field MAT_LeftFrontLeg int32
+---@field MAT_RightFrontLeg int32
+---@field MAT_TotalNum int32

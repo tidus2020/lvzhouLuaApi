@@ -1,0 +1,7 @@
+---@class UHierarchicalLODSettings:UDeveloperSettings
+---@field bForceSettingsInAllMaps bool
+---@field DirectoriesForHLODCommandlet ULuaArrayHelper
+---@field MapsToBuild ULuaArrayHelper
+---@field bInvalidateHLODClusters bool
+---@field bDeleteHLODAssets bool
+---@field BaseMaterial UMaterialInterface

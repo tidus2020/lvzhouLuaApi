@@ -1,0 +1,2 @@
+---@class UBTTask_PlaySound:UBTTaskNode
+---@field SoundToPlay USoundCue

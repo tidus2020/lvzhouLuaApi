@@ -1,0 +1,8 @@
+---@class EUniversalTaskTestOBType
+---@field EPO_None int32
+---@field EPT_Friend int32
+---@field EPT_Global int32
+---@field EPT_RealCheck_Global int32
+---@field EPT_RealCheck_Friend int32
+---@field EPT_BigWorld_Player int32
+---@field EPT_BigWorld_Free int32

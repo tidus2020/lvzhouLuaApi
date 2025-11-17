@@ -1,0 +1,9 @@
+---@class FMVVMBlueprintPropertyPath
+---@field Paths ULuaArrayHelper
+---@field ContextId FGuid
+---@field Name FName
+---@field BindingMember FMVVMViewModelVariable
+---@field BindingMemberType EViewBindingMemberType
+---@field FunctionParamCount uint8
+---@field bIsViewModelProperty bool
+---@field ViewModelPath FString

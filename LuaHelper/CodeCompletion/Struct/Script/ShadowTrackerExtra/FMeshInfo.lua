@@ -1,0 +1,3 @@
+---@class FMeshInfo
+---@field stMesh UStaticMesh
+---@field Material UMaterialInterface

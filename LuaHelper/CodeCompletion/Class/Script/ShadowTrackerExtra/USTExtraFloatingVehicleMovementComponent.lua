@@ -1,0 +1,43 @@
+---@class USTExtraFloatingVehicleMovementComponent:UPawnMovementComponent
+---@field SetClampMaxVelocity:fun(InFlag:bool)
+---@field GetClampMaxVelocity:fun():bool
+---@field SetBackwardForceScale:fun(InBackwardForceScale:float)
+---@field GetBackwardForceScale:fun():float
+---@field SetStartAccelerationRate:fun(InStartAccelerationRate:float)
+---@field GetStartAccelerationRate:fun():float
+---@field SetMaxVelocity:fun(InMaxVelocity:float)
+---@field GetMaxVelocity:fun():float
+---@field SetMaxRotationYawAngle:fun(InMaxRotationYawAngle:float)
+---@field GetMaxRotationYawAngle:fun():float
+---@field SetMaxAcceleration:fun(InMaxAcceleration:float)
+---@field GetMaxAcceleration:fun():float
+---@field GetSteeringInput:fun():float
+---@field GetThrottleInput:fun():float
+---@field SetSteeringInput:fun(rate:float)
+---@field SetThrottleInput:fun(rate:float)
+---@field ServerUpdateInputCompressed:fun(InSteeringInput:FFloat_NetQuantize8,InThrottleInput:FFloat_NetQuantize8)
+---@field ServerUpdateInput:fun(InSteeringInput:float,InThrottleInput:float)
+---@field MaxAcceleration float
+---@field StartAccelerationRate float
+---@field StopAccelerationRate float
+---@field MaxRotationYawAngle float
+---@field RotationYawRate float
+---@field BackwardForceScale float
+---@field bDampingForceLessPointUnderWater bool
+---@field DampingForceLessPointNumUnderWater float
+---@field ClampMaxVelocity bool
+---@field EnableSteeringInputWithoutThrottle bool
+---@field RotateForceWithoutThrottleInput float
+---@field MaxVelocity float
+---@field Acceleration float
+---@field RotationYawAngle float
+---@field ApplyForceSocketName FName
+---@field SlideCompensationCurve UCurveFloat
+---@field DrawDebugForce bool
+---@field bFlipVehicleNoPower bool
+---@field FlipVehicleConditionMinRoll float
+---@field throttleInput float
+---@field steeringInput float
+---@field buoyancyForce UBuoyancyForceComponent
+---@field STThrottleInput float
+---@field STSteeringInput float

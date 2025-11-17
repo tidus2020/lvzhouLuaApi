@@ -1,0 +1,84 @@
+---@class ASTExtraDumpTruckVehicle:ASTExtraWheeledNWVehicle
+---@field OnClientStopDustEffect:fun()
+---@field OnClientStartDustEffect:fun()
+---@field CanClimbToRoof:fun():bool
+---@field EndDoorAnim:fun(DoorIndex:int32)
+---@field PlayDoorAnim:fun(DoorIndex:int32)
+---@field OnRep_CurrentMoundCount:fun()
+---@field SetCurrentMoundCount:fun(MoundCount:int32)
+---@field OnRep_DumpBoxStateData:fun()
+---@field OnClientStopDumpEffect:fun()
+---@field OnClientStartDumpEffect:fun()
+---@field OnServerFinishDump:fun()
+---@field SetSoilStaticMesh:fun(NewMesh:UStaticMesh)
+---@field UpdateSoilShape:fun(ShapeIndex:int32)
+---@field SetBPSoilMesh:fun(NewSoilMesh:UStaticMeshComponent)
+---@field OnClientAddMound:fun()
+---@field MultiClientAddMound:fun()
+---@field ShowRaiseDumpBoxButton:fun():bool
+---@field CanOperateDumpBox:fun():bool
+---@field ReqLowerDumpBox:fun()
+---@field ReqRaiseDumpBox:fun()
+---@field TakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field CanCharacterExitVehicle:fun(SeatIndex:int32):bool
+---@field EnterVehicleOffset FVector
+---@field DustEffectVelocity float
+---@field MaxRaiseAngle float
+---@field RaiseSpeed float
+---@field StartEffectAngle float
+---@field StartDumpAngle float
+---@field FinishDumpTime float
+---@field ContainerBoneName FName
+---@field GuardBoneName FName
+---@field RaiseCheckBoxExtent FVector
+---@field RaiseCheckBoxOffset FTransform
+---@field LowerCheckBoxExtent FVector
+---@field LowerCheckBoxOffset FTransform
+---@field CollisionCheckFailTipsID int32
+---@field ServerUpdateSoilMesh bool
+---@field ClientUpdateSoilMesh bool
+---@field ForceSimulatingWhenChangeSoil bool
+---@field UseDynamicSoilShapeIndex bool
+---@field FireDamageAmount float
+---@field FireDamageInterval float
+---@field DamageTypeClass UClass
+---@field FireDamageCheckBoxExtent FVector
+---@field FireDamageCheckBoxOffset FTransform
+---@field CanClimbToRoofMinZ float
+---@field DumpBoxStateData FDumpBoxStateData
+---@field MaxMoundCount int32
+---@field CurrentMoundCount int32
+---@field CurrentRaiseAngle float
+---@field DumpTimer float
+---@field IsDumpEffectActive bool
+---@field IsDumpBoxMoving bool
+---@field LeftDoorAnimating bool
+---@field RightDoorAnimating bool
+---@field IsDustEffectActive bool
+---@field InitialContainerTrans FTransform
+---@field InitialGuardTrans FTransform
+---@field CacheContainerTrans FTransform
+---@field CacheGuardTrans FTransform
+---@field CacheTransInitialized bool
+---@field BPSoilMesh UStaticMeshComponent
+---@field SoilMeshShapeIndex int32
+---@field InitialSoilTrans FTransform
+---@field FireDamageTimer float
+---@field Sfx_DumpMechine UAkAudioEvent
+---@field Sfx_DumpMechineEnd UAkAudioEvent
+---@field Sfx_DustFall UAkAudioEvent
+---@field Sfx_DustFallEnd UAkAudioEvent
+---@field Sfx_Vo_Back UAkAudioEvent
+---@field BackAudioStartTime float
+---@field BackAudioMinTime float
+---@field Sfx_Vo_TurnRight UAkAudioEvent
+---@field TurnRightAudioStartTime float
+---@field TurnRightAudioMinTime float
+---@field VoAudioMinSpeed float
+---@field DumpMechineSfxLoop FSTExtraVehicleSfxLoop
+---@field DustFallSfxLoop FSTExtraVehicleSfxLoop
+---@field VoAudioSfxLoop FSTExtraVehicleSfxLoop
+---@field VoBackSfxStartTimer float
+---@field VoTurnRightSfxStartTimer float
+---@field VoAudioSfxTimer float
+---@field CurrentVoAudio UAkAudioEvent

@@ -1,0 +1,17 @@
+---@class USTGeometryUtils:UBlueprintFunctionLibrary
+---@field CalPointBasedOnCircleAndRadius fun(CircleCenter:FVector2D,Radius1:float,Rad:float,OutPoint0:FVector2D,OutPoint1:FVector2D):FVector2D:FVector2D
+---@field CheckPointInPolygon fun(Point:FVector2D,PolygonPoints:ULuaArrayHelper):bool
+---@field CheckPointOnSegment fun(Point:FVector2D,Start:FVector2D,End:FVector2D):bool
+---@field DCMP fun(Value:float):int32
+---@field CalRandomValidHalfAngle fun(CircleCenterToFirst:FVector2D,BaseCircle:FVector2D,IntersectPoints:ULuaArrayHelper):float
+---@field CalIntersectionOfTwoCircles fun(Circle1:FVector,Circle2:FVector,IntersectPoints:ULuaArrayHelper):ULuaArrayHelper
+---@field BlendTransform fun(FromTrans:FTransform,ToTrans:FTransform,Alpha:float):FTransform
+---@field CalBoundingBoxPoints fun(MinPoint:FVector2D,MaxPoint:FVector2D):ULuaArrayHelper
+---@field CalPointInSegmentWithRatio fun(Point0:FVector2D,Point1:FVector2D,Ratio:float):FVector2D
+---@field CalLengthOfSegment2D fun(Point0:FVector2D,Point1:FVector2D):float
+---@field CalIntersectionOfLineWithPolygon fun(Point0:FVector2D,Point1:FVector2D,PolygonPoints:ULuaArrayHelper,OutPoint0:FVector2D,OutPoint1:FVector2D):int32,FVector2D,FVector2D
+---@field CalIntersectionOfLineWithCircle fun(Point0:FVector2D,Point1:FVector2D,CircleCenter:FVector2D,Radius:float,OutPoint0:FVector2D,OutPoint1:FVector2D):int32,FVector2D,FVector2D
+---@field CalRouteFromCircleAndLine fun(CircleCenter:FVector2D,Radius:float,OutPoint0:FVector2D,OutPoint1:FVector2D,Rad:float,LinePoint:FVector2D,RestrictedZoneLoc:FVector2D,RestrictedZoneRadius:float):bool,FVector2D,FVector2D
+---@field CalRouteFromOnePointAndOneCircle fun(CircleCenter:FVector2D,Radius1:float,MustPassPoint:FVector2D,OutPoint0:FVector2D,OutPoint1:FVector2D,RestrictedZoneLoc:FVector2D,RestrictedZoneRadius:float):bool,FVector2D,FVector2D
+---@field CalRouteFromTwoCircle fun(CircleCenter:FVector2D,Radius1:float,Radius2:float,OutPoint0:FVector2D,OutPoint1:FVector2D,RestrictedZoneLoc:FVector2D,RestrictedZoneRadius:float):bool,FVector2D,FVector2D
+---@field CalRatioOfPointInLintseg fun(Point:FVector2D,StartPoint:FVector2D,EndPoint:FVector2D,Ratio:float):bool,float

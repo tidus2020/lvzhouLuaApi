@@ -1,0 +1,7 @@
+---@class UGCGameplaySet_ShowDamage
+---@field ShowDamageValue bool
+---@field DeathToInstigatorView bool
+---@field ShowEnemyOutline bool
+---@field ShowEnemyPerspective bool
+---@field ShowEnemyCharHealthBar bool
+---@field ShowEnemyMobHealthBar bool

@@ -1,0 +1,8 @@
+---@class ERTEActorStateType
+---@field ERTEActorState_None int32
+---@field ERTEActorState_Select int32
+---@field ERTEActorState_BindLink int32
+---@field ERTEActorState_Combination int32
+---@field ERTEActorState_Create int32
+---@field ERTEActorState_OutBound int32
+---@field ERTEActorState_LockMove int32

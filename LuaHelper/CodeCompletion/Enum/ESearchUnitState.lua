@@ -1,0 +1,7 @@
+---@class ESearchUnitState
+---@field Born int32
+---@field ClockWise int32
+---@field AntiClockWise int32
+---@field Sleep int32
+---@field Start int32
+---@field Max int32

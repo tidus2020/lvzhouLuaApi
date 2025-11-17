@@ -1,0 +1,16 @@
+---@class FSpawnAndBackpackWeaponReplicatedData
+---@field TargetWeapon ASTExtraWeapon
+---@field LogicSocket FName
+---@field bAutoUse bool
+---@field bNeedSwitch bool
+---@field bNeedSwitchAnim bool
+---@field ID FItemDefineID
+---@field bResetBulletNum bool
+---@field ClientResetBulletNum int32
+---@field OperationIndex int32
+---@field OwnerCharacter ACharacter
+---@field OwnerCharacterName FString
+---@field bIsValid bool
+---@field OwnerNetGUID uint32
+---@field SpesificLogicGrenadeSlot FName
+---@field CustomEquipAttachActor AActor

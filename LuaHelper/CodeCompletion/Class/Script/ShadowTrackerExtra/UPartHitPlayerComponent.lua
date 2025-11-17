@@ -1,0 +1,3 @@
+---@class UPartHitPlayerComponent:UPartHitComponent
+---@field SetProneBoxOverlapEnable:fun(InIsEnable:bool)
+---@field ownerBaseCharacter ASTExtraBaseCharacter

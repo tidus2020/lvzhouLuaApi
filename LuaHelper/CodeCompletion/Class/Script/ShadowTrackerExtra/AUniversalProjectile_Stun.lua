@@ -1,0 +1,4 @@
+---@class AUniversalProjectile_Stun:AUniversalProjectileBase
+---@field StunRadius float
+---@field BlindDuration float
+---@field bIsFriendlyFire bool

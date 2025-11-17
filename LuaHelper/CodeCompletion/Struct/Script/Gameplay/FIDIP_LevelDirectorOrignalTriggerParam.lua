@@ -1,0 +1,3 @@
+---@class FIDIP_LevelDirectorOrignalTriggerParam
+---@field TriggerIdipName FString
+---@field ActionSpawnItemCfg FString

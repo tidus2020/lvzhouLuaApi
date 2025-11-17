@@ -1,0 +1,4 @@
+---@class EModelsCheckObjectSets
+---@field ModelsCheckObjectSets_AllObjects int32
+---@field ModelsCheckObjectSets_CurrentLevel int32
+---@field ModelsCheckObjectSets_SelectedObjects int32

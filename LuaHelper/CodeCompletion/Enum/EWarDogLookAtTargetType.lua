@@ -1,0 +1,4 @@
+---@class EWarDogLookAtTargetType
+---@field None int32
+---@field Player int32
+---@field AlertLocation int32

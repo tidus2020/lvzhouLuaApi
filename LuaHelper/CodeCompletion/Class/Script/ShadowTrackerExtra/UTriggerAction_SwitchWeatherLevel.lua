@@ -1,0 +1,2 @@
+---@class UTriggerAction_SwitchWeatherLevel:UTriggerAction
+---@field DynamicWeatherExMgr ADynamicWeatherExMgr

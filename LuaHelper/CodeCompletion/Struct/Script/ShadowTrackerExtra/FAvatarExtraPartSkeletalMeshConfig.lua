@@ -1,0 +1,12 @@
+---@class FAvatarExtraPartSkeletalMeshConfig
+---@field SkeletalMeshRef USkeletalMesh
+---@field bUseCustomAttachParams bool
+---@field CustomAttachSocket FName
+---@field CustomRelativeTransform FTransform
+---@field OverrideAnimMap_Lobby ULuaMapHelper
+---@field OverrideAnimMap_Battle ULuaMapHelper
+---@field PlayerStateMatSelector FMatSelector_PlayerStateMatch
+---@field bHideParticleInTranslucentArea bool
+---@field ParticleUnitList ULuaArrayHelper
+---@field ParticleUnitList_Lobby ULuaArrayHelper
+---@field bSelected bool

@@ -1,0 +1,3 @@
+---@class ASignalGunBox:AActor
+---@field BoxName FName
+---@field RandGenList ULuaArrayHelper

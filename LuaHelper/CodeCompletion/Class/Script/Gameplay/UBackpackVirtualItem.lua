@@ -1,0 +1,2 @@
+---@class UBackpackVirtualItem:UBackpackBaseItem
+---@field DisUseItemInternal:fun(DefineID:FItemDefineID)

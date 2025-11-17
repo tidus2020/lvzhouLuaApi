@@ -1,0 +1,4 @@
+---@class UDistributionVector:UDistribution
+---@field bCanBeBaked uint8
+---@field bIsDirty uint8
+---@field bBakedDataSuccesfully uint8

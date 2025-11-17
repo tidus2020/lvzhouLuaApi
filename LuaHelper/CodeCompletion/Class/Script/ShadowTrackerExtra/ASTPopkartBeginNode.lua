@@ -1,0 +1,3 @@
+---@class ASTPopkartBeginNode:ASTPopkartAreaTrigger
+---@field AlreadyPassDoorEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field BeginRaceShowTipsID int32

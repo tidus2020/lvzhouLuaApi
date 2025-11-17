@@ -1,0 +1,3 @@
+---@class FLaunchOnTestSettings
+---@field LaunchOnTestmap FFilePath
+---@field DeviceID FString

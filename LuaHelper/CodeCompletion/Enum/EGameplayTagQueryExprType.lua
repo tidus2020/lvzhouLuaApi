@@ -1,0 +1,8 @@
+---@class EGameplayTagQueryExprType
+---@field Undefined int32
+---@field AnyTagsMatch int32
+---@field AllTagsMatch int32
+---@field NoTagsMatch int32
+---@field AnyExprMatch int32
+---@field AllExprMatch int32
+---@field NoExprMatch int32

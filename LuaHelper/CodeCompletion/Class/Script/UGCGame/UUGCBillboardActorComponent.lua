@@ -1,0 +1,5 @@
+---@class UUGCBillboardActorComponent:UActorComponent
+---@field bEnablePitch bool
+---@field InitRotation FRotator
+---@field bBillboardInEditor bool
+---@field bBillboardInGame bool

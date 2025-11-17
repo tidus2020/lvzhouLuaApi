@@ -1,0 +1,6 @@
+---@class EDropItemTraceMethod
+---@field DropItemTrace_Parabola int32
+---@field DropItemTrace_Defaults int32
+---@field DropItemTrace_CustomFunction int32
+---@field DropItemTrace_StraightRay int32
+---@field DropItemTrace_None int32

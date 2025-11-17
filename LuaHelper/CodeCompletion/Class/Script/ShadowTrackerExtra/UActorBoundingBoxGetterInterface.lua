@@ -1,0 +1,2 @@
+---@class UActorBoundingBoxGetterInterface:UInterface
+---@field GetActorBoundingBox:fun(Actor:AActor):FBox

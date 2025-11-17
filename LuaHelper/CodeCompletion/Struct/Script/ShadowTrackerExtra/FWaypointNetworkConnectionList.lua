@@ -1,0 +1,2 @@
+---@class FWaypointNetworkConnectionList
+---@field Connections ULuaArrayHelper

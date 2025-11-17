@@ -1,0 +1,4 @@
+---@class ASTFastDestructibleActor:AFastDestructibleActor
+---@field AnimActorClass UClass
+---@field CachedActor ULuaMapHelper
+---@field CachedHitparams ULuaMapHelper

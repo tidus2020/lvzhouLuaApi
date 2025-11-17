@@ -1,0 +1,6 @@
+---@class EShootWeaponShootMode
+---@field SWST_MuzzleDirection int32
+---@field SWST_TargetDirection int32
+---@field SWST_TraceTarget int32
+---@field SWST_None int32
+---@field SWST_MAX int32

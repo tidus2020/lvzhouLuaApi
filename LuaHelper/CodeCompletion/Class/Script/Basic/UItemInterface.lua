@@ -1,0 +1,17 @@
+---@class UItemInterface:UInterface
+---@field GetReferenceCount:fun():int32
+---@field SetReference:fun(OP:bool)
+---@field GetItemAdditionFloatProperty:fun(Name:FName):float
+---@field HasItemAdditionFloatProperty:fun(Name:FName):bool
+---@field GetItemSortWeight:fun():int32
+---@field GetItemExpireTime:fun():int32
+---@field GetItemQuality:fun():int32
+---@field GetItemIsNew:fun():bool
+---@field GetItemCount:fun():int32
+---@field GetItemMesh:fun():FString
+---@field GetItemIcon:fun():FString
+---@field GetItemDesc:fun():FString
+---@field GetItemName:fun():FString
+---@field GetItemSubType:fun():int32
+---@field GetItemType:fun():int32
+---@field GetItemId:fun():int32

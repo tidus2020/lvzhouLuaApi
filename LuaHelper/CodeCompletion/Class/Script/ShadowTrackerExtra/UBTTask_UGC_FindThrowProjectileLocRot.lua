@@ -1,0 +1,17 @@
+---@class UBTTask_UGC_FindThrowProjectileLocRot:UBTTaskNode
+---@field InTargetBlackboardKey FBlackboardKeySelector
+---@field InProjectileID int32
+---@field bGetProjectileIDFromBlackboard bool
+---@field InProjectileIDBlackboardKey FBlackboardKeySelector
+---@field InThrowMode EThrowGrenadeMode
+---@field InMinRandomRadius float
+---@field InMaxRandomRadius float
+---@field InMaxRandIterTimes uint8
+---@field InTraceFloorChannel ECollisionChannel
+---@field InTargetFloorHeightOffset float
+---@field InValidTargetLocZOffset float
+---@field OutThrowTargetLoc FBlackboardKeySelector
+---@field OutThrowRotation FBlackboardKeySelector
+---@field TargetFloorMobilityType EUGCMobilityType
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

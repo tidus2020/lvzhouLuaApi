@@ -1,0 +1,13 @@
+---@class UBTTask_MoveTo:UBTTask_BlackboardBase
+---@field AcceptableRadius float
+---@field FilterClass UClass
+---@field ObservedBlackboardValueTolerance float
+---@field bObserveBlackboardValue uint8
+---@field bAllowStrafe uint8
+---@field bAllowPartialPath uint8
+---@field bTrackMovingGoal uint8
+---@field bProjectGoalLocation uint8
+---@field bReachTestIncludesAgentRadius uint8
+---@field bReachTestIncludesGoalRadius uint8
+---@field bStopOnOverlap uint8
+---@field bStopOnOverlapNeedsUpdate uint8

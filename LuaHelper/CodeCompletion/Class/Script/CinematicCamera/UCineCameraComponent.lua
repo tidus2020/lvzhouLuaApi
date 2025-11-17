@@ -1,0 +1,24 @@
+---@class UCineCameraComponent:UCameraComponent
+---@field SetLensPresetByName:fun(InPresetName:FString)
+---@field GetLensPresetName:fun():FString
+---@field SetFilmbackPresetByName:fun(InPresetName:FString)
+---@field GetFilmbackPresetName:fun():FString
+---@field GetVerticalFieldOfView:fun():float
+---@field GetHorizontalFieldOfView:fun():float
+---@field FilmbackSettings FCameraFilmbackSettings
+---@field LensSettings FCameraLensSettings
+---@field FocusSettings FCameraFocusSettings
+---@field CurrentFocalLength float
+---@field CurrentAperture float
+---@field CurrentFocusDistance float
+---@field CurrentHorizontalFOV float
+---@field DebugFocusPlaneMesh UStaticMesh
+---@field DebugFocusPlaneMaterial UMaterial
+---@field DebugFocusPlaneComponent UStaticMeshComponent
+---@field DebugFocusPlaneMID UMaterialInstanceDynamic
+---@field FilmbackPresets ULuaArrayHelper
+---@field LensPresets ULuaArrayHelper
+---@field DefaultFilmbackPresetName FString
+---@field DefaultLensPresetName FString
+---@field DefaultLensFocalLength float
+---@field DefaultLensFStop float

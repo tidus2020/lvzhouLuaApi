@@ -1,0 +1,7 @@
+---@class CG033_InfoCenter_Comment_UIBP_C:UUAEUserWidget
+---@field Construct:fun()
+---@field CanvasPanel_Tips UCanvasPanel
+---@field DX_Chicken DX_Chicken_C
+---@field NewButton_Help UNewButton
+---@field ReuseFall_Comment ReuseFall_C
+---@field WidgetSwitcher_List UWidgetSwitcher

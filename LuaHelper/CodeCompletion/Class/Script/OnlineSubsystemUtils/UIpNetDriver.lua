@@ -1,0 +1,9 @@
+---@class UIpNetDriver:UNetDriver
+---@field LogPortUnreach uint8
+---@field AllowPlayerPortUnreach uint8
+---@field MaxPortCountToTry uint32
+---@field ServerDesiredSocketReceiveBufferBytes uint32
+---@field ServerDesiredSocketSendBufferBytes uint32
+---@field ClientDesiredSocketReceiveBufferBytes uint32
+---@field ClientDesiredSocketSendBufferBytes uint32
+---@field bResolveRemoteHostOnRecreateSocket bool

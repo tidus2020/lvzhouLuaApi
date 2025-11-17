@@ -1,0 +1,1 @@
+---@class BP_M416_BattleItemHandle_XZFC_Lobby_C:UBackpackWeaponHandle

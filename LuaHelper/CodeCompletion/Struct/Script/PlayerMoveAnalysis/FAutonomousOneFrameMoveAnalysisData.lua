@@ -1,0 +1,5 @@
+---@class FAutonomousOneFrameMoveAnalysisData
+---@field CurFrameCounter uint64
+---@field ServerMoveID uint16
+---@field PendingTotalDeltaTime float
+---@field TotalDeltaTime float

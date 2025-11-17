@@ -1,0 +1,5 @@
+---@class EInterp3Method
+---@field PositionFirst int32
+---@field RoationFirst int32
+---@field PositionForced int32
+---@field RoationForced int32

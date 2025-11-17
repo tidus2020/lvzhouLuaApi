@@ -1,0 +1,4 @@
+---@class FItemEntityGenerator_BackPack
+---@field ItemValidDuration ULuaMapHelper
+---@field Reason int32
+---@field PickupReason EBattleItemPickupReason

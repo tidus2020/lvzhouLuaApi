@@ -1,0 +1,5 @@
+---@class ARandomDeferredDecal:AActor
+---@field UpdateDecal:fun(Transform:FTransform)
+---@field MaterialInstanceDynamicList ULuaArrayHelper
+---@field ParameterName FName
+---@field RandomRange FFloatInterval

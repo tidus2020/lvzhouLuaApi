@@ -1,0 +1,7 @@
+---@class AVolcanoRescueHelicopter:ACharacter
+---@field DeltaDistanceThreshold float
+---@field DeltaYaw float
+---@field BlendingSpeed float
+---@field RescueTarget ASTExtraBaseCharacter
+---@field HelicopterEndOffset FVector2D
+---@field bIsArrived bool

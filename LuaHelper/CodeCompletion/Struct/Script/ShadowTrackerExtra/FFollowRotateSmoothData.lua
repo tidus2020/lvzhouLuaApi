@@ -1,0 +1,6 @@
+---@class FFollowRotateSmoothData
+---@field bUseAccelerationForPaths bool
+---@field MaxAcceleration float
+---@field GroundFriction float
+---@field bOrientRotationToMovement bool
+---@field RotationRateYaw float

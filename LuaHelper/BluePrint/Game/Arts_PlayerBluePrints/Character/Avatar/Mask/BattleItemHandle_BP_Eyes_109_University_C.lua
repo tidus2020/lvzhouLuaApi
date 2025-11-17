@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Eyes_109_University_C:BattleItemHandle_AvatarBP_C

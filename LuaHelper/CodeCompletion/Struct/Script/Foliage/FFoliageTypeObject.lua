@@ -1,0 +1,5 @@
+---@class FFoliageTypeObject
+---@field FoliageTypeObject UObject
+---@field TypeInstance UFoliageType
+---@field bIsAsset bool
+---@field Type_DEPRECATED UClass

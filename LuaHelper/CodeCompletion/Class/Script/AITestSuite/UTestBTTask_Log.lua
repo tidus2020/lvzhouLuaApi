@@ -1,0 +1,5 @@
+---@class UTestBTTask_Log:UBTTaskNode
+---@field LogIndex int32
+---@field LogFinished int32
+---@field ExecutionTicks int32
+---@field LogResult EBTNodeResult

@@ -1,0 +1,6 @@
+---@class UAnimUpdateRateOptimizationAdapter:UObject
+---@field UpdateMeshCompUpdateRate:fun(InDeltaTime:float)
+---@field OnMeshLODChanged:fun(InTargetLODLevel:int32)
+---@field AdaptTargetComp USkeletalMeshComponent
+---@field OwnerPawn APawn
+---@field AdapterParam FAnimUpdateRateOptimizationAdapterParam

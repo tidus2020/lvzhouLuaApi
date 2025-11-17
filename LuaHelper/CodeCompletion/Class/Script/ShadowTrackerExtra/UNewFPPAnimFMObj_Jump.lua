@@ -1,0 +1,3 @@
+---@class UNewFPPAnimFMObj_Jump:USTExtraAnimFMObj_Jump
+---@field HandleOnAnimListChanged:fun(EventMsg:FName)
+---@field OnCameraModeChange:fun(oldMode:EPlayerCameraMode,newMode:EPlayerCameraMode)

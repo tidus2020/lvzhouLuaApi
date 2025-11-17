@@ -1,0 +1,5 @@
+---@class EMeleeAttackAbsorbStopReason
+---@field Timeout int32
+---@field Finished int32
+---@field Blocked int32
+---@field ForceStop int32

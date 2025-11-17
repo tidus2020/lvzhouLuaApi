@@ -1,0 +1,3 @@
+---@class FCustomBoxData
+---@field Transform FMatrix
+---@field BoxExtent FVector

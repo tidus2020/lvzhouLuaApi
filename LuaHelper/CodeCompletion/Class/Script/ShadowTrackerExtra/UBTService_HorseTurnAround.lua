@@ -1,0 +1,5 @@
+---@class UBTService_HorseTurnAround:UBTService
+---@field bRideHorse bool
+---@field IsTurningAroundInPlaceBlackBoardKey FBlackboardKeySelector
+---@field CheckSpaceBoxHalfExtent FVector
+---@field CheckSpaceBoxLocationOffset FVector

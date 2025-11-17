@@ -1,0 +1,2 @@
+---@class FEditorStaticComponentMaskParameterValue
+---@field ParameterValue FComponentMaskParameter

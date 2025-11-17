@@ -1,0 +1,3 @@
+---@class UClothingAssetBase:UObject
+---@field ImportedFilePath FString
+---@field AssetGuid FGuid

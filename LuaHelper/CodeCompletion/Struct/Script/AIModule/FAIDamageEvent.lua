@@ -1,0 +1,6 @@
+---@class FAIDamageEvent
+---@field Amount float
+---@field Location FVector
+---@field HitLocation FVector
+---@field DamagedActor AActor
+---@field Instigator AActor

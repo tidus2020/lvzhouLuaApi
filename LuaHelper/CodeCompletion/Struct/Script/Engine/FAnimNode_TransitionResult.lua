@@ -1,0 +1,2 @@
+---@class FAnimNode_TransitionResult
+---@field bCanEnterTransition bool

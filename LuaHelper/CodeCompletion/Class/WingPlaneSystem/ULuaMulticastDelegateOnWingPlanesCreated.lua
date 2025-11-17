@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWingPlanesCreated
+---@field Add:fun(Callback:fun(ClusterActor:AClusterActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ClusterActor:AClusterActor),DelegateWrapper:UObject)

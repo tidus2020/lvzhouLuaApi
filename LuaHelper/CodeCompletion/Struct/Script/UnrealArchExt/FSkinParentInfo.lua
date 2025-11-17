@@ -1,0 +1,2 @@
+---@class FSkinParentInfo
+---@field SkinByCondition ULuaMapHelper

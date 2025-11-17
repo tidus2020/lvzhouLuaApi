@@ -1,0 +1,26 @@
+---@class EServerErrorCode
+---@field ds_err_invalid_param int32
+---@field ds_err_unexpected int32
+---@field ds_err_offline int32
+---@field ds_err_big_world_item_not_exist int32
+---@field ds_err_big_world_item_not_enough int32
+---@field ds_err_big_world_item_add_fail int32
+---@field ds_err_big_world_item_del_fail int32
+---@field ds_err_big_world_item_drop_fail int32
+---@field ds_err_big_world_bindata_key_count_limit int32
+---@field ds_err_big_world_bindata_key_len_limit int32
+---@field ds_err_big_world_bindata_val_len_limit int32
+---@field ds_err_coupon_cfg_not_exists int32
+---@field ds_err_coupon_exceed_global_limit int32
+---@field ds_err_coupon_exceed_global_daily_limit int32
+---@field ds_err_coupon_exceed_user_limit int32
+---@field ds_err_coupon_exceed_user_daily_limit int32
+---@field ds_err_coupon_system_error int32
+---@field ds_err_coupon_not_open_this_hour int32
+---@field ds_err_collect_award_none int32
+---@field ds_err_collect_award_already int32
+---@field ds_err_fish_daily_limit int32
+---@field ds_err_fish_week_limit int32
+---@field ds_err_fish_season_limit int32
+---@field ds_err_fish_require_level int32
+---@field ds_err_repeated_award int32

@@ -1,0 +1,7 @@
+---@class UWeaponFlow:UObject
+---@field RootNode UWeaponFlowNode
+---@field AllTaskNodes ULuaArrayHelper
+---@field WeaponFlowGraph UEdGraph
+---@field LastEditedDocuments ULuaArrayHelper
+---@field BaseTaskAsset UWeaponFlow
+---@field TaskEventFunctionLibrary UClass

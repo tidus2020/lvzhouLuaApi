@@ -1,0 +1,4 @@
+---@class FScoreState
+---@field HitNum int32
+---@field ShowStamp float
+---@field HitMatchNum int32

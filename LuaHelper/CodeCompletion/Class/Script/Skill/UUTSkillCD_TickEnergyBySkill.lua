@@ -1,0 +1,12 @@
+---@class UUTSkillCD_TickEnergyBySkill:UUTSkillCD_EnergyOfSkill
+---@field TickEvent:fun(DeltaTime:float)
+---@field thresCompare ECDCompare
+---@field threshold float
+---@field castEnergyDelta float
+---@field countTime float
+---@field bServerTickCast bool
+---@field bStopTickWhenSkillEnd bool
+---@field bAutoRecoveryCD bool
+---@field bHasCastToEmpty bool
+---@field bHasRecoveryToFull bool
+---@field tickCountTime float

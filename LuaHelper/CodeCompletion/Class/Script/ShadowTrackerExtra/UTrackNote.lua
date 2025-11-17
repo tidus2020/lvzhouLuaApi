@@ -1,0 +1,5 @@
+---@class UTrackNote:UObject
+---@field NoteList ULuaArrayHelper
+---@field TopWidget UWidget
+---@field DownWidget UWidget
+---@field EndBox UWidget

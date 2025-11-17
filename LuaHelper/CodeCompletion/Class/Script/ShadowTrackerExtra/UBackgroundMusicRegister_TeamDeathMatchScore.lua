@@ -1,0 +1,3 @@
+---@class UBackgroundMusicRegister_TeamDeathMatchScore:UBackgroundMusicRegister
+---@field Score int32
+---@field BGM UAkAudioEvent

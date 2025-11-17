@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMobCharacterNameChangeDelegate
+---@field Add:fun(Callback:fun(NewName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewName:FName),DelegateWrapper:UObject)

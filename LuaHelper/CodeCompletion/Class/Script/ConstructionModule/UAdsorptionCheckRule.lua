@@ -1,0 +1,3 @@
+---@class UAdsorptionCheckRule:UConstructionModuleRuleBase
+---@field IsReplaceBuild:fun(ConstructData:FConstructData):bool,FConstructData
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

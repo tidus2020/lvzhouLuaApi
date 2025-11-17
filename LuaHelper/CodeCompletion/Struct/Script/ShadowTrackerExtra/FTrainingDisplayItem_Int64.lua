@@ -1,0 +1,3 @@
+---@class FTrainingDisplayItem_Int64
+---@field ItemID int32
+---@field ItemValue uint64

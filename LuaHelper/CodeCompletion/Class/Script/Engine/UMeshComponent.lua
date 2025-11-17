@@ -1,0 +1,30 @@
+---@class UMeshComponent:UPrimitiveComponent
+---@field SetVectorParameterValueOnMaterials:fun(ParameterName:FName,ParameterValue:FVector)
+---@field SetScalarParameterValueOnMaterials:fun(ParameterName:FName,ParameterValue:float)
+---@field PrestreamTextures:fun(Seconds:float,bPrioritizeCharacterTextures:bool,CinematicTextureGroups:int32)
+---@field SetOverlayMaterialMaxDrawDistance:fun(InMaxDrawDistance:float)
+---@field SetIndexedOverlayMaterial:fun(ElementIndex:int32,Material:UMaterialInterface)
+---@field GetIndexedOverlayMaterials:fun():ULuaArrayHelper
+---@field SetUseOverlayMaterials:fun(bNewUseOverlayMaterials:bool)
+---@field GetUseOverlayMaterials:fun():bool
+---@field SetUseIndexedOverlayMaterials:fun(bNewUseIndexedOverlayMaterials:bool)
+---@field GetUseIndexedOverlayMaterials:fun():bool
+---@field SetOverlayMaterial:fun(NewOverlayMaterial:UMaterialInterface)
+---@field GetOverlayMaterial:fun():UMaterialInterface
+---@field DisableMeshClip4Planes:fun()
+---@field EnableMeshClip4Planes:fun(ClipPlanes:ULuaArrayHelper,bBox:bool)
+---@field DisableMeshClipArc:fun()
+---@field EnableMeshClipArc:fun(ClipPlane:FPlane,ClipSphere:FVector4)
+---@field DisableMeshClipPlane:fun(PlaneIndex:int32)
+---@field EnableMeshClipPlane:fun(ClipPlane:FPlane,PlaneIndex:int32)
+---@field IsMaterialSlotNameValid:fun(MaterialSlotName:FName):bool
+---@field GetMaterialSlotNames:fun():ULuaArrayHelper
+---@field GetMaterialIndex:fun(MaterialSlotName:FName):int32
+---@field GetMaterials:fun():ULuaArrayHelper
+---@field OverrideMaterials ULuaArrayHelper
+---@field OverlayMaterial UMaterialInterface
+---@field IndexedOverlayMaterials ULuaArrayHelper
+---@field bUseIndexedOverlayMaterials bool
+---@field bUseOverlayMaterials bool
+---@field OverlayMaterialMaxDrawDistance float
+---@field bIsEnableRetrieveDefaultMat bool

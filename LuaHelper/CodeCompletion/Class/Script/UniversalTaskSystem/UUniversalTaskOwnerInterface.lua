@@ -1,0 +1,1 @@
+---@class UUniversalTaskOwnerInterface:UInterface

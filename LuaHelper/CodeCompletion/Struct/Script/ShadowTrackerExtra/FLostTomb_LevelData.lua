@@ -1,0 +1,4 @@
+---@class FLostTomb_LevelData
+---@field SizeXY FVector2D
+---@field Limit FLostTomb_PathLimit
+---@field RotateCount int32

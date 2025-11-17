@@ -1,0 +1,7 @@
+---@class FProceduralFoliageInstance
+---@field Location FVector
+---@field Rotation FQuat
+---@field Normal FVector
+---@field Age float
+---@field Scale float
+---@field Type UFoliageType

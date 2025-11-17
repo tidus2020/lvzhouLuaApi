@@ -1,0 +1,40 @@
+---@class BP_DirectionalCatapult_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field BPOnClientStopFly:fun(InCharacter:ACharacter)
+---@field BPOnClientPreFly:fun(InCharacter:ACharacter)
+---@field LuaOnPlayerFly:fun(InCharacter:ACharacter)
+---@field OnActorSelectStageChanged:fun(IsSelected:bool)
+---@field UpdateFlyDir:fun()
+---@field ShowGuides:fun()
+---@field GetParticlePoolRealSize:fun():int32
+---@field InitSomeParticleInPool:fun(InitNum:int32)
+---@field StopFly:fun(InCharacter:ACharacter)
+---@field LaunchPlayerToFly:fun(InCharacter:ACharacter)
+---@field UserConstructionScript:fun()
+---@field P_FlyEffect UParticleSystemComponent
+---@field Spline USplineComponent
+---@field GuidePoint USceneComponent
+---@field BP_UGCOutlineAndClickBoxComponent BP_UGCOutlineAndClickBoxComponent_C
+---@field P_Catapult UParticleSystemComponent
+---@field OverlapMesh UStaticMeshComponent
+---@field OverlapCheckArea UOverlapCheckAreaComponent
+---@field FlyTime float
+---@field FlyVelocityX float
+---@field FlyVelocityY float
+---@field FlyVelocityZ float
+---@field bShowInGame bool
+---@field OnlyFlyWhenReceiveEvent bool
+---@field FlyTag FGameplayTag
+---@field FlyDir FVector
+---@field ParticlePool ULuaArrayHelper
+---@field GuidesPathPosList ULuaArrayHelper
+---@field SplineNodeDistance float
+---@field RayLength int32
+---@field EnableEvent FUGCMobileObjectEvent
+---@field DisableEvent FUGCMobileObjectEvent
+---@field FlyEvent FUGCMobileObjectEvent
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field FlyAction FUGCMobileObjectAction
+---@field bEnable bool
+---@field MappingValue int32

@@ -1,0 +1,4 @@
+---@class UMoviePlayerSettings:UObject
+---@field bWaitForMoviesToComplete bool
+---@field bMoviesAreSkippable ULuaArrayHelper
+---@field StartupMovies ULuaArrayHelper

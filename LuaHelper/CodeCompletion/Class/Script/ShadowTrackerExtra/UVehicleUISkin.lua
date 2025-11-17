@@ -1,0 +1,9 @@
+---@class UVehicleUISkin:UDataAsset
+---@field VehicleAvatarID int32
+---@field ButtonMode_AllButtonConfigList ULuaArrayHelper
+---@field JoyStickMode_AllButtonConfigList ULuaArrayHelper
+---@field JoyStickMode_NewTouchInterface UTouchInterface
+---@field SteerWheelMode_AllButtonConfigList ULuaArrayHelper
+---@field SteerWheelMode_AllImageConfigList ULuaArrayHelper
+---@field CommonButtonConfigList ULuaArrayHelper
+---@field CommonImageConfigList ULuaArrayHelper

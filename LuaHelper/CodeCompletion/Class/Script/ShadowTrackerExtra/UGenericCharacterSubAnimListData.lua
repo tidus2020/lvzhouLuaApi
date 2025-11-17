@@ -1,0 +1,2 @@
+---@class UGenericCharacterSubAnimListData:UDataAsset
+---@field TagSlotMap ULuaMapHelper

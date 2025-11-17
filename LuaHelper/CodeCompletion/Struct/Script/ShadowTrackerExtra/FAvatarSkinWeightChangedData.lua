@@ -1,0 +1,4 @@
+---@class FAvatarSkinWeightChangedData
+---@field ProfileName FName
+---@field SlotType int32
+---@field Reason ESetSkinWeightReason

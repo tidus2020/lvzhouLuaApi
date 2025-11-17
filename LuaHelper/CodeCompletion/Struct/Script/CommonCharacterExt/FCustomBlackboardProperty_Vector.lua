@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_Vector
+---@field Value FVector

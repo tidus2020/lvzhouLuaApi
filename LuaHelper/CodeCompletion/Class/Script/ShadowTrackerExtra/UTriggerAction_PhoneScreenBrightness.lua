@@ -1,0 +1,3 @@
+---@class UTriggerAction_PhoneScreenBrightness:UTriggerAction
+---@field LowBrightness float
+---@field UIMsgID int32

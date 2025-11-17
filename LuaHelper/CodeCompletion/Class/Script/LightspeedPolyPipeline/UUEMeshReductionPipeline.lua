@@ -1,0 +1,4 @@
+---@class UUEMeshReductionPipeline:ULightspeedPolyPipeline
+---@field MeshReductionModuleType EUEMeshReductionModuleType
+---@field MeshReductionSettings FMeshReductionSettings
+---@field SkeletalMeshOptimizationSettings FSkeletalMeshOptimizationSettings

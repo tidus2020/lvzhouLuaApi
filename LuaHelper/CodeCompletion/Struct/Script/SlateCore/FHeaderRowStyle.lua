@@ -1,0 +1,6 @@
+---@class FHeaderRowStyle
+---@field ColumnStyle FTableColumnHeaderStyle
+---@field LastColumnStyle FTableColumnHeaderStyle
+---@field ColumnSplitterStyle FSplitterStyle
+---@field BackgroundBrush FSlateBrush
+---@field ForegroundColor FSlateColor

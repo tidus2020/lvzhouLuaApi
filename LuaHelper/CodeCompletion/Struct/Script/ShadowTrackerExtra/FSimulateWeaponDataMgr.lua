@@ -1,0 +1,2 @@
+---@class FSimulateWeaponDataMgr
+---@field WeaponSystemDataList ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FNetRPCItemArraySerializer
+---@field NetItems ULuaArrayHelper
+---@field NetItemsSerialized ULuaArrayHelper
+---@field OwnerBackpack UBackpackComponent
+---@field bCheckHash bool
+---@field Hash uint32

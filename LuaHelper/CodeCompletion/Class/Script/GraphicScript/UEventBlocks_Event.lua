@@ -1,0 +1,7 @@
+---@class UEventBlocks_Event:UBlock
+---@field AddEventParams:fun(DisplayName:FString,ParamChecks:ULuaArrayHelper)
+---@field EventName FString
+---@field OutParams ULuaArrayHelper
+---@field InParams ULuaArrayHelper
+---@field ParamDisplay ULuaArrayHelper
+---@field BlockDisplay FString

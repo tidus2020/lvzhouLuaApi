@@ -1,0 +1,5 @@
+---@class UUAESkillAction_PlayMontageFromBlackboard:UUAESkillAction_PlayMontage
+---@field AnimMontagePicker UMontagePicker
+---@field AnimMontageFPPPicker UMontagePicker
+---@field FemaleAnimMontagePicker UMontagePicker
+---@field FemaleAnimMontageFPPPicker UMontagePicker

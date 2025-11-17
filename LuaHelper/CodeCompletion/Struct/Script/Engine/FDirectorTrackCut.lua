@@ -1,0 +1,5 @@
+---@class FDirectorTrackCut
+---@field Time float
+---@field TransitionTime float
+---@field TargetCamGroup FName
+---@field ShotNumber int32

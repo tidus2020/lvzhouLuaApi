@@ -1,0 +1,7 @@
+---@class EVibrateTriggerMainItemType
+---@field EVibrateTriggerMainItemType_None int32
+---@field EVibrateTriggerMainItemType_Weapon int32
+---@field EVibrateTriggerMainItemType_Vehicle int32
+---@field EVibrateTriggerMainItemType_Character int32
+---@field EVibrateTriggerMainItemType_ShowVoiceUI int32
+---@field EVibrateTriggerMainItemType_Custom int32

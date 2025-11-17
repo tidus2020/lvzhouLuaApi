@@ -1,0 +1,5 @@
+---@class EEnvQueryRunMode
+---@field SingleResult int32
+---@field RandomBest5Pct int32
+---@field RandomBest25Pct int32
+---@field AllMatching int32

@@ -1,0 +1,3 @@
+---@class FUGCWarehouseItemData
+---@field ItemDefineID FItemDefineID
+---@field ItemCount int32

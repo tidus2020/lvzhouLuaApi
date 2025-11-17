@@ -1,0 +1,4 @@
+---@class UMaterialExpressionTextureBase:UMaterialExpression
+---@field Texture UTexture
+---@field SamplerType EMaterialSamplerType
+---@field IsDefaultMeshpaintTexture uint8

@@ -1,0 +1,3 @@
+---@class FPlayerEquipmentItemData
+---@field PickUpGlobalDataTableRow FPickUpGlobalDataTableRow
+---@field PlayerEquipmentDataTableRow FPlayerEquipmentDataTableRow

@@ -1,0 +1,3 @@
+---@class UUAESkillPicker_CG013FanForButterfly:UUAESkillPicker_Fan
+---@field bUsePawnCameraLocation bool
+---@field MaxCatchNum int32

@@ -1,0 +1,6 @@
+---@class UVectorFieldComponent:UPrimitiveComponent
+---@field SetIntensity:fun(NewIntensity:float)
+---@field VectorField UVectorField
+---@field Intensity float
+---@field Tightness float
+---@field bPreviewVectorField uint8

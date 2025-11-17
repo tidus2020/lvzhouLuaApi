@@ -1,0 +1,9 @@
+---@class FReplayParser_BeatInfo
+---@field EventTime float
+---@field UID int64
+---@field TID int64
+---@field WeaponID int32
+---@field Src FVector
+---@field Dst FVector
+---@field Distance float
+---@field DamageType int32

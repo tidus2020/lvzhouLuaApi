@@ -1,0 +1,5 @@
+---@class FBuffUIConfig
+---@field ZOrder int32
+---@field MarginData FMargin
+---@field AnchorsData FAnchors
+---@field Position FVector2D

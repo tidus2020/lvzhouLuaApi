@@ -1,0 +1,141 @@
+---@class AAirDropBoxActor:AUAERegionActor
+---@field GetPlayerTombBox:fun():APlayerTombBox
+---@field ReportAirDropBoxBePickuped:fun(InPlayerKey:int64)
+---@field HandleBePickuped:fun(InPicker:ASTExtraBaseCharacter)
+---@field OnBoxBeOpened__DelegateSignature:fun(Box:AAirDropBoxActor,PC:APlayerController)
+---@field OnExcavatorThrowOnGround:fun(ImpactResult:FHitResult)
+---@field ThrowedByExcavator:fun(Velocity:FVector,MaxSpeed:float)
+---@field OnRep_ExcavatorCatachState:fun()
+---@field SetExcavatorCatachState:fun(InCatchState:int32)
+---@field OnRep_bIsCarried:fun()
+---@field SetIsCarried:fun(bInIsCarried:bool)
+---@field RPC_Server_RevertToSafeMoveState:fun(Pawn:ASTExtraBaseCharacter)
+---@field RPC_Client_AttachToMobilePlatform:fun(Platform:AActor,RelativeLoc:FVector)
+---@field AttachToMobilePlatform:fun(Platform:AActor)
+---@field MarkBoxOpened:fun(PC:APlayerController)
+---@field OnRep_StopTick:fun()
+---@field GetAllAirDropBox fun(WorldContextObject:UObject):ULuaArrayHelper
+---@field GetPickUpListWrapperActor:fun(PlayerBox:APlayerTombBox):APickUpListWrapperActor,APlayerTombBox
+---@field CheckMobilePlatform:fun()
+---@field SetOrder:fun(Order:FAirDropOrder)
+---@field PlayBoxLandingVoice:fun(Sound:UAkAudioEvent,bIsInWater:bool,SwitchGroup:FString)
+---@field BP_OnRep_IsBoxBoxAttachCpp:fun()
+---@field OnRep_IsBoxBoxAttachCpp:fun()
+---@field OnRep_ServerDroppingSpeedCpp:fun()
+---@field BP_DropIntoWarter:fun()
+---@field BP_OnRep_IsBoxHitTheGroundCpp:fun()
+---@field OnRep_IsBoxHitTheGroundCpp:fun()
+---@field OnBoxDropIntoWater:fun()
+---@field IsDropIntoWater:fun(SphereRadius:float):bool
+---@field ChangeAirdropAppearance:fun()
+---@field OnRep_AirdropTypeChange:fun()
+---@field OnRep_SpecialTypeChange:fun()
+---@field OnRep_NormalParachuteMatIndex:fun()
+---@field SetTeamPlayerIDs:fun(TeamPlayerIDs:ULuaArrayHelper)
+---@field SetTeamID:fun(TeamID:int32)
+---@field OnRep_BoxId:fun()
+---@field SetBuoyancyUpdatedComponent:fun(UpdatedComponent:USceneComponent)
+---@field AddToAIList:fun()
+---@field ForceUpdateAirdropLoc:fun():bool
+---@field SpawnPickupItem:fun(BoxLoc:FVector,Template:UClass,SocketOffset:FVector):FVector
+---@field GenerateWrappersBox:fun(DataList:ULuaArrayHelper,BoxLoc:FVector,TeamID:int32)
+---@field DistanceScalerChangedEvent:fun(scale:float)
+---@field BoxReachGround:fun()
+---@field InsideBoxExtent FVector
+---@field InsideCollisionParams ULuaArrayHelper
+---@field InsidePawn ASTExtraBaseCharacter
+---@field InsideTime float
+---@field InsideTimeThreshold float
+---@field InsideDistThreshold float
+---@field DroppingSpeed float
+---@field bIsHitTheGround bool
+---@field HitGroundHeight float
+---@field SmokeStartScaleDistance float
+---@field SmokeEndScaleDistance float
+---@field SmokeStartScaleValue float
+---@field SmokeEndScaleValue float
+---@field PrevSmokeCurrentDistanceScaler float
+---@field bIsShowingSmoke bool
+---@field ForceUpdateLocInterval float
+---@field ForceUpdateLocDissqThreshold float
+---@field AvoidStuckForce float
+---@field TlogID int32
+---@field AttachActorTags ULuaArrayHelper
+---@field DeadInventoryBoxTemplate UClass
+---@field PickupItemRandomConfig ULuaArrayHelper
+---@field WrapperBoxName FText
+---@field BuoyancyForceComponent UBuoyancyForceComponent
+---@field AirDropBoxId int32
+---@field AirDropOrderIndex int32
+---@field OwningAirplaneID int32
+---@field PickupBoxType EPickUpBoxType
+---@field StaticEvtID int32
+---@field DropType EAirDropType
+---@field OBUIShowDistance float
+---@field bIsSuperAirdrop bool
+---@field RandomNormalParachuteMatIndex int32
+---@field bNeedReportToServer bool
+---@field NormalAirdropBoxResource FAirDropResource
+---@field SuperAirdropBoxResource FAirDropResource
+---@field SummonerKey uint32
+---@field CustomPickUpZLimit float
+---@field CustomPickUpRadius float
+---@field CurrentFestivalAppearanceResourceGroup int32
+---@field FestivalAppearanceResourceConfigGroup ULuaArrayHelper
+---@field bIsBoxHitTheGroundCpp bool
+---@field bIsBoxAttachCpp bool
+---@field ServerDroppingSpeedCpp float
+---@field bRecoverSpeedCpp bool
+---@field AddTagCharacterAddAllDependency bool
+---@field AddTagMoveablePlatform bool
+---@field SpawnTime float
+---@field DroppingStuffLocation FVector
+---@field CheckMobilePlatformActorZ float
+---@field CheckMobilePlatformTeleport FVector
+---@field CheckMobilePlatformTag FName
+---@field SwimObjectArray ULuaArrayHelper
+---@field CheckWaterOverlapInterval float
+---@field CheckWaterOverlapElapsedCpp float
+---@field AsyncLoadAppearanceResource FAirDropResource
+---@field ClientMovementSample ULuaArrayHelper
+---@field ClientMovementSampleCnt int32
+---@field IsCheckGameModeType bool
+---@field CheckGameModeTypeResult bool
+---@field CheckGameModeTypeCount int32
+---@field DeadTombBox APlayerTombBox
+---@field DeadTombBoxClient APlayerTombBox
+---@field RecyclablePickup ARecyclablePickupItem
+---@field MoveComp UProjectileMovementComponent
+---@field RootBoxComp UStaticMeshComponent
+---@field Box1Comp UBoxComponent
+---@field NoSimulateDis int32
+---@field bIsInWater bool
+---@field ClientSamlpeQueueIndex int32
+---@field TeamID int32
+---@field TeamPlayerIDs ULuaArrayHelper
+---@field CheckStopDurationDefault float
+---@field CheckStopDuration float
+---@field bIsListenPlayerActiveRegionsChanged bool
+---@field bSyncTickEnable bool
+---@field ActiveChangedDelegate ULuaMulticastDelegateActiveChangedDelegate
+---@field AttachToPlatform AActor
+---@field AttachToRelativeLoc FVector
+---@field OnTheGroundAndCheckedMobilePlatform bool
+---@field bCanBeenCarried bool
+---@field bIsCarried bool
+---@field CanBeCatchedByExcavator bool
+---@field ExcavatorCatachState int32
+---@field CachedBeforeThrow_Velocity FVector
+---@field CachedBeforeThrow_MaxSpeed float
+---@field CachedBeforeThrow_ProjectileGravityScale float
+---@field CachedBeforeThrow_FollowVelocity bool
+---@field CachedBeforeThrow_RemainsVertical bool
+---@field bOpened bool
+---@field OnBoxBeOpened ULuaMulticastDelegateOnBoxBeOpened
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType
+---@field PlaneSpawnTime float
+---@field DropBoxSpawnTime float
+---@field BePickupedCount int32
+---@field AirDropReportID int32
+---@field LandLocation FVector
+---@field AirDropBoxReportType EAirDropBoxReportType

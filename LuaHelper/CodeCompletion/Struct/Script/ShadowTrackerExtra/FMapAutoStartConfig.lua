@@ -1,0 +1,3 @@
+---@class FMapAutoStartConfig
+---@field MapName FString
+---@field Percentage float

@@ -1,0 +1,2 @@
+---@class UCompareHasSkillCondition:UCompareBaseCondition
+---@field ParamList ULuaArrayHelper

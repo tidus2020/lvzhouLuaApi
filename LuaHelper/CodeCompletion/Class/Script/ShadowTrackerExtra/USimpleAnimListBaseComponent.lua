@@ -1,0 +1,8 @@
+---@class USimpleAnimListBaseComponent:UUAEAnimListComponentBase
+---@field RemoveChildComponent:fun(ChildComponent:UUAEAnimListComponentBase)
+---@field AddChildComponent:fun(ChildComponent:UUAEAnimListComponentBase,Layer:int32)
+---@field AnimDataPairs ULuaArrayHelper
+---@field hitPoseAndDistanceCurve UCurveFloat
+---@field moveAnimSpeed ULuaMapHelper
+---@field PlayMoveDeathMinimumDist float
+---@field OnAnimLoadedFinished ULuaMulticastDelegateOnAnimLoadedFinished

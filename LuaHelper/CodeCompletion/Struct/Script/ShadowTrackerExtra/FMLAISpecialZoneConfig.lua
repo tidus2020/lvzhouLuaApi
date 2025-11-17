@@ -1,0 +1,4 @@
+---@class FMLAISpecialZoneConfig
+---@field ZoneType EMLAISpecialZoneType
+---@field EntranceRelativeOffset FVector
+---@field ForbidBattleStopAfterStartDelay float

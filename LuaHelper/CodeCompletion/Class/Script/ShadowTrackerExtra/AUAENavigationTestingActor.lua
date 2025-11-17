@@ -1,0 +1,2 @@
+---@class AUAENavigationTestingActor:ANavigationTestingActor
+---@field bLinkPathfindingAllowed bool

@@ -1,0 +1,14 @@
+---@class UPlayerIDIPData:UNetAlienationData
+---@field UpdateData_Persist fun(PC:ASTExtraPlayerController,IDIPKey:FGameplayTag,param:int32)
+---@field GetOrAddData_Persist fun(PC:ASTExtraPlayerController,IDIPKey:FGameplayTag,param:int32):int32
+---@field UpdateData_IDIP fun(PC:ASTExtraPlayerController,IDIPKey:int32,param:int32)
+---@field GetOrAddData_IDIP fun(PC:ASTExtraPlayerController,IDIPKey:int32,param:int32):int32
+---@field ClientNotifyChange:fun(UpKeys:ULuaArrayHelper,ClearKeys:ULuaArrayHelper)
+---@field OnPlayerPostLogin:fun(PC:APlayerController)
+---@field BindDelegate:fun(InOwner:UNetAlienationDataComponent)
+---@field GetLuaModule:fun():FString
+---@field AddTaskList:fun(UID:int64,JumpHappyData:FJumpHappyPersist,value:int32)
+---@field bIsIDIP bool
+---@field TagStr FString
+---@field CppTaskTransList ULuaMapHelper
+---@field ClientNotifyChangeDelegate ULuaMulticastDelegateClientNotifyChangeDelegate

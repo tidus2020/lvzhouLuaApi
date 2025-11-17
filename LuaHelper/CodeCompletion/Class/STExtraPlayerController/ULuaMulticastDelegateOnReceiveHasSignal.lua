@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveHasSignal
+---@field Add:fun(Callback:fun(HasSignal:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HasSignal:bool),DelegateWrapper:UObject)

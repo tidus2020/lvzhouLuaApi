@@ -1,0 +1,3 @@
+---@class FTemplateMapInfo
+---@field ThumbnailTexture UTexture2D
+---@field Map FString

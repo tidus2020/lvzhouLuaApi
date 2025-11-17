@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMultiDelegateWithOneParam
+---@field Add:fun(Callback:fun(InString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InString:FString),DelegateWrapper:UObject)

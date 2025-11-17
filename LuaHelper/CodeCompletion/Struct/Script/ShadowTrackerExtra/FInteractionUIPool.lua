@@ -1,0 +1,4 @@
+---@class FInteractionUIPool
+---@field RecycledItems ULuaArrayHelper
+---@field UIPath FString
+---@field bIsClassLoaded bool

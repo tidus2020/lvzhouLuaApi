@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_WeaponOperation:UEventDataCollectionKeys
+---@field GetHitCount fun(ReturnValue:FString)
+---@field GetFireCount fun(ReturnValue:FString)
+---@field GetWeaponInstanceId fun(ReturnValue:FString)
+---@field GetWeapon fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

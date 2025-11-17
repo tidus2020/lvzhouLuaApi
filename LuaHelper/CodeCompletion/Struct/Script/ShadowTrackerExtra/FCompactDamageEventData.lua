@@ -1,0 +1,2 @@
+---@class FCompactDamageEventData
+---@field DamageTypeID int32

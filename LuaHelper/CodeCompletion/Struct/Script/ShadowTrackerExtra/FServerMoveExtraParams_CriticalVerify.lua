@@ -1,0 +1,11 @@
+---@class FServerMoveExtraParams_CriticalVerify
+---@field ClientFrame uint16
+---@field CameraYawPitch uint32
+---@field LastFrameControlYawPitch uint32
+---@field OldLocation FVector_NetQuantize100
+---@field ShootFrameCacheRotationInputPitch FVector
+---@field bIsHandFold bool
+---@field bGunADS bool
+---@field bEnableCriticalVerify bool
+---@field bEnableSerializeOldLoc bool
+---@field bEnableSerializeRotationInput bool

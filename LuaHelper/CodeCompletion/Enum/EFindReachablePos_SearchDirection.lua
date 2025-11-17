@@ -1,0 +1,5 @@
+---@class EFindReachablePos_SearchDirection
+---@field Forward int32
+---@field Back int32
+---@field Left int32
+---@field Right int32

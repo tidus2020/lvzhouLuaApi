@@ -1,0 +1,3 @@
+---@class EUGCTaskTargetType
+---@field Player int32
+---@field Monster int32

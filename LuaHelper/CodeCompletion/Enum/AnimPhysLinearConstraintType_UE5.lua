@@ -1,0 +1,3 @@
+---@class AnimPhysLinearConstraintType_UE5
+---@field Free int32
+---@field Limited int32

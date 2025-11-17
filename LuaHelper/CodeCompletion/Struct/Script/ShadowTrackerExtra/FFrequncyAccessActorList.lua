@@ -1,0 +1,2 @@
+---@class FFrequncyAccessActorList
+---@field ActorList ULuaArrayHelper

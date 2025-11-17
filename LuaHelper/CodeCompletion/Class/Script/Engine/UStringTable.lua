@@ -1,0 +1,1 @@
+---@class UStringTable:UObject

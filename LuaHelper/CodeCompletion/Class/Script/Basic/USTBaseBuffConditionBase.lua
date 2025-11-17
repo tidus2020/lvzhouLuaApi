@@ -1,0 +1,2 @@
+---@class USTBaseBuffConditionBase:UActorComponent
+---@field OwnerBuff USTBaseBuff

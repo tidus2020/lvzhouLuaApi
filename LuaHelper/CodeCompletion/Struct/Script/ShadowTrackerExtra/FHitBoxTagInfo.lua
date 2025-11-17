@@ -1,0 +1,3 @@
+---@class FHitBoxTagInfo
+---@field BodyTypeDef FBodyTypeDef
+---@field HitBoxTag FString

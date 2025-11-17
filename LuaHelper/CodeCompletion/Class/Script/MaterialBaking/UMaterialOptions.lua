@@ -1,0 +1,7 @@
+---@class UMaterialOptions:UObject
+---@field Properties ULuaArrayHelper
+---@field TextureSize FIntPoint
+---@field LODIndices ULuaArrayHelper
+---@field bUseMeshData bool
+---@field bUseSpecificUVIndex bool
+---@field TextureCoordinateIndex int32

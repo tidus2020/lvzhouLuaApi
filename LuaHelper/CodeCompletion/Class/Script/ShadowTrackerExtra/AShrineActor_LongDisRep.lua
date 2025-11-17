@@ -1,0 +1,2 @@
+---@class AShrineActor_LongDisRep:AShrineActivityActorBase
+---@field TipsAllPlayer:fun(TipsID:int32)

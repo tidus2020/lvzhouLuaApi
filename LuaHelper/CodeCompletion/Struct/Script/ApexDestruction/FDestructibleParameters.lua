@@ -1,0 +1,7 @@
+---@class FDestructibleParameters
+---@field DamageParameters FDestructibleDamageParameters
+---@field DebrisParameters FDestructibleDebrisParameters
+---@field AdvancedParameters FDestructibleAdvancedParameters
+---@field SpecialHierarchyDepths FDestructibleSpecialHierarchyDepths
+---@field DepthParameters ULuaArrayHelper
+---@field Flags FDestructibleParametersFlag

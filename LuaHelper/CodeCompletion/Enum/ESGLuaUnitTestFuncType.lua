@@ -1,0 +1,5 @@
+---@class ESGLuaUnitTestFuncType
+---@field CppFunc int32
+---@field BPImplement int32
+---@field BPNative int32
+---@field BPFunc int32

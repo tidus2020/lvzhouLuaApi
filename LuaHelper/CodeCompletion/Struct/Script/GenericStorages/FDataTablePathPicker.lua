@@ -1,0 +1,2 @@
+---@class FDataTablePathPicker
+---@field DataTablePath UDataTable

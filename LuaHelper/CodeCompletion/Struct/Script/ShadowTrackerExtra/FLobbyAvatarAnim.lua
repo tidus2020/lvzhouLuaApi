@@ -1,0 +1,3 @@
+---@class FLobbyAvatarAnim
+---@field Style EAvatarStyle
+---@field AnimAsset UAnimationAsset

@@ -1,0 +1,22 @@
+---@class USTExtraSCA_ShowWidget:USightActionNode
+---@field SetUIVisbility:fun(InNeedShow:bool)
+---@field OnLoadUIClassDone:fun()
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field DestroyShowWidget:fun()
+---@field CreateShowWidget:fun(NodeOwner:USTextraSightScopeMgr)
+---@field bControlUIVisbility bool
+---@field bClearUIClassUninit bool
+---@field bShowOnCreate bool
+---@field bDisableDepthTest bool
+---@field bCreateFromInitNode bool
+---@field bCreate3DWidget bool
+---@field WidgetSpace EWidgetSpace
+---@field WidgetTickGroup ETickingGroup
+---@field AttachSocketType EWeaponAttachmentSocketType
+---@field DrawSize FVector2D
+---@field AttachName FName
+---@field RelativeTrans FTransform
+---@field WidgetClass UClass
+---@field WidgetZorder int32
+---@field WidgetInstance UUserWidget
+---@field WidgetCompInstance UCustomWidgetComponent

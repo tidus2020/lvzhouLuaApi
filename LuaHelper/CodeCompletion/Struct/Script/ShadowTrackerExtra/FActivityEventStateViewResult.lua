@@ -1,0 +1,3 @@
+---@class FActivityEventStateViewResult
+---@field StateName FName
+---@field ViewEndTime float

@@ -1,0 +1,3 @@
+---@class FFunctionParam_ForbidWeapon
+---@field PlayerKey int64
+---@field LockKey2Slot ULuaMapHelper

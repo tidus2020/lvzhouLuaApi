@@ -1,0 +1,4 @@
+---@class FLSAPlayerInfo
+---@field PC ASTExtraPlayerController
+---@field LastReadyLoc FVector
+---@field Ready bool

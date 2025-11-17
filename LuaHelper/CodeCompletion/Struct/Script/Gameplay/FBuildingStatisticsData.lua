@@ -1,0 +1,9 @@
+---@class FBuildingStatisticsData
+---@field BuildingName FString
+---@field BuildingLocationX float
+---@field BuildingLocationY float
+---@field AllGroupSpotCount int32
+---@field AllValidGroupSpotCount int32
+---@field AllSpotCount int32
+---@field AllValidSpotCount int32
+---@field SpotStatisticsData ULuaMapHelper

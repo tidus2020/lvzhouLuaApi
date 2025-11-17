@@ -1,0 +1,4 @@
+---@class ELocalizedTextCollapseMode
+---@field IdenticalTextIdAndSource int32
+---@field IdenticalPackageIdTextIdAndSource int32
+---@field IdenticalNamespaceAndSource int32

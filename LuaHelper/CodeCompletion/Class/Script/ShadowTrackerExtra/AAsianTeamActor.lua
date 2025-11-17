@@ -1,0 +1,4 @@
+---@class AAsianTeamActor:AUAERegionActor
+---@field SetNetTeamID:fun(TeamID:int32)
+---@field OwnerTeamID int32
+---@field BisJustRepTeam bool

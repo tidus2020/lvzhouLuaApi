@@ -1,0 +1,3 @@
+---@class FTriggerSetItemConfig
+---@field ItemID int32
+---@field ItemCount int32

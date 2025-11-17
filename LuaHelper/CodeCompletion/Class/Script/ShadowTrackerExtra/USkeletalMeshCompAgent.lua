@@ -1,0 +1,7 @@
+---@class USkeletalMeshCompAgent:UObject
+---@field skeleltalMeshCom USkeletalMeshComponent
+---@field animStartTime int64
+---@field animLength float
+---@field isPlaying bool
+---@field SoundComponent UAkComponent
+---@field SoundComponent_Loop UAkComponent

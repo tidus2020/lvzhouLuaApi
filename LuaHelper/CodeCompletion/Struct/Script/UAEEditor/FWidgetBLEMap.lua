@@ -1,0 +1,2 @@
+---@class FWidgetBLEMap
+---@field KeyMap ULuaMapHelper

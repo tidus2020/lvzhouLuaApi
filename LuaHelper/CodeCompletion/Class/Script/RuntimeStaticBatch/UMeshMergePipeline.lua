@@ -1,0 +1,3 @@
+---@class UMeshMergePipeline:URSHPipeline
+---@field SourceActors ULuaArrayHelper
+---@field MergedStaticMeshComponents ULuaArrayHelper

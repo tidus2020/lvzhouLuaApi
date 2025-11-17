@@ -1,0 +1,23 @@
+---@class USTExtraAnimFMObj_LODCascade:UAnimFunctionModule_ObjInstance
+---@field OnUnlockAnimInstanceLOD:fun(Pawn:ASTExtraBaseCharacter,TargetLODLevel:int32,ForceUpdate:bool,LockKeyName:FName)
+---@field OnLockAnimInstanceLOD:fun(Pawn:ASTExtraBaseCharacter,NewLODLevel:int32,ForceUpdate:bool,LockKeyName:FName)
+---@field OnViewTargetChange:fun(NewTarget:AActor,PrevTarget:AActor)
+---@field RefreshLODSubAnim:fun()
+---@field ClearAllForceLODLevel:fun()
+---@field ClearForceLODLevel:fun(TargetLODLevel:int32)
+---@field DisableForceLODLevel:fun(TargetLODLevel:int32,LockKeyName:FName)
+---@field EnableForceLODLevel:fun(TargetLODLevel:int32,LockKeyName:FName)
+---@field UpdateAnimInstance UAnimInstance
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field FirstPlayerController ASTExtraPlayerController
+---@field FirstPlayerCameraCom UCameraComponent
+---@field LODLevelAnimSlotName FName
+---@field LODLevelAnimClassConfig ULuaArrayHelper
+---@field LODMinDeltaTime_0 float
+---@field LODPoseBlendTime float
+---@field ForceLODPriorityFromMin bool
+---@field Weight float
+---@field LODLevel int32
+---@field LastLODLevel int32
+---@field ForceLODLevel ULuaArrayHelper
+---@field LODMinDeltaTime_0_Counter float

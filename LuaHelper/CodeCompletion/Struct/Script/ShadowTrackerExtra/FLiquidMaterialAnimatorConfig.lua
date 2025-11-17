@@ -1,0 +1,13 @@
+---@class FLiquidMaterialAnimatorConfig
+---@field DynamicPositionParameterName FName
+---@field DynamicDirectionParameterName FName
+---@field MaterialSlotName FName
+---@field MaterialSocketName FName
+---@field VelocityScale float
+---@field AngularVelocityScale float
+---@field Period float
+---@field MaxAmplitude float
+---@field AmplitudeLerpAlphaUp float
+---@field AmplitudeLerpAlphaDown float
+---@field LobbySpecialMachineCondition FRoleAndQualityLobbySelector
+---@field SpecialMachineCondition FNetRoleAndQualitySelector

@@ -1,0 +1,20 @@
+---@class USTExtraSpringArmComponent:USpringArmComponent
+---@field RemoveIgonreComponent:fun(Compoent:UPrimitiveComponent)
+---@field AddIgonreComponent:fun(Compoent:UPrimitiveComponent)
+---@field RemoveIgonreActor:fun(Actor:AActor)
+---@field AddIgonreActor:fun(Actor:AActor)
+---@field SetAddtiveRotation:fun(Rotator:FRotator)
+---@field GetTargetRotation:fun():FRotator
+---@field ForceUpdateDesiredArmLocation:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field ClearCameraData:fun()
+---@field SocketOffsetInterpSpeed float
+---@field TargetOffsetInterpSpeed float
+---@field ArmLengthInterpSpeed float
+---@field CurCameraData FCameraOffsetData
+---@field DefaultCameraData FCameraOffsetData
+---@field bViewTargetIsAnActor bool
+---@field CachedPC APlayerController
+---@field CurModifier USpringArmModifier
+---@field AddtiveRotation FRotator
+---@field CachedIgonreActor ULuaArrayHelper
+---@field CachedIgonrePrimitiveComponent ULuaArrayHelper

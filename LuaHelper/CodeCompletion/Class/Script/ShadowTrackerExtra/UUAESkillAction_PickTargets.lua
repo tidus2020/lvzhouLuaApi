@@ -1,0 +1,7 @@
+---@class UUAESkillAction_PickTargets:UUAESkillAction
+---@field TargetPicker UUAESkillPicker
+---@field TargetKey FUAEBlackboardKeySelector
+---@field bRunOnServer uint8
+---@field bRunOnClient uint8
+---@field bTickOnServer uint8
+---@field bTickOnClient uint8

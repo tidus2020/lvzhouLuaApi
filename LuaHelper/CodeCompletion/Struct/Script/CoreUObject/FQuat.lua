@@ -1,0 +1,5 @@
+---@class FQuat
+---@field X float
+---@field Y float
+---@field Z float
+---@field W float

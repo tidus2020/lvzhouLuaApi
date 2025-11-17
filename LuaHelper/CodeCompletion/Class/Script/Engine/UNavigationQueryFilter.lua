@@ -1,0 +1,4 @@
+---@class UNavigationQueryFilter:UObject
+---@field Areas ULuaArrayHelper
+---@field IncludeFlags FNavigationFilterFlags
+---@field ExcludeFlags FNavigationFilterFlags

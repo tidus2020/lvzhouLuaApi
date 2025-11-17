@@ -1,0 +1,6 @@
+---@class EBGMStatus
+---@field Stop int32
+---@field Play_ZombieWarning int32
+---@field Play_SpawnZombie int32
+---@field Play_SpawnBoss int32
+---@field Play_BossDead int32

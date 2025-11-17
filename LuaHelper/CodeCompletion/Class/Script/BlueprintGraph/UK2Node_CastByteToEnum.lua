@@ -1,0 +1,3 @@
+---@class UK2Node_CastByteToEnum:UK2Node
+---@field Enum UEnum
+---@field bSafe bool

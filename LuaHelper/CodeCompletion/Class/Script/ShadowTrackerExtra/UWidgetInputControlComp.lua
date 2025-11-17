@@ -1,0 +1,11 @@
+---@class UWidgetInputControlComp:UActorComponent
+---@field PrintWidgetInputControlInfo:fun()
+---@field GetControlInfo:fun(Widget:UWidget,OutControlInfo:FInputControlInfo):bool,FInputControlInfo
+---@field HandleVisibilityChanged:fun(OldVisibility:ESlateVisibility,NewVisibility:ESlateVisibility,Widget:UWidget)
+---@field InitInputControl:fun()
+---@field OnUAEUserWidgetDestruct:fun(DestructWidget:UUAEUserWidget)
+---@field OnUAEUserWidgetCreated:fun(CreatedWidget:UUAEUserWidget)
+---@field BlockInputCounter int32
+---@field WhiteListActionCountMap ULuaMapHelper
+---@field BlackListActionCountMap ULuaMapHelper
+---@field DefaultWhiteList ULuaSetHelper

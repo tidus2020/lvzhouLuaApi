@@ -1,0 +1,16 @@
+---@class UBTReuseList:UUAEUserWidget
+---@field SetRowNumAsUnif:fun(itemX:float,itemY:float,num:int32,misalign:bool)
+---@field DoInit:fun()
+---@field itemSizeX float
+---@field itemSizeY float
+---@field itemSizeYList ULuaArrayHelper
+---@field totalNum int32
+---@field misaligned bool
+---@field visibleNum int32
+---@field topEmptyNum int32
+---@field oldTopEmptyNum int32
+---@field spacerList ULuaArrayHelper
+---@field itemList ULuaArrayHelper
+---@field totalHeight float
+---@field itemClass UClass
+---@field itemUpdateDelegate ULuaMulticastDelegateitemUpdateDelegate

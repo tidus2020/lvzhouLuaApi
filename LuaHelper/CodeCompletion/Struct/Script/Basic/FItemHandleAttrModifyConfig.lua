@@ -1,0 +1,4 @@
+---@class FItemHandleAttrModifyConfig
+---@field AttrModifyActiveCondition EItemGAActiveCondition
+---@field AttrModifyItemSimple FAttrModifyItemSimple
+---@field AttrModifyItemUniqueID FString

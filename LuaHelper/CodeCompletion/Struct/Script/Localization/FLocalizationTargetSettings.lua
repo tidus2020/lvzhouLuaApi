@@ -1,0 +1,15 @@
+---@class FLocalizationTargetSettings
+---@field Name FString
+---@field Guid FGuid
+---@field ConflictStatus ELocalizationTargetConflictStatus
+---@field TargetDependencies ULuaArrayHelper
+---@field AdditionalManifestDependencies ULuaArrayHelper
+---@field RequiredModuleNames ULuaArrayHelper
+---@field GatherFromTextFiles FGatherTextFromTextFilesConfiguration
+---@field GatherFromPackages FGatherTextFromPackagesConfiguration
+---@field GatherFromMetaData FGatherTextFromMetaDataConfiguration
+---@field ExportSettings FLocalizationExportingSettings
+---@field CompileSettings FLocalizationCompilationSettings
+---@field ImportDialogueSettings FLocalizationImportDialogueSettings
+---@field NativeCultureIndex int32
+---@field SupportedCulturesStatistics ULuaArrayHelper

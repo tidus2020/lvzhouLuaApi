@@ -1,0 +1,1 @@
+---@class URacingTrackVis:UPrimitiveComponent

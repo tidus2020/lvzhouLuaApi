@@ -1,0 +1,19 @@
+---@class EQuickSignType
+---@field Cancle int32
+---@field Attack int32
+---@field Defence int32
+---@field Assemble int32
+---@field NeedAmmo int32
+---@field NeedAttachment int32
+---@field ComeInVehicle int32
+---@field NeedMedicine int32
+---@field SomebodyCame int32
+---@field Attention int32
+---@field MarkPos int32
+---@field MarkPosSafeZone int32
+---@field PlaceBunker int32
+---@field PlaceWorkBench int32
+---@field CampToolAttention int32
+---@field ResRoger int32
+---@field ResComing int32
+---@field ResIWant int32

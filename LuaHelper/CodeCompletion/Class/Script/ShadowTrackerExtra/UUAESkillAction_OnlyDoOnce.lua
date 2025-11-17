@@ -1,0 +1,4 @@
+---@class UUAESkillAction_OnlyDoOnce:UUAESkillAction
+---@field PostActiveSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field PostInitSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field OnlyOnceAction UUAESkillAction

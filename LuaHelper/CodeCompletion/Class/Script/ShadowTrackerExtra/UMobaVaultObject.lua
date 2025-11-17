@@ -1,0 +1,8 @@
+---@class UMobaVaultObject:UVaultObjectBase
+---@field VaultDataMap ULuaMapHelper
+---@field bCheckDynamicBlock bool
+---@field ClimbDistance float
+---@field bEnableLeaveStuckState bool
+---@field LeaveStuckAllowedPercentage float
+---@field CurVaultData FMobaVaultData
+---@field CurVaultMontage UAnimMontage

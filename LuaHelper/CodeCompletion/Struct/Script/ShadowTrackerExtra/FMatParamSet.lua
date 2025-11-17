@@ -1,0 +1,13 @@
+---@class FMatParamSet
+---@field bUseAllSlotNameMat bool
+---@field MatSlotName FString
+---@field MatParamName FString
+---@field bUseAllAvatar bool
+---@field SlotArray ULuaArrayHelper
+---@field bUseFloatCurve bool
+---@field ValueFloatCurve UCurveFloat
+---@field ValueLinearColorCurve UCurveLinearColor
+---@field bUseLoopTime bool
+---@field LoopTime float
+---@field CurrentPlatformTime float
+---@field MatInsSetUpArray ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class ELaunchControlState
+---@field ELVS_None int32
+---@field ELVS_BurnTire int32
+---@field ELVS_LaunchControl int32

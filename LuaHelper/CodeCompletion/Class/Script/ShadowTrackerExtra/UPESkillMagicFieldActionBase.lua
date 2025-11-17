@@ -1,0 +1,2 @@
+---@class UPESkillMagicFieldActionBase:UObject
+---@field ExecuteAction:fun(OwnerActor:AActor,TargetActors:ULuaArrayHelper,MagicField:APESkillMagicFieldActorBase)

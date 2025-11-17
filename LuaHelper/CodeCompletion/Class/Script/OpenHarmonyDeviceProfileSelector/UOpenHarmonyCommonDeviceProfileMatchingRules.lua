@@ -1,0 +1,2 @@
+---@class UOpenHarmonyCommonDeviceProfileMatchingRules:UObject
+---@field GradeMatchProfile ULuaArrayHelper

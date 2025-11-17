@@ -1,0 +1,42 @@
+---@class ABRPlayerStateTeam_DeathMatch:ASTExtraPlayerState
+---@field AddScoreSourceData:fun(AddScore:int32,Type:int32)
+---@field OnRep_DemoPlayFightingData:fun()
+---@field ServerRPC_ChangeDeathMatchWeaponConfigIndex:fun(Index:int32)
+---@field ServerRPC_RequestSyncDeathMatchBattleData:fun()
+---@field DMServer_OnGlobalAudio:fun(KillerKey:uint32,VictimKey:uint32,GlobalAudioReason:EDeathMatchGlobalAudioType)
+---@field DMServer_OnGlobalNotify:fun(KillerKey:uint32,VictimKey:uint32,GlobalNotifyReason:EDeathMatchGlobalNotifyReason)
+---@field DMServer_OnPlayerKillEnd:fun(KiilerKey:uint32,VictimKey:uint32)
+---@field DMServer_OnPlayerKill:fun(KiilerKey:uint32,VictimKey:uint32,AssisterKeys:ULuaArrayHelper,DamageEvent:FDamageEvent)
+---@field DMServer_OnRemovePlayerStateData:fun(InPlayerKey:uint32)
+---@field DMServer_OnAddPlayerStateData:fun(PlayerStateData:FDeathMatchPlayerStateData)
+---@field BroadcastDeathMatchMedalInfo:fun(MedalIDList:ULuaArrayHelper)
+---@field Server_SendDeathMatchMedalNotify:fun(MedalIDList:ULuaArrayHelper)
+---@field Server_SendDeathMatchPersonalDieNotify:fun(KiilerKey:uint32)
+---@field Server_SyncDeathMatchBattleData:fun()
+---@field UpdatePlayerBattleData:fun()
+---@field UpdateTeamBattleData:fun()
+---@field GetSelectedGenerateWeaponConfigData:fun():URespawnItemConfig
+---@field AddKillRecord:fun(VictimerKey:uint32)
+---@field AddMedalScore:fun(MedalID:int32)
+---@field AddMedal:fun(MedalID:int32)
+---@field DeathMatchScore int32
+---@field ScoreSource ULuaMapHelper
+---@field Rank int32
+---@field TeamRankingListIndex int32
+---@field Deaths int32
+---@field ContinuousKills int32
+---@field MaxContinuousKills int32
+---@field PlayerWeaponsConfigList ULuaArrayHelper
+---@field DeathMatchGenerateWeaponConfigList ULuaArrayHelper
+---@field SelectedWeaponConfigIndex int32
+---@field MobileKills int32
+---@field NonMobileKills int32
+---@field MobileDeaths int32
+---@field NonMobileDeaths int32
+---@field OnDMServerPersonalDieNotifyDelegate ULuaMulticastDelegateOnDMServerPersonalDieNotifyDelegate
+---@field OnDMServerMedalNotifyDelegate ULuaMulticastDelegateOnDMServerMedalNotifyDelegate
+---@field DeathMatchPlayerKillNotifyDelegate ULuaMulticastDelegateDeathMatchPlayerKillNotifyDelegate
+---@field DeathMatchPersonalDieNotifyDelegate ULuaMulticastDelegateDeathMatchPersonalDieNotifyDelegate
+---@field DeathMatchMedalNotifyDelegate ULuaMulticastDelegateDeathMatchMedalNotifyDelegate
+---@field DemoPlayFightingData FDeathMatchPlayerFightingData
+---@field bSpawnTestItems bool

@@ -1,0 +1,12 @@
+---@class UBlockyBlockListItemObject:UObject
+---@field Name FText
+---@field KeyName FString
+---@field SubGraphName FString
+---@field DisplayName FString
+---@field NameInCode FString
+---@field Size FBlockPoint
+---@field TextSize FBlockPoint
+---@field BlockClassName FString
+---@field Visible bool
+---@field FunctionDesc UFunctionDesc
+---@field bCollect bool

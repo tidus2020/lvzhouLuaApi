@@ -1,0 +1,37 @@
+---@class AUGCMobileMotionEditSplineActor:AActor
+---@field RemoveSplinePoint:fun(Index:int32)
+---@field CopySplinePoint:fun(Index:int32):EUGCMobileEditSplinePointAddRes
+---@field AddSplinePoint:fun():EUGCMobileEditSplinePointAddRes
+---@field CanAddSplinePoint:fun(bCheckPosition:bool):EUGCMobileEditSplinePointAddRes
+---@field UpdateSplinePointDisplay:fun()
+---@field UpdateSplinePointData:fun()
+---@field GetSelectedSpline:fun():AActor
+---@field ClearSelectedSpline:fun()
+---@field SetSelectedSpline:fun(Index:int32)
+---@field UpdatePreviewActorVisibility:fun()
+---@field UpdateDisplay:fun()
+---@field Hide:fun()
+---@field Show:fun()
+---@field RemoveSplineDatas:fun()
+---@field SetSplineDatas:fun(InMotionComponent:UUGCMobileMotionComponent,InIndex:int32)
+---@field SplineComp USplineComponent
+---@field MotionComp UUGCMobileMotionComponent
+---@field MotionIndex int32
+---@field SplineIndex int32
+---@field TargetActor AActor
+---@field PreviewingActors ULuaArrayHelper
+---@field SplineOffset FVector
+---@field SplinePointNum int32
+---@field OnSplinePointSelected ULuaMulticastDelegateOnSplinePointSelected
+---@field LinearParticleAsset UParticleSystem
+---@field CurvedParticleAsset UParticleSystem
+---@field DirectionParticleAsset UParticleSystem
+---@field InterpPointDist float
+---@field InterpPointNum int32
+---@field ActiveLinearSplines ULuaArrayHelper
+---@field ActiveCurvedSplines ULuaArrayHelper
+---@field LinearSplinePool ULuaArrayHelper
+---@field CurvedSplinePool ULuaArrayHelper
+---@field ActiveDirectionPSCs ULuaArrayHelper
+---@field DirectionPSCPool ULuaArrayHelper
+---@field ActorPreviewer AUGCMobilePreviewer

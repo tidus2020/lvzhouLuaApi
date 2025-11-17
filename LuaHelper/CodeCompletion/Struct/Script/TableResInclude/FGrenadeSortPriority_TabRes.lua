@@ -1,0 +1,10 @@
+---@class FGrenadeSortPriority_TabRes
+---@field ItemID int32
+---@field Priority int32
+---@field SwitchOrder int32
+---@field GrenadeEnumValue int32
+---@field BpPath FString
+---@field imagepath FString
+---@field pressedimagepath FString
+---@field countdown int32
+---@field skillindex int32

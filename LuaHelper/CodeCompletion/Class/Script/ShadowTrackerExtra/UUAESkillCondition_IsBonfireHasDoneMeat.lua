@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_IsBonfireHasDoneMeat:UUAESkillCondition
+---@field ShowPrompt bool
+---@field PromptID int32

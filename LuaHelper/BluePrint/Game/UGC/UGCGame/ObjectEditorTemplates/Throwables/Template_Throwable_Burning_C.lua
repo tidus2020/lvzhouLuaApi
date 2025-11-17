@@ -1,0 +1,2 @@
+---@class Template_Throwable_Burning_C:UGCBackpackThrowWeaponHandle_BP_C
+---@field UGC_TemplateSaveItemID:fun():int32

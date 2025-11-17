@@ -1,0 +1,11 @@
+---@class BP_UGC_Other_RPG7_C:BP_UGC_ShootWeaponProjectileBase_C
+---@field UpdateBulletMagVisibility:fun()
+---@field OnArrowShooted:fun()
+---@field UserConstructionScript:fun()
+---@field OnWeaponMagOut:fun()
+---@field OnWeaponMagIn:fun()
+---@field BP_OnWeaponReloadEnd:fun()
+---@field WeaponAnimList_RPG WeaponAnimList_RPG_C
+---@field ST_Mag UStaticMeshComponent
+---@field ST_PlayerMag UStaticMeshComponent
+---@field bUseIdleAnim_0 bool

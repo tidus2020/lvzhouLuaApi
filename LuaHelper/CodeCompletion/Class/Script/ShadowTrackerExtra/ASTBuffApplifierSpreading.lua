@@ -1,0 +1,49 @@
+---@class ASTBuffApplifierSpreading:AActor
+---@field GetDamageFields:fun():ULuaArrayHelper
+---@field SetSpawnImpact:fun(InHit:FHitResult)
+---@field SetOwnerSpawnLocation:fun(InOwnerSpawnLocation:FVector)
+---@field TickDamageFields:fun()
+---@field Client_ShowDebugCoordinateSystem:fun(InStart:FVector,InQuat:FQuat,InTime:float,InSize:float)
+---@field Client_ShowDebugString:fun(InLocation:FVector,InText:FString,InActor:AActor,InColor:FColor,InTime:float)
+---@field Client_ShowDebugSphere:fun(InLocation:FVector,InRadius:float,InColor:FColor,InTime:float)
+---@field Client_ShowDebugLine:fun(InStart:FVector,InEnd:FVector,InColor:FColor,InTime:float)
+---@field SetLastImpactVelocity:fun(InVelocity:FVector)
+---@field InitializeNewDamageField:fun(InDamageField:ATslDamageField)
+---@field StartSpread:fun(InitialHit:FHitResult)
+---@field SceneRoot USceneComponent
+---@field InitialTraceArray ULuaArrayHelper
+---@field StepsPerTick int32
+---@field SpreadDirectionCount int32
+---@field MaxInstanceCount int32
+---@field AbsoluteMaxInstanceCount int32
+---@field MaxMaterialAdditiveInstanceCount int32
+---@field MaxCenteredInstanceCount int32
+---@field InitialTraceHorizontalScale float
+---@field BlockingTag FName
+---@field NormalLimitZ float
+---@field GroundTraceNormalScale_Start float
+---@field InitialGroundTraceHeightZ float
+---@field ConcurrentGroundTraceHeightZ float
+---@field ProcessedHitLenClamp float
+---@field SphereRadius float
+---@field SpreadXY float
+---@field SpreadZ float
+---@field DamageFieldClass UClass
+---@field bModifyEffectLifetime bool
+---@field InitialEffectLifetime float
+---@field MinEffectLifetimeForStart float
+---@field EffectLifetimeVariation float
+---@field OriginOffsetScale float
+---@field DamageTickInterval float
+---@field DamagePerTick float
+---@field DamageType UClass
+---@field bSupportWaterSurface bool
+---@field EnemyJudgementRadius float
+---@field TeammateJudgementRadius float
+---@field OwnerTeamID int32
+---@field InitialHitArray ULuaArrayHelper
+---@field BlockerArray ULuaArrayHelper
+---@field MaterialBlockerArray ULuaArrayHelper
+---@field ActiveSpreadBlockerArray ULuaArrayHelper
+---@field DamageFieldArray ULuaArrayHelper
+---@field SpawnHit FHitResult

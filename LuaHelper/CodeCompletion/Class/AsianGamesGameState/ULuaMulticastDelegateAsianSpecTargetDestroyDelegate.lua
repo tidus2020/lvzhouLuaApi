@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAsianSpecTargetDestroyDelegate
+---@field Add:fun(Callback:fun(Type:int32,Points:int32,TeamID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Type:int32,Points:int32,TeamID:int32),DelegateWrapper:UObject)

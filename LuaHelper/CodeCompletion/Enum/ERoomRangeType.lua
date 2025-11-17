@@ -1,0 +1,6 @@
+---@class ERoomRangeType
+---@field None int32
+---@field GunPressTraining int32
+---@field PullGunTraining int32
+---@field SoundTraining int32
+---@field FollowGunTraining int32

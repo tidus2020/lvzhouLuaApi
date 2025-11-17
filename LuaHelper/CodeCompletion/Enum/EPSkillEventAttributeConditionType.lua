@@ -1,0 +1,3 @@
+---@class EPSkillEventAttributeConditionType
+---@field EPSkillEventAttributeConditionType_CharacterAttribute int32
+---@field EPSkillEventAttributeConditionType_CharacterState int32

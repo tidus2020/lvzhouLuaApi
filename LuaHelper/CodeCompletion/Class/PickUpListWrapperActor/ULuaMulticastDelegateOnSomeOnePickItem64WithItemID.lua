@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSomeOnePickItem64WithItemID
+---@field Add:fun(Callback:fun(PlayerKey:int64,PickUpWrapperItem:FPickUpWrapperItem),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:int64,PickUpWrapperItem:FPickUpWrapperItem),DelegateWrapper:UObject)

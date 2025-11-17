@@ -1,0 +1,6 @@
+---@class UCustomParam:UObject
+---@field CopyFrom:fun(Other:UCustomParam)
+---@field Name FString
+---@field Description FString
+---@field bIsArray bool
+---@field Definer UVarDefiner

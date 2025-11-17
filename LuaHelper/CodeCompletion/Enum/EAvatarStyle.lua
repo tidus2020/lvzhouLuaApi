@@ -1,0 +1,9 @@
+---@class EAvatarStyle
+---@field EAvatarStyle_Default int32
+---@field EAvatarStyle_Cool int32
+---@field EAvatarStyle_Cute int32
+---@field EAvatarStyle_Fairy int32
+---@field EAvatarStyle_Hot int32
+---@field EAvatarStyle_Man int32
+---@field EAvatarStyle_Relax int32
+---@field EAvatarStyle_MAX int32

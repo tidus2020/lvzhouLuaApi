@@ -1,0 +1,6 @@
+---@class FRecordData_PawnInfo
+---@field PawnState uint64
+---@field Location FVector
+---@field MeshLocation FVector
+---@field Velocity FVector
+---@field CurrentFrame int32

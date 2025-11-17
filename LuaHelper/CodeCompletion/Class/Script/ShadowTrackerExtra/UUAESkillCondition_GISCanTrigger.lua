@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_GISCanTrigger:UUAESkillCondition
+---@field Indexes ULuaArrayHelper

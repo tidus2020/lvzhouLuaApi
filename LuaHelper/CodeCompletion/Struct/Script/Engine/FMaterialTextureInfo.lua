@@ -1,0 +1,6 @@
+---@class FMaterialTextureInfo
+---@field SamplingScale float
+---@field UVChannelIndex int32
+---@field TextureName FName
+---@field TextureReference FSoftObjectPath
+---@field TextureIndex int32

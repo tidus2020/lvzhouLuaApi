@@ -1,0 +1,8 @@
+---@class UWidgetSkinProxy:UObject
+---@field GetOwnerUserWidget:fun():UUserWidget
+---@field ContainsSkin:fun(InSkin:UUserWidgetSkin):bool
+---@field GetRevertableSkin:fun():UUserWidgetSkin
+---@field GetActiveSkins:fun():ULuaArrayHelper
+---@field RevertRevertableSkin:fun():bool
+---@field bHideBeforeLoadSkin bool
+---@field ActiveSkins ULuaArrayHelper

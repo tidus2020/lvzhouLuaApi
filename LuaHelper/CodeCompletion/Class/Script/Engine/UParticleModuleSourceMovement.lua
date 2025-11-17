@@ -1,0 +1,2 @@
+---@class UParticleModuleSourceMovement:UParticleModuleLocationBase
+---@field SourceMovementScale FRawDistributionVector

@@ -1,0 +1,4 @@
+---@class EJumpJoyType
+---@field None int32
+---@field Checkpoint int32
+---@field Scorepoint int32

@@ -1,0 +1,3 @@
+---@class UWeaponFunctionModule_AdjustWeaponAttachTrans:UWeaponFunctionModuleBase
+---@field HandleWeaponResetAttachmentSocket:fun(SlotID:int32)
+---@field HandleWeaponPartsEquipped:fun(SlotID:int32,bEquip:bool)

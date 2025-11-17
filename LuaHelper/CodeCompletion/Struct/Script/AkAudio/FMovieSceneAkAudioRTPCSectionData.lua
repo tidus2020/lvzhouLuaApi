@@ -1,0 +1,3 @@
+---@class FMovieSceneAkAudioRTPCSectionData
+---@field RTPCName FString
+---@field RTPCCurve FRichCurve

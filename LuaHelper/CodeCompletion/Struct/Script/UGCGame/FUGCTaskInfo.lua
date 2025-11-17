@@ -1,0 +1,5 @@
+---@class FUGCTaskInfo
+---@field TaskID int32
+---@field TaskType int32
+---@field Progress int32
+---@field TaskState EUGCTaskState

@@ -1,0 +1,25 @@
+---@class UUGCMobileSplinePointComponent:UActorComponent
+---@field GetAllLinkedComps:fun(OutList:ULuaArrayHelper):int32,ULuaArrayHelper
+---@field GetLinkedTails:fun(OutList:ULuaArrayHelper,bRecursion:bool):int32,ULuaArrayHelper
+---@field GetLinkedHeads:fun(OutList:ULuaArrayHelper,bRecursion:bool):int32,ULuaArrayHelper
+---@field ClearAllLink:fun()
+---@field UnlinkAllTail:fun():bool
+---@field UnlinkFromHead:fun():bool
+---@field LinkTo:fun(InPointComp:UUGCMobileSplinePointComponent,StyleKey:int32):bool
+---@field GetPointType:fun():EUGCMobileSplinePointPositionType
+---@field SetPointType:fun(InType:EUGCMobileSplinePointPositionType)
+---@field GetLocation:fun():FVector
+---@field GetSplineStyleKey:fun():int32
+---@field RemoveSplineKey:fun(InKey:int32)
+---@field AddSplineKey:fun(InKey:int32)
+---@field GetSplineKeys:fun(ReturnValue:ULuaArrayHelper)
+---@field GetTails:fun(ReturnValue:ULuaArrayHelper)
+---@field GetHead:fun():UUGCMobileSplinePointComponent
+---@field IsLineActive:fun():bool
+---@field IsLineTailActive:fun():bool
+---@field IsLineHeadActive:fun():bool
+---@field LinkHead UUGCMobileSplinePointComponent
+---@field LinkTails ULuaArrayHelper
+---@field LinkPositionType EUGCMobileSplinePointPositionType
+---@field SplineKeys ULuaArrayHelper
+---@field SplineStyleKey int32

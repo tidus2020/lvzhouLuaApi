@@ -1,0 +1,7 @@
+---@class FNewMoveCheatAntiStrategy
+---@field bIsOpen uint32
+---@field CheckTimeSpeedIntervel float
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxMoveDistanceScaleFactor float
+---@field MaxPublishForbidMoveTime float
+---@field ServerMaxSpeed float

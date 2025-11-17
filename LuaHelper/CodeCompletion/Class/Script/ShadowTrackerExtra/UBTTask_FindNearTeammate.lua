@@ -1,0 +1,4 @@
+---@class UBTTask_FindNearTeammate:UBTTaskNode
+---@field OutputTargetActor FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field MaxSearchDistance float

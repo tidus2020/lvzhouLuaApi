@@ -1,0 +1,1 @@
+---@class BattleItemHandle_FGXC_BP_Hat_1213_C:BattleItemHandle_AvatarBP_C

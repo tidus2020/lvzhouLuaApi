@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCorpsJoinGame
+---@field Add:fun(Callback:fun(CorpsID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CorpsID:int32),DelegateWrapper:UObject)

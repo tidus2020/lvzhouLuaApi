@@ -1,0 +1,16 @@
+---@class UGCM_Get_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field DX_Parachute UWidgetAnimation
+---@field DX_GXHD UWidgetAnimation
+---@field Common_UIPopupBG Common_UIPopupBG_C
+---@field DesText UUTRichTextBlock
+---@field Image_19 UImage
+---@field NewButton_Close UNewButton
+---@field NewButton_Confirm UNewButton
+---@field NewButton_OK UNewButton
+---@field NewButton_Use UNewButton
+---@field ReuseList2_Reward ReuseList2_C
+---@field SizeBox_ItemGet_UseImmediately USizeBox
+---@field TextBlock_Use UTextBlock
+---@field UIParticleEmitter_0 UUIParticleEmitter
+---@field WidgetSwitcher_ItemGet UWidgetSwitcher

@@ -1,0 +1,6 @@
+---@class AMiniMapStandardPoint:AActor
+---@field LevelBoundExtent float
+---@field EachTileExtent float
+---@field LevelName FString
+---@field FakeEdgeExtent float
+---@field VisualLayerConfig FVisualFieldLayerConfig

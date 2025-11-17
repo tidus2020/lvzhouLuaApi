@@ -1,0 +1,7 @@
+---@class FWeaponAbilityHitEffectSetting
+---@field UseOverrideHitEffectSetting bool
+---@field OverrideHitActorSetting bool
+---@field OverrideLobbySetting bool
+---@field UseDataAsset bool
+---@field WeaponOverrideHitEffectDataAsset UHitEffectDataAsset
+---@field OverrideHitEffectFX ULuaMapHelper

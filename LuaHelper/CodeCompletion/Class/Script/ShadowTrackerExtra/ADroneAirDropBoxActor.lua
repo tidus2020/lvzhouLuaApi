@@ -1,0 +1,5 @@
+---@class ADroneAirDropBoxActor:AAirDropBoxActor
+---@field RandomConfigAirDropData:fun():ULuaArrayHelper
+---@field ConfigAirDropDatas ULuaArrayHelper
+---@field IsPutDown bool
+---@field DroppingAcceleration float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCancelHostingDelegate
+---@field Add:fun(Callback:fun(Reaon:int32,bInitiator:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Reaon:int32,bInitiator:bool),DelegateWrapper:UObject)

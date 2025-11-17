@@ -1,0 +1,9 @@
+---@class FClothingUpgradeAbilities
+---@field CharacterAvatarActionEffectAbility bool
+---@field CharacterAvatarKillShowoffAbility bool
+---@field CharacterAvatarMVPTimeAbility bool
+---@field CharacterAvatarEntryAnnouncementAbility bool
+---@field CharacterAvatarKillAnnouncementAbility bool
+---@field CharacterAvatarTwinsAbility bool
+---@field CharacterAvatarCustomSkyAbility bool
+---@field CharacterAvatarExclusiveFeaturesAbility bool

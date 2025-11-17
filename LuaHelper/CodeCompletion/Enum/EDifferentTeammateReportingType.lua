@@ -1,0 +1,6 @@
+---@class EDifferentTeammateReportingType
+---@field Reporting_RegularReporting int32
+---@field Reporting_DamagePenalty int32
+---@field Reporting_DamageReporting int32
+---@field Reporting_TeammatesObstruction int32
+---@field Reporting_LeaveStuck int32

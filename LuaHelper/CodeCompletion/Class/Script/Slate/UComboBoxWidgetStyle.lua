@@ -1,0 +1,2 @@
+---@class UComboBoxWidgetStyle:USlateWidgetStyleContainerBase
+---@field ComboBoxStyle FComboBoxStyle

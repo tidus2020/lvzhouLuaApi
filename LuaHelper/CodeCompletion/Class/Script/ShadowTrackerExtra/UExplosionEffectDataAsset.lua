@@ -1,0 +1,31 @@
+---@class UExplosionEffectDataAsset:UDataAsset
+---@field GetExplosionFX:fun(PhysicalSurface:EPhysicalSurface):UParticleSystem
+---@field DefaultFX UParticleSystem
+---@field ConcreteFX UParticleSystem
+---@field DirtFX UParticleSystem
+---@field WaterFX UParticleSystem
+---@field MetalFX UParticleSystem
+---@field WoodFX UParticleSystem
+---@field GlassFX UParticleSystem
+---@field GrassFX UParticleSystem
+---@field FleshFX UParticleSystem
+---@field AutonomousFleshFX UParticleSystem
+---@field SteelFX UParticleSystem
+---@field SandbagFX UParticleSystem
+---@field SandFX UParticleSystem
+---@field ClothFX UParticleSystem
+---@field PlasticFX UParticleSystem
+---@field LeatherFX UParticleSystem
+---@field CeramicsFX UParticleSystem
+---@field PaperFX UParticleSystem
+---@field StoneFX UParticleSystem
+---@field SnowFX UParticleSystem
+---@field PopCanFX UParticleSystem
+---@field PyreflyFX UParticleSystem
+---@field LeafFX UParticleSystem
+---@field CarFX UParticleSystem
+---@field AsphaltFX UParticleSystem
+---@field IceFX UParticleSystem
+---@field FoodFX UParticleSystem
+---@field MonsterFleshFX UParticleSystem
+---@field IceEngravingFX UParticleSystem

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerInOutWhiteCircleChangedDelegate
+---@field Add:fun(Callback:fun(bIsInWhiteCircle:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsInWhiteCircle:bool),DelegateWrapper:UObject)

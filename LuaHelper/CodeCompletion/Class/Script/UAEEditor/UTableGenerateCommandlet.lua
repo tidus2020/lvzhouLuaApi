@@ -1,0 +1,2 @@
+---@class UTableGenerateCommandlet:UCommandlet
+---@field CachedAssetManager UAssetManager

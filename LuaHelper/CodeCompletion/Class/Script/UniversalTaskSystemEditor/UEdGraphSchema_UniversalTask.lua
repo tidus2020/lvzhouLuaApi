@@ -1,0 +1,1 @@
+---@class UEdGraphSchema_UniversalTask:UEdGraphSchema

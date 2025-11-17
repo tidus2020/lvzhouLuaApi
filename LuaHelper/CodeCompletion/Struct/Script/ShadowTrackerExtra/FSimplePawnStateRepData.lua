@@ -1,0 +1,2 @@
+---@class FSimplePawnStateRepData
+---@field CurrentStates uint32

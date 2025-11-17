@@ -1,0 +1,11 @@
+---@class USTExtraNewFPPAnimInstance:UMainCharAnimInstance
+---@field PlayShellDropFXOnEvent:fun()
+---@field IsMontageInWhiteList:fun(InMontage:UAnimMontage):bool
+---@field GetAnimSlotRetargetInfo:fun(InMontage:UAnimMontage):ULuaMapHelper
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field bEnableAnimSlotRetarget bool
+---@field BlackOldMontageSlotList ULuaArrayHelper
+---@field WhiteListOfOldMontage ULuaArrayHelper
+---@field MutConditionsNewFPP ULuaArrayHelper
+---@field MutTargetsNewFPP ULuaArrayHelper
+---@field MutexByListNewFPP ULuaArrayHelper

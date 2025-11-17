@@ -1,0 +1,7 @@
+---@class FWeatherParameterCurves_Fog
+---@field FogLowDensity UCurveFloat
+---@field FogLowColor UCurveLinearColor
+---@field FogHighDensity UCurveFloat
+---@field FogHighColor UCurveLinearColor
+---@field FogHeightFalloff UCurveFloat
+---@field FogStartDistance UCurveFloat

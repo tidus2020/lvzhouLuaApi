@@ -1,0 +1,5 @@
+---@class EAnimalMovePose
+---@field Walk int32
+---@field Trot int32
+---@field Run int32
+---@field KeepCurrentPose int32

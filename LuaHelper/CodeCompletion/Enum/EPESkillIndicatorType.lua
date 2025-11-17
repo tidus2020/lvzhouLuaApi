@@ -1,0 +1,3 @@
+---@class EPESkillIndicatorType
+---@field E_PESKILL_Indicator_Activate int32
+---@field E_PESKILL_Indicator_Progress int32

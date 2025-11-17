@@ -1,0 +1,10 @@
+---@class EDolphinDancerState
+---@field Walk int32
+---@field Enter int32
+---@field Board int32
+---@field Jump int32
+---@field Jump2 int32
+---@field Brake int32
+---@field Boost int32
+---@field Idle int32
+---@field Exit int32

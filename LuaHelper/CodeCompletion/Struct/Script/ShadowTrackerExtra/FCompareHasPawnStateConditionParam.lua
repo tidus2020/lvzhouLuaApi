@@ -1,0 +1,3 @@
+---@class FCompareHasPawnStateConditionParam
+---@field bHasAnyState bool
+---@field PawnStateList ULuaArrayHelper

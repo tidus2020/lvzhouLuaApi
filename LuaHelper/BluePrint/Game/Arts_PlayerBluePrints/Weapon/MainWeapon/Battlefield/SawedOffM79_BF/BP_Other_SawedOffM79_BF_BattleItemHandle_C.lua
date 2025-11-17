@@ -1,0 +1,1 @@
+---@class BP_Other_SawedOffM79_BF_BattleItemHandle_C:BattleItemHandle_MainWeapon_C

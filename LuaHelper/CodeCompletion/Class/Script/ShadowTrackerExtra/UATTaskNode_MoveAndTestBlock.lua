@@ -1,0 +1,5 @@
+---@class UATTaskNode_MoveAndTestBlock:UATTaskNodeBase
+---@field BlockCenter FVector
+---@field BlockSize FVector2D
+---@field LoadDelayTime float
+---@field TestAroundDoorsClass UClass

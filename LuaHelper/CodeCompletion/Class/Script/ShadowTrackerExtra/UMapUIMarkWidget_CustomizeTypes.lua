@@ -1,0 +1,3 @@
+---@class UMapUIMarkWidget_CustomizeTypes:UMapUIMarkBaseWidget
+---@field CustomizeTypesTexture ULuaMapHelper
+---@field DefaultTexture UTexture

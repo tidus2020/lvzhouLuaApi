@@ -1,0 +1,6 @@
+---@class FSALaserLaunchInstanceStruct
+---@field LaserParticle UParticleSystemComponent
+---@field LaserShootMuzzleParticle UParticleSystemComponent
+---@field TickDurationTimeInvokedArray ULuaArrayHelper
+---@field SceneComponentToAttach USceneComponent
+---@field PickedResultTargets ULuaArrayHelper

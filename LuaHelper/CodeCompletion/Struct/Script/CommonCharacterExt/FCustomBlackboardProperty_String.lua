@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_String
+---@field Value FString

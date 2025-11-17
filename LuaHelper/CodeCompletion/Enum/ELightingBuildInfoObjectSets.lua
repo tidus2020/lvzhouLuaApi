@@ -1,0 +1,2 @@
+---@class ELightingBuildInfoObjectSets
+---@field LightingBuildInfoObjectSets_Default int32

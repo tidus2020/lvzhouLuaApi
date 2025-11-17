@@ -1,0 +1,5 @@
+---@class UK2Node_GetClassDefaults:UK2Node
+---@field BlueprintSubscribedTo UBlueprint
+---@field ShowPinForProperties ULuaArrayHelper
+---@field bExcludeObjectContainers bool
+---@field bExcludeObjectArrays_DEPRECATED bool

@@ -1,0 +1,4 @@
+---@class EGroundSprintMode
+---@field ViewDirection int32
+---@field JoystickDirection int32
+---@field CustomDirection int32

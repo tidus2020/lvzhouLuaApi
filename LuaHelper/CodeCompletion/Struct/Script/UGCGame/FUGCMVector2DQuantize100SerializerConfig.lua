@@ -1,0 +1,1 @@
+---@class FUGCMVector2DQuantize100SerializerConfig

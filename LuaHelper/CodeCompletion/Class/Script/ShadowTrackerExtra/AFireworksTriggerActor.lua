@@ -1,0 +1,11 @@
+---@class AFireworksTriggerActor:AActor
+---@field GetFireworksTriggerPositionByLocalClient:fun():FVector
+---@field ComputeFireworksPos:fun()
+---@field ClientCreateEffect:fun()
+---@field StartShowFireworks:fun()
+---@field CollectAllPlayerInfo:fun()
+---@field GetPlane:fun():AActor
+---@field OnRep_StartFireworksTime:fun()
+---@field StartFireworksTime float
+---@field TotalPlayerPos ULuaMapHelper
+---@field TotalFireworksPos ULuaArrayHelper

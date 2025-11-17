@@ -1,0 +1,4 @@
+---@class FRecordData_ShootFrame
+---@field CurrentFrameIndex int32
+---@field ShootStartPos FVector
+---@field ShootRotation FRotator

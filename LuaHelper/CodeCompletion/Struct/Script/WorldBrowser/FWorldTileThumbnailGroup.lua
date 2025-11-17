@@ -1,0 +1,2 @@
+---@class FWorldTileThumbnailGroup
+---@field Mode2ThumbnailData ULuaMapHelper

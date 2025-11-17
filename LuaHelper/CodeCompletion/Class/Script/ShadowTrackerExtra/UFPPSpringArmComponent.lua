@@ -1,0 +1,19 @@
+---@class UFPPSpringArmComponent:USpringArmComponent
+---@field SetFPPCameraDataEnable:fun(CameraDataType:EFPPCameraDataType,IsEnable:bool)
+---@field GetTargetRotation:fun():FRotator
+---@field ForceUpdateDesiredArmLocation:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field ClearCameraData:fun()
+---@field SocketOffsetInterpSpeed float
+---@field TargetOffsetInterpSpeed float
+---@field ArmLengthInterpSpeed float
+---@field ModifierFPP USpringArmModifierFPP
+---@field ModifierFPPTemplate UClass
+---@field DefaultCompRelativeTransform FTransform
+---@field CurCameraData FCameraOffsetData
+---@field DefaultCameraData FCameraOffsetData
+---@field bViewTargetIsAnActor bool
+---@field CachedPC APlayerController
+---@field InVehicleCameraData FCameraOffsetData
+---@field InVehicleCameraTrans FTransform
+---@field ShovelingCameraData FCameraOffsetData
+---@field ShouldForceUseComponentRot bool

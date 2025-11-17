@@ -1,0 +1,5 @@
+---@class FGraphString
+---@field Id FGuid
+---@field Name FString
+---@field DisplayName FString
+---@field TemplateName FString

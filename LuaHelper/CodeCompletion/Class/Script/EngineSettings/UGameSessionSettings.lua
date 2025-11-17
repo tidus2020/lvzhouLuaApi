@@ -1,0 +1,4 @@
+---@class UGameSessionSettings:UObject
+---@field MaxSpectators int32
+---@field MaxPlayers int32
+---@field bRequiresPushToTalk uint8

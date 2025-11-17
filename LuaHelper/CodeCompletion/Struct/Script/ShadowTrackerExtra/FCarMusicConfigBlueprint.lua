@@ -1,0 +1,5 @@
+---@class FCarMusicConfigBlueprint
+---@field MusicAsset FSoftObjectPath
+---@field MusicProbability int32
+---@field MusicActivatedTime FString
+---@field MusicDeactivatedTime FString

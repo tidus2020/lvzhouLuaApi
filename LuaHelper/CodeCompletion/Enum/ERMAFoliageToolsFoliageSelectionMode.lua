@@ -1,0 +1,3 @@
+---@class ERMAFoliageToolsFoliageSelectionMode
+---@field FTFSM_All int32
+---@field FTFSM_Selection int32

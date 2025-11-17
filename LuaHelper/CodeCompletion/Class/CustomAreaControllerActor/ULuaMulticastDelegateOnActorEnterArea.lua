@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorEnterArea
+---@field Add:fun(Callback:fun(EnteringActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaTags:FGameplayTagContainer),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EnteringActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaTags:FGameplayTagContainer),DelegateWrapper:UObject)

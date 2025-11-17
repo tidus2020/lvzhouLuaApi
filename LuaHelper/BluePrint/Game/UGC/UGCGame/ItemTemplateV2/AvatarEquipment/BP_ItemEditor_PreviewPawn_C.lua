@@ -1,0 +1,6 @@
+---@class BP_ItemEditor_PreviewPawn_C:APawn
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field SkeletalMesh USkeletalMeshComponent
+---@field Scene USceneComponent
+---@field Socket FName

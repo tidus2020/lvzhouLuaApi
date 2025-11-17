@@ -1,0 +1,4 @@
+---@class FInteractionCollisionData
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field CapsuleOffset FVector

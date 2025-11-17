@@ -1,0 +1,2 @@
+---@class FOffsetSplineRouteSyncData
+---@field SplineOffset FVector

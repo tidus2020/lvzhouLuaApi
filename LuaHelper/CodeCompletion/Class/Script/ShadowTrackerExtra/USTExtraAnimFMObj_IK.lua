@@ -1,0 +1,10 @@
+---@class USTExtraAnimFMObj_IK:UAnimFunctionModule_ObjInstance
+---@field ForceLockCopyBone ForceLockParam
+---@field ForceLockIK ForceLockTwoParam
+---@field BlendSpeed float
+---@field b_EnableIK bool
+---@field B_NeedCopyBone bool
+---@field B_CopyHandRBone bool
+---@field LeftHandBlendWeight float
+---@field RightHandBlendWeight float
+---@field ForceIKStateMap ULuaMapHelper

@@ -1,0 +1,20 @@
+---@class UEmeregencyTaskUI:UUAEUserWidget
+---@field OnStartProgress:fun()
+---@field OnStep:fun()
+---@field GetDisarmUIPanelArrayBP:fun():ULuaArrayHelper
+---@field GetBarRightPosition:fun():FVector
+---@field GetProgressBarBP:fun():UProgressBar
+---@field OnUpdateDisarm:fun(percentage:float)
+---@field OnInDisarmRange:fun(bIsOut:bool,CellWidget:UWidget)
+---@field OnDisarmed:fun()
+---@field OnStepReset:fun()
+---@field OnGoalReached:fun()
+---@field DecentRate float
+---@field Step float
+---@field StepRemainDuration float
+---@field HoldDuration float
+---@field CurrentProgress float
+---@field bHasEnded bool
+---@field ConfigMap ULuaMapHelper
+---@field DisarmUIPanelArray ULuaArrayHelper
+---@field ProgressBar UProgressBar

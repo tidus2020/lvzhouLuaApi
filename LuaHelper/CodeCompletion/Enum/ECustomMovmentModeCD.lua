@@ -1,0 +1,12 @@
+---@class ECustomMovmentModeCD
+---@field ECustomMovmentModeCD_None int32
+---@field EDragonBoyMovementCD_Energy int32
+---@field EDragonBoyMovementCD_Jump int32
+---@field EDolphinMovmentModeCD_Sprint int32
+---@field ESimplyFlyingMovmentModeCD_1 int32
+---@field ESimplyFlyingMovmentModeCD_2 int32
+---@field ECustomMovmentModeCD_SKILL1 int32
+---@field ECustomMovmentModeCD_SKILL2 int32
+---@field ECustomMovmentModeCD_SKILL3 int32
+---@field ECustomMovmentModeCD_SKILL4 int32
+---@field ECowBoyMovementCD int32

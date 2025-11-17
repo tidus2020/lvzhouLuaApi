@@ -1,0 +1,4 @@
+---@class EEmitterType
+---@field Gravity int32
+---@field Radial int32
+---@field Curve int32

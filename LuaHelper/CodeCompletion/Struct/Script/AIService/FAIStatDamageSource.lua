@@ -1,0 +1,6 @@
+---@class FAIStatDamageSource
+---@field DamageSrc FVector
+---@field DamageType int32
+---@field DamageWeaponType int32
+---@field PlayerKey uint32
+---@field PlayerType int32

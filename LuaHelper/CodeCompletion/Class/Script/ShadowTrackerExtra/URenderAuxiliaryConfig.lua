@@ -1,0 +1,2 @@
+---@class URenderAuxiliaryConfig:UObject
+---@field DefaultHighHDRGrade int32

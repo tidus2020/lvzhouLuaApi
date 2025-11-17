@@ -1,0 +1,4 @@
+---@class FPassiveSoundMixModifier
+---@field SoundMix USoundMix
+---@field MinVolumeThreshold float
+---@field MaxVolumeThreshold float

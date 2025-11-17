@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepCurrentPossesser
+---@field Add:fun(Callback:fun(BS:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BS:ASTExtraBaseCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,14 @@
+---@class UGameplayTask_PlayMedia:UUAEGameplayTask
+---@field OnMediaUIExit:fun()
+---@field OnMediaOpenFailed:fun()
+---@field OnMediaPlayEndReached:fun()
+---@field PlayMedia fun(TaskOwner:UObject,PlayObj:UObject,Url:FString,LowDeviceTexture:UTexture,Distance:float,loop:bool,UIJumpTime:int32):UGameplayTask_PlayMedia
+---@field OnMediaPlayerOpenSuccess__DelegateSignature:fun(mat:UMaterialInstanceDynamic)
+---@field OnMediaPlayerManagerEvent__DelegateSignature:fun(mat:UMaterialInstanceDynamic)
+---@field MediaEndReached ULuaMulticastDelegateMediaEndReached
+---@field MediaOpenFailed ULuaMulticastDelegateMediaOpenFailed
+---@field MediaOpenSuccess ULuaMulticastDelegateMediaOpenSuccess
+---@field MediaPlayerStrategic UMediaPlayerManagerStrategic
+---@field PlayingKey UObject
+---@field Url FString
+---@field LowDeviceTexture UTexture

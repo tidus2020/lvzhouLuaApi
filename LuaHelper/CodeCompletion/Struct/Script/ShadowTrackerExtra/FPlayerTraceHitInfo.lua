@@ -1,0 +1,3 @@
+---@class FPlayerTraceHitInfo
+---@field HitActor AActor
+---@field HitComponent UPrimitiveComponent

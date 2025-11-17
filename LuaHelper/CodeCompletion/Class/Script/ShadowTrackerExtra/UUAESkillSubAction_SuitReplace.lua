@@ -1,0 +1,6 @@
+---@class UUAESkillSubAction_SuitReplace:UUAESkillSubAction
+---@field UpdateSubAction:fun(DeltaSeconds:float)
+---@field UndoSubAction:fun(ownerPawn:AActor)
+---@field DoSubAction:fun(ownerPawn:AActor):bool
+---@field bReadyState bool
+---@field SkillCD float

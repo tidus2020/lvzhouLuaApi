@@ -1,0 +1,3 @@
+---@class EHomeAvatarDisplayOperation
+---@field EPutOn int32
+---@field EPutOff int32

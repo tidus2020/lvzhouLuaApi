@@ -1,0 +1,19 @@
+---@class FAsianGamesPlayerSegmentTlog
+---@field PlayerMoveTime float
+---@field PlayerMoveDistance int32
+---@field LowSpeedTime float
+---@field MidSpeedTime float
+---@field HighSpeedTime float
+---@field LowSpeedDistance int32
+---@field MidSpeedDistance int32
+---@field HighSpeedDistance int32
+---@field AccelerateTime float
+---@field AccelerateBuffTime float
+---@field VehicleMaxSpeed float
+---@field VehicleCrashNum int32
+---@field SegmentStartTime float
+---@field SegmentEndTime float
+---@field LostTargetNum ULuaMapHelper
+---@field RobTargetNum ULuaMapHelper
+---@field AssistTargetNum ULuaMapHelper
+---@field WeaponTlogData ULuaMapHelper

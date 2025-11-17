@@ -1,0 +1,38 @@
+---@class USTExtraKiteMovementComponent:USTExtraAircraftMovementComponent
+---@field SetKitePivotLocation:fun(InLocation:FVector)
+---@field GetKitePivotLocation:fun():FVector
+---@field GetCurVelocity:fun():FVector
+---@field GetPivotDistance:fun():float
+---@field BackwardMovePitchAngle float
+---@field NoForwardInputPitchAngle float
+---@field ForwardMovePitchAngle float
+---@field KiteFreeMoveRadius float
+---@field KiteDisconnectToPivotRadius float
+---@field bDrawPivotInfo bool
+---@field bDrawVehicleDrivenInfo bool
+---@field MaxForceByPivot float
+---@field PivotCalculateFactor float
+---@field ForceByPivot FVector
+---@field DragForceMagBackToConnectedVehicle FVector
+---@field MaxForceDrivenByVehicle float
+---@field ForceDrivenByVehicle FVector
+---@field VehcileDrivenForceFactorCurve UCurveFloat
+---@field SupportForceFactorLosePower float
+---@field bShouldDsControl bool
+---@field MaxDSControlTime float
+---@field CurDSControlTimeLeft float
+---@field MaxSpeedDeltaPerSeconds float
+---@field NeedCheckSpeedDelta bool
+---@field LastSecondSpeed float
+---@field CheckSpeedTimeElapse float
+---@field bEnableDSForceCheckPenetrate bool
+---@field DSForceCheckPenetrateTime float
+---@field DSForceCorrectPenetrateCount int32
+---@field bUseCacheFrameVelocity bool
+---@field ReplicatedNowDisToLand float
+---@field NowDisToLandTolerance float
+---@field CurFrameVelocity FVector
+---@field DefaultGravityZ float
+---@field DefaultGravityDelta float
+---@field KiteCurDistanceToPivot float
+---@field KitePivotLocation FVector

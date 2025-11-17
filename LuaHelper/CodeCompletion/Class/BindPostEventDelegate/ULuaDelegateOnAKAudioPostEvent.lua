@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnAKAudioPostEvent
+---@field Add:fun(Callback:fun(EventName:FName,Location:FVector,AKComponent:UAkComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventName:FName,Location:FVector,AKComponent:UAkComponent),DelegateWrapper:UObject)

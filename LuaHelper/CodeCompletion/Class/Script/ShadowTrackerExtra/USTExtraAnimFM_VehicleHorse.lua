@@ -1,0 +1,45 @@
+---@class USTExtraAnimFM_VehicleHorse:UAnimFunctionModule_ObjInstance
+---@field NeedUpdateAnim:fun()
+---@field OnHorseSeatChanged:fun(Character:ASTExtraPlayerCharacter,NewSeatType:ESTExtraVehicleSeatType)
+---@field OnHorseAnimNeedRefresh:fun()
+---@field bIsDriver bool
+---@field bIsAimLimit bool
+---@field bHoldingWeapon bool
+---@field b_WeaponState_EQ_Reload bool
+---@field b_IsLocalScoping bool
+---@field AimAnimBSParam FRotator
+---@field AimAnimBSParam_Limit FRotator
+---@field b_IsPassengerMoveBackHoldWeapon bool
+---@field f_IdleNeckBlendWeight float
+---@field HorseAnim_Movement UBlendSpaceBase
+---@field HorseAnim_MovementDest UBlendSpaceBase
+---@field HorseAnim_MovementHurt UBlendSpaceBase
+---@field HorseAnim_MovementSwim UBlendSpaceBase
+---@field HorseAnim_TurnStart UBlendSpaceBase
+---@field HorseAnim_Turn UBlendSpaceBase
+---@field HorseAnim_TurnEnd UBlendSpaceBase
+---@field HorseAnim_JumpStart UBlendSpaceBase
+---@field HorseAnim_JumpFalling UBlendSpaceBase
+---@field HorseAnim_JumpEnd UBlendSpaceBase
+---@field HorseAnim_JumpLoop UBlendSpaceBase
+---@field HorseAnim_BrakeLow UAnimMontage
+---@field HorseAnim_BrakeHigh UAnimMontage
+---@field HorseAnim_Aim UBlendSpaceBase
+---@field HorseAnim_AimDest UBlendSpaceBase
+---@field HorseAnim_AimLimit UBlendSpaceBase
+---@field HorseAnim_AimLimitDest UBlendSpaceBase
+---@field HorseAnim_MovementAdditive UBlendSpaceBase
+---@field HorseAnim_FireAdditive UAnimSequence
+---@field bIsMovementAdditive bool
+---@field bIsFalseIK bool
+---@field bIsFalseLeftHandIK bool
+---@field bDisableBasePoseHandBolting bool
+---@field DriverTagName FName
+---@field PassengerTagName FName
+---@field SwitchPoseTransTime float
+---@field b_MovementChanged bool
+---@field b_AimOffsetChanged bool
+---@field PassengerYawAreaUseBasePose_Max float
+---@field PassengerYawAreaUseBasePose_Min float
+---@field VehOwnerAnimInstance UAnimInstanceBase
+---@field CacheVehicle ASTExtraVehicleBase

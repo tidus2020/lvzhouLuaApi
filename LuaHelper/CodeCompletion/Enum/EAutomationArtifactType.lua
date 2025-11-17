@@ -1,0 +1,4 @@
+---@class EAutomationArtifactType
+---@field None int32
+---@field Image int32
+---@field Comparison int32

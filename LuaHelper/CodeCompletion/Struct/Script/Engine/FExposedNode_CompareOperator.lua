@@ -1,0 +1,2 @@
+---@class FExposedNode_CompareOperator
+---@field CompareType EExposedCompareType

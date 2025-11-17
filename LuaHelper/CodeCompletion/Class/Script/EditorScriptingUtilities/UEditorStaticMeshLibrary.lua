@@ -1,0 +1,19 @@
+---@class UEditorStaticMeshLibrary:UBlueprintFunctionLibrary
+---@field SetAllowCPUAccess fun(StaticMesh:UStaticMesh,bAllowCPUAccess:bool)
+---@field GetNumberVerts fun(StaticMesh:UStaticMesh,LODIndex:int32):int32
+---@field SetGenerateLightmapUVs fun(StaticMesh:UStaticMesh,bGenerateLightmapUVs:bool):bool
+---@field HasInstanceVertexColors fun(StaticMeshComponent:UStaticMeshComponent):bool
+---@field HasVertexColors fun(StaticMesh:UStaticMesh):bool
+---@field EnableSectionCastShadow fun(StaticMesh:UStaticMesh,bCastShadow:bool,LODIndex:int32,SectionIndex:int32)
+---@field IsSectionCollisionEnabled fun(StaticMesh:UStaticMesh,LODIndex:int32,SectionIndex:int32):bool
+---@field EnableSectionCollision fun(StaticMesh:UStaticMesh,bCollisionEnabled:bool,LODIndex:int32,SectionIndex:int32)
+---@field RemoveCollisions fun(StaticMesh:UStaticMesh):bool
+---@field SetConvexDecompositionCollisions fun(StaticMesh:UStaticMesh,HullCount:int32,MaxHullVerts:int32,HullPrecision:int32):bool
+---@field GetConvexCollisionCount fun(StaticMesh:UStaticMesh):int32
+---@field GetCollisionComplexity fun(StaticMesh:UStaticMesh):ECollisionTraceFlag
+---@field GetSimpleCollisionCount fun(StaticMesh:UStaticMesh):int32
+---@field AddSimpleCollisions fun(StaticMesh:UStaticMesh,ShapeType:EScriptingCollisionShapeType):int32
+---@field GetLodScreenSizes fun(StaticMesh:UStaticMesh):ULuaArrayHelper
+---@field RemoveLods fun(StaticMesh:UStaticMesh):bool
+---@field GetLodCount fun(StaticMesh:UStaticMesh):int32
+---@field SetLods fun(StaticMesh:UStaticMesh,ReductionOptions:FEditorScriptingMeshReductionOptions):int32

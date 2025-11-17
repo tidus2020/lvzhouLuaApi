@@ -1,0 +1,4 @@
+---@class FSTExtraAnimFM_Parachute
+---@field ParachuteState EParachuteState
+---@field bIsParachuteLanding bool
+---@field r_DeltaViewOffset FRotator

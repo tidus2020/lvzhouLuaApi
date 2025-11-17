@@ -1,0 +1,5 @@
+---@class FBlueprintBorderInfo
+---@field XMaxItem FBorderItemData
+---@field XMinItem FBorderItemData
+---@field YMaxItem FBorderItemData
+---@field YMinItem FBorderItemData

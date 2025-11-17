@@ -1,0 +1,6 @@
+---@class UItemOperationInterface:UInterface
+---@field ConsumeItem:fun(DefineID:FItemDefineID,Count:int32):bool
+---@field RequestRemoveItemNewFlag:fun(DefineID:FItemDefineID):bool
+---@field RequestDeleteItemByDefineID:fun(DefineID:FItemDefineID,Count:int32):int32
+---@field RequestDeleteItem:fun(TypeSpecificID:int32,Count:int32,Reason:int32,not_retry:bool):int32
+---@field RequestAddItem:fun(TypeSpecificID:int32,Count:int32,ValidHours:int32,Reason:int32):int32

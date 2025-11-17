@@ -1,0 +1,2 @@
+---@class FScratchHitResultArray
+---@field HitResultArray ULuaArrayHelper

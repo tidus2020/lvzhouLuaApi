@@ -1,0 +1,5 @@
+---@class EAndroidDepthBufferPreference
+---@field Default int32
+---@field Bits16 int32
+---@field Bits24 int32
+---@field Bits32 int32

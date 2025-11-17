@@ -1,0 +1,4 @@
+---@class AAIGunLocationActor:AActor
+---@field CapsuleComponent UCapsuleComponent
+---@field ShowSprite UBillboardComponent
+---@field ArrowComponent UArrowComponent

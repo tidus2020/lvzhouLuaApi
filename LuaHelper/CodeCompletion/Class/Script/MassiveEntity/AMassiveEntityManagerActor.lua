@@ -1,0 +1,2 @@
+---@class AMassiveEntityManagerActor:AActor
+---@field MassiveEntityManager UMassiveEntityManager

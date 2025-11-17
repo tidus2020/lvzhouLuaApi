@@ -1,0 +1,8 @@
+---@class FAIDeliveryFlow
+---@field BattleID uint64
+---@field AIUID uint64
+---@field PlayerUID uint64
+---@field ExpectStartTime int32
+---@field AIType int32
+---@field Status int32
+---@field FlowID int32

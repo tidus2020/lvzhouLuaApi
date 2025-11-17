@@ -1,0 +1,4 @@
+---@class ULogicPartManagerComponent:UActorComponent
+---@field GetLogicPartByTag:fun(InTag:FGameplayTag):UBasicLogicPart
+---@field LogicPartConfigs ULuaArrayHelper
+---@field Tag2LogicPart ULuaMapHelper

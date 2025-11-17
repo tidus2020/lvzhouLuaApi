@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerHealthStatusChangedDelegate
+---@field Add:fun(Callback:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus),DelegateWrapper:UObject)

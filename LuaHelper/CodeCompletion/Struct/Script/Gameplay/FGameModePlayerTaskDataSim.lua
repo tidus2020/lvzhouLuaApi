@@ -1,0 +1,4 @@
+---@class FGameModePlayerTaskDataSim
+---@field task_id int32
+---@field process int32
+---@field ext_info FString

@@ -1,0 +1,3 @@
+---@class EReplayError
+---@field None int32
+---@field DownloadError int32

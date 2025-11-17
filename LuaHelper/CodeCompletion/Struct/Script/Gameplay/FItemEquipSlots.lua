@@ -1,0 +1,5 @@
+---@class FItemEquipSlots
+---@field EquipSlotName ULuaArrayHelper
+---@field ItemEquipped ULuaMapHelper
+---@field ItemEquippedCrossLine ULuaMapHelper
+---@field NetItemEquipped ULuaArrayHelper

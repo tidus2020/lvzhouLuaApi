@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAsianTargetHealthDelegate
+---@field Add:fun(Callback:fun(Target:AAsianGameEasyBaseTarget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Target:AAsianGameEasyBaseTarget),DelegateWrapper:UObject)

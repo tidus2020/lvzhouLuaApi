@@ -1,0 +1,3 @@
+---@class UGameplayTask_LockCameraViewType:UUAEGameplayTask
+---@field LockCameraViewType fun(TaskOwner:UObject,InLockCameraViewTypeData:FGT_LockCameraViewTypeData,IsGlobal:bool):UGameplayTask_LockCameraViewType
+---@field LockCameraViewTypeData FGT_LockCameraViewTypeData

@@ -1,0 +1,5 @@
+---@class FTemplateReplacement
+---@field Extensions ULuaArrayHelper
+---@field From FString
+---@field To FString
+---@field bCaseSensitive bool

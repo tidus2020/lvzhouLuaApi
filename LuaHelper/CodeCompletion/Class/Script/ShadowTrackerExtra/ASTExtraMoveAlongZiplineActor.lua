@@ -1,0 +1,15 @@
+---@class ASTExtraMoveAlongZiplineActor:AActivityBaseActor
+---@field OnRep_ZiplineActor:fun()
+---@field OnRep_OwningPlayerCharacter:fun()
+---@field CanInterruptByClickButton:fun(param:FClick_Param):bool
+---@field GetOwningZiplineSkill:fun():USTExtraZiplineSkill
+---@field GetOwningPlayerCharacter:fun():ASTExtraBaseCharacter
+---@field GetZiplineActor:fun():ASTExtraZiplineActor
+---@field Init_BP:fun(ZiplineActor:ASTExtraZiplineActor,InOwningPlayerCharacter:ASTExtraBaseCharacter)
+---@field MoveStartLocation FVector
+---@field MoveEndLocation FVector
+---@field GlideTime float
+---@field OwningZipline ASTExtraZiplineActor
+---@field bFixCameraAcrossFloor bool
+---@field OwningPlayerCharacter ASTExtraBaseCharacter
+---@field WeakZiplineSkill USTExtraZiplineSkill

@@ -1,0 +1,8 @@
+---@class FTLog_PickUpItemFlow
+---@field ItemSpesificID int32
+---@field Count int32
+---@field Location FVector
+---@field SourceType int32
+---@field AdditionalParam int32
+---@field Time FDateTime
+---@field TimeStr FString

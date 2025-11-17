@@ -1,0 +1,6 @@
+---@class EHitDir
+---@field None int32
+---@field forward int32
+---@field right int32
+---@field back int32
+---@field left int32

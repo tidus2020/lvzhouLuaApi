@@ -1,0 +1,15 @@
+---@class UFracturedFragmentInfo:UObject
+---@field FragmentIndex int32
+---@field LocalBoundBox FBox
+---@field ControlPoint FVector
+---@field ConvexElemForCut FKConvexElem
+---@field ConvexElemForCutDebug ULuaArrayHelper
+---@field PlaneEdge ULuaArrayHelper
+---@field ConvexElemForCollision ULuaArrayHelper
+---@field CenterPoint FVector
+---@field Neighbors ULuaArrayHelper
+---@field FacePlaneData ULuaArrayHelper
+---@field PolygonVertex ULuaArrayHelper
+---@field CanDestroy uint8
+---@field HasTriangle uint8
+---@field IsBorder uint8

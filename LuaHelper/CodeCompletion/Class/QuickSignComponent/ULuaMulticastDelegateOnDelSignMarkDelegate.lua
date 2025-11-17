@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDelSignMarkDelegate
+---@field Add:fun(Callback:fun(MsgID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MsgID:FString),DelegateWrapper:UObject)

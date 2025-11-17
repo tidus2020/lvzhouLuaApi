@@ -1,0 +1,3 @@
+---@class EButtonTouchMethod
+---@field DownAndUp int32
+---@field PreciseTap int32

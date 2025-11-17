@@ -1,0 +1,2 @@
+---@class FIOSBuildResourceFilePath
+---@field FilePath FString

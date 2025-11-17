@@ -1,0 +1,5 @@
+---@class FWeaponUsefulCfg
+---@field weaponID int32
+---@field attachmentList ULuaArrayHelper
+---@field banAttachmentList ULuaArrayHelper
+---@field bulletNum int32

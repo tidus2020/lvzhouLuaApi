@@ -1,0 +1,8 @@
+---@class Buff_AccelerationZone_C:UPersistEffectBuff
+---@field RegisterCustomMove:fun()
+---@field GetInitialVelocity:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,MoveTime:float,DeltaTime:float):FVector
+---@field CachedBrakingDecelerationWalking float
+---@field CachedGroundFriction float
+---@field Speed FVector
+---@field CharacterToLaunchIDMap ULuaMapHelper
+---@field InAir bool

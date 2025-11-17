@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleWheelSfxOnSurface
+---@field LastSurfaceMaterial UPhysicalMaterial
+---@field WheelSfxConfig UWheelSfxConfig

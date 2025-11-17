@@ -1,0 +1,5 @@
+---@class FDropTraceMethodSelector
+---@field SelectMethod EDropItemTraceMethod
+---@field DropTrackCollisionDetection_Parabola FDropTrackCollisionDetection_Parabola
+---@field DropTrackCollisionDetection_StraightRay FDropTrackCollisionDetection_StraightRay
+---@field DropTrackCollisionDetection_Invalid FDropTrackCollisionDetectionBase

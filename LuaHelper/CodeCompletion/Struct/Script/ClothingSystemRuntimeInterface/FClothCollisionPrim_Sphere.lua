@@ -1,0 +1,4 @@
+---@class FClothCollisionPrim_Sphere
+---@field BoneIndex int32
+---@field Radius float
+---@field LocalPosition FVector

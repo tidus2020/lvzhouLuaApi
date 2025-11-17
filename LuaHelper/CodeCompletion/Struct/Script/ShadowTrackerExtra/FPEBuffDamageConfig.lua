@@ -1,0 +1,4 @@
+---@class FPEBuffDamageConfig
+---@field DamageTypeConfig FRestrictedDamageTypeData
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field AttrFromCauserOrTarget EPEMagnitudeWrapperAttrSourceType

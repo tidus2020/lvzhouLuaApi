@@ -1,0 +1,5 @@
+---@class eFilterChannel
+---@field NoCollision int32
+---@field Static int32
+---@field Pawn int32
+---@field Group int32

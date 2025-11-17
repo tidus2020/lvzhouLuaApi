@@ -1,0 +1,11 @@
+---@class FRotorDamageConfig
+---@field DamageCheckInterval float
+---@field MinRPMForDamage float
+---@field MaxSpeedInKmForTrace float
+---@field Damage float
+---@field LaunchSpeed float
+---@field LaunchUpScale float
+---@field RotorDamageBone FName
+---@field ComponentTraceOffset FVector
+---@field BoxExtent FVector
+---@field DamageType UClass

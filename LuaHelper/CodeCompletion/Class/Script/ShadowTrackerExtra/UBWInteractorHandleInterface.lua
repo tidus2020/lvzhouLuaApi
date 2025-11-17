@@ -1,0 +1,4 @@
+---@class UBWInteractorHandleInterface:UInterface
+---@field OnDisable:fun()
+---@field OnEnable:fun(InputString:FString)
+---@field SetItemHandle:fun(Handle:UBWInteractorHandle)

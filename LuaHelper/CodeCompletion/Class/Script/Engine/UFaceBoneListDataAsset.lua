@@ -1,0 +1,3 @@
+---@class UFaceBoneListDataAsset:UDataAsset
+---@field SymBoneList ULuaArrayHelper
+---@field UnSymBoneList ULuaArrayHelper

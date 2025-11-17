@@ -1,0 +1,6 @@
+---@class FSwarmTaskRequestSpecificationMessage
+---@field TaskGuid FGuid
+---@field Parameters FString
+---@field Flags uint8
+---@field Cost uint32
+---@field Dependencies ULuaArrayHelper

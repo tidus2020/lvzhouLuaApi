@@ -1,0 +1,7 @@
+---@class UBackpackCharacterAvatarEntryAnnouncementAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field GetTipIDByClothID:fun(InClothID:int32):int32
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()
+---@field EntryAnnouncementData ULuaMapHelper

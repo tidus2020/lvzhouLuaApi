@@ -1,0 +1,5 @@
+---@class FFlareGunReport
+---@field PickUpNum int32
+---@field FireNum int32
+---@field CallSuperAirDropSuccessNum int32
+---@field CallVehicleDropSuccessNum int32

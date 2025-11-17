@@ -1,0 +1,6 @@
+---@class FTOD_SpecialSky
+---@field SpecialSkyBlendFactor float
+---@field SpecialSkyBasicBlendColor FLinearColor
+---@field SpecialSkyBrightness float
+---@field SpecialSkyColor FLinearColor
+---@field SpecialSkyRotation float

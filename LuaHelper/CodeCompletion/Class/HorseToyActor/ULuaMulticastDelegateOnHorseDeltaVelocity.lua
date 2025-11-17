@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHorseDeltaVelocity
+---@field Add:fun(Callback:fun(DeltaVel:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeltaVel:float),DelegateWrapper:UObject)

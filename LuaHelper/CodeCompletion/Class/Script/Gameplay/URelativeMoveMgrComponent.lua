@@ -1,0 +1,21 @@
+---@class URelativeMoveMgrComponent:UActorComponent
+---@field KeepBaseEnabled:fun():bool
+---@field ShouldKeepBase:fun():bool
+---@field GetRelativeMoveActors:fun():ULuaArrayHelper
+---@field GetRelativeMoveCharacters:fun():ULuaArrayHelper
+---@field UpdateBaseTickDependency:fun()
+---@field UpdateCharacterBasedMovement:fun(DeltaTime:float)
+---@field SetPostPhysicsComponentTickEnabled:fun(bEnabled:bool)
+---@field SetPostPhysicsTickEnabled:fun(bEnabled:bool):bool
+---@field CheckIsOpenComponentTickEnabled:fun()
+---@field UnregisterRelativeMoveActor:fun(RelativeMoveActor:UObject)
+---@field RegisterRelativeMoveActor:fun(RelativeMoveActor:UObject)
+---@field UnregisterCharacter:fun(Character:ACharacter)
+---@field RegisterCharacter:fun(Character:ACharacter)
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field PostPhysicsTickFunction FRelativeMoveMgrPostPhysicsTickFunction
+---@field MovementBaseBoxes ULuaArrayHelper
+---@field bKeepBaseEnable bool
+---@field TestRelativeMoveIndex int32
+---@field bIsOpenTickDependency bool

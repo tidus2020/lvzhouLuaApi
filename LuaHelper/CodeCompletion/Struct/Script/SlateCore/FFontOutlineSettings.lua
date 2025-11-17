@@ -1,0 +1,5 @@
+---@class FFontOutlineSettings
+---@field OutlineSize int32
+---@field OutlineMaterial UObject
+---@field OutlineColor FLinearColor
+---@field bSeparateFillAlpha bool

@@ -1,0 +1,2 @@
+---@class UTableViewBase:UWidget
+---@field OnGenerateRowUObject__DelegateSignature:fun(Item:UObject):UWidget

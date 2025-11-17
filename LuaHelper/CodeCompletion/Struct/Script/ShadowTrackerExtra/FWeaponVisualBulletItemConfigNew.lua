@@ -1,0 +1,2 @@
+---@class FWeaponVisualBulletItemConfigNew
+---@field BulletTrackEffectPath FSoftObjectPath

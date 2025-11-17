@@ -1,0 +1,46 @@
+---@class UCameraPossessManager:UActorComponent
+---@field GetCurrentCamera:fun():UCameraComponent
+---@field GetCurrentSpring:fun():USpringArmComponent
+---@field SetCurrentSpringArmLength:fun(NewSpringLength:float)
+---@field GetCurrentSpringArmLength:fun():float
+---@field GetCameraPossessDataByName:fun(InPossessName:FName):FCameraPossessData
+---@field GetCurrentActiveCameraPossessList:fun():ULuaArrayHelper
+---@field GetCurrentActiveModifyNameList:fun():ULuaArrayHelper
+---@field PlayCameraCurveAnim:fun(CameraAnimType:ECameraCurveAnimType,CurveVec:UCurveVector)
+---@field RemoveDynamicCameraModify:fun(InCameraPossessName:FName,InCameraModifyName:FName,ApplyImmediately:bool)
+---@field AddDynamicCameraModify:fun(InCameraPossessName:FName,InModifyData:FCameraModifyData,IsAutoActive:bool,ApplyImmediately:bool)
+---@field SetCameraModifyEnable:fun(InCameraPossessName:FName,InCameraModifyName:FName,InEnable:bool,AutoRecalculateCameraModify:bool)
+---@field FindCameraModify:fun(InPossessData:FCameraPossessData,InCameraModifyName:FName,OutCameraModifyData:FCameraModifyData):bool,FCameraModifyData
+---@field RefreshCameraModify:fun(ApplyImmediately:bool)
+---@field FindCameraPossess:fun(InCameraPossessName:FName,OutCameraPossessData:FCameraPossessData):bool,FCameraPossessData
+---@field GetCurrentActiveCameraPossessData:fun():FCameraPossessData
+---@field GetCurrentActiveCameraPossessName:fun():FName
+---@field RemoveDynamicCameraPossess:fun(InPossessName:FName)
+---@field AddDynamicCameraPossess:fun(InCameraPossessData:FCameraPossessData,IsAutoPossess:bool):bool
+---@field SetCameraPossessActive:fun(InPossessName:FName,InIsActive:bool,InAttachParentComp:USceneComponent,force:bool):bool
+---@field SetCameraActive:fun(InIsActive:bool)
+---@field IsEnableCameraPossessAllFeatureActive fun():bool
+---@field IsEnableCameraPossess fun():bool
+---@field StaticCameraPossessList ULuaArrayHelper
+---@field RelativeLocationOffsetInterpSpeed float
+---@field ArmLengthInterpSpeed float
+---@field TargetOffsetInterpSpeed float
+---@field SocketOffsetInterpSpeed float
+---@field DesiredRotationOffsetInterpSpeed float
+---@field CameraRotOffsetInterpSpeed float
+---@field FieldOfViewInterpSpeed float
+---@field DynamicCameraPossessList ULuaArrayHelper
+---@field CurrentActiveCameraPossessList ULuaArrayHelper
+---@field CurrentActiveModifyNameList ULuaArrayHelper
+---@field CurrentActiveCameraModifyList ULuaArrayHelper
+---@field CurrentCameraModifyResult FCameraModifyData
+---@field SpringArmClass UClass
+---@field CameraClass UClass
+---@field ManagedSpringArm UPossessedSpringArmComponent
+---@field ManagedCamera UPossessedCameraComponent
+---@field CameraAnimDataList ULuaArrayHelper
+---@field AnimExtraTargetOffset FVector
+---@field AnimExtraSocketOffset FVector
+---@field SpringArmTargetOffsetCache FVector
+---@field SpringArmSocketOffsetCache FVector
+---@field IsCameraShouldActive bool

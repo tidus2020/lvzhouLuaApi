@@ -1,0 +1,40 @@
+---@class AEscapeHelicopterBase:ACharacter
+---@field OnPlayerEnterSpectating fun(WorldContextObject:UObject)
+---@field StopEscapeHelicopterAnim fun(WorldContextObject:UObject)
+---@field OnEnterSpectating:fun()
+---@field StopAnim:fun()
+---@field LocalClientCallEscapeHelicopter fun(InCallerObject:UObject):AEscapeHelicopterBase
+---@field CheckEscapeHelicopterAnimPlay fun(InCheckObject:UObject,bPlayInLocalClient:bool)
+---@field PlayAnimInLocalClient:fun()
+---@field PlayAnim:fun()
+---@field PlayingAnim:fun():bool
+---@field OnRep_ExtraInfoTag:fun()
+---@field GetHelicopterState:fun():EHelicopterState
+---@field OnRep_HelicopterState:fun()
+---@field OnRep_HoverLocation:fun()
+---@field OnRep_HelicopterInitLocation:fun()
+---@field bLocalClientOnlyHelicopter bool
+---@field FlyHeight float
+---@field FlyTime float
+---@field HoverHeight float
+---@field HoverTime float
+---@field FlyRadiusRangeMin float
+---@field FlyRadiusRangeMax float
+---@field SearchLocationStep float
+---@field ValidLocationActorTag FName
+---@field OnlyFallingHeightPlot bool
+---@field bUseInitLocationAsHoverLocation bool
+---@field PlayAnimActionDelay float
+---@field bClimbHeightBeforPlayAnim bool
+---@field HoverHeightCorrectType EHelicopterHeightCorrectType
+---@field InitLocHeightCorrectType EHelicopterHeightCorrectType
+---@field HelicopterBox UBoxComponent
+---@field HelicopterState EHelicopterState
+---@field HelicopterInitLocation FVector
+---@field HoverLocation FVector
+---@field FlyTargetLocation FVector
+---@field PlayCameraAnimAction bool
+---@field ViewTransitionParams FViewTargetTransitionParams
+---@field ExtraInfoTag FString
+---@field TimerHandle_PlayAnimAction FTimerHandle
+---@field bDrawDebugHoverLocation bool

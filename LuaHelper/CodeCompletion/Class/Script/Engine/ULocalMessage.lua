@@ -1,0 +1,1 @@
+---@class ULocalMessage:UObject

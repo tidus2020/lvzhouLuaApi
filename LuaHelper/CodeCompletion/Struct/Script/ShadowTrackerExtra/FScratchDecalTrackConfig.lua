@@ -1,0 +1,6 @@
+---@class FScratchDecalTrackConfig
+---@field StartRegionType EScratchDecalStartRegionType
+---@field StartToCenterDistance float
+---@field TotalTrackLength float
+---@field AngleWithAxisX float
+---@field PreviewCurve FRuntimeFloatCurve

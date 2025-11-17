@@ -1,0 +1,4 @@
+---@class FUint16RangeNetSerializerConfig
+---@field LowerBound uint16
+---@field UpperBound uint16
+---@field BitCount uint8

@@ -1,0 +1,5 @@
+---@class ERichCurveTangentMode
+---@field RCTM_Auto int32
+---@field RCTM_User int32
+---@field RCTM_Break int32
+---@field RCTM_None int32

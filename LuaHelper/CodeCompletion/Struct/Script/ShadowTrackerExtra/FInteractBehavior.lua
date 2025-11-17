@@ -1,0 +1,7 @@
+---@class FInteractBehavior
+---@field BehaviorKey FName
+---@field UIInfo FInteractBehaviorUIInfo
+---@field BehaviorOwner UObject
+---@field bHiddenInScopeInteraction bool
+---@field RealInteractor UObject
+---@field RealInteractorPrimitive UPrimitiveComponent

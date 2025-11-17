@@ -1,0 +1,10 @@
+---@class UUEMathUtilityMethods:UBlueprintFunctionLibrary
+---@field FindTwoSegmentCrossPoint fun(A:FVector2D,B:FVector2D,C:FVector2D,D:FVector2D,t1:float,t2:float):bool,float,float
+---@field RotateVectorByRadian_2D fun(DirA:FVector2D,DirB:FVector2D,Theta:float,ResDir:FVector2D,ResDone:bool):bool,FVector2D,bool
+---@field RotateVectorByRadian_3D fun(DirA:FVector,DirB:FVector,Theta:float,ResDir:FVector,ResDone:bool):bool,FVector,bool
+---@field IsPlaneIntersectWithLineSegment fun(PlaneTrans:FTransform,PlaneWidth:float,PlaneHeight:float,LineStart:FVector,LineEnd:FVector):bool
+---@field GetRandomIndexBySum fun(Values:ULuaArrayHelper):int32
+---@field GetVertexOfOrientedRect fun(Center:FVector,WidthDir:FVector,HeightDir:FVector,HalfWidth:float,HalfHeight:float,LeftUp:FVector,LeftDown:FVector,RightUp:FVector,RightDown:FVector):FVector:FVector:FVector:FVector
+---@field GetRandomPointInOrientedRect fun(Center:FVector,WidthDir:FVector,HeightDir:FVector,HalfWidth:float,HalfHeight:float):FVector
+---@field CalculateAngleToTargetAngle fun(startAngle:float,targetAngle:float,stepAngle:float,Dir:EAngleRotationDirectionType):float
+---@field AngleDis fun(angleA:float,angleB:float):float

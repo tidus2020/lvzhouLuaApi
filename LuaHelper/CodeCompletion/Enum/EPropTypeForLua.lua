@@ -1,0 +1,10 @@
+---@class EPropTypeForLua
+---@field Type_Invalid int32
+---@field Type_Bool int32
+---@field Type_Number int32
+---@field Type_String int32
+---@field Type_Object int32
+---@field Type_Struct int32
+---@field Type_Class int32
+---@field Type_Delegate int32
+---@field Type_Function int32

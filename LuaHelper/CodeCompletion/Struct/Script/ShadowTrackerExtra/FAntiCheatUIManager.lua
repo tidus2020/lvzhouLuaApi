@@ -1,0 +1,4 @@
+---@class FAntiCheatUIManager
+---@field ReplayUI UReplayWidgetComplete
+---@field ViewTargetCharacter ASTExtraPlayerCharacter
+---@field AllUIForCharacters ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class FHeroRelatedData
+---@field HeroID int32
+---@field SkillID int32

@@ -1,0 +1,1 @@
+---@class UTriggerAction_ShrinkStartTimer:UTriggerAction_ShrinkTimer

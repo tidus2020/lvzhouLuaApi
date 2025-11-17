@@ -1,0 +1,4 @@
+---@class FPlayerAIVaultAnimData
+---@field AnimKey FName
+---@field MoveLength float
+---@field SpeedScale float

@@ -1,0 +1,7 @@
+---@class FBackpackComponentV2_EquipSlot
+---@field SlotName FGameplayTag
+---@field SlotDisplayName FName
+---@field SlotTypeConstraint FItemEquipSlot_TypeConstraint
+---@field bAvailable bool
+---@field SlotState ESlotDisableShowType
+---@field LockTips FString

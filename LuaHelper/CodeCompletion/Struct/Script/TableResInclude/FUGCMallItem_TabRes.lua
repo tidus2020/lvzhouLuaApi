@@ -1,0 +1,11 @@
+---@class FUGCMallItem_TabRes
+---@field ID int32
+---@field Name FString
+---@field Desc FString
+---@field Type int32
+---@field SubType int32
+---@field WeightforOrder int32
+---@field Price int32
+---@field ItemID int32
+---@field ItemCount int32
+---@field ItemBuyLimit int32

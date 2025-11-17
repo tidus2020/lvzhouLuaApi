@@ -1,0 +1,4 @@
+---@class EScopeMeshAnimType
+---@field ScopeMeshAnimType_Normal int32
+---@field ScopeMeshAnimType_Translate int32
+---@field ScopeMeshAnimType_Scope int32

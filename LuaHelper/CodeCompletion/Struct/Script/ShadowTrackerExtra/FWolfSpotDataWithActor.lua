@@ -1,0 +1,2 @@
+---@class FWolfSpotDataWithActor
+---@field HostActor AActor

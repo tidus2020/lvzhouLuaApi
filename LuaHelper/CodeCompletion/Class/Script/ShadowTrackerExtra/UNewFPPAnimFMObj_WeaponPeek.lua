@@ -1,0 +1,8 @@
+---@class UNewFPPAnimFMObj_WeaponPeek:USTExtraAnimFMObj_WeaponPeek
+---@field C_AnimInstance UAnimInstanceBase
+---@field DefaultPeekParams FPeekParamsNewFPP
+---@field CurPeekFrameRate float
+---@field CurPeekAngle float
+---@field CurPeekOffset float
+---@field CurPeekCameraOffset FVector
+---@field CurPeekCameraRotator float

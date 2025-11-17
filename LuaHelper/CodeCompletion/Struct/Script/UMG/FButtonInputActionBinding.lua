@@ -1,0 +1,2 @@
+---@class FButtonInputActionBinding
+---@field InputEvent EButtonInputActionEvent

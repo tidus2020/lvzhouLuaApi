@@ -1,0 +1,3 @@
+---@class EPerformLinkType
+---@field Default int32
+---@field TakeElevator int32

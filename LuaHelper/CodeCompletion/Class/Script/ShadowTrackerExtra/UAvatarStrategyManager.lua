@@ -1,0 +1,40 @@
+---@class UAvatarStrategyManager:UObject
+---@field IsInBattleMap:fun(InContextObj:USceneComponent):bool
+---@field GetVehicleAvatarStrategyProxy:fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field GetWeaponAvatarStrategyProxy:fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field GetPlayerAvatarStrategyProxy:fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field PostLoadMap:fun(InMapName:FString)
+---@field PreLoadMap:fun(InMapName:FString)
+---@field ReleaseAvatarStrategyProxy:fun(InMapName:FString,InCallTag:FString)
+---@field Static_GetVehicleAvatarStrategyProxy fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field Static_GetWeaponAvatarStrategyProxy fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field Static_GetPlayerAvatarStrategyProxy fun(InTriggerAvatarComp:USceneComponent,InItemID:int32,InCustomTag:FName):UAvatarStrategyProxy
+---@field Static_IsInBattleMap fun(InContextObj:USceneComponent):bool
+---@field GetAvatarStrategyManager fun(InTriggerAvatarComp:USceneComponent):UAvatarStrategyManager
+---@field CreateAvatarStrategyManager fun(InCreater:UObject):UAvatarStrategyManager
+---@field Static_GetWindowsBenchmarkVideoMemoryGrade fun():int32
+---@field Static_GetWindowsBenchmarkGPUGrade fun():int32
+---@field Static_GetWindowsBenchmarkCPUGrade fun():int32
+---@field Static_GetWindowsBenchmarkGrade fun():int32
+---@field Static_IsWINRELEASE fun():bool
+---@field IsAvatarStrategyEnable fun():bool
+---@field Static_ModifyLasterRenderTime fun(InTargetPrimitiveComponent:UPrimitiveComponent,InTargetRenderTime:float)
+---@field Static_MarkRenderStateDirty fun(InTargetActorComponent:UActorComponent)
+---@field Static_MarkRenderTransformDirty fun(InTargetActorComponent:UActorComponent)
+---@field Static_GetWorldTimeSeconds fun(InContextObj:UObject):float
+---@field bEnablePlayerAvatarStrategyFeature bool
+---@field bEnableWeaponAvatarStrategyFeature bool
+---@field bEnableVehicleAvatarStrategyFeature bool
+---@field bOverride_GetPlayerAvatarStrategyProxy bool
+---@field bOverride_GetWeaponAvatarStrategyProxy bool
+---@field bOverride_GetVehicleAvatarStrategyProxy bool
+---@field bOverride_IsInBattleMap bool
+---@field AvatarStrategyConfigInfo_Player FAvatarStrategyProxyConfigInfo
+---@field AvatarStrategyConfigInfo_Player_PC FAvatarStrategyProxyConfigInfo
+---@field RuntimeAvatarStrategy_Player FAvatarStrategyProxyRuntimeInfo
+---@field AvatarStrategyConfigInfo_Weapon FAvatarStrategyProxyConfigInfo
+---@field AvatarStrategyConfigInfo_Weapon_PC FAvatarStrategyProxyConfigInfo
+---@field RuntimeAvatarStrategy_Weapon FAvatarStrategyProxyRuntimeInfo
+---@field AvatarStrategyConfigInfo_Vehicle FAvatarStrategyProxyConfigInfo
+---@field AvatarStrategyConfigInfo_Vehicle_PC FAvatarStrategyProxyConfigInfo
+---@field RuntimeAvatarStrategy_Vehicle FAvatarStrategyProxyRuntimeInfo

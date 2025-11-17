@@ -1,0 +1,6 @@
+---@class ETerrainCoordMappingType
+---@field TCMT_Auto int32
+---@field TCMT_XY int32
+---@field TCMT_XZ int32
+---@field TCMT_YZ int32
+---@field TCMT_MAX int32

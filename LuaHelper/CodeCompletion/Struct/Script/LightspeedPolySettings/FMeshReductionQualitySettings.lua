@@ -1,0 +1,5 @@
+---@class FMeshReductionQualitySettings
+---@field TargetMetric ELightspeedPolyQualityMetric
+---@field TargetTrianglePercentage float
+---@field TargetNumTriangles int32
+---@field TargetScreenSize float

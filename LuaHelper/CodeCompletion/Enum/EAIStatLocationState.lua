@@ -1,0 +1,4 @@
+---@class EAIStatLocationState
+---@field LAND int32
+---@field BEACH int32
+---@field OCEAN int32

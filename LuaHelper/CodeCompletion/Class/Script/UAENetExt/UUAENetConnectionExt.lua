@@ -1,0 +1,2 @@
+---@class UUAENetConnectionExt:UUAENetConnection
+---@field UAENetDriverExt UUAENetDriverExt

@@ -1,0 +1,2 @@
+---@class ULobbyServerUseItemContext:UInterface
+---@field LobbyServerResponseUseItem:fun(UAEPC:ASTExtraPlayerController,Result:int32,ItemID:int32,UseCount:int32)

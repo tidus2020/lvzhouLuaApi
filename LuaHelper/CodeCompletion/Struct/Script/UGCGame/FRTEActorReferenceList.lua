@@ -1,0 +1,2 @@
+---@class FRTEActorReferenceList
+---@field ReferenceList ULuaArrayHelper

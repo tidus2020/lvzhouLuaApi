@@ -1,0 +1,5 @@
+---@class ATriggerItem_CommonArea:AUAETriggerArea
+---@field UniqueID int32
+---@field LifeSpan int32
+---@field TipMsgID int32
+---@field CollisionComponent USphereComponent

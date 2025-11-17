@@ -1,0 +1,7 @@
+---@class UEventDataCollectionValues_MiniMapShowInfo_VoiceCheck:UEventDataCollectionValues
+---@field GetExplosion fun(ReturnValue:FString)
+---@field GetGlass fun(ReturnValue:FString)
+---@field GetSilentWeapon fun(ReturnValue:FString)
+---@field GetWeapon fun(ReturnValue:FString)
+---@field GetTyre fun(ReturnValue:FString)
+---@field GetFootPrint fun(ReturnValue:FString)

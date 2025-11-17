@@ -1,0 +1,3 @@
+---@class ECommentBoxMode
+---@field GroupMovement int32
+---@field NoGroupMovement int32

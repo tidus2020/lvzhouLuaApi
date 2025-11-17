@@ -1,0 +1,67 @@
+---@class USeasonTaskListener:UUniversalTaskController
+---@field RemoveValue:fun(tempName:FName):bool
+---@field AddValue:fun(tempName:FName):bool
+---@field ChangeCurNumByName:fun(tempName:FName,deltaNum:int32)
+---@field GetCurNumByName:fun(tempName:FName):int32
+---@field UnRegisterActorForCounter:fun(TargetActor:AActor)
+---@field RegisterActorForCounter:fun(TargetActor:AActor,ActorOwnerKey:FString)
+---@field GetClientTaskController fun(WorldContextObject:UObject):USeasonTaskListener
+---@field GetUnhandledTaskProgress:fun(TaskID:int32):int32
+---@field HasTaskFinished:fun(TaskID:int32):bool
+---@field ComputeAllTasksOnce:fun()
+---@field IsRealTimeComputingTask:fun(TaskType:int32):bool
+---@field EnableComputeNonRealTimeTask:fun(IsEnable:bool)
+---@field GenerateReqExtraInfo:fun()
+---@field GetModeFitResult:fun(TaskId:int32):bool
+---@field UpdateRecord:fun(TaskId:int32,Process:int32,bIsModeFit:bool,TargetProcess:int32,WeekIndex:int32)
+---@field GetReelTaskDetail:fun(TaskIdList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetEscapeTaskProgress:fun(TaskID:int32):int32
+---@field GetEscapeTaskDetail:fun(TaskID:int32):FEscapeTaskInfo
+---@field S2C_ResponseEscapeSeasonTaskInfo:fun(TaskInfoList:ULuaArrayHelper)
+---@field C2S_RequestEscapeSeasonTaskInfo:fun()
+---@field S2C_ResponseEscapeTaskInfo:fun(TaskInfoList:ULuaArrayHelper)
+---@field C2S_RequestEscapeTaskInfo:fun()
+---@field C2S_RequestReelTasksDetail:fun()
+---@field S2C_ResponseReelTaskInfo:fun(TaskDetailList:ULuaArrayHelper)
+---@field C2S_RequestTasksDetail:fun(TaskIdList:ULuaArrayHelper,ExtraInfo:FTaskExtraInfo)
+---@field S2C_ResponseTaskSimpleInfo:fun(TaskSimpleInfos:ULuaArrayHelper)
+---@field C2S_RequestTaskSimpleInfo:fun()
+---@field S2C_ResponseTasksPage:fun(WeekIndex:int32,TaskDetailList:ULuaArrayHelper)
+---@field C2S_RequestTasksPage:fun(WeekIndex:int32,ExtraInfo:FTaskExtraInfo)
+---@field RequestTasksByID:fun(TaskIdList:ULuaArrayHelper)
+---@field RequestTasksByWeekIndex:fun(WeekIndex:int32)
+---@field HandleInitCollectionData:fun(TaskID:int32,CurrentCount:int32,TotalCount:int32)
+---@field HandleInitTaskData:fun(TaskID:int32,Process:int32,ExtInfo:FString)
+---@field HandlePreInitTaskData:fun(TaskID:int32,TaskType:int32,TargetProcess:int32,TaskParam1:FString,TaskParam2:FString)
+---@field OnPlayerStartInitialized:fun()
+---@field EscapeReqTimeRecord float
+---@field EscapeReqTimeLimit float
+---@field EscapeSeasonReqTimeRecord float
+---@field EscapeSeasonReqTimeLimit float
+---@field EscapeTaskNeedPickupTipsItems ULuaSetHelper
+---@field EscapeTaskPickupItemInfoList ULuaArrayHelper
+---@field TaskRecords ULuaMapHelper
+---@field TaskGlobalMap ULuaMapHelper
+---@field OnReceiveWeakTaskData ULuaMulticastDelegateOnReceiveWeakTaskData
+---@field OnReceiveEscapeTaskData ULuaMulticastDelegateOnReceiveEscapeTaskData
+---@field OnReceiveEscapeSeasonTaskData ULuaMulticastDelegateOnReceiveEscapeSeasonTaskData
+---@field OnReceiveTasksSimpleInfos ULuaMulticastDelegateOnReceiveTasksSimpleInfos
+---@field OnReceiveReelTasksInfos ULuaMulticastDelegateOnReceiveReelTasksInfos
+---@field OnFinishedTaskParamsInit ULuaMulticastDelegateOnFinishedTaskParamsInit
+---@field TaskReqFrequencyLimit float
+---@field WeekDataReqTimeRecords ULuaMapHelper
+---@field SimpleInfoList ULuaArrayHelper
+---@field DetailInfoList ULuaArrayHelper
+---@field ReqExtraInfo FTaskExtraInfo
+---@field bComputeNonRealTimeTask bool
+---@field UnhandledTaskList ULuaArrayHelper
+---@field bEnableOpt bool
+---@field EffectLimitNum int32
+---@field ActorLimitNum int32
+---@field bEnableReactivation bool
+---@field bUseDiffTypeStat bool
+---@field CounterLimitActorList ULuaArrayHelper
+---@field TypeCounterActorSet ULuaArrayHelper
+---@field OnActorOutLimitDelegate ULuaMulticastDelegateOnActorOutLimitDelegate
+---@field OnActorLimitRegisterDelegate ULuaMulticastDelegateOnActorLimitRegisterDelegate
+---@field PersonalActorLimiteNum ULuaMapHelper

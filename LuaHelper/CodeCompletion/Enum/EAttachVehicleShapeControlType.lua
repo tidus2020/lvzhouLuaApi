@@ -1,0 +1,3 @@
+---@class EAttachVehicleShapeControlType
+---@field EAVSCT_AttachVehicle int32
+---@field EAVSCT_VehicleToAttachTo int32

@@ -1,0 +1,4 @@
+---@class FGradeProfileMatch
+---@field ScoreType EGradeScoreType
+---@field Score int32
+---@field Match ULuaArrayHelper

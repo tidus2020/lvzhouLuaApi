@@ -1,0 +1,2 @@
+---@class UFerrisBoxRecord:UActorComponent
+---@field mp_OwnerFerris AFerrisWheel

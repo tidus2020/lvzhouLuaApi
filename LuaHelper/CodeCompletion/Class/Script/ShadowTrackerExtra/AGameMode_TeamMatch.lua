@@ -1,0 +1,7 @@
+---@class AGameMode_TeamMatch:ABattleRoyaleGameModeTeam
+---@field OnTeamMatchGameEnterFinish:fun()
+---@field OnPlayerRespawned:fun(PlayerKey:uint32,bAI:bool)
+---@field bNoDropItem bool
+---@field bIsEnablePlayerWeaponConfig bool
+---@field DeathMatchAIWeaponConfigClassList ULuaArrayHelper
+---@field DeathMatchAIWeaponConfigList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_EnteringLeavingTeam:UEventDataCollectionKeys
+---@field GetAction fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)
+---@field GetTeamId fun(ReturnValue:FString)

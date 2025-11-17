@@ -1,0 +1,4 @@
+---@class FVisualFieldLayer
+---@field LayerFloorHeight float
+---@field LayerRoofHeight float
+---@field LayerID int32

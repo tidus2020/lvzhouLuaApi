@@ -1,0 +1,3 @@
+---@class FUTSkillStateSyncDataParam
+---@field bSyncActive bool
+---@field bSyncCD bool

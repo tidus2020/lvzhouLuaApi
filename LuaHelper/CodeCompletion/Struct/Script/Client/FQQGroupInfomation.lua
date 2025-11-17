@@ -1,0 +1,3 @@
+---@class FQQGroupInfomation
+---@field guildId FString
+---@field guildName FString

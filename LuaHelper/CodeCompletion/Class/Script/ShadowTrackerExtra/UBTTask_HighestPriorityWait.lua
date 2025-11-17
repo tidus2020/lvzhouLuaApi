@@ -1,0 +1,2 @@
+---@class UBTTask_HighestPriorityWait:UBTTask_Wait
+---@field bEnableSecurity bool

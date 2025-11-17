@@ -1,0 +1,5 @@
+---@class UUAESkillInterface:UUTSkillInterface
+---@field InitFromSkill:fun(SkillOwner:AUAEBaseSkill,InSkillManager:UUTSkillManagerComponent)
+---@field TriggerEntryEvent:fun(EntryEvent:EUTSkillEntry):bool
+---@field TriggerCustomEventWithOwnerPawn:fun(EventType:EUAESkillEvent,OwnerPawn:AActor)
+---@field TriggerCustomEvent:fun(EventType:EUAESkillEvent)

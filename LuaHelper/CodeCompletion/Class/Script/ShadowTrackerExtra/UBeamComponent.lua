@@ -1,0 +1,26 @@
+---@class UBeamComponent:UActorComponent
+---@field DestroyAllBeamParticle:fun()
+---@field StopBeam:fun()
+---@field ShootBeam:fun()
+---@field ForceRefreshBeam:fun(DeltaTime:float)
+---@field Server_StopBeam:fun()
+---@field Server_ShootBeam:fun(SourceActor:AActor,TargetActor:AActor,TargetDirection:FVector,Duration:float)
+---@field OnRep_SyncShootBeamData:fun()
+---@field BeamDataContext FBeamDataContext
+---@field bRunOnServer bool
+---@field BeamLineParticleTemplate UParticleSystem
+---@field BeamSourceParticleTemplate UParticleSystem
+---@field BeamImpactParticleTemplate UParticleSystem
+---@field BeamEmitterDataList ULuaArrayHelper
+---@field UpdateRate float
+---@field SyncShootBeamData FSyncShootBeamData
+---@field OnBeamShoot ULuaMulticastDelegateOnBeamShoot
+---@field OnBeamStop ULuaMulticastDelegateOnBeamStop
+---@field OnBeamImpact ULuaMulticastDelegateOnBeamImpact
+---@field OnBeamTraceHit ULuaMulticastDelegateOnBeamTraceHit
+---@field SourceTrackerCalculator_BDM FSourceTrackerCalculator_BDM
+---@field TargetTracker_BDM FTargetTracker_BDM
+---@field DirectionDisturber_BDM FDirectionDisturber_BDM
+---@field LengthLimiter_BDM FLengthLimiter_BDM
+---@field TargetPosCalculator_BDM FTargetPosCalculator_BDM
+---@field TargetLineTrace_BDM FTargetLineTrace_BDM

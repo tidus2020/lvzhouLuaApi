@@ -1,0 +1,6 @@
+---@class FVehicleUserReconnRepData
+---@field Vehicle ASTExtraVehicleBase
+---@field UnmannedVehicle ASTExtraVehicleBase
+---@field Character ASTExtraPlayerCharacter
+---@field VehicleUserState ESTExtraVehicleUserState
+---@field SeatIdx int32

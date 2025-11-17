@@ -1,0 +1,2 @@
+---@class UBlockyMoveCommandData:UBlockyCommandData
+---@field Position FBlockPoint

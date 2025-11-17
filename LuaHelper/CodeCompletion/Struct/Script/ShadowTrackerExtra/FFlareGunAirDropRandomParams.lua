@@ -1,0 +1,4 @@
+---@class FFlareGunAirDropRandomParams
+---@field SuperAirDropRandomRadius float
+---@field SuperAirDropRouteRandomRadiusMin float
+---@field SuperAirDropRouteRandomRadiusMax float

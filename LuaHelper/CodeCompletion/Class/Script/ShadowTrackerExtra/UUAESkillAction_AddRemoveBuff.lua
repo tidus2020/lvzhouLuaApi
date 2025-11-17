@@ -1,0 +1,12 @@
+---@class UUAESkillAction_AddRemoveBuff:UUAESkillAction
+---@field IsAddBuff bool
+---@field BuffName FName
+---@field AddLayerCount int32
+---@field BuffDuration float
+---@field TargetPicker UUAESkillPicker
+---@field IgnoredActorClasses ULuaArrayHelper
+---@field PawnStateListDisableBuff ULuaArrayHelper
+---@field SameBuffNameList ULuaArrayHelper
+---@field bWhetherStopBuffAfterStopPhase bool
+---@field bWhetherStopBuffAfterStopSkill bool
+---@field bWhetherStopBuffBeforeCloseSkill bool

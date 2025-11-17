@@ -1,0 +1,2 @@
+---@class UUAESkillSpecialCondition:UUAESkillCondition
+---@field ConditionFuncKey FSkillFuncNameSelector

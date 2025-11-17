@@ -1,0 +1,5 @@
+---@class FFontParameterValue
+---@field ParameterName FName
+---@field FontValue UFont
+---@field FontPage int32
+---@field ExpressionGUID FGuid

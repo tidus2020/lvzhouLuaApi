@@ -1,0 +1,7 @@
+---@class UUAESkillAction_LockCameraViewType:UUAESkillAction
+---@field LockType ELockPPType
+---@field bUseNewLockFunc bool
+---@field bRestoreAfterSkill bool
+---@field bLockSwitch bool
+---@field bForceUndo bool
+---@field bLockInVehicle bool

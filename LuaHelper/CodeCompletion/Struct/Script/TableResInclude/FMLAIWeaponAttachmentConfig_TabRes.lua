@@ -1,0 +1,10 @@
+---@class FMLAIWeaponAttachmentConfig_TabRes
+---@field ItemID int32
+---@field MuzzleAttachment_a ULuaArrayHelper
+---@field SightAttachment_a ULuaArrayHelper
+---@field ButtAttachment_a ULuaArrayHelper
+---@field MagazineAttachment_a ULuaArrayHelper
+---@field GripAttachment_a ULuaArrayHelper
+---@field BulletID int32
+---@field BulletNumLower int32
+---@field BulletNumUpper int32

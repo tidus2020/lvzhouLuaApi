@@ -1,0 +1,13 @@
+---@class UAssetRegistry:UInterface
+---@field IsLoadingAssets:fun():bool
+---@field RunAssetsThroughFilter:fun(AssetDataList:ULuaArrayHelper,Filter:FARFilter):ULuaArrayHelper
+---@field GetLuaNames:fun(InBasePath:FString,OutLuaNameList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetSubPaths:fun(InBasePath:FString,OutPathList:ULuaArrayHelper,bInRecurse:bool):ULuaArrayHelper
+---@field GetAllCachedPaths:fun(OutPathList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllAssets:fun(OutAssetData:ULuaArrayHelper,bIncludeOnlyOnDiskAssets:bool):bool,ULuaArrayHelper
+---@field GetAssetByObjectPath:fun(ObjectPath:FName,bIncludeOnlyOnDiskAssets:bool):FAssetData
+---@field GetAssets:fun(Filter:FARFilter,OutAssetData:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetAssetsByClass:fun(ClassName:FName,OutAssetData:ULuaArrayHelper,bSearchSubClasses:bool):bool,ULuaArrayHelper
+---@field GetAssetsByPath:fun(PackagePath:FName,OutAssetData:ULuaArrayHelper,bRecursive:bool,bIncludeOnlyOnDiskAssets:bool):bool,ULuaArrayHelper
+---@field GetAssetsByPackageName:fun(PackageName:FName,OutAssetData:ULuaArrayHelper,bIncludeOnlyOnDiskAssets:bool):bool,ULuaArrayHelper
+---@field HasAssets:fun(PackagePath:FName,bRecursive:bool):bool

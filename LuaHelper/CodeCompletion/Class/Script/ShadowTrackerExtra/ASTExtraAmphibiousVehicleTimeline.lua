@@ -1,0 +1,44 @@
+---@class ASTExtraAmphibiousVehicleTimeline:ASTExtraAmphibiousVehicle
+---@field SetHighSpeedState:fun(InState:bool)
+---@field GetWheelOffset:fun(idx:int32):FVector
+---@field ReqSwitchEnginePowerState:fun(NewState:bool)
+---@field OnRep_HighSpeedState:fun()
+---@field CheckAutoWakeUp:fun()
+---@field MoveWheelHeightWithFactor:fun(DeltaSeconds:float,Target:float,Factor:float)
+---@field MoveWheelHeight:fun(DeltaSeconds:float)
+---@field CanStopFlyState:fun():bool
+---@field StartFlyState:fun()
+---@field OnRep_InFlyState:fun()
+---@field BPCallOnPlayerEnterOrLeaveFlyingVehicle:fun(IsEnter:bool)
+---@field CallOnPlayerEnterOrLeaveFlyingVehicle:fun(CurController:ASTExtraPlayerController,IsEnter:bool)
+---@field ForceUpdateChildTransforms:fun(bIsPropagateFromParent:bool)
+---@field SetServerPrecentPenetratingEnabled:fun(Enabled:bool)
+---@field BP_RecordValidTransform:fun()
+---@field BP_TickEnterSphere:fun(DeltaTime:float)
+---@field GetEnterDistanceSq:fun():float
+---@field SetEnterDistanceSq:fun(InEnterDistance:float,IsSq:bool)
+---@field BPTryCheckSimulatePhysics:fun()
+---@field OnFlyStateChangedDelegate ULuaMulticastDelegateOnFlyStateChangedDelegate
+---@field BP_PhysFreezed bool
+---@field BP_CanShowEnterButton bool
+---@field FlyComponent UMotorgliderFlyComponent
+---@field InFlyState bool
+---@field FlyVelocity float
+---@field StopFlyVelocity float
+---@field StartFlayStateTimestamp float
+---@field StartCheckStopFlyTime float
+---@field MaxLiftHeight float
+---@field MinLiftHeight float
+---@field LiftSpeedFactor float
+---@field CurLiftHeight float
+---@field AutoWakeUpDistance float
+---@field bAutoWakeUpNeedHavePassager bool
+---@field IgnoreLessTheVelocity bool
+---@field TheVelocity float
+---@field EnableMoveWheelVelocticyCheck bool
+---@field MoveWheelVelocticyCheckThreshold float
+---@field OpenRuningStateCheck bool
+---@field HighSpeedState bool
+---@field SwitchStateCDTime float
+---@field CurSwitchStateCDTimeLeft float
+---@field CantSwitchStateTips int32

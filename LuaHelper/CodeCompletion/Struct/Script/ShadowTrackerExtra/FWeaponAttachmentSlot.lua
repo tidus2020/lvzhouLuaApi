@@ -1,0 +1,2 @@
+---@class FWeaponAttachmentSlot
+---@field TypeSpecificID int32

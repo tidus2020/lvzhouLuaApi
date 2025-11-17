@@ -1,0 +1,4 @@
+---@class UGIFBlueprintLibrary:UBlueprintFunctionLibrary
+---@field SetImageGIFTexture fun(Image:UImage,GIFTexture:UGIFTexture,bMatchSize:bool)
+---@field SetSwitch fun(bOn:bool)
+---@field IsSwitchOn fun():bool

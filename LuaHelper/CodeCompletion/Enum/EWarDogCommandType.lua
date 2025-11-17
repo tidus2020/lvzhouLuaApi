@@ -1,0 +1,21 @@
+---@class EWarDogCommandType
+---@field None int32
+---@field Delivery int32
+---@field StayAlert int32
+---@field ComeBack int32
+---@field SearchDeathBox int32
+---@field AttackNearestEnemy int32
+---@field PoseSwitch int32
+---@field SearchEnemyAtLocation int32
+---@field Interaction int32
+---@field SearchVehicle int32
+---@field FetchSupplies int32
+---@field AlertAndFight int32
+---@field StayAlertAtLocation int32
+---@field FetchSuppliesVoice int32
+---@field FetchSuppliesAndDelivery int32
+---@field SearchAirDropBox int32
+---@field ProtectTeammate int32
+---@field Rescue int32
+---@field SearchEscapeSupplyBox int32
+---@field Evacuate int32

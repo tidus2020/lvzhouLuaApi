@@ -1,0 +1,4 @@
+---@class UEscapeMonsterAnimSerializeComp:UActorComponent
+---@field IsCharLikeMonster bool
+---@field CharLikeMonsterAnimSerializeDataList ULuaArrayHelper
+---@field ZombieMonsterAnimSerializeDataList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_EnterState:UUAESkillAction
+---@field TargetState EPawnState

@@ -1,0 +1,8 @@
+---@class FGameplayTask_UseControlRot_Data
+---@field IsUseControllerRotationPitch bool
+---@field IsUseControllerRotationYaw bool
+---@field IsUseControllerRotationRoll bool
+---@field bDisableFaceRotation bool
+---@field bStopAtTheEndOfThePhase bool
+---@field bWaistFollowingController bool
+---@field MaxDeltaYawBetweenControlAndActor float

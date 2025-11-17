@@ -1,0 +1,29 @@
+---@class UCommonProduceDropItemComponent:UCommonProduceDropItemBaseComponent
+---@field RegisterDropItemToAIWorldVolume:fun(DropItem:AActor)
+---@field GetDropItemStrategySelector:fun():FDropItemStrategySelector
+---@field AddExDropitemToStrategyByMap:fun(ExDropItemMap:ULuaMapHelper)
+---@field AddExDropitemToStrategy:fun(AddItemDataList:FPickUpItemDataList,GenerateItemEntityType:EGenerateItemEntityType)
+---@field AddDroppedCountToHistory:fun(HistoryKey:int64,Category:EDropItemCategory,DroppedCount:int32)
+---@field CheckDropItemHistory:fun(HistoryKey:int64,Category:EDropItemCategory):bool
+---@field GetDropIDByHistoryConfig:fun(Category:EDropItemCategory):int32
+---@field SetDisposableProbabilityOverride:fun(ProbabilityOverride:ULuaMapHelper)
+---@field LoadPerformanceParticle:fun(ParticleType:EDropItemParitcleType)
+---@field AddPerformanceItem:fun(PerformanceInfo:FDropItemPerformanceInfo)
+---@field DropAllItemsImmediately:fun()
+---@field DoDropItemStrategy:fun(DeltaTime:float,InNum:int32)
+---@field SetCustomDropBoxName:fun(BoxName:FString)
+---@field SetDynamicCenterOffset:fun(InDynamicCenterOffset:FVector)
+---@field SetProduceID:fun(InProduceID:int32)
+---@field EndDrop:fun()
+---@field GetDropItemListByProduceID:fun(DropItemActor:AActor,OverrideProduceID:int32,DropItemList:ULuaMapHelper)
+---@field StartDropToBox:fun(DropItemActor:AActor,TombBox:APlayerTombBox,OverrideProduceID:int32)
+---@field StartDrop:fun(DropItemActor:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper,OverrideProduceID:int32,AttachComponent:USceneComponent)
+---@field StartDropBase:fun(DropItemActor:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper)
+---@field StepTime int32
+---@field StepGap float
+---@field OnDropItem ULuaMulticastDelegateOnDropItem
+---@field OnDropIDList ULuaMulticastDelegateOnDropIDList
+---@field OnDropItemToBackpack ULuaMulticastDelegateOnDropItemToBackpack
+---@field StrategySelector FDropItemStrategySelector
+---@field DropItemContexts ULuaArrayHelper
+---@field DropItemHistory FDropItemHistory

@@ -1,0 +1,7 @@
+---@class UBackpackDecalHandle:UBattleItemHandleBase
+---@field DecalMaterial UMaterialInterface
+---@field DecalTexure UTexture
+---@field CoordX int32
+---@field CoordY int32
+---@field bIsFancy bool
+---@field FancyDecalDyeID int32

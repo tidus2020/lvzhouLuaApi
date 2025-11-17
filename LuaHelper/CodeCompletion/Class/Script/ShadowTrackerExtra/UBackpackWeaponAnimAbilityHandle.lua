@@ -1,0 +1,6 @@
+---@class UBackpackWeaponAnimAbilityHandle:UBackpackWeaponAbilityHandle
+---@field OverrideAnimListComponent UClass
+---@field OverrideHorseAnimListComponent UClass
+---@field bNeedReplaceWeapon bool
+---@field bNeedReplaceHorse bool
+---@field LastAnimComp UClass

@@ -1,0 +1,2 @@
+---@class FWeatherParameterCurves_Time
+---@field NightSkyColorBlend UCurveFloat

@@ -1,0 +1,19 @@
+---@class FTombboxDeadEffect
+---@field DefaultStaticMesh UStaticMesh
+---@field DeadBoxSmokeEffect UParticleSystem
+---@field DeadBoxTwinkleEffect UParticleSystem
+---@field DeadBoxTwinkleEffectCustomCullDis float
+---@field DeadBoxEnhancedTwinkleEffect UParticleSystem
+---@field ItemEffect ULuaMapHelper
+---@field DefaultDeadBoxSmokeEffect UParticleSystem
+---@field DefaultDeadBoxTwinkleEffect UParticleSystem
+---@field DefaultDeadBoxEnhancedTwinkleEffect UParticleSystem
+---@field DeadBoxMesh UStaticMesh
+---@field DeadBoxAnimMesh USkeletalMesh
+---@field DeadBoxAnimInstanceClass UClass
+---@field DeadBoxAnimMontage UAnimMontage
+---@field SmokeParticle UParticleSystemComponent
+---@field TwinkleParticle UParticleSystemComponent
+---@field DurableParticle UParticleSystemComponent
+---@field DeadBoxDurableEffect UParticleSystem
+---@field BoxAbiilityID int32

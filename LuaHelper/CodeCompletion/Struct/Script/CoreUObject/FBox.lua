@@ -1,0 +1,4 @@
+---@class FBox
+---@field Min FVector
+---@field Max FVector
+---@field IsValid uint8

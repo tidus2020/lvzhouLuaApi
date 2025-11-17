@@ -1,0 +1,6 @@
+---@class FSwarmJobStateMessage
+---@field Guid FGuid
+---@field State uint8
+---@field Message FString
+---@field ExitCode int32
+---@field RunningTime double

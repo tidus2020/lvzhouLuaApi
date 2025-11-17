@@ -1,0 +1,7 @@
+---@class UAnimNotifyState_CurveMoveMotionWarping:UAnimNotifyState
+---@field SkewWarpTargetAnimTransform FTransform
+---@field WarpTargetName FName
+---@field WarpType ECurveMoveMotionWarpingType
+---@field WarpPointAnimTransform FTransform
+---@field PreviewStaticMesh UStaticMesh
+---@field PreviewStaticMeshTransform FTransform

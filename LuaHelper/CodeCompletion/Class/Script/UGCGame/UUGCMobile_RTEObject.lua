@@ -1,0 +1,16 @@
+---@class UUGCMobile_RTEObject:UObject
+---@field GetOwnerRTEManager:fun():UUGCMobile_RTEManager
+---@field BP_LeaveRuntimeEditor:fun()
+---@field BP_EnterRuntimeEditor:fun()
+---@field BP_UninitRTEObject:fun()
+---@field BP_InitRTEObject:fun()
+---@field HandleInitializeScene:fun(InCenterActor:AActor)
+---@field TickRTEObject:fun(InDeltaTime:float)
+---@field LeaveRuntimeEditor:fun()
+---@field EnterRuntimeEditor:fun()
+---@field UninitRTEObject:fun()
+---@field InitRTEObject:fun(InRTEManager:UUGCMobile_RTEManager,InController:ASTExtraPlayerController)
+---@field bIsRuntimeEditor bool
+---@field OwnerRTEManager UUGCMobile_RTEManager
+---@field OwnerController ASTExtraPlayerController
+---@field CachedActorFunc UUGCM_RTEFunc_Actor

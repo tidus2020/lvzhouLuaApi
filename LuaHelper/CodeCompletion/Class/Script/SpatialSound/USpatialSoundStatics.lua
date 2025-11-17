@@ -1,0 +1,5 @@
+---@class USpatialSoundStatics:UBlueprintFunctionLibrary
+---@field UpdateTransform fun(pComponent:UActorComponent)
+---@field EnableSpatialSoundEngine fun(bEnable:bool)
+---@field EnableRecord fun(bEnable:bool)
+---@field EnableProfile fun(bEnable:bool)

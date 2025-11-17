@@ -1,0 +1,2 @@
+---@class UMaterialExpressionVertexInterpolator:UMaterialExpressionCustomOutput
+---@field Input FExpressionInput

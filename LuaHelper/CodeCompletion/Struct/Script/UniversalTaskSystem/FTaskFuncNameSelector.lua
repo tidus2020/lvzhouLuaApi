@@ -1,0 +1,2 @@
+---@class FTaskFuncNameSelector
+---@field SelectedKeyName FName

@@ -1,0 +1,4 @@
+---@class FSpineAnimationStateMixData
+---@field From FString
+---@field To FString
+---@field Mix float

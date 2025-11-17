@@ -1,0 +1,16 @@
+---@class FWeatherChangeConfig
+---@field StartTimeMin float
+---@field StartTimeMax float
+---@field BlendInTime float
+---@field BlendOutTime float
+---@field DurationTimeMin float
+---@field DurationTimeMax float
+---@field LastWeatherStatus EWeatherStatusType
+---@field LastWeatherAppearTime float
+---@field bUseFixWeatherChangeSequence bool
+---@field WeatherChangeWeights ULuaArrayHelper
+---@field WeatherChangeSequence ULuaArrayHelper
+---@field TimeMultiplier float
+---@field bUseReadyGameStateEnetrAsOriginalTime bool
+---@field bDisableReadyGameStateWeatherTick bool
+---@field bUseRealDateTime bool

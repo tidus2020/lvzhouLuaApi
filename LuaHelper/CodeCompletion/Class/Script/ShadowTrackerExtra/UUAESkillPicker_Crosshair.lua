@@ -1,0 +1,2 @@
+---@class UUAESkillPicker_Crosshair:UUAESkillPicker_ScreenPosition
+---@field bNeedJudgeDSWhenGetLocation bool

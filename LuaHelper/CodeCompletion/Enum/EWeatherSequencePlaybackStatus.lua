@@ -1,0 +1,3 @@
+---@class EWeatherSequencePlaybackStatus
+---@field Paused int32
+---@field Playing int32

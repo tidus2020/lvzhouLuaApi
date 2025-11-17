@@ -1,0 +1,5 @@
+---@class UDynamicReplicateStructFunctionLibrary:UBlueprintFunctionLibrary
+---@field RemovePropertyFromDynamicReplicateList fun(Target:UObject,PropertyName:int32)
+---@field AddPropertyToDynamicReplicateList fun(Target:UObject,PropertyName:int32)
+---@field FDynamicReplicateStructNetUpdate fun(Target:UObject)
+---@field SetFDynamicReplicateStructOwner fun(Struct:FDynamicReplicateStruct,InOwner:UObject)

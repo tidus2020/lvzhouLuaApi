@@ -1,0 +1,1 @@
+---@class BP_Baltic_SM_Fence_rd_door_1_C:BP_UGCMobileDecorationBaseActor_C

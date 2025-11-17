@@ -1,0 +1,4 @@
+---@class UWidgetSkinFactory:UFactory
+---@field BlueprintType EBlueprintType
+---@field ParentClass UClass
+---@field ParentUserWidget UClass

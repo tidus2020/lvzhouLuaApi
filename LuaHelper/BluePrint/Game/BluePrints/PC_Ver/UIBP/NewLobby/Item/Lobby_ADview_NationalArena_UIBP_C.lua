@@ -1,0 +1,8 @@
+---@class Lobby_ADview_NationalArena_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_BG UCanvasPanel
+---@field Common_SkinRoot Common_SkinRoot_C
+---@field Image_BG UImageEx
+---@field ImageEx_NationalArena UImageEx
+---@field ImageEx_NationalArena_Logo UImageEx
+---@field NewButton_BG UNewButton
+---@field Text_NationalArenaTitle UTextBlock

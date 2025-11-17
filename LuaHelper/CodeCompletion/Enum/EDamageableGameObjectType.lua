@@ -1,0 +1,13 @@
+---@class EDamageableGameObjectType
+---@field EDamageableGameObjectType_Player int32
+---@field EDamageableGameObjectType_Monster int32
+---@field EDamageableGameObjectType_Vehicle int32
+---@field EDamageableGameObjectType_Boss int32
+---@field EDamageableGameObjectType_Building int32
+---@field EDamageableGameObjectType_Building_A int32
+---@field EDamageableGameObjectType_Building_B int32
+---@field EDamageableGameObjectType_Building_C int32
+---@field EDamageableGameObjectType_Flammable int32
+---@field EDamageableGameObjectType_BF_Tank int32
+---@field EDamageableGameObjectType_BF_Helicopter int32
+---@field EDamageableGameObjectType_VH_AirBag int32

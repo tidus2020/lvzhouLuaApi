@@ -1,0 +1,2 @@
+---@class ASubWorldActor:AActivityBaseActor
+---@field InsidePlayers ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UGISCondition_HasSkillInitialized_List:UGISObjectCondition
+---@field GetSkillManagerComponent:fun():UUTSkillManagerComponent
+---@field Skills ULuaArrayHelper
+---@field SkillManagerComponentCache UUTSkillManagerComponent

@@ -1,0 +1,4 @@
+---@class ESTExtraHammerSharkInWaterState
+---@field EHSIWS_Air int32
+---@field EHSIWS_Touch int32
+---@field EHSIWS_InWater int32

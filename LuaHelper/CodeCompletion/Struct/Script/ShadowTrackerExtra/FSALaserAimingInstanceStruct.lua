@@ -1,0 +1,2 @@
+---@class FSALaserAimingInstanceStruct
+---@field AimingActor ALaserAimingActor

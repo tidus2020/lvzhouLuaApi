@@ -1,0 +1,9 @@
+---@class ERenderQualityEngine
+---@field VERYSMOOTH int32
+---@field SMOOTH int32
+---@field BALANCE int32
+---@field HIGHDEFINITION int32
+---@field HIGHDEFINITIONPLUS int32
+---@field ULTRAHIGHDEFINITION int32
+---@field ULTIMATEHIGH int32
+---@field NUM int32

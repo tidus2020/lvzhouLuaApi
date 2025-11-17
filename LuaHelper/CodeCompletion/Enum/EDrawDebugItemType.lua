@@ -1,0 +1,6 @@
+---@class EDrawDebugItemType
+---@field DirectionalArrow int32
+---@field Sphere int32
+---@field Line int32
+---@field OnScreenMessage int32
+---@field CoordinateSystem int32

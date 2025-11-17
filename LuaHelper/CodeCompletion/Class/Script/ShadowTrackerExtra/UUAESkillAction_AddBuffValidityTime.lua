@@ -1,0 +1,5 @@
+---@class UUAESkillAction_AddBuffValidityTime:UUAESkillAction
+---@field BuffName FName
+---@field AddLayerCount int32
+---@field SameBuffNameList ULuaArrayHelper
+---@field TargetPicker UUAESkillPicker

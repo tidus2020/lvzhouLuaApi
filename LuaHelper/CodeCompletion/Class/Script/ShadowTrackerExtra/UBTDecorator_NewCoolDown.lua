@@ -1,0 +1,5 @@
+---@class UBTDecorator_NewCoolDown:UBTDecorator_Cooldown
+---@field DoNotCoolDownWhenSubNodeFailed bool
+---@field bEnableInitializeCoolDown bool
+---@field bUseDifficultyLevel bool
+---@field DifficultyCoolDownTimeCfg ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class FHoverInputConfig
+---@field RightInputInterpolation FHoverInputInterpSetting
+---@field ForwardInputInterpolation FHoverInputInterpSetting

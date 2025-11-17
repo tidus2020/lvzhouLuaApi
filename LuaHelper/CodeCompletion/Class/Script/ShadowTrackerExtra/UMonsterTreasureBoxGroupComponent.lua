@@ -1,0 +1,26 @@
+---@class UMonsterTreasureBoxGroupComponent:UGroupSpotSceneComponent
+---@field Update:fun(DeltaTime:float)
+---@field Reset:fun()
+---@field GetMonsterTreasureBoxProbeComponent:fun():UMonsterTreasureBoxProbeComponent
+---@field MonsterTreasureBoxStateChanged:fun(state:EMonsterTreasureBoxState)
+---@field MonsterTreasureBoxBreak:fun(MonsterTreasureBoxName:FString)
+---@field MonsterTreasureBoxActive:fun(MonsterTreasureBoxName:FString)
+---@field MonsterDie_MonsterTreasureBoxGroup:fun(MonsterName:FString)
+---@field CanGeneratorTreaseurBox:fun():bool
+---@field RegisterMonsterSpotSceneComponent:fun(MonsterSpotSceneComponent:UMonsterSpotSceneComponent)
+---@field GeneratorMonsters:fun(MonsterTreasureBoxGroupName:FString)
+---@field GeneratorTreasureBox:fun()
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field WeightValue float
+---@field CurMonsterTreasureBox AMonsterTreasureBox
+---@field OnMonsterDie_MonsterTreasureBoxGroup ULuaMulticastDelegateOnMonsterDie_MonsterTreasureBoxGroup
+---@field OnMonsterTreasureBoxActive ULuaMulticastDelegateOnMonsterTreasureBoxActive
+---@field OnMonsterTreasureBoxBreak ULuaMulticastDelegateOnMonsterTreasureBoxBreak
+---@field CurLiveMonsterNum int32
+---@field CurrentMonsterSpotSceneComponent ULuaArrayHelper
+---@field LastSpawnTime int64
+---@field IsStartGenerateMosnters bool
+---@field CurMonsterRefeshPlanID int32
+---@field MaxLiveMonsterNum int32

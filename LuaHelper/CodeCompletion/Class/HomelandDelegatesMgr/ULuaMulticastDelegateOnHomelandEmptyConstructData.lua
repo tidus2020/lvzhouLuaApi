@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandEmptyConstructData
+---@field Add:fun(Callback:fun(nSeqId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nSeqId:int32),DelegateWrapper:UObject)

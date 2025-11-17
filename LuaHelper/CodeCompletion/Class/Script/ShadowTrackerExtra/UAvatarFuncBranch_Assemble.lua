@@ -1,0 +1,66 @@
+---@class UAvatarFuncBranch_Assemble:UObject
+---@field TryInjectNetRestrictedInfo:fun(InNetAdditionalDataArray:FSyncAdditionDataArray):bool
+---@field ExtractNetRestrictedInfo:fun(InNetInfoStr:FString):ULuaMapHelper
+---@field GetNetRestrictedInfo:fun():FString
+---@field PutonFallbackItem:fun(InFallbackSlot:EAvatarSlotType,InOldItemHandle:UBattleItemHandleBase):bool
+---@field PreFiltHandles:fun(InAvatarHandle:UBackpackAvatarHandle,OutSyncData:FMeshSynData):bool
+---@field GetRestrictedFallbackAvatarID:fun(InTargetSlot:EAvatarSlotType,InAvatarID:int32,InParentID:int32):int32
+---@field GetAssembleInfo:fun(ReturnValue:FAFB_Assemble_Info)
+---@field SetRestrictedMaster:fun(InMasterID:int32)
+---@field ExtractAssembleDynamicMetaInfoByNet:fun()
+---@field ExtractAssembleDynamicMetaInfoByHandleList:fun(InHandleList:ULuaArrayHelper)
+---@field ExtractAssembleDynamicMetaInfo:fun(InMasterAvatarHandle:UBackpackAvatarHandle)
+---@field ExtractAssembleStaticInfoByAvatarIDList:fun(InAvatarIDList:ULuaArrayHelper):FAFB_Assemble_Info
+---@field CheckDefaultRestrictedSlot_AutoCompolete:fun(InTestSlot:EAvatarSlotType)
+---@field CheckDefaultRestrictedSlot_Clear:fun(InTestSlot:EAvatarSlotType)
+---@field CheckAssembleDataConsitency_Dynamic:fun()
+---@field CheckAssembleDataConsitency_Client:fun(InIsCheckDefaultFallback:bool):bool
+---@field CheckAssembleDataConsitency_Server:fun(InIsCheckDefaultFallback:bool):bool
+---@field Static_FetchAvatarAssembleMasterID fun(InAvatarID:int32):int32
+---@field FetchAvatarAssembleMasterID:fun(InAvatarID:int32):int32
+---@field ResetAvatarAssembleInfo:fun()
+---@field RefreshAvatarAssembleInfoByAvatarOp:fun(InTargetAvatarHandle:UBackpackAvatarHandle,InOp:int32)
+---@field IsAssembleRestrictedPrimaryAvatar:fun(InTestAvatarID:int32):bool
+---@field IsAssembleRestrictedAvatar:fun(InTestAvatarID:int32):bool
+---@field IsAvatarHandleCanBeAssembled:fun(InTestAvatarHandle:UBackpackAvatarHandle):bool
+---@field IsAvatarMatchRestrictedMaster:fun(InTestAvatarID:int32):bool
+---@field SetAssembleStaticMetaInfoByAvatarIDList:fun(InAvatarIDList:ULuaArrayHelper):bool
+---@field NextMaster:fun(InNextMasterID:int32)
+---@field IsLockToDisassemblingState:fun():bool
+---@field UnlockDisassemblingState:fun()
+---@field LockToDisassemblingState:fun():bool
+---@field IsLockToAssemblingState:fun():bool
+---@field UnlockAssemblingState:fun(InIsCheckDefaultFallback:bool)
+---@field LockToAssemblingState:fun():bool
+---@field UnlockDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason)
+---@field LockDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason):bool
+---@field IsSyncLoadResPermitted:fun():bool
+---@field ReleaseFuncBranch:fun(InOwnerCAC:UCharacterAvatarComponent)
+---@field InitFuncBranch:fun(InOwnerCAC:UCharacterAvatarComponent)
+---@field bOverride_InitFuncBranch bool
+---@field bOverride_ReleaseFuncBranch bool
+---@field bOverride_IsSyncLoadResPermitted bool
+---@field bOverride_NextMaster bool
+---@field bOverride_IsAvatarHandleCanBeAssembled bool
+---@field bOverride_RefreshAvatarAssembleInfoByAvatarOp bool
+---@field bOverride_CheckAssembleDataConsitency_Server bool
+---@field bOverride_CheckAssembleDataConsitency_Client bool
+---@field bOverride_CheckDefaultRestrictedSlot_Clear bool
+---@field bOverride_CheckDefaultRestrictedSlot_AutoCompolete bool
+---@field bOverride_ExtractAssembleStaticInfoByAvatarIDList bool
+---@field bOverride_ExtractAssembleDynamicMetaInfo bool
+---@field bOverride_ExtractAssembleDynamicMetaInfoByNet bool
+---@field bOverride_GetRestrictedFallbackAvatarID bool
+---@field bOverride_PreFiltHandles bool
+---@field bOverride_PutonFallbackItem bool
+---@field bBlockIfChildItemIsRestricted bool
+---@field DefaultAssembleRestrictedSlotList ULuaArrayHelper
+---@field OwnerCAC UCharacterAvatarComponent
+---@field AssembledAvatarToMasterIDMap ULuaMapHelper
+---@field CurEquipingAssembleInfo FAFB_Assemble_Info
+---@field LastAssembleInfo FAFB_Assemble_Info
+---@field bAssembling bool
+---@field bDisassembling bool
+---@field bLockDisuseReason bool
+---@field LockedDisuseReason EBattleItemDisuseReason
+---@field bJumpFallback bool

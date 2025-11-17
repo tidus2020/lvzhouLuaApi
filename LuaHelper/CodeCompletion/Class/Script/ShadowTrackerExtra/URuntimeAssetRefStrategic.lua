@@ -1,0 +1,5 @@
+---@class URuntimeAssetRefStrategic:UAssetRefStrategicBase
+---@field HandleAvatarAsyncLoadFinished:fun(AssetRefList:ULuaArrayHelper)
+---@field CacheAvatarAssetMinDeviceLevel int32
+---@field WhiteListGameModes ULuaArrayHelper
+---@field AssetCacheTime ULuaMapHelper

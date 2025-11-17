@@ -1,0 +1,8 @@
+---@class UFailEffectHandle:UBattleItemHandleBase
+---@field stMesh UStaticMesh
+---@field skMesh USkeletalMesh
+---@field stMeshLod00 UStaticMesh
+---@field skMeshLod00 USkeletalMesh
+---@field DurableParticle UParticleSystem
+---@field DurableParticleSocketName FName
+---@field DurableParticleTrans FTransform

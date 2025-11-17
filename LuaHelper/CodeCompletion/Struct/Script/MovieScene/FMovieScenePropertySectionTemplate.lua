@@ -1,0 +1,2 @@
+---@class FMovieScenePropertySectionTemplate
+---@field PropertyData FMovieScenePropertySectionData

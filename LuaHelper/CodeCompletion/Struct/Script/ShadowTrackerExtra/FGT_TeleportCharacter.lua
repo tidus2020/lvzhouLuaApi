@@ -1,0 +1,7 @@
+---@class FGT_TeleportCharacter
+---@field Character ASTExtraBaseCharacter
+---@field TargetLocation FVector
+---@field bTargetRotation bool
+---@field TargetRotation FRotator
+---@field PreLoadLevelRadius float
+---@field param FString

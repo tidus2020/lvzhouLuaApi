@@ -1,0 +1,1 @@
+---@class BP_Other_Shield_BattleItemHandle_SK_WEP_FlashShield_ZHG_Lobby_C:UBackpackWeaponHandle

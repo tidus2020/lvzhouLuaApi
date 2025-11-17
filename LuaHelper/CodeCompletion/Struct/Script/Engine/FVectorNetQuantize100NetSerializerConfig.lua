@@ -1,0 +1,1 @@
+---@class FVectorNetQuantize100NetSerializerConfig

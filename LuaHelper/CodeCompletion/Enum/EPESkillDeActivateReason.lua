@@ -1,0 +1,6 @@
+---@class EPESkillDeActivateReason
+---@field E_PESKILL_DeActivateReason_Normal int32
+---@field E_PESKILL_DeActivateReason_Interrupt int32
+---@field E_PESKILL_DeActivateReason_Cancel int32
+---@field E_PESKILL_DeActivateReason_Disable int32
+---@field E_PESKILL_DeActivateReason_Unknown int32

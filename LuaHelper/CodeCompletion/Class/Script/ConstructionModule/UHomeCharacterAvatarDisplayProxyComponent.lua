@@ -1,0 +1,4 @@
+---@class UHomeCharacterAvatarDisplayProxyComponent:UHomeAvatarDisplayProxyComponent
+---@field PutOnLogic:fun(InBackpackAvatarHandle:UBackpackAvatarHandle)
+---@field ApplyAllDisplayOption:fun()
+---@field ExcludeAvatarSlotList ULuaArrayHelper

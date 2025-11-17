@@ -1,0 +1,3 @@
+---@class FNearDeathParamsModifyData
+---@field RescueOtherDuration float
+---@field CurveLayeredDeathInterval UCurveFloat

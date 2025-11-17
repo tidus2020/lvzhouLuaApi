@@ -1,0 +1,5 @@
+---@class FBatchRuleNewFPPAnimData
+---@field AnimType ECharacterNewFPPAnimType
+---@field AnimTypeIndex uint8
+---@field AnimTypeName FName
+---@field bUseBaseAnimInstead bool

@@ -1,0 +1,3 @@
+---@class UGameplayTask_ClaimResource:UGameplayTask
+---@field ClaimResources fun(InTaskOwner:TScriptInterface,ResourceClasses:ULuaArrayHelper,Priority:uint8,TaskInstanceName:FName):UGameplayTask_ClaimResource
+---@field ClaimResource fun(InTaskOwner:TScriptInterface,ResourceClass:UClass,Priority:uint8,TaskInstanceName:FName):UGameplayTask_ClaimResource

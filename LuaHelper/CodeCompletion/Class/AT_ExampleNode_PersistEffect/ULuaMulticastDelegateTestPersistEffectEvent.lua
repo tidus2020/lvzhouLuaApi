@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTestPersistEffectEvent
+---@field Add:fun(Callback:fun(PersistEffectEvent:EGT_TestPersistEffectEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PersistEffectEvent:EGT_TestPersistEffectEvent),DelegateWrapper:UObject)

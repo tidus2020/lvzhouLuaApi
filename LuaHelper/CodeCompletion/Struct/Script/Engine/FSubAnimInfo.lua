@@ -1,0 +1,8 @@
+---@class FSubAnimInfo
+---@field OwnerAnimInstance UAnimInstance
+---@field SubAnimInstanceOriginClass UClass
+---@field SubInstanceSlotName FName
+---@field SubInstanceSlotBlendTime float
+---@field bNeedCacheSubAnimInstances bool
+---@field MaxCacheSubInstanceCount int32
+---@field CachedSubAnimInstances ULuaMapHelper

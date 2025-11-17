@@ -1,0 +1,4 @@
+---@class FAIStatEmoteInfo
+---@field EmoteID int32
+---@field EmoteName FString
+---@field bCanFollow bool

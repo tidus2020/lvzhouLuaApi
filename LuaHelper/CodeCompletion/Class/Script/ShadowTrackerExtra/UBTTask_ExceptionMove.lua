@@ -1,0 +1,3 @@
+---@class UBTTask_ExceptionMove:UBTTask_BlackboardBase
+---@field RandomMoveTime FVector2D
+---@field RandomDirAngle float

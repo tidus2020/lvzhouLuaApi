@@ -1,0 +1,4 @@
+---@class FMainSlotItemData
+---@field PickUpGlobalDataTableRow FPickUpGlobalDataTableRow
+---@field WeaponDataTableRow FWeaponDataTableRow
+---@field TargetActor AActor

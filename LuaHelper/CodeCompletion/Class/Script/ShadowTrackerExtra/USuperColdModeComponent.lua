@@ -1,0 +1,2 @@
+---@class USuperColdModeComponent:UGameModeBaseComponent
+---@field RespawnItemConfigList ULuaArrayHelper

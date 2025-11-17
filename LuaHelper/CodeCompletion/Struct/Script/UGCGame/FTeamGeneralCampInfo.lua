@@ -1,0 +1,3 @@
+---@class FTeamGeneralCampInfo
+---@field TeamID int32
+---@field CampID int32

@@ -1,0 +1,4 @@
+---@class UUAESkillAction_Log:UUAESkillAction
+---@field UndoAction_Internal:fun()
+---@field LogString FString
+---@field bPrintEnd bool

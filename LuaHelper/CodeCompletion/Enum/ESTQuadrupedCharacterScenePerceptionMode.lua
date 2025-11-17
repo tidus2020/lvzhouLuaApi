@@ -1,0 +1,5 @@
+---@class ESTQuadrupedCharacterScenePerceptionMode
+---@field None int32
+---@field HighlightAlertPos int32
+---@field HighlightSearchEnemyPos int32
+---@field HighlightItem int32

@@ -1,0 +1,11 @@
+---@class UAutomatedLevelSequenceCapture:UMovieSceneCapture
+---@field LevelSequenceAsset FSoftObjectPath
+---@field bUseCustomStartFrame bool
+---@field StartFrame int32
+---@field bUseCustomEndFrame bool
+---@field EndFrame int32
+---@field WarmUpFrameCount int32
+---@field DelayBeforeWarmUp float
+---@field BurnInOptions ULevelSequenceBurnInOptions
+---@field bWriteEditDecisionList bool
+---@field LevelSequenceActor ALevelSequenceActor

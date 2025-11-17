@@ -1,0 +1,2 @@
+---@class UUGCMeshToAnimListDataAsset:UDataAsset
+---@field MeshToAnimDataList ULuaMapHelper

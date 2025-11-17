@@ -1,0 +1,4 @@
+---@class UMusicMatchComp:UActorComponent
+---@field UpdateMatch:fun()
+---@field sockobj UCustomSocketObject
+---@field uisock FChildPendingActiveObject

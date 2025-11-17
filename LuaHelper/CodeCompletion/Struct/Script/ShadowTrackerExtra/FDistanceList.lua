@@ -1,0 +1,2 @@
+---@class FDistanceList
+---@field DistanceList ULuaArrayHelper

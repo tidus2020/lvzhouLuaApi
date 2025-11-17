@@ -1,0 +1,2 @@
+---@class FLuaSetHelperV2
+---@field Property USetProperty

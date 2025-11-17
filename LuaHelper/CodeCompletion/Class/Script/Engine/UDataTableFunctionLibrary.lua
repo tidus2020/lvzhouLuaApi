@@ -1,0 +1,5 @@
+---@class UDataTableFunctionLibrary:UBlueprintFunctionLibrary
+---@field FillDataTableFromCSVString fun(DataTable:UDataTable,CSVString:FString):bool
+---@field GetDataTableRowFromName fun(Table:UDataTable,RowName:FName,OutRow:FTableRowBase):bool,FTableRowBase
+---@field GetDataTableRowNames fun(Table:UDataTable,OutRowNames:ULuaArrayHelper):ULuaArrayHelper
+---@field EvaluateCurveTableRow fun(CurveTable:UCurveTable,RowName:FName,InXY:float,OutResult:EEvaluateCurveTableResult,OutXY:float,ContextString:FString):EEvaluateCurveTableResult:float

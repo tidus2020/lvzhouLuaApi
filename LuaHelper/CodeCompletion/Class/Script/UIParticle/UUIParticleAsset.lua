@@ -1,0 +1,2 @@
+---@class UUIParticleAsset:UObject
+---@field Emitters ULuaArrayHelper

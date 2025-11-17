@@ -1,0 +1,3 @@
+---@class UUAESkillAction_RepBlaceboardV:USTExtraBuffAction
+---@field Key FUAEBlackboardKeySelector
+---@field Type EUAEBlackboardType

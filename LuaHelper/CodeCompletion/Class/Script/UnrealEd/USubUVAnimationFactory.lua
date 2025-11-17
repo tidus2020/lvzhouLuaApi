@@ -1,0 +1,2 @@
+---@class USubUVAnimationFactory:UFactory
+---@field InitialTexture UTexture2D

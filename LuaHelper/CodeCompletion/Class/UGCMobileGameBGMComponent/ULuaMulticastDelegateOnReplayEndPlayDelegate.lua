@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReplayEndPlayDelegate
+---@field Add:fun(Callback:fun(isPause:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(isPause:bool),DelegateWrapper:UObject)

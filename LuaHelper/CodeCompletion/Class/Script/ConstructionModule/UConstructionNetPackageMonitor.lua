@@ -1,0 +1,12 @@
+---@class UConstructionNetPackageMonitor:UObject
+---@field Report:fun(handle:FPackageHandle):FPackageHandle
+---@field Flush:fun()
+---@field ReleasePackage:fun(handle:FPackageHandle):FPackageHandle
+---@field GetTransferPackageSeqId:fun(nHomeId:int64,nSequenceId:int32):int32
+---@field DisposePackage:fun(nSequenceId:int32)
+---@field CreatePackage:fun(eOperation:ECNP_Operation_Type,nHomeId:int64,nPlayerId:int64,eTarget:ECNP_Target_Type,nTransferSequenceId:int32):int32
+---@field m_nNextSequenceId int32
+---@field m_nCurrentCheckTime int32
+---@field m_nLastCheckTime int32
+---@field m_lstPackageHandls ULuaArrayHelper
+---@field m_fNetworkCompensationTime float

@@ -1,0 +1,32 @@
+---@class UTextBlock:UTextLayoutWidget
+---@field TextBlockTextChangeDelegate__DelegateSignature:fun(TextChanged:FText)
+---@field SetText:fun(InText:FText)
+---@field GetLocalText:fun():FText
+---@field GetText:fun():FText
+---@field SetMutiEllipsisText:fun(InMutiEllipsisText:bool)
+---@field SetWrapTextAt:fun(InWrapTextAt:float)
+---@field SetAutoEllipsisText:fun(InAutoEllipsisText:bool)
+---@field SetMinDesiredWidth:fun(InMinDesiredWidth:float)
+---@field SetNeedVerticalJustificationWhenOverflow:fun(InEnable:bool)
+---@field SetVerticalJustification:fun(InJustification:ETextVerticalJustify)
+---@field SetJustification:fun(InJustification:ETextJustify)
+---@field SetFont:fun(InFontInfo:FSlateFontInfo)
+---@field SetShadowOffset:fun(InShadowOffset:FVector2D)
+---@field SetShadowColorAndOpacity:fun(InShadowColorAndOpacity:FLinearColor)
+---@field SetOpacity:fun(InOpacity:float)
+---@field SetColorRGBStr:fun(HexString:FString)
+---@field SetColorAndOpacity:fun(InColorAndOpacity:FSlateColor)
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field ColorAndOpacity FSlateColor
+---@field ColorAndOpacityDelegate ULuaDelegateColorAndOpacityDelegate
+---@field Font FSlateFontInfo
+---@field ShadowOffset FVector2D
+---@field ShadowColorAndOpacity FLinearColor
+---@field ShadowColorAndOpacityDelegate ULuaDelegateShadowColorAndOpacityDelegate
+---@field MinDesiredWidth float
+---@field AutoEllipsisText bool
+---@field MutiEllipsisText bool
+---@field MutiEllipsisLine int32
+---@field bWrapWithInvalidationPanel bool
+---@field OnTextBlockTextChangeDelegate ULuaMulticastDelegateOnTextBlockTextChangeDelegate

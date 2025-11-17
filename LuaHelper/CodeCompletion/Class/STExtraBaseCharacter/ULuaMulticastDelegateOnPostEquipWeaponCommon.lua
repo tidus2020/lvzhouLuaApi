@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostEquipWeaponCommon
+---@field Add:fun(Callback:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon),DelegateWrapper:UObject)

@@ -1,0 +1,20 @@
+---@class UTriggerAction_RefreshSupply:UTriggerAction
+---@field OnGameModeStateChanged:fun(GameModeStateName:FName)
+---@field OnGotoFightingState:fun()
+---@field BattleItemTabPath FString
+---@field CookedSpotFile FString
+---@field SpotGroupType ESpotGroupType
+---@field SpotTypeProperty ULuaArrayHelper
+---@field TipsID int32
+---@field RefreshInterval float
+---@field PerFrameSpawn int32
+---@field PipedHandles ULuaArrayHelper
+---@field SpawnItemCfg FSpawnItemCfg
+---@field MySpotDatas ULuaArrayHelper
+---@field TimeElapse float
+---@field CurSpawnIndex int32
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize
+---@field CustomNetCullDis float
+---@field bInited bool
+---@field bForceStop bool

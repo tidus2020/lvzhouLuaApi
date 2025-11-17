@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnModifyTip
+---@field Add:fun(Callback:fun(OriginalTip:FText,ReturnValue:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OriginalTip:FText,ReturnValue:FText),DelegateWrapper:UObject)

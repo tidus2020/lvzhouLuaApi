@@ -1,0 +1,3 @@
+---@class UBlackboardKeyType_NativeEnum:UBlackboardKeyType
+---@field EnumName FString
+---@field EnumType UEnum

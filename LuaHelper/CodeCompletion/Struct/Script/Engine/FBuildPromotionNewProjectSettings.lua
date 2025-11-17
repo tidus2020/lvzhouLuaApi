@@ -1,0 +1,3 @@
+---@class FBuildPromotionNewProjectSettings
+---@field NewProjectFolderOverride FDirectoryPath
+---@field NewProjectNameOverride FString

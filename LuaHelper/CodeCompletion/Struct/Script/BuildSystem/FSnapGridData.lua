@@ -1,0 +1,3 @@
+---@class FSnapGridData
+---@field GridTransform FTransform
+---@field Extent FVector

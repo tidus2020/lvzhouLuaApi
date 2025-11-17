@@ -1,0 +1,2 @@
+---@class FActiveHapticFeedbackEffect
+---@field HapticEffect UHapticFeedbackEffect_Base

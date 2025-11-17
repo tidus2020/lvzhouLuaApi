@@ -1,0 +1,5 @@
+---@class FCustomSightMaterialConfig
+---@field color int32
+---@field type int32
+---@field bEnableCustomColor bool
+---@field CustomColor FLinearColor

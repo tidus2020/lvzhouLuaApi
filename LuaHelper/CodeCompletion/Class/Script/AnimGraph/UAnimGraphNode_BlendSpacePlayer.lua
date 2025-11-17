@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BlendSpacePlayer:UAnimGraphNode_BlendSpaceBase
+---@field Node FAnimNode_BlendSpacePlayer

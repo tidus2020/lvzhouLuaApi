@@ -1,0 +1,8 @@
+---@class FEngineServicePong
+---@field CurrentLevel FString
+---@field EngineVersion int32
+---@field HasBegunPlay bool
+---@field InstanceId FGuid
+---@field InstanceType FString
+---@field SessionId FGuid
+---@field WorldTimeSeconds float

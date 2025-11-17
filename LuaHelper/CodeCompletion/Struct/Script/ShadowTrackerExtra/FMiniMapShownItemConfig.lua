@@ -1,0 +1,8 @@
+---@class FMiniMapShownItemConfig
+---@field UniqueID int32
+---@field ItemType ECommMiniMapItemType
+---@field ItemTemplateId int32
+---@field ItemNumber int32
+---@field BindRefreshFunctionName FName
+---@field BindInitFunctionName FName
+---@field WaitForTriggerRefresh bool

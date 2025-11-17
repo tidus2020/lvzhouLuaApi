@@ -1,0 +1,4 @@
+---@class FSetMoveableStruct
+---@field ExtraPlayerController ASTExtraPlayerController
+---@field PassTime float
+---@field bHasSetValue bool

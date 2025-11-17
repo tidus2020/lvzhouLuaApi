@@ -1,0 +1,2 @@
+---@class UGSListener_OnSetPlayerMarker:USTNewbieGuideSuccessListenerBase
+---@field OnSetPlayerMarker:fun(Loc:FVector)

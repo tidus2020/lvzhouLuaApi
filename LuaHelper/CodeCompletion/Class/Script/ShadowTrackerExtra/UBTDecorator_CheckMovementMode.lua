@@ -1,0 +1,4 @@
+---@class UBTDecorator_CheckMovementMode:UBTDecorator
+---@field ActorBBK FBlackboardKeySelector
+---@field MovementMode EMovementMode
+---@field CustomMovementMode uint8

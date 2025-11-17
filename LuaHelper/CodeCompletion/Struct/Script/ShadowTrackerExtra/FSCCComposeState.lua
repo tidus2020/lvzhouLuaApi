@@ -1,0 +1,5 @@
+---@class FSCCComposeState
+---@field TemporaryScoppingValue bool
+---@field IgnoreIfAutoSpringInEnter bool
+---@field FailResult EConditionNodeResult
+---@field ComposeState ULuaArrayHelper

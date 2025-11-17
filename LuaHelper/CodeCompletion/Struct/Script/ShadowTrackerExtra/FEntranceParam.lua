@@ -1,0 +1,4 @@
+---@class FEntranceParam
+---@field EntranceID FName
+---@field ModeID uint64
+---@field MainModeID int32

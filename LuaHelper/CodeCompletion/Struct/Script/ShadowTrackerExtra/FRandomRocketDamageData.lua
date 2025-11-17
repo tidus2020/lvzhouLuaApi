@@ -1,0 +1,8 @@
+---@class FRandomRocketDamageData
+---@field MinDamage float
+---@field MaxDamage float
+---@field ExplosionRadius float
+---@field explosionOffset FVector
+---@field Explosion UParticleSystem
+---@field DestroyAkEvent UAkAudioEvent
+---@field DamageTypeClass UClass

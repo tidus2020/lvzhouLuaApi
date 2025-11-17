@@ -1,0 +1,41 @@
+---@class UScrollBox:UPanelWidget
+---@field ScrollWidgetIntoView:fun(WidgetToFind:UWidget,AnimateScroll:bool,ScrollDestination:EDescendantScrollDestination)
+---@field StopScroll:fun()
+---@field ScrollToEnd:fun()
+---@field ScrollToStart:fun()
+---@field GetScrollOffset:fun():float
+---@field SetScrollOffset:fun(NewScrollOffset:float)
+---@field IsLargerThanContentSize:fun():bool
+---@field IsReachEnd:fun():bool
+---@field SetDragListScrollEnabled:fun(InDragListScrollEnabled:bool)
+---@field SetScrollPrecise:fun(InScrollPrecise:bool)
+---@field SetScrollEnabled:fun(InScrollEnabled:bool)
+---@field SetOverscrollLooseness:fun(v:float)
+---@field GetCacheOverscrollOffset:fun():float
+---@field SetAllowOverscroll:fun(NewAllowOverscroll:bool)
+---@field SetAlwaysShowScrollbar:fun(NewAlwaysShowScrollbar:bool)
+---@field SetScrollbarThickness:fun(NewScrollbarThickness:FVector2D)
+---@field SetScrollBarVisibility:fun(NewScrollBarVisibility:ESlateVisibility)
+---@field SetOrientation:fun(NewOrientation:EOrientation)
+---@field OnTouchFinishEvent__DelegateSignature:fun()
+---@field OnUserScrolledEvent__DelegateSignature:fun(CurrentOffset:float)
+---@field WidgetStyle FScrollBoxStyle
+---@field WidgetBarStyle FScrollBarStyle
+---@field OverscrollLooseness float
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field BarStyle_DEPRECATED USlateWidgetStyleAsset
+---@field Orientation EOrientation
+---@field ScrollBarVisibility ESlateVisibility
+---@field ConsumeMouseWheel EConsumeMouseWheel
+---@field ScrollbarThickness FVector2D
+---@field AlwaysShowScrollbar bool
+---@field AllowOverscroll bool
+---@field NavigationDestination EDescendantScrollDestination
+---@field NavigationScrollPadding float
+---@field bAllowRightClickDragScrolling bool
+---@field bScrollEnabled bool
+---@field bPreciseScroll bool
+---@field bDisableDragListScroll bool
+---@field OnUserScrolled ULuaMulticastDelegateOnUserScrolled
+---@field OnUserScrolledUnused ULuaMulticastDelegateOnUserScrolledUnused
+---@field OnTouchFinish ULuaMulticastDelegateOnTouchFinish

@@ -1,0 +1,12 @@
+---@class FRootCurveDataConfig
+---@field UniqueConfigName FName
+---@field MontageToPlayList ULuaArrayHelper
+---@field RootPositionCurve UCurveVector
+---@field RootRotationCurve UCurveVector
+---@field RootScaleCurve UCurveVector
+---@field CallbackStr FString
+---@field CurveEvent ULuaArrayHelper
+---@field CurveModifier_Axis FVector
+---@field AccumulateTimer_Rate float
+---@field bIsWorldTransform bool
+---@field bIsCompareWithFirstFrame bool

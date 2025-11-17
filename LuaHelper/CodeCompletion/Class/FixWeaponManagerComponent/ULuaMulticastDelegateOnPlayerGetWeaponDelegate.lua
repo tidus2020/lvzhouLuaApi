@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerGetWeaponDelegate
+---@field Add:fun(Callback:fun(Weapon:ASTExtraShootWeapon),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Weapon:ASTExtraShootWeapon),DelegateWrapper:UObject)

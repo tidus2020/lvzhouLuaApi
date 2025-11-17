@@ -1,0 +1,6 @@
+---@class FGameplayTagQuery
+---@field TokenStreamVersion int32
+---@field TagDictionary ULuaArrayHelper
+---@field QueryTokenStream ULuaArrayHelper
+---@field UserDescription FString
+---@field AutoDescription FString

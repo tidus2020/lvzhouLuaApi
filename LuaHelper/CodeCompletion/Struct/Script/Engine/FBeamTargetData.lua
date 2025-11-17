@@ -1,0 +1,3 @@
+---@class FBeamTargetData
+---@field TargetName FName
+---@field TargetPercentage float

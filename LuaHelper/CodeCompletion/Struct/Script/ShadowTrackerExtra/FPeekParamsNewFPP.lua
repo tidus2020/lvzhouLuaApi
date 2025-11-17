@@ -1,0 +1,10 @@
+---@class FPeekParamsNewFPP
+---@field LeftMaxAngle float
+---@field RightMaxAngle float
+---@field LeftMaxOffset float
+---@field RightMaxOffset float
+---@field LeftMaxCameraOffset FVector
+---@field RightMaxCameraOffset FVector
+---@field LeftMaxCameraRotator float
+---@field RightMaxCameraRotator float
+---@field EffectCurve UCurveFloat

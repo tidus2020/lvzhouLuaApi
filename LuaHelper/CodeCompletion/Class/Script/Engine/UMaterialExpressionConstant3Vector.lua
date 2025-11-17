@@ -1,0 +1,2 @@
+---@class UMaterialExpressionConstant3Vector:UMaterialExpression
+---@field Constant FLinearColor

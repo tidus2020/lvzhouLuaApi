@@ -1,0 +1,2 @@
+---@class FSALaunchMove
+---@field SpeedCurve UCurveFloat

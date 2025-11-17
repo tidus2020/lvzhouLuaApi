@@ -1,0 +1,2 @@
+---@class UMovieSceneSignedObject:UObject
+---@field Signature FGuid

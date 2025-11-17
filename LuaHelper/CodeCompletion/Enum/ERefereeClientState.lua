@@ -1,0 +1,7 @@
+---@class ERefereeClientState
+---@field None int32
+---@field IsInFreeViewMode int32
+---@field IsInForceTPPMode int32
+---@field IsInTPPFreeFollowMode int32
+---@field IsEnableVehicleMode int32
+---@field OpenningEntireMap int32

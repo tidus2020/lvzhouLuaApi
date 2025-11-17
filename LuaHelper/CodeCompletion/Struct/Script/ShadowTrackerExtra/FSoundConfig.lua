@@ -1,0 +1,5 @@
+---@class FSoundConfig
+---@field TransDist float
+---@field bSetBlackboardValue bool
+---@field BlackboardNameList ULuaArrayHelper
+---@field FilterClass UClass

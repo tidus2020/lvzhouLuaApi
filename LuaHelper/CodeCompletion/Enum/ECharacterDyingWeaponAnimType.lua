@@ -1,0 +1,5 @@
+---@class ECharacterDyingWeaponAnimType
+---@field CharDyingWeaponAnim_Move int32
+---@field CharDyingWeaponAnim_Aim int32
+---@field CharDyingWeaponAnim_Switch int32
+---@field CharDyingWeaponAnim_MAX int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUActorStateLeave
+---@field Add:fun(Callback:fun(StateType:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StateType:int32),DelegateWrapper:UObject)

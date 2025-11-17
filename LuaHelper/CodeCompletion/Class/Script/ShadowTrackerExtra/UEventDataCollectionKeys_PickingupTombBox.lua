@@ -1,0 +1,7 @@
+---@class UEventDataCollectionKeys_PickingupTombBox:UEventDataCollectionKeys
+---@field GetBoxName fun(ReturnValue:FString)
+---@field GetItemCount fun(ReturnValue:FString)
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetItemCounts fun(ReturnValue:FString)
+---@field GetItemIds fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

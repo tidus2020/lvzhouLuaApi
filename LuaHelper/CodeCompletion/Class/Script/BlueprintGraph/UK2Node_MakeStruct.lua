@@ -1,0 +1,2 @@
+---@class UK2Node_MakeStruct:UK2Node_StructMemberSet
+---@field bMadeAfterOverridePinRemoval bool

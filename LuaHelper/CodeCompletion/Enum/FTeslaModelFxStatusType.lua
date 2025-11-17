@@ -1,0 +1,3 @@
+---@class FTeslaModelFxStatusType
+---@field UnFinished int32
+---@field Finished int32

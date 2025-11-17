@@ -1,0 +1,2 @@
+---@class FUGCMBitfieldSerializerConfig
+---@field BitMask uint8

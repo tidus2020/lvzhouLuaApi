@@ -1,0 +1,3 @@
+---@class UUNGCondition_EntiremapExUIGuide:USTNewbieGuideConditionBase
+---@field OnGuideMapExUI:fun(iMapExUIType:int32)
+---@field MapExUITypeSetting EMapExUIType

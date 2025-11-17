@@ -1,0 +1,3 @@
+---@class FUIStyleWidgetUnloadNameFlow
+---@field UID uint64
+---@field UnLoadUIStyleWidgetNameList ULuaArrayHelper

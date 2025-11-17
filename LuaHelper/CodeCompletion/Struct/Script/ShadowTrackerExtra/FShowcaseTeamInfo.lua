@@ -1,0 +1,3 @@
+---@class FShowcaseTeamInfo
+---@field TeamName FString
+---@field TeamLogoID FString

@@ -1,0 +1,2 @@
+---@class UCarRacingFunctionLibrary:UBlueprintFunctionLibrary
+---@field TeleportActor fun(InActor:AActor,InLocation:FVector,InRotation:FRotator)

@@ -1,0 +1,2 @@
+---@class UK2Node_SwitchInteger:UK2Node_Switch
+---@field StartIndex int32

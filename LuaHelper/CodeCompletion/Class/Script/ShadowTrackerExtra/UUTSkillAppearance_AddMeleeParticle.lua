@@ -1,0 +1,7 @@
+---@class UUTSkillAppearance_AddMeleeParticle:UUTSkillAppearance_MeleeAttackBase
+---@field NeedRotateParFromAnim bool
+---@field ParticlePlayOnlyOnAutonomous bool
+---@field AudioPlayOnlyOnAutonomous bool
+---@field AttackDirRotOffset FRotator
+---@field ParScale FVector
+---@field IsShowDebug bool

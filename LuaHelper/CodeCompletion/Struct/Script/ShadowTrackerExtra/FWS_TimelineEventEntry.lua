@@ -1,0 +1,3 @@
+---@class FWS_TimelineEventEntry
+---@field Time float
+---@field EventFunc FWS_TimelineEventFunc

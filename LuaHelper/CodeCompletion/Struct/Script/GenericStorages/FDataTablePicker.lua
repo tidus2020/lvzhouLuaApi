@@ -1,0 +1,2 @@
+---@class FDataTablePicker
+---@field DataTable UDataTable

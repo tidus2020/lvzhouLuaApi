@@ -1,0 +1,2 @@
+---@class UBatchOperationCommandlet:UBatchOperationObject
+---@field Content UBatchOperationSetObject

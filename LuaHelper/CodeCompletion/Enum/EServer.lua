@@ -1,0 +1,5 @@
+---@class EServer
+---@field INTERNAL int32
+---@field EXTERNAL int32
+---@field CUSTOMIZE int32
+---@field COUNT int32

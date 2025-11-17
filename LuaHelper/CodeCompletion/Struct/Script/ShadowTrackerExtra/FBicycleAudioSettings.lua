@@ -1,0 +1,7 @@
+---@class FBicycleAudioSettings
+---@field PedalEvent UAkAudioEvent
+---@field JumpEvent UAkAudioEvent
+---@field MinSpeedInKm float
+---@field MinPedalSpeed float
+---@field PedalSpeedRTPC_Name FString
+---@field PedalAudioTimeOut float

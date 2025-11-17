@@ -1,0 +1,5 @@
+---@class ESlateBrushDrawType
+---@field NoDrawType int32
+---@field Box int32
+---@field Border int32
+---@field Image int32

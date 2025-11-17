@@ -1,0 +1,4 @@
+---@class BP_UGC_MobPawn_Generic_Passive_C:BP_UGC_GenericMobPawn_Base_C
+---@field UserConstructionScript:fun()
+---@field HitBox UCapsuleComponent
+---@field SK_CH_UGC_Titan_weapon UStaticMeshComponent

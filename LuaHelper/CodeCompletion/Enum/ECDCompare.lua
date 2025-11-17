@@ -1,0 +1,4 @@
+---@class ECDCompare
+---@field CDC_Bigger int32
+---@field CDC_Equal int32
+---@field CDC_Smaller int32

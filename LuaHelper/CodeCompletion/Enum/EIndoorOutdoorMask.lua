@@ -1,0 +1,6 @@
+---@class EIndoorOutdoorMask
+---@field IOM_NONE int32
+---@field IOM_INDOOR int32
+---@field IOM_OUTDOOR int32
+---@field IOM_BOTH int32
+---@field IOM_MAX int32

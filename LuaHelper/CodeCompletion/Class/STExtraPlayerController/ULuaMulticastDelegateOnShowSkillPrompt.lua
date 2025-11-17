@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowSkillPrompt
+---@field Add:fun(Callback:fun(IsShowPrompt:bool,LastTime:float,PromptText:FString,TotalTime:float,bIsSkill:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsShowPrompt:bool,LastTime:float,PromptText:FString,TotalTime:float,bIsSkill:bool),DelegateWrapper:UObject)

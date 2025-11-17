@@ -1,0 +1,11 @@
+---@class UVRNotificationsComponent:UActorComponent
+---@field VRNotificationsDelegate__DelegateSignature:fun()
+---@field HMDTrackingInitializingAndNeedsHMDToBeTrackedDelegate ULuaMulticastDelegateHMDTrackingInitializingAndNeedsHMDToBeTrackedDelegate
+---@field HMDTrackingInitializedDelegate ULuaMulticastDelegateHMDTrackingInitializedDelegate
+---@field HMDRecenteredDelegate ULuaMulticastDelegateHMDRecenteredDelegate
+---@field HMDLostDelegate ULuaMulticastDelegateHMDLostDelegate
+---@field HMDReconnectedDelegate ULuaMulticastDelegateHMDReconnectedDelegate
+---@field HMDConnectCanceledDelegate ULuaMulticastDelegateHMDConnectCanceledDelegate
+---@field HMDPutOnHeadDelegate ULuaMulticastDelegateHMDPutOnHeadDelegate
+---@field HMDRemovedFromHeadDelegate ULuaMulticastDelegateHMDRemovedFromHeadDelegate
+---@field VRControllerRecenteredDelegate ULuaMulticastDelegateVRControllerRecenteredDelegate

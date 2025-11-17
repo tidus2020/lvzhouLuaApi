@@ -1,0 +1,6 @@
+---@class FStructSerializerArrayTestStruct
+---@field Int32Array ULuaArrayHelper
+---@field StaticSingleElement int32
+---@field StaticInt32Array int32
+---@field StaticFloatArray float
+---@field VectorArray ULuaArrayHelper

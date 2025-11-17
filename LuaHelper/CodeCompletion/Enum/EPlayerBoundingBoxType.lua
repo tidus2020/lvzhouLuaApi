@@ -1,0 +1,5 @@
+---@class EPlayerBoundingBoxType
+---@field Invalid int32
+---@field BuildingBox int32
+---@field LandscapeBox int32
+---@field ConvexMeshBox int32

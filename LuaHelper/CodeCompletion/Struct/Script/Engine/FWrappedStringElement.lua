@@ -1,0 +1,3 @@
+---@class FWrappedStringElement
+---@field Value FString
+---@field LineExtent FVector2D

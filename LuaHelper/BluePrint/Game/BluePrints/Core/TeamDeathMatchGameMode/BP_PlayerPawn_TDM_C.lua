@@ -1,0 +1,6 @@
+---@class BP_PlayerPawn_TDM_C:BP_PlayerPawn_C
+---@field GetNonSimulatedComponents:fun():ULuaArrayHelper
+---@field UserConstructionScript:fun()
+---@field ReceiveInitPlayerOrAI:fun(bInIsAI:bool)
+---@field KillCharacterDieEffectComponent KillCharacterDieEffectComponent_C
+---@field PersistentAssetRefs ULuaArrayHelper

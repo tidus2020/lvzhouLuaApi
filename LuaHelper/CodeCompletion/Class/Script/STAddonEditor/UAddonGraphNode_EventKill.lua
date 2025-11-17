@@ -1,0 +1,3 @@
+---@class UAddonGraphNode_EventKill:UAddonGraphNode_Event
+---@field NodeType EAddonGraphNodeEventKillNodeType
+---@field InstigateKill FAddonNode_EventInstigateKill

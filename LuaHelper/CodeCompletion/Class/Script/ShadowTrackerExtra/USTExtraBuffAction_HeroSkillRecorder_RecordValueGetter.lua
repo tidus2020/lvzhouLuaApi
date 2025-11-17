@@ -1,0 +1,3 @@
+---@class USTExtraBuffAction_HeroSkillRecorder_RecordValueGetter:UObject
+---@field GetRecordValue_Implementation:fun(STExtraBuffAction_HeroSkillRecorder:USTExtraBuffAction_HeroSkillRecorder):int32
+---@field GetRecordValue:fun(STExtraBuffAction_HeroSkillRecorder:USTExtraBuffAction_HeroSkillRecorder):int32

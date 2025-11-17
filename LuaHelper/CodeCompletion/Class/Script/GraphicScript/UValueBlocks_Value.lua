@@ -1,0 +1,2 @@
+---@class UValueBlocks_Value:UBlock
+---@field RefValue FBlockValue

@@ -1,0 +1,3 @@
+---@class FSPCR_RawRefKeyBone
+---@field RawRefBone FBoneReference
+---@field RefWeight float

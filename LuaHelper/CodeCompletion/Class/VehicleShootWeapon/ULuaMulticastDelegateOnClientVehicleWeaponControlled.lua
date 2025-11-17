@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientVehicleWeaponControlled
+---@field Add:fun(Callback:fun(bUsed:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bUsed:bool),DelegateWrapper:UObject)

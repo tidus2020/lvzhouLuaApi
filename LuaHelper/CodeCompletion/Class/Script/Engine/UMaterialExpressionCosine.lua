@@ -1,0 +1,3 @@
+---@class UMaterialExpressionCosine:UMaterialExpression
+---@field Input FExpressionInput
+---@field Period float

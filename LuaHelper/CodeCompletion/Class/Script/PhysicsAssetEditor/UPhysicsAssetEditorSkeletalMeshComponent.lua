@@ -1,0 +1,6 @@
+---@class UPhysicsAssetEditorSkeletalMeshComponent:UDebugSkelMeshComponent
+---@field ElemSelectedMaterial UMaterialInstanceDynamic
+---@field BoneSelectedMaterial UMaterialInstanceDynamic
+---@field BoneUnselectedMaterial UMaterialInstanceDynamic
+---@field BoneMaterialHit UMaterialInterface
+---@field BoneNoCollisionMaterial UMaterialInstanceDynamic

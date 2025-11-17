@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUnmannedVehicleFuelChangedDelegate
+---@field Add:fun(Callback:fun(Fuel:float,FuelMax:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Fuel:float,FuelMax:float),DelegateWrapper:UObject)

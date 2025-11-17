@@ -1,0 +1,4 @@
+---@class ETrackingStatus
+---@field NotTracked int32
+---@field InertialOnly int32
+---@field Tracked int32

@@ -1,0 +1,5 @@
+---@class UPETaskProgressInterface:UInterface
+---@field SetSkill:fun(Skill:UPersistEffectSkill)
+---@field SetDuration:fun(Duration:float)
+---@field SetText:fun(Text:FText)
+---@field SetColor:fun(Color:FLinearColor)

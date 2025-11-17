@@ -1,0 +1,2 @@
+---@class FGatherTextSearchDirectory
+---@field Path FString

@@ -1,0 +1,4 @@
+---@class FCollisionImpactData
+---@field ContactInfos ULuaArrayHelper
+---@field TotalNormalImpulse FVector
+---@field TotalFrictionImpulse FVector

@@ -1,0 +1,6 @@
+---@class FTargetMoveData
+---@field CurTargetLocation FVector
+---@field BisDirection bool
+---@field PointBegin FVector
+---@field PointEnd FVector
+---@field Speed float

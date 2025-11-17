@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeLandscapeDestroyed
+---@field Add:fun(Callback:fun(LandscapeLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LandscapeLocation:FVector),DelegateWrapper:UObject)

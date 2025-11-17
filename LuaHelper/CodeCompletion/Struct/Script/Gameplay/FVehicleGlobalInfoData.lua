@@ -1,0 +1,4 @@
+---@class FVehicleGlobalInfoData
+---@field RefreshNum int32
+---@field RefreshVehicleMap ULuaMapHelper
+---@field UseNum int32

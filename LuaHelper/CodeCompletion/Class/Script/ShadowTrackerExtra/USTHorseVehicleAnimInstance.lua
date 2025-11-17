@@ -1,0 +1,16 @@
+---@class USTHorseVehicleAnimInstance:USTMyriapodVehicleAnimInstance
+---@field VehicleOwner ASTExtraHorseVehicle
+---@field bEnableReinsIK bool
+---@field bDisableLowLevelDeviceUseReinsIK bool
+---@field EnableReinsIKDeviceLevelThreshold int32
+---@field LeftReinAttachBoneName FName
+---@field RightReinAttachBoneName FName
+---@field LeftReinIKOffset FVector
+---@field RightReinIKOffset FVector
+---@field EnableReinsIKSpeedThreshold float
+---@field DisableReinsIKPawnState ULuaArrayHelper
+---@field bNeedReinsIK bool
+---@field CurrentReinIKType EHorseReinIKType
+---@field LeftReinAttachLocation FVector
+---@field RightReinAttachLocation FVector
+---@field bIsWalkStateChanged bool

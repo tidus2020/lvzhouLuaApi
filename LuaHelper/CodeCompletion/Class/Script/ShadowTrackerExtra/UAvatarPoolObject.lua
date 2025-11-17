@@ -1,0 +1,6 @@
+---@class UAvatarPoolObject:UObject
+---@field MaxNum int32
+---@field LowLevelMaxNum int32
+---@field MidLevelMaxNum int32
+---@field HighLevelMaxNum int32
+---@field AvatarObjArr ULuaArrayHelper

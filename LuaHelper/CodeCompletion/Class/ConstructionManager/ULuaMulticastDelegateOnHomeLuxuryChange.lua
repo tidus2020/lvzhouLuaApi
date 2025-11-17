@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeLuxuryChange
+---@field Add:fun(Callback:fun(HomeID:uint64,HomeType:EHomeInstanceType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:uint64,HomeType:EHomeInstanceType),DelegateWrapper:UObject)

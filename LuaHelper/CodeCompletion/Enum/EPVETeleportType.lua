@@ -1,0 +1,3 @@
+---@class EPVETeleportType
+---@field TeleportPoint int32
+---@field AutoTeleport int32

@@ -1,0 +1,17 @@
+---@class UPaperSpriteAtlas:UObject
+---@field AtlasDescription FString
+---@field MaxWidth int32
+---@field MaxHeight int32
+---@field MipCount int32
+---@field PaddingType EPaperSpriteAtlasPadding
+---@field Padding int32
+---@field CompressionSettings TextureCompressionSettings
+---@field Filter TextureFilter
+---@field GeneratedTextures ULuaArrayHelper
+---@field AtlasGUID FGuid
+---@field bRebuildAtlas bool
+---@field AtlasSlots ULuaArrayHelper
+---@field NumIncrementalBuilds int32
+---@field BuiltWidth int32
+---@field BuiltHeight int32
+---@field BuiltPadding int32

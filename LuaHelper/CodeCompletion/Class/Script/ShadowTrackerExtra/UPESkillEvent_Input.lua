@@ -1,0 +1,5 @@
+---@class UPESkillEvent_Input:UPESkillEventBase
+---@field InputType EPESkillEventInputType
+---@field LongPressType EPESkillEventLongPressType
+---@field LongPressTime float
+---@field PressTime FFloatSetter

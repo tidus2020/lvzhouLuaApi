@@ -1,0 +1,7 @@
+---@class ESpecialWatchType
+---@field WinEY_FriendOB int32
+---@field WinEY_GlobalOB int32
+---@field EagleWatchType int32
+---@field TalentWatchType int32
+---@field EscapeOBWatchType int32
+---@field SamplerWatchType int32

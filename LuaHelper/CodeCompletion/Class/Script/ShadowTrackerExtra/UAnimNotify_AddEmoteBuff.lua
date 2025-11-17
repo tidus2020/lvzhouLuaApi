@@ -1,0 +1,3 @@
+---@class UAnimNotify_AddEmoteBuff:UAnimNotify
+---@field BuffName FName
+---@field EmoteID int32

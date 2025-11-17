@@ -1,0 +1,3 @@
+---@class FDescData
+---@field DescName FString
+---@field DescInfo FString

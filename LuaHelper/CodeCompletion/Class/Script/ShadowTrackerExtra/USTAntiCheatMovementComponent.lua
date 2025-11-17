@@ -1,0 +1,6 @@
+---@class USTAntiCheatMovementComponent:USTCharacterMovementComponentBase
+---@field CustomSrvMoveDualHybridRootMotion:fun(ClientInf:FClientMoveInfo,TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field CustomSrvMoveDual:fun(ClientInf:FClientMoveInfo,TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field CustomSrvMove:fun(ClientInf:FClientMoveInfo,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8)
+---@field bUseMoveAntiCheat bool
+---@field bUseDefaultPullClientCheck bool

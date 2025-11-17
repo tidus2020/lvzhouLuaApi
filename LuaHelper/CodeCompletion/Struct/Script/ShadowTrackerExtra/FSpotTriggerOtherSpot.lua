@@ -1,0 +1,3 @@
+---@class FSpotTriggerOtherSpot
+---@field SrcSpotTag FString
+---@field DstSpotTag FString

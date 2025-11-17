@@ -1,0 +1,4 @@
+---@class EContainerCollisionRotationAxisType
+---@field ECCRAT_X int32
+---@field ECCRAT_Y int32
+---@field ECCRAT_Z int32

@@ -1,0 +1,9 @@
+---@class FMaterialQualityOverrides
+---@field bEnableOverride bool
+---@field bForceFullyRough bool
+---@field bForceNonMetal bool
+---@field bForceDisableLMDirectionality bool
+---@field bForceLQReflections bool
+---@field MobileCSMQuality EMobileCSMQuality
+---@field MobilePointLightShadowQuality EMobileCSMQuality
+---@field MobilePhotonShadowQuality EMobileCSMQuality

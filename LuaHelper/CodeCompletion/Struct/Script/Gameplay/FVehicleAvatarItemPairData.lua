@@ -1,0 +1,3 @@
+---@class FVehicleAvatarItemPairData
+---@field DefaultItemID int32
+---@field ChangeSkinItemID int32

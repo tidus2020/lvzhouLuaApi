@@ -1,0 +1,6 @@
+---@class UUGCBPPropertyBlackList:UDataAsset
+---@field bShowBPPicking bool
+---@field bBPBlackWhiteListActivated bool
+---@field BlueprintsNotApplyToBase ULuaArrayHelper
+---@field BlackWhitelistForComponent ULuaArrayHelper
+---@field BlackWhitelistForProperty ULuaArrayHelper

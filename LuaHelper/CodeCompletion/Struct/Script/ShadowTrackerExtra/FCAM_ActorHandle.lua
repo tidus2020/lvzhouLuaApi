@@ -1,0 +1,2 @@
+---@class FCAM_ActorHandle
+---@field Handle uint32

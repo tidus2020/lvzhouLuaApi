@@ -1,0 +1,7 @@
+---@class UGCMSkyboxTransformInfo
+---@field ConfigName FString
+---@field TransformTime float
+---@field TransformTarget int32
+---@field ApplyTransformAction FUGCMobileObjectAction
+---@field PauseTransformAction FUGCMobileObjectAction
+---@field TransformCompletedEvent FUGCMobileObjectEvent

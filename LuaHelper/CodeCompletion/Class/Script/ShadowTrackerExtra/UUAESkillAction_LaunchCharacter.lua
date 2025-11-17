@@ -1,0 +1,10 @@
+---@class UUAESkillAction_LaunchCharacter:UUAESkillAction
+---@field DamagePicker UUAESkillPicker
+---@field LocationPicker UUTSkillLocationPicker
+---@field TargetActorOffset FVector
+---@field ProjectileGravityScale float
+---@field Speed float
+---@field bLowArc bool
+---@field bUseLocationPicker bool
+---@field ZGravityCurve UCurveFloat
+---@field bUseCachedTargetLocation bool

@@ -1,0 +1,7 @@
+---@class ULevelInstanceSyncComponent:UActorComponent
+---@field SyncLevelInstances:fun(InSyncInfos:ULuaArrayHelper,bActive:bool)
+---@field SyncLevelInstance:fun(InSyncInfo:FLevelInstanceInfo,bActive:bool)
+---@field UpdateActiveInstanceLevels:fun()
+---@field OnLevelInstanceSyncActive ULuaMulticastDelegateOnLevelInstanceSyncActive
+---@field ActiveInstanceLevelInfos ULuaArrayHelper
+---@field ClientActiveInstanceLevelInfos ULuaArrayHelper

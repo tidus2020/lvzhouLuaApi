@@ -1,0 +1,4 @@
+---@class FFOVStruct
+---@field Name FName
+---@field FOVMaxValue float
+---@field Cuve UCurveFloat

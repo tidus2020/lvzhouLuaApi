@@ -1,0 +1,3 @@
+---@class EPaintMode
+---@field Vertices int32
+---@field Textures int32

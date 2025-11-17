@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_PlayerPoseState:UUAESkillCondition
+---@field ArrPlayerPoseState ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FClick_ValidInfo
+---@field PC ASTExtraPlayerController
+---@field PassInfo FClick_PassInfo

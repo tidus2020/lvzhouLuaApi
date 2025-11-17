@@ -1,0 +1,15 @@
+---@class FBlueprintConstructDataStruct
+---@field BlueprintBoundedBoxRelativeLocaion FVector
+---@field BlueprintBoundedBoxWorldLocaion FVector
+---@field BlueprintBoundedBoxRotaton FRotator
+---@field bUseDecoration bool
+---@field bUseWallPaper bool
+---@field StructureNum int16
+---@field DecorationNum int16
+---@field DecoraionBorder FBlueprintBorderInfo
+---@field StructureBorder FBlueprintBorderInfo
+---@field BlueprintCode FString
+---@field BoundingBoxExtent FVector
+---@field OriginalBoundingBoxLocation FVector
+---@field bOutOfHeight bool
+---@field ExcludeBuildingId ULuaArrayHelper

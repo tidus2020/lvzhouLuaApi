@@ -1,0 +1,2 @@
+---@class FStaticMeshComponentLODInfo
+---@field PaintedVertices ULuaArrayHelper

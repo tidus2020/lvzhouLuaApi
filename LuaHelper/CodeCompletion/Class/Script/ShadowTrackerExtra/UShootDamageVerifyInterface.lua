@@ -1,0 +1,2 @@
+---@class UShootDamageVerifyInterface:UInterface
+---@field GetNeedBlockVerify:fun():bool

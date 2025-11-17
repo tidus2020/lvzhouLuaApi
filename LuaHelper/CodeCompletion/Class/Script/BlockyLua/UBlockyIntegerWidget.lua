@@ -1,0 +1,7 @@
+---@class UBlockyIntegerWidget:UUAEUserWidget
+---@field SetNegativeEnable:fun(enable:bool)
+---@field SetResult:fun(value:FString)
+---@field SetText:fun(value:FString)
+---@field LinkedSlotHost UBlockBase
+---@field HostWidget UBlockyGraphData
+---@field NegativeEnable bool

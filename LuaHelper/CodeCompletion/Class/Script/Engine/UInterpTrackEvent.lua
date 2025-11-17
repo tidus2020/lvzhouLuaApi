@@ -1,0 +1,6 @@
+---@class UInterpTrackEvent:UInterpTrack
+---@field EventTrack ULuaArrayHelper
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8
+---@field bFireEventsWhenJumpingForwards uint8
+---@field bUseCustomEventName uint8

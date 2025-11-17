@@ -1,0 +1,9 @@
+---@class UBackpackKillTipsInfoHandle:UBackpackWeaponAbilityHandle
+---@field GetColorFromHex fun(InHex:FString):FColor
+---@field IsGameModeTypeValid:fun(InWorldObject:UObject):bool
+---@field GetHistoryKillsNum:fun():int32
+---@field ValidGameModeTypeList ULuaArrayHelper
+---@field BTModeDataTable UUAEDataTable
+---@field FriendStateToShowPropertyName FString
+---@field ValidFriendStateToShowList ULuaArrayHelper
+---@field ValidModeIDList ULuaArrayHelper

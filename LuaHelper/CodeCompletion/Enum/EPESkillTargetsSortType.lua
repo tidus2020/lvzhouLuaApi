@@ -1,0 +1,4 @@
+---@class EPESkillTargetsSortType
+---@field E_PESKILL_TargetsSort_Random int32
+---@field E_PESKILL_TargetsSort_DistancePrior int32
+---@field E_PESKILL_TargetsSort_AnglePrior int32

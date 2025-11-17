@@ -1,0 +1,11 @@
+---@class UAvatarStrategy_Control_Weapon:UAvatarStrategy
+---@field GetAvatarMeshConfigByMeshPack:fun(InWAC:UWeaponAvatarComponent,InMeshPack:FWeaponMeshCfg,bUseLod00:bool,OutAvatarMeshConfigRef:FWeaponAvatarMeshConfig):bool
+---@field GetStaticMesh:fun(InWAC:UWeaponAvatarComponent,InMeshPack:FWeaponMeshCfg,bUseLod00:bool,OutStaticMesh:UStaticMesh):bool
+---@field GetSkeletalMesh:fun(InWAC:UWeaponAvatarComponent,InMeshPack:FWeaponMeshCfg,bUseLod00:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetMeshResRef:fun(InWAC:UWeaponAvatarComponent,InHandleBase:UBattleItemHandleBase,InIsUseLod00:bool,InIsOffHand:bool,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_GetMeshResRef bool
+---@field bOverride_GetSkeletalMesh bool
+---@field bOverride_GetStaticMesh bool
+---@field bOverride_GetAvatarMeshConfigByMeshPack bool

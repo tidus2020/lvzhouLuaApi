@@ -1,0 +1,6 @@
+---@class UBrushData:UObject
+---@field Brush FSlateBrush
+---@field Texture UTexture2D
+---@field Angle float
+---@field RectSize FVector2D
+---@field CrossDelta int32

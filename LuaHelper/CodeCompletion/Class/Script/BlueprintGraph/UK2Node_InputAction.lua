@@ -1,0 +1,5 @@
+---@class UK2Node_InputAction:UK2Node
+---@field InputActionName FName
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8
+---@field bOverrideParentBinding uint8

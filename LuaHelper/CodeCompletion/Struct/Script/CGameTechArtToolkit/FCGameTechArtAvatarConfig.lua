@@ -1,0 +1,12 @@
+---@class FCGameTechArtAvatarConfig
+---@field SeasonFolderRexPattern FString
+---@field AvatarFolder FString
+---@field AvatarBaseMatPath FString
+---@field AvatarBaseHairMatPath FString
+---@field AvatarBaseHairDiffusePath FString
+---@field AvatarBaseSkeletonPath FString
+---@field AvatarBaseSkinMatchPath FString
+---@field Arr_AvatarTex1024x ULuaArrayHelper
+---@field Arr_AvatarTex512x ULuaArrayHelper
+---@field Arr_AvatarTex256x ULuaArrayHelper
+---@field Arr_AvatarMaterialSlotNames ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class FUGCCommonItemData
+---@field ID FUGCCommonItemID
+---@field Count int32
+---@field AddTime int32
+---@field ExpireTime int32
+---@field IsExpired bool
+---@field IsNew int32
+---@field SourceTableName FString

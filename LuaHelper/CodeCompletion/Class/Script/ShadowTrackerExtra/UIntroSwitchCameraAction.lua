@@ -1,0 +1,3 @@
+---@class UIntroSwitchCameraAction:UIntroActionBase
+---@field CameraKey FString
+---@field SwitchToPlayer bool

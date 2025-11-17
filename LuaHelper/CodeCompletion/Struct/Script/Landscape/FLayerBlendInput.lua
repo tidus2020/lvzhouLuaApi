@@ -1,0 +1,8 @@
+---@class FLayerBlendInput
+---@field LayerName FName
+---@field BlendType ELandscapeLayerBlendType
+---@field LayerInput FExpressionInput
+---@field HeightInput FExpressionInput
+---@field PreviewWeight float
+---@field ConstLayerInput FVector
+---@field ConstHeightInput float

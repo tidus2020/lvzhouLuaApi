@@ -1,0 +1,5 @@
+---@class FDeathMatchStopJoinConfig
+---@field bIsEnabled bool
+---@field BestScore int32
+---@field ScoreGap int32
+---@field bReCheckAfterPlayerLost bool

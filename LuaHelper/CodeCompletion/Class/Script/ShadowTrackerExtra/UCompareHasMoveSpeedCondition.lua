@@ -1,0 +1,4 @@
+---@class UCompareHasMoveSpeedCondition:UCompareBaseCondition
+---@field bCheckVehicle bool
+---@field MoveSpeedSq float
+---@field ParamList ULuaArrayHelper

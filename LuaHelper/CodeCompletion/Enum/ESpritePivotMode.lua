@@ -1,0 +1,11 @@
+---@class ESpritePivotMode
+---@field Top_Left int32
+---@field Top_Center int32
+---@field Top_Right int32
+---@field Center_Left int32
+---@field Center_Center int32
+---@field Center_Right int32
+---@field Bottom_Left int32
+---@field Bottom_Center int32
+---@field Bottom_Right int32
+---@field Custom int32

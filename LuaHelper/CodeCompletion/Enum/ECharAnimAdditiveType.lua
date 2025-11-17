@@ -1,0 +1,3 @@
+---@class ECharAnimAdditiveType
+---@field ECharAnimAdditive_Move int32
+---@field ECharAnimAdditive_Max int32

@@ -1,0 +1,6 @@
+---@class FWonderfulCutOutputData
+---@field BeginTimeSecs float
+---@field EndTimeSecs float
+---@field WonderfulCutType EWonderfulCutOutputType
+---@field ShootDistance float
+---@field CauserName FString

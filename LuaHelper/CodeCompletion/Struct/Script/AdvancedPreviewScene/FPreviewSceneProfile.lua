@@ -1,0 +1,18 @@
+---@class FPreviewSceneProfile
+---@field ProfileName FString
+---@field bSharedProfile bool
+---@field DirectionalLightIntensity float
+---@field DirectionalLightColor FLinearColor
+---@field SkyLightIntensity float
+---@field bRotateLightingRig bool
+---@field bShowEnvironment bool
+---@field bShowFloor bool
+---@field EnvironmentColor FLinearColor
+---@field EnvironmentIntensity float
+---@field EnvironmentCubeMap UTextureCube
+---@field EnvironmentCubeMapPath FString
+---@field PostProcessingSettings FPostProcessSettings
+---@field bPostProcessingEnabled bool
+---@field LightingRigRotation float
+---@field RotationSpeed float
+---@field DirectionalLightRotation FRotator

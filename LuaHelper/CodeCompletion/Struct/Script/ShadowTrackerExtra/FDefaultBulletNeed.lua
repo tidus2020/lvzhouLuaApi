@@ -1,0 +1,3 @@
+---@class FDefaultBulletNeed
+---@field GunID int32
+---@field DefaultNeed int32

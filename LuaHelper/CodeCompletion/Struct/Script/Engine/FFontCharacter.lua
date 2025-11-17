@@ -1,0 +1,7 @@
+---@class FFontCharacter
+---@field StartU int32
+---@field StartV int32
+---@field USize int32
+---@field VSize int32
+---@field TextureIndex uint8
+---@field VerticalOffset int32

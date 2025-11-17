@@ -1,0 +1,4 @@
+---@class ETransitionLogicType
+---@field TLT_StandardBlend int32
+---@field TLT_Inertialization int32
+---@field TLT_Custom int32

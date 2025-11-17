@@ -1,0 +1,7 @@
+---@class FEscapePlayerDropRuleTable_TabRes
+---@field RuleId int32
+---@field ItemId int32
+---@field ItemType int32
+---@field ItemSubTypeID int32
+---@field ReserveChance int32
+---@field GameModeIds_a ULuaArrayHelper

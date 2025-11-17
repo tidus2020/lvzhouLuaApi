@@ -1,0 +1,3 @@
+---@class UTeamAssembleBlueprintLibrary:UBlueprintFunctionLibrary
+---@field ConvertChineseToPinyin fun(InString:FString):FString
+---@field GetShowOffTeammateIndex fun(Indata:ULuaArrayHelper):int32

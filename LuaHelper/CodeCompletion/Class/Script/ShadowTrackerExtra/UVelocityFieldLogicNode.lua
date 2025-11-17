@@ -1,0 +1,6 @@
+---@class UVelocityFieldLogicNode:UFieldLogicNodeVector
+---@field SetVelocityFieldLogicNode:fun(Magnitude:float,Direction:FVector,Plane:USceneComponent):UVelocityFieldLogicNode
+---@field Magnitude float
+---@field Direction FVector
+---@field PlaneSelector FActorComponentSelector
+---@field Plane USceneComponent

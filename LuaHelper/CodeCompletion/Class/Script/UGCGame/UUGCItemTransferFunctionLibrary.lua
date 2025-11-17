@@ -1,0 +1,13 @@
+---@class UUGCItemTransferFunctionLibrary:UBlueprintFunctionLibrary
+---@field ExchangeItems fun(TransferA:TScriptInterface,ChipsA:ULuaArrayHelper,TransferB:TScriptInterface,ChipsB:ULuaArrayHelper):FUGCItemTransferResult
+---@field GetWarehouseItemMustPersistErrorMsg fun(ReturnValue:FName)
+---@field GetItemNoV2ErrorMsg fun(ReturnValue:FName)
+---@field GetItemUnEquipFailedErrorMsg fun(ReturnValue:FName)
+---@field GetItemNotAttachRootErrorMsg fun(ReturnValue:FName)
+---@field GetBackpackCannotRemoveThisItemErrorMsg fun(ReturnValue:FName)
+---@field GetBackpackCannotAddThisItemErrorMsg fun(ReturnValue:FName)
+---@field GetExceededCapacityErrorMsg fun(ReturnValue:FName)
+---@field GetCountNotEnoughErrorMsg fun(ReturnValue:FName)
+---@field GetItemNotFindErrorMsg fun(ReturnValue:FName)
+---@field GetTransferBIsNullErrorMsg fun(ReturnValue:FName)
+---@field GetTransferAIsNullErrorMsg fun(ReturnValue:FName)

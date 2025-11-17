@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowPCSkillPrompt
+---@field Add:fun(Callback:fun(IsShowPrompt:bool,TotalTime:float,ItemID:int32,RemainingTime:float,PromptText:FString,bCanCancel:bool,PCPromptType:EShowPCSkillPromptType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsShowPrompt:bool,TotalTime:float,ItemID:int32,RemainingTime:float,PromptText:FString,bCanCancel:bool,PCPromptType:EShowPCSkillPromptType),DelegateWrapper:UObject)

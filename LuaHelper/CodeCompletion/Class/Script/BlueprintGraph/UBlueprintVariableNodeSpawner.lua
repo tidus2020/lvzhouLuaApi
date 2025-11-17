@@ -1,0 +1,3 @@
+---@class UBlueprintVariableNodeSpawner:UBlueprintFieldNodeSpawner
+---@field LocalVarOuter UEdGraph
+---@field LocalVarDesc FBPVariableDescription

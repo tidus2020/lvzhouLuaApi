@@ -1,0 +1,3 @@
+---@class UPESkillTask_AddBuff:UPESkillTaskPeriod
+---@field AddBuffInfo FPEBuffAddConfig
+---@field TargetType EPESkillSelectTarget

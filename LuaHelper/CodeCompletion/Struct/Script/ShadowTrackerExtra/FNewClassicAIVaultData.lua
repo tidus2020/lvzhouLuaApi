@@ -1,0 +1,5 @@
+---@class FNewClassicAIVaultData
+---@field BlockHeight float
+---@field VaultThickThreshold float
+---@field bIsJumping bool
+---@field bIsFallingVault bool

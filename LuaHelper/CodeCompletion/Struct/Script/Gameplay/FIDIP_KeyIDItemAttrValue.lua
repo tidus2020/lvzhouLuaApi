@@ -1,0 +1,5 @@
+---@class FIDIP_KeyIDItemAttrValue
+---@field KeyID int32
+---@field AttributeName FString
+---@field Type int32
+---@field Value FString

@@ -1,0 +1,6 @@
+---@class FTextureInfo
+---@field ReferencedMat UMaterialInterface
+---@field Tex2D UTexture2D
+---@field TexIndex int32
+---@field AtlasOffset FVector2D
+---@field MipScaleBias float

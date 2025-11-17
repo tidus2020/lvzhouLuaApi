@@ -1,0 +1,15 @@
+---@class UBountySystemComponent:UGameModeBaseComponent
+---@field TriggerPickupEvent:fun(InPlayerKey:uint32,InPickupItemID:int32,InPickupType:int32,InPickupCount:int32)
+---@field GetPlayerBountyNum:fun(PlayerKey:uint32):int32
+---@field FetchItemBuyLimitEx:fun(InTargetController:APlayerController,InItemID:int32)
+---@field FetchItemBuyLimit:fun(InItemID:int32)
+---@field TriggerPlayerBountyBuying:fun(InTargetController:APlayerController,InBuyingInfo:FBountyBuyingInfo)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field BountyID int32
+---@field SalaryBountyNotifyMsgID int32
+---@field BountyIncreaseStageList ULuaArrayHelper
+---@field AutoEquipItemTypeList ULuaArrayHelper
+---@field BountyIncreaseTimerHandle FTimerHandle
+---@field BuyingItemLimit FBountyBuyingItemLimit
+---@field bFetchItemBuyLimitEx bool

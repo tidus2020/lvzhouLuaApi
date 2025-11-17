@@ -1,0 +1,28 @@
+---@class BP_UGCMobileObjectGenerator_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field SwapSpawnPointItem:fun(Index1:int32,Index2:int32)
+---@field RemoveSpawnPointByIndex:fun(TargetIndex:int32)
+---@field LuaBeginPlay:fun()
+---@field AddNewItemInSpawnPointGroup:fun(UID:int32,Rate:int32,Priority:int32)
+---@field AddNewSpawnObjectAction:fun(DisplayName:FString,FuncName:FString)
+---@field RemoveSpawnObjectByIndex:fun(TargetIndex:int32)
+---@field AddNewItemInSpawnObjectList:fun(InItemID:int32,InMaterialID:int32)
+---@field GetSpawnPointListSize:fun():int32
+---@field GetSpawnObjectListSize:fun():int32
+---@field UserConstructionScript:fun()
+---@field NewStartPoint USceneComponent
+---@field UGCPrefabBillBoard UUGCPrefabBillBoardComponent
+---@field SpawnObjectList ULuaArrayHelper
+---@field TheMaxSpawnActorNumInGame int32
+---@field bSpawnActorAutoDestroy bool
+---@field DestroyAllObjectAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field EnableAction FUGCMobileObjectAction
+---@field AutoDestroyTime float
+---@field SpawnObjectActionList ULuaArrayHelper
+---@field SpawnPointConfigItemID int32
+---@field bOverRoundDestoryAll bool
+---@field SpawnPointGroupStruct S_SpawnPointGroup
+---@field MaxSpawnPointNum int32
+---@field MaxSpawnObjectNum int32
+---@field bEnable bool

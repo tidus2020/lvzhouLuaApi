@@ -1,0 +1,3 @@
+---@class FLeftQueueLoadAsyncRecordInfo
+---@field DependResID int32
+---@field LoadedSucResMap ULuaMapHelper

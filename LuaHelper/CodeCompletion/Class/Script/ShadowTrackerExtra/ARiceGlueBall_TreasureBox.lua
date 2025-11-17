@@ -1,0 +1,1 @@
+---@class ARiceGlueBall_TreasureBox:APlayerTombBox

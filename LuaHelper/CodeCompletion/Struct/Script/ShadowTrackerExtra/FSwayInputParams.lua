@@ -1,0 +1,7 @@
+---@class FSwayInputParams
+---@field InputRotationMaxValue float
+---@field InputRotationMaxSpeed float
+---@field AngularToOffset float
+---@field MaxSpringOffset float
+---@field SmoothWeights ULuaArrayHelper
+---@field AngularToOffsetTest float

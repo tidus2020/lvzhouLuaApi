@@ -1,0 +1,4 @@
+---@class ACallerWingPlane:AAirDropPlane
+---@field StartFlyToCaller:fun()
+---@field RegionSize ERegionSizeIndex
+---@field DestLocation FVector

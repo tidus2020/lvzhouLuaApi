@@ -1,0 +1,6 @@
+---@class UWhileLoopStatement:UStatementBase
+---@field SetLoopBody fun(ptr:FBlockyLuaHandle,loopBody:FBlockyLuaHandle)
+---@field SetCondition fun(ptr:FBlockyLuaHandle,condition:FBlockyLuaHandle)
+---@field GetLoopBody fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetCondition fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateWhileLoopStatement fun():FBlockyLuaHandle

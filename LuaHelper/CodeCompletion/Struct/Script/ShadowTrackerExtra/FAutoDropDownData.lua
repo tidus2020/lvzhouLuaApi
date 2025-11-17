@@ -1,0 +1,4 @@
+---@class FAutoDropDownData
+---@field ItemTableID int32
+---@field ItemCount int32
+---@field IsRandom bool

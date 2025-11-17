@@ -1,0 +1,5 @@
+---@class UParticleModuleAttractorPointGravity:UParticleModuleAttractorBase
+---@field Position FVector
+---@field Radius float
+---@field Strength_DEPRECATED UDistributionFloat
+---@field StrengthRaw FRawDistributionFloat

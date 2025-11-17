@@ -1,0 +1,2 @@
+---@class UAssetToolsSettings:UDeveloperSettings
+---@field AdvancedCopyCustomizations ULuaArrayHelper

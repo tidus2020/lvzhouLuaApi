@@ -1,0 +1,5 @@
+---@class FEndStationInfo
+---@field SledInstance int32
+---@field EndStationInstance int32
+---@field StartStationInstance int32
+---@field PlayerKEY uint32

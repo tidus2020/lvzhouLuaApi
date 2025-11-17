@@ -1,0 +1,7 @@
+---@class FSlotVisiblityConfigItem
+---@field GameModeID int32
+---@field bSelfAlwaysVisible bool
+---@field bOBAlwaysVisible bool
+---@field bGMAlwaysVisible bool
+---@field AvatarVisibilityConfig FAvatarVisibilityConfig
+---@field WeaponVisibilityConfig FWeaponVisibilityConfig

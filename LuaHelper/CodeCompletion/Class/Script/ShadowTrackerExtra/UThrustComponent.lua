@@ -1,0 +1,21 @@
+---@class UThrustComponent:UActorComponent
+---@field StopCheck:fun()
+---@field StartCheck:fun(InIgnoreActorList:ULuaArrayHelper)
+---@field bCanPush bool
+---@field bBindHitCheck bool
+---@field bBindOverlapCheck bool
+---@field bCalcDirectionBaseActorLocation bool
+---@field BindOverlapCompoents ULuaArrayHelper
+---@field NoDetectTag FName
+---@field FixedForce float
+---@field FixedForceZ float
+---@field bSetMovementModeToFalling bool
+---@field bCheckVelocity bool
+---@field bPushPerpendicular bool
+---@field CurveForceFloat UCurveFloat
+---@field CurveForceZFloat UCurveFloat
+---@field VelocityDirectionProjectionThreshold float
+---@field DetectComponentCaches ULuaArrayHelper
+---@field DetectOverlapComponentCaches ULuaArrayHelper
+---@field IgnoreActorList ULuaArrayHelper
+---@field PushedActorList ULuaArrayHelper

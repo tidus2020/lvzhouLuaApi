@@ -1,0 +1,5 @@
+---@class ECharacterViewType
+---@field ECharacterView_TPPandFPP int32
+---@field ECharacterView_TPP int32
+---@field ECharacterView_FPP int32
+---@field ECharacterView_Max int32

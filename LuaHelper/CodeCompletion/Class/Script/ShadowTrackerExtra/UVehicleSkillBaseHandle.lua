@@ -1,0 +1,57 @@
+---@class UVehicleSkillBaseHandle:UObject
+---@field CheckItemValid:fun():bool
+---@field OnRep_CurCDTime:fun()
+---@field SetCurCDTime:fun(NewTime:float)
+---@field SetEnableState:fun(bCan:bool)
+---@field OnRep_EnableState:fun()
+---@field OnRep_SkillInstanceID:fun()
+---@field SetSkillInstanceID:fun(NewInstanceID:int32)
+---@field OnVehicleExplosion:fun()
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field OnExitVehicle:fun(Character:ASTExtraPlayerCharacter)
+---@field OnVehicleLeanOut:fun(IsLeanOut:bool,Character:ASTExtraPlayerCharacter)
+---@field OnNewPlayerEnter:fun(Character:ASTExtraPlayerCharacter,HasSkill:bool)
+---@field ShowSkillHandleUI:fun(ControlUI:UVehicleControlPanelUI,bDriver:bool)
+---@field GetExtraUIPath:fun():FString
+---@field DisUseVehicleSkill:fun():EVehicleSkillErrorCode
+---@field MulticastUseVehicleSkill:fun(Result:int32)
+---@field RspUseVehicleSkill:fun(Result:int32)
+---@field UseVehicleSkillWithCharacter:fun(Character:ASTExtraBaseCharacter):EVehicleSkillErrorCode
+---@field UseVehicleSkill:fun():EVehicleSkillErrorCode
+---@field NativeVehicleTick:fun(DeltaTime:float)
+---@field CanUseVehicleSkill:fun():bool
+---@field CheckUseVehicleSkill:fun():EVehicleSkillErrorCode
+---@field ToString:fun():FString
+---@field OnUnApplyVehicleSkillHandle_BP:fun(VehicleBase:ASTExtraVehicleBase,Reason:int32)
+---@field OnUnApplyVehicleSkillHandle:fun(VehicleBase:ASTExtraVehicleBase,Reason:int32)
+---@field OnApplyVehicleSkillHandle_BP:fun(VehicleBase:ASTExtraVehicleBase)
+---@field OnApplyVehicleSkillHandle:fun(VehicleBase:ASTExtraVehicleBase)
+---@field CanApplyVehicleSkillHandle_BP:fun(VehicleBase:ASTExtraVehicleBase):bool
+---@field CanApplyVehicleSkillHandle:fun(VehicleBase:ASTExtraVehicleBase):bool
+---@field ClientApply:fun()
+---@field InitHandle:fun(Manager:UVehicleSkillManagerComponent)
+---@field GetOwnerSafety:fun():UVehicleSkillManagerComponent
+---@field IsAutonomous:fun():bool
+---@field IsSimulateClient:fun():bool
+---@field IsClient:fun():bool
+---@field IsServer:fun():bool
+---@field GetVehicle:fun():ASTExtraVehicleBase
+---@field GetNetOwnerActor:fun():AActor
+---@field bShouldNotifyOnNewPlayerEnter bool
+---@field bHaveApplyHandle bool
+---@field bHandleUnapplyHandle bool
+---@field bHaveDestoryedHandle bool
+---@field ClientCDTimeCounter float
+---@field CurCDTime float
+---@field SyncCDDiffBase float
+---@field LastSyncCDTime float
+---@field MaxCDTime float
+---@field bCanMultiplyExist bool
+---@field AssociationItemID FItemDefineID
+---@field SkillInstanceID int32
+---@field bEnableState bool
+---@field SkillID int32
+---@field ExtraUIPath FString
+---@field bOnlyDriver bool
+---@field VehicleOwner ASTExtraVehicleBase
+---@field SkillManager UVehicleSkillManagerComponent

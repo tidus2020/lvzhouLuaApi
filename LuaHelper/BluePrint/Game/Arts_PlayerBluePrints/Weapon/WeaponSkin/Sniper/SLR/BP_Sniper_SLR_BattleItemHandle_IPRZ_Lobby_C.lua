@@ -1,0 +1,1 @@
+---@class BP_Sniper_SLR_BattleItemHandle_IPRZ_Lobby_C:UBackpackWeaponHandle

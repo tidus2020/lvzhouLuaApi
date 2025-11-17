@@ -1,0 +1,7 @@
+---@class UCategoryDefiner:UObject
+---@field GetCurrentLocateShowName:fun():FString
+---@field Type FString
+---@field Menu FString
+---@field ShowNameMap ULuaMapHelper
+---@field ShowIcon FString
+---@field ShowIconSelected FString

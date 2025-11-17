@@ -1,0 +1,3 @@
+---@class FLobbyActionEntity
+---@field entity FLobbyEntity
+---@field param ULuaArrayHelper

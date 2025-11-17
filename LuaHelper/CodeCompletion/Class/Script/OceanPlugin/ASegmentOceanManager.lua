@@ -1,0 +1,11 @@
+---@class ASegmentOceanManager:AOceanManager
+---@field RemoveBoxComponent:fun(InBoxComponent:UWaterBoxComponent)
+---@field AddBoxComponent:fun(InBoxComponent:UWaterBoxComponent,InDirectionSpline:USplineComponent)
+---@field CandidateWaterBoxes ULuaArrayHelper
+---@field SegmentdWaterBoxes ULuaMapHelper
+---@field FrequencyScale float
+---@field DebugWaveIndex int32
+---@field Offset float
+---@field TimeScaleOffset float
+---@field DebugScale float
+---@field CurrentTime float

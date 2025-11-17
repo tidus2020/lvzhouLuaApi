@@ -1,0 +1,9 @@
+---@class FAITestSpawnInfo
+---@field PawnClass UClass
+---@field ControllerClass UClass
+---@field TeamID FGenericTeamId
+---@field BehaviorTree UBehaviorTree
+---@field SpawnLocation AActor
+---@field NumberToSpawn int32
+---@field SpawnDelay float
+---@field PreSpawnDelay float

@@ -1,0 +1,5 @@
+---@class EConstructType
+---@field ECT_Static int32
+---@field ECT_Dynamic int32
+---@field ECT_BlueprintAttach int32
+---@field ECT_GlobalOverride int32

@@ -1,0 +1,10 @@
+---@class FCameraConfigData
+---@field Comment FString
+---@field Transform FTransform
+---@field TransformAdaptLong FTransform
+---@field TransformAdaptShort FTransform
+---@field ProjectMode int32
+---@field FieldOfView float
+---@field BlendTime float
+---@field CameraGroup int32
+---@field CameraAnim FString

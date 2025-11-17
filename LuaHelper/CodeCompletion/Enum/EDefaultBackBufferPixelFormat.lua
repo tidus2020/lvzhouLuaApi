@@ -1,0 +1,7 @@
+---@class EDefaultBackBufferPixelFormat
+---@field DBBPF_B8G8R8A8 int32
+---@field DBBPF_A16B16G16R16_DEPRECATED int32
+---@field DBBPF_FloatRGB_DEPRECATED int32
+---@field DBBPF_FloatRGBA int32
+---@field DBBPF_A2B10G10R10 int32
+---@field DBBPF_MAX int32

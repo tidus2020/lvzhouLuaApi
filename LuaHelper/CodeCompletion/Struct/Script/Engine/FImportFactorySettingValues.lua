@@ -1,0 +1,3 @@
+---@class FImportFactorySettingValues
+---@field SettingName FString
+---@field Value FString

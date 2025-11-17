@@ -1,0 +1,1 @@
+---@class UWrangleContentCommandlet:UCommandlet

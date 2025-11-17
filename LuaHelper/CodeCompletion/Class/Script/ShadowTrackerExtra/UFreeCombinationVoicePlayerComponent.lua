@@ -1,0 +1,7 @@
+---@class UFreeCombinationVoicePlayerComponent:UFreeCombinationVoiceComponent
+---@field PlayVoice:fun(VoiceID:int32,Priority:int32)
+---@field VoicePlayClass UClass
+---@field VoiceRootComponent UFreeCombinationVoiceRootComponent
+---@field OnVoiceStartPlay ULuaMulticastDelegateOnVoiceStartPlay
+---@field OnVoiceEndPlay ULuaMulticastDelegateOnVoiceEndPlay
+---@field VoicePlay UFreeCombinationVoicePlayBase

@@ -1,0 +1,3 @@
+---@class FWeatherChangeWeight
+---@field NewWeatherStatus EWeatherStatusType
+---@field Weight float

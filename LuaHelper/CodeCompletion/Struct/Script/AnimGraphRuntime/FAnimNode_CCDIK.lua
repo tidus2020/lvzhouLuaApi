@@ -1,0 +1,11 @@
+---@class FAnimNode_CCDIK
+---@field EffectorLocation FVector
+---@field EffectorLocationSpace EBoneControlSpace
+---@field EffectorTarget FBoneSocketTarget
+---@field TipBone FBoneReference
+---@field RootBone FBoneReference
+---@field Precision float
+---@field MaxIterations int32
+---@field bStartFromTail bool
+---@field bEnableRotationLimit bool
+---@field RotationLimitPerJoints ULuaArrayHelper

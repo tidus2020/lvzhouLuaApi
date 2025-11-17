@@ -1,0 +1,3 @@
+---@class UGeneralSpawnPointComponent:UActorComponent
+---@field AddSpawnPoint:fun()
+---@field SpawnPoints ULuaArrayHelper

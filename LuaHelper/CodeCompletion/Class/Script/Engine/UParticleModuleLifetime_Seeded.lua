@@ -1,0 +1,2 @@
+---@class UParticleModuleLifetime_Seeded:UParticleModuleLifetime
+---@field RandomSeedInfo FParticleRandomSeedInfo

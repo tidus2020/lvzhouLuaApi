@@ -1,0 +1,4 @@
+---@class FCharacterThrowDataNewFPP
+---@field StandAnim FThrowableAnimNewFPP
+---@field CrouchAnim FThrowableAnimNewFPP
+---@field ProneAnim FThrowableAnimNewFPP

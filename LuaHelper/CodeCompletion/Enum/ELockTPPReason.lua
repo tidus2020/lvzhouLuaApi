@@ -1,0 +1,6 @@
+---@class ELockTPPReason
+---@field LTR_None int32
+---@field LTR_Skill int32
+---@field LTR_Interacte int32
+---@field LTR_Weapon int32
+---@field LTR_Vehicle int32

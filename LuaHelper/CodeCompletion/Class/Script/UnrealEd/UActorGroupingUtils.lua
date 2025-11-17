@@ -1,0 +1,12 @@
+---@class UActorGroupingUtils:UObject
+---@field RemoveSelectedFromGroup:fun()
+---@field AddSelectedToGroup:fun()
+---@field UnlockSelectedGroups:fun()
+---@field LockSelectedGroups:fun()
+---@field UngroupActors:fun(ActorsToUngroup:ULuaArrayHelper)
+---@field UngroupSelected:fun()
+---@field GroupActors:fun(ActorsToGroup:ULuaArrayHelper)
+---@field GroupSelected:fun()
+---@field Get fun():UActorGroupingUtils
+---@field SetGroupingActive fun(bInGroupingActive:bool)
+---@field IsGroupingActive fun():bool

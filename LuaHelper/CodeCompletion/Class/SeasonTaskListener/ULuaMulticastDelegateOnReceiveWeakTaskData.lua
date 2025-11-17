@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveWeakTaskData
+---@field Add:fun(Callback:fun(WeekIndex:int32,TaskDetailList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeekIndex:int32,TaskDetailList:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class FA2CSPose
+---@field ComponentSpaceFlags ULuaArrayHelper

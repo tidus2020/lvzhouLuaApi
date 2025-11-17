@@ -1,0 +1,3 @@
+---@class PanningRule
+---@field PanningRule_Speakers int32
+---@field PanningRule_Headphones int32

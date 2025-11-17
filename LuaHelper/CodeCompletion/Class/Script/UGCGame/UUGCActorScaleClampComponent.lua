@@ -1,0 +1,7 @@
+---@class UUGCActorScaleClampComponent:UActorComponent
+---@field ScaleXPropertyName FName
+---@field ScaleYPropertyName FName
+---@field ScaleZPropertyName FName
+---@field bRegisterPropertyChangeDelegate bool
+---@field ActorInitScale FVector
+---@field TargetCompSelector FActorComponentSelector

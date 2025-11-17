@@ -1,0 +1,4 @@
+---@class FEscapeModeElevatorState
+---@field State EEscapeModeElevatorStateType
+---@field Floor int32
+---@field Position FVector

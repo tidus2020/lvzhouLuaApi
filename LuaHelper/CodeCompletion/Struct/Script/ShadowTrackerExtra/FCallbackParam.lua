@@ -1,0 +1,2 @@
+---@class FCallbackParam
+---@field PropOwner UObject

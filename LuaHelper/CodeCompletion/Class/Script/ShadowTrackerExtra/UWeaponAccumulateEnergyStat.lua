@@ -1,0 +1,4 @@
+---@class UWeaponAccumulateEnergyStat:UWeaponStateBase
+---@field CurEnergyAccPercent float
+---@field EnergyAccComp UEnergyAccumulateShootComponent
+---@field CurAccTime float

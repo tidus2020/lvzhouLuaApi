@@ -1,0 +1,1 @@
+---@class UObjectExporterT3D:UExporter

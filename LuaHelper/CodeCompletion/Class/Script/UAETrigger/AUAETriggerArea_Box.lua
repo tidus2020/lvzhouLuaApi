@@ -1,0 +1,2 @@
+---@class AUAETriggerArea_Box:AUAETriggerArea
+---@field BoxCollision UBoxComponent

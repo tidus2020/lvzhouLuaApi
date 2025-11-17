@@ -1,0 +1,11 @@
+---@class FPESkillUIInfo
+---@field SkillName FName @技能名字
+---@field OverwriteSkillName FName @覆盖的技能名字，该字段不为空时UI优先显示覆盖的技能名字
+---@field SkillDetail FString @技能描述
+---@field OverwriteSkillDetail FString @覆盖的技能描述，该字段不为空时UI优先显示覆盖的技能描述
+---@field SkillIcon FSoftObjectPath @技能图标
+---@field OverwriteSkillIcon FSoftObjectPath @覆盖的技能图标，该字段不为空时UI优先显示覆盖的技能图标
+---@field bUseSkillUISlot bool @是否使用技能预设UI槽位，勾了这个选项的话，则会走createui的逻辑注册到技能槽位上，否则走技能UI绑定技能槽位获取技能的逻辑
+---@field PESkillUIAsset FSoftClassPath @默认技能UI
+---@field SkillUISlot FGameplayTag
+---@field SkillUI UPESkillWidget

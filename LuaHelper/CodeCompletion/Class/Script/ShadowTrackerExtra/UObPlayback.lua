@@ -1,0 +1,14 @@
+---@class UObPlayback:UCompletePlayback
+---@field SetOBUI:fun(InWidget:UUAEUserWidget)
+---@field TmpViewTargetName FString
+---@field SyncOBDataActor ASyncOBDataActor
+---@field ReplayFileServerUrl FString
+---@field ChunkUploadDelayInSeconds float
+---@field ChunkDownloadDelayInSeconds float
+---@field ChunkAdvancePlayInSeconds float
+---@field StartNotifyStartLiveChunkNum int32
+---@field ChunkUploadRetryDelayInSeconds float
+---@field ChunkUploadRetryTimes int32
+---@field ChunkDownloadRetryDelayInSeconds float
+---@field ChunkDownloadRetryTimes int32
+---@field MaxLiveUploadSpeed int32

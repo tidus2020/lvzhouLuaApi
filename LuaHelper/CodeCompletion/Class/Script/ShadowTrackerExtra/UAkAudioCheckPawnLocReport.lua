@@ -1,0 +1,7 @@
+---@class UAkAudioCheckPawnLocReport:UAkAudioErrorReportBase
+---@field DistanceCheckThreshold float
+---@field MaxContinueReportCount int32
+---@field RestoreContinueReportCD float
+---@field ClearTimeThreshod float
+---@field AkDetailToCount ULuaMapHelper
+---@field ForbiddenReportAk ULuaSetHelper

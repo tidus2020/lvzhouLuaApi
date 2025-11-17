@@ -1,0 +1,5 @@
+---@class UAkSoundPlayerSceneComponent:USceneComponent
+---@field SetBindActor:fun(pActor:AActor)
+---@field AkSoundEvent UAkAudioEvent
+---@field BindActor AActor
+---@field AkSoundID int32

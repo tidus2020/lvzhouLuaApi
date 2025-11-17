@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleParachuteStateChangedDelegate
+---@field Add:fun(Callback:fun(NewVehicleParachuteState:EVehicleParachuteState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewVehicleParachuteState:EVehicleParachuteState),DelegateWrapper:UObject)

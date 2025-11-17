@@ -1,0 +1,4 @@
+---@class UAnimFuntionBoneModifyLibrary:UBlueprintFunctionLibrary
+---@field GetBoneTransformComponentSpace fun(Context:FBPAnimComponentSpacePoseContext,BoneName:FName):FTransform
+---@field GetBoneTransformLocalSpace fun(Context:FBPAnimComponentSpacePoseContext,BoneName:FName):FTransform
+---@field Prototype_BoneModifyFuntion:fun(Context:FBPAnimComponentSpacePoseContext,AdditionalPoseBPContext:ULuaArrayHelper,OutBoneModifyData:ULuaArrayHelper):ULuaArrayHelper

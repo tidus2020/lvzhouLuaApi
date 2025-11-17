@@ -1,0 +1,7 @@
+---@class FGameModeAIPlayerParams
+---@field AIType int8
+---@field AICategory uint8
+---@field bSuperTeamAI bool
+---@field bMLAI bool
+---@field bPartnerAI bool
+---@field AIPowerTrainAttrStatsConfig FAIPowerTrainAttrStatsConfig

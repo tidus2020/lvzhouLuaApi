@@ -1,0 +1,2 @@
+---@class FProfilerServiceRequest
+---@field Request uint32

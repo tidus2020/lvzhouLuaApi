@@ -1,0 +1,4 @@
+---@class ETriggerSkillCondition
+---@field Self int32
+---@field Teammates int32
+---@field Enemy int32

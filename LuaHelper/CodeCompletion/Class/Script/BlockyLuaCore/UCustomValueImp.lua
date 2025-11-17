@@ -1,0 +1,5 @@
+---@class UCustomValueImp:UExeSequencerBase
+---@field Config UCustomConfig
+---@field ConfigName FGuid
+---@field IconBrush UBrushData
+---@field BrushBG UBrushData

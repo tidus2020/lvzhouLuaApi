@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterAttrChangedWithDetailExtra
+---@field Add:fun(Callback:fun(NowActor:AActor,AttrName:FString,ValueDelta:float,ResultValue:float,HitPos:EAvatarDamagePosition,EventInstigator:AController,DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NowActor:AActor,AttrName:FString,ValueDelta:float,ResultValue:float,HitPos:EAvatarDamagePosition,EventInstigator:AController,DamageCauser:AActor),DelegateWrapper:UObject)

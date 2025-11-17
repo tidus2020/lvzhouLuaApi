@@ -1,0 +1,3 @@
+---@class ECustomBlackboardPropertyValueType
+---@field RawValue int32
+---@field Blackboard int32

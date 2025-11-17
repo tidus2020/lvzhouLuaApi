@@ -1,0 +1,2 @@
+---@class FButtonInputAxisSelector
+---@field AxisName FName

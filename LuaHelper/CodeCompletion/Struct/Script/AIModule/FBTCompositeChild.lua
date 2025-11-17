@@ -1,0 +1,5 @@
+---@class FBTCompositeChild
+---@field ChildComposite UBTCompositeNode
+---@field ChildTask UBTTaskNode
+---@field Decorators ULuaArrayHelper
+---@field DecoratorOps ULuaArrayHelper

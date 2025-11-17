@@ -1,0 +1,42 @@
+---@class UUGCMobileArchiveManager:UObject
+---@field GetCurrentVersion:fun():int32
+---@field GetMapItems:fun():ULuaArrayHelper
+---@field CheckCrashRecovery:fun()
+---@field LuaNotifyCloudArchiveDescriptorsRes:fun(Res:int64,InArchiveCategory:EUGCMobileArchiveCategory,ArchiveDescriptors:ULuaArrayHelper)
+---@field NotifyCloudArchiveDescriptorsRes:fun(Res:int64,InArchiveCategory:EUGCMobileArchiveCategory,ArchiveDescriptors:ULuaArrayHelper)
+---@field LuaRequestCloudArchiveDescriptorsFromGameServer:fun(InArchiveCategory:EUGCMobileArchiveCategory)
+---@field RequestCloudArchiveDescriptorsFromGameServer:fun(InArchiveCategory:EUGCMobileArchiveCategory)
+---@field RequestCloudArchiveDescriptors:fun(InArchiveCategory:EUGCMobileArchiveCategory)
+---@field GetLocalArchiveDescriptors:fun(InArchiveCategory:EUGCMobileArchiveCategory):ULuaArrayHelper
+---@field LuaNotifyLoadArchiveRes:fun(Res:int64,Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper)
+---@field NotifyLoadArchiveRes:fun(Res:int64,Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper)
+---@field NotifyLoadArchiveAsStringRes:fun(Res:int64,Params:FUGCMobileUGCDataOperationParams,InUGCDataString:FString)
+---@field LuaNotifySaveArchiveRes:fun(Res:int64,Params:FUGCMobileUGCDataOperationParams)
+---@field NotifySaveArchiveRes:fun(Res:int64,Params:FUGCMobileUGCDataOperationParams)
+---@field LuaLoadUGCDataFromGameServer:fun()
+---@field LoadUGCDataFromGameServer:fun(Params:FUGCMobileUGCDataOperationParams)
+---@field LuaSaveUGCDataToGameServer:fun(UID:int64,InUGCData:FString)
+---@field SaveUGCDataToGameServer:fun(Params:FUGCMobileUGCDataOperationParams)
+---@field PullUGCData:fun(Params:FUGCMobileUGCDataOperationParams):EUGCMobileArchiveReturnCode
+---@field HandlePushRequest:fun(Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode
+---@field PushUGCData:fun(Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode
+---@field LoadFromDataAsset:fun(Params:FUGCMobileUGCDataOperationParams,OutUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode,ULuaArrayHelper
+---@field LoadFromLocal:fun(Params:FUGCMobileUGCDataOperationParams,OutUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode,ULuaArrayHelper
+---@field LoadArchive:fun(Params:FUGCMobileUGCDataOperationParams):EUGCMobileArchiveReturnCode
+---@field SaveToDataAsset:fun(Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode
+---@field SaveToLocal:fun(Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode
+---@field SaveArchive:fun(Params:FUGCMobileUGCDataOperationParams,InUGCData:ULuaArrayHelper):EUGCMobileArchiveReturnCode
+---@field ValidateUGCData:fun(InUGCData:ULuaArrayHelper):bool
+---@field ReceiveUGCData:fun(InUGCData:ULuaArrayHelper,Params:FUGCMobileUGCDataOperationParams)
+---@field FinalizeUGCDataBlocks:fun(UGCDataSummary:FUGCMobileUGCDataSummary)
+---@field ReceiveUGCDataBlock:fun(UGCDataBlock:FUGCMobileDataBlock,BlockID:int32)
+---@field ReceivedOpenBunch:fun(OpenBunch:FUGCMobileOpenBunch)
+---@field ReceivedDriver:fun(InDriver:UUGCMobileCoreDriver)
+---@field GetLuaModule:fun():FString
+---@field UGCDataAssetOverride UUGCMobilePersistentDataAsset
+---@field CategoryToMaxNumLocalArchives ULuaMapHelper
+---@field CategoryToMaxNumCloudArchives ULuaMapHelper
+---@field CachedUGCDataBlocks FUGCMobileDataBlocks
+---@field CachedDataOperationParams FUGCMobileUGCDataOperationParams
+---@field OwningDriver UUGCMobileCoreDriver
+---@field BaseDirectory FString

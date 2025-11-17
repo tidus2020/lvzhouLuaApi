@@ -1,0 +1,10 @@
+---@class ULobbyBigPlaneHandle:UBattleItemHandleBase
+---@field LobbySkMesh USkeletalMesh
+---@field LobbySkMeshLod00 USkeletalMesh
+---@field DefaultMaterialGroupIndex int32
+---@field MaterialGroupData ULuaArrayHelper
+---@field LobbyLevelSequenceDataMap ULuaMapHelper
+---@field AnchorActorOffsetTrans FTransform
+---@field LobbyBigPlaneDecalDataMap ULuaMapHelper
+---@field LobbyBigPlaneParticleDataMap ULuaMapHelper
+---@field bAsyncLoadAnimationAsset bool

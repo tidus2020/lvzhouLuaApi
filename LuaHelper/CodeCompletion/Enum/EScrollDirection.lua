@@ -1,0 +1,3 @@
+---@class EScrollDirection
+---@field Scroll_Down int32
+---@field Scroll_Up int32

@@ -1,0 +1,3 @@
+---@class UItemSkillV2RecevierInterface:UInterface
+---@field UnapplySkillV2FromTarget:fun(InSkillInstance:UBasicPersistEffect)
+---@field ApplySkillV2ToTarget:fun(InSkillClass:UClass,OverrideApplyTime:float):UBasicPersistEffect

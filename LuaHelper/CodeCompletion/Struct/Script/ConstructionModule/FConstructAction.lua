@@ -1,0 +1,2 @@
+---@class FConstructAction
+---@field ActionData ULuaArrayHelper

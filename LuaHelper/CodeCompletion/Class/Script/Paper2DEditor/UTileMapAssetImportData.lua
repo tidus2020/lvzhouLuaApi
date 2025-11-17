@@ -1,0 +1,2 @@
+---@class UTileMapAssetImportData:UAssetImportData
+---@field TileSetMap ULuaArrayHelper

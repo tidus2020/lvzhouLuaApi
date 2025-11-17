@@ -1,0 +1,3 @@
+---@class ETextWrappingPolicy
+---@field DefaultWrapping int32
+---@field AllowPerCharacterWrapping int32

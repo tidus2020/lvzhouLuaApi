@@ -1,0 +1,3 @@
+---@class EBulletImpactDir
+---@field ImpactNormal int32
+---@field ImpactShootDir int32

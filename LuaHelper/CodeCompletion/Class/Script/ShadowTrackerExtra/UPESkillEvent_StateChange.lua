@@ -1,0 +1,2 @@
+---@class UPESkillEvent_StateChange:UPESkillEventBase
+---@field StateTags FGameplayTagContainer

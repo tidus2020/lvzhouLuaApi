@@ -1,0 +1,2 @@
+---@class USkillAbilityInterface:UInterface
+---@field GetSkillObjectBySlot:fun(Slot:FGameplayTag):TScriptInterface

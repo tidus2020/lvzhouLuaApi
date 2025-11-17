@@ -1,0 +1,2 @@
+---@class UBeforePickup_Checkpoint:UCheckPointBase
+---@field CanEnterIntoVerfity:fun(InPlayer:ASTExtraBaseCharacter,InPickup:APickUpWrapperActor,pickCount:int32,ItemData:FPickUpItemData):bool

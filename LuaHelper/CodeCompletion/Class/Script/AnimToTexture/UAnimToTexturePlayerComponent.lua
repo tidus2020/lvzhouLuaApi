@@ -1,0 +1,15 @@
+---@class UAnimToTexturePlayerComponent:UActorComponent
+---@field GetPlayingSeqTime:fun(AnimationIndex:int32):float
+---@field GetAnimationIndexByAnimName:fun(AnimName:FName):int32
+---@field StopAnimationWithLastPose:fun(ISMAnimationIndex:int32)
+---@field BatchChangeInstanceAnimStates:fun(InstanceIndexs:ULuaArrayHelper,AnimStates:ULuaArrayHelper)
+---@field ChangeInstanceAnimState:fun(ISMAnimationIndex:int32,AnimState:uint8,TimeOffset:float,bNeedBlend:bool)
+---@field InitComponent:fun()
+---@field BlendTime float
+---@field BlendCurve UCurveFloat
+---@field DataAsset UAnimToTextureDataAsset
+---@field AnimStateToAnimDataIndex ULuaMapHelper
+---@field InstancedStaticMeshComponent UCustomInstancedStaticMeshComponent
+---@field InstancesAnimData ULuaArrayHelper
+---@field SampleRate int32
+---@field NeedBlendIsmAnimIndexArray ULuaArrayHelper

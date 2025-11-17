@@ -1,0 +1,14 @@
+---@class ADecalBakingActor:AActor
+---@field DoCompression:fun(InRenderTarget:UTextureRenderTarget2D)
+---@field CompressTexture:fun(InRenderTarget:UTextureRenderTarget2D,bInRGBA:bool,bUsePunchthroughAlpha:bool,bUseOptimizeOpaque:bool):UTexture
+---@field EndDecalBakingCache:fun(RenderTarget:UTextureRenderTarget2D)
+---@field BeginDecalBakingCache:fun(RenderTarget:UTextureRenderTarget2D)
+---@field CancelDecalBakingRequest:fun(RequestID:int32)
+---@field FindDecalBakingRequestID:fun(RenderTarget:UTextureRenderTarget2D):int32
+---@field BakeDecalForSkeletalMesh:fun(RenderTarget:UTextureRenderTarget2D,SkeletalMesh:USkeletalMesh,UVIndex:int32,InDecalParams:ULuaArrayHelper,bIntermidiate:bool,CachedDecalIndex:int32):int32
+---@field BakeDecalForStaticMesh:fun(RenderTarget:UTextureRenderTarget2D,StaticMesh:UStaticMesh,UVIndex:int32,InDecalParams:ULuaArrayHelper,bIntermidiate:bool,CachedDecalIndex:int32):int32
+---@field SetMaxDecalProcessPerFame:fun(InValue:int32)
+---@field GetMaxDecalProcessPerFame:fun():int32
+---@field OnBakingFinished:fun(InRenderTarget:UTextureRenderTarget2D)
+---@field MaxDecalProcessPerFame uint32
+---@field DecalBakeRequests ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerShotVoiceCheckDelegate
+---@field Add:fun(Callback:fun(nowWeapon:ASTExtraShootWeapon,posVector:FVector,showTime:float,isslience:bool,isexplosion:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowWeapon:ASTExtraShootWeapon,posVector:FVector,showTime:float,isslience:bool,isexplosion:bool),DelegateWrapper:UObject)

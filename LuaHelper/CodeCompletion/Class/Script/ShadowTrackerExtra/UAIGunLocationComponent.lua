@@ -1,0 +1,3 @@
+---@class UAIGunLocationComponent:USceneComponent
+---@field ShowSprite UBillboardComponent
+---@field ArrowComponent UArrowComponent

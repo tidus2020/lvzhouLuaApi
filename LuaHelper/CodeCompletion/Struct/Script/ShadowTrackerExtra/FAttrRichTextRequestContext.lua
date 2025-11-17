@@ -1,0 +1,6 @@
+---@class FAttrRichTextRequestContext
+---@field TargetActor ACharacter
+---@field RequestRawData FString
+---@field ParsedTextData FString
+---@field RequestAttrList ULuaArrayHelper
+---@field AttrValueData ULuaMapHelper

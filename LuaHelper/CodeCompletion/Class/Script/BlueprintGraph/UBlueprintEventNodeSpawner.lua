@@ -1,0 +1,3 @@
+---@class UBlueprintEventNodeSpawner:UBlueprintNodeSpawner
+---@field EventFunc UFunction
+---@field CustomEventName FName

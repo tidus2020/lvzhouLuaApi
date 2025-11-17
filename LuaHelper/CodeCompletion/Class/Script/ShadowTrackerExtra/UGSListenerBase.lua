@@ -1,0 +1,13 @@
+---@class UGSListenerBase:UObject
+---@field GetCurrentEventOwnerActor:fun():AActor
+---@field IsListenerActived:fun():bool
+---@field ReconnectRecover:fun():bool
+---@field DisableListener:fun():bool
+---@field EnableListener:fun():bool
+---@field OnGSListenerBaseTrigger ULuaMulticastDelegateOnGSListenerBaseTrigger
+---@field OwnerController AController
+---@field OwnerActor AActor
+---@field GSOwnerSkill AUTSkill
+---@field OwnerSkillManager UUTSkillManagerComponent
+---@field bAutoDisableWhenTrigger bool
+---@field DelayTime float

@@ -1,0 +1,11 @@
+---@class GIS_ButtonStyle_Emergency_C:UUAEUserWidget
+---@field PreConstruct:fun(IsDesignTime:bool)
+---@field OnClickCallback__DelegateSignature:fun()
+---@field Button_Watering UButton
+---@field CanvasPanel_2 UCanvasPanel
+---@field Image_watering UImage
+---@field TextBlock_watering UTextBlock
+---@field OnClickCallback ULuaMulticastDelegate
+---@field AutoSetImage bool
+---@field ButtonText FText
+---@field ImageBrush FSlateBrush

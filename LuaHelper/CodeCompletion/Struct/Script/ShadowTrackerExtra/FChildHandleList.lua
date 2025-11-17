@@ -1,0 +1,2 @@
+---@class FChildHandleList
+---@field ChildHandles ULuaArrayHelper

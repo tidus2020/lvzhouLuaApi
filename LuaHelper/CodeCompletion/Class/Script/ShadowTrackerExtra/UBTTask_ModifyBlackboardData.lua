@@ -1,0 +1,4 @@
+---@class UBTTask_ModifyBlackboardData:UBTTask_BlackboardBase
+---@field ValueType EModifyBlackboardDataValueType
+---@field SetValue FString
+---@field IsIncrement bool

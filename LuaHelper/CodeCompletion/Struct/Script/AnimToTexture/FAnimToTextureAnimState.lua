@@ -1,0 +1,6 @@
+---@class FAnimToTextureAnimState
+---@field StartFrame float
+---@field NumFrames float
+---@field PlayRate float
+---@field bLooping float
+---@field GlobalStartTime float

@@ -1,0 +1,3 @@
+---@class UBattleAvatarStageActionPlayCameraAnimHandler:UBattleAvatarStageActionHandler
+---@field KeepCameraLocAndRotByFrameTimer FTimerHandle
+---@field InPlayingCameraAnim UCameraAnim

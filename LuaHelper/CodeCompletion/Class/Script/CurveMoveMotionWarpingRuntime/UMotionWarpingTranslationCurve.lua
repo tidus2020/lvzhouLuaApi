@@ -1,0 +1,4 @@
+---@class UMotionWarpingTranslationCurve:UCurveBase
+---@field GetVectorValue:fun(InTime:float):FVector
+---@field ExtraInfo FMotionWarpingCurveExtraInfo
+---@field FloatCurves FRichCurve

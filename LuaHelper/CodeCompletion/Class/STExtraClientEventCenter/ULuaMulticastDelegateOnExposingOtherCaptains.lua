@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnExposingOtherCaptains
+---@field Add:fun(Callback:fun(FloatParam:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FloatParam:float),DelegateWrapper:UObject)

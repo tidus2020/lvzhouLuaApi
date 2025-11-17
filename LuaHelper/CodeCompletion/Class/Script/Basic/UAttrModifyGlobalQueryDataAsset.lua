@@ -1,0 +1,2 @@
+---@class UAttrModifyGlobalQueryDataAsset:UDataAsset
+---@field AllAttrModifyMap ULuaMapHelper

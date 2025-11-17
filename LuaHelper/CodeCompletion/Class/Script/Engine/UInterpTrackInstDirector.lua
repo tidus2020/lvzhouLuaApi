@@ -1,0 +1,2 @@
+---@class UInterpTrackInstDirector:UInterpTrackInst
+---@field OldViewTarget AActor

@@ -1,0 +1,3 @@
+---@class FMiniMapPlayerCacheInfo
+---@field MapCenterToPlayer FVector2D
+---@field PlayerCoord FVector2D

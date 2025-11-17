@@ -1,0 +1,7 @@
+---@class FColorGradingSettings
+---@field Global FColorGradePerRangeSettings
+---@field Shadows FColorGradePerRangeSettings
+---@field Midtones FColorGradePerRangeSettings
+---@field Highlights FColorGradePerRangeSettings
+---@field ShadowsMax float
+---@field HighlightsMin float

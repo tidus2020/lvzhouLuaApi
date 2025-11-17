@@ -1,0 +1,7 @@
+---@class UMRMeshComponent:UPrimitiveComponent
+---@field GetReconstructor:fun():UMeshReconstructorBase
+---@field ConnectReconstructor:fun(Reconstructor:UMeshReconstructorBase)
+---@field Material UMaterialInterface
+---@field MeshReconstructor UMeshReconstructorBase
+---@field bEnableCollision bool
+---@field BodySetups ULuaArrayHelper

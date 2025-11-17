@@ -1,0 +1,11 @@
+---@class FAsianTeamInfo
+---@field TeamID int32
+---@field TeamCurrentStage FAsianCheckPointInfo
+---@field TeamCurrentScoreStage FAsianCheckPointInfo
+---@field StageProgress int32
+---@field StageTotal int32
+---@field Stage int32
+---@field CompletedTime float
+---@field AccCompletedTime float
+---@field OverTime float
+---@field bOver uint8

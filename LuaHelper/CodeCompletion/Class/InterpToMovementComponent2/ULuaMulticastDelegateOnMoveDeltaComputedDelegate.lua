@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMoveDeltaComputedDelegate
+---@field Add:fun(Callback:fun(Sender:UInterpToMovementComponent2,Time:float,Delta:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UInterpToMovementComponent2,Time:float,Delta:FVector),DelegateWrapper:UObject)

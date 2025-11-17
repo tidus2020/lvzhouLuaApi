@@ -1,0 +1,6 @@
+---@class UBFAKEventManager:UAkAudioErrorReportBase
+---@field TickInterval float
+---@field BFAKEventDir FString
+---@field MaxCount int32
+---@field TickDelta int32
+---@field VaildGameMode ULuaArrayHelper

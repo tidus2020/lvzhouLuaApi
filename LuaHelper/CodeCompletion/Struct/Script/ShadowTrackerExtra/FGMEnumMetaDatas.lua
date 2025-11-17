@@ -1,0 +1,2 @@
+---@class FGMEnumMetaDatas
+---@field MetaDatas ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FWalkableSlopeOverride
+---@field WalkableSlopeBehavior EWalkableSlopeBehavior
+---@field WalkableSlopeAngle float

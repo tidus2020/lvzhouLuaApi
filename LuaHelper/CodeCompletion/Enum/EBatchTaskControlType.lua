@@ -1,0 +1,5 @@
+---@class EBatchTaskControlType
+---@field None int32
+---@field Continue int32
+---@field Pause int32
+---@field Stop int32

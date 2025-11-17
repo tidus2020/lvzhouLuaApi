@@ -1,0 +1,5 @@
+---@class UUAESkillPickerFilter_PlayerHasState:UUTSkillPickerFilter
+---@field bHasAllStates uint8
+---@field bHasAnyStates uint8
+---@field bHasNoStates uint8
+---@field States ULuaArrayHelper

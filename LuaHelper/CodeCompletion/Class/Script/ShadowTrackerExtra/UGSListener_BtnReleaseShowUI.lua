@@ -1,0 +1,12 @@
+---@class UGSListener_BtnReleaseShowUI:USTNewbieGuideSuccessListenerBase
+---@field OnOnLeaveVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnButtonClick:fun()
+---@field WidgetName ULuaArrayHelper
+---@field OuterName FString
+---@field bUseContains bool
+---@field LogicManger FName
+---@field BindedButton ULuaArrayHelper
+---@field CurGuideIndex int32
+---@field leaveAsSuccess bool
+---@field NeedShowWidgetName FString
+---@field NeedShowOuterName FString

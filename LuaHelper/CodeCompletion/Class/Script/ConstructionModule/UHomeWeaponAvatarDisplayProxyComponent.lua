@@ -1,0 +1,2 @@
+---@class UHomeWeaponAvatarDisplayProxyComponent:UHomeAvatarDisplayProxyComponent
+---@field PutOffEquipBySlotID:fun(InSlotID:int32)

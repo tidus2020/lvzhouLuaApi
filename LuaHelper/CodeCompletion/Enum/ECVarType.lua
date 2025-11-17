@@ -1,0 +1,4 @@
+---@class ECVarType
+---@field Group int32
+---@field BigWorld int32
+---@field Permanent int32

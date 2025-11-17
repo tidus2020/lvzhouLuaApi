@@ -1,0 +1,6 @@
+---@class FIdeaDecalInfo
+---@field Id int32
+---@field Transform FTransform
+---@field ParentType EIdeaDecalParentType
+---@field Parent UPrimitiveComponent
+---@field Instancemesh int32

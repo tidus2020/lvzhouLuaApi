@@ -1,0 +1,4 @@
+---@class FBunnyDanceSyncData
+---@field CurrentIndex int32
+---@field bIsDancing bool
+---@field TimeStamp float

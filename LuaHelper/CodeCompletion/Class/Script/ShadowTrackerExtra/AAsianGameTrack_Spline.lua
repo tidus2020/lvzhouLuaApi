@@ -1,0 +1,2 @@
+---@class AAsianGameTrack_Spline:AAsianGameTrack
+---@field SegmentedSplineComponent USegmentedSplineComponent

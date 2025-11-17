@@ -1,0 +1,2 @@
+---@class FSlotItemVisibilityCondition
+---@field VisibilityConfig int32

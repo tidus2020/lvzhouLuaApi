@@ -1,0 +1,4 @@
+---@class FObjectPosReplayNetGUIDMap
+---@field InstanceID uint32
+---@field ActorNetGUID uint32
+---@field ActorDemoNetGUID uint32

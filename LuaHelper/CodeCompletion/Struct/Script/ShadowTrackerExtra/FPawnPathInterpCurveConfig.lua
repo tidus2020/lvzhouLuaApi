@@ -1,0 +1,4 @@
+---@class FPawnPathInterpCurveConfig
+---@field UpCurve UCurveFloat
+---@field ForwardCurve UCurveFloat
+---@field CurveTime float

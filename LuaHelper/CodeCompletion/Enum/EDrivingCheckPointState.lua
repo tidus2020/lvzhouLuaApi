@@ -1,0 +1,4 @@
+---@class EDrivingCheckPointState
+---@field DCPS_Invalid int32
+---@field DCPS_Unpass int32
+---@field DCPS_Pass int32

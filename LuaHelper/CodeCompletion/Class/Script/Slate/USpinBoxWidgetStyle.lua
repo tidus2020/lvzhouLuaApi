@@ -1,0 +1,2 @@
+---@class USpinBoxWidgetStyle:USlateWidgetStyleContainerBase
+---@field SpinBoxStyle FSpinBoxStyle

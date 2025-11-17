@@ -1,0 +1,3 @@
+---@class FAntiCheatUIInfo
+---@field DistanceUI UPlayerHeadWidget
+---@field OwnerCharacter ASTExtraPlayerCharacter

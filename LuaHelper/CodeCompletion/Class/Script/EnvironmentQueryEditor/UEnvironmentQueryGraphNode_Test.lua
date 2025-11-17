@@ -1,0 +1,4 @@
+---@class UEnvironmentQueryGraphNode_Test:UEnvironmentQueryGraphNode
+---@field TestWeightPct float
+---@field bHasNamedWeight uint8
+---@field bTestEnabled uint8

@@ -1,0 +1,11 @@
+---@class EBackpackItemCommonSocketTypeGlobal
+---@field EBackpackItemCommonSocketTypeGlobal_1 int32
+---@field EBackpackItemCommonSocketTypeGlobal_2 int32
+---@field EBackpackItemCommonSocketTypeGlobal_3 int32
+---@field EBackpackItemCommonSocketTypeGlobal_4 int32
+---@field EBackpackItemCommonSocketTypeGlobal_5 int32
+---@field EBackpackItemCommonSocketTypeGlobal_6 int32
+---@field EBackpackItemCommonSocketTypeGlobal_7 int32
+---@field EBackpackItemCommonSocketTypeGlobal_8 int32
+---@field EBackpackItemCommonSocketTypeGlobal_9 int32
+---@field EBackpackItemCommonSocketTypeGlobal_MAX int32

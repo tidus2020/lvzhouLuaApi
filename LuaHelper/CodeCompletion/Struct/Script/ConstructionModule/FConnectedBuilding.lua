@@ -1,0 +1,3 @@
+---@class FConnectedBuilding
+---@field Index int32
+---@field BuildingComponents ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FAnimNode_Base
+---@field NodeUID int32
+---@field EvaluateGraphExposedInputs FExposedValueHandler
+---@field bEnableAsyncInitNode bool
+---@field NodeTag FName

@@ -1,0 +1,2 @@
+---@class USTExtraAnimFMObj_WeaponPeek_Pistol:UAnimFunctionModule_ObjInstance
+---@field b_AdditiveAimBlend bool

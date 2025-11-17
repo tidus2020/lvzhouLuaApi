@@ -1,0 +1,4 @@
+---@class FVehicleLaunchControlEffectData
+---@field LaunchControlEffectState ELaunchControlEffectState
+---@field CurLaunchControllEffectVehicle ASTExtraBaseWheeledVehicle
+---@field CharacterState ELaunchControlCharacterState

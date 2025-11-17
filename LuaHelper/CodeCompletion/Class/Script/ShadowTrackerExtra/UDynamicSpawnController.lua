@@ -1,0 +1,16 @@
+---@class UDynamicSpawnController:UDynamicWeatherController
+---@field bSpawnLevel bool
+---@field DynamicLevelName FName
+---@field bAutoUnloadLevel bool
+---@field bUseLocalPlayerLocation bool
+---@field PlayerLocationOffset FTransform
+---@field bUseWorldLocation bool
+---@field WorldLocationOffset FTransform
+---@field bSpawnActor bool
+---@field ActorTemplate UClass
+---@field bAutoUnloadActor bool
+---@field bUseLocalPlayerLocation_Actor bool
+---@field PlayerLocationOffset_Actor FTransform
+---@field bUseWorldLocation_Actor bool
+---@field WorldLocationOffset_Actor FTransform
+---@field spawnedActor AActor

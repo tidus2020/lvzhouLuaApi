@@ -1,0 +1,15 @@
+---@class ESplicedTrainLinkErrorCode
+---@field None int32
+---@field NULLPTR int32
+---@field CabinCantLink int32
+---@field BeConnecting int32
+---@field AlreadBreak int32
+---@field AlreadConnect int32
+---@field HPError int32
+---@field SystemDataError int32
+---@field CDTimeError int32
+---@field MaxConnectNum int32
+---@field CantConnectDistance int32
+---@field BlockCantConnect int32
+---@field CantFindTrain int32
+---@field Sucess int32

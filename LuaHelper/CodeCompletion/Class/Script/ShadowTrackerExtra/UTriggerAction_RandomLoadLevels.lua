@@ -1,0 +1,5 @@
+---@class UTriggerAction_RandomLoadLevels:UTriggerAction
+---@field GetValidIndex:fun():ULuaArrayHelper
+---@field LoadNums uint8
+---@field LevelInfos ULuaArrayHelper
+---@field bDSFlushLoading bool

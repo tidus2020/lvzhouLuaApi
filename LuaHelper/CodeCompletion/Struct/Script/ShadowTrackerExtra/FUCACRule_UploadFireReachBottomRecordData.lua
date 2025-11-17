@@ -1,0 +1,3 @@
+---@class FUCACRule_UploadFireReachBottomRecordData
+---@field ReachSreenYMaxCounter int32
+---@field FingerMoveSudJumpCounter int32

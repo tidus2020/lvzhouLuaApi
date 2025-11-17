@@ -1,0 +1,11 @@
+---@class UBattleItemProxyBase:UItemProxyBase
+---@field ClientProxyUpdated:fun():bool
+---@field BackpackItemWidgetUpdate:fun()
+---@field FindAssociateObject:fun(ind:int32):UObject
+---@field AddAssociateObject:fun(ind:int32,Object:UObject):bool
+---@field Destory:fun()
+---@field Init:fun(ItemClientData:FItemClient_TabRes)
+---@field InitLua:fun()
+---@field DefineID FItemDefineID
+---@field AssociateObjectList ULuaMapHelper
+---@field bUseNewItemButton bool

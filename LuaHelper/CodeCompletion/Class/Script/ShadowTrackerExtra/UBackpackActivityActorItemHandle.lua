@@ -1,0 +1,20 @@
+---@class UBackpackActivityActorItemHandle:UBattleItemHandleBase
+---@field OnFinshInteracting:fun(bConsumeItem:bool)
+---@field AfterUpgrade:fun()
+---@field HandleUpgrade:fun(TargetDefineID:FItemDefineID):bool
+---@field CheckCanUse:fun():bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field ActorClass UClass
+---@field WrapperClass UClass
+---@field SpaceCheckBounds FVector
+---@field ExtendSpaceCheckBounds ULuaArrayHelper
+---@field bIgnoreShieldWeapons uint8
+---@field bAddAdditionalDataAfterSpawnWrapper bool
+---@field ContUseTipsID int32
+---@field PawnStateContUseTipsID int32
+---@field PawnMovementModeContUseTipsID int32
+---@field bAutoDestory bool
+---@field DisablePawnstate ULuaArrayHelper
+---@field DisableMovementMode ULuaArrayHelper
+---@field InteractActor AActor

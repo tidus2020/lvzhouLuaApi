@@ -1,0 +1,8 @@
+---@class UWeaponAimAssistComponent:UActorComponent
+---@field CheckSmoke:fun(startPoint:FVector,pawn:ASTExtraPlayerCharacter):bool
+---@field CanEnemeyRaycastReach:fun(startPoint:FVector,pawn:ASTExtraPlayerCharacter):bool
+---@field LockSensitivity float
+---@field PlayerController APlayerController
+---@field PlayerPawn ASTExtraBaseCharacter
+---@field SurHUD ASurviveHUD
+---@field Tags ULuaArrayHelper

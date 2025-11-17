@@ -1,0 +1,23 @@
+---@class AAirplaneCharacter:APlaneBase
+---@field GetPlayerJumpLocation:fun(JumpLoc:FVector):FVector
+---@field GetLineRatio:fun():float
+---@field GetJumped:fun():bool
+---@field GetShownCanJump:fun():bool
+---@field TriggerBindLeaveDelegate:fun(InController:APlayerController)
+---@field OnPlayerRevivedLeavePlane:fun(SaviorPC:ASTExtraPlayerController)
+---@field SetAlloweShowCanJump:fun(bAllow:bool)
+---@field IsStopAllowed:fun():bool
+---@field SetStopAllowed:fun(InStop:bool)
+---@field CheckAirplanePos:fun(DeltaTime:float)
+---@field OnExtendOwnFlyingData:fun(InController:APlayerController)
+---@field OnSetOwnFlyingData:fun()
+---@field GetMapMarkData:fun():FAirLineMarkData
+---@field MyFlyingData FAirplaneData
+---@field OnReachForceJumpRatioDelegate ULuaMulticastDelegateOnReachForceJumpRatioDelegate
+---@field bReloadParachutingUI bool
+---@field InitControlRotationDisplacement FRotator
+---@field bStopAllowed bool
+---@field bForceControllerRelevant bool
+---@field bAllowShowCanJump bool
+---@field bIsFlyingDataSetted bool
+---@field bOnlyRelevantToPlayerOnPlane bool

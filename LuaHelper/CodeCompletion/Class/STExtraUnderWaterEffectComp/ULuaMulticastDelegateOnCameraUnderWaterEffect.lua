@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCameraUnderWaterEffect
+---@field Add:fun(Callback:fun(bCameraEnterWater:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bCameraEnterWater:bool),DelegateWrapper:UObject)

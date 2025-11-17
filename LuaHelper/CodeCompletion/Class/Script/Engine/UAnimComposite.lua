@@ -1,0 +1,3 @@
+---@class UAnimComposite:UAnimCompositeBase
+---@field AnimationTrack FAnimTrack
+---@field PreviewBasePose UAnimSequence

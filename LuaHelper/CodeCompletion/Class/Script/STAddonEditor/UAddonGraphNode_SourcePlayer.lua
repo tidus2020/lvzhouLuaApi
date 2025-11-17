@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_SourcePlayer:UAddonGraphNode_Source
+---@field Source FAddonNode_SourcePlayer

@@ -1,0 +1,8 @@
+---@class FAppleARKitCamera
+---@field TrackingQuality EARTrackingQuality
+---@field Transform FTransform
+---@field Orientation FQuat
+---@field Translation FVector
+---@field ImageResolution FVector2D
+---@field FocalLength FVector2D
+---@field PrincipalPoint FVector2D

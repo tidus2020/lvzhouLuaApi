@@ -1,0 +1,9 @@
+---@class FRealRangeBox
+---@field LeftTopUp FVector
+---@field RightTopUp FVector
+---@field LeftBottomUp FVector
+---@field RightBottomUp FVector
+---@field LeftTopDown FVector
+---@field RightTopDown FVector
+---@field LeftBottomDown FVector
+---@field RightBottomDown FVector

@@ -1,0 +1,11 @@
+---@class UKismetInternationalizationLibrary:UBlueprintFunctionLibrary
+---@field ClearCurrentAssetGroupCulture fun(AssetGroup:FName,SaveToConfig:bool)
+---@field GetCurrentAssetGroupCulture fun(AssetGroup:FName):FString
+---@field SetCurrentAssetGroupCulture fun(AssetGroup:FName,Culture:FString,SaveToConfig:bool):bool
+---@field SetCurrentLanguageAndLocale fun(Culture:FString,SaveToConfig:bool):bool
+---@field GetCurrentLocale fun():FString
+---@field SetCurrentLocale fun(Culture:FString,SaveToConfig:bool):bool
+---@field GetCurrentLanguage fun():FString
+---@field SetCurrentLanguage fun(Culture:FString,SaveToConfig:bool):bool
+---@field GetCurrentCulture fun():FString
+---@field SetCurrentCulture fun(Culture:FString,SaveToConfig:bool):bool

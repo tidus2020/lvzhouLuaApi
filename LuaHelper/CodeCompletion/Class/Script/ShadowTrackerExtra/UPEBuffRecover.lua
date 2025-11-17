@@ -1,0 +1,2 @@
+---@class UPEBuffRecover:UPEBuffEffectBase
+---@field RecoverConfig FPEBuffRecoverConfig

@@ -1,0 +1,2 @@
+---@class FTimeCoolDown
+---@field IntervalTime float

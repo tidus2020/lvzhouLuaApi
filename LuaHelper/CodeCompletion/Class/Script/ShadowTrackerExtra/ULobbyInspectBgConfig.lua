@@ -1,0 +1,5 @@
+---@class ULobbyInspectBgConfig:UObject
+---@field GetDataByWeaponId:fun(WeaponId:int32,DstTag:FString):FChangeSceneInfo
+---@field GetDataBySceneId:fun(SceneId:int32):FChangeSceneInfo
+---@field MoveSceneInfoByScene ULuaMapHelper
+---@field MoveSceneInfoByWeapon ULuaMapHelper

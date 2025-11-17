@@ -1,0 +1,11 @@
+---@class UAIBehemothAid:UObject
+---@field BehemothAidSkillIndex int32
+---@field UpdateInterTime float
+---@field CoolDownTime float
+---@field RangeMin float
+---@field RangeMax float
+---@field AidPlayerHealthPercent float
+---@field MobAidIdList ULuaArrayHelper
+---@field TlogStatisticsID int32
+---@field AIBehemothComponent UAIBehemothComponent
+---@field AIOrderComponent UAIOrderComponent

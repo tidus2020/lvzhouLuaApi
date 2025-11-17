@@ -1,0 +1,4 @@
+---@class ELandscapeCullingPrecision
+---@field High int32
+---@field Medium int32
+---@field Low int32

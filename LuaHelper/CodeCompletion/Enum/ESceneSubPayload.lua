@@ -1,0 +1,3 @@
+---@class ESceneSubPayload
+---@field LevelData int32
+---@field Type_Max int32

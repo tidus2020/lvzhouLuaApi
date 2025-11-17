@@ -1,0 +1,15 @@
+---@class USafeZoneCountDown:UUAEUserWidget
+---@field SetTimeCDYellowEffect:fun()
+---@field SignalHPRemainingTimeChange:fun(InRemainingTime:float)
+---@field OnFreeViewChangedHandle:fun(bInFreeView:bool)
+---@field SignalHpChange:fun(_CurrentSignalHP:float,_PreSignalHP:float,_RadioSignalHP:float)
+---@field textCountDown UTextBlock
+---@field PanelRoot UCanvasPanel
+---@field ProgBar UProgressBar
+---@field ImageItemCDBar UImage
+---@field ImageDangrous UImage
+---@field WarningTExtPanel UCanvasPanel
+---@field TimeToShowDigist int32
+---@field TimeToShowDangrous int32
+---@field PC ASTExtraPlayerController
+---@field bShowSignalAreaChangeAnimation bool

@@ -1,0 +1,15 @@
+---@class ARollerCoasterTrolleybase:AActivityBaseActor
+---@field CheckCollide:fun()
+---@field TestDeparture:fun()
+---@field CacheCharacters ULuaArrayHelper
+---@field bTickRTPCVelocity bool
+---@field VelocityMinMap float
+---@field VelocityMaxMap float
+---@field TrolleyMaxSpeed float
+---@field CheckRTPCTime float
+---@field RTPCVelocityName FString
+---@field bEnableCheckCollide bool
+---@field bCheckCollide bool
+---@field CheckTime float
+---@field OnExitEndEvent ULuaMulticastDelegateOnExitEndEvent
+---@field OnDepartureEvent ULuaMulticastDelegateOnDepartureEvent

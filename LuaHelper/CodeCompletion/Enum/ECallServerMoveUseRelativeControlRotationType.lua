@@ -1,0 +1,4 @@
+---@class ECallServerMoveUseRelativeControlRotationType
+---@field ClientCallServer int32
+---@field DSAdjustClient int32
+---@field DSAdjustClientByRootMotion int32

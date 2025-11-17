@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFirstOpenedTombBoxNumAdd
+---@field Add:fun(Callback:fun(PlayerKey:int64,FirstOpenedTombBoxNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:int64,FirstOpenedTombBoxNum:int32),DelegateWrapper:UObject)

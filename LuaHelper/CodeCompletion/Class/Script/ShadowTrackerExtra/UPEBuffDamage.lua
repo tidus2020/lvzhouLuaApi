@@ -1,0 +1,2 @@
+---@class UPEBuffDamage:UPEBuffEffectBase
+---@field DamageConfig FPEBuffDamageConfig

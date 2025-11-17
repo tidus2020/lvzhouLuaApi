@@ -1,0 +1,4 @@
+---@class FDynaConsoleVariableInfo
+---@field ConsoleVariableName FString
+---@field ConsoleVariableValue FString
+---@field Policy EDynaConsoleVariableNetExecutionPolicy

@@ -1,0 +1,4 @@
+---@class FWheelSetup
+---@field WheelClass UClass
+---@field BoneName FName
+---@field AdditionalOffset FVector

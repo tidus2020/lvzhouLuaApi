@@ -1,0 +1,17 @@
+---@class EAnimalState
+---@field Idle int32
+---@field Idle_Arder int32
+---@field Walk int32
+---@field Trot int32
+---@field Run int32
+---@field Jump int32
+---@field Watch int32
+---@field Dead int32
+---@field Scare int32
+---@field Fighting int32
+---@field Fear int32
+---@field Cute int32
+---@field PlayEmote int32
+---@field Hold int32
+---@field Falling int32
+---@field Max int32

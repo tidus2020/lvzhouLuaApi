@@ -1,0 +1,5 @@
+---@class FWeaponAttachList
+---@field attachList ULuaArrayHelper
+---@field bulletList ULuaArrayHelper
+---@field attachPosList ULuaArrayHelper
+---@field ProposeBulletNum int32

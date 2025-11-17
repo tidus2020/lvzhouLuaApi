@@ -1,0 +1,5 @@
+---@class FTutorialContext
+---@field Context FName
+---@field BrowserFilter FString
+---@field AttractTutorial FSoftClassPath
+---@field LaunchTutorial FSoftClassPath

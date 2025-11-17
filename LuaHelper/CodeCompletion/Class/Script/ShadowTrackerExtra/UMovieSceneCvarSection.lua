@@ -1,0 +1,3 @@
+---@class UMovieSceneCvarSection:UMovieSceneSection
+---@field CvarMap ULuaMapHelper
+---@field SwitchQuaility ERenderQuality

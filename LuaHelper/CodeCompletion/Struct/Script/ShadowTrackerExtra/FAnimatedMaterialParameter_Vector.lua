@@ -1,0 +1,3 @@
+---@class FAnimatedMaterialParameter_Vector
+---@field MaterialParameterCurve UCurveVector
+---@field MaterialParameterName FName

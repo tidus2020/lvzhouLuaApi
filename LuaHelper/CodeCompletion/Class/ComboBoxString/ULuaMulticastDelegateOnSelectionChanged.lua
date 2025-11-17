@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSelectionChanged
+---@field Add:fun(Callback:fun(SelectedItem:FString,SelectionType:ESelectInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelectedItem:FString,SelectionType:ESelectInfo),DelegateWrapper:UObject)

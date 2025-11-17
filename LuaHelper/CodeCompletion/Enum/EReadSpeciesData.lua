@@ -1,0 +1,4 @@
+---@class EReadSpeciesData
+---@field WeightedRandom int32
+---@field Ordered int32
+---@field ManuallyIndex int32

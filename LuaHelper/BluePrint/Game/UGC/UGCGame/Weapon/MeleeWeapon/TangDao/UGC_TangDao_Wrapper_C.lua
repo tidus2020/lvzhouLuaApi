@@ -1,0 +1,1 @@
+---@class UGC_TangDao_Wrapper_C:UGCPickupWrapper_BP_C

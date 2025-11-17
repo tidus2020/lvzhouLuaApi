@@ -1,0 +1,3 @@
+---@class ABattleRoyaleGameModeZombie:ABattleRoyaleGameModeTeam
+---@field DisableMonsterSpotComponentTime float
+---@field DisableSpotComponentTags ULuaArrayHelper

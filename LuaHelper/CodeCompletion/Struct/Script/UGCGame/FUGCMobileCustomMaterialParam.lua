@@ -1,0 +1,4 @@
+---@class FUGCMobileCustomMaterialParam
+---@field MaterialID int32
+---@field ColorList ULuaArrayHelper
+---@field NoNeedReset bool

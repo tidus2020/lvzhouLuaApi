@@ -1,0 +1,108 @@
+---@class UUGCM_RTEFunc_Input:UUGCM_RTEFunctionBase
+---@field FreeMoveCopiedActors:fun(Template:FActorGroup,FirstGroup:FActorGroup,TargetGroup:FActorGroup,Index:int32):FActorGroup
+---@field RotateCopiedActors:fun(Template:FActorGroup,FirstGroup:FActorGroup,TargetGroup:FActorGroup,Index:int32):FActorGroup
+---@field SnapDeltaLocation:fun(DeltaLocation:FVector):FVector
+---@field TranslateCopiedActors:fun(Template:FActorGroup,FirstGroup:FActorGroup,TargetGroup:FActorGroup,Index:int32):FActorGroup
+---@field MoveGroupedCopiedActor:fun(Template:FActorGroup,FirstGroup:FActorGroup,TargetGroup:FActorGroup,Index:int32):FActorGroup
+---@field ActorInBoundAtLocation:fun(InActor:AActor,InCheckChild:bool,InWorldPos:FVector):bool
+---@field ActorInBoundAtTransform:fun(InActor:AActor,InCheckChild:bool,InWorldTrans:FTransform):bool
+---@field ActorInBound:fun(InActor:AActor,InCheckChild:bool):bool
+---@field OnActorCopyMoveFinishedAfterResetCopyState:fun()
+---@field OnActorCopyMoveFinished:fun()
+---@field OnActorCopyMoveFinished_Native:fun()
+---@field IsAllActorsInBound:fun(InActorList:ULuaArrayHelper):bool
+---@field SetCopyNum:fun(InNum:int32)
+---@field MoveCopiedActors:fun()
+---@field ShouldMoveCopiedActors:fun():bool
+---@field GetTransformer:fun():UUGCMTransformerComponent
+---@field GetCopyMoveType:fun():ERTECopyMoveType
+---@field RecordCopyMoveType:fun()
+---@field InitializeOnPreActorCopyRotate:fun()
+---@field InitializeOnPreActorCopyMove:fun()
+---@field OnActorCopied:fun(InActor:AActor)
+---@field ReattachCopiedActorToTemplateRoot:fun(CopiedActor:AActor,TemplateActor:AActor):AActor
+---@field ReplaceSelectActorListToCopiedActors:fun(CopyActorList:ULuaArrayHelper,FingerIndex:ETouchIndex,SelectType:EUGCM_ActorSelectType)
+---@field CanDuplicateMotionComp:fun(TemplateActor:AActor,InitMotionCounts:int32):bool
+---@field IsActorCopyable:fun(ActorCounts:ULuaMapHelper,TemplateActor:AActor,InitMotionCounts:int32,ActorCache:UUGCMobile_RTEActorCache,CheckCapacity:bool,CheckCombinationChildrenCount:bool):ERTECopyActorCheckResult
+---@field IsAllActorEnableCopy:fun(SelectActorList:ULuaArrayHelper):bool
+---@field AddToCopyActorTemplate:fun(ActorCache:UUGCMobile_RTEActorCache,InActor:AActor,TemplateList:ULuaArrayHelper,IncludeChild:bool):ULuaArrayHelper
+---@field AddToCopyActorCount:fun(ActorCache:UUGCMobile_RTEActorCache,InActor:AActor,ActorCounts:ULuaMapHelper):ULuaMapHelper
+---@field DoCopyActorOnce:fun(SelectActorList:ULuaArrayHelper,ActorCounts:ULuaMapHelper,OutActorList:ULuaArrayHelper,ActorCache:UUGCMobile_RTEActorCache):ERTECopyActorResult,ULuaMapHelper,ULuaArrayHelper
+---@field DisplayTipsOnCopyResult:fun(Result:ERTECopyActorResult)
+---@field CreateActorImageOnCopy:fun(AllCopyActorList:ULuaArrayHelper):ULuaArrayHelper
+---@field DoCopyActors:fun(SelectActorList:ULuaArrayHelper,FingerIndex:ETouchIndex):bool
+---@field LuaOnPreviewingCopiedActors:fun(SelectActorList:ULuaArrayHelper)
+---@field LuaPreCopyActors:fun(SelectActorList:ULuaArrayHelper)
+---@field IsCopying:fun():bool
+---@field ResetCopyState:fun()
+---@field UpdateCombineSelectState:fun(InActor:AActor)
+---@field PostCanBreakCombinationStat:fun()
+---@field PostCombinationActorsStat:fun()
+---@field CleanBindLinkActorState:fun()
+---@field BreakActorLink:fun(InActor:AActor)
+---@field PostLinkActorState:fun()
+---@field CanLinkActor:fun():bool
+---@field IsBindLinkActorState:fun():bool
+---@field SetToBindLinkActorState:fun()
+---@field GetIsMultiSelect:fun():bool
+---@field AddViewTargetNormalRateZ:fun(AddDelta:float)
+---@field OnSetEnableSelectActorState:fun(InEnableSelectState:bool)
+---@field RemoveSelectedActors:fun()
+---@field CanCombinationActors:fun():bool
+---@field GetLockGrid:fun():bool
+---@field SetLockGrid:fun(InLock:bool)
+---@field IsActorSelected:fun(Actor:AActor):bool
+---@field GetSelectActor:fun():AActor
+---@field GetSelectActorLast:fun():AActor
+---@field DoStackingAbsorbOnce:fun()
+---@field SetStackingAbsorb:fun(InAbsorb:bool,InNeedSave:bool)
+---@field GetSelectActorCount:fun():int32
+---@field GetSelectActorListWithLeaf:fun(Preorder:bool):ULuaArrayHelper
+---@field GetSelectLeafActorList:fun():ULuaArrayHelper
+---@field GetSelectActorList:fun():ULuaArrayHelper
+---@field GetMoveCopySelectActor:fun():bool
+---@field SetMoveCopySelectActor:fun(InValue:bool)
+---@field StopSelectedActorMove:fun()
+---@field UpdateActorBoundState:fun(InActor:AActor):bool
+---@field GetIsOutBoundSelectedActor:fun():bool
+---@field UpdateSelectedActorBoundState:fun()
+---@field HandleStopSelectActors_Native:fun(FingerIndex:ETouchIndex,ForceStop:bool,OutIsRestore:bool):bool
+---@field HandleStopSelectActors:fun(FingerIndex:ETouchIndex,ForceStop:bool,OutIsRestore:bool):bool
+---@field HandleMoveSelectActors_Native:fun()
+---@field HandleMoveSelectActors:fun()
+---@field HandleMoveSelectActorsFirst_Native:fun(FingerIndex:ETouchIndex,IsNeedCopyOperation:bool):bool
+---@field HandleMoveSelectActorsFirst:fun(FingerIndex:ETouchIndex,IsNeedCopyOperation:bool):bool
+---@field HandleOnlyClickActorOnHandleFingerRemove:fun(InOriginActor:AActor,InSelfCreateActor:AActor):bool
+---@field HandleFingerDown:fun(FingerIndex:ETouchIndex,InScreenPos:FVector):bool
+---@field HandleFingerUp:fun(FingerIndex:ETouchIndex,InScreenPos:FVector):bool
+---@field LuaSelectActorEnd:fun(FingerIndex:ETouchIndex)
+---@field HandleClearSelectActors:fun()
+---@field HandleSelectActorMulti:fun(InActorList:ULuaArrayHelper,InSelect:bool)
+---@field HandleSelectActor:fun(InClickActor:AActor,InSelect:bool)
+---@field HandleSelectOrUnSelect:fun(FingerIndex:ETouchIndex,InClickActor:AActor)
+---@field HandleFingerRemove:fun(FingerIndex:ETouchIndex,HitResult:FHitResult)
+---@field HandleFingerAdd:fun(FingerIndex:ETouchIndex,HitResult:FHitResult)
+---@field ActorCopyNum int32
+---@field ActorCopyTemplates FActorGroup
+---@field GroupedCopiedActors ULuaArrayHelper
+---@field CopyMoveType ERTECopyMoveType
+---@field SnappingValue float
+---@field CopyMoveFinger int32
+---@field UnlistedCopiedActorRoots ULuaArrayHelper
+---@field bOnlyClickActorOnHandleFingerRemove bool
+---@field bMoveCopySelectActor bool
+---@field FingerAddImageResult FRTEOperateResult
+---@field CachedActorFunc UUGCM_RTEFunc_Actor
+---@field GroupedActorClass UClass
+---@field GroupedActor AUGCMobileGroupedActor
+---@field ShouldUseStackingAbsorbOnCopy int32
+---@field ActorNonCopyableTipsID int32
+---@field ActorReachCountLimitTipsID int32
+---@field ActorCopyReachCapacityLimitTipsID int32
+---@field ActorReachCombinationChildrenCountTipsID int32
+---@field MotionComponentsReachLimitTipsID int32
+---@field MotionCenterActorClass UClass
+---@field MotionCenter AUGCMobileMotionCenterActor
+---@field MotionEditSplineActorClass UClass
+---@field MotionEditSplineActor AUGCMobileMotionEditSplineActor
+---@field Luapath FString

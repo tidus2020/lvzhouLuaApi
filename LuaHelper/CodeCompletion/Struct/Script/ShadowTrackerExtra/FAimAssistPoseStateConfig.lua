@@ -1,0 +1,9 @@
+---@class FAimAssistPoseStateConfig
+---@field AIMASSIST_WIDTH float
+---@field AIMASSIST_HEIGHT float
+---@field AIMASSIST_DISTANCE float
+---@field RateCurve UCurveVector
+---@field CurveStart float
+---@field CurveEnd float
+---@field CurveSamplingInterval float
+---@field CurveArray ULuaArrayHelper

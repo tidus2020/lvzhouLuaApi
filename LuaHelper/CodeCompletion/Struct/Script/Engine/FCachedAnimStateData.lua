@@ -1,0 +1,3 @@
+---@class FCachedAnimStateData
+---@field StateMachineName FName
+---@field StateName FName

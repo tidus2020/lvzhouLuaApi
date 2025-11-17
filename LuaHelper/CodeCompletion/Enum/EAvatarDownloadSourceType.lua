@@ -1,0 +1,11 @@
+---@class EAvatarDownloadSourceType
+---@field OnlyCurrentSuit int32
+---@field TeammateCurrentSuit int32
+---@field AutonomousOtherSuit int32
+---@field EnemyCurrentSuit int32
+---@field Emote int32
+---@field AircraftCabin int32
+---@field LargeAircraft int32
+---@field CurrentGallery int32
+---@field OthersGallery int32
+---@field MAXNUM int32

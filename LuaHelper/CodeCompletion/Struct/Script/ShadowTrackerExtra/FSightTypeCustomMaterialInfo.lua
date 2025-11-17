@@ -1,0 +1,3 @@
+---@class FSightTypeCustomMaterialInfo
+---@field MaterialNormal UMaterialInterface
+---@field WeaponIDMaterialMap ULuaMapHelper

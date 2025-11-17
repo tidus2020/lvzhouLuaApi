@@ -1,0 +1,2 @@
+---@class URespawnItemConfig:UDataAsset
+---@field MajorGroupList ULuaArrayHelper

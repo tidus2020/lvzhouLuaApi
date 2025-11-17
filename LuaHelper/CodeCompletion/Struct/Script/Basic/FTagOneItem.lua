@@ -1,0 +1,3 @@
+---@class FTagOneItem
+---@field TagItemID int32
+---@field TagValue int32

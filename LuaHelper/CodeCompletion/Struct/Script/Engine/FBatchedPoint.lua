@@ -1,0 +1,6 @@
+---@class FBatchedPoint
+---@field Position FVector
+---@field Color FLinearColor
+---@field PointSize float
+---@field RemainingLifeTime float
+---@field DepthPriority uint8

@@ -1,0 +1,5 @@
+---@class UPESkillEvent_BackpackOperate:UPESkillEventBase
+---@field MonitorType EPEBackpackMonitorType
+---@field ItemTags FGameplayTagContainer
+---@field ItemIDWrapper FIntGetter
+---@field OperationType uint8

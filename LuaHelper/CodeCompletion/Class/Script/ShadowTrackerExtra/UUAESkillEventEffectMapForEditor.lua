@@ -1,0 +1,2 @@
+---@class UUAESkillEventEffectMapForEditor:UUTSkillEventEffectMapForEditor
+---@field UAESkillEventType EUAESkillEvent

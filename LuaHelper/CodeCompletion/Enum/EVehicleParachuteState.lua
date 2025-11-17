@@ -1,0 +1,5 @@
+---@class EVehicleParachuteState
+---@field EVehicleParachute_None int32
+---@field EVehicleParachute_FreeFall int32
+---@field EVehicleParachute_Opening int32
+---@field EVehicleParachute_Landed int32

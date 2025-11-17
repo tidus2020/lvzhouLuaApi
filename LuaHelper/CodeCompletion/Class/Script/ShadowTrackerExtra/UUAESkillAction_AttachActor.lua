@@ -1,0 +1,3 @@
+---@class UUAESkillAction_AttachActor:UUAESkillAction
+---@field GetAttachedActor:fun(InUTSkillManagerComponent:UUTSkillManagerComponent):AActor
+---@field AttachActorData FSkillAction_AttachActorCreateData

@@ -1,0 +1,9 @@
+---@class EClientTaskStatus
+---@field UNPACK int32
+---@field PACK int32
+---@field UPLOAD int32
+---@field FAIL int32
+---@field SUCCESS int32
+---@field DOWNLOAD int32
+---@field REIMPORT int32
+---@field Count int32

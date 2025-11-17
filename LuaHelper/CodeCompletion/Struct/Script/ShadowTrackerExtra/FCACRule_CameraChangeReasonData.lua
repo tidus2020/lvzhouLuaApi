@@ -1,0 +1,4 @@
+---@class FCACRule_CameraChangeReasonData
+---@field CameraChange_Reason uint8
+---@field CameraChange_Pitch float
+---@field CameraChange_Yaw float

@@ -1,0 +1,3 @@
+---@class AMBPComponentsForCreating:AActor
+---@field ListsOfObjects ULuaArrayHelper
+---@field SelectedList int32

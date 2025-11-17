@@ -1,0 +1,5 @@
+---@class FEditorParamsOverride
+---@field Speed float
+---@field GravityScale float
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData

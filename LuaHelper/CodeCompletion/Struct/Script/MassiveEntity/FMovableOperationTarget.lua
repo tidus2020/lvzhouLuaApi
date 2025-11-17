@@ -1,0 +1,4 @@
+---@class FMovableOperationTarget
+---@field Type eOperationTargetType
+---@field Location FVector
+---@field Entity AActor

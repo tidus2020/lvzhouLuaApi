@@ -1,0 +1,1 @@
+---@class FSTBuffAction_Frozen_Data

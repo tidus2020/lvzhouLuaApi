@@ -1,0 +1,2 @@
+---@class FJsonObjectWrapper
+---@field JsonString FString

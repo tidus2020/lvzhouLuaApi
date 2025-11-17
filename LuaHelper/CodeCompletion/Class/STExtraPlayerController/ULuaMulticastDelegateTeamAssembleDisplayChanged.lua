@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTeamAssembleDisplayChanged
+---@field Add:fun(Callback:fun(bIsEnableTeamDisplay:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsEnableTeamDisplay:bool),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class Lobby_Common_Sub_HPYD_UIBP_C:UUAEUserWidget
+---@field Button_HPYD UNewButton
+---@field CanvasPanel_HPYD_Present UCanvasPanel
+---@field HPYD_Blue Common_PC_Prompt_Item_UIBP_C
+---@field HPYD_HoverBtn_State UCanvasPanel
+---@field Image_Icon UImage
+---@field TextBlock_Name UTextBlock

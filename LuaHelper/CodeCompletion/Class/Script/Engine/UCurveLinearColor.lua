@@ -1,0 +1,4 @@
+---@class UCurveLinearColor:UCurveBase
+---@field GetRotationValue:fun(InTime:float):FQuat
+---@field GetLinearColorValue:fun(InTime:float):FLinearColor
+---@field FloatCurves FRichCurve

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDMServer_OnPlayerKillDelegate
+---@field Add:fun(Callback:fun(KiilerKey:uint32,VictimKey:uint32,AssisterKeys:ULuaArrayHelper,DamageEvent:FDamageEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KiilerKey:uint32,VictimKey:uint32,AssisterKeys:ULuaArrayHelper,DamageEvent:FDamageEvent),DelegateWrapper:UObject)

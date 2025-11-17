@@ -1,0 +1,4 @@
+---@class UClientActorManager_Utility:UBlueprintFunctionLibrary
+---@field OnSwitchedInDS fun(PlayerController:APlayerController)
+---@field UnRegisterClientSimulateRelevantActor fun(WorldContextObject:UObject,OutActor:AActor):bool
+---@field RegisterClientSimulateRelevantActor fun(WorldContextObject:UObject,OutActor:AActor):bool

@@ -1,0 +1,61 @@
+---@class UDolphinDancerComponent:UActorComponent
+---@field LeaveSurfState:fun()
+---@field EnterSurfState:fun()
+---@field InitEnergy:fun()
+---@field StopSurfSkill:fun()
+---@field GetSurfEnergyJumpCost:fun():float
+---@field GetSurfEnergyPercent:fun():float
+---@field CostSurfEnergy:fun(InCostValue:float,bReplicateImmediately:bool)
+---@field State_C EDolphinDancerState
+---@field PoseState_C EDolphinDancerPoseState
+---@field OwnerBaseCharacter_C ASTExtraBaseCharacter
+---@field MaxVelocity_C FVector
+---@field TransformedVelocity_C FVector
+---@field LastFrameTransformedVelocity_C FVector
+---@field LastFrameTransformedVelocityNormal_C FVector
+---@field TransformedVelocityLength_C float
+---@field SprintSpeedThreshold_C float
+---@field bIsBrake_C bool
+---@field BrakeSpeed_C float
+---@field FOVCastTime_C float
+---@field LerpAlpha_C float
+---@field CurBlendWeight float
+---@field CurFov_C FFOVStruct
+---@field SprintFov_C FFOVStruct
+---@field BoostFov_C FFOVStruct
+---@field CameraData FCameraOffsetData
+---@field Empty FFOVStruct
+---@field bIsSlideWater_C bool
+---@field bEffectHide_C bool
+---@field bLastFrameEffectHide_C bool
+---@field EffectCacheList_C ULuaArrayHelper
+---@field SlideWaterEffect_C UParticleSystemComponent
+---@field WaterTags ULuaArrayHelper
+---@field EffectSpeedInRange FVector2D
+---@field EffectSpeedScaleOutRange FVector2D
+---@field EffectSpeedSpawnOutRange FVector2D
+---@field RTPCName FString
+---@field RTPCInRange FVector2D
+---@field RTPCOutRange FVector2D
+---@field RTPCInterpolationTimeMs int32
+---@field AKComp_C UAkComponent
+---@field BrakeTimestemp_C float
+---@field Now_C float
+---@field IdleTimestemp_C float
+---@field IdleInterval_C float
+---@field NextIdleInterval_C float
+---@field DelayReinitSubAnim_C bool
+---@field StateChange_C ULuaMulticastDelegateStateChange_C
+---@field KeepSurfSkillClasses ULuaArrayHelper
+---@field bEnableSurfEnergy bool
+---@field MaxSurfEnergy float
+---@field SurfEnergyTimeCost float
+---@field SurfEnergyMoveCost float
+---@field SurfEnergyJumpCost float
+---@field SurfEnergyThreshold float
+---@field SurfEnergy float
+---@field DeltaEnergyThreshold float
+---@field TickDeltaEnergy float
+---@field bInSurfState bool
+---@field LastLocation FVector
+---@field LastEnergy float

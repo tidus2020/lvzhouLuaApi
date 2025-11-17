@@ -1,0 +1,5 @@
+---@class UPerspectiveComponent:UActorComponent
+---@field MakePerspectiveEffect:fun(bShow:bool)
+---@field FreshPerspectiveEffect:fun()
+---@field bPerspective bool
+---@field PerspectiveData FPerspectiveStoreDataStruct

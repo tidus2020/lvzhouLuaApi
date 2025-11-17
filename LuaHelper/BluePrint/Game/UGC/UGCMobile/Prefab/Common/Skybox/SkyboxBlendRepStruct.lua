@@ -1,0 +1,7 @@
+---@class SkyboxBlendRepStruct
+---@field TransformIndex int32
+---@field StartBlendTime float
+---@field RemainBlendTime float
+---@field CurrentBlendState ESkyboxBlendState
+---@field TotalPauseTime float
+---@field LastPauseTime float

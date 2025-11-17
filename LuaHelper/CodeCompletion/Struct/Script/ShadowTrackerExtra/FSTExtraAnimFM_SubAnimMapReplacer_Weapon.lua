@@ -1,0 +1,3 @@
+---@class FSTExtraAnimFM_SubAnimMapReplacer_Weapon
+---@field bSubAnimIsLoading bool
+---@field CurrentWeaponAnimUID FWeaponAnimTypeConfig

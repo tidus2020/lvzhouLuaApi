@@ -1,0 +1,3 @@
+---@class FBPInterfaceDescription
+---@field Interface UClass
+---@field Graphs ULuaArrayHelper

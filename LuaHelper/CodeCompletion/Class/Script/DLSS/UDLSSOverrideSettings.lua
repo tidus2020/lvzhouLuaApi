@@ -1,0 +1,5 @@
+---@class UDLSSOverrideSettings:UObject
+---@field EnableDLSSInEditorViewportsOverride EDLSSSettingOverride
+---@field EnableDLSSInPlayInEditorViewportsOverride EDLSSSettingOverride
+---@field bShowDLSSIncompatiblePluginsToolsWarnings bool
+---@field ShowDLSSSDebugOnScreenMessages EDLSSSettingOverride

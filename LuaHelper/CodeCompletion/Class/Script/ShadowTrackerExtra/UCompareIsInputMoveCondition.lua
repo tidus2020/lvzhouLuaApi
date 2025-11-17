@@ -1,0 +1,7 @@
+---@class UCompareIsInputMoveCondition:UCompareBaseCondition
+---@field IsBindInputEvent bool
+---@field MoveForwardRate float
+---@field MoveRightRate float
+---@field ForwardRateTolerance float
+---@field RightRateTolerance float
+---@field ParamList ULuaArrayHelper

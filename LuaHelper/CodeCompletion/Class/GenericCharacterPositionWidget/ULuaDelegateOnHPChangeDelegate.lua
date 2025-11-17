@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnHPChangeDelegate
+---@field Add:fun(Callback:fun(AttrName:FName,CurValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttrName:FName,CurValue:float),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class UEventDataCollectionKeys_TextMessage:UEventDataCollectionKeys
+---@field GetItemId fun(ReturnValue:FString)
+---@field GetItemPosition fun(ReturnValue:FString)
+---@field GetText fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

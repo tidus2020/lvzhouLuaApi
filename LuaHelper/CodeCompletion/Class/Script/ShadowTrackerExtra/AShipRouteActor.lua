@@ -1,0 +1,13 @@
+---@class AShipRouteActor:AActor
+---@field RouteGroups ULuaArrayHelper
+---@field FixedRandomSeed int32
+---@field DelaySpawnDuration float
+---@field SpawnedShips ULuaArrayHelper
+---@field bDestroyRedundantRoutes bool
+---@field bDestroySelfAfterFinishSpawningShips bool
+---@field TestGroupNumMin int32
+---@field TestGroupNumMax int32
+---@field TestRouteNumMin int32
+---@field TestRouteNumMax int32
+---@field TestShipNumMin int32
+---@field TestShipNumMax int32

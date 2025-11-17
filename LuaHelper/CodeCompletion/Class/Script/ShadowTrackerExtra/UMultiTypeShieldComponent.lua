@@ -1,0 +1,11 @@
+---@class UMultiTypeShieldComponent:UActorComponent
+---@field ConsumeShieldValueWithPercent:fun(ConsumeValue:float)
+---@field GetTotalShieldValue:fun():float
+---@field ChangeShieldValueByType:fun(ShieldType:FName,ChangeValue:float):float
+---@field GetShieldValueByType:fun(ShieldType:FName):float
+---@field RemoveShieldByType:fun(ShieldType:FName)
+---@field InitShieldByType:fun(ShieldType:FName,InitialValue:float,MaxValue:float)
+---@field ShieldAttrDefine FGameAttributeContainer
+---@field OwnerAttrComp UAttrModifyComponent
+---@field Type2ShieldData ULuaMapHelper
+---@field CacheShieldAttrName FName

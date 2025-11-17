@@ -1,0 +1,4 @@
+---@class FReplicatedParachuteMove_New
+---@field Location FVector
+---@field Rotation FRotator
+---@field Velocity FVector

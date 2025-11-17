@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleAvatarHandleEquiped
+---@field Add:fun(Callback:fun(ItemHandle:UBattleItemHandleBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemHandle:UBattleItemHandleBase),DelegateWrapper:UObject)

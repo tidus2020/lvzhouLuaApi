@@ -1,0 +1,3 @@
+---@class FNamedFloat
+---@field Value float
+---@field Name FName

@@ -1,0 +1,10 @@
+---@class FUIParticleProperty
+---@field Type EUIParticlePropertyType
+---@field FloatValue float
+---@field FloatRangeValue FRange_Float
+---@field FloatCurveValue FUIParticleFloatCurve
+---@field FloatCurveRangeValue FRange_FloatCurve
+---@field Vector2DValue FVector2D
+---@field Vector2DRangeValue FRange_Vector2D
+---@field LinearColorCurveValue FUIParticleLinearColorCurve
+---@field LinearColorCurveRangeValue FRange_LinearColorCurve

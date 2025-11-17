@@ -1,0 +1,4 @@
+---@class UBTDecorator_DoesHeightSatisfy:UBTDecorator
+---@field TestHeightRange FVector2D
+---@field SrcBlackboardKey FBlackboardKeySelector
+---@field TargetBlackboardKey FBlackboardKeySelector

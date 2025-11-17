@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBeamImpact
+---@field Add:fun(Callback:fun(ImpactLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ImpactLocation:FVector),DelegateWrapper:UObject)

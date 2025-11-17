@@ -1,0 +1,8 @@
+---@class UTrueSightTestTask:UTrueSightTaskBase
+---@field TestType TrueSightTestType
+---@field PredictRadius float
+---@field OppoPredictRadius float
+---@field CameraSampleGridExtend float
+---@field MaxSweepCnt int32
+---@field bRecord bool
+---@field bResumeFromLastStop bool

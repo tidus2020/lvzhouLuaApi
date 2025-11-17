@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnExplosionProjectileBulletExplodeDelegate
+---@field Add:fun(Callback:fun(Bullet:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Bullet:AActor),DelegateWrapper:UObject)

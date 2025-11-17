@@ -1,0 +1,3 @@
+---@class FInlineEditableTextBlockStyle
+---@field EditableTextBoxStyle FEditableTextBoxStyle
+---@field TextStyle FTextBlockStyle

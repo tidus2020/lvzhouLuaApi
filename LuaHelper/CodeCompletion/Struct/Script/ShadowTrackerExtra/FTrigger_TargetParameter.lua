@@ -1,0 +1,4 @@
+---@class FTrigger_TargetParameter
+---@field IsAllPlayer bool
+---@field TeamID int32
+---@field RandomNum int32

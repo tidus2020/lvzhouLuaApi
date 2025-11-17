@@ -1,0 +1,8 @@
+---@class UBTTask_FindFormationBunkerPoint:UBTTaskNode
+---@field InSearchBunkerRadius float
+---@field InSearchBunkerTag FName
+---@field InEnemyBlackboardKey FBlackboardKeySelector
+---@field InExcludeBunkerNextToEnemyRadius float
+---@field InBunkerPointOffsetToMember float
+---@field NavmeshTestFilterClass UClass
+---@field OutBunkerPointBlackboardKey FBlackboardKeySelector

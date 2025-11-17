@@ -1,0 +1,4 @@
+---@class FRouteTrainState
+---@field PositionValue float
+---@field ServerStartTime float
+---@field bIsMoving bool

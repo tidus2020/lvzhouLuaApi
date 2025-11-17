@@ -1,0 +1,13 @@
+---@class UCustomMovementSpider:UCustomMovementBase
+---@field K2_OnLeave:fun(InCharacterOwner:ASTExtraCharacter):bool
+---@field K2_OnEnter:fun(InCharacterOwner:ASTExtraCharacter):bool
+---@field FindWall:fun(CapsuleLocation:FVector,OutFloorResult:FFindFloorResult):FFindFloorResult
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field MaxStepHeight float
+---@field FindWallHeightShrink float
+---@field FindWallDist float
+---@field WalkableWallMinAngle float
+---@field WalkableWallMaxAngle float
+---@field bStopWhenMoveDown bool
+---@field WalkableWallMinZ float
+---@field WalkableWallMaxZ float

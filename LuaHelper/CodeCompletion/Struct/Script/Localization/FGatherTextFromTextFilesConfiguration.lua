@@ -1,0 +1,6 @@
+---@class FGatherTextFromTextFilesConfiguration
+---@field IsEnabled bool
+---@field SearchDirectories ULuaArrayHelper
+---@field ExcludePathWildcards ULuaArrayHelper
+---@field FileExtensions ULuaArrayHelper
+---@field ShouldGatherFromEditorOnlyData bool

@@ -1,0 +1,2 @@
+---@class UUAEAvatarHandleResCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

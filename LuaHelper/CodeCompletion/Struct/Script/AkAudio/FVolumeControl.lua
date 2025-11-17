@@ -1,0 +1,4 @@
+---@class FVolumeControl
+---@field TargetEvent UAkAudioEvent
+---@field TargetVolume float
+---@field bIsGlobal bool

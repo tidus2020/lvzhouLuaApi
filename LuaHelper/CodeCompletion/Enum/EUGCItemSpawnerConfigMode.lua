@@ -1,0 +1,5 @@
+---@class EUGCItemSpawnerConfigMode
+---@field ItemID int32 @ 物资配置类型
+---@field DropTable int32 @ 物资配置类型
+---@field DropGroupTable int32 @ 物资配置类型
+---@field Custom int32 @ 物资配置类型

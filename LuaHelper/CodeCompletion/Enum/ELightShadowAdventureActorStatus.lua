@@ -1,0 +1,7 @@
+---@class ELightShadowAdventureActorStatus
+---@field Sleep int32
+---@field Awake int32
+---@field Ready int32
+---@field PreGame int32
+---@field Teleport int32
+---@field Gaming int32

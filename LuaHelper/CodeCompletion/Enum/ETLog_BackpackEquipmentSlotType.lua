@@ -1,0 +1,17 @@
+---@class ETLog_BackpackEquipmentSlotType
+---@field EBackpackEquipmentSlotType_None int32
+---@field EBackpackEquipmentSlotType_WeaponSlot1 int32
+---@field EBackpackEquipmentSlotType_WeaponSlot2 int32
+---@field EBackpackEquipmentSlotType_HelmetSlot int32
+---@field EBackpackEquipmentSlotType_ArmorSlot int32
+---@field EBackpackEquipmentSlotType_BagSlot int32
+---@field EBackpackEquipmentSlotType_Weapon1GunPoint int32
+---@field EBackpackEquipmentSlotType_Weapon1Grip int32
+---@field EBackpackEquipmentSlotType_Weapon1Magazine int32
+---@field EBackpackEquipmentSlotType_Weapon1Gunstock int32
+---@field EBackpackEquipmentSlotType_Weapon1OpticalSight int32
+---@field EBackpackEquipmentSlotType_Weapon2GunPoint int32
+---@field EBackpackEquipmentSlotType_Weapon2Grip int32
+---@field EBackpackEquipmentSlotType_Weapon2Magazine int32
+---@field EBackpackEquipmentSlotType_Weapon2Gunstock int32
+---@field EBackpackEquipmentSlotType_Weapon2OpticalSight int32

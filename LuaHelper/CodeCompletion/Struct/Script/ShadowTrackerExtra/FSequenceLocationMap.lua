@@ -1,0 +1,5 @@
+---@class FSequenceLocationMap
+---@field PointToTime ULuaMapHelper
+---@field Box FBox
+---@field Rotator FRotator
+---@field BoxComponentName FString

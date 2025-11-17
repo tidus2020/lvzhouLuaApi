@@ -1,0 +1,17 @@
+---@class FPlayerNetStats
+---@field ClientAddr FString
+---@field LocalAddr FString
+---@field AvgPing float
+---@field MaxPing float
+---@field HighPingPercent float
+---@field MaxPingHistoryNum int32
+---@field ReconnectTimes int32
+---@field InBytesPerSecond float
+---@field OutBytesPerSecond float
+---@field InPacketLostRate float
+---@field OutPacketLostRate float
+---@field OutSaturationRate float
+---@field TotalPositionUpdatedDistance float
+---@field InPacketSize float
+---@field OutPacketSize float
+---@field AllRpcStats ULuaArrayHelper

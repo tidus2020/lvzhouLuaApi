@@ -1,0 +1,3 @@
+---@class FAnimParentNodeAssetOverride
+---@field NewAsset UAnimationAsset
+---@field ParentNodeGuid FGuid

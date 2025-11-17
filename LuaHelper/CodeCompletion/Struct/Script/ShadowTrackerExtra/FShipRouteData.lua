@@ -1,0 +1,8 @@
+---@class FShipRouteData
+---@field ShipClass UClass
+---@field ShipRoutes ULuaArrayHelper
+---@field MinShipNum int32
+---@field MaxShipNum int32
+---@field bUseExistSimulateActor bool
+---@field ExistSimulateActorTag FName
+---@field ExistSimulateActorClass UClass

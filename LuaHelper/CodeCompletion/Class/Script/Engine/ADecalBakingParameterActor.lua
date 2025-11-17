@@ -1,0 +1,4 @@
+---@class ADecalBakingParameterActor:AActor
+---@field DecalBakingParam UDecalBakingParameterComponent
+---@field ArrowComponent UArrowComponent
+---@field SpriteComponent UBillboardComponent

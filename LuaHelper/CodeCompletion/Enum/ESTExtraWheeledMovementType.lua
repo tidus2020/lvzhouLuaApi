@@ -1,0 +1,4 @@
+---@class ESTExtraWheeledMovementType
+---@field WMT_4W int32
+---@field WMT_NW int32
+---@field WMT_Tank int32

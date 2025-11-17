@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_MeshRefPose:UAnimGraphNode_Base
+---@field Node FAnimNode_MeshSpaceRefPose

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponDynamicAnimListGroupRegistered
+---@field Add:fun(Callback:fun(GroupName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GroupName:FName),DelegateWrapper:UObject)

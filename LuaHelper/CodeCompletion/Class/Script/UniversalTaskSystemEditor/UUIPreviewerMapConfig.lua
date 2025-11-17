@@ -1,0 +1,15 @@
+---@class UUIPreviewerMapConfig:UObject
+---@field PreviewUI UWidgetBlueprint
+---@field Name FString
+---@field MountUI FString
+---@field MountWidget FString
+---@field MountUIClassName FString
+---@field MountAnchor FString
+---@field MountMargin FString
+---@field MountAlignment FString
+---@field ZOrder int32
+---@field bSizeToContent bool
+---@field CommandsBeforePlay ULuaArrayHelper
+---@field CommandsAfterPlay ULuaArrayHelper
+---@field AnimationNameSelector FWidgetAnimationNameSelector
+---@field WidgetSkin UWidgetSkinBlueprint

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_PoseBlendNode:UAnimGraphNode_PoseHandler
+---@field Node FAnimNode_PoseBlendNode

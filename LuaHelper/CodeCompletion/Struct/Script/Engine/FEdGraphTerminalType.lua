@@ -1,0 +1,6 @@
+---@class FEdGraphTerminalType
+---@field TerminalCategory FString
+---@field TerminalSubCategory FString
+---@field TerminalSubCategoryObject UObject
+---@field bTerminalIsConst bool
+---@field bTerminalIsWeakPointer bool

@@ -1,0 +1,6 @@
+---@class FFollowLocationToleranceData
+---@field OutRangeFollowLocationChangeTolerance float
+---@field InRangeFollowLocationChangeTolerance float
+---@field StatisticalTime float
+---@field MoveRange float
+---@field DistanceScale float

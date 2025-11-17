@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnTakeVehicleDamageModify_Override
+---@field Add:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,ReturnValue:float),DelegateWrapper:UObject)

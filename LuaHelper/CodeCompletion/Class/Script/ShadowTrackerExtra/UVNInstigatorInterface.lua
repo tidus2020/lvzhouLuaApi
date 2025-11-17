@@ -1,0 +1,2 @@
+---@class UVNInstigatorInterface:UInterface
+---@field GetVNInstigator:fun():AController

@@ -1,0 +1,2 @@
+---@class UDamageNumberStyle_SuperPeople:UDamageNumberStyle
+---@field Tag FName

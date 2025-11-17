@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPauseState
+---@field Add:fun(Callback:fun(bIsPause:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsPause:bool),DelegateWrapper:UObject)

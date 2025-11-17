@@ -1,0 +1,20 @@
+---@class EExcavatorState
+---@field EEIMS_None int32
+---@field EEIMS_FindingDigPosition int32
+---@field EEIMS_DigStarting int32
+---@field EEIMS_Digging int32
+---@field EEIMS_ResetingWhenDigFail int32
+---@field EEIMS_DigEnding int32
+---@field EEIMS_FindingPourPosition int32
+---@field EEIMS_Pouring int32
+---@field EEIMS_PourEnding int32
+---@field EEIMS_MoveToThrowReadyState int32
+---@field EEIMS_ThrowReadyState int32
+---@field EEIMS_Throwing int32
+---@field EEIMS_ThrowEnding int32
+---@field EEIMS_ThrowEndToPour int32
+---@field EEIMS_Cataching int32
+---@field EEIMS_CatachEnding int32
+---@field EEIMS_Releasing int32
+---@field EEIMS_FastCataching int32
+---@field EEIMS_RunningMacro int32

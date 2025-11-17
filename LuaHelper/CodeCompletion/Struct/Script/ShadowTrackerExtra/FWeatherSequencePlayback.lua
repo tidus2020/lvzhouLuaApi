@@ -1,0 +1,11 @@
+---@class FWeatherSequencePlayback
+---@field LoaderPlayerKey uint32
+---@field WeatherSequenceNameForDebug FString
+---@field WeatherSequence UWeatherSequence
+---@field ServerPlaybackPosition FWeatherSequencePlaybackPosition
+---@field ClientPlaybackPosition FWeatherSequencePlaybackPosition
+---@field bUseClientPlaybackPosition bool
+---@field BlendParameters FBlendWeatherParameters
+---@field LoadTimeStamp float
+---@field Priority int32
+---@field WeatherMultiFactor float

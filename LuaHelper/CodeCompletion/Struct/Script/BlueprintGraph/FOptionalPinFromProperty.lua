@@ -1,0 +1,13 @@
+---@class FOptionalPinFromProperty
+---@field PropertyName FName
+---@field PropertyFriendlyName FString
+---@field PropertyTooltip FText
+---@field CategoryName FName
+---@field bShowPin uint8
+---@field bCanToggleVisibility uint8
+---@field bPropertyIsCustomized uint8
+---@field bHasOverridePin uint8
+---@field bIsMarkedForAdvancedDisplay uint8
+---@field bIsOverrideEnabled uint8
+---@field bIsSetValuePinVisible uint8
+---@field bIsOverridePinVisible uint8

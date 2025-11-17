@@ -1,0 +1,3 @@
+---@class UBackpackItemCommonAttachProviderProxy:UBackpackItemCommonAttachProxy
+---@field EquipParentReceiver UBackpackItemCommonAttachReceiverProxy
+---@field EquipParentSocket EBackpackItemCommonSocketTypeGlobal

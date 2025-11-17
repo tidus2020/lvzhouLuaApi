@@ -1,0 +1,3 @@
+---@class UK2Node_FunctionTerminator:UK2Node_EditablePinBase
+---@field SignatureClass UClass
+---@field SignatureName FName

@@ -1,0 +1,8 @@
+---@class FCheckComponentTickEnableInfo
+---@field PropertyOwner EPropertyOwner
+---@field CheckTickEnable bool
+---@field WhiteNameList ULuaArrayHelper
+---@field CheckComponentSubclass ULuaArrayHelper
+---@field ReoprtComNameList ULuaArrayHelper
+---@field ReportComList ULuaArrayHelper
+---@field CacheActor AActor

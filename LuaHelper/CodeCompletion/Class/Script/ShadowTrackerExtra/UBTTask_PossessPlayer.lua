@@ -1,0 +1,3 @@
+---@class UBTTask_PossessPlayer:UBTTaskNode
+---@field InPossessedPlayer FBlackboardKeySelector
+---@field InPossessItemID int32

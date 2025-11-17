@@ -1,0 +1,105 @@
+---@class ASTExtraUAVVehicleBase:ASTExtraVehicleBase
+---@field UAVCanPause:fun():bool
+---@field HideAllEnemyTarget:fun()
+---@field ShowAllEnemyTarget:fun()
+---@field AddEnemyTarget:fun(EnemyTarget:ASTExtraBaseCharacter)
+---@field ClearEnemyData:fun()
+---@field OnRep_OwnerCharacter:fun()
+---@field SetOwnerCharacter:fun(NewValue:ASTExtraBaseCharacter)
+---@field HandlePlayerTakeDamage:fun(SelfRef:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field UpdatePostUpdateEffect:fun()
+---@field UpdateVehicleWeaponPitch:fun()
+---@field SyncWeaponCameraRotator:fun(NewCameraRot:FRotator)
+---@field OnRep_UAVRotation:fun()
+---@field SyncUAVRotation:fun(UAVRot:FRotator)
+---@field TickTargetControlRotation:fun(DeltaTime:float)
+---@field GetBulletNum:fun():int32
+---@field WarningDistanceToPlayerEvent:fun()
+---@field SetFPPCameraFov:fun(factor:float)
+---@field ClearAllAttachement:fun()
+---@field SetUAVVehicleState:fun(newState:ESTExtraUAVVehicleState)
+---@field OnRep_UAVVehicleState:fun()
+---@field SetViewTargetAgainForOB:fun()
+---@field CheckCanSwitchFPP:fun():bool
+---@field LocalSwitchPersonPerspective:fun(IsNewFPP:bool,IsUseLerp:bool,IsForceSwitch:bool):bool
+---@field SetCurrentPersonPerspective:fun(IsNewFPP:bool,IsInitSetting:bool):bool
+---@field OnRep_FPPCameraFovChanged:fun()
+---@field OnRep_IsFPPChanged:fun()
+---@field SendToServerUAVFPPCameraFovPercent:fun(percent:float)
+---@field SendToServerIsFPP:fun(isFirstPerson:bool)
+---@field ServerEnter:fun(VUC:UVehicleUserComponent)
+---@field ServerUse:fun()
+---@field ServerPause:fun()
+---@field ServerRecall:fun()
+---@field SendToServerClientInitOK:fun()
+---@field SendToAllChangeCameraMode:fun(isFreeMode:bool)
+---@field SendToServerChangeCameraMode:fun(isFreeMode:bool)
+---@field GetDisToPlayer:fun():float
+---@field HandleOnMeshHit:fun(HitComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,NormalImpulse:FVector,Hit:FHitResult)
+---@field UAVVehicleUserComponent UVehicleUserComponent
+---@field CameraComponent UCameraComponent
+---@field SpringArmComp USpringArmComponent
+---@field CameraBoneName FName
+---@field distanceToPlayer float
+---@field OnVehicleUAVStateChanged ULuaMulticastDelegateOnVehicleUAVStateChanged
+---@field FPP_TargetArmLength float
+---@field TPP_TargetArmLength float
+---@field UAVFPPCameraFovPercent float
+---@field IsFPP bool
+---@field bCanSwitchFPP bool
+---@field UAVVehicleState ESTExtraUAVVehicleState
+---@field bDelayChangeUAVState bool
+---@field DisableStateList ULuaArrayHelper
+---@field CoolDownTimeSpeed float
+---@field CoolDownTimeMin float
+---@field MaxOperateDistanceToPlayer float
+---@field MaxOperateFalloffDistance float
+---@field LowFuelWarning float
+---@field SkillRecallingTime float
+---@field SkillDisappearingTime float
+---@field SkillDestoryTime float
+---@field PowerOffTimerTime float
+---@field MaxCameraFOV float
+---@field MinCameraFOV float
+---@field DriverAttachmentDataList ULuaArrayHelper
+---@field TickLowerFrequencyInterval float
+---@field WarningDistanceToPlayer float
+---@field bOverMaxOperateFalloffDistanceDestroyVehicle bool
+---@field bFaceRotationWithPhysics bool
+---@field bInterpControlRotation bool
+---@field TargetControlRotation FRotator
+---@field UAVRotation FRotator
+---@field bNeedSyncUAVRotation bool
+---@field bNeedInterpRotationOnSpectator bool
+---@field bSmoothRotationOnSpectator bool
+---@field NeedInterpRotationOnSpectatorSpeed float
+---@field bEnableCrouchAnim bool
+---@field bHaveStandByFeature bool
+---@field bShowStandByUI bool
+---@field bNeedCoolDown bool
+---@field bUseVehicleWeaponUI bool
+---@field bShowShootUIPanelHotReload bool
+---@field bShouldHideFreeCameraUI bool
+---@field bOnlyRevelantWithController bool
+---@field CameraComp UCameraComponent
+---@field bUpdateVehicleWeaponViewPitch bool
+---@field bSyncCameraRotator bool
+---@field WeaponCameraRotator FRotator
+---@field CurWeaponCameraRotator FRotator
+---@field bEnablePostPhysXTickClient bool
+---@field bEnableUpdatePostUpdateEffect bool
+---@field bEnableClampUAVRot bool
+---@field bDisappearingForbidInput bool
+---@field ClampMaxPitch float
+---@field ClampMaxRoll float
+---@field ShutDownBloomWhenCharacterHurt bool
+---@field OpenCharacterReplicated bool
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field EnableUAVSeekEnemy bool
+---@field SeekEnemyDistance int32
+---@field WidgetTemplateID int32
+---@field TickEnemyDataInterval float
+---@field EnemyTargetMap ULuaMapHelper
+---@field CheckCharacterAnimType bool
+---@field CurCharacterAnimType ECharacterVehicleAnimType
+---@field OnUAVShutDown ULuaMulticastDelegateOnUAVShutDown

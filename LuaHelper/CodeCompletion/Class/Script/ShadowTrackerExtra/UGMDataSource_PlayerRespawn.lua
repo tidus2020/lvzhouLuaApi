@@ -1,0 +1,8 @@
+---@class UGMDataSource_PlayerRespawn:UGMDataSource
+---@field DefaultPlayerRespawnTime float
+---@field DefaultRespawnInvincibleTime float
+---@field RespawnPointType ERespawnPointType
+---@field bIsRespawnGenerateInitialItems bool
+---@field bIsRespawnKeepSuitSkinConfig bool
+---@field bIsEnableRespawnKeepItemsConfig bool
+---@field RespawnKeepItemsConfig FRespawnKeepItemsConfig

@@ -1,0 +1,3 @@
+---@class UParticleModuleSizeScaleBySpeed:UParticleModuleSizeBase
+---@field SpeedScale FVector2D
+---@field MaxScale FVector2D

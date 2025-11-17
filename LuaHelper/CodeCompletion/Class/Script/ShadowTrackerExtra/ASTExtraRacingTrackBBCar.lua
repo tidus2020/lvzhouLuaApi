@@ -1,0 +1,130 @@
+---@class ASTExtraRacingTrackBBCar:ASTExtraVehicleBase
+---@field OnRep_IDIPJumpUpVel:fun()
+---@field SetIDIP_JumpUpVel:fun(NewJumpUpVel:float)
+---@field OnRep_IDIPEachRecoverEnergy:fun()
+---@field SetIDIP_EachRecoverEnergy:fun(NewEachRecoverEnergy:float)
+---@field OnRep_IDIPJumpCostEnergy:fun()
+---@field SetIDIP_JumpCostEnergy:fun(NewJumpCostEnergy:float)
+---@field BP_OnRep_OverpassHetLimitList:fun()
+---@field OnRep_OverpassHetLimitList:fun()
+---@field BP_OnRep_RacingTrackState:fun()
+---@field OnRep_RacingTrackState:fun()
+---@field BP_OnRep_RoadTrackSpline:fun()
+---@field OnRep_RoadTrackSpline:fun()
+---@field SetRacingTrackStateValue:fun(InValue:FRacingTrackState)
+---@field ModifyRacingSpeed:fun(NewValue:float)
+---@field SetRoadTraceSpline:fun(SplineComp:USplineComponent)
+---@field OnServerOutOfFuel:fun()
+---@field HandlePlayerEnterVehicleOnServer:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field PlayRacingBGM:fun(DeltaTime:float)
+---@field GetTrackOverpassTargetHeight:fun(OverpassHeightLimitInfo:FTrackOverpassHeightLimitInfo,TargetDist:float,Height:float):float
+---@field GetDeltaDist:fun(DistA:float,DistB:float):float
+---@field ChangeBodyFilter:fun()
+---@field SetPhysicsIgnoreActor:fun(IgnoreActor:AActor)
+---@field OnHitOtherResult:fun(HitResult:FHitResult)
+---@field OnHitOtherRacingBBCar:fun(OtherCar:ASTExtraRacingTrackBBCar)
+---@field BP_OnPostPhysicsTick:fun(DeltaTime:float)
+---@field ForceSetPhysicsLinearVelocity:fun(NewVel:FVector)
+---@field ForceSetRigidBodyTransform:fun(NewTransform:FTransform)
+---@field TogglePlayBGM:fun()
+---@field NotifyServerToggleBGM:fun()
+---@field GetTrackOverpassLimitInfo:fun()
+---@field AfterSetRoadTraceSpline:fun()
+---@field UpdateAnimation:fun(DeltaTime:float)
+---@field UpdateEffect:fun()
+---@field ForceExitAllPlayerAndDestroyVehicle:fun(ExitReason:FString,bApplyVehicleVelocity:bool,DelayDestroyTime:float)
+---@field AddVerticalSpeed:fun(VerticalSpeed:float,bIsRecover:bool)
+---@field OnGroundJump:fun()
+---@field GroundJumpInternal:fun()
+---@field RspGroundJump:fun()
+---@field ReqServerGroundJump:fun()
+---@field OnLandGround:fun(LandVerticalSpeed:float)
+---@field HandleOnVehicleHealthStateChanged:fun(InVehicleHealthState:ESTExtraVehicleHealthState)
+---@field ForceExitAllPlayer:fun(ExitReason:FString,bApplyVehicleVelocity:bool)
+---@field BP_OnAddHorizonSpeed:fun(AddSpeed:float,DurationTime:float)
+---@field NotifyAllAddHorizonSpeed:fun(AddSpeed:float,DurationTime:float)
+---@field GetClosestSplineDist:fun(WorldLoc:FVector):float
+---@field GetServerTime:fun():float
+---@field PrepareStop:fun()
+---@field OnServerStop:fun()
+---@field OnServerStartRace:fun()
+---@field NotifyServerStartRace:fun()
+---@field PostCppTick:fun()
+---@field GetForwardSpeed:fun():float
+---@field RacingSpeed float
+---@field StartRacingAccelerate float
+---@field MaxAddHorizonSpeed float
+---@field StopRacingSlowDownTime float
+---@field StopRacingSlowDownGapTime float
+---@field ServerSyncInfoInterval float
+---@field GravityValue float
+---@field bApplyVehicleSpeedWhileNoFuelExit bool
+---@field bApplyVehicleSpeedWhileDestroyed bool
+---@field DamageVehicleDelayDestroyTime float
+---@field ExitVehicleDelayDestroyTime float
+---@field PlayDustEffectSpeed float
+---@field EngineSoundSpeedScale float
+---@field Sfx_RacingBGMLoop UAkAudioEvent
+---@field Sfx_StopRacingBGM UAkAudioEvent
+---@field RoadMeshHitTag FName
+---@field RoadMeshHitDistThreshold float
+---@field bSumExtraHorizonSpeedAndTime bool
+---@field bAutoStartAfterDriverEnter bool
+---@field OutOfFuelTipsID int32
+---@field bEnableBlueprintPostCppTick bool
+---@field bEnableBlueprintPostPhysicsTick bool
+---@field bEnableBlueprintOnRepRacingTrackState bool
+---@field bForceSetLocVelInPostPhysicsTick bool
+---@field UseOnRepData_TimeThreshold float
+---@field UseOnRepData_DistThreshold float
+---@field bEnableTrackOverpassLimitHeight bool
+---@field bDisableEnterAfterLaunch bool
+---@field bDisableEnterAfterStop bool
+---@field bDisableEnterNoFuel bool
+---@field ToggleBGMProtectTime float
+---@field GroundJumpCD float
+---@field GroundJumpSpeed float
+---@field Sfx_BoostJump UAkAudioEvent
+---@field MaxSeatPitchAngle float
+---@field SeatPitchSign float
+---@field BallWheelRadius float
+---@field WheelRotationScale float
+---@field TrackSpline USplineComponent
+---@field TrackSplineTotalLength float
+---@field AirVehicleComponent UAirVehicleComponent
+---@field RacingTrackState FRacingTrackState
+---@field OverpassHetLimitList ULuaArrayHelper
+---@field CurGroundJumpCD float
+---@field RemainSlowDownTime float
+---@field RemainSlowDownHorizonSpeed float
+---@field bCurNeedPlayBGM bool
+---@field LastTogglePlayBGMTime float
+---@field PrevSplineDist float
+---@field CurSplineDist float
+---@field CurVelHetInfo FRacingVelocityHeightInfo
+---@field ExtraHorizonSpeed float
+---@field ExtraHorizonSpeedRemainTime float
+---@field FrameMoveTime float
+---@field LastServerSyncTime float
+---@field CurWheelPitchAngle float
+---@field FinalForwardSpeed float
+---@field bHasStopped bool
+---@field bHasSetTargetLocVel bool
+---@field FrameTargetLoc FVector
+---@field FrameTargetRot FRotator
+---@field FrameTargetVel FVector
+---@field RepPrev_SplineDist float
+---@field RepPrev_VelHetInfo FRacingVelocityHeightInfo
+---@field RacingBGMLoop FSTExtraVehicleSfxLoop
+---@field bServerNeedCheckDriver bool
+---@field bHasPlayedBGM bool
+---@field IDIP_RacingBBCar_HP float
+---@field IDIP_RacingBBCar_FuelMax float
+---@field IDIP_RacingBBCar_InitFuel float
+---@field IDIP_RacingBBCar_FuelFactor float
+---@field IDIP_RacingBBCar_RacingSpeed float
+---@field IDIP_RacingBBCar_StartAcc float
+---@field IDIP_MaxAddHorizonSpeed float
+---@field IDIP_RacingBBCar_JumpCostEnergy float
+---@field IDIP_RacingBBCar_EachRecoverEnergy float
+---@field IDIP_RacingBBCar_JumpUpVel float

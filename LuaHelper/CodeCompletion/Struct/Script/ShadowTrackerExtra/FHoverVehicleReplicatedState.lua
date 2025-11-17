@@ -1,0 +1,8 @@
+---@class FHoverVehicleReplicatedState
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field CarTransform FTransform
+---@field RightInput float
+---@field ForwardInput float
+---@field BrakeInput float
+---@field PreJounce ULuaArrayHelper

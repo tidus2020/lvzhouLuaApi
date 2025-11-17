@@ -1,0 +1,3 @@
+---@class ECustomMoveModeStartRole
+---@field ROLE_AutonomousProxy int32
+---@field ROLE_Authority int32

@@ -1,0 +1,1 @@
+---@class WeaponAnimList_Rifle_AS50_C:UUAECharacterAnimListComponent

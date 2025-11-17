@@ -1,0 +1,3 @@
+---@class FBlueprintCookedComponentInstancingData
+---@field bIsValid bool
+---@field ChangedPropertyList ULuaArrayHelper

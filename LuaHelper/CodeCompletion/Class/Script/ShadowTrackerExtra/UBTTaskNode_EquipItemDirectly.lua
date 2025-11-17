@@ -1,0 +1,3 @@
+---@class UBTTaskNode_EquipItemDirectly:UBTTaskNode
+---@field CheckNoPlayerRadiusSquare float
+---@field RandomSpawnEquipGroupSet ULuaArrayHelper

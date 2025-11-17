@@ -1,0 +1,166 @@
+---@class UAIActingComponent:UActorComponent
+---@field InitMobaHeroShootCfgTable:fun()
+---@field AddRemoveRescuePlayerKey:fun(PlayerKey:int32,AIKey:int32,Add:bool)
+---@field InitBFShootCfgTable:fun()
+---@field NotifyAIDeliveryCommandProcessResult:fun(WaveId:int32,DeliveryTarget:ASTExtraPlayerCharacter,BoundedAICs:ULuaArrayHelper,FailedInfo:ULuaArrayHelper)
+---@field TestScriptCondition:fun(UID:uint64)
+---@field OnRequestDepositMLAI:fun(Player:ASTExtraPlayerCharacter,AI:AFakePlayerAIController)
+---@field OnNotifyAIScriptWeight:fun(UID:uint64,Info:FAIScriptWeightInfo):FAIScriptWeightInfo
+---@field TestOnNotifyV2:fun(bV1Drop:bool,UID:uint64,FeedNum:int32)
+---@field OnNotifyAIStrategyUpdate:fun(Info:FDSAIStrategyInfo):FDSAIStrategyInfo
+---@field OnNotifyAIStrategyPlan:fun(StrategyPlan:int32)
+---@field OnNotifyAIDropInfo:fun(bUseNewAI:int32,Info:FDSAIDropInfo)
+---@field GetSpawnMapBounds:fun(ReturnValue:FBox2D)
+---@field GetNoWhiteCirclesRadius:fun():float
+---@field MarkPlayerInBattle:fun(PlayerChar:ASTExtraBaseCharacter,bForNearDeath:bool,bTransfer:bool)
+---@field GetRandomMLAIWeaponEquipSpawnItems:fun(OutSpawnItemList:ULuaArrayHelper,DeliverTarget:ASTExtraBaseCharacter):ULuaArrayHelper
+---@field InitMLAIWeaponEquipConfig:fun(MLAIModeId:int32)
+---@field AdjustPosIsInAIFollowWayPointArea:fun(Pos:FVector):bool
+---@field CollectAndReportAIStrategyInfo:fun(bInit:bool)
+---@field InitMLNetOnlineWhenHasMLAI:fun()
+---@field InitReportAIStrategyInfo:fun()
+---@field DecreaseAlivePlayerNum:fun(KilledPlayerKey:uint32,bAddDynamicRank:bool)
+---@field AddRecordSecSincePlane:fun()
+---@field GetExistingCharacters:fun():ULuaArrayHelper
+---@field StopAllAiOnGameFinish:fun()
+---@field StopAllFakePlayerAIBehaviorTree:fun()
+---@field ReceivedPlayerRespawn:fun(PlayerKey:uint32,bIsAI:bool)
+---@field AdjustAIAttackAnimalRatingDamage:fun(AIC:ABasicAIController):bool
+---@field AdjustAIAttackBuildingRatingDamage:fun(BuildingActor:ASTBuildingActorBase):bool
+---@field AdjustAIAttackMORatingDamage:fun(MAIC:AMobAIController):bool
+---@field RetrieveDeferKillFakeAINum:fun():int32
+---@field RetrieveCandidateAINum:fun():int32
+---@field IncreaseOriginalTotalAINum:fun(InNum:int32)
+---@field IncreasePlayersOnSquare:fun(InNum:int32)
+---@field GetMaxActiveAI:fun():int32
+---@field ReceivedAICAdd:fun(InPlayerKey:uint32,InAIC:AFakePlayerAIController)
+---@field ReceivedPlayerAdd:fun(InPlayerKey:uint32,InCharacter:ASTExtraPlayerCharacter)
+---@field ReceivedPlayerDead:fun(InPlayerKey:uint32,KillerKey:uint32)
+---@field ReceivedAIPlayerDead:fun(PlayerKey:uint32,KillerKey:uint32)
+---@field ReceivedLogicalKilled:fun(Killer:ASTExtraPlayerState,DamageData:FDamageCauserRecordData,Assists:ULuaArrayHelper,Victim:AUAECharacter)
+---@field ReceivedPlayerKilled:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field ReceivedPlayerTakeDamage:fun(VictimKey:uint32,InstigatorKey:uint32,FinalDamage:float)
+---@field ReceivedPlayerKnockedDown:fun(InstigatorController:ASTExtraPlayerController,KnockDownCharacter:ASTExtraBaseCharacter)
+---@field AddCandidateAI:fun(AIC:AFakePlayerAIController,InPlayerKey:uint32,InTeamId:int32,InPlayerName:FString,UID:uint64)
+---@field OnTeamDataChanged:fun(TeamID:int32)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field OnGameModeInitFinished:fun()
+---@field SetActive:fun(bNewActive:bool,bReset:bool)
+---@field HitRateConfigPtr UEscapeFakePlayerHitRateConfig
+---@field bMLAIWeaponEquipConfigInited bool
+---@field PlayersOnSquare int32
+---@field OriginalTotalAINum int32
+---@field OriginalTotalCandidateAINum int32
+---@field MaxTeamNum int32
+---@field MaxPlayerNum int32
+---@field RecordSecSincePlane int32
+---@field SavedGamemode ASTExtraGameFramework
+---@field CandidateAIList ULuaArrayHelper
+---@field MaxActiveAI int32
+---@field ActiveAI_n int32
+---@field ActiveAI_m int32
+---@field AISpawnCircleOriginOffset float
+---@field NoWhiteCirclesRadius float
+---@field SpawnMapBounds FBox2D
+---@field SpawnCheckHumanRadiusSquare float
+---@field TryFindSpawnAILocNum int32
+---@field SelectActionPeriod float
+---@field FakeAISpawnFailedPeriodTime int32
+---@field AIActingItemList ULuaArrayHelper
+---@field AIAttackEachOtherRatingTimeConfig ULuaArrayHelper
+---@field FullFeedLimit int32
+---@field DeliveryWaveInterval ULuaArrayHelper
+---@field DeliveryBeginTime float
+---@field DeliveryFreq float
+---@field DeliveryAINumEachPeriod int32
+---@field MinimumWarmScore float
+---@field AIDeliveryAreaLimit ULuaArrayHelper
+---@field AIDeliveryForbiddenAreas ULuaArrayHelper
+---@field AIFollowWayPointAreas ULuaArrayHelper
+---@field bUseDeliveryPosCheck bool
+---@field DeliveryPosCheckRange int32
+---@field DeliveryPosCheckMaxPlayerNum int32
+---@field DeliveryPosCheckMaxTeamNum int32
+---@field DeliveryPolygonPointsList ULuaArrayHelper
+---@field AIRatingDamageConfig ULuaArrayHelper
+---@field ModelAIRatingDamageConfig ULuaArrayHelper
+---@field MLAIRatingReductionDamageConfig ULuaArrayHelper
+---@field MLAIProjectileReductionDamageConfig ULuaArrayHelper
+---@field MLAIVehicleReductionDamageConfig ULuaArrayHelper
+---@field MLAIDamageProtectModeIDBlackList ULuaArrayHelper
+---@field AIAttackAIRatingDamage ULuaArrayHelper
+---@field AIAttackMORatingDamage ULuaArrayHelper
+---@field AIAttackBuildingRatingDamage ULuaArrayHelper
+---@field AIDeliveryPlayerConfig ULuaArrayHelper
+---@field AIAttackAnimalRatingDamage ULuaArrayHelper
+---@field bUseFireHitRateForAIShooting bool
+---@field AIAttackNotHitOffsetWidth float
+---@field AIAttackNotHitOffsetHeight float
+---@field AIRatingFireHitRateConfig ULuaArrayHelper
+---@field AIAttackAIRatingFireHitRateConfig ULuaArrayHelper
+---@field bUseAIDynamicDamageBasedHP bool
+---@field bUseAIDynamicDamageBasedAILevel bool
+---@field bUseAIMobaHeroBasedAILevel bool
+---@field AIMobaHeroBasedAILevelConfig ULuaArrayHelper
+---@field AIMobaEquipmentScoreConfig ULuaArrayHelper
+---@field AIAttackPlayerDynamicDamageHPConfig ULuaArrayHelper
+---@field AIAttackAIDynamicDamageHPConfig ULuaArrayHelper
+---@field MaxMoveRequestExecutePerFrame int32
+---@field MaxQueuingMoveRequests int32
+---@field MaxClearTroubleRequestExecutePerFrame int32
+---@field PathRecordTimeInterval float
+---@field PathRecordDiffPointDistSq float
+---@field PathRecordSpanTime float
+---@field PathRecordTestPointMobilityType EOverrideQueryMobilityType
+---@field PathRecordTestPointChannel ECollisionChannel
+---@field PathRecordTestPointObjectTypes ULuaArrayHelper
+---@field PathRecordQueueSize uint32
+---@field MaxPathRecordExecutePerFrame int32
+---@field AIPatrolPathDataFilePath FString
+---@field CircleAreaVolume ACirleAreaVolume
+---@field CircleMgrComponent UCircleMgrComponent
+---@field CachedCandidatePlayers ULuaArrayHelper
+---@field CachedCandidateAICs ULuaArrayHelper
+---@field HaveTurnedOnAIAttackEachOther bool
+---@field CurrentActing int32
+---@field JumpingTimeElapse float
+---@field Ratio float
+---@field JumpCount int32
+---@field MultiAirlineAISimulateJumpDataMap ULuaMapHelper
+---@field AverageRating float
+---@field AIAttackEachOtherBeginTime float
+---@field AIDeliveryWaveInterval float
+---@field CircleIndexFakeAIPoisonDamage int32
+---@field AIAttackMORatingDamageIndex int32
+---@field AIAttackBuildingRatingDamageIndex int32
+---@field AIAttackAnimalRatingDamageIndex int32
+---@field WaterSwimActors ULuaArrayHelper
+---@field IsCheckVisibilityReverse bool
+---@field IsUseRVOAvoidance bool
+---@field bEnableAIStrategy int32
+---@field EscapeAIDropManager UEscapeAIDropManager
+---@field AIStrategyRatingConfig ULuaArrayHelper
+---@field AIStrategyInitReadyStateLeftTime float
+---@field AIStrategyInitFallbackLeftTime float
+---@field InitMLNetOnlineTimeDelay float
+---@field MidDropMLAIDepositDistance float
+---@field InitMLAIPersonalInfoRequestCount int32
+---@field MLAIWeaponEquipConfigTableName FString
+---@field MLAIWeaponAttachmentConfigTableName FString
+---@field MLAINetOnlineInitTime EInitMLNetOnlineTime
+---@field IsEnablePartner bool
+---@field MLAIMarkPlayerInBattleSearchRadius float
+---@field MLAIMarkPlayerInBattleFirePosDist float
+---@field MLAIMarkPlayerInBattleShootDirDist float
+---@field MLAIMarkPlayerInBattleNearDeathInterval float
+---@field MLAIMarkPlayerInBattleCountDown float
+---@field MLAIMarkPlayerInBattleMarkerTransferDist float
+---@field InitMidMLAITargetForceFirstAllocateDelay float
+---@field InitMidMLAITargetFeedLimit int32
+---@field InitMidMLAITargetKillFlowTimesLimit int32
+---@field InitMidMLAITargetSearchTeammateRadius float
+---@field AirRouteData UGMDataSource_AirRoute
+---@field DefaultRealtimeStatesSyncInterval float
+---@field BFAIShootConfig FString
+---@field MobaAIShootConfig FString

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRescueEnd
+---@field Add:fun(Callback:fun(bRescueOther:bool,Me:ASTExtraBaseCharacter,Other:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bRescueOther:bool,Me:ASTExtraBaseCharacter,Other:ASTExtraBaseCharacter),DelegateWrapper:UObject)

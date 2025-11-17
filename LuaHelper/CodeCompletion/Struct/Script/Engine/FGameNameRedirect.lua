@@ -1,0 +1,3 @@
+---@class FGameNameRedirect
+---@field OldGameName FName
+---@field NewGameName FName

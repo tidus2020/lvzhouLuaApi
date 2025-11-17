@@ -1,0 +1,2 @@
+---@class FAIStrategyMidSuperAIKilledData
+---@field KilledInfo ULuaArrayHelper

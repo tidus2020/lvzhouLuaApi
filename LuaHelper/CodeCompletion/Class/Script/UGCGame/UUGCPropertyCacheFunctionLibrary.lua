@@ -1,0 +1,2 @@
+---@class UUGCPropertyCacheFunctionLibrary:UUGCMobilePropertyCacheFunctionLibrary
+---@field CreateUGCMetaDataBasedPropertyCache fun(MetaDataKeyWord:FName):FUGCMobileBPPropertyCache

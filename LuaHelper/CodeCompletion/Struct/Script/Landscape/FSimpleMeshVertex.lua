@@ -1,0 +1,6 @@
+---@class FSimpleMeshVertex
+---@field Position FVector
+---@field Normal FVector
+---@field Tangent FSimpleMeshTangent
+---@field Color FColor
+---@field UV0 FVector2D

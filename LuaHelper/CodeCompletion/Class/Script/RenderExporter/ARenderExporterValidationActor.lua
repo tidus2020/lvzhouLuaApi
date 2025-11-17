@@ -1,0 +1,7 @@
+---@class ARenderExporterValidationActor:AActor
+---@field TransformRoot USceneComponent
+---@field VisualizeComponent UStaticMeshComponent
+---@field VisualizeMesh UStaticMesh
+---@field VisualizeMeshTriangleNum int32
+---@field MeshesForVisualize ULuaArrayHelper
+---@field CustomChangeIndex int32

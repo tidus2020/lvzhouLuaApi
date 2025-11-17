@@ -1,0 +1,14 @@
+---@class FParachuteStateParams
+---@field MinForwardForce float
+---@field MaxForwardForce float
+---@field DragForceFractor float
+---@field MinPitchAngle float
+---@field MaxPitchAngle float
+---@field MinRollAngle float
+---@field MaxRollAngle float
+---@field MinForwardSpeed float
+---@field MaxForwardSpeed float
+---@field MinRightSpeed float
+---@field MaxRightSpeed float
+---@field MinDownSpeed float
+---@field MaxDownSpeed float

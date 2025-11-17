@@ -1,0 +1,3 @@
+---@class UOnlyActorCompManagerComponent:UActorComponent
+---@field CacheComponents ULuaMapHelper
+---@field CacheUpdateComponents ULuaArrayHelper

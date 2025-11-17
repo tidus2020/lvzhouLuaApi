@@ -1,0 +1,7 @@
+---@class ENavLinkType
+---@field ENavLinkType_NavLinkProxy int32
+---@field ENavLinkType_JumpNavLink int32
+---@field ENavLinkType_SkinVaultNavLinkProxy int32
+---@field ENavLinkType_VaultNavLink int32
+---@field ENavLinkType_PathNavLink int32
+---@field ENavLinkType_PerformNavLink int32

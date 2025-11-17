@@ -1,0 +1,1 @@
+---@class UGSListener_ShowVehicleRepairUI:USTNewbieGuideSuccessListenerBase

@@ -1,0 +1,14 @@
+---@class USTStrategyTiming_EventAndWave_DeadLock:USTStrategyTiming
+---@field IsAllMobDie:fun():bool
+---@field ChangePeriodDuration:fun(NewPeriodDuration:float)
+---@field OnSpawnEventBroadcast:fun(SpawnerID:int32)
+---@field TickStrategy:fun(DeltaTime:float)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field EventID int32
+---@field EventName FString
+---@field bFirstDelay uint8
+---@field FirstDelayDuration float
+---@field PeriodDuration float
+---@field MaxLoopTimes int32
+---@field bTickAfterAllMobDie bool
+---@field SpawnTimeChangeDelegate ULuaMulticastDelegateSpawnTimeChangeDelegate

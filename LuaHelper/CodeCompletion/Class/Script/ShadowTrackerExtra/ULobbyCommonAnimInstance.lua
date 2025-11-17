@@ -1,0 +1,3 @@
+---@class ULobbyCommonAnimInstance:ULobbyBaseAnimInstance
+---@field SetAnimIdle:fun(idle:UAnimSequence)
+---@field C_IdleAnim UAnimSequence

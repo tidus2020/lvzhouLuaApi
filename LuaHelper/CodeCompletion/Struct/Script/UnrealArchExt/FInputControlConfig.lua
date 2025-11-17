@@ -1,0 +1,4 @@
+---@class FInputControlConfig
+---@field bBlockInputOnShow bool
+---@field CustomActionWhiteList ULuaSetHelper
+---@field ActionBlackListOnShow ULuaSetHelper

@@ -1,0 +1,4 @@
+---@class UParticleModuleParameterDynamic:UParticleModuleParameterBase
+---@field DynamicParams ULuaArrayHelper
+---@field UpdateFlags int32
+---@field bUsesVelocity uint8

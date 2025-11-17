@@ -1,0 +1,25 @@
+---@class FAIAvatarEquipList
+---@field HairSpecificID int32
+---@field HairName FString
+---@field HatSpecificID int32
+---@field HatName FString
+---@field ClothesSpecificID int32
+---@field ClothesName FString
+---@field PantsSpecificID int32
+---@field PantsName FString
+---@field ShoesSpecificID int32
+---@field ShoesName FString
+---@field BackpackSpecificID int32
+---@field BackpackName FString
+---@field HelmetSpecificID int32
+---@field HelmetName FString
+---@field ParachuteSpecificID int32
+---@field ParachuteName FString
+---@field GlassSpecificID int32
+---@field GlassName FString
+---@field BackPackPendantSpecificID int32
+---@field BackPackPendantName FString
+---@field GlideSpecificID int32
+---@field GlideName FString
+---@field WingmanSpecificID int32
+---@field WingmanName FString

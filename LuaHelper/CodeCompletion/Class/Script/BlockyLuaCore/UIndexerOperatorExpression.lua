@@ -1,0 +1,6 @@
+---@class UIndexerOperatorExpression:UExpressionBase
+---@field SetIndices fun(ptr:FBlockyLuaHandle,value:ULuaArrayHelper)
+---@field SetTarget fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field GetIndices fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetTarget fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateIndexerOperatorExpression fun():FBlockyLuaHandle

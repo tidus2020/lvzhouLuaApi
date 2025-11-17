@@ -1,0 +1,40 @@
+---@class USTExtraFloatingBallMovementComponent:UPawnMovementComponent
+---@field HasPower:fun():bool
+---@field ServerUpdateInput:fun(InForwardInput:float,InRightInput:float,InCameraRationYaw:float,InHandBrakeRate:float)
+---@field MaxForwardForceInPhysicsMode float
+---@field MaxSideForceInPhysicsMode float
+---@field MaxForwardTorqueInPhysicsMode float
+---@field MaxSideTorqueInPhysicsMode float
+---@field SlideCompensationCurve UCurveFloat
+---@field SteeringSpeed float
+---@field SteeringDistThreshold float
+---@field SteeringWheelRate float
+---@field bDampingForceLessPointUnderWater bool
+---@field DampingForceLessPointNumUnderWater float
+---@field DrawDebug bool
+---@field bUseCustomForce bool
+---@field CustomAccelerate float
+---@field CustomMaxHorizonSpeed float
+---@field CustomHorizonSpeedFriction float
+---@field CustomVerticalSpeedFriction float
+---@field ForwardInputRate float
+---@field RightInputRate float
+---@field CameraRationYaw float
+---@field HandBrakeRate float
+---@field STForwardInputRate float
+---@field STRightInputRate float
+---@field STCameraRationYaw float
+---@field STHandBrakeRate float
+---@field OwnerVehicle ASTExtraBallVehicle
+---@field BuoyancyForceComponent UBuoyancyForceComponent
+---@field VehicleSpringArmComponent UVehicleSpringArmComponent
+---@field CacheBodyCOM FVector
+---@field IsContactedWater bool
+---@field IsEngineOn bool
+---@field IsBodySleeping bool
+---@field ModifiedInputVector FVector2D
+---@field CurrentRotationYaw float
+---@field RealForwardDir FVector
+---@field RealRightDir FVector
+---@field FinalTorque FVector
+---@field FinalForce FVector

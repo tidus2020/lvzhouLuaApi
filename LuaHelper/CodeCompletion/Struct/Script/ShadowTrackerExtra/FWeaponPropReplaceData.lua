@@ -1,0 +1,5 @@
+---@class FWeaponPropReplaceData
+---@field WeaponPropReplaceItemFloatMap ULuaMapHelper
+---@field WeaponPropReplaceItemBoolMap ULuaMapHelper
+---@field WeaponPropReplaceItemIntMap ULuaMapHelper
+---@field WeaponPropReplaceItemVectorMap ULuaMapHelper

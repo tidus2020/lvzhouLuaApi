@@ -1,0 +1,21 @@
+---@class ARainbowSwingBuildingActor:ASTBuildingActorBase
+---@field CheckCanTraceGroud:fun(World:UWorld,transform:FTransform):bool
+---@field GetIgnoredActors:fun():ULuaArrayHelper
+---@field GetMiddleBuildingActor:fun():AActor
+---@field GetCurrentSwingActor:fun():AActor
+---@field GetCurrentSwingType:fun():ERainbowSwingBuildType
+---@field LeftDetectionRange FName
+---@field RightDetectionRange FName
+---@field LeftDetectionOffset FTransform
+---@field RightDetectionOffset FTransform
+---@field BuildingBoxExtent FVector
+---@field BuildingBoxCenter FVector
+---@field BuildingEffect UClass
+---@field MaxBuildingCount int32
+---@field GroundTraceDistance float
+---@field GroundTraceUpDistance float
+---@field GroundCheckCollisions ULuaArrayHelper
+---@field CurrentBuildingType ERainbowSwingBuildType
+---@field CachedIgnoredActors ULuaArrayHelper
+---@field CurrentBuildingActor AActor
+---@field CachedBuildingActor AActor

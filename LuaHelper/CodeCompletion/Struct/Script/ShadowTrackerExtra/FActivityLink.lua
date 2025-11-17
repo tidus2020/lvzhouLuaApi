@@ -1,0 +1,8 @@
+---@class FActivityLink
+---@field LinkName FName
+---@field LinkConditionFunctionName FName
+---@field InstanceCondition UActivityConditionBase
+---@field bNotCondition bool
+---@field LinkConditionFunction UFunction
+---@field LinkStateIndex int32
+---@field LinkStateName FName

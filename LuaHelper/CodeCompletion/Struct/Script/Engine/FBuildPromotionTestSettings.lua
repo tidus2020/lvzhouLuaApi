@@ -1,0 +1,6 @@
+---@class FBuildPromotionTestSettings
+---@field DefaultStaticMeshAsset FFilePath
+---@field ImportWorkflow FBuildPromotionImportWorkflowSettings
+---@field OpenAssets FBuildPromotionOpenAssetSettings
+---@field NewProjectSettings FBuildPromotionNewProjectSettings
+---@field SourceControlMaterial FFilePath

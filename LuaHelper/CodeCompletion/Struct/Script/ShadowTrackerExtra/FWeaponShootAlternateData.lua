@@ -1,0 +1,4 @@
+---@class FWeaponShootAlternateData
+---@field Weight float
+---@field Angle float
+---@field Dis float

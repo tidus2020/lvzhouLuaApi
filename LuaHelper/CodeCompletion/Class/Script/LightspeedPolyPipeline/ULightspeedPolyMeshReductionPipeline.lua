@@ -1,0 +1,2 @@
+---@class ULightspeedPolyMeshReductionPipeline:ULightspeedPolyPipeline
+---@field LightspeedPolyMeshReductionSettings FLightspeedPolyMeshReductionSettings

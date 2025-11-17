@@ -1,0 +1,17 @@
+---@class UWidgetLayoutLibrary:UBlueprintFunctionLibrary
+---@field RemoveAllWidgets fun(WorldContextObject:UObject)
+---@field SlotAsVerticalBoxSlot fun(Widget:UWidget):UVerticalBoxSlot
+---@field SlotAsUniformGridSlot fun(Widget:UWidget):UUniformGridSlot
+---@field SlotAsOverlaySlot fun(Widget:UWidget):UOverlaySlot
+---@field SlotAsHorizontalBoxSlot fun(Widget:UWidget):UHorizontalBoxSlot
+---@field SlotAsGridSlot fun(Widget:UWidget):UGridSlot
+---@field SlotAsCanvasSlot fun(Widget:UWidget):UCanvasPanelSlot
+---@field SlotAsBorderSlot fun(Widget:UWidget):UBorderSlot
+---@field GetMousePositionScaledByDPI fun(Player:APlayerController,LocationX:float,LocationY:float):bool,float,float
+---@field GetMousePositionOnViewport fun(WorldContextObject:UObject):FVector2D
+---@field GetMousePositionOnPlatform fun():FVector2D
+---@field GetPlayerScreenWidgetGeometry fun(PlayerController:APlayerController):FGeometry
+---@field GetViewportWidgetGeometry fun(WorldContextObject:UObject):FGeometry
+---@field GetViewportSize fun(WorldContextObject:UObject):FVector2D
+---@field GetViewportScale fun(WorldContextObject:UObject):float
+---@field ProjectWorldLocationToWidgetPosition fun(PlayerController:APlayerController,WorldLocation:FVector,ScreenPosition:FVector2D):bool,FVector2D

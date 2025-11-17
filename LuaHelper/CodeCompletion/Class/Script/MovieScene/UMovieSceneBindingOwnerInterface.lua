@@ -1,0 +1,1 @@
+---@class UMovieSceneBindingOwnerInterface:UInterface

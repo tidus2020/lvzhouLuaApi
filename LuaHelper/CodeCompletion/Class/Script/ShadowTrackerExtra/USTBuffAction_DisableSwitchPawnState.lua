@@ -1,0 +1,3 @@
+---@class USTBuffAction_DisableSwitchPawnState:USTExtraBuffAction
+---@field PossibleSwitchingPawnStateList ULuaArrayHelper
+---@field bResetRevert bool

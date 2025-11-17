@@ -1,0 +1,8 @@
+---@class FClimbValidatorParameterData
+---@field minHeight float
+---@field minWidth float
+---@field minThickness float
+---@field maxClimbHeight float
+---@field body FBox
+---@field bDrawResult bool
+---@field LogFilename FString

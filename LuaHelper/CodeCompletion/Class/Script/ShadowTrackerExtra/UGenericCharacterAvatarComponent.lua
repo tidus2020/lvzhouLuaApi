@@ -1,0 +1,3 @@
+---@class UGenericCharacterAvatarComponent:UActorComponent
+---@field CurAvatarIndex int32
+---@field AvatarList ULuaArrayHelper

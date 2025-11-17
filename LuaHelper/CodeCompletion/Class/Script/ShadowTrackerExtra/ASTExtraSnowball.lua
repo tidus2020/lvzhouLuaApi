@@ -1,0 +1,40 @@
+---@class ASTExtraSnowball:ASTExtraWheeledVehicle
+---@field DoLaunch:fun()
+---@field MulticastLaunch:fun()
+---@field ReqLaunch:fun(InVehicle:bool)
+---@field BPOnRep_LaunchState:fun(LastState:ESnowballLaunchState)
+---@field OnRep_LaunchState:fun(LastState:ESnowballLaunchState)
+---@field TickUpdateLaunchState:fun(DeltaTime:float)
+---@field SetLaunchState:fun(NewLaunchState:ESnowballLaunchState)
+---@field GetSnowballMesh:fun():UMeshComponent
+---@field TickUpdateSnowballMoveDistance:fun(DeltaTime:float)
+---@field RefreshParticle:fun()
+---@field GetCurrentSnowballSizeConfig:fun():FSnowballSizeConfig
+---@field BPOnRep_SnowballSize:fun()
+---@field OnRep_SnowballSize:fun()
+---@field SetSnowballSize:fun(NewSnowballSize:int32)
+---@field bHasContact bool
+---@field bHasAllContact bool
+---@field LastFrameContactAlphaUnclamped float
+---@field ContactAlphaUnclamped float
+---@field ContactAlpha float
+---@field ContactAlpha_RiseRate float
+---@field ContactAlpha_FallRate float
+---@field ContactAlpha_LowerClamp float
+---@field ContactAlpha_MapPitchIn FVector2D
+---@field ContactAlpha_MapRollIn FVector2D
+---@field ContactAlphaRemoteMultiplier float
+---@field MotorbikeComp UVehicleMotorbikeComponent
+---@field SnowballSize int32
+---@field MaxSnowballSize int32
+---@field SnowballSizeConfigs ULuaArrayHelper
+---@field ShouldRefreshParticlesNames ULuaArrayHelper
+---@field ChangeSizeDistanceThreshold float
+---@field CurMoveDistance float
+---@field SnowballMeshComp UMeshComponent
+---@field LaunchStateConfig ULuaArrayHelper
+---@field LaunchState ESnowballLaunchState
+---@field CurStateTimer float
+---@field LaunchImpulse float
+---@field LaunchThrottleInput float
+---@field DriverSeatIndexAfterLaunch int32

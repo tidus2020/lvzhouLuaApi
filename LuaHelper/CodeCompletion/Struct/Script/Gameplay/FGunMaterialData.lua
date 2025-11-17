@@ -1,0 +1,3 @@
+---@class FGunMaterialData
+---@field TypeSpecificID int32
+---@field GunMaterialNum int32

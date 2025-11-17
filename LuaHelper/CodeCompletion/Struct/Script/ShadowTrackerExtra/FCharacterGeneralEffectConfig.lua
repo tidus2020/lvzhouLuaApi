@@ -1,0 +1,7 @@
+---@class FCharacterGeneralEffectConfig
+---@field ParticleSystemItem UParticleSystem
+---@field ParticleSystemTransform FTransform
+---@field SocketName FName
+---@field NetRoleAndQualitySelector FNetRoleAndQualitySelector
+---@field PlayerCameraMode EPlayerCameraMode
+---@field ParticleSystemObject UParticleSystem

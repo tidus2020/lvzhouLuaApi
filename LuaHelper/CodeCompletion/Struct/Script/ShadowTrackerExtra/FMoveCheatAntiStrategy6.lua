@@ -1,0 +1,8 @@
+---@class FMoveCheatAntiStrategy6
+---@field bIsOpen uint32
+---@field MaxAllowCheatMoveTimes int32
+---@field MaxPublishForbidMoveTime float
+---@field MaxVectorAccAngel float
+---@field MaxSumVectorLength float
+---@field MaxVectorAccTime float
+---@field MaxMoveDeltaTime float

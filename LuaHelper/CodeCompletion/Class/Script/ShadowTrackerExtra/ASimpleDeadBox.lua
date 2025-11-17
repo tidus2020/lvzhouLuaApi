@@ -1,0 +1,5 @@
+---@class ASimpleDeadBox:AUAERegionActor
+---@field DefaultRoot USceneComponent
+---@field DropIdList ULuaArrayHelper
+---@field ItemBoxZ float
+---@field PickUpBoxType EPickUpBoxType

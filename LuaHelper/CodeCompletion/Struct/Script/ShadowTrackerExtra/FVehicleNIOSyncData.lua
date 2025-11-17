@@ -1,0 +1,6 @@
+---@class FVehicleNIOSyncData
+---@field NIOState bool
+---@field AccType EVehicleAcclerateType
+---@field NIOTime float
+---@field Percent float
+---@field CDTime float

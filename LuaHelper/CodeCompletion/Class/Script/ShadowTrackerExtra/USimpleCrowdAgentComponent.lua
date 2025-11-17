@@ -1,0 +1,10 @@
+---@class USimpleCrowdAgentComponent:UActorComponent
+---@field CleanUp:fun()
+---@field RegisterCrowdAgent:fun()
+---@field bAutoRegist bool
+---@field Radius float
+---@field HalfHeight float
+---@field MaxSpeed float
+---@field AvoidanceGroup FNavAvoidanceMask
+---@field GroupsToAvoid FNavAvoidanceMask
+---@field GroupsToIgnore FNavAvoidanceMask

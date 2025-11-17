@@ -1,0 +1,3 @@
+---@class EDuoActionPerformanceLocation
+---@field Position1 int32
+---@field Position2 int32

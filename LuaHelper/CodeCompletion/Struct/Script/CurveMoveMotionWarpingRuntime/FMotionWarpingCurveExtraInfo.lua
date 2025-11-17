@@ -1,0 +1,3 @@
+---@class FMotionWarpingCurveExtraInfo
+---@field SourceAssetName FName
+---@field MotionWarpingData ULuaMapHelper

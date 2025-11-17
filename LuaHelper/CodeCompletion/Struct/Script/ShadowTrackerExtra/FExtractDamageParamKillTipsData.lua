@@ -1,0 +1,4 @@
+---@class FExtractDamageParamKillTipsData
+---@field KillTipsAbilityHandleItemID int32
+---@field CauserWeaponAvatarID int32
+---@field WeaponAvatarKillsNum int32

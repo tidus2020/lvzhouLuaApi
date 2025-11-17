@@ -1,0 +1,3 @@
+---@class FAISamplingReportInfo
+---@field GlobalInfo FAISamplingGlobalInfo
+---@field Teams ULuaArrayHelper

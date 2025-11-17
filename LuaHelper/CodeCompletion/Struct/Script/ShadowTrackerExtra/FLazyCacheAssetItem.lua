@@ -1,0 +1,4 @@
+---@class FLazyCacheAssetItem
+---@field AssetPath FString
+---@field bNoGC bool
+---@field bCacheSubClass bool

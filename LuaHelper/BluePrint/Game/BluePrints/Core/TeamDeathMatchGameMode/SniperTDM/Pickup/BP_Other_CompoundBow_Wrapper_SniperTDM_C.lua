@@ -1,0 +1,4 @@
+---@class BP_Other_CompoundBow_Wrapper_SniperTDM_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field ParticleSystem UParticleSystemComponent
+---@field SM_CompoundBow UStaticMeshComponent

@@ -1,0 +1,6 @@
+---@class ULogicEffectInterface:UInterface
+---@field LE_HasGameplayState:fun(State:FGameplayTag):bool
+---@field LE_ChangeGameplayState:fun(State:FGameplayTag,StateOp:EGameplayStateOp)
+---@field LE_GetUAEBlackboard:fun():UUAEBlackboard
+---@field LE_GetOwnerWeapon:fun():ASTExtraWeapon
+---@field LE_GetOwnerCharacter:fun():ASTExtraCharacter

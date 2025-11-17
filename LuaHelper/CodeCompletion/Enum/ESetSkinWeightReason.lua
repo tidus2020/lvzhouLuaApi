@@ -1,0 +1,7 @@
+---@class ESetSkinWeightReason
+---@field Default int32
+---@field PawnState int32
+---@field AnimNotify int32
+---@field LobbyAnim int32
+---@field ForceDisable int32
+---@field RegisteredSWPState int32

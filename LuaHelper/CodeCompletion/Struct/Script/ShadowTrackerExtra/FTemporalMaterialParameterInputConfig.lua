@@ -1,0 +1,8 @@
+---@class FTemporalMaterialParameterInputConfig
+---@field bApplyOnExtraPart bool
+---@field MatSlotName FName
+---@field MatParamName FName
+---@field ValueFloatCurve UCurveFloat
+---@field ValueFloatCurveInGame UCurveFloat
+---@field bEnableLooping bool
+---@field bEnablePingPong bool

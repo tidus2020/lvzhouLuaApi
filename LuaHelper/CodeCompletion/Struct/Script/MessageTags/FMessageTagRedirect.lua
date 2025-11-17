@@ -1,0 +1,3 @@
+---@class FMessageTagRedirect
+---@field OldTagName FName
+---@field NewTagName FName

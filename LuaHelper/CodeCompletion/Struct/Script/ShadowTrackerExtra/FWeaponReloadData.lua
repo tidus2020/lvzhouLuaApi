@@ -1,0 +1,4 @@
+---@class FWeaponReloadData
+---@field FillTime float
+---@field SingleBulletPrepareTime float
+---@field UploadTime float

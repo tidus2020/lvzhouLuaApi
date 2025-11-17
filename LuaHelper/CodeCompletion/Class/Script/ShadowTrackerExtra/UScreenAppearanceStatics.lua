@@ -1,0 +1,21 @@
+---@class UScreenAppearanceStatics:UBlueprintFunctionLibrary
+---@field PlayVerticalFlowScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,VerticalFlowParameter:FScreenAppearanceVerticalFlowParameter):UScreenAppearanceProvider
+---@field PlayCustomScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,CustomParameter:FScreenAppearanceCustomParameter):UScreenAppearanceProvider
+---@field PlayBreathRotaionScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,BreathRotationParameter:FScreenAppearanceBreathRotationParameter):UScreenAppearanceProvider
+---@field PlayBreathFadeScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,BreathFadeParameter:FScreenAppearanceBreathFadeParameter):UScreenAppearanceProvider
+---@field PlayLinearFadeScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,LinearFadeParameter:FScreenAppearanceLinearFadeParameter):UScreenAppearanceProvider
+---@field SetVectorParameterOnScreenAppearance fun(WorldContextObject:UObject,AppearanceName:FName,ParameterName:FName,NewValue:FVector)
+---@field SetFloatParameterOnScreenAppearance fun(WorldContextObject:UObject,AppearanceName:FName,ParameterName:FName,NewValue:float)
+---@field HasActiveAppearance fun(WorldContextObject:UObject):bool
+---@field IsScreenAppearancePlaying fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName):bool
+---@field GetScreenAppearanceByName fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName):UScreenAppearanceProvider
+---@field StopScreenAppearance fun(WorldContextObject:UObject,Provider:UScreenAppearanceProvider)
+---@field StopScreenAppearanceByNameList fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceNameList:ULuaArrayHelper)
+---@field StopScreenAppearanceByName fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName)
+---@field PlayDefaultScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,Causer:AActor):UScreenAppearanceProvider
+---@field PlayDynamicScreenAppearanceWithMaterial fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,Material:UMaterialInterface,Causer:AActor):UScreenAppearanceProvider
+---@field PlayDynamicScreenAppearanceWithParticle fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,ParticleTemplate:UParticleSystem,Causer:AActor):UScreenAppearanceProvider
+---@field PlayDynamicScreenAppearanceWithTemplate fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,Template:UScreenAppearanceProvider,Causer:AActor):UScreenAppearanceProvider
+---@field PlayDynamicScreenAppearanceDeferred fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,AppearanceProviderClass:UClass,Causer:AActor):UScreenAppearanceProvider
+---@field PlayDynamicScreenAppearance fun(WorldContextObject:UObject,AppearanceOwner:AActor,AppearanceName:FName,AppearanceProviderClass:UClass,Causer:AActor):UScreenAppearanceProvider
+---@field GetScreenAppearanceManager fun(WorldContextObject:UObject):AScreenAppearanceActor

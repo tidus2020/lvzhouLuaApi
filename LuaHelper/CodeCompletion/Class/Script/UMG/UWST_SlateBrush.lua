@@ -1,0 +1,2 @@
+---@class UWST_SlateBrush:UWigetSkinType
+---@field Value FSlateBrush

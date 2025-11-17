@@ -1,0 +1,7 @@
+---@class UBTDecorator_Mob_LineTrace:UBTDecorator_BlackboardBase
+---@field bTraceByObjectType bool
+---@field traceObjectTypes ULuaArrayHelper
+---@field CollisionChannel ECollisionChannel
+---@field bUseHeightOffsetTrace bool
+---@field StartHeightOffset float
+---@field TargetHeightOffset float

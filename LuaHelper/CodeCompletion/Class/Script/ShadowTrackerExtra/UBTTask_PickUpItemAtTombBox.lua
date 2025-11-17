@@ -1,0 +1,3 @@
+---@class UBTTask_PickUpItemAtTombBox:UBTTaskNode
+---@field DeltaTime float
+---@field MaxPickCount int32

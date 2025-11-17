@@ -1,0 +1,3 @@
+---@class FComponentSpacePose
+---@field Transforms ULuaArrayHelper
+---@field Names ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class UWingClothCharacterAvatarEntity:UCharacterAvatarEntity
+---@field HandleNearClipPlane:fun()
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field SetVisibityProcess:fun(isHide:bool)
+---@field ParticleVisible bool

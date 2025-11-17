@@ -1,0 +1,4 @@
+---@class Struct_DefaultMonsterShow
+---@field MonsterMesh USkeletalMesh
+---@field MonsterMaterial UMaterialInstance
+---@field MonsterAnim UAnimSequence

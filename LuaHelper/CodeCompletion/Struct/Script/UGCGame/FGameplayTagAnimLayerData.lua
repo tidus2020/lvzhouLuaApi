@@ -1,0 +1,3 @@
+---@class FGameplayTagAnimLayerData
+---@field AnimLayerName FName
+---@field AnimLayerPriority int32

@@ -1,0 +1,3 @@
+---@class UEnvQueryTest_Distance:UEnvQueryTest
+---@field TestMode EEnvTestDistance
+---@field DistanceTo UClass

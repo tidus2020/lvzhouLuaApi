@@ -1,0 +1,5 @@
+---@class EUAVUseType
+---@field UAV_None int32
+---@field UAV_Init int32
+---@field UAV_Using int32
+---@field UAV_Standby int32

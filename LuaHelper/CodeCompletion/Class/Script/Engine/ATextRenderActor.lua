@@ -1,0 +1,3 @@
+---@class ATextRenderActor:AActor
+---@field TextRender UTextRenderComponent
+---@field SpriteComponent UBillboardComponent

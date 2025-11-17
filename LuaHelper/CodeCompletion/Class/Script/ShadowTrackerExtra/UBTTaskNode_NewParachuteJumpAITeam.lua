@@ -1,0 +1,17 @@
+---@class UBTTaskNode_NewParachuteJumpAITeam:UBTTaskNode_NewParachuteJump
+---@field MaxTargetPositionDist float
+---@field bUseRandomAroundJumpPoint bool
+---@field RandomRadiusAroundJumpPoint float
+---@field RandomRadiusFindFloorZUp float
+---@field RandomRadiusFindFloorZDown float
+---@field RandomRadiusFindFloorChannel ECollisionChannel
+---@field bUseLeaveTeam bool
+---@field LeaveTeamHeight float
+---@field RandomLeaveTeamRadius float
+---@field RandomLeaveTeamFindFloorZUp float
+---@field RandomLeaveTeamFindFloorZDown float
+---@field bUseBuildingLocation bool
+---@field LeaveTeamMaxHeight float
+---@field LeaveTeamMinHeight float
+---@field LeaderTestHeight float
+---@field bOpenRot bool

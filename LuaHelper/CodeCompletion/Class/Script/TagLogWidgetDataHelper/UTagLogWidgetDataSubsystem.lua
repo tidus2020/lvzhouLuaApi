@@ -1,0 +1,2 @@
+---@class UTagLogWidgetDataSubsystem:UWorldSubsystem
+---@field DataItemManager UTagLogWidgetDataItemManager

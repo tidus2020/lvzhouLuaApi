@@ -1,0 +1,4 @@
+---@class EMeshType
+---@field Skeletal int32
+---@field Static int32
+---@field SkeletalWithSocket int32

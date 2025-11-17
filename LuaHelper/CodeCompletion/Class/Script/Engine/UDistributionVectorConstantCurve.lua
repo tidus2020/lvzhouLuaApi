@@ -1,0 +1,4 @@
+---@class UDistributionVectorConstantCurve:UDistributionVector
+---@field ConstantCurve FInterpCurveVector
+---@field bLockAxes uint8
+---@field LockedAxes EDistributionVectorLockFlags

@@ -1,0 +1,49 @@
+---@class UMusicGirlComponent:UActorComponent
+---@field AddMusicEnergyForGM:fun(GMAddEnergy:float)
+---@field CleanMusicalNotesEffectBP:fun()
+---@field FreshTeammatesDist:fun()
+---@field MakeNewMusicalNotesEffect:fun(OwnerPawn:AActor,OwnerWorld:UWorld)
+---@field GetRandomPointInRadius:fun(SrcLoc:FVector,OutLoc:FVector):bool,FVector
+---@field SearchStrategyStableLocation:fun(OwnerPawn:AActor,OwnerWorld:UWorld)
+---@field SearchStrategyFarAwayBox:fun(OwnerPawn:AActor,OwnerWorld:UWorld)
+---@field SearchStrategyOpenedBox:fun(OwnerPawn:AActor,OwnerWorld:UWorld)
+---@field SearchStrategyNewBox:fun(OwnerPawn:AActor,OwnerWorld:UWorld)
+---@field FreshMusicalNotesInternal:fun()
+---@field CleanMusicalNotes:fun()
+---@field CheckDelayFreshMusicalNotesCondition:fun():bool
+---@field CheckFreshMusicalNotesCondition:fun():bool
+---@field TryStartFreshMusicalNotes:fun(bTimeOut:bool)
+---@field GetMusicEnergyPowerLevel:fun():int32
+---@field GetDistToHear:fun():float
+---@field ChangeExtraSelectedActor:fun(NewActor:AActor,bReset:bool)
+---@field IsExtraSelectedActorValid:fun():bool
+---@field ChangeSelectedActor:fun(NewActor:AActor,bReset:bool)
+---@field IsSelectedActorValid:fun():bool
+---@field OnRep_IgnoreDistance:fun()
+---@field OnRep_DistanceScale:fun()
+---@field OnRep_MusicEnergyPower:fun()
+---@field ConfigMaxMusicEnergyPower float
+---@field ConfigMusicEnergyPowerLevels ULuaArrayHelper
+---@field ConfigInternalTimeFresh float
+---@field ConfigDelayTime float
+---@field ConfigMusicNoteTag FName
+---@field ConfigSearchRange_Far EMusicGirlSearchRange
+---@field ConfigSearchRange_Near EMusicGirlSearchRange
+---@field ConfigSearchRange_Max EMusicGirlSearchRange
+---@field MaxAISearchTime int32
+---@field DelayPawnStates ULuaArrayHelper
+---@field ValidGameModeStageNames ULuaArrayHelper
+---@field InvalidPawnStates ULuaArrayHelper
+---@field ConfigInternalTimeCheckTeammates float
+---@field ConfigMaxDistToHear float
+---@field MusicEnergyPower float
+---@field CurInternalDuration float
+---@field CurWaitingForFreshDuration float
+---@field bSearching bool
+---@field SelectedActor AActor
+---@field ExtraSelectedActor AActor
+---@field ExtraCachedLocation FVector
+---@field CurInternalDurationCheckTeammates float
+---@field DistanceScale float
+---@field bIgnoreDistance bool
+---@field InRangeTeammates ULuaArrayHelper

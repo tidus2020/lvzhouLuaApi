@@ -1,0 +1,8 @@
+---@class FScreenMessageString
+---@field Key uint64
+---@field ScreenMessage FString
+---@field DisplayColor FColor
+---@field TimeToDisplay float
+---@field CurrentTimeDisplayed float
+---@field TextScale FVector2D
+---@field IsUGCMsg bool

@@ -1,0 +1,4 @@
+---@class UBasicBadFallMonitor:UBasicMonitorBase
+---@field CheckInterval float
+---@field MinFallDist float
+---@field DefaultGravity float

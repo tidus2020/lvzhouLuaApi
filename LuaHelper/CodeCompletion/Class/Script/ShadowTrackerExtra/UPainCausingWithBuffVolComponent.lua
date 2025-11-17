@@ -1,0 +1,5 @@
+---@class UPainCausingWithBuffVolComponent:UVNPainCausingVolComponent
+---@field buffForAdd ULuaArrayHelper
+---@field buffForRemove ULuaArrayHelper
+---@field bRemoveAllBufferWhenDestroyed bool
+---@field bDontAddBuffWhenExist bool

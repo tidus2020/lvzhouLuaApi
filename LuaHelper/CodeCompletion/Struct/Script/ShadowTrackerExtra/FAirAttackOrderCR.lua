@@ -1,0 +1,11 @@
+---@class FAirAttackOrderCR
+---@field waveIndex int32
+---@field HeightOffset float
+---@field DelayTime float
+---@field RandSeed int32
+---@field attackDuringTime float
+---@field bombsCount int32
+---@field attackCenter FVector
+---@field attackRadius float
+---@field BombsRadius int32
+---@field TraceHitZs ULuaArrayHelper

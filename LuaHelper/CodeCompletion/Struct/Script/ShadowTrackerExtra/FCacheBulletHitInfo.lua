@@ -1,0 +1,3 @@
+---@class FCacheBulletHitInfo
+---@field HitData FBulletHitInfoUploadData
+---@field HitDetail FLocalShootHitData

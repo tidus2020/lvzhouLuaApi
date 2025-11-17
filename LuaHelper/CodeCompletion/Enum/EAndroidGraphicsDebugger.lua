@@ -1,0 +1,5 @@
+---@class EAndroidGraphicsDebugger
+---@field None int32
+---@field Mali int32
+---@field Adreno int32
+---@field RenderDoc int32

@@ -1,0 +1,2 @@
+---@class UUGCWeaponBlueprintFunctionLib:UBlueprintFunctionLibrary
+---@field LaunchBulletFree fun(WorldContextObject:UObject,BulletSubclass:UClass,StartLoc:FVector,StartRot:FRotator,FireSpeed:float)

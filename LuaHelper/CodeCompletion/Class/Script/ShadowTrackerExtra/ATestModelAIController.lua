@@ -1,0 +1,3 @@
+---@class ATestModelAIController:ABasicAIController
+---@field SetWantsPlayerState:fun(bNeed:bool)
+---@field BackpackComponent UBackpackComponent

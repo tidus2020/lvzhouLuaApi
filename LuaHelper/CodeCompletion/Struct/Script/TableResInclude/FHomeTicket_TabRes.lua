@@ -1,0 +1,5 @@
+---@class FHomeTicket_TabRes
+---@field ID int32
+---@field ItemID int32
+---@field ShopID int32
+---@field PutDesc FString

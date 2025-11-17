@@ -1,0 +1,20 @@
+---@class ULobbyBlueprintUtils:UObject
+---@field ScanHandleByPath:fun(GameRelativePath:FString,NoGameRelativePath:FString,PathHead:FString,FilterString:FString):ULuaArrayHelper
+---@field CreateHandleByPath:fun(InHandlePath:FString,bForceLoad:bool):UBattleItemHandleBase
+---@field GetCurrentLobbyCamera:fun(WorldContextObject:UObject):ACameraActor
+---@field GetDeviceGrade:fun():int32
+---@field GetPathFromSoftObjectPtr:fun(InSoftObjPtr:UObject):FString
+---@field GetPackageDependencies:fun(PackagePath:FName):ULuaMapHelper
+---@field GetObjectMemeory:fun(ObjNameList:ULuaArrayHelper):ULuaMapHelper
+---@field GetObjectInfo:fun(ObjName2PackagePathMap:ULuaMapHelper,bIsExclusiveLoadTime:bool,bIncludeDepencies:bool,bMemIncludeDepencies:bool):ULuaMapHelper
+---@field GetParticleCompRefMat:fun(InParticleComp:UParticleSystemComponent):ULuaMapHelper
+---@field GetParticleCompRefMesh:fun(InParticleComp:UParticleSystemComponent):ULuaMapHelper
+---@field GetMeshTranslucentMaterialNum:fun(InMesh:UObject):int32
+---@field GetMeshDrawCallNum:fun(InMesh:UObject):int32
+---@field GetMeshFaceNum:fun(InMesh:UObject,LODIndex:int32):int32
+---@field GetMeshBoneTrans:fun(InMesh:UObject)
+---@field GetMeshBoneNum:fun(InMesh:UObject):int32
+---@field TryLoad_BP:fun(InPath:FString):UObject
+---@field SetSeqPlayerAnimPosition:fun(InAnimIns:UAnimInstance,NodeTag:FName,Position:float,bNeedTriggerNotifyEnd:bool)
+---@field ReactivatePSC:fun(InPSC:UParticleSystemComponent):bool
+---@field CurSceneMgr ALobbySceneMgr

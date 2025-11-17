@@ -1,0 +1,4 @@
+---@class FDynamicTextureInstance
+---@field Texture UTexture2D
+---@field bAttached bool
+---@field OriginalRadius float

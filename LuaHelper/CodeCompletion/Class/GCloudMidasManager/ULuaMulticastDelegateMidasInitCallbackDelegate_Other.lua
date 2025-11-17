@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMidasInitCallbackDelegate_Other
+---@field Add:fun(Callback:fun(result:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(result:FString),DelegateWrapper:UObject)

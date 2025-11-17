@@ -1,0 +1,5 @@
+---@class UBlockyAddOrRemoveFromTopCommandData:UBlockyCommandData
+---@field TouchBlock UBlockBase
+---@field Position FBlockPoint
+---@field TouchBlockHostSlotHost UBlockBase
+---@field SlotHostBlock UBlockBase

@@ -1,0 +1,2 @@
+---@class FSyncAdditionDataArray
+---@field AddiDataArray ULuaArrayHelper

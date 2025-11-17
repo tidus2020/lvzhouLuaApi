@@ -1,0 +1,3 @@
+---@class UPCDelegateWrapper:UObject
+---@field Dispatch:fun()
+---@field WeakPC ASTExtraPlayerController

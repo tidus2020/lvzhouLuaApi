@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTargetActorInSightChanged
+---@field Add:fun(Callback:fun(NewIsTargetActorInCenter:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewIsTargetActorInCenter:bool),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FMonsterDurationData
+---@field DurationType EMonsterDurationType
+---@field DurationValue float

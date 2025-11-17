@@ -1,0 +1,3 @@
+---@class FSkinWeightProfileStates
+---@field ItemHandleSWPConfig FSkinWeightProfileConfig
+---@field CurHasSkinWeightReasons ULuaSetHelper

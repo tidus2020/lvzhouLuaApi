@@ -1,0 +1,3 @@
+---@class FDamageNumberWrapper
+---@field VictimActor AActor
+---@field DamageItemList ULuaArrayHelper

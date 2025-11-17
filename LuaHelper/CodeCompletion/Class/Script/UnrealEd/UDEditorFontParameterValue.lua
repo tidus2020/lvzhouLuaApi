@@ -1,0 +1,2 @@
+---@class UDEditorFontParameterValue:UDEditorParameterValue
+---@field ParameterValue FDFontParameters

@@ -1,0 +1,2 @@
+---@class FExportParticleActorInfo
+---@field ExportInfo ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FAIVehicleMoveGiveWayLevelItem
+---@field GiveWayLevelItemList ULuaArrayHelper

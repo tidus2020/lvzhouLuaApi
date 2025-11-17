@@ -1,0 +1,10 @@
+---@class AProjBoxBase:AProjBallBase
+---@field GetRepVelocity:fun():FVector
+---@field ServerAddVelocity:fun(AddVelocity:FVector)
+---@field BP_TakeDamage:fun(DamageAmount:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field FilterOverlapActor:fun(OverlapActor:AActor):bool
+---@field BoxCollisionComp UBoxComponent
+---@field bCanBPOverrideTakeDamage bool
+---@field OverlapCheckBoxExtend FVector
+---@field bOverlapCheckIgnoreOwner bool
+---@field bDrawOverBox bool

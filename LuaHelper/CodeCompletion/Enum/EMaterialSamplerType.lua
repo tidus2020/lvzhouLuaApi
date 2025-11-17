@@ -1,0 +1,11 @@
+---@class EMaterialSamplerType
+---@field SAMPLERTYPE_Color int32
+---@field SAMPLERTYPE_Grayscale int32
+---@field SAMPLERTYPE_Alpha int32
+---@field SAMPLERTYPE_Normal int32
+---@field SAMPLERTYPE_Masks int32
+---@field SAMPLERTYPE_DistanceFieldFont int32
+---@field SAMPLERTYPE_LinearColor int32
+---@field SAMPLERTYPE_LinearGrayscale int32
+---@field SAMPLERTYPE_External int32
+---@field SAMPLERTYPE_MAX int32

@@ -1,0 +1,24 @@
+---@class EGameModeType
+---@field EUnknownGameMode int32
+---@field ETypicalGameMode int32
+---@field EEntertainmentGameMode int32
+---@field EBattleRoyalCorpsWarMode int32
+---@field EWarGameMode int32
+---@field EWarGameMode_SuperPower int32
+---@field EWarGameMode_GrandTheft int32
+---@field EZombieGameMode_Survival int32
+---@field EZombieGameMode_Escape int32
+---@field EDeathMatchGameMode int32
+---@field ELycanGameMode int32
+---@field EBattleRoyal_SuperCold int32
+---@field EZombieGameMode_LiveTillDawn int32
+---@field ERevivalGameMode int32
+---@field EPeakCompetitionMode int32
+---@field EActivityFunMode int32
+---@field EMyHome_HomeMode int32
+---@field EEscapeMode int32
+---@field EGalleryMode int32
+---@field EMagicBattleRoyale int32
+---@field EUGCMobileMode int32
+---@field ESuperPeopleBlasting int32
+---@field ELostTombMode int32

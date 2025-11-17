@@ -1,0 +1,6 @@
+---@class AUAEDoorActor:AUAENetActor
+---@field OnRep_PreciseScale:fun()
+---@field OnRep_PreciseLocation:fun()
+---@field SetNetCullDistanceSquared:fun(InNetCullDistanceSquared:float)
+---@field PreciseLocation FVector
+---@field PreciseScale FVector

@@ -1,0 +1,2 @@
+---@class ASpatialIdentifier:AActor
+---@field ID uint64

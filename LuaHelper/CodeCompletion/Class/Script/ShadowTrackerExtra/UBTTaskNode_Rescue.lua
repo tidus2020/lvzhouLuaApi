@@ -1,0 +1,1 @@
+---@class UBTTaskNode_Rescue:UBTTask_BlackboardBase

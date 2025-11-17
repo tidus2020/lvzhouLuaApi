@@ -1,0 +1,6 @@
+---@class WeatherUICountDownType
+---@field UINone int32
+---@field UISuperCold int32
+---@field UILiveMode int32
+---@field UIMidAutu int32
+---@field UIDayToNight int32

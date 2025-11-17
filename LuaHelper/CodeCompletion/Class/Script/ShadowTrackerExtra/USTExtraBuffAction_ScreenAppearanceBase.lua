@@ -1,0 +1,11 @@
+---@class USTExtraBuffAction_ScreenAppearanceBase:USTExtraBuffAction
+---@field ScreenAppearanceTemplate UScreenAppearanceProvider
+---@field bNeedSetLifeTime bool
+---@field bForControledPawn bool
+---@field TargetType EScreenAppearanceTargetType
+---@field bNeedCleanOnReset bool
+---@field bEnableFadeIn bool
+---@field FadeInTime float
+---@field bEnableFadeOut bool
+---@field FadeOutTime float
+---@field FadeParameterName FName

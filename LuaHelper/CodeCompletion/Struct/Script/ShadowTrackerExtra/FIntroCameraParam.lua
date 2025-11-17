@@ -1,0 +1,5 @@
+---@class FIntroCameraParam
+---@field Location FVector
+---@field Rotation FRotator
+---@field Fov float
+---@field TransitionParams FViewTargetTransitionParams

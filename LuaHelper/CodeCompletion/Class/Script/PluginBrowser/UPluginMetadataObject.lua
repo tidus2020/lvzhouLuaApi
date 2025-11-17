@@ -1,0 +1,13 @@
+---@class UPluginMetadataObject:UObject
+---@field Version int32
+---@field VersionName FString
+---@field FriendlyName FString
+---@field Description FString
+---@field Category FString
+---@field CreatedBy FString
+---@field CreatedByURL FString
+---@field DocsURL FString
+---@field MarketplaceURL FString
+---@field SupportURL FString
+---@field bCanContainContent bool
+---@field bIsBetaVersion bool

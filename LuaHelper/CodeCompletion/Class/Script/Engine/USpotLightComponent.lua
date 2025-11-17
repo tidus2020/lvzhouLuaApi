@@ -1,0 +1,9 @@
+---@class USpotLightComponent:UPointLightComponent
+---@field SetOuterConeAngle:fun(NewOuterConeAngle:float)
+---@field SetInnerConeAngle:fun(NewInnerConeAngle:float)
+---@field InnerConeAngle float
+---@field OuterConeAngle float
+---@field bCastPhotonShadow uint8
+---@field NearPlaneOffset float
+---@field FarPlaneOffset float
+---@field LightShaftConeAngle float

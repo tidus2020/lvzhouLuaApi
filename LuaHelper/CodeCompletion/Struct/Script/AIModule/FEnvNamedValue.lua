@@ -1,0 +1,4 @@
+---@class FEnvNamedValue
+---@field ParamName FName
+---@field ParamType EAIParamType
+---@field Value float

@@ -1,0 +1,15 @@
+---@class UVehicleAvatarMaterialEffectManager:UAvatarMaterialEffectManager
+---@field CanClearCurrentValue:fun():bool
+---@field CheckVehicleIsEntirelyUnderWater:fun(CurVehicle:ASTExtraVehicleBase):bool
+---@field CheckVehicleIsInWater:fun(CurVehicle:ASTExtraVehicleBase):bool
+---@field GetStateEnum:fun(InState:int32):EAvatarVehicleState
+---@field GetStateID:fun(InState:EAvatarVehicleState):int32
+---@field TickUpdateState:fun()
+---@field TryStopTickUpdateState:fun()
+---@field TryStartTickUpdateState:fun()
+---@field OnAvatarVehicleStateChanged:fun(InState:EAvatarVehicleState,IsAdd:bool,Value:float)
+---@field InitTriggerVehicleState:fun()
+---@field TickUpdateStateInterval float
+---@field MinRunSpeed float
+---@field UpdateStateTimerHandle FTimerHandle
+---@field IsUpdateStateTickStart bool

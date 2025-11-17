@@ -1,0 +1,3 @@
+---@class FMutexPair
+---@field condition UAnimMontage
+---@field mutTarget UAnimMontage

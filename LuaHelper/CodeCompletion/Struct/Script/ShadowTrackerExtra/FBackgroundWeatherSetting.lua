@@ -1,0 +1,3 @@
+---@class FBackgroundWeatherSetting
+---@field WeatherSequence UWeatherSequence
+---@field Weight float

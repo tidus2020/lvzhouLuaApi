@@ -1,0 +1,3 @@
+---@class ULuaDelegatePercentDelegate
+---@field Add:fun(Callback:fun(ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:float),DelegateWrapper:UObject)

@@ -1,0 +1,9 @@
+---@class UUGCBattleItemInstanceDataManager:UObject
+---@field GMGetAllItemInstance:fun(ItemIDX:int32):ULuaArrayHelper
+---@field SetCommonReasonData:fun(ItemInstanceID:FItemDefineID,Reason:int32)
+---@field SetInstanceData:fun(InstanceID:FItemDefineID,InstanceData:FUGCBattleItemInstanceData)
+---@field FindOrAddInstanceData:fun(InstanceID:FItemDefineID):FUGCBattleItemInstanceData
+---@field FindInstanceData:fun(InstanceID:FItemDefineID,ReturnValue:FUGCBattleItemInstanceData)
+---@field OnBattleItemInstanceDataChange ULuaMulticastDelegateOnBattleItemInstanceDataChange
+---@field InstanceDataMap ULuaMapHelper
+---@field InstanceDataRepProxyList ULuaArrayHelper

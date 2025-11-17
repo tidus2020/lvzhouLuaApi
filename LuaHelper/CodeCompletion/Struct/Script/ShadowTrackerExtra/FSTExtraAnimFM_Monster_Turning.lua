@@ -1,0 +1,8 @@
+---@class FSTExtraAnimFM_Monster_Turning
+---@field as_TurnAnim_Left UAnimSequence
+---@field as_TurnAnim_Right UAnimSequence
+---@field b_IsTurningLeft bool
+---@field b_IsTurningRight bool
+---@field TurnResetTimeDefault float
+---@field TurnInPlaceAngel float
+---@field MoveMaxSpeedWhenTuring float

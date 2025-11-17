@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUAEGameStateReplicatedWorldTimeSecondsSynced
+---@field Add:fun(Callback:fun(UAEGameState:AUAEGameState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UAEGameState:AUAEGameState),DelegateWrapper:UObject)

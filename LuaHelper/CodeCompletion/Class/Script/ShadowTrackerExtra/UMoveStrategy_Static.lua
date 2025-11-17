@@ -1,0 +1,1 @@
+---@class UMoveStrategy_Static:UMoveStrategyBase

@@ -1,0 +1,6 @@
+---@class EEndPlayReason
+---@field Destroyed int32
+---@field LevelTransition int32
+---@field EndPlayInEditor int32
+---@field RemovedFromWorld int32
+---@field Quit int32

@@ -1,0 +1,3 @@
+---@class FCAM_ActorItem
+---@field Actor AActor
+---@field ActorClass UClass

@@ -1,0 +1,10 @@
+---@class UPlayerInput:UObject
+---@field ClearSmoothing:fun()
+---@field InvertAxis:fun(AxisName:FName)
+---@field InvertAxisKey:fun(AxisKey:FKey)
+---@field SetBind:fun(BindName:FName,Command:FString)
+---@field SetMouseSensitivity:fun(Sensitivity:float)
+---@field bEnableKeyInput bool
+---@field InputTouchCacheDataList ULuaArrayHelper
+---@field DebugExecBindings ULuaArrayHelper
+---@field InvertedAxis ULuaArrayHelper

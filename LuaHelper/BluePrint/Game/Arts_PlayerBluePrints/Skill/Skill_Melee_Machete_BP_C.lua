@@ -1,0 +1,8 @@
+---@class Skill_Melee_Machete_BP_C:AUAESkill
+---@field UserConstructionScript:fun()
+---@field UAESkillPhase3 UUAESkillPhase
+---@field UAESkillPhase2 UUAESkillPhase
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UTSkillPhase UUTSkillPhase
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

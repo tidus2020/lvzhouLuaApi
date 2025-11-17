@@ -1,0 +1,4 @@
+---@class UBattleFieldThreatSoure_Player:UBattleFieldThreatSoure
+---@field ChoosePlayerScore float
+---@field ChooseNearDeathPlayerScore float
+---@field ChooseAIScore float

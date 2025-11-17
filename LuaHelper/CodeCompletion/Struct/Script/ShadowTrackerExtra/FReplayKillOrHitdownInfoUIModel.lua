@@ -1,0 +1,8 @@
+---@class FReplayKillOrHitdownInfoUIModel
+---@field Attacker FString
+---@field Victim FString
+---@field AttackerUID FString
+---@field VictimUID FString
+---@field isKill bool
+---@field KillTime int32
+---@field KilledByPoison bool

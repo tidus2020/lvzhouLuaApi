@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCalcVoiceIndex_ScanSignalCircle
+---@field Add:fun(Callback:fun(),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(),DelegateWrapper:UObject)

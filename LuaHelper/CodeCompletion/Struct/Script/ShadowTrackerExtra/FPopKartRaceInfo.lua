@@ -1,0 +1,3 @@
+---@class FPopKartRaceInfo
+---@field RaceGroup int32
+---@field NodeList ULuaArrayHelper

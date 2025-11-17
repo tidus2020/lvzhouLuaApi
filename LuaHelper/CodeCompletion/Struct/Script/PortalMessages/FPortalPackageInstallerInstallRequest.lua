@@ -1,0 +1,4 @@
+---@class FPortalPackageInstallerInstallRequest
+---@field AppName FString
+---@field BuildLabel FString
+---@field DestinationPath FString

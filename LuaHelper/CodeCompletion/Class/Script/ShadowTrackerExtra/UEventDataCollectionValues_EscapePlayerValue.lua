@@ -1,0 +1,2 @@
+---@class UEventDataCollectionValues_EscapePlayerValue:UEventDataCollectionValues
+---@field GetItemValue fun(ReturnValue:FString)

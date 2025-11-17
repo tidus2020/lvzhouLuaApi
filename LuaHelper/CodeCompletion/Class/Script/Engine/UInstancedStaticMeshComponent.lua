@@ -1,0 +1,32 @@
+---@class UInstancedStaticMeshComponent:UStaticMeshComponent
+---@field ShowInstance:fun(InstanceIndices:ULuaArrayHelper):bool
+---@field HideInstance:fun(InstanceIndices:ULuaArrayHelper):bool
+---@field GetInstancesOverlappingBox:fun(Box:FBox,bBoxInWorldSpace:bool):ULuaArrayHelper
+---@field GetInstancesOverlappingSphere:fun(Center:FVector,Radius:float,bSphereInWorldSpace:bool):ULuaArrayHelper
+---@field SetNearCullDistance:fun(CullDistance:int32)
+---@field SetCullDistances:fun(StartCullDistance:int32,EndCullDistance:int32)
+---@field GetInstanceCount:fun():int32
+---@field ClearInstances:fun()
+---@field RemoveInstance:fun(InstanceIndex:int32):bool
+---@field UpdateInstanceTransform:fun(InstanceIndex:int32,NewInstanceTransform:FTransform,bWorldSpace:bool,bMarkRenderStateDirty:bool,bTeleport:bool):bool
+---@field GetInstanceTransform:fun(InstanceIndex:int32,OutInstanceTransform:FTransform,bWorldSpace:bool):bool,FTransform
+---@field AddInstanceWorldSpace:fun(WorldTransform:FTransform):int32
+---@field AddInstance:fun(InstanceTransform:FTransform):int32
+---@field PerInstanceSMData ULuaArrayHelper
+---@field InstancingRandomSeed int32
+---@field InstanceStartCullDistance int32
+---@field InstanceEndCullDistance int32
+---@field InstanceNearCullDistance int32
+---@field bIsFlyType bool
+---@field bIsFoliage bool
+---@field InstanceReorderTable ULuaArrayHelper
+---@field RemovedInstances ULuaArrayHelper
+---@field InstanceVisibilityMapping ULuaMapHelper
+---@field UseDynamicInstanceBuffer bool
+---@field KeepInstanceBufferCPUAccess bool
+---@field DynamicInstancingParametersValue ULuaArrayHelper
+---@field PerInstanceDynamicInstancingParameterCount int32
+---@field PhysicsSerializer UPhysicsSerializer
+---@field StashInstanceTransform ULuaMapHelper
+---@field NumPendingLightmaps int32
+---@field CachedMappings ULuaArrayHelper

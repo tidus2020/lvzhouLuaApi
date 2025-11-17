@@ -1,0 +1,24 @@
+---@class UTimeWatchDogComponent:UActorComponent
+---@field RPC_ServerRequestReCheck:fun()
+---@field RPC_ClientACKToServer:fun(ServerWorldTime:double,ClientWorldTime:double)
+---@field RPC_ServerSendTimeToClient:fun(ServerWorldTime:double)
+---@field RPC_ClientSyncBaseTimeToServer:fun(BaseTime:double)
+---@field PRC_SendBadSysTime:fun(LastTime:double,CurTime:double,TimeGap:float)
+---@field RPC_SrvSyncTimeLine:fun(InIndex:uint8,InSrvInf:uint16,InClientTime:FTwgClientInfo)
+---@field RPC_ClientPhase:fun(InServerPhase:uint8)
+---@field RPC_ClientSyncTimeLine:fun(InIndex:uint8,InSrvInf:uint16)
+---@field OnTimeInspectorColdMove_Own:fun()
+---@field OnTimeInspectorColdMove_Shoot:fun()
+---@field OnTimeInspectorColdMove_Vehicle:fun()
+---@field OnServerAboutToReconnect:fun()
+---@field ClientCheckTime:fun()
+---@field CheckTimeLine:fun()
+---@field bUseTimeSync bool
+---@field TimeStartDelay float
+---@field SyncInterval float
+---@field bPunishSysTime bool
+---@field DifSysTimeBad float
+---@field SysTimeCompareSingleThres float
+---@field SysTimeCompareAccThres float
+---@field SysTimeClientBadAccThres float
+---@field TimeWatchNew FWorldRealTimeWatch

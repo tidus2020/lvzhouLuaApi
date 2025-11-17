@@ -1,0 +1,3 @@
+---@class UUGCSystemTaskType:UUGCTaskTypeBase
+---@field GetTaskNode:fun():UUGCTaskBase
+---@field TaskNode UUGCSystemTask

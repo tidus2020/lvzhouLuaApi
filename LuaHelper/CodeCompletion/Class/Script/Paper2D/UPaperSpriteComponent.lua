@@ -1,0 +1,7 @@
+---@class UPaperSpriteComponent:UMeshComponent
+---@field SetSpriteColor:fun(NewColor:FLinearColor)
+---@field GetSprite:fun():UPaperSprite
+---@field SetSprite:fun(NewSprite:UPaperSprite):bool
+---@field SourceSprite UPaperSprite
+---@field MaterialOverride_DEPRECATED UMaterialInterface
+---@field SpriteColor FLinearColor

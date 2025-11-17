@@ -1,0 +1,19 @@
+---@class EGameplayFeaturePropertyType
+---@field None int32
+---@field Bool int32
+---@field Byte int32
+---@field Integer int32
+---@field Integer64 int32
+---@field Float int32
+---@field Name int32
+---@field String int32
+---@field Text int32
+---@field Enum int32
+---@field Struct int32
+---@field Array int32
+---@field Map int32
+---@field Set int32
+---@field Pair int32
+---@field UObject int32
+---@field UClass int32
+---@field Component int32

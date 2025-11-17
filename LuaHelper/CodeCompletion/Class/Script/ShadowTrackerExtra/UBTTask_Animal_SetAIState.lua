@@ -1,0 +1,3 @@
+---@class UBTTask_Animal_SetAIState:UBTTaskNode
+---@field DealMethod ESTEAnimalDealMethod
+---@field AnimalState EAnimalState

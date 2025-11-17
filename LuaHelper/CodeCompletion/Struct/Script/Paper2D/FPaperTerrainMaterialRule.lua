@@ -1,0 +1,10 @@
+---@class FPaperTerrainMaterialRule
+---@field StartCap UPaperSprite
+---@field Body ULuaArrayHelper
+---@field EndCap UPaperSprite
+---@field MinimumAngle float
+---@field MaximumAngle float
+---@field bEnableCollision bool
+---@field CollisionOffset float
+---@field DrawOrder int32
+---@field Description FText

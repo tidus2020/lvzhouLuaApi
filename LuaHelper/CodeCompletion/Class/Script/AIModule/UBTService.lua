@@ -1,0 +1,5 @@
+---@class UBTService:UBTAuxiliaryNode
+---@field Interval float
+---@field RandomDeviation float
+---@field bCallTickOnSearchStart uint8
+---@field bRestartTimerOnEachActivation uint8

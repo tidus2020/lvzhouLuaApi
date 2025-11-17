@@ -1,0 +1,5 @@
+---@class AnimPhysCollisionType
+---@field CoM int32
+---@field CustomSphere int32
+---@field InnerSphere int32
+---@field OuterSphere int32

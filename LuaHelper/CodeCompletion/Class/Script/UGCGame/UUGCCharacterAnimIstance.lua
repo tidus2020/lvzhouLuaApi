@@ -1,0 +1,6 @@
+---@class UUGCCharacterAnimIstance:UAnimInstanceBase
+---@field bBaseAnimLoop bool
+---@field BaseAnim UAnimSequence
+---@field BaseBlendAnim UAnimSequence
+---@field bPlayBaseBlendAnim bool
+---@field bPlayBaseBlendAnim_Additive bool

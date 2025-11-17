@@ -1,0 +1,5 @@
+---@class FPetTransform
+---@field PetTransform1 FTransform
+---@field PetTransform2 FTransform
+---@field PetTransform3 FTransform
+---@field PetTransform4 FTransform

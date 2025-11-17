@@ -1,0 +1,3 @@
+---@class FAnchorPlatData
+---@field AnchorPlatResID int32
+---@field AnchorPlatColorID int32

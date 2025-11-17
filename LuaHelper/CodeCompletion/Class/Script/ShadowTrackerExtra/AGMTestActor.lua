@@ -1,0 +1,2 @@
+---@class AGMTestActor:AActor
+---@field TestMode int32

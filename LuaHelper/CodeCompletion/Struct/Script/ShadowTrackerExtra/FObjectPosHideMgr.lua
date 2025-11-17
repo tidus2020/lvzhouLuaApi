@@ -1,0 +1,2 @@
+---@class FObjectPosHideMgr
+---@field HideMap ULuaMapHelper

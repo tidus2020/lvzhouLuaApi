@@ -1,0 +1,4 @@
+---@class EBlockyLogMsgMode
+---@field Error int32
+---@field Warn int32
+---@field Info int32

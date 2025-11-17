@@ -1,0 +1,8 @@
+---@class FCopiedCell
+---@field BuildingWallsOnIt ULuaArrayHelper
+---@field BuildingFloorsOnIt ULuaArrayHelper
+---@field SelectedDeletePart ESelectBuildingParts
+---@field DefAddX int32
+---@field DefAddY int32
+---@field AddX int32
+---@field AddY int32

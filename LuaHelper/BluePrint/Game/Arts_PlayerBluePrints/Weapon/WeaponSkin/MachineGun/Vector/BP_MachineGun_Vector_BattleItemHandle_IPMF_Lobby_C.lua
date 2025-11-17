@@ -1,0 +1,1 @@
+---@class BP_MachineGun_Vector_BattleItemHandle_IPMF_Lobby_C:UBackpackWeaponHandle

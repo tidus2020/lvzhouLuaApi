@@ -1,0 +1,14 @@
+---@class UCustomSocketPanel:UCanvasPanel
+---@field OnLoadFinishedOnInit:fun()
+---@field OnLoadFinished:fun()
+---@field ActivateSocketASyncByModeNoCall:fun()
+---@field ActivateSocketASyncOnInit:fun()
+---@field ActivateSocketASync:fun(DelegateToCall:ULuaDelegateDelegateToCall)
+---@field GetActivedSocket:fun(forceCreate:bool):UUAEUserWidget
+---@field ActivateSocket:fun(ModeUIList:ULuaArrayHelper)
+---@field ChildPendingWidget FChildPendingActiveWidget
+---@field SeeIt bool
+---@field bPassEventToChild bool
+---@field CustomWidget UUAEUserWidget
+---@field CompleteDelegate ULuaDelegateCompleteDelegate
+---@field OnWidgetCreated ULuaMulticastDelegateOnWidgetCreated

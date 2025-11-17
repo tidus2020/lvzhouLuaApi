@@ -1,0 +1,4 @@
+---@class FVehicleMovementStateInitConfigs
+---@field bIsMainState bool
+---@field StateSubClass UClass
+---@field StateMoveSubClass UClass

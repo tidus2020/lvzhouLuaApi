@@ -1,0 +1,10 @@
+---@class FUIWidgetRes
+---@field UserWidget UClass
+---@field AttachSocket FName
+---@field Trans FTransform
+---@field DrawSize FVector2D
+---@field bShowDefault bool
+---@field bUseScreenSpace bool
+---@field bShowOnSimulated bool
+---@field bDisableDepthTest bool
+---@field bIsSightUI bool

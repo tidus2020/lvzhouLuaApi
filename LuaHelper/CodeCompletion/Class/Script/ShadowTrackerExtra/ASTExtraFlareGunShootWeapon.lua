@@ -1,0 +1,6 @@
+---@class ASTExtraFlareGunShootWeapon:ASTExtraShootWeapon
+---@field GetTimeLimitRemainingTime:fun():float
+---@field GetCurrentAirDropType:fun():EAirDropType
+---@field BulletTemplate UClass
+---@field ShowAirDropTypeUI bool
+---@field LimitTimeEnd float

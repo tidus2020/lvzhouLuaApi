@@ -1,0 +1,42 @@
+---@class UMediaPlayerManagerStrategic:UAssetRefStrategicBase
+---@field OnMediaFirstFrame:fun()
+---@field OnMediaOpenFailed:fun(OpenedUrl:FString)
+---@field OnMediaEndReach:fun()
+---@field OnMediaHasLoaded:fun(OpenedUrl:FString)
+---@field OnPVMediaEventChanged:fun(EventCode:int32,nParam1:int32,nParam2:int32,strMsg:FString)
+---@field GetPlayingMaterial:fun(obj:UObject,UITime:int32,IsLowDedive:bool,Texture:UTexture):UMaterialInstanceDynamic,int32,bool,UTexture
+---@field CloseMediaUI:fun():bool
+---@field PlayMediaOnUI:fun(Url:FString,ShowExitTime:int32,LowDevice:UTexture,IsLoop:bool):bool
+---@field StopPlayVideo_Inner:fun(Object:UObject)
+---@field ClearPlayArray:fun()
+---@field Seek:fun(PlayID:int32,InTime:FTimespan):bool
+---@field StopPlayVidio:fun(Object:UObject)
+---@field RequestPlayVedio:fun(Object:UObject,URLPath:FString,LowDevice:UTexture,IsLoop:bool,UIShowExitTime:int32):UMaterialInstanceDynamic
+---@field MaxPlayingCount int32
+---@field OnMediaEndReached ULuaMulticastDelegateOnMediaEndReached
+---@field OnMediaUIClosed ULuaMulticastDelegateOnMediaUIClosed
+---@field OnMediaPlayFailed ULuaMulticastDelegateOnMediaPlayFailed
+---@field OnMediaPlayFirstFrame ULuaMulticastDelegateOnMediaPlayFirstFrame
+---@field RequestQueue ULuaArrayHelper
+---@field MediaPlayArray ULuaArrayHelper
+---@field MediaplayerPath FString
+---@field MediaTexturePath FString
+---@field MediaUITexturePath FString
+---@field MediaTextureDynamicPath FString
+---@field MediaDefaultTexture FString
+---@field PVMediaMaterialPath FString
+---@field VideoUIName FName
+---@field AKAudioEventPath FString
+---@field PVCachePath FString
+---@field CheckCacheDeltaTime float
+---@field CachedTime float
+---@field MediaPlayerTemplete UMediaPlayer
+---@field MediaPlayer UMediaPlayer
+---@field PVMediaPlayer UObject
+---@field MediaTexture UMediaTexture
+---@field MediaTextureTemplete UMediaTexture
+---@field MediaMaterial UMaterial
+---@field MediaUITexture UMaterial
+---@field PVMediaMaterial UMaterial
+---@field DefaultTexture UTexture
+---@field MediaCacheArray ULuaArrayHelper

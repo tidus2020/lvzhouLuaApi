@@ -1,0 +1,4 @@
+---@class ECustomTableConfig_ValueType
+---@field Int int32
+---@field Float int32
+---@field String int32

@@ -1,0 +1,9 @@
+---@class FBloodSetting
+---@field decalID int32
+---@field decalMaxID int32
+---@field decalRotateStartDir FRotator
+---@field decalRotateEndDir FRotator
+---@field decalOffsetMinDistance float
+---@field decalOffsetMaxDistance float
+---@field decalScale3D FVector
+---@field decalShowDelay float

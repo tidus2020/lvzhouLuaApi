@@ -1,0 +1,4 @@
+---@class FSkillPreloadInfo
+---@field PreloadSkillArray ULuaArrayHelper
+---@field bIsOnlyHighLevelDevice bool
+---@field Remarks FString

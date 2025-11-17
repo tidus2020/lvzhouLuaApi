@@ -1,0 +1,5 @@
+---@class EWeaponReloadState
+---@field MagStart int32
+---@field MagOut int32
+---@field MagIn int32
+---@field MagEnd int32

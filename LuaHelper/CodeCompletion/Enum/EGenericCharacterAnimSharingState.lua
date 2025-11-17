@@ -1,0 +1,7 @@
+---@class EGenericCharacterAnimSharingState
+---@field Idle int32
+---@field Run int32
+---@field Attack int32
+---@field Hurt int32
+---@field Dead int32
+---@field Invalid int32

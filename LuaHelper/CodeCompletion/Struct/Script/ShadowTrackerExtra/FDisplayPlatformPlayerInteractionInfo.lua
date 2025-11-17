@@ -1,0 +1,5 @@
+---@class FDisplayPlatformPlayerInteractionInfo
+---@field bIsEquipped bool
+---@field bWhetherHaveSixVehicle bool
+---@field VehicleAvatarID int32
+---@field VehicleSixAbilityID int32

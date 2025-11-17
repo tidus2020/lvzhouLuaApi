@@ -1,0 +1,3 @@
+---@class UPersistSkillSequence:UMovieSceneSequence
+---@field MovieScene UMovieScene
+---@field BindingReferences FSkillSequenceBindingReferences

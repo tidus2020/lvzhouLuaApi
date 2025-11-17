@@ -1,0 +1,7 @@
+---@class ProfileDemandType
+---@field LS int32
+---@field Perf int32
+---@field Stat int32
+---@field NetProfile int32
+---@field Log int32
+---@field TimeLinePerf int32

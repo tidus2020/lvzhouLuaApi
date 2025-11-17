@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMonsterStateLeaveHandler
+---@field Add:fun(Callback:fun(state:EMonsterState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(state:EMonsterState),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWarDogEnterVehicleDelegate
+---@field Add:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle),DelegateWrapper:UObject)

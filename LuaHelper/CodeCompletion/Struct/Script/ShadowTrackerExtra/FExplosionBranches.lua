@@ -1,0 +1,2 @@
+---@class FExplosionBranches
+---@field Branches ULuaArrayHelper

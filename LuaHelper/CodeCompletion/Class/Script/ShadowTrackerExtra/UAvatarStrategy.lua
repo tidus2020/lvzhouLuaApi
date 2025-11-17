@@ -1,0 +1,7 @@
+---@class UAvatarStrategy:UObject
+---@field ModifyPtr fun(InPtrRef:UObject,InTargetPtr:UObject)
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_InitStrategy bool
+---@field bOverride_ReleaseStrategy bool
+---@field OwnerProxy UAvatarStrategyProxy

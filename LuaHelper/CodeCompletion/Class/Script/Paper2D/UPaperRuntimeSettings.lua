@@ -1,0 +1,4 @@
+---@class UPaperRuntimeSettings:UObject
+---@field bEnableSpriteAtlasGroups bool
+---@field bEnableTerrainSplineEditing bool
+---@field bResizeSpriteDataToMatchTextures bool

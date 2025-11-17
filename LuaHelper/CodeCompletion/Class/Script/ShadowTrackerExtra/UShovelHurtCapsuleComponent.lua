@@ -1,0 +1,5 @@
+---@class UShovelHurtCapsuleComponent:UCapsuleComponent
+---@field OnTriggerExitImpl:fun(OtherActor:AActor)
+---@field OnTriggerExit:fun(OtherActor:AActor)
+---@field OnTriggerEnterImpl:fun(OtherActor:AActor)
+---@field OnTriggerEnter:fun(OtherActor:AActor)

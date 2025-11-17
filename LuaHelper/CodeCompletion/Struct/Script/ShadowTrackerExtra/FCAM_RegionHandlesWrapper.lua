@@ -1,0 +1,1 @@
+---@class FCAM_RegionHandlesWrapper

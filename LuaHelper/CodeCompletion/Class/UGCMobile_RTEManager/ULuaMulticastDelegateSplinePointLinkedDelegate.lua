@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSplinePointLinkedDelegate
+---@field Add:fun(Callback:fun(InHead:UUGCMobileSplinePointComponent,InTail:UUGCMobileSplinePointComponent,StyleKey:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InHead:UUGCMobileSplinePointComponent,InTail:UUGCMobileSplinePointComponent,StyleKey:int32),DelegateWrapper:UObject)

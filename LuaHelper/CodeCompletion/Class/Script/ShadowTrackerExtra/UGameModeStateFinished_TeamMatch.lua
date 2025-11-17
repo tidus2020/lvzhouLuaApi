@@ -1,0 +1,4 @@
+---@class UGameModeStateFinished_TeamMatch:UGameModeStateFinishedTeam
+---@field LuaExecute:fun()
+---@field LuaExit:fun()
+---@field LuaEnter:fun()

@@ -1,0 +1,3 @@
+---@class FVehilePawnAnimList
+---@field VehicleSeat FString
+---@field AnimDataList ULuaArrayHelper

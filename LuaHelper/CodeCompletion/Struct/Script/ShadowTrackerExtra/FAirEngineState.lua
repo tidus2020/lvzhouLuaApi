@@ -1,0 +1,12 @@
+---@class FAirEngineState
+---@field bIsEngineOn bool
+---@field EngineOnAlpha float
+---@field EnginePower float
+---@field EnginePowerAlpha float
+---@field CurrentEngineThrottle float
+---@field CurrentRotorThrottle float
+---@field CurrentRotorRPM float
+---@field TargetRotorRPM float
+---@field CurrentRotorRotation float
+---@field CurrentRotorRotationFast float
+---@field bIsFastRotorActive bool

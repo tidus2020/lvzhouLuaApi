@@ -1,0 +1,3 @@
+---@class FInterpolationParameter
+---@field InterpolationTime float
+---@field InterpolationType EFilterInterpolationType

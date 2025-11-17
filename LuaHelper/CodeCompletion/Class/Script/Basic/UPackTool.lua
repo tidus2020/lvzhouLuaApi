@@ -1,0 +1,3 @@
+---@class UPackTool:UObject
+---@field CookResBySelection:fun()
+---@field CookCache ULuaArrayHelper

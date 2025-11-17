@@ -1,0 +1,9 @@
+---@class BP_MachineGun_AKS74U_C:BP_ShootWeaponBase_C
+---@field CheckState:fun()
+---@field HandleChangeAmmoTypeFinished:fun(AmmoID:int32)
+---@field ChangeSequenceState:fun(StateType:EFreshWeaponStateType):bool
+---@field UserConstructionScript:fun()
+---@field BP_MachinGun_AKSJ4U_PreIdleState BP_MachinGun_AKSJ4U_PreIdleState_C
+---@field WeaponAnimList_MachineGun_AKS74U WeaponAnimList_MachineGun_AKS74U_C
+---@field bUseIdleAnim_0_0 bool
+---@field CannotPawnStates ULuaArrayHelper

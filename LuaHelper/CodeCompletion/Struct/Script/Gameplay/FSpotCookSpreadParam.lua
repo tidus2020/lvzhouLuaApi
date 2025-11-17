@@ -1,0 +1,11 @@
+---@class FSpotCookSpreadParam
+---@field SpreadSpotNumMin int32
+---@field SpreadSpotNumMax int32
+---@field bDivideIntoEqualParts bool
+---@field SpreadRadiusMin float
+---@field SpreadRadiusMax float
+---@field bTraceGroundHeight bool
+---@field TraceEndOffset float
+---@field TraceBeginOffset float
+---@field bTraceGroundNormal bool
+---@field bIncludeSelf bool

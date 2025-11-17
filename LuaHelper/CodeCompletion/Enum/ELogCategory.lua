@@ -1,0 +1,7 @@
+---@class ELogCategory
+---@field PlayInEditor int32
+---@field MapCheck int32
+---@field VersionUpdate int32
+---@field SensitiveWord int32
+---@field Block int32
+---@field Others int32

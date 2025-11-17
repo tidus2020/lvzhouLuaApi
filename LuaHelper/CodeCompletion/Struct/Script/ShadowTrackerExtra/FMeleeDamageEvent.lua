@@ -1,0 +1,4 @@
+---@class FMeleeDamageEvent
+---@field MeleeWeaponSubType EMeleeDamageSubType
+---@field AvatarDamagePosition uint8
+---@field IsHeadShot bool

@@ -1,0 +1,4 @@
+---@class FInfoForItemBringBack
+---@field InstanceId uint64
+---@field UserId FString
+---@field TeamId int32

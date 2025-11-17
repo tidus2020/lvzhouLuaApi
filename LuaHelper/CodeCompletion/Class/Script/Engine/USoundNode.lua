@@ -1,0 +1,3 @@
+---@class USoundNode:UObject
+---@field ChildNodes ULuaArrayHelper
+---@field GraphNode UEdGraphNode

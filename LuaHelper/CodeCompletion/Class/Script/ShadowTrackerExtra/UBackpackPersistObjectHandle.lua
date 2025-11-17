@@ -1,0 +1,27 @@
+---@class UBackpackPersistObjectHandle:UBattleItemHandleBase
+---@field HasApplyedEffect:fun():bool
+---@field GetApplyedPersist:fun():UPersistEffectBase
+---@field OnFinishApplyed:fun(bConusmeItem:bool)
+---@field SpawnWrapperOnGround:fun(InWrapperClass:UClass,InCount:int32,bUseRandomLoc:bool):APickUpWrapperActor
+---@field CheckCollison:fun():bool
+---@field HandleUse_Inner:fun():bool
+---@field IsRestoreEquippingOnSwitchDS:fun():bool
+---@field CheckCanUse:fun():bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field PersistEffectClass UClass
+---@field CantPossessState ULuaArrayHelper
+---@field CantDynamicState FGameplayTagContainer
+---@field bAutoDestory bool
+---@field bOnlyOnePersistAllowed bool
+---@field SpaceCheckBounds FVector
+---@field LocationOffset FVector
+---@field CantUseTipsID int32
+---@field CantUseStateTipsID int32
+---@field HandleUseCD float
+---@field HandleInCDTipsID int32
+---@field NeedTransAdditionalData bool
+---@field WrapperPutdownTrans FTransform
+---@field WrapperClass UClass
+---@field ApplyedPersist UPersistEffectBase

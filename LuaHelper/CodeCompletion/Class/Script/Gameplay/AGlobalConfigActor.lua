@@ -1,0 +1,3 @@
+---@class AGlobalConfigActor:AActor
+---@field Init:fun()
+---@field bInitComponents bool

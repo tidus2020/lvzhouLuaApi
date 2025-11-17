@@ -1,0 +1,5 @@
+---@class UCustomEvent:UDefineFunction
+---@field Config UCustomConfig
+---@field ConfigName FGuid
+---@field IconBrush UBrushData
+---@field BrushBG UBrushData

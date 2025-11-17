@@ -1,0 +1,3 @@
+---@class FWidgetSnapshotResponse
+---@field SnapshotRequestId FGuid
+---@field SnapshotData ULuaArrayHelper

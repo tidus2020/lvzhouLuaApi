@@ -1,0 +1,6 @@
+---@class EPESkillLaunchProjectileDir
+---@field E_PESKILL_LaunchProjectileDir_SelfForward int32
+---@field E_PESKILL_LaunchProjectileDir_SelectDirection int32
+---@field E_PESKILL_LaunchProjectileDir_SelectTargets int32
+---@field E_PESKILL_LaunchProjectileDir_SelectTransform int32
+---@field E_PESKILL_LaunchProjectileDir_ClientWeaponAimTarget int32

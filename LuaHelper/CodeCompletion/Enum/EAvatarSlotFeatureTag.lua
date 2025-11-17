@@ -1,0 +1,18 @@
+---@class EAvatarSlotFeatureTag
+---@field ASFT_None int32
+---@field ASFT_Head_All int32
+---@field ASFT_Hair_All int32
+---@field ASFT_Hat_All int32
+---@field ASFT_Hat_CoverWholeHead int32
+---@field ASFT_Face_All int32
+---@field ASFT_Face_CoverWholeHead int32
+---@field ASFT_Clothes_All int32
+---@field ASFT_Pants_All int32
+---@field ASFT_Shoes_All int32
+---@field ASFT_Backpack_All int32
+---@field ASFT_Helmet_All int32
+---@field ASFT_Armor_All int32
+---@field ASFT_Parachute_All int32
+---@field ASFT_Glass_All int32
+---@field ASFT_NightVision_All int32
+---@field ASFT_Max int32

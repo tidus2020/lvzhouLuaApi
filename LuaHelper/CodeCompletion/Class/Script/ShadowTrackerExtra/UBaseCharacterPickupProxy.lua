@@ -1,0 +1,2 @@
+---@class UBaseCharacterPickupProxy:UPickupProxy
+---@field ProxyOwnerCharacter ASTExtraBaseCharacter

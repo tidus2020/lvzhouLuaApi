@@ -1,0 +1,6 @@
+---@class FCollectionStructParameter
+---@field MatchRules FString
+---@field ScalarParameters ULuaArrayHelper
+---@field VectorParameters ULuaArrayHelper
+---@field BoolParameters ULuaArrayHelper
+---@field IntParameters ULuaArrayHelper

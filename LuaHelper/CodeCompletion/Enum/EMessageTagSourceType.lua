@@ -1,0 +1,7 @@
+---@class EMessageTagSourceType
+---@field Native int32
+---@field DefaultTagList int32
+---@field TagList int32
+---@field RestrictedTagList int32
+---@field DataTable int32
+---@field Invalid int32

@@ -1,0 +1,5 @@
+---@class FAutomationWorkerFindWorkers
+---@field Changelist int32
+---@field GameName FString
+---@field ProcessName FString
+---@field SessionId FGuid

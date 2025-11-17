@@ -1,0 +1,6 @@
+---@class FMatCutOverrideData
+---@field IsOverrideCut bool
+---@field CutCameraMode ULuaArrayHelper
+---@field ShouldCutWhenFPPHaveGun bool
+---@field ExcludeSlotName ULuaArrayHelper
+---@field CameraModeCutConditionMap ULuaMapHelper

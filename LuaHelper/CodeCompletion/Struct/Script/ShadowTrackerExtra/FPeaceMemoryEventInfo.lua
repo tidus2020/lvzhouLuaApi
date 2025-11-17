@@ -1,0 +1,3 @@
+---@class FPeaceMemoryEventInfo
+---@field BeforeTime float
+---@field AfterTime float

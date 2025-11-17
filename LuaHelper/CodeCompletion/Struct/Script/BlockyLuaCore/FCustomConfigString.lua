@@ -1,0 +1,4 @@
+---@class FCustomConfigString
+---@field Id FGuid
+---@field Name FString
+---@field Type ECustomBlockType

@@ -1,0 +1,3 @@
+---@class ULuaDelegateInCreateCallback
+---@field Add:fun(Callback:fun(InActor:AActor,InstanceID:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,InstanceID:int64),DelegateWrapper:UObject)

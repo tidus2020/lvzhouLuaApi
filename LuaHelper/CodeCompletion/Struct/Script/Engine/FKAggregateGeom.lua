@@ -1,0 +1,5 @@
+---@class FKAggregateGeom
+---@field SphereElems ULuaArrayHelper
+---@field BoxElems ULuaArrayHelper
+---@field SphylElems ULuaArrayHelper
+---@field ConvexElems ULuaArrayHelper

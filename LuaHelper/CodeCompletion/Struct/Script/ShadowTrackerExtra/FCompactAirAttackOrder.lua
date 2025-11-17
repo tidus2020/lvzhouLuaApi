@@ -1,0 +1,13 @@
+---@class FCompactAirAttackOrder
+---@field waveIndex int32
+---@field bombsCount int32
+---@field attackCenter FVector
+---@field attackRadius float
+---@field bombsRadius float
+---@field attackAngleBase float
+---@field attackAngleRandInterval float
+---@field attackRadiusBase float
+---@field attackRadiusRandInterval float
+---@field attackPosZ ULuaArrayHelper
+---@field attackDuringTime float
+---@field bombsIntervalRand float

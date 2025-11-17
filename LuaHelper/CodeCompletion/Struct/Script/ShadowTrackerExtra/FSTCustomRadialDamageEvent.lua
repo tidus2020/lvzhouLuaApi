@@ -1,0 +1,3 @@
+---@class FSTCustomRadialDamageEvent
+---@field ItemID int32
+---@field CauseUniqueID uint32

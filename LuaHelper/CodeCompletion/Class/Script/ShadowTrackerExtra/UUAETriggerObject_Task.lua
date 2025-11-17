@@ -1,0 +1,31 @@
+---@class UUAETriggerObject_Task:UUAETriggerObject
+---@field DeactiveCondition:fun(InTaskConditionType:ETaskConditionType,InDataSource:UVariableSet)
+---@field ActiveCondition:fun(InTaskConditionType:ETaskConditionType,InDataSource:UVariableSet):bool
+---@field SetTaskProcess:fun(Process:int32,Ext_Info:FString)
+---@field InitConfigurableCondition:fun(InTaskSubType:int32,InMainConditionParamStr:FString,InTargetProcess:int32)
+---@field CreateRedoAction:fun(ActionType:ETaskActionType):UTriggerAction
+---@field CreateDoAction:fun(ActionType:ETaskActionType):UTriggerAction
+---@field CreateAction:fun(ActionType:ETaskActionType):UTriggerAction
+---@field CreateCondition:fun(ConditionClass:UClass):UTriggerCondition
+---@field CreateOperatorCondition:fun(OperatorClass:UClass,ChildConditions:ULuaArrayHelper):UTriggerCondition
+---@field AddEventTypes:fun(EventTypes:ULuaArrayHelper)
+---@field CreateTeamActionCondition:fun(TeamActionConType:ETaskTeamActionConditionType,TimeIntervalForSameEmote:float):UTriggerCondition
+---@field CreateCollectItemCondition:fun(ItemID:int32,CollectCount:int32):UTriggerCondition
+---@field CreateKillPlayerCondition:fun():UTriggerCondition
+---@field CreateSpecifiedAreaCondition:fun(SpecifiedArea:ETaskTriggerAreaType):UTriggerCondition
+---@field CreateGameModeCondition:fun(GameModeType:EGameModeType):UTriggerCondition
+---@field CreateSpecifiedItemCondition:fun(ItemID:int32):UTriggerCondition
+---@field CreateSpecifiedSpaceCondition:fun(SpecifiedSpace:ETaskTriggerItemType):UTriggerCondition
+---@field CreateORCondition:fun(ChildConditions:ULuaArrayHelper):UTriggerCondition
+---@field CreateANDCondition:fun(ChildConditions:ULuaArrayHelper):UTriggerCondition
+---@field ConstructRedoActions:fun():ULuaArrayHelper
+---@field ConstructActions:fun():ULuaArrayHelper
+---@field ConstructConditions:fun():UTriggerCondition
+---@field ConstructEvents:fun():ULuaArrayHelper
+---@field ConstructTask:fun(InTaskID:int32,InTaskSubType:int32,InMainConditionParamStr:FString,InTargetProcess:int32):bool
+---@field RedoAction:fun()
+---@field RootCondition UTriggerCondition
+---@field TaskEventTypes ULuaArrayHelper
+---@field RedoTriggerActions ULuaArrayHelper
+---@field TaskID int32
+---@field TaskType ETaskType

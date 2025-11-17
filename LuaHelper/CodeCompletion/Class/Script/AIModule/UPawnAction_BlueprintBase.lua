@@ -1,0 +1,6 @@
+---@class UPawnAction_BlueprintBase:UPawnAction
+---@field ActionFinished:fun(ControlledPawn:APawn,WithResult:EPawnActionResult)
+---@field ActionResume:fun(ControlledPawn:APawn)
+---@field ActionPause:fun(ControlledPawn:APawn)
+---@field ActionTick:fun(ControlledPawn:APawn,DeltaSeconds:float)
+---@field ActionStart:fun(ControlledPawn:APawn)

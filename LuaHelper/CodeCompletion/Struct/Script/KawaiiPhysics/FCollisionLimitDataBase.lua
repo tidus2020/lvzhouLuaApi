@@ -1,0 +1,7 @@
+---@class FCollisionLimitDataBase
+---@field DrivingBoneName FName
+---@field OffsetLocation FVector
+---@field OffsetRotation FRotator
+---@field Location FVector
+---@field Rotation FQuat
+---@field Guid FGuid

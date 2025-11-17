@@ -1,0 +1,3 @@
+---@class ECustomDamageEventTriggerType
+---@field OnPassedDamageThreshold int32
+---@field OnAnyDamage int32

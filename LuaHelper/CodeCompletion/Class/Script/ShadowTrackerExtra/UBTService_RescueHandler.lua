@@ -1,0 +1,7 @@
+---@class UBTService_RescueHandler:UBTService
+---@field RescueRange int32
+---@field bPlayerNeedBeSeen bool
+---@field bIncludeSameCamp bool
+---@field bRealPlayerFirst bool
+---@field bIgnoreTargetIsBeingRescued bool
+---@field bIgnoreTargetIsBeingCarried bool

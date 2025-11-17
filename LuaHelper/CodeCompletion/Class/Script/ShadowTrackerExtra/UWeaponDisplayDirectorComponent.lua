@@ -1,0 +1,2 @@
+---@class UWeaponDisplayDirectorComponent:UActorComponent
+---@field RefreshWeaponInfo:fun(AvatarDisplayPose:UAvatarDisplayPoseComponent,AdditionWeaponDisplayData:UAdditionWeaponDisplayData,IsSelf:bool,IsTeammate:bool)

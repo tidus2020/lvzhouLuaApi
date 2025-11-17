@@ -1,0 +1,2 @@
+---@class UBTService_TurretChooseTarget:UBTService
+---@field OutTargetEnemyActor FBlackboardKeySelector

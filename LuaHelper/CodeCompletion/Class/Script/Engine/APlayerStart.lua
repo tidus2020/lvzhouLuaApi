@@ -1,0 +1,3 @@
+---@class APlayerStart:ANavigationObjectBase
+---@field PlayerStartTag FName
+---@field ArrowComponent UArrowComponent

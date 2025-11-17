@@ -1,0 +1,46 @@
+---@class ASTIceZodiacCharacter:ASTAnimalCharacter
+---@field BP_OnFlee:fun()
+---@field OnLeaveState:fun(state:int32)
+---@field OnEnterState:fun(state:int32)
+---@field ReportIceZodiac:fun(ReportCharacter:ASTExtraCharacter,Op:uint32)
+---@field OnCatchOver:fun()
+---@field OnDeadAnimOver:fun()
+---@field OnRep_CurWarmTime:fun()
+---@field OnRep_IsSpawned:fun()
+---@field ClearWarmUpState:fun()
+---@field ShowPrompt:fun(PromptID:int32)
+---@field SetOwnerCharacter:fun(Player:ASTExtraBaseCharacter)
+---@field HandlePlayerDeadth:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field PlayWaekPS:fun()
+---@field StartDestroyZodiac:fun()
+---@field BeforeDestroyZodiac:fun()
+---@field OnDestroyZodiac:fun()
+---@field OnCatcheZodiac:fun(CatcheCharacter:ASTExtraCharacter)
+---@field OnRep_CreateCatchEffect:fun()
+---@field OnSpawnZodiac:fun()
+---@field OnUseZodiac:fun(OwnerActor:ASTExtraBaseCharacter)
+---@field SetIsWild:fun(InIsWild:bool)
+---@field IsWildZodiac:fun():bool
+---@field CreateCatchEffect bool
+---@field SpawnParticleSys UParticleSystem
+---@field DestroyParticleSys UParticleSystem
+---@field WeakParticleSys UParticleSystem
+---@field CatcheParticleSys UParticleSystem
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field bIsShowAttackTip bool
+---@field AttackTipID int32
+---@field AttackTipTime float
+---@field OnDestroyTipID int32
+---@field MaxEndurance float
+---@field CurEndurance float
+---@field bIsWarm bool
+---@field bWarmOverAutoDestory bool
+---@field WarmStartTime int32
+---@field bIsSpawned bool
+---@field CanWarmTime float
+---@field CurWarmTime float
+---@field DeadAnimTime float
+---@field CatchAnimTime float
+---@field bIsWeak bool
+---@field bIsFlee bool
+---@field bIsBirthIsland bool

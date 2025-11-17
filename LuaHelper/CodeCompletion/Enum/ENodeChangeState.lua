@@ -1,0 +1,5 @@
+---@class ENodeChangeState
+---@field None int32
+---@field BlendListNodeEnter int32
+---@field BlendListNodeLeave int32
+---@field ReinitNode int32

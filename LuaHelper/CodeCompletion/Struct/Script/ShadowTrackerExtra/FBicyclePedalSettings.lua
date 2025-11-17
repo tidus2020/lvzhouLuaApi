@@ -1,0 +1,9 @@
+---@class FBicyclePedalSettings
+---@field PedalRotScale float
+---@field PedalRotScaleMapIn FVector2D
+---@field PedalRotScaleMapOut FVector2D
+---@field NoContactPedalScale float
+---@field AirPedalRotAlphaTarget float
+---@field AirPedalRotInterpSpeed float
+---@field AbsThrottleMapIn FVector2D
+---@field AbsThrottleMapOut FVector2D

@@ -1,0 +1,2 @@
+---@class FJumpHappyPersist
+---@field JumpHappyData ULuaMapHelper

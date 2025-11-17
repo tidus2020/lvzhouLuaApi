@@ -1,0 +1,4 @@
+---@class EHomelandConstructRPCType
+---@field EPlace int32
+---@field EConfirmEdit int32
+---@field EConfirmBatchEdit int32

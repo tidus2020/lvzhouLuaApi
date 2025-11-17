@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateStateInterruptedHandlerBP
+---@field Add:fun(Callback:fun(State:EPawnState,InterruptedBy:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:EPawnState,InterruptedBy:EPawnState),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FPIEIOSDeviceProperties
+---@field DeviceModel FString
+---@field GLES2RHIState FPIERHIOverrideState
+---@field MetalRHIState FPIERHIOverrideState

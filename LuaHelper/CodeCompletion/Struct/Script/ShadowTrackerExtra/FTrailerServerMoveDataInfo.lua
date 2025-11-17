@@ -1,0 +1,9 @@
+---@class FTrailerServerMoveDataInfo
+---@field HookPosition FVector_NetQuantize
+---@field HookRotator FVector_NetQuantizeNormal
+---@field HookTargetPosition FVector_NetQuantize
+---@field HookTargetRotator FVector_NetQuantizeNormal
+---@field TrailerPosition FVector_NetQuantize
+---@field ClientRotator FVector_NetQuantizeNormal
+---@field ClientLinearVelocity FVector_NetQuantize100
+---@field ClientAngularVelocity FVector_NetQuantize100

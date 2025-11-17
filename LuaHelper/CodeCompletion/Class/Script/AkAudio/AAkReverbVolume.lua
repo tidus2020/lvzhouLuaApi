@@ -1,0 +1,8 @@
+---@class AAkReverbVolume:AVolume
+---@field bEnabled_DEPRECATED uint8
+---@field AuxBus_DEPRECATED UAkAuxBus
+---@field AuxBusName_DEPRECATED FString
+---@field SendLevel_DEPRECATED float
+---@field FadeRate_DEPRECATED float
+---@field Priority_DEPRECATED float
+---@field LateReverbComponent UAkLateReverbComponent

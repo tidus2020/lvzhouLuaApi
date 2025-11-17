@@ -1,0 +1,2 @@
+---@class UBTService_DeliverControl:UBTService
+---@field RatingConfig ULuaArrayHelper

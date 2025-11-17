@@ -1,0 +1,2 @@
+---@class ULandscapeAODataAssetFactory:UFactory
+---@field DataAssetClass UClass

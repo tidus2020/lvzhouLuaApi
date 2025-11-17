@@ -1,0 +1,12 @@
+---@class ELobbyNPCAnimType
+---@field DefaultSlot int32
+---@field LobbyNPCAnimType_RollLeft int32
+---@field LobbyNPCAnimType_RollRight int32
+---@field LobbyNPCAnimType_RollUp int32
+---@field LobbyNPCAnimType_RollDown int32
+---@field LobbyNPCAnimType_SwitchPosition int32
+---@field LobbyNPCAnimType_OpenScene int32
+---@field LobbyNPCAnimType_RollLeftQuickly int32
+---@field LobbyNPCAnimType_RollRightQuickly int32
+---@field LobbyNPCAnimType_Idle int32
+---@field LobbyNPCAnimType_Idle2 int32

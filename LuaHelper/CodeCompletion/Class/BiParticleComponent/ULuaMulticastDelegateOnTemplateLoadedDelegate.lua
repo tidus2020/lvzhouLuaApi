@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTemplateLoadedDelegate
+---@field Add:fun(Callback:fun(Component:UBiParticleComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Component:UBiParticleComponent),DelegateWrapper:UObject)

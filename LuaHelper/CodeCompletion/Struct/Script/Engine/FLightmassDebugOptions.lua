@@ -1,0 +1,17 @@
+---@class FLightmassDebugOptions
+---@field bDebugMode uint8
+---@field bStatsEnabled uint8
+---@field bGatherBSPSurfacesAcrossComponents uint8
+---@field CoplanarTolerance float
+---@field bUseImmediateImport uint8
+---@field bImmediateProcessMappings uint8
+---@field bSortMappings uint8
+---@field bDumpBinaryFiles uint8
+---@field bDebugMaterials uint8
+---@field bPadMappings uint8
+---@field bDebugPaddings uint8
+---@field bOnlyCalcDebugTexelMappings uint8
+---@field bUseRandomColors uint8
+---@field bColorBordersGreen uint8
+---@field bColorByExecutionTime uint8
+---@field ExecutionTimeDivisor float

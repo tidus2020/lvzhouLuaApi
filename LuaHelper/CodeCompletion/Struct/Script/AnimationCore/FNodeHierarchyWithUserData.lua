@@ -1,0 +1,2 @@
+---@class FNodeHierarchyWithUserData
+---@field Hierarchy FNodeHierarchyData

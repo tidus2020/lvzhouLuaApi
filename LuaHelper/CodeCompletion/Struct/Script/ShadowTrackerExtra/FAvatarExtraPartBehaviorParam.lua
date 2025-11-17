@@ -1,0 +1,4 @@
+---@class FAvatarExtraPartBehaviorParam
+---@field TickInterval int32
+---@field bMeltToShareBuffCheckResult bool
+---@field ExtraPartMeshPackList ULuaArrayHelper

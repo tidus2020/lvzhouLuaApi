@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_SPCRJointDynamics:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_SPCRJointDynamics
+---@field LastPreviewComponent USkeletalMeshComponent

@@ -1,0 +1,1 @@
+---@class USTStrategyLocation_DeadLockSpot:USTStrategyLocation_Spots

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOpenTreasureBox
+---@field Add:fun(Callback:fun(Pawn:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Pawn:ASTExtraBaseCharacter),DelegateWrapper:UObject)

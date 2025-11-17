@@ -1,0 +1,2 @@
+---@class FWidgetSwitchParam
+---@field WidgetName FString

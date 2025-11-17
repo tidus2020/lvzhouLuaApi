@@ -1,0 +1,3 @@
+---@class FVector4MaterialInput
+---@field UseConstant uint8
+---@field Constant FVector4

@@ -1,0 +1,6 @@
+---@class UNavMeshRegionReplaceComponent:UBoxComponent
+---@field RegionID int32
+---@field ReplacePathConfig ULuaArrayHelper
+---@field ReplaceBuildConfig ULuaArrayHelper
+---@field DebugReplaceKey FString
+---@field AutoFillPathFormat FString

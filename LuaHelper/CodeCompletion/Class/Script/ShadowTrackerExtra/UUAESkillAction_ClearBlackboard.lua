@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ClearBlackboard:USTExtraBuffAction
+---@field TargetKey FUAEBlackboardKeySelector

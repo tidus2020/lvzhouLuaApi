@@ -1,0 +1,4 @@
+---@class UMaterialExpressionDesaturation:UMaterialExpression
+---@field Input FExpressionInput
+---@field Fraction FExpressionInput
+---@field LuminanceFactors FLinearColor

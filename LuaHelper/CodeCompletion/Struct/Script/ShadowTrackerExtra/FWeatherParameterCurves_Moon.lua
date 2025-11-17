@@ -1,0 +1,7 @@
+---@class FWeatherParameterCurves_Moon
+---@field MoonColor UCurveLinearColor
+---@field MoonHaloColor UCurveLinearColor
+---@field MoonHaloSmooth UCurveFloat
+---@field MoonRadius_Halo UCurveFloat
+---@field MoonRimLightIntensity UCurveFloat
+---@field MoonSize UCurveFloat

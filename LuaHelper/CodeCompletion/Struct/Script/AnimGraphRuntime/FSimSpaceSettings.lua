@@ -1,0 +1,11 @@
+---@class FSimSpaceSettings
+---@field MasterAlpha float
+---@field VelocityScaleZ float
+---@field MaxLinearVelocity float
+---@field MaxAngularVelocity float
+---@field MaxLinearAcceleration float
+---@field MaxAngularAcceleration float
+---@field ExternalLinearDrag_DEPRECATED float
+---@field ExternalLinearDragV FVector
+---@field ExternalLinearVelocity FVector
+---@field ExternalAngularVelocity FVector

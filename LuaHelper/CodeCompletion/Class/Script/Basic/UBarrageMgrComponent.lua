@@ -1,0 +1,43 @@
+---@class UBarrageMgrComponent:UActorComponent
+---@field GetTestBarrageCount:fun():int32
+---@field GetTestBarrageInterval:fun():float
+---@field AddCommentRecord:fun(InRecord:FString,RunSpeed:int32,InPositionH:float,InScale:float,InTexScale:float,InDepth:int32,InColor:FLinearColor)
+---@field SetNeedDecodeMsg:fun(NeedDecodeMsg:bool)
+---@field SetPause:fun(IsPause:bool)
+---@field SetVisable:fun(IsVisable:bool)
+---@field OnLoadFontDone:fun()
+---@field DrawCanvasInHUD uint8
+---@field Barrage_UseLateDraw uint8
+---@field Barrage_UseBackGround uint8
+---@field Barrage_DecodeEmoji uint8
+---@field Barrage_NeedDecodeMsg uint8
+---@field Barrage_UseFastFontSize uint8
+---@field DynamicFontSize uint8
+---@field ScreenSizeForDynamicFontSize int32
+---@field LegacyFontScale int32
+---@field ProcessCount int32
+---@field DefaultDepth int32
+---@field DefaultScale float
+---@field DefaultTextureScale float
+---@field FastFontSize float
+---@field WidgetZorder int32
+---@field MaxBufferCount int32
+---@field MaxRecordLoadingCount int32
+---@field MaxRecordWaittingCount int32
+---@field MaxDrawcallCount int32
+---@field MaxVertexCountInOneDC int32
+---@field HUDDrawObject UBarrageHUDDrawObject
+---@field Barrage_RunSpeedUsePercent uint8
+---@field Barrage_RunSpeedRange FVector2D
+---@field Barrage_ScreenLimitUsePercent uint8
+---@field Barrage_HeightRange FVector4
+---@field DecodeStr FString
+---@field FontAssetPtr UFont
+---@field FontAsset UFont
+---@field BackGroundOutOffset FVector4
+---@field BackGroundUV FVector4
+---@field BackGroundTexPath UTexture2D
+---@field BackGroundTex UTexture2D
+---@field EmojiSpriteSoftObjectList ULuaArrayHelper
+---@field EmojiSpriteObjectList ULuaArrayHelper
+---@field EmojiSpriteInfoList ULuaArrayHelper

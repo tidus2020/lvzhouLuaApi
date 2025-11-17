@@ -1,0 +1,13 @@
+---@class Depot_Weapon_Fittings_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field PreConstruct:fun(IsDesignTime:bool)
+---@field CanvasPanel_Lock UCanvasPanel
+---@field Image_Ban UImage
+---@field Image_Fitting UImage
+---@field Image_HighLight UImage
+---@field Image_QualityBar UImage
+---@field Image_QualityBarBg UImage
+---@field LockButton UNewButton
+---@field TextBlock_FittingName UTextBlock
+---@field UGCCommonDragDropItem UGCCommonDragDropItem_C
+---@field FittingName FText

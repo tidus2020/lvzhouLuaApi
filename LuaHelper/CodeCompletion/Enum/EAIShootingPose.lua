@@ -1,0 +1,9 @@
+---@class EAIShootingPose
+---@field ShootingPose_Stand int32
+---@field ShootingPose_Stand_Peek_Left int32
+---@field ShootingPose_Stand_Peek_Right int32
+---@field ShootingPose_Crouch_Peek_Left int32
+---@field ShootingPose_Crouch_Peek_Right int32
+---@field ShootingPose_Crouch int32
+---@field ShootingPose_Prone int32
+---@field ShootingPose_Normal int32

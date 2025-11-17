@@ -1,0 +1,9 @@
+---@class UUAETableSwitcher:UObject
+---@field LoadTableConfig:fun(ATableName:FString,BTableName:FString)
+---@field SwitchBigWorldTable_BP:fun()
+---@field SwitchBigWorldTable:fun()
+---@field ResetSwitcher:fun()
+---@field TableSWtichArray ULuaArrayHelper
+---@field TableInitRefresh ULuaArrayHelper
+---@field TableResetRefresh ULuaArrayHelper
+---@field SwitchNameMap ULuaMapHelper

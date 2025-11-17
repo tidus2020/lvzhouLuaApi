@@ -1,0 +1,6 @@
+---@class FActivityEventReportData
+---@field EventID int32
+---@field Count int32
+---@field Location FVector
+---@field ActivityAddiList ULuaArrayHelper
+---@field ActivityAddiString FString

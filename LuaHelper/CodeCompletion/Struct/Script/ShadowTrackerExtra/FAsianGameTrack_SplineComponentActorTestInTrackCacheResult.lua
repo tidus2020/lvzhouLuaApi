@@ -1,0 +1,2 @@
+---@class FAsianGameTrack_SplineComponentActorTestInTrackCacheResult
+---@field DistanceAtSpline float

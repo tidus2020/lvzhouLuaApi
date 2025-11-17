@@ -1,0 +1,7 @@
+---@class FNotifySoundModifiedItem
+---@field NotifyName FString
+---@field AkAudioEvent UAkAudioEvent
+---@field bIsOverride bool
+---@field bIsSwitchGroupName bool
+---@field DefaultState FString
+---@field SwitchState FString

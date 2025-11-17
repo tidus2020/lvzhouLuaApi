@@ -1,0 +1,2 @@
+---@class ULobbyRoleAndQualitySelectorFuncLib:UBlueprintFunctionLibrary
+---@field IsSelectedByRoleAndQualityInLobby fun(InRoleAndQualitySelector:FRoleAndQualityLobbySelector,InRole:ESelectorConditionLobbyRole):bool

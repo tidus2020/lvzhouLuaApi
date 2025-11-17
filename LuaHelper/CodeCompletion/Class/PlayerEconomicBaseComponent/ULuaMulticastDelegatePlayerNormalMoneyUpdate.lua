@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerNormalMoneyUpdate
+---@field Add:fun(Callback:fun(Money:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Money:int32),DelegateWrapper:UObject)

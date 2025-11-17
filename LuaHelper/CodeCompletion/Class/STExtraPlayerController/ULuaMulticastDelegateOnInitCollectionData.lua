@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInitCollectionData
+---@field Add:fun(Callback:fun(ItemID:int32,CurrentCount:int32,TotalCount:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemID:int32,CurrentCount:int32,TotalCount:int32),DelegateWrapper:UObject)

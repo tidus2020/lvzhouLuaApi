@@ -1,0 +1,6 @@
+---@class UNetRoleAndQualitySelectorFuncLib:UBlueprintFunctionLibrary
+---@field IsSelectedByNet fun(InRoleAndQualitySelector:FNetRoleAndQualitySelector,bInIsAutonomous:bool):bool
+---@field IsSelectedByRole fun(InRoleAndQualitySelector:FNetRoleAndQualitySelector,InRole:ESelectorConditionNetRole):bool
+---@field IsSelectedByRoleAndTCQuality fun(InRoleAndQualitySelector:FNetRoleAndQualitySelector,InRole:ESelectorConditionNetRole):bool
+---@field IsSelectedByRoleAndQuality fun(InRoleAndQualitySelector:FNetRoleAndQualitySelector,InRole:ESelectorConditionNetRole,InQuality:int32):bool
+---@field GetConditionRole fun(bInIsAutonomous:bool):ESelectorConditionNetRole

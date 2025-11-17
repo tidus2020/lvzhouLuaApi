@@ -1,0 +1,2 @@
+---@class FNameCurve
+---@field Keys ULuaArrayHelper

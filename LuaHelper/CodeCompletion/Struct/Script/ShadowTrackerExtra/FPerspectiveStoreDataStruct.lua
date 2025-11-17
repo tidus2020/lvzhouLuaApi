@@ -1,0 +1,4 @@
+---@class FPerspectiveStoreDataStruct
+---@field bPermanent bool
+---@field ExpireTime float
+---@field PermanentReasonList ULuaArrayHelper

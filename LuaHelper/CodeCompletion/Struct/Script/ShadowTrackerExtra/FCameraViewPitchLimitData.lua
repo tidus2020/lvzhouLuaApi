@@ -1,0 +1,3 @@
+---@class FCameraViewPitchLimitData
+---@field ViewPitchMin float
+---@field ViewPitchMax float

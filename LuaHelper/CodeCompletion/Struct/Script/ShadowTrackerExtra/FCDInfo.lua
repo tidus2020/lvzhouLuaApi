@@ -1,0 +1,4 @@
+---@class FCDInfo
+---@field CDTime float
+---@field FireTime float
+---@field followTime float

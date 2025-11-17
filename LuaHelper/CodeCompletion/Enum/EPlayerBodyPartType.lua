@@ -1,0 +1,7 @@
+---@class EPlayerBodyPartType
+---@field PBPT_Head int32
+---@field PBPT_LeftArm int32
+---@field PBPT_RightArm int32
+---@field PBPT_LeftLeg int32
+---@field PBPT_RightLeg int32
+---@field PBPT_Body int32

@@ -1,0 +1,7 @@
+---@class EUGCMobileDataOperationCode
+---@field None int32
+---@field ClientInit int32
+---@field Pull int32
+---@field Push int32
+---@field Commit int32
+---@field Checkout int32

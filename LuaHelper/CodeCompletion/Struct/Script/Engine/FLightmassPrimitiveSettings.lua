@@ -1,0 +1,10 @@
+---@class FLightmassPrimitiveSettings
+---@field bUseTwoSidedLighting uint8
+---@field bShadowIndirectOnly uint8
+---@field bUseEmissiveForStaticLighting uint8
+---@field bUseVertexNormalForHemisphereGather uint8
+---@field EmissiveLightFalloffExponent float
+---@field EmissiveLightExplicitInfluenceRadius float
+---@field EmissiveBoost float
+---@field DiffuseBoost float
+---@field FullyOccludedSamplesFraction float

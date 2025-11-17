@@ -1,0 +1,5 @@
+---@class FPlayScreenResolution
+---@field Description FString
+---@field Width int32
+---@field Height int32
+---@field AspectRatio FString

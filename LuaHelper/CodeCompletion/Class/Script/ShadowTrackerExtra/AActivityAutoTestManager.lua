@@ -1,0 +1,4 @@
+---@class AActivityAutoTestManager:AActor
+---@field RequestTestByClassPath:fun(ExampleClassPath:FString,SponsorPC:APlayerController)
+---@field RequestTest:fun(ExampleID:int32,SponsorPC:APlayerController)
+---@field AutoTestComponent UActivityAutoTestComponent

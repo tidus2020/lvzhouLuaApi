@@ -1,0 +1,5 @@
+---@class FInputAxisKeyMapping
+---@field AxisName FName
+---@field Key FKey
+---@field Scale float
+---@field KeySeq uint8

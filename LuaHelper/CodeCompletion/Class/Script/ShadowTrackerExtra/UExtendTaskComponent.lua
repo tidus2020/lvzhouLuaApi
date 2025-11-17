@@ -1,0 +1,51 @@
+---@class UExtendTaskComponent:UActorComponent
+---@field SetTaskState:fun(TaskID:int32,NewState:FExtendTaskState)
+---@field GetTaskState:fun(TaskID:int32):FExtendTaskState
+---@field ClearEventCountMap:fun()
+---@field GetRuntimeData:fun(TaskID:int32):FExtendTaskRunTimeData
+---@field LoadClientEventMap:fun()
+---@field ClientOnTaskProgressUpdate:fun(TaskID:int32,Progress:int32)
+---@field S2C_OnTaskProgressUpdate:fun(TaskID:int32,Progress:int32)
+---@field ClientOnTaskFinished:fun(TaskID:int32)
+---@field S2C_OnTaskFinished:fun(TaskID:int32)
+---@field BindDelegate:fun(TypeID:int32)
+---@field HandlePlayerRevive:fun(savior:ASTExtraPlayerController)
+---@field HandleCommonItemConsume:fun(SpecificID:int32,Count:int32)
+---@field HandleItemConsume:fun(InBackpackComponent:UBackpackComponent,ItemHandle:UItemHandleBase,DefineID:FItemDefineID,Count:int32)
+---@field HandleItemOperation:fun(ItemOperationInfo:FItemOperationInfo)
+---@field ServerOnTaskFinished:fun(TaskID:int32)
+---@field UpdateEventCountMap:fun(TaskInfo:FExtendTaskInfo,bAdd:bool)
+---@field GetEventTaskInfoList:fun(EventID:int32):ULuaArrayHelper
+---@field BatchUpdateTaskProgress:fun(ProgressInfo:ULuaMapHelper)
+---@field ReportTaskData:fun(TaskID:int32,NewProgress:int32)
+---@field UpdateTaskProgress:fun(TaskID:int32,Progress:int32,bCumulate:bool)
+---@field InitTaskList:fun()
+---@field TaskDelete:fun(TaskID:int32,TaskInfo:FExtendTaskInfo)
+---@field TaskEnd:fun(TaskID:int32,TaskInfo:FExtendTaskInfo)
+---@field TaskBegin:fun(TaskID:int32,TaskInfo:FExtendTaskInfo,ExtInfo:FString)
+---@field NotifyTaskFailedByFailedType:fun(FailedType:int32,ObjList:ULuaArrayHelper,StrList:ULuaArrayHelper)
+---@field NotifyTasksByEventID:fun(EventID:int32,ObjList:ULuaArrayHelper,StrList:ULuaArrayHelper)
+---@field ServerNotifyTasksByEventID:fun(EventID:int32,ObjList:ULuaArrayHelper,StrList:ULuaArrayHelper)
+---@field UpdateRepTaskList:fun(RuntimeData:FExtendTaskRunTimeData)
+---@field GetTaskInfoFromTable:fun(TaskID:int32,bFind:bool):FExtendTaskInfo,bool
+---@field DeleteAllTasks:fun()
+---@field DeleteTask:fun(TaskID:int32)
+---@field FailedTask:fun(TaskID:int32,FailedType:int32)
+---@field FinishTask:fun(TaskID:int32)
+---@field AcceptTask:fun(TaskID:int32)
+---@field HandleInitTaskDataFinished:fun()
+---@field HandleInitTaskData:fun(TaskID:int32,Progress:int32,ExtInfo:FString)
+---@field GetLuaModule:fun():FString
+---@field CacheTaskData ULuaMapHelper
+---@field FinishedTaskData ULuaMapHelper
+---@field TaskProgressMap ULuaMapHelper
+---@field TaskInitDelegate ULuaMulticastDelegateTaskInitDelegate
+---@field TaskFailedDelegate ULuaMulticastDelegateTaskFailedDelegate
+---@field TaskFinishedDelegate ULuaMulticastDelegateTaskFinishedDelegate
+---@field ClientTaskFinishedDelegate ULuaMulticastDelegateClientTaskFinishedDelegate
+---@field TaskProgressUpdateDelegate ULuaMulticastDelegateTaskProgressUpdateDelegate
+---@field ClientTaskProgressUpdateDelegate ULuaMulticastDelegateClientTaskProgressUpdateDelegate
+---@field ClientReportEventIDMap ULuaArrayHelper
+---@field EventTypeMap ULuaMapHelper
+---@field TypeFuncMap ULuaMapHelper
+---@field UpdateByTimerTypeIDArray ULuaArrayHelper

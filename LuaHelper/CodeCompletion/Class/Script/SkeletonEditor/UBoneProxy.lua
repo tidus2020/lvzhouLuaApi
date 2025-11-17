@@ -1,0 +1,11 @@
+---@class UBoneProxy:UObject
+---@field BoneName FName
+---@field bIsSymBone bool
+---@field SymBoneName FName
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale FVector
+---@field ReferenceLocation FVector
+---@field ReferenceRotation FRotator
+---@field ReferenceScale FVector
+---@field SkelMeshComponent UDebugSkelMeshComponent

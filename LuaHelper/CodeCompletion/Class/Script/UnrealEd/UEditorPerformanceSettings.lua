@@ -1,0 +1,8 @@
+---@class UEditorPerformanceSettings:UDeveloperSettings
+---@field bShowFrameRateAndMemory uint8
+---@field bThrottleCPUWhenNotForeground uint8
+---@field bMonitorEditorPerformance uint8
+---@field bAutoCompleteConsoleVariables uint8
+---@field bAutoCompleteExecFunctions uint8
+---@field bAutoCompleteMaps uint8
+---@field bOverrideDPIBasedEditorViewportScaling bool

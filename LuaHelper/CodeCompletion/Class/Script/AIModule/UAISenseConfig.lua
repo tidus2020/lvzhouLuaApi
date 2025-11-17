@@ -1,0 +1,4 @@
+---@class UAISenseConfig:UObject
+---@field DebugColor FColor
+---@field MaxAge float
+---@field bStartsEnabled uint8

@@ -1,0 +1,3 @@
+---@class FPayEscapeCashCamp
+---@field CampID int32
+---@field PayCashTime float

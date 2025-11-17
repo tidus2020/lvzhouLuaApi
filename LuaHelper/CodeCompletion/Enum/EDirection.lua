@@ -1,0 +1,5 @@
+---@class EDirection
+---@field Left int32
+---@field Right int32
+---@field Up int32
+---@field Down int32

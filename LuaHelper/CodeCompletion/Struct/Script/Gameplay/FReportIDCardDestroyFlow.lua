@@ -1,0 +1,4 @@
+---@class FReportIDCardDestroyFlow
+---@field RoleID uint64
+---@field DestroyReason uint8
+---@field DestroyTime FString

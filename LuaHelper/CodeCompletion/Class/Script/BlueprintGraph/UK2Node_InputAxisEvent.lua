@@ -1,0 +1,5 @@
+---@class UK2Node_InputAxisEvent:UK2Node_Event
+---@field InputAxisName FName
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8
+---@field bOverrideParentBinding uint8

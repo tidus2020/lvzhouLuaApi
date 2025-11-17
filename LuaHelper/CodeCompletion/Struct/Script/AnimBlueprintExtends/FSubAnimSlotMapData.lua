@@ -1,0 +1,3 @@
+---@class FSubAnimSlotMapData
+---@field SubAnimSlotName FName
+---@field AnimInstanceClass UClass

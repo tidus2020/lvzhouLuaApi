@@ -1,0 +1,6 @@
+---@class ELostConnectionToDSReason
+---@field LostConnectionToDSReason_None int32
+---@field LostConnectionToDSReason_TravelFailure_Default int32
+---@field LostConnectionToDSReason_LocalConnectionLost int32
+---@field LostConnectionToDSReason_LocalDetectedTimeout int32
+---@field LostConnectionToDSReason_NMTFailure_Default int32

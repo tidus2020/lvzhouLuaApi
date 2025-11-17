@@ -1,0 +1,10 @@
+---@class ETransformationDomain
+---@field TD_None int32
+---@field TD_X_Axis int32
+---@field TD_Y_Axis int32
+---@field TD_Z_Axis int32
+---@field TD_XY_Plane int32
+---@field TD_YZ_Plane int32
+---@field TD_XZ_Plane int32
+---@field TD_XYZ int32
+---@field TD_Free int32

@@ -1,0 +1,4 @@
+---@class ELeftQueueItemStatus
+---@field ELQIS_Idle int32
+---@field ELQIS_PlayingInit int32
+---@field ELQIS_PlayingSwitching int32

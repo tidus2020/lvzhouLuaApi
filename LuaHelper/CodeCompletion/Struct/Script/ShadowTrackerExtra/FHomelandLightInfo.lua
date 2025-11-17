@@ -1,0 +1,6 @@
+---@class FHomelandLightInfo
+---@field Location FVector
+---@field Intensity float
+---@field LightComponent UPointLightComponent
+---@field Type HomeLightType
+---@field bHadPausePSO bool

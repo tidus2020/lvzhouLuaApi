@@ -1,0 +1,3 @@
+---@class FMovieScene3DLocationKeyStruct
+---@field Location FVector
+---@field Time float

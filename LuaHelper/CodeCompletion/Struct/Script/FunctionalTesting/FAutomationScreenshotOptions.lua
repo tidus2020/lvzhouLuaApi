@@ -1,0 +1,11 @@
+---@class FAutomationScreenshotOptions
+---@field Resolution FVector2D
+---@field Delay float
+---@field bDisableNoisyRenderingFeatures bool
+---@field VisualizeBuffer FName
+---@field Tolerance EComparisonTolerance
+---@field ToleranceAmount FComparisonToleranceAmount
+---@field MaximumLocalError float
+---@field MaximumGlobalError float
+---@field bIgnoreAntiAliasing bool
+---@field bIgnoreColors bool

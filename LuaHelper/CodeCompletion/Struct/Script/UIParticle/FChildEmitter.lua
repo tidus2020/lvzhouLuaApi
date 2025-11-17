@@ -1,0 +1,6 @@
+---@class FChildEmitter
+---@field ActivityInParentLifeTime float
+---@field FollowParentPosition bool
+---@field FollowParentSpeedPercent float
+---@field ZOrderOffset int32
+---@field ChildrenAsset UUIParticleEmitterAsset

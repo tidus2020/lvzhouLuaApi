@@ -1,0 +1,4 @@
+---@class FPoseData
+---@field LocalSpacePose ULuaArrayHelper
+---@field LocalSpacePoseMask ULuaArrayHelper
+---@field CurveData ULuaArrayHelper

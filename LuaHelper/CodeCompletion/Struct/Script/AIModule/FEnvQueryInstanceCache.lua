@@ -1,0 +1,2 @@
+---@class FEnvQueryInstanceCache
+---@field Template UEnvQuery

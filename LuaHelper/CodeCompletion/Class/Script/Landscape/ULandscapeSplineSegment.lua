@@ -1,0 +1,20 @@
+---@class ULandscapeSplineSegment:UObject
+---@field Connections FLandscapeSplineSegmentConnection
+---@field LayerName FName
+---@field bRaiseTerrain uint8
+---@field bLowerTerrain uint8
+---@field SplineMeshes ULuaArrayHelper
+---@field bEnableCollision uint8
+---@field bCastShadow uint8
+---@field RandomSeed int32
+---@field LDMaxDrawDistance float
+---@field TranslucencySortPriority int32
+---@field bPlaceSplineMeshesInStreamingLevels uint8
+---@field bSelected uint8
+---@field bNavDirty uint8
+---@field SplineInfo FInterpCurveVector
+---@field Points ULuaArrayHelper
+---@field Bounds FBox
+---@field LocalMeshComponents ULuaArrayHelper
+---@field ForeignWorlds ULuaArrayHelper
+---@field ModificationKey FGuid

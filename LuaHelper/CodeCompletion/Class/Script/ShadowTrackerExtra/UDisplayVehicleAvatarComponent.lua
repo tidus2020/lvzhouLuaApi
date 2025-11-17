@@ -1,0 +1,4 @@
+---@class UDisplayVehicleAvatarComponent:UVehicleAvatarComponent
+---@field InitVehicleAvatarByResId:fun(ResId:int32)
+---@field ApplyMaterial:fun(itemHandle:UBattleItemHandleBase,meshComp:UMeshComponent)
+---@field ApplySkeletalMeshByID:fun(Slot:int32,Mesh:USkeletalMesh,handle:UBattleItemHandleBase):bool

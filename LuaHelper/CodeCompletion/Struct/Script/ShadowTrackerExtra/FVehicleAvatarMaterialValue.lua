@@ -1,0 +1,6 @@
+---@class FVehicleAvatarMaterialValue
+---@field IsLoop bool
+---@field IsPingPong bool
+---@field StateValue float
+---@field ValueRange FVector2D
+---@field LoopSpeed float

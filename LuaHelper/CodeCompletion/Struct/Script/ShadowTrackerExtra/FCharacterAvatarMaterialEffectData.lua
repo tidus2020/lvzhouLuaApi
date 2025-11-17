@@ -1,0 +1,5 @@
+---@class FCharacterAvatarMaterialEffectData
+---@field StateValueMapSetting ULuaMapHelper
+---@field AdditionalStateValueMapSetting ULuaMapHelper
+---@field SpecialStateValueMapSetting ULuaMapHelper
+---@field BaseMatEffectData FBaseAvatarMaterialEffectData

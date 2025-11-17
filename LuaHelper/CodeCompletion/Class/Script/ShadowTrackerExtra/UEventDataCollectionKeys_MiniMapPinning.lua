@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_MiniMapPinning:UEventDataCollectionKeys
+---@field GetPinPosition fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

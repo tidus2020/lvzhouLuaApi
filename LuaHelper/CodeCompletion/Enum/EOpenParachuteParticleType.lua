@@ -1,0 +1,5 @@
+---@class EOpenParachuteParticleType
+---@field PhoenixToPawn int32
+---@field PawnToPhoenix int32
+---@field OpenParachute int32
+---@field Jump int32

@@ -1,0 +1,4 @@
+---@class FRepMeshData
+---@field ConfigsIndex int32
+---@field IDIPMeshPath FString
+---@field bOnlyVisibleToObserver bool

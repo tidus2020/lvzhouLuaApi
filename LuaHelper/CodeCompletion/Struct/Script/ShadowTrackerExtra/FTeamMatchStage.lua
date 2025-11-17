@@ -1,0 +1,5 @@
+---@class FTeamMatchStage
+---@field Stage FString
+---@field LuaPath FString
+---@field Time float
+---@field AllowStages ULuaArrayHelper

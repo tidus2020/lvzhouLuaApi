@@ -1,0 +1,2 @@
+---@class FMovePackStatus
+---@field BadMoveDistance float

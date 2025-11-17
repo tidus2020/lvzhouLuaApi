@@ -1,0 +1,7 @@
+---@class USubAnimUpdateCondition:UObject
+---@field NeedUpdate_Internal:fun(AnimInstance:UAnimInstanceBase):bool
+---@field NeedUpdate:fun(AnimInstance:UAnimInstanceBase):bool
+---@field CheckNeedUpdate:fun(AnimInstance:UAnimInstanceBase):bool
+---@field SetEnable:fun(InEnable:bool)
+---@field Enable bool
+---@field CachedNeedUpdate bool

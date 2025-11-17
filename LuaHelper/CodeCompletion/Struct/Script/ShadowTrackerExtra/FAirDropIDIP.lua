@@ -1,0 +1,3 @@
+---@class FAirDropIDIP
+---@field LastTime float
+---@field LobbyTime FBPDataTime

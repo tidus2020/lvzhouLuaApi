@@ -1,0 +1,18 @@
+---@class AkChannelConfiguration
+---@field Ak_Parent int32
+---@field Ak_1_0 int32
+---@field Ak_2_0 int32
+---@field Ak_3_0 int32
+---@field Ak_4_0 int32
+---@field Ak_5_1 int32
+---@field Ak_7_1 int32
+---@field Ak_5_1_2 int32
+---@field Ak_7_1_2 int32
+---@field Ak_7_1_4 int32
+---@field Ak_Auro_9_1 int32
+---@field Ak_Auro_10_1 int32
+---@field Ak_Auro_11_1 int32
+---@field Ak_Auro_13_1 int32
+---@field Ak_Ambisonics_1st_order int32
+---@field Ak_Ambisonics_2nd_order int32
+---@field Ak_Ambisonics_3rd_order int32

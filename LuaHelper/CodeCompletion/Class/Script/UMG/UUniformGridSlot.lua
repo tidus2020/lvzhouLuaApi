@@ -1,0 +1,9 @@
+---@class UUniformGridSlot:UPanelSlot
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetColumn:fun(InColumn:int32)
+---@field SetRow:fun(InRow:int32)
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field Row int32
+---@field Column int32

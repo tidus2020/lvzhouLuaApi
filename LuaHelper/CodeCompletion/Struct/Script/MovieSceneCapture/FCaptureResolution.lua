@@ -1,0 +1,3 @@
+---@class FCaptureResolution
+---@field ResX uint32
+---@field ResY uint32

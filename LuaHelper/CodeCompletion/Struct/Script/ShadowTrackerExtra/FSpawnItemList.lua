@@ -1,0 +1,7 @@
+---@class FSpawnItemList
+---@field ActionCounts ULuaArrayHelper
+---@field Items ULuaArrayHelper
+---@field Count int32
+---@field GMForbidSpawn bool
+---@field bGMCount bool
+---@field GMCount int32

@@ -1,0 +1,3 @@
+---@class UBTDecorator_CheckSpeed:UBTDecorator
+---@field ActorBBK FBlackboardKeySelector
+---@field Speed float

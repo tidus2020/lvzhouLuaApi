@@ -1,0 +1,15 @@
+---@class UDynamicCreateWeaponUIComponent:UWeaponLogicBaseComponent
+---@field HideUI:fun()
+---@field ShowUI:fun()
+---@field UIConfig FUIWidgetConfig
+---@field ResetUIMsg FString
+---@field CloseUIMsg FString
+---@field bRemoveUIAfterDisabled bool
+---@field bExcludeSpectator bool
+---@field bShowUIOnEquip bool
+---@field ShowVisibleType ESlateVisibility
+---@field bHideUIOnUnEquip bool
+---@field HideVisibleType ESlateVisibility
+---@field UIWidget UUAEUserWidget
+---@field CachedParentCanvas UCanvasPanel
+---@field CachedUIData ULuaMapHelper

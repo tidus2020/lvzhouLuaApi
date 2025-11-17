@@ -1,0 +1,4 @@
+---@class FBlueprintDataPoint
+---@field bEnabled uint8
+---@field DataProperty UProperty
+---@field ObjectInstance UObject

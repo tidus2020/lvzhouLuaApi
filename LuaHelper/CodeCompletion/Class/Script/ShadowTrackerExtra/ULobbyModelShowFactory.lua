@@ -1,0 +1,4 @@
+---@class ULobbyModelShowFactory:UObject
+---@field GetBPTableName:fun():FString
+---@field GetEntityByClass:fun(handle:UBattleItemHandleBase):ULobbyModelShowEntity
+---@field CreateEntity:fun(handle:UBattleItemHandleBase):ULobbyModelShowEntity

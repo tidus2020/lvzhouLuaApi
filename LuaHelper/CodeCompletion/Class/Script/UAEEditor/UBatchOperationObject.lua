@@ -1,0 +1,1 @@
+---@class UBatchOperationObject:UObject

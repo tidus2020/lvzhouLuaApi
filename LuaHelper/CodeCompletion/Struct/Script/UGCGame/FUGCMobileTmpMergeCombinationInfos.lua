@@ -1,0 +1,3 @@
+---@class FUGCMobileTmpMergeCombinationInfos
+---@field BeforeMergeTransInfo FTransform
+---@field HasMergedActors ULuaArrayHelper

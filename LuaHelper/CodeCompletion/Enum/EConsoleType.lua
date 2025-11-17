@@ -1,0 +1,4 @@
+---@class EConsoleType
+---@field CONSOLE_Any int32
+---@field CONSOLE_Mobile int32
+---@field CONSOLE_MAX int32

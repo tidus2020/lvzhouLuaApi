@@ -1,0 +1,2 @@
+---@class FLightmassBooleanParameterValue
+---@field ParameterValue uint8

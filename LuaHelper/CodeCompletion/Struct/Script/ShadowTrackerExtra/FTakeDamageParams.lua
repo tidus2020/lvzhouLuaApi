@@ -1,0 +1,8 @@
+---@class FTakeDamageParams
+---@field Damage float
+---@field EventInstigator AController
+---@field DamageCauser AActor
+---@field ExDamage float
+---@field bHeadShot bool
+---@field HitPosition uint8
+---@field DamageType UDamageType

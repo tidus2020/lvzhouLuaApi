@@ -1,0 +1,3 @@
+---@class FLevelDirectorIDIP_EnableTrigger
+---@field TriggerName FString
+---@field IDIPParamModifies ULuaArrayHelper

@@ -1,0 +1,25 @@
+---@class ATaserArcTrap:AActor
+---@field InitOverlappedItemClass:fun(Classes:ULuaArrayHelper)
+---@field PostSpawnedByHitEffectAction:fun(Hit:FHitResult,ShootWeapon:AActor)
+---@field OnOwnerDestroyed:fun(OwnerActor:AActor)
+---@field CharacterAttachSockets ULuaArrayHelper
+---@field CharacterBuffName FName
+---@field DamageTypeClass UClass
+---@field DamageItemChannels ULuaArrayHelper
+---@field CharacterStopArc UAkAudioEvent
+---@field OverlappedItemClass ULuaArrayHelper
+---@field SpawnerWeapon ASTExtraWeapon
+---@field ShootCharacter ASTExtraCharacter
+---@field OverlappedCharacters ULuaSetHelper
+---@field OverlappedVehicleAndItems ULuaSetHelper
+---@field CheckOverlappedActorsTimeInterval float
+---@field DamageTimeInterval float
+---@field DamagePerTimes float
+---@field TrapLifeSpan float
+---@field TrapTag FName
+---@field ArcConductionRadius float
+---@field MaxArcConductionLayers uint8
+---@field MaxArcConductionPlayers uint8
+---@field bEnableArcConduction bool
+---@field bInitOverlappedItemClassFromWeapon bool
+---@field ReportEventID int32

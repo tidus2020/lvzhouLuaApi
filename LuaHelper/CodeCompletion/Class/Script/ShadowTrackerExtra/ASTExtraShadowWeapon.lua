@@ -1,0 +1,7 @@
+---@class ASTExtraShadowWeapon:ASTExtraWeapon
+---@field GetMainWeapon:fun():ASTExtraWeapon
+---@field OnShadowUnEnabled:fun()
+---@field OnShadowEnabled:fun()
+---@field OnMainWeaponAvatarMeshChanged:fun()
+---@field ShootWeaponStateManagerRef UShootWeaponStateManager
+---@field MagazineComponent UMeshComponent

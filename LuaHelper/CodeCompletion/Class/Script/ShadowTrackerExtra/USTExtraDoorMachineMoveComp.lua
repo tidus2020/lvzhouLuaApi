@@ -1,0 +1,53 @@
+---@class USTExtraDoorMachineMoveComp:USTExtraMyriapodVehMovementCom
+---@field GetWalkType:fun():EWalkType
+---@field ServerSetWalkType:fun(InWalkType:EWalkType)
+---@field SetWalkType:fun(InWalkType:EWalkType)
+---@field GetPredictVelocity:fun(PredictTime:float):FVector
+---@field GetMaxAcceleration:fun():float
+---@field GetDesireAcceleration:fun():float
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field MaxWalkAcceleration float
+---@field MaxCanterAcceleration float
+---@field MaxRunAcceleration float
+---@field MaxSwimAcceleration float
+---@field MaxSlowWalkSpeed float
+---@field MaxCanterSpeed float
+---@field MaxRunSpeed float
+---@field fBrakeToStopTime float
+---@field fBrakeMinSpeedToCleanSpeed float
+---@field fMaxVelocityAndForwardAngle float
+---@field fAccWhenFalling float
+---@field FallAngularSpeedFactor float
+---@field TurnSpeedAttenuateFactor float
+---@field PhysicsRotationUseActorPitch bool
+---@field bUseNewRotator bool
+---@field bDrawDebugPhysicsRotation bool
+---@field bKeepZAxisVertical bool
+---@field ChangeRotSpeed float
+---@field bUseLineTraceNormal bool
+---@field BackAngle float
+---@field bForceSimulatedNotAlwaysCheckFloor bool
+---@field bNoResistanceWhenAIFollow bool
+---@field bServerMoveSetControlRotation bool
+---@field bServerMoveSetPawnRotation bool
+---@field bPhysicsRotationSetActorRotation bool
+---@field AdjustRotatorNormalChangeMinValue float
+---@field AdjustActorRotMinValueWithTargetRot float
+---@field bUseActorUp bool
+---@field CurFloornormal FVector
+---@field bAdjustRotUseBoxSweep bool
+---@field AdjustRotatorBoxExtent FVector
+---@field AdjustRotatorCapsuleRadius float
+---@field AdjustRotatorCapsuleLength float
+---@field AdjustRotatorOffset FVector
+---@field DrawDebugAjustRotatorCheck bool
+---@field fAdjustRotatorPitchMax float
+---@field fAdjustRotatorNormalAngleCheck float
+---@field fMinAdjustRotatoSpeedInFalling float
+---@field bAjustRotatorDoubleCheck bool
+---@field AdjustFloorSpeed float
+---@field AdjustFloorAngularSpeed float
+---@field WalkType EWalkType
+---@field BeforeRotationActorForward FVector
+---@field bCalcVelocityUseActorForward bool
+---@field bPhysRotationSucceed bool

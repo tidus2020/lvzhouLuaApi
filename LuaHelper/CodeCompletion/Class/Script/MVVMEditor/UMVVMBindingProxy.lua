@@ -1,0 +1,3 @@
+---@class UMVVMBindingProxy:UObject
+---@field Bindings ULuaArrayHelper
+---@field ViewModels ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class USmartFreeViewSpringArmComponent:USpringArmComponent
+---@field HandlePCInput:fun(InPitch:float,InYaw:float,Loc:FVector2D)
+---@field Reset:fun()
+---@field InitForPC:fun(InPlayerController:ASTExtraPlayerController)
+---@field UseRotationLimit bool
+---@field PitchMin float
+---@field PitchMax float
+---@field ExtraInputKeepTime float
+---@field ExtraInputResetSpeed float
+---@field bStickToTargetRotation bool
+---@field RInterpSpeed float
+---@field OwnerPCCached ASTExtraPlayerController

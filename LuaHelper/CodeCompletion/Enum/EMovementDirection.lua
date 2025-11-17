@@ -1,0 +1,5 @@
+---@class EMovementDirection
+---@field EForward int32
+---@field EBackward int32
+---@field ELeft int32
+---@field ERight int32

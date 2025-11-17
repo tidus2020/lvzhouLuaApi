@@ -1,0 +1,6 @@
+---@class APhotonDestructibleMgr:AActor
+---@field TexturePool UPhotonDestructibleTexturePool
+---@field AtlasPool UPhotonDestructibleAtlasPool
+---@field Texture2DArrayManager UPhotonDestructibleTexture2DArrayManager
+---@field SurfaceConfig UPhotonDestructibleSurfaceConfig
+---@field PuppetMgr UPhotonDestructiblePuppetMgr

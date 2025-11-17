@@ -1,0 +1,6 @@
+---@class FMeshInstancingSettings
+---@field ActorClassToUse UClass
+---@field InstanceReplacementThreshold int32
+---@field MeshReplacementMethod EMeshInstancingReplacementMethod
+---@field bSkipMeshesWithVertexColors bool
+---@field bUseHLODVolumes bool

@@ -1,0 +1,4 @@
+---@class ParticleSystemLODMethod
+---@field PARTICLESYSTEMLODMETHOD_Automatic int32
+---@field PARTICLESYSTEMLODMETHOD_DirectSet int32
+---@field PARTICLESYSTEMLODMETHOD_ActivateAutomatic int32

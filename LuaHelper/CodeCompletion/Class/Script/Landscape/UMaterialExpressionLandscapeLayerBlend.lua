@@ -1,0 +1,3 @@
+---@class UMaterialExpressionLandscapeLayerBlend:UMaterialExpression
+---@field Layers ULuaArrayHelper
+---@field ExpressionGUID FGuid

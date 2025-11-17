@@ -1,0 +1,5 @@
+---@class ULocalCrowdMovementComponent:UCrowdFollowingComponent
+---@field GetAnimState:fun():eAnimState
+---@field TestSetAgentMoveTarget:fun(MoveTarget:FVector)
+---@field MinWalkingSpeed float
+---@field MinRunningSpeed float

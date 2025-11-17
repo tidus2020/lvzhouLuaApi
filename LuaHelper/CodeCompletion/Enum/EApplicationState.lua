@@ -1,0 +1,5 @@
+---@class EApplicationState
+---@field Unknown int32
+---@field Inactive int32
+---@field Background int32
+---@field Active int32

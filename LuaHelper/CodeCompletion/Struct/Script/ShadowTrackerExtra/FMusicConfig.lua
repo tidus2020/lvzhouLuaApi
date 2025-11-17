@@ -1,0 +1,3 @@
+---@class FMusicConfig
+---@field SongIDList ULuaArrayHelper
+---@field uisock FChildPendingActiveObject

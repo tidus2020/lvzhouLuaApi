@@ -1,0 +1,2 @@
+---@class UBreakStatement:UStatementBase
+---@field CreateBreakStatement fun():FBlockyLuaHandle

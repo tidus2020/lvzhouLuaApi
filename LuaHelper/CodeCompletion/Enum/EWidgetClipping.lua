@@ -1,0 +1,6 @@
+---@class EWidgetClipping
+---@field Inherit int32
+---@field ClipToBounds int32
+---@field ClipToBoundsWithoutIntersecting int32
+---@field ClipToBoundsAlways int32
+---@field OnDemand int32

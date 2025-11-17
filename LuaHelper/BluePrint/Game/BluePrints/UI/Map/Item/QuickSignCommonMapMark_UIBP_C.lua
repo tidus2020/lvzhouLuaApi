@@ -1,0 +1,2 @@
+---@class QuickSignCommonMapMark_UIBP_C:UMapUIMarkBaseWidget
+---@field Image_MarkBg UImage

@@ -1,0 +1,17 @@
+---@class FAIFollowDataConfig
+---@field FollowFormationMap ULuaMapHelper
+---@field FollowLocationWeightConfig FAIFollowLocationWeightConfig
+---@field FollowPartnerWalkSpeed FAIFollowPartnerWalkSpeed
+---@field EnterIdleStateTime float
+---@field FollowLocationToleranceData FFollowLocationToleranceData
+---@field FollowFindPathData FFollowFindPathData
+---@field RunIntoWallTestLen float
+---@field ChangeFollowLocationTypeDelayTime float
+---@field MoveForwardData FFollowMoveForwardData
+---@field AngleDifferenceData FFollowAngleDifferenceData
+---@field RootMotionToMoveSmoothData FFollowRootMotionToMoveSmoothData
+---@field bUseInvalidFollowLocation bool
+---@field InvalidLocationNoiseOvertime float
+---@field FormationChangeNoiseOvertime float
+---@field RotateSmoothData FFollowRotateSmoothData
+---@field NormalWalkRotateSmoothData FFollowRotateSmoothData

@@ -1,0 +1,10 @@
+---@class UNewFPPAnimFMObj_WeaponFire:UAnimFunctionModule_ObjInstance
+---@field ScopingSpeed float
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field bIsWeaponFiring bool
+---@field ScopeAlpha float
+---@field CurGunKickDataAsset USTEGunKickDataAsset
+---@field CurGunKickScopeDataAsset USTEGunKickDataAsset
+---@field OutGunKickPosition FVector
+---@field OutGunKickRotation FVector
+---@field CurShootWeapon ASTExtraShootWeapon

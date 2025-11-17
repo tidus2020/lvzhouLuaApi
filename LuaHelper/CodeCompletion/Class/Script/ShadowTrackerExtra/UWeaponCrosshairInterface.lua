@@ -1,0 +1,2 @@
+---@class UWeaponCrosshairInterface:UInterface
+---@field GetOverrideCrossHairDisableTexture:fun():UTexture2D

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCircleInvertIndexChange
+---@field Add:fun(Callback:fun(InvertIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InvertIndex:int32),DelegateWrapper:UObject)

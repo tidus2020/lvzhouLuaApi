@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSplineRefreshDelegate
+---@field Add:fun(Callback:fun(InKey:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InKey:int32),DelegateWrapper:UObject)

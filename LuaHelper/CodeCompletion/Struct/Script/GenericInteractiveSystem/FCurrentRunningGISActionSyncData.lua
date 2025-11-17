@@ -1,0 +1,6 @@
+---@class FCurrentRunningGISActionSyncData
+---@field EntryIndex int8
+---@field ActionInstanceID int32
+---@field TypeID int32
+---@field ActorActionType EGISActorActionType
+---@field bClientDone bool

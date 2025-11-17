@@ -1,0 +1,12 @@
+---@class FVoicePackets_TabRes
+---@field EventPath FString
+---@field Id FString
+---@field PacketsID int32
+---@field NamePackets FString
+---@field ChineseID int32
+---@field TextStyle FString
+---@field BankID int32
+---@field ChineseName FString
+---@field BankName FString
+---@field BankPath FString
+---@field IsTeam int32

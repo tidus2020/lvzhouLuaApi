@@ -1,0 +1,9 @@
+---@class EPersistEffectUnApplyReason
+---@field Normal int32
+---@field Interrupt int32
+---@field Cancel int32
+---@field SwitchDS int32
+---@field ClientLimit int32
+---@field ComponentEndPlay int32
+---@field Recycled int32
+---@field Slot int32

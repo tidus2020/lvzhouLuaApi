@@ -1,0 +1,4 @@
+---@class UPetDisplayPoseComponent:USceneComponent
+---@field PetHandle UClass
+---@field Mesh USkeletalMesh
+---@field VisualizerMesh USkeletalMeshComponent

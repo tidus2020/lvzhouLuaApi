@@ -1,0 +1,3 @@
+---@class EEscapeGoldRaceBattleType
+---@field Common int32
+---@field RedEnvelope int32

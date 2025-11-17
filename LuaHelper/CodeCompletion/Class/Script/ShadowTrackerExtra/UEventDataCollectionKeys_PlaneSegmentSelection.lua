@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_PlaneSegmentSelection:UEventDataCollectionKeys
+---@field GetSegmentId fun(ReturnValue:FString)
+---@field GetTeamId fun(ReturnValue:FString)

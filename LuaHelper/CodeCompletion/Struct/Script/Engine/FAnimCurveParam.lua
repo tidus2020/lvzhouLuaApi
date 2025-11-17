@@ -1,0 +1,2 @@
+---@class FAnimCurveParam
+---@field Name FName

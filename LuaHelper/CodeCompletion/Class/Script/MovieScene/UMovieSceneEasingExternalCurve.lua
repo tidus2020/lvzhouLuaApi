@@ -1,0 +1,2 @@
+---@class UMovieSceneEasingExternalCurve:UObject
+---@field Curve UCurveFloat

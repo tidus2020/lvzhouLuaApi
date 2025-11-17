@@ -1,0 +1,17 @@
+---@class FMeleeCombatPhaseData
+---@field PhaseDuration float
+---@field bNeedTriggerDamage bool
+---@field AmountOfDamage float
+---@field TakeDamageDelayTime float
+---@field Radius float
+---@field Angle float
+---@field Offset FVector
+---@field PickerMaxCount int32
+---@field bEnableTrace bool
+---@field TPPAnimMontageStand UAnimMontage
+---@field TPPAnimMontageCrouch UAnimMontage
+---@field FPPAnimMontageStand UAnimMontage
+---@field FPPAnimMontageCrouch UAnimMontage
+---@field AttackAkEvent UAkAudioEvent
+---@field CameraShakeClass UClass
+---@field CameraShakeScale_Attacker float

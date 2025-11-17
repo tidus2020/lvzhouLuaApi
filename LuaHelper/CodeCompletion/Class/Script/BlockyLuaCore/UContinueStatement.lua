@@ -1,0 +1,2 @@
+---@class UContinueStatement:UStatementBase
+---@field CreateContinueStatement fun():FBlockyLuaHandle

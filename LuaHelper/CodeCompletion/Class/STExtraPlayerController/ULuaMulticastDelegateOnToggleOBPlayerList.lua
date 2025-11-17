@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnToggleOBPlayerList
+---@field Add:fun(Callback:fun(),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(),DelegateWrapper:UObject)

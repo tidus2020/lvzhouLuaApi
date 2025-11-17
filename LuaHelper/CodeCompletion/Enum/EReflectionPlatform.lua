@@ -1,0 +1,4 @@
+---@class EReflectionPlatform
+---@field Forward int32
+---@field Deferred int32
+---@field All int32

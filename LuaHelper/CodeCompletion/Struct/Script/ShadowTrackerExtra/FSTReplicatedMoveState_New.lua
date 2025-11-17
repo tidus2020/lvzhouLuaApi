@@ -1,0 +1,4 @@
+---@class FSTReplicatedMoveState_New
+---@field Location FVector
+---@field Rotation FRotator
+---@field Velocity FVector

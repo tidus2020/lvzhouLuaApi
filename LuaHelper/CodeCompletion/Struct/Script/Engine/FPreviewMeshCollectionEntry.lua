@@ -1,0 +1,2 @@
+---@class FPreviewMeshCollectionEntry
+---@field SkeletalMesh USkeletalMesh

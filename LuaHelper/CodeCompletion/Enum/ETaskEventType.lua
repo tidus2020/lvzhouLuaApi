@@ -1,0 +1,8 @@
+---@class ETaskEventType
+---@field ETET_TakeDamage int32
+---@field ETET_KillPlayer int32
+---@field ETET_TouchDown int32
+---@field ETET_DoEmote int32
+---@field ETET_EnterArea int32
+---@field ETET_PickupItem int32
+---@field ETET_DropItem int32

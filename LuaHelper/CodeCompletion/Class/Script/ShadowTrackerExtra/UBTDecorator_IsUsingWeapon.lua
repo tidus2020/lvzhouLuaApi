@@ -1,0 +1,2 @@
+---@class UBTDecorator_IsUsingWeapon:UBTDecorator
+---@field WeaponTemplate UClass

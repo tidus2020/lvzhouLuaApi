@@ -1,0 +1,5 @@
+---@class UUAESkillAction_SetEyeRotationMode:UUAESkillAction
+---@field bFreeCamera bool
+---@field bLockSwitch bool
+---@field bAutoRevertOnUndo bool
+---@field bSpringInhertRotation bool

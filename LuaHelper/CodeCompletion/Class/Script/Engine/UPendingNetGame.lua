@@ -1,0 +1,3 @@
+---@class UPendingNetGame:UObject
+---@field NetDriver UNetDriver
+---@field DemoNetDriver UDemoNetDriver

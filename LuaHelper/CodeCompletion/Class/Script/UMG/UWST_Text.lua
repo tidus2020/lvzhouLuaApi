@@ -1,0 +1,2 @@
+---@class UWST_Text:UWigetSkinType
+---@field Value FText

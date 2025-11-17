@@ -1,0 +1,13 @@
+---@class FGameSetting_PickUp
+---@field AutoPickUpSwitcher bool
+---@field AutoPickUpPistol bool
+---@field AutoPickupSideMirror bool
+---@field AutoPickUpLevel3Backpack bool
+---@field AutoPickMirror bool
+---@field AutoEquipAim bool
+---@field DisableAutoPickupSwitcher bool
+---@field AKMAutoMirror bool
+---@field Drug FGameSetting_PickUp_Drug
+---@field Grenade FGamesetting_PickUp_Grenade
+---@field WeaponBulletList ULuaArrayHelper
+---@field SightingTelescope FGameSetting_PickUp_SightingTelescope

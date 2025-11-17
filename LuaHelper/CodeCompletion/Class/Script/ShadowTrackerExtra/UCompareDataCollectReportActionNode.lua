@@ -1,0 +1,4 @@
+---@class UCompareDataCollectReportActionNode:UCompareBaseActionNode
+---@field ReporterType EDataReporterType
+---@field ReportSubKey FString
+---@field ParamList ULuaArrayHelper

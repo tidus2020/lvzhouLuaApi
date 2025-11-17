@@ -1,0 +1,2 @@
+---@class UBatchPositioningRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

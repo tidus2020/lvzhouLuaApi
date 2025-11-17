@@ -1,0 +1,3 @@
+---@class UGISCondition_IsInGameState:UGISObjectCondition
+---@field InGameStates ULuaArrayHelper
+---@field IsNot bool

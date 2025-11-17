@@ -1,0 +1,6 @@
+---@class ELobbyCharacterPosIndex
+---@field Self int32
+---@field Second int32
+---@field Third int32
+---@field Fourth int32
+---@field ELobbyCharacterPosIndex_Max int32

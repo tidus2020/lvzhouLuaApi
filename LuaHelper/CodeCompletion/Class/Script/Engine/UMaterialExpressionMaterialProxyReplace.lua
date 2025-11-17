@@ -1,0 +1,3 @@
+---@class UMaterialExpressionMaterialProxyReplace:UMaterialExpression
+---@field Realtime FExpressionInput
+---@field MaterialProxy FExpressionInput

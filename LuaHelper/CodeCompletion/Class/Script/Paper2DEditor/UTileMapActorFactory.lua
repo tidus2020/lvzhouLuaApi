@@ -1,0 +1,1 @@
+---@class UTileMapActorFactory:UActorFactory

@@ -1,0 +1,5 @@
+---@class UBTDecorator_ConeCheck:UBTDecorator
+---@field ConeHalfAngle float
+---@field ConeOrigin FBlackboardKeySelector
+---@field ConeDirection FBlackboardKeySelector
+---@field Observed FBlackboardKeySelector

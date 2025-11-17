@@ -1,0 +1,2 @@
+---@class FFunctionParam_ForbidWeaponList
+---@field ForbidWeaponList ULuaArrayHelper

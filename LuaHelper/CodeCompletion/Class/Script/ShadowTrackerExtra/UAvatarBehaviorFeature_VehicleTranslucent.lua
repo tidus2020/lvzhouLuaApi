@@ -1,0 +1,4 @@
+---@class UAvatarBehaviorFeature_VehicleTranslucent:UAvatarBehaviorFeature
+---@field TranslucentBehaviorParam FVehicleTranslucentBehaviorParam
+---@field bOverride_ApplyTranslucentConfig bool
+---@field bOverride_RevertTranslucentConfig bool

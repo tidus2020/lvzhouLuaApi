@@ -1,0 +1,5 @@
+---@class FDynamicCompConfig
+---@field CompType EDynamicCompType
+---@field bIsServerOnly bool
+---@field DynamicCompClass UClass
+---@field bUseStableCompName bool

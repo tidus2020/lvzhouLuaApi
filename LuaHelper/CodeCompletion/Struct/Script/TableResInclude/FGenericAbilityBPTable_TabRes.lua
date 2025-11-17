@@ -1,0 +1,5 @@
+---@class FGenericAbilityBPTable_TabRes
+---@field GenericAbilityID int32
+---@field CName FString
+---@field GenericAbilityType int32
+---@field BPPath FString

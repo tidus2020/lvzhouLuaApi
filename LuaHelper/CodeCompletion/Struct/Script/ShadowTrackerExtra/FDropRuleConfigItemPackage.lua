@@ -1,0 +1,4 @@
+---@class FDropRuleConfigItemPackage
+---@field PackageID int32
+---@field ConfigItems ULuaArrayHelper
+---@field PlanID int32

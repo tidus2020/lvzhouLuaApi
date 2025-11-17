@@ -1,0 +1,4 @@
+---@class ACoverActor:AActor
+---@field bShowCovers bool
+---@field CoverCluster USphereComponent
+---@field Covers ULuaArrayHelper

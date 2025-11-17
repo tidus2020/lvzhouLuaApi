@@ -1,0 +1,5 @@
+---@class FGMPStatisticsInfo
+---@field GMPItemData ULuaMapHelper
+---@field GMPFramePairItemsInfo ULuaMapHelper
+---@field CurGMPFrameItemsInfo FGMPFrameItemsInfo
+---@field StatisticsStartTime double

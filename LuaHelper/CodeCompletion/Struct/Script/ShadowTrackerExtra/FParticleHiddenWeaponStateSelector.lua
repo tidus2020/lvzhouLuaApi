@@ -1,0 +1,14 @@
+---@class FParticleHiddenWeaponStateSelector
+---@field ParticleResourceReference UParticleSystem
+---@field ParticleSocketName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field bOnlyMatchRoleAndQuality bool
+---@field bMatchAllCondition bool
+---@field bMatchCameraMode bool
+---@field MatchCameraModeList ULuaArrayHelper
+---@field bHiddenByCameraMode bool
+---@field bMatchState bool
+---@field MatchStateList ULuaArrayHelper
+---@field bMatchBuff bool
+---@field MatchBuffList ULuaArrayHelper
+---@field BuffFastShapeParamMap ULuaMapHelper

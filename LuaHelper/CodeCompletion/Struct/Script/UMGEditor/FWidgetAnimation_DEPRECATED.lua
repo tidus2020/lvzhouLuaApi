@@ -1,0 +1,3 @@
+---@class FWidgetAnimation_DEPRECATED
+---@field MovieScene UMovieScene
+---@field AnimationBindings ULuaArrayHelper

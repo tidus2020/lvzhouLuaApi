@@ -1,0 +1,4 @@
+---@class UBTNode:UObject
+---@field NodeName FString
+---@field TreeAsset UBehaviorTree
+---@field ParentNode UBTCompositeNode

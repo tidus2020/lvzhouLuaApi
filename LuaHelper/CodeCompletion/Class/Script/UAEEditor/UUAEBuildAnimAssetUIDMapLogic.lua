@@ -1,0 +1,2 @@
+---@class UUAEBuildAnimAssetUIDMapLogic:UObject
+---@field CheckPath ULuaArrayHelper

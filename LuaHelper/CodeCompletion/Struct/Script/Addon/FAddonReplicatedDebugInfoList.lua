@@ -1,0 +1,2 @@
+---@class FAddonReplicatedDebugInfoList
+---@field AddonList ULuaArrayHelper

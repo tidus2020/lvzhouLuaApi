@@ -1,0 +1,9 @@
+---@class UAESkillAction_AIRotateToTarget:UUAESkillAction
+---@field RotatePicker UUAESkillPicker
+---@field RotateTime float
+---@field bOnlyServer bool
+---@field bPrintDebugInfo bool
+---@field bUseClientRot bool
+---@field bOpenLimitRot bool
+---@field MinLimitRot float
+---@field MaxLimitRot float

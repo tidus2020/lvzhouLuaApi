@@ -1,0 +1,7 @@
+---@class UBulletHitActionEffect_SpawnActor:UBulletHitActionEffectBase
+---@field SpawnActorClass UClass
+---@field NormalOffsetDis float
+---@field OverrideNormalOffsetDis ULuaArrayHelper
+---@field CustomFuncName FName
+---@field bIgnoreTeammate bool
+---@field bIgnoreSameCamp bool

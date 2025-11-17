@@ -1,0 +1,2 @@
+---@class UCanvasPanel:UPanelWidget
+---@field AddChildToCanvas:fun(Content:UWidget):UCanvasPanelSlot

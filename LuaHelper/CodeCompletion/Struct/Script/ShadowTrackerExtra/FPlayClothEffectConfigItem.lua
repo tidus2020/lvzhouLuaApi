@@ -1,0 +1,2 @@
+---@class FPlayClothEffectConfigItem
+---@field ParticleSet FEasterEggAvatarParticleSet

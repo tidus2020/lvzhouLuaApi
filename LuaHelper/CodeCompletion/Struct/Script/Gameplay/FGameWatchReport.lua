@@ -1,0 +1,4 @@
+---@class FGameWatchReport
+---@field player_uid uint64
+---@field total_time float
+---@field watch_flow ULuaArrayHelper

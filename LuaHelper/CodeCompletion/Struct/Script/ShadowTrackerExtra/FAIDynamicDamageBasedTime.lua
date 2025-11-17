@@ -1,0 +1,4 @@
+---@class FAIDynamicDamageBasedTime
+---@field TimePoint float
+---@field FireHitRate float
+---@field DamageScale float

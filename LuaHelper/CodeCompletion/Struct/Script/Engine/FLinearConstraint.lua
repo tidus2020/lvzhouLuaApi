@@ -1,0 +1,5 @@
+---@class FLinearConstraint
+---@field Limit float
+---@field XMotion ELinearConstraintMotion
+---@field YMotion ELinearConstraintMotion
+---@field ZMotion ELinearConstraintMotion

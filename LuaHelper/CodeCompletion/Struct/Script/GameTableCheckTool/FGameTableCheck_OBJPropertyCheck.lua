@@ -1,0 +1,2 @@
+---@class FGameTableCheck_OBJPropertyCheck
+---@field PropertyName FString

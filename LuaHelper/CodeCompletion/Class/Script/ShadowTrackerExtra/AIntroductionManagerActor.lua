@@ -1,0 +1,36 @@
+---@class AIntroductionManagerActor:AActor
+---@field ClosePlayerInput:fun(IsClose:bool)
+---@field ClearAllUIStyle:fun()
+---@field SetUIStyle:fun(UIStyle:UUserWidgetStyle,IsLoad:bool)
+---@field ClearGuideArea:fun()
+---@field RemoveAreaActor:fun(AreaActor:AIntroGuideAreaActor)
+---@field PlaceGuideAreaByKey:fun(AreaKey:FString,ClearPreArea:bool):AIntroGuideAreaActor
+---@field PlaceGuideArea:fun(Position:FVector,Scale:FVector,ClearPreArea:bool):AIntroGuideAreaActor
+---@field StopCameraAnim:fun()
+---@field PlayCameraAnim:fun(CameraKey:FString,CameraAnimIndex:int32)
+---@field StopLevelSequence:fun()
+---@field PlayLevelSequence:fun(SeqIndex:int32)
+---@field SwitchCameraToPlayer:fun()
+---@field SwitchCamera:fun(CameraKey:FString)
+---@field StartIntroduceAction:fun(StepID:int32,ActionName:FString):bool
+---@field GetOriginActor:fun():AActor
+---@field GetOriginTransform:fun():FTransform
+---@field SpawnCameraActor:fun()
+---@field OnActionFinishDelegate ULuaDelegateOnActionFinishDelegate
+---@field IntroLuaActionDelegate ULuaDelegateIntroLuaActionDelegate
+---@field CameraCutMap ULuaMapHelper
+---@field AreaActorMap ULuaMapHelper
+---@field GuideAreaClass UClass
+---@field LevelSeqList ULuaArrayHelper
+---@field PreLoadLevelSeqList ULuaArrayHelper
+---@field CameraAnimList ULuaArrayHelper
+---@field bOverrideInstanceData uint8
+---@field CustomIntroActions ULuaArrayHelper
+---@field CurrentLevelSequencePlayer ULevelSequencePlayer
+---@field CurrentLevelSequenceActor ALevelSequenceActor
+---@field CameraAnimInst UCameraAnimInst
+---@field CameraAnimEndTimer FTimerHandle
+---@field GuideAreaActors ULuaArrayHelper
+---@field GuideAreaActorsPool ULuaArrayHelper
+---@field CameraActor ACameraActor
+---@field LoadedUIStyleList ULuaArrayHelper

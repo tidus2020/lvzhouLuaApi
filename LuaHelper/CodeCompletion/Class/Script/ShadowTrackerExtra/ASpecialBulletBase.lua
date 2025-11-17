@@ -1,0 +1,7 @@
+---@class ASpecialBulletBase:AActor
+---@field LaunchBulletDelegate__DelegateSignature:fun()
+---@field PMComp UBulletMovementComponent
+---@field LifeTime float
+---@field LaunchGravityScale float
+---@field OwningShootWeapon ASTExtraShootWeapon
+---@field OnLaunchBullet ULuaMulticastDelegateOnLaunchBullet

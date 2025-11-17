@@ -1,0 +1,2 @@
+---@class UAddNewSkillToOwnerFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetSkillTemplates fun(Target:UObject):ULuaArrayHelper

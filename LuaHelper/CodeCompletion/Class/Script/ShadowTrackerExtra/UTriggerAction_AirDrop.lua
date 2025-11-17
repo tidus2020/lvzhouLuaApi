@@ -1,0 +1,5 @@
+---@class UTriggerAction_AirDrop:UTriggerAction
+---@field AirDropVehiclePath FString
+---@field AirDropRadius float
+---@field PawnActor AActor
+---@field PawnLocation FVector

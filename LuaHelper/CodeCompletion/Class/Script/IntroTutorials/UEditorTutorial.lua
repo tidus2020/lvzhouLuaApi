@@ -1,0 +1,16 @@
+---@class UEditorTutorial:UObject
+---@field GetActorReference:fun(PathToActor:FString):AActor
+---@field Title FText
+---@field SortOrder int32
+---@field Icon FString
+---@field Texture UTexture2D
+---@field Category FString
+---@field SummaryContent FTutorialContent
+---@field Stages ULuaArrayHelper
+---@field PreviousTutorial FSoftClassPath
+---@field NextTutorial FSoftClassPath
+---@field bIsStandalone bool
+---@field AssetToUse FSoftObjectPath
+---@field ImportPath FString
+---@field bHideInBrowser bool
+---@field SearchTags FText

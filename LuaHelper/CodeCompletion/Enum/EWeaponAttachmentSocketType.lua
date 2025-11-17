@@ -1,0 +1,19 @@
+---@class EWeaponAttachmentSocketType
+---@field GunPoint int32 @ 配件槽位类别
+---@field Grip int32 @ 配件槽位类别
+---@field Magazine int32 @ 配件槽位类别
+---@field Gunstock int32 @ 配件槽位类别
+---@field OpticalSight int32 @ 配件槽位类别
+---@field MasterGun int32 @ 配件槽位类别
+---@field Ammo int32 @ 配件槽位类别
+---@field Pendant int32 @ 配件槽位类别
+---@field AngledOpticalSight int32 @ 配件槽位类别
+---@field Refit_Sight int32 @ 配件槽位类别
+---@field Refit_RearGrip int32 @ 配件槽位类别
+---@field Refit_Material int32 @ 配件槽位类别
+---@field KillCountingScreen_L int32 @ 配件槽位类别
+---@field KillCountingScreen_R int32 @ 配件槽位类别
+---@field Armor1 int32 @ 配件槽位类别
+---@field Armor2 int32 @ 配件槽位类别
+---@field Armor3 int32 @ 配件槽位类别
+---@field Max int32 @ 配件槽位类别

@@ -1,0 +1,3 @@
+---@class FCharacterAvatar_PendantInfo
+---@field PendantItemID int32
+---@field AttachedItemMetaInfo FCharacterAvatar_WearItemMetaInfo

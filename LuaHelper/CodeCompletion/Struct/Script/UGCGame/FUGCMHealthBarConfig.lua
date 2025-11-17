@@ -1,0 +1,11 @@
+---@class FUGCMHealthBarConfig
+---@field bHealthBarEnable bool
+---@field bHealthBarShowWhenOcclusionHide bool
+---@field HealthBarMaxShowDistance float
+---@field bHealthBarShowWhenTakeDamage bool
+---@field bHealthBarShowWhenLockPlayer bool
+---@field bHealthBarShowWhenBeAimAt bool
+---@field HealthBarMaxConditionShowDistance float
+---@field HealthBarShowDuration float
+---@field CampFilter int32
+---@field DamageFilter EShowHPBarDamageType

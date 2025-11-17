@@ -1,0 +1,2 @@
+---@class FA2Pose
+---@field Bones ULuaArrayHelper

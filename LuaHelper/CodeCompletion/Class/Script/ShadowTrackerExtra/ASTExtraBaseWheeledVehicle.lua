@@ -1,0 +1,210 @@
+---@class ASTExtraBaseWheeledVehicle:ASTExtraVehicleBase
+---@field EndResolvingStuck:fun()
+---@field OnUpdateEffects:fun()
+---@field OnEngineStart:fun()
+---@field OnEngineStop:fun()
+---@field OnSetTailLightValue:fun(LightValue:float)
+---@field BurnTire:fun(bBurnTireState:bool,fDeltaTime:float)
+---@field OnRep_EngineStatic:fun()
+---@field SetTorqueMultiplierforBoosting:fun(InTorqueMultiplierforBoosting:float)
+---@field GetTorqueMultiplierforBoosting:fun():float
+---@field PostLoadMesh:fun()
+---@field GetCurrentGear:fun(MinSpeed:float):int32
+---@field GetVehicleSlip:fun():float
+---@field GetVehicleSpeed:fun():float
+---@field PlayTireExplosionEffect:fun(WheelIndex:int32)
+---@field OnRep_bSharpSlopeLimitMove:fun()
+---@field SetSharpSlopeLimitMove:fun(Limit:bool)
+---@field WheeledVehicleSharpSlopeLimitMove:fun(DeltaTime:float)
+---@field OnVehicleTankTurnStateChange:fun()
+---@field SetTankTurnParams:fun(VehicleAvatarHandle:UBackpackVehicleBaseHandle)
+---@field DoTankTurnAfterVehicleUpdate:fun(DeltaTime:float)
+---@field WheelOnLandValidWhenTankTurn:fun():bool
+---@field TickTankTurnAfterVehicleUpdate:fun(DeltaTime:float)
+---@field TickTankTurn:fun(DeltaTime:float)
+---@field OnRep_bEnableTankTurnBP:fun()
+---@field ClientCanTankTurnBP:fun():bool
+---@field CanTankTurnBP:fun():bool
+---@field ClientCanTankTurn:fun(ShowTips:bool):ETankTurnResult
+---@field CanTankTurn:fun(ShowTips:bool):ETankTurnResult
+---@field OnRep_TankTurnState:fun()
+---@field OnRep_bEnableTankTurn:fun()
+---@field UpdateTankTurnUI:fun()
+---@field SetTankTurnState:fun(State:int32)
+---@field ReqTankTurn:fun(InTankTurnState:int32)
+---@field EnableTankTurn:fun(Enable:bool)
+---@field CacheRelativeForwardSpeed:fun()
+---@field GetRelativeForwardSpeed:fun():float
+---@field GetRepDragCoefficient:fun():float
+---@field GetRepTorqueScale:fun():float
+---@field ApplyConfigDataAfterChangeAvatar:fun()
+---@field ModifyWheeledVehicleTorqueScale:fun(InScale:float)
+---@field ModifyWheeledVehicleMaxRPMScale:fun(InScale:float)
+---@field GetDragCoefficientScale:fun():float
+---@field ModifyWheeledVehicleDragCoefficientScale:fun(InScale:float)
+---@field MulticastDrawAvoidanceDebugLineTraceMulti:fun(DeltaSeconds:float,LineTraceStart:FVector,LineTraceEnd:FVector,ObjectTypesToAvoid:ULuaArrayHelper)
+---@field MulticastDrawAvoidanceDebugLineTraceSingle:fun(DeltaSeconds:float,LineTraceStart:FVector,LineTraceEnd:FVector,ObjectTypesToAvoid:ULuaArrayHelper)
+---@field MulticastDrawAvoidanceDebugBoxTraceMulti:fun(DeltaSeconds:float,BoxTraceStart:FVector,BoxTraceEnd:FVector,BoxHalfSize:FVector,BoxOrientation:FRotator,ObjectTypesToAvoid:ULuaArrayHelper)
+---@field MulticastDrawAvoidanceDebugBoxTraceSingle:fun(DeltaSeconds:float,BoxTraceStart:FVector,BoxTraceEnd:FVector,BoxHalfSize:FVector,BoxOrientation:FRotator,ObjectTypesToAvoid:ULuaArrayHelper)
+---@field MulticastDrawNavigationDebug:fun(DeltaSeconds:float,TargetLocation:FVector,PathingLocation:FVector,PathInputLocation:FVector)
+---@field OnRep_AccelerationPlumeSmokeClass:fun()
+---@field SetAccelerationPlumeSmokeClass:fun(inClass:FString)
+---@field OnRep_AccelerationPlumeLoopClass:fun()
+---@field SetAccelerationPlumeLoopClass:fun(inClass:FString)
+---@field OnRep_DustConfigClass:fun()
+---@field SetDustConfigClass:fun(inClass:FString)
+---@field BPOnRep_LaunchControlState:fun(PreLaunchControlState:ELaunchControlState)
+---@field OnRep_LaunchControlState:fun(PreLaunchControlState:ELaunchControlState)
+---@field OnRep_LaunchControlEnergy:fun(PreLaunchControlEnergy:float)
+---@field SetLaunchControlState:fun(NewLaunchControlState:ELaunchControlState)
+---@field SetLaunchControlEnergy:fun(NewLaunchControlEnergy:float):bool
+---@field UpdateLaunchControlState:fun(NewLaunchControl:bool,fDeltaTime:float)
+---@field UpdateShouldPlayBrakeBtnAnim:fun()
+---@field GetAllBurnTireWheelOnGround:fun():bool
+---@field GetAllBurnTireWheelBroken:fun():bool
+---@field OpenLaunchControll:fun(Open:bool)
+---@field OpenBurnTire:fun()
+---@field STReplicatedStateSetHandrake:fun(Flag:bool)
+---@field STReplicatedStateSetBrake:fun(Flag:bool)
+---@field STReplicatedStateClearAll:fun()
+---@field STServerUpdateState:fun(InSteeringInput:int8,InThrottleInput:int8,InBrakeInput:int8,InHandbrakeInput:int8,InCurrentGear:int8)
+---@field OnRep_ReplicatedState:fun()
+---@field SetHandBrake:fun(rate:float)
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field SetAvatarTrailOffset:fun(InAvatarTrailOffset:ULuaArrayHelper,ForceOverride:bool)
+---@field GetAvatarTrailOffset:fun():ULuaArrayHelper
+---@field DustConfig USTVehicleWheelDustConfig
+---@field PSCs ULuaArrayHelper
+---@field bNeedPlayWheelEnterWaterEffect bool
+---@field PlayEnterWaterEffectSpeed float
+---@field WheelContactWaterEffect UParticleSystem
+---@field bWheelEffectUseSocketBone bool
+---@field WeakTrailMarkActor ATrailMarkActor
+---@field TrailOffsetArray ULuaArrayHelper
+---@field OverrideTrailOffsetArray ULuaArrayHelper
+---@field bShouldUpdateTrailMark bool
+---@field ForceShowTrailMark bool
+---@field bUseTireOffsetCalcTrail bool
+---@field TireOffsetArray ULuaArrayHelper
+---@field OnVehicleWheelLanded ULuaMulticastDelegateOnVehicleWheelLanded
+---@field MinLandingWheelSuspensionOffset float
+---@field OnVehicleGearChanged ULuaMulticastDelegateOnVehicleGearChanged
+---@field Sfx_MoveConcrete UAkAudioEvent
+---@field Sfx_MoveMud UAkAudioEvent
+---@field Sfx_MoveWater UAkAudioEvent
+---@field Sfx_Slip UAkAudioEvent
+---@field Sfx_GearUp UAkAudioEvent
+---@field Sfx_GearDown UAkAudioEvent
+---@field Sfx_TankTurn UAkAudioEvent
+---@field Sfx_StopTankTurn UAkAudioEvent
+---@field Sfx_RPMRelativeCurve UCurveFloat
+---@field WheelSfxConfig UWheelSfxConfig
+---@field WheelSlipSfxLoop FSTExtraVehicleSfxLoop
+---@field WheelSfxOnSurface FSTExtraVehicleWheelSfxOnSurface
+---@field BurnTireTireSfxLoop FSTExtraVehicleSfxLoop
+---@field TankTurnSfxLoop FSTExtraVehicleSfxLoop
+---@field AkComp_WheelFriction UAkComponent
+---@field EanbleAkRPMClamp bool
+---@field RTPC_Throttle_InterpSpeed_Up float
+---@field RTPC_Throttle_InterpSpeed_Down float
+---@field WheelSfxUpdateInterval float
+---@field WheelSfxUpdateDistanceSqurt float
+---@field AllowWheelSfxUpdatePlatformLevel uint8
+---@field PlayWheelLandedAngleInDegree float
+---@field PlayWheelLandedSpeedInKMH float
+---@field Sfx_BurnTire UAkAudioEvent
+---@field STReplicatedState FSTReplicatedVehicleState
+---@field STServerUpdateStateTimeStamp float
+---@field PlumeSmokeTemplate UParticleSystem
+---@field LoopSmokeCmpName FString
+---@field BurnTireWheelSpeedCurve UCurveFloat
+---@field fDefaultBurnTireWheelSpeed float
+---@field fBurnTireWheelSpeedToRPM float
+---@field BurnTireOprEndWheelKeepRotateTime float
+---@field BurnTireCreatePSMinSpeed float
+---@field BurnTireShakePitchMax float
+---@field BurnTireShakeRollMax float
+---@field TickBurnTireWheelEffectDistanceThresholdSquared float
+---@field BurnTireLinearVelocityTolerance float
+---@field CurBurnTireState bool
+---@field LaunchControlEnergyMaxValue float
+---@field LaunchControlEnergyUpRate float
+---@field LaunchControlEnergyDownRate float
+---@field LaunchControlEnergyReadyValue float
+---@field LaunchControlTime float
+---@field LaunchControlFadeOutTime float
+---@field LaunchControlRPMCurve UCurveFloat
+---@field LaunchControlRPMCurve_SportMode UCurveFloat
+---@field LaunchControlTopRPMCurve UCurveFloat
+---@field LaunchControlTopRPMCurve_SportMode UCurveFloat
+---@field LaunchControlTopRPMTimeStamp float
+---@field LaunchControlTopRPMCurveTime float
+---@field LaunchControlRPMLerpTime float
+---@field LaunchControlRPMLerpSpeed float
+---@field LaunchControlDriverCameraShake UClass
+---@field LaunchControlPassengerNormalCameraShake UClass
+---@field LaunchControlPassengerLeanOutCameraShake UClass
+---@field LaunchControlPassengerCameraFadeInDataOffsetType ECameraDataType
+---@field LaunchControlPassengerCameraLaunchDataOffsetType ECameraDataType
+---@field LaunchControlPassengerCameraFadeOutDataOffsetType ECameraDataType
+---@field LaunchControlDriverCameraOffsetData_In FCameraOffsetData
+---@field LaunchControlDriverCameraOffsetData_Launch FCameraOffsetData
+---@field LaunchControlDriverCameraOffsetData_Out FCameraOffsetData
+---@field LaunchControlEnergy float
+---@field LaunchControlRPM float
+---@field LaunchControlTimeStamp float
+---@field LaunchControlState ELaunchControlState
+---@field ShouldPlayBrakeBtnAnim bool
+---@field bEnableBurnTire bool
+---@field bEnableLaunchControll bool
+---@field DustConfigClass FSoftObjectPath
+---@field AccelerationPlumeLoopClass FSoftObjectPath
+---@field AccelerationPlumeSmokeClass FSoftObjectPath
+---@field IsStoppedBlackboardKeyName FName
+---@field TargetLocationBlackboardKeyName FName
+---@field PathingLocationBlackboardKeyName FName
+---@field PathInputLocationBlackboardKeyName FName
+---@field bEnableWheeledVehicleSharpSlopeStickyCheck bool
+---@field WheeledVehicleSharpSlopeStickyCheck_CheckTimeWhenNoPassenger float
+---@field WheeledVehicleSharpSlopeStickyCheck_MaxAngleInDegree float
+---@field WheeledVehicleSharpSlopeStickyCheck_WheelRotationSpeed float
+---@field bShouldCheckSharpSlope bool
+---@field RepDragCoefficient float
+---@field RepMaxRPM float
+---@field RepTorqueScale float
+---@field UseOldCacheRelativeForwardSpeed bool
+---@field ShouldCacheRelativeForwardSpeed bool
+---@field FixReverseAsBrakeOnDynamicPlatform bool
+---@field bEnableTankTurn bool
+---@field TankTurnState int32
+---@field ServerAuthorizeTankTurn bool
+---@field ShowTankTurnUI bool
+---@field TurningYawSpeedInDegrees float
+---@field MinWheelsNumOnLandWhenTankTurn int32
+---@field LinVelSpeedThresholdTankTurn float
+---@field MaxSlopAngleTankTurn float
+---@field TankTurnThrottleInput float
+---@field VehicleTankTurnStateChangeDelegate ULuaMulticastDelegateVehicleTankTurnStateChangeDelegate
+---@field bEnableWheeledVehicleSharpSlopeLimitMove bool
+---@field WheeledVehicleSharpSlopeLimitMove_MaxAngleInDegree float
+---@field WheeledVehicleSharpSlopeLimitMove_Strategy int32
+---@field WheeledVehicleSharpSlopeLimitMove_SlipConfig ULuaArrayHelper
+---@field WheeledVehicleSharpSlopeLimitMove_ForwardInputScaleCurve UCurveFloat
+---@field bSharpSlopeLimitMove bool
+---@field PS_TireExplosion UParticleSystem
+---@field NotConsumeFuelMoveDistanceOnClientAuth float
+---@field NotConsumeFuelMoveDistanceToServerAuthThreshold float
+---@field NotConsumeFuelServerAuthTime float
+---@field ShouldDestroyPhysxWhileFreeze bool
+---@field TorqueMultiplierforBoosting float
+---@field ValidTransformMinWheelNum int32
+---@field VehicleMovement UWheeledVehicleMovementComponent
+---@field bEnablePostPhysXTickClient bool
+---@field STBurnTirePsArray FBurnTirePSArray
+---@field bEnableAutoMoveForward bool
+---@field FrontLightNameConfig FName
+---@field BackLightName FName
+---@field EngineEffectName FName
+---@field fUpdateMoveEffectSpeed float

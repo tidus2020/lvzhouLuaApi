@@ -1,0 +1,10 @@
+---@class FAiDevGmConfig
+---@field CmdStr FString
+---@field DefaultParam FString
+---@field DisplayName FText
+---@field bIsLocalCall FString
+---@field bNeedParam bool
+---@field CategoryName FString
+---@field CmdType int32
+---@field TemplateType int32
+---@field TemplateConfig FString

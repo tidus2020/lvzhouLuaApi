@@ -1,0 +1,6 @@
+---@class FGameEventFlowHostInfo
+---@field OpenId FString
+---@field PlatId int8
+---@field AreaId int8
+---@field ZoneId FString
+---@field Uid uint64

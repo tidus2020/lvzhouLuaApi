@@ -1,0 +1,4 @@
+---@class FAssetRedirections_TabRes
+---@field OriginalPath FString
+---@field RedirectedPath FString
+---@field Conditions FString

@@ -1,0 +1,23 @@
+---@class SightScopeMgr_C:USTextraSightScopeMgr
+---@field GetLuaModule:fun():FString
+---@field LuaHandSightTypeMaterialIndexChange:fun()
+---@field LuaInitMgr:fun()
+---@field LuaUpdateSightTypeChange:fun()
+---@field HandPawnStateLeave:fun(TargetPawn:ASTExtraCharacter,LeaveState:EPawnState)
+---@field LeaveNode:fun(IsEnd:bool)
+---@field EnterNode:fun(IsEnd:bool)
+---@field UpdateScopeAnimAlpha:fun()
+---@field BP_OnWeaponHandleChange:fun(InWeapon:ASTExtraWeapon,SocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field BP_OnSwitchWeapon:fun(InOldWeapon:ASTExtraShootWeapon,InNewWeapon:ASTExtraShootWeapon)
+---@field BP_OnAngleChange:fun(InType:uint8,IsOnlyTurn:bool,InstanceID:int64)
+---@field BP_InitNodeMgr:fun()
+---@field BindPawn:fun(NewPawn:ASTExtraBaseCharacter)
+---@field SetScope:fun(IsIn:bool)
+---@field SwitchCameraMode:fun(mode:EPlayerCameraMode,IsUseLerpFPP:bool)
+---@field SightScope_HandClickSightTypeMaterial:fun()
+---@field OldPawn ASTExtraBaseCharacter
+---@field IsReplayOrSpector bool
+---@field ScopeAnimAlphaMap ULuaMapHelper
+---@field ScopeAnimUseScopingSightMap ULuaMapHelper
+---@field ScopeAnimUseScopingSightWeaponMap ULuaMapHelper
+---@field LeaveEmoteStateFrameCount int64

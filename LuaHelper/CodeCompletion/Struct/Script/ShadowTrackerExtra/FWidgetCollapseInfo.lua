@@ -1,0 +1,6 @@
+---@class FWidgetCollapseInfo
+---@field Priority int32
+---@field ShowTime float
+---@field UserWidget UUAEUserWidget
+---@field CollapseWidget UWidget
+---@field FunctionName FName

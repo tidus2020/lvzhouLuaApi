@@ -1,0 +1,3 @@
+---@class FBigWorldMapMark
+---@field TypeID int32
+---@field BigWorldMarkFlag uint64

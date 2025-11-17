@@ -1,0 +1,3 @@
+---@class UBTTaskNode:UBTNode
+---@field Services ULuaArrayHelper
+---@field bIgnoreRestartSelf uint8

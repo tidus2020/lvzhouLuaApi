@@ -1,0 +1,4 @@
+---@class ESeekFlyPointHorizontalAngleType
+---@field TargetView int32
+---@field TargetToSelf int32
+---@field BornLocationView int32

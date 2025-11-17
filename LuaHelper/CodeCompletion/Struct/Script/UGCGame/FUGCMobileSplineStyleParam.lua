@@ -1,0 +1,15 @@
+---@class FUGCMobileSplineStyleParam
+---@field LineType ESplinePointType
+---@field StyleMode EUGCMobileSplineStyleMode
+---@field MeshPath FString
+---@field MaterialPath FString
+---@field MeshAxis ESplineMeshAxis
+---@field MeshScale FVector
+---@field MeshCustomColorKey FName
+---@field MeshCustomColor FLinearColor
+---@field ParticleLinePath FString
+---@field ParticleUseTangent bool
+---@field PointMode EUGCMobileSplinePointMode
+---@field ParticlePointPath FString
+---@field TailScale FVector
+---@field HeadScale FVector

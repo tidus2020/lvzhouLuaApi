@@ -1,0 +1,3 @@
+---@class EConstraintOffsetOption
+---@field None int32
+---@field Offset_RefPose int32

@@ -1,0 +1,6 @@
+---@class UUGCMobileSenWordDetComponent:UActorComponent
+---@field GetIsAltered:fun():bool
+---@field DecryptString:fun(Content:FString):FString
+---@field EncryptString:fun(Content:FString):FString
+---@field GetRawStrWithNameTableIndex:fun(Index:int32):FString
+---@field CollectAndGetSenStrTable:fun():ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class UFC_HealthBar:UFeatureCustomModule
+---@field character ASTExtraCharacter
+---@field isForTestOnly bool
+---@field bShowHealthBar bool
+---@field healthBarShowTime float
+---@field HpBarDisplayHeight float
+---@field showAndChangeHP ULuaDelegateshowAndChangeHP

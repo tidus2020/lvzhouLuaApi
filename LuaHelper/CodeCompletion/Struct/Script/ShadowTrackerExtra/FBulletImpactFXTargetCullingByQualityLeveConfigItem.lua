@@ -1,0 +1,6 @@
+---@class FBulletImpactFXTargetCullingByQualityLeveConfigItem
+---@field MinQualityLevel ERenderQuality
+---@field MinDeviceLevel int32
+---@field bApplyToLocal bool
+---@field TargetClassConfigList ULuaArrayHelper
+---@field CachedClassList ULuaArrayHelper

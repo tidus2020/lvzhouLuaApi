@@ -1,0 +1,2 @@
+---@class UMeshProxySettingsObject:UObject
+---@field Settings FMeshProxySettings

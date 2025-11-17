@@ -1,0 +1,5 @@
+---@class FHLStructureReplacement
+---@field PreAssetID int32
+---@field PreWallpapers ULuaArrayHelper
+---@field PreMirror bool
+---@field Component UHLComponent

@@ -1,0 +1,12 @@
+---@class UUTSkillLocationPicker_GroundLoc:UUTSkillLocationPicker
+---@field OffsetFromCenterForward float
+---@field OffsetFromCenterRightward float
+---@field OffsetFromCenterUpward float
+---@field OffsetFromGroundUpward float
+---@field TraceDepth float
+---@field bUseOwnerAsCenter bool
+---@field SweepBoxBound FVector
+---@field bNeedTrace bool
+---@field NeedTraceOffsetZ float
+---@field bNeedDebugDraw bool
+---@field debugBoxSize FVector

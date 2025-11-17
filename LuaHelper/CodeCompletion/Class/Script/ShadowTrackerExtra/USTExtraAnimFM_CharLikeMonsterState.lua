@@ -1,0 +1,3 @@
+---@class USTExtraAnimFM_CharLikeMonsterState:UAnimFunctionModule_ObjInstanceBP
+---@field bIsInBattle bool
+---@field bIsHeadHurt bool

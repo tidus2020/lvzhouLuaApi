@@ -1,0 +1,1 @@
+---@class UUGCItemTask:UUGCTaskBase

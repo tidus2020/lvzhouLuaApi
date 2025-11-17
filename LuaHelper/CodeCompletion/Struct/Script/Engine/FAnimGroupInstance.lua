@@ -1,0 +1,2 @@
+---@class FAnimGroupInstance
+---@field ActivePlayers ULuaArrayHelper

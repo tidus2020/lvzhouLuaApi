@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGetOrCreateWidgetAsyncDelegate
+---@field Add:fun(Callback:fun(Widget:UWidget,WidgetCache:UUGCMobileWidgetCache,WidgetSoftClass:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UWidget,WidgetCache:UUGCMobileWidgetCache,WidgetSoftClass:FString),DelegateWrapper:UObject)

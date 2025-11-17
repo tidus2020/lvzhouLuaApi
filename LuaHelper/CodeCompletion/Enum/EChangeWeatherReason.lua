@@ -1,0 +1,3 @@
+---@class EChangeWeatherReason
+---@field BlendOut int32
+---@field BlendIn int32

@@ -1,0 +1,53 @@
+---@class AHomeNPCBaseActor:AUAERegionActor
+---@field InitNameUI:fun()
+---@field IsCharacterInConstructionMode:fun(Character:ASTExtraBaseCharacter):bool
+---@field IsClientInConstructionMode:fun():bool
+---@field GetParentGameModeActor:fun():AHomeGameModeActor
+---@field GetLocalController:fun():ASTExtraPlayerController
+---@field GetLocalCharacter:fun():ASTExtraBaseCharacter
+---@field OnLocalPlayerEndOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnLocalPlayerOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field HandleOnGameStateInit:fun(GameState:ASTExtraGameStateBase)
+---@field HandleOnNewCharacterSpawned:fun(Character:ASTExtraBaseCharacter)
+---@field SetClientCharacterHide:fun(bHide:bool)
+---@field CalLocalPlayerDistanceTypeWithNPC:fun()
+---@field IsOrintationInRange:fun(Character:ASTExtraBaseCharacter):bool
+---@field GetDeltaAngleWithNPC:fun(Character:ASTExtraBaseCharacter):float
+---@field GetCharacter:fun(InController:APlayerController):ASTExtraBaseCharacter
+---@field GetCharacterFakePossessComponent:fun(Character:ASTExtraBaseCharacter):UActivityFakePossessComponent
+---@field GetOrCreateFakePossesComponent:fun():UActivityFakePossessComponent
+---@field GetNPCID:fun():int32
+---@field GetCurrentDialogContent:fun():FString
+---@field GetThisNPCName:fun():FString
+---@field GetNPCHeadLocation:fun():FVector
+---@field GetLocalPlayerDisTypeWithNPC:fun():uint8
+---@field IsLocalPlayerInRange:fun():bool
+---@field IsLocalPlayerInteracting:fun():bool
+---@field OnDialogContentChanged ULuaMulticastDelegateOnDialogContentChanged
+---@field OnOptionListChanged ULuaMulticastDelegateOnOptionListChanged
+---@field ActiveNpcOptionList ULuaArrayHelper
+---@field LocalPlayerDeltaAngelWithNPC float
+---@field UIStyle UUserWidgetStyle
+---@field FunctionOptionConfig ULuaMapHelper
+---@field ChatOptionIcon FSoftObjectPath
+---@field HighlightChatOptionIcon FSoftObjectPath
+---@field SetUpTargetBlendTime float
+---@field CharacterHideDealyTime float
+---@field bCalAngleInClient bool
+---@field bUsePersistentView bool
+---@field bClientLoadStyle bool
+---@field HeadSocketName FName
+---@field SocketOffset float
+---@field InteractingCharacters ULuaSetHelper
+---@field FakePossessComponents ULuaArrayHelper
+---@field FakePossessComponentClass UClass
+---@field NPC_ID int32
+---@field NPC_Name FString
+---@field FarDistance float
+---@field MidDistance float
+---@field CalDistanceIntervalTime float
+---@field DefaultAngleRange float
+---@field CurrentDialogContent FString
+---@field bIsLocalPlayerInteracting bool
+---@field bIsLocalPlayerInRange bool
+---@field bIsLocalPlayerInCollisionArea bool

@@ -1,0 +1,3 @@
+---@class FUGCBattleItemCustomizeData
+---@field CustomizeData ULuaArrayHelper
+---@field CustomizeDataHash uint32

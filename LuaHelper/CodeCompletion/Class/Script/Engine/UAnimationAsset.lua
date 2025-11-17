@@ -1,0 +1,12 @@
+---@class UAnimationAsset:UObject
+---@field AnimAssetUID int32
+---@field Skeleton USkeleton
+---@field MetaData ULuaArrayHelper
+---@field ParentAsset UAnimationAsset
+---@field ChildrenAssets ULuaArrayHelper
+---@field AssetMappingTable UAssetMappingTable
+---@field AssetUserData ULuaArrayHelper
+---@field bUseBoneRetarget bool
+---@field ThumbnailInfo UThumbnailInfo
+---@field PreviewPoseAsset UPoseAsset
+---@field PreviewSkeletalMesh USkeletalMesh

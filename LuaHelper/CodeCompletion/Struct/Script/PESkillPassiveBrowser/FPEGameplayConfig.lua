@@ -1,0 +1,4 @@
+---@class FPEGameplayConfig
+---@field GameplayName FString
+---@field ResourcePath FString
+---@field SavePath FString

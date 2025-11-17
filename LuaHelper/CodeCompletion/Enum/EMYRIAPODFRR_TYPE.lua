@@ -1,0 +1,4 @@
+---@class EMYRIAPODFRR_TYPE
+---@field EFRR_TYPE_RBASEDMOVE int32
+---@field EFRR_TYPE_RMOVE int32
+---@field EFRR_TYPE_NONE int32

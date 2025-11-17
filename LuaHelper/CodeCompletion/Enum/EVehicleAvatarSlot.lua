@@ -1,0 +1,12 @@
+---@class EVehicleAvatarSlot
+---@field MasterVehicle int32
+---@field Pendant_SailingWake int32
+---@field Pendant_TailFlag int32
+---@field Pendant_BowAccessory int32
+---@field Pendant_AccelerationEjector int32
+---@field WheelVehicleFrontLicensePlate int32
+---@field WheelVehicleBackLicensePlate int32
+---@field Pendant_DynamicShow0 int32
+---@field Pendant_DynamicShow1 int32
+---@field Pendant_DynamicShow2 int32
+---@field Max int32

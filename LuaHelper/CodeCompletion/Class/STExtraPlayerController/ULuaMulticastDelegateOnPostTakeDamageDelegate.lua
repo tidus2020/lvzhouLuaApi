@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostTakeDamageDelegate
+---@field Add:fun(Callback:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor),DelegateWrapper:UObject)

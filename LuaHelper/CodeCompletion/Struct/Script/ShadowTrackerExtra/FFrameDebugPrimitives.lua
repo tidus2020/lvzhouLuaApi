@@ -1,0 +1,7 @@
+---@class FFrameDebugPrimitives
+---@field Lines ULuaArrayHelper
+---@field Arrows ULuaArrayHelper
+---@field Spheres ULuaArrayHelper
+---@field Circles ULuaArrayHelper
+---@field Boxs ULuaArrayHelper
+---@field Cylinders ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGlobalEventTriggerDelegate
+---@field Add:fun(Callback:fun(PlayerUID:FString,Type:EHomeStoreGlobalEventType,param:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerUID:FString,Type:EHomeStoreGlobalEventType,param:FString),DelegateWrapper:UObject)

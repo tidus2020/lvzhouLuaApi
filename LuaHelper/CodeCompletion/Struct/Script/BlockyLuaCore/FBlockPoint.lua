@@ -1,0 +1,3 @@
+---@class FBlockPoint
+---@field X float
+---@field Y float

@@ -1,0 +1,5 @@
+---@class UInterpTrackInstFloatMaterialParam:UInterpTrackInst
+---@field MaterialInstances ULuaArrayHelper
+---@field ResetFloats ULuaArrayHelper
+---@field PrimitiveMaterialRefs ULuaArrayHelper
+---@field InstancedTrack UInterpTrackFloatMaterialParam

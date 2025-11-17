@@ -1,0 +1,2 @@
+---@class FAISchemaAction_NewNode
+---@field NodeTemplate UAIGraphNode

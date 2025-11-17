@@ -1,0 +1,5 @@
+---@class FTranslationChange
+---@field Version FString
+---@field DateAndTime FDateTime
+---@field Source FString
+---@field Translation FString

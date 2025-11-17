@@ -1,0 +1,3 @@
+---@class EPESkillEventLongPressType
+---@field EPESkillEventLongPressType_Continuous int32
+---@field EPESkillEventInputType_Release int32

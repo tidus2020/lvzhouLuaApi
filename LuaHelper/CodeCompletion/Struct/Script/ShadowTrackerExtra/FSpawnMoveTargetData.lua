@@ -1,0 +1,8 @@
+---@class FSpawnMoveTargetData
+---@field BisUseRelative bool
+---@field RelativeEnd FVector
+---@field BisDirection bool
+---@field PointBegin FVector
+---@field PointEnd FVector
+---@field Speed float
+---@field LoopType ETargetLoopType

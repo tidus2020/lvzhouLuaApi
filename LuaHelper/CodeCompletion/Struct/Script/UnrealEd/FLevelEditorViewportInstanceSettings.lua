@@ -1,0 +1,15 @@
+---@class FLevelEditorViewportInstanceSettings
+---@field ViewportType ELevelViewportType
+---@field PerspViewModeIndex EViewModeIndex
+---@field OrthoViewModeIndex EViewModeIndex
+---@field EditorShowFlagsString FString
+---@field GameShowFlagsString FString
+---@field BufferVisualizationMode FName
+---@field ExposureSettings FExposureSettings
+---@field FOVAngle float
+---@field FarViewPlane float
+---@field bIsRealtime bool
+---@field bShowFPS_DEPRECATED bool
+---@field bShowOnScreenStats bool
+---@field EnabledStats ULuaArrayHelper
+---@field bShowFullToolbar bool

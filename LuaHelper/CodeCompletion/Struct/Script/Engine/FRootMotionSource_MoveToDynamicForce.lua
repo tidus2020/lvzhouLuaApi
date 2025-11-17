@@ -1,0 +1,7 @@
+---@class FRootMotionSource_MoveToDynamicForce
+---@field StartLocation FVector
+---@field InitialTargetLocation FVector
+---@field TargetLocation FVector
+---@field bRestrictSpeedToExpected bool
+---@field PathOffsetCurve UCurveVector
+---@field TimeMappingCurve UCurveFloat

@@ -1,0 +1,5 @@
+---@class ADropItemsProducer:AUAERegionActor
+---@field GetBPDropItemComp:fun(Index:int32):UCommonProduceDropItemComponent
+---@field StartDropForDebug:fun(DeadCharacter:AActor,Killer:AController,ProduceID:int32,Times:int32,Gap:float)
+---@field StartDrop:fun(DeadCharacter:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper,ProduceID:int32)
+---@field ProduceDropItemComponent UCommonProduceDropItemComponent

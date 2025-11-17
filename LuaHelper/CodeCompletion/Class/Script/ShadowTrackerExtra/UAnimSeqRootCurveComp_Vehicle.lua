@@ -1,0 +1,69 @@
+---@class UAnimSeqRootCurveComp_Vehicle:UAnimSeqRootCurveComponent
+---@field IsLastSetViewTargetToPlayer:fun(InCharacter:ASTExtraBaseCharacter,InCheckTime:float):bool
+---@field RemoveSetViewTargetToPlayerInfo:fun(InCharacter:ASTExtraBaseCharacter)
+---@field AddSetViewTargetToPlayerInfo:fun(InCharacter:ASTExtraBaseCharacter)
+---@field StopTickDriverPlayerCamera:fun()
+---@field UpdateDriverCameraOffetData:fun(InDeltaTime:float,InDuration:float)
+---@field StopTickPlayerCamera:fun()
+---@field UpdateCameraOffetData:fun(InDeltaTime:float,InDuration:float)
+---@field SetViewTargetToChatacter:fun(Character:ASTExtraBaseCharacter,TransitionParams:FViewTargetTransitionParams,ViewTag:FName)
+---@field HandleTickCharNearDeath:fun(Character:ASTExtraBaseCharacter,UID:int32):bool
+---@field EnableSwitchWeapon:fun(bIsEquip:bool,Character:ASTExtraBaseCharacter)
+---@field EnableCompTick:fun(bIsEnable:bool,CurveUID:int32)
+---@field ClearOldPlayingCurve:fun(Character:ASTExtraBaseCharacter,UID:int32)
+---@field CalCurveFinalScale:fun(RealOffset:FVector,CurveOffset:FVector):FVector
+---@field StopUpOrDownPlaying:fun(UniqueID:int32,Character:ASTExtraBaseCharacter)
+---@field HandleSeatAnimFinsh:fun(bIsFinish:bool,SeatIdx:int32)
+---@field ForceFinishPerform:fun(Character:ASTExtraBaseCharacter,SeatIdx:int32,VehicleCurveType:EPlayCurveVehicleType)
+---@field EnterAnimFinish:fun(Character:ASTExtraBaseCharacter)
+---@field RefreshOccupierVehicleSubAnimIns:fun(Character:ASTExtraBaseCharacter,SeatIdx:int32)
+---@field CheckFinalAttach:fun(Character:ASTExtraBaseCharacter):bool
+---@field AttachToVehicleSocket:fun(Character:ASTExtraBaseCharacter,SocketName:FName,SocketOffset:FVector,bIsSeatSocket:bool)
+---@field ClientHandleAnimEnd:fun(Character:ASTExtraBaseCharacter,VehicleCurveType:EPlayCurveVehicleType,SeatIdx:int32)
+---@field GetCallBackJsonStrInfo:fun(InputJsonStr:FString,OutputSocketName:FString,OutputSeatIndex:int32,OutputRootAnimType:int32):bool,FString,int32,int32
+---@field GetCurveDataConfig:fun(SocketName:FName,CurveDataConfig:FRootCurveDataConfig):int32,FRootCurveDataConfig
+---@field PlayEnterOrExitVehicleAnim:fun(Character:ASTExtraBaseCharacter,SeatIndex:int32,bIsEnter:bool,SocketName:FName,PositionScale:FVector)
+---@field CanPlayPerform:fun(Character:ASTExtraBaseCharacter,bIsEnter:bool):bool
+---@field CheckIsPlayingPerform:fun(Character:ASTExtraBaseCharacter,VehicleCurveType:EPlayCurveVehicleType):bool
+---@field HandlePerformFinish:fun(Character:ASTExtraBaseCharacter,SeatIdx:int32,VehicleCurveType:EPlayCurveVehicleType,ForceExe:bool,bIsRemoveAnim:bool)
+---@field HandleCurve_TimerEvent:fun(MCPlayInfo:FRootCurvePlayer,EventName:FName)
+---@field HandleCurve_FinishPlaying:fun(MCPlayInfo:FRootCurvePlayer)
+---@field HandleCurve_InterruptedNotNormalEnd:fun(MCPlayInfo:FRootCurvePlayer)
+---@field HandleCurve_Interrupted:fun(MCPlayInfo:FRootCurvePlayer,HitResults:ULuaArrayHelper)
+---@field HandleCurve_StopPlaying:fun(MCPlayInfo:FRootCurvePlayer)
+---@field HandleCurve_BeginPlaying:fun(MCPlayInfo:FRootCurvePlayer)
+---@field FindVehicleCurvePlayPoint:fun(bIsEnter:bool,Character:ASTExtraBaseCharacter,SeatIdx:int32,CurvePlayPointDetail:FVehicleCurvePlayPointDetail):bool,FVehicleCurvePlayPointDetail
+---@field HandlePlayExitVehicleAnim:fun(Character:ASTExtraPlayerCharacter,SeatIdx:int32,EnterSocket:FName)
+---@field HandlePlayEnterVehicleAnim:fun(Character:ASTExtraPlayerCharacter,SeatIdx:int32,EnterSocket:FName)
+---@field DelayEnterFinishTime float
+---@field MaxEnterOrLeaveSpeed float
+---@field RootCurveModifierAngle float
+---@field EnterPointDistance float
+---@field EnterMinAttachOffsetZ float
+---@field ExitVehicleRiseZOffset float
+---@field DownGroundMaxOffset FVector
+---@field CapsuleTraceQuery ETraceTypeQuery
+---@field CapsuleHeightScale float
+---@field CapsuleRadiusScale float
+---@field bDisableRootActorAttachmentRepWhenEnterVehicle bool
+---@field ApplyVehicleVelocityWhenExit bool
+---@field ExitReason FString
+---@field bAttachSeatWhenExitVehicle bool
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field CharacterRootAnimPlayingList ULuaMapHelper
+---@field CharacterEnableStopEntering ULuaArrayHelper
+---@field CharacterDisableRootActorAttachmentRep ULuaSetHelper
+---@field bNeedPreSetViewTargetToPlayer bool
+---@field bNeedLeaveVehicleCameraOffsetData bool
+---@field bUseCameraManagerBlend bool
+---@field LastPreSetViewTargetToPlayerMap ULuaMapHelper
+---@field VehicleCameraDataName ULuaArrayHelper
+---@field DestinRotatorOffset FRotator
+---@field SetPlayerViewTargetTransitionParams FViewTargetTransitionParams
+---@field SetPlayerViewTargetTag FName
+---@field UpdateCameraOffetDataHandle FTimerHandle
+---@field CurrentUpdateCameraCharacter ASTExtraBaseCharacter
+---@field UpdateDriverCameraOffetDataHandle FTimerHandle
+---@field CurrentUpdateCameraDriverCharacter ASTExtraBaseCharacter
+---@field DriverCameraOffsetData FCameraOffsetData
+---@field PassengerCameraOffsetData FCameraOffsetData

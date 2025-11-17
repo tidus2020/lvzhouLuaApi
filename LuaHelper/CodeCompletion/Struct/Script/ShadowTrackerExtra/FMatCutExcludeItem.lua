@@ -1,0 +1,3 @@
+---@class FMatCutExcludeItem
+---@field ExcludeCameraMode EPlayerCameraMode
+---@field ExcludeCutSlotNameList ULuaArrayHelper

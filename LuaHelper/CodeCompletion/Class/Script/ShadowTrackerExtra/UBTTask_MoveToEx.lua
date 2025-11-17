@@ -1,0 +1,16 @@
+---@class UBTTask_MoveToEx:UBTTask_MoveTo
+---@field InBlockedTimeLimit float
+---@field InBlockedSpeedValue float
+---@field OutBlockedBlackboardKey FBlackboardKeySelector
+---@field bSetBlockWhenFindPathFailed bool
+---@field bSetBlockWhenNotInNavmesh bool
+---@field bSetBlockWhenBlockedSpeedTimeOut bool
+---@field bOpenMannualTrackActorWhenPathFailed bool
+---@field UpdateMannualTrackActorInterval float
+---@field MannualTrackActorPathExtend FVector
+---@field bFaceToTargetWhenFinished bool
+---@field bStopAvoidanceWhileReachEnd bool
+---@field StopAvoidanceDistance float
+---@field bMoveWithoutPathFinding bool
+---@field bLimitMoveFocusDir bool
+---@field MoveFocusAngleLimit float

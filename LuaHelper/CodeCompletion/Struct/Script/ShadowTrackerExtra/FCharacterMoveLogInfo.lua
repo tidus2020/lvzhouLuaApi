@@ -1,0 +1,15 @@
+---@class FCharacterMoveLogInfo
+---@field SceneActorInfos ULuaArrayHelper
+---@field SentAdjustCountCurMoveMode uint32
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field bCollisionEnabled bool
+---@field bActive bool
+---@field bTickEnabled bool
+---@field bRepMovement bool
+---@field bCharacterReplicates bool
+---@field bComponentReplicates bool
+---@field Role ENetRole
+---@field CharacterLocation FVector
+---@field PackedMovementMode uint8
+---@field CustomMoveStateStr FString

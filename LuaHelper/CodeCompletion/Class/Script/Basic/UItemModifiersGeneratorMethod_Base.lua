@@ -1,0 +1,1 @@
+---@class UItemModifiersGeneratorMethod_Base:UObject

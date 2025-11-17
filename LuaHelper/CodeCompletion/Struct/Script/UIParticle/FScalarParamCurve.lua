@@ -1,0 +1,3 @@
+---@class FScalarParamCurve
+---@field ScalarParamName FName
+---@field Value FUIParticleProperty

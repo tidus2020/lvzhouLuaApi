@@ -1,0 +1,8 @@
+---@class EVehicleTireState
+---@field Illegal int32
+---@field Static int32
+---@field Burning int32
+---@field Entering int32
+---@field EnteringStatic int32
+---@field XuanMu int32
+---@field UTurn int32

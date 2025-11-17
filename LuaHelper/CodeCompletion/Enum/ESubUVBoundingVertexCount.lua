@@ -1,0 +1,3 @@
+---@class ESubUVBoundingVertexCount
+---@field BVC_FourVertices int32
+---@field BVC_EightVertices int32

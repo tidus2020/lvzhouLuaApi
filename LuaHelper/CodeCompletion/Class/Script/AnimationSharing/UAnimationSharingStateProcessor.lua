@@ -1,0 +1,4 @@
+---@class UAnimationSharingStateProcessor:UObject
+---@field GetAnimationStateEnum:fun():UEnum
+---@field ProcessActorState:fun(OutState:int32,InActor:AActor,CurrentState:uint8,OnDemandState:uint8,bShouldProcess:bool,bShouldDisableSharing:bool,PlayRate:float):int32:bool:bool:float
+---@field AnimationStateEnum UEnum

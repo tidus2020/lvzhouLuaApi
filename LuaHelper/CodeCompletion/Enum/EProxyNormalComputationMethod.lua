@@ -1,0 +1,4 @@
+---@class EProxyNormalComputationMethod
+---@field AngleWeighted int32
+---@field AreaWeighted int32
+---@field EqualWeighted int32

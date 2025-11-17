@@ -1,0 +1,3 @@
+---@class UIngameMemoryPlayback:UObject
+---@field Recorder FBoneAnimRecordManager
+---@field Player FBoneAnimPlayManager

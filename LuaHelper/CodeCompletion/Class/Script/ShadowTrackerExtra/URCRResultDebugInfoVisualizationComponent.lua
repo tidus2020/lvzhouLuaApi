@@ -1,0 +1,2 @@
+---@class URCRResultDebugInfoVisualizationComponent:URCRVisualizationComponent
+---@field ClientReadDebugLog:fun()

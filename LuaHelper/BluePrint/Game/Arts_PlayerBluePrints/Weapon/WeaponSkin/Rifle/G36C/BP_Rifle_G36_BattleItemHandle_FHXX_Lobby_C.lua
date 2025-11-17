@@ -1,0 +1,1 @@
+---@class BP_Rifle_G36_BattleItemHandle_FHXX_Lobby_C:UBackpackWeaponHandle

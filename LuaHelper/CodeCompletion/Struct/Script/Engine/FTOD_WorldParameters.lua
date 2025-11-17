@@ -1,0 +1,3 @@
+---@class FTOD_WorldParameters
+---@field ViewerHeight float
+---@field HorizonOffset float

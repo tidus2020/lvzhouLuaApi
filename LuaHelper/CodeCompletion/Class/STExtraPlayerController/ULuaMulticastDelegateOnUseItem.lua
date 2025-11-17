@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUseItem
+---@field Add:fun(Callback:fun(ItemID:int32,PC:ASTExtraPlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemID:int32,PC:ASTExtraPlayerController),DelegateWrapper:UObject)

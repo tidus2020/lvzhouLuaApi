@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMediaOpenFailed
+---@field Add:fun(Callback:fun(FailedUrl:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FailedUrl:FString),DelegateWrapper:UObject)

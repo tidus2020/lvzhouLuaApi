@@ -1,0 +1,5 @@
+---@class USpineAtlasAsset:UObject
+---@field atlasPages ULuaArrayHelper
+---@field rawData FString
+---@field atlasFileName FName
+---@field importData UAssetImportData

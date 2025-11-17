@@ -1,0 +1,4 @@
+---@class FConfigOverriderSetting
+---@field Key FString
+---@field Value float
+---@field CacheValue float

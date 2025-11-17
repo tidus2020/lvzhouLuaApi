@@ -1,0 +1,22 @@
+---@class FAirLiftConfig
+---@field LiftForceMassScale float
+---@field bLiftUseAbsoluteDirection bool
+---@field bLiftSpeedUseForwardDir bool
+---@field bLiftUseIndividualConfigOnWater bool
+---@field SpeedToLiftForceMap FMappedData
+---@field SpeedToLiftForceMapOnWater FMappedData
+---@field LiftForceStaticOffset FVector
+---@field RollLiftOffsetMap FMappedData
+---@field RollLiftOffsetVector FVector
+---@field PitchLiftOffsetMap FMappedData
+---@field PitchLiftOffsetVector FVector
+---@field GroundEffectMaxDistance float
+---@field GroundEffectMassScale float
+---@field GroundEffectExtent FVector
+---@field GroundEffectSpeedMap FMappedData
+---@field GroundEffectPowerCurve UCurveFloat
+---@field GroundEffectOffsetCurve UCurveFloat
+---@field GroundEffectTraceOffset FVector
+---@field GroundEffectAlphaOffsetMap FMappedData
+---@field AltitudeToLiftFactorCurve UCurveFloat
+---@field AltitudeToHeightLimitForceMap FMappedData

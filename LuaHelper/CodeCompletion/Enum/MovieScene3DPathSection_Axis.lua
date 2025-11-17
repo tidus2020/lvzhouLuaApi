@@ -1,0 +1,7 @@
+---@class MovieScene3DPathSection_Axis
+---@field X int32
+---@field Y int32
+---@field Z int32
+---@field NEG_X int32
+---@field NEG_Y int32
+---@field NEG_Z int32

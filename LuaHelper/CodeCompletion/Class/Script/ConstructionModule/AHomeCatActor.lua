@@ -1,0 +1,4 @@
+---@class AHomeCatActor:AActivityHomeActor
+---@field SetTheCatMesh:fun()
+---@field SetCatType:fun(InTheCatType:int32)
+---@field TheCatType int32

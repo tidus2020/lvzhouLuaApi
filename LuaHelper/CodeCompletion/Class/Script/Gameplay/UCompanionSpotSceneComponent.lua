@@ -1,0 +1,9 @@
+---@class UCompanionSpotSceneComponent:UItemSceneComponent
+---@field GetCompanionWorldRotation:fun():FRotator
+---@field GetCompanionWorldLocation:fun():FVector
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface
+---@field bIsCompanionSpot bool
+---@field LinkedSpotComponent USpotSceneComponent
+---@field CompanionColor FColor

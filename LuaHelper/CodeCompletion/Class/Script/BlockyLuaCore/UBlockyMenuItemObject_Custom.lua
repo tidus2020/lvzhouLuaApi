@@ -1,0 +1,4 @@
+---@class UBlockyMenuItemObject_Custom:UBlockyMenuItemObject
+---@field ClosePopUp:fun()
+---@field NewCustom:fun()
+---@field IsCurrentCategoryEmpty:fun():bool

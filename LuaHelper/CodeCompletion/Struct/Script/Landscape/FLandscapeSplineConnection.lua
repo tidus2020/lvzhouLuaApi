@@ -1,0 +1,3 @@
+---@class FLandscapeSplineConnection
+---@field Segment ULandscapeSplineSegment
+---@field End uint8

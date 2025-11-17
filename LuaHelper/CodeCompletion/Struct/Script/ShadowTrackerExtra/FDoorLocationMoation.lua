@@ -1,0 +1,16 @@
+---@class FDoorLocationMoation
+---@field IgnoreMotionState bool
+---@field bIsActive bool
+---@field bIsExDoor bool
+---@field FromState int32
+---@field ToState int32
+---@field LocationFrom float
+---@field LocationTo float
+---@field LocationCurrent float
+---@field LocationTime float
+---@field LocationLerpTime float
+---@field LocationCurrentTime float
+---@field MoveOffset float
+---@field NormalDir FVector
+---@field OriginRelative FVector
+---@field DoorMesh UStaticMeshComponent

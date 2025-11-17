@@ -1,0 +1,7 @@
+---@class FAirAttackOrder
+---@field waveIndex int32
+---@field bombsPosition ULuaArrayHelper
+---@field bombsInterval ULuaArrayHelper
+---@field HeightOffset float
+---@field DelayTime float
+---@field TargetArr ULuaArrayHelper

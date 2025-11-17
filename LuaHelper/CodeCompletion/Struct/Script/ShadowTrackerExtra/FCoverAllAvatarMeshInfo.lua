@@ -1,0 +1,6 @@
+---@class FCoverAllAvatarMeshInfo
+---@field bPutOn bool
+---@field CoverAllCharacterMesh USkeletalMesh
+---@field bContainsAnimBP bool
+---@field CoverAllAnimBP UClass
+---@field bDelay bool

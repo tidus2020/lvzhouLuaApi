@@ -1,0 +1,5 @@
+---@class EQuickSignInputType
+---@field Null int32
+---@field Click int32
+---@field Drag int32
+---@field InputChat int32

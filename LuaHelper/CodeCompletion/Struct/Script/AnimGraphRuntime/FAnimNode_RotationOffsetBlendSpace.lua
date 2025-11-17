@@ -1,0 +1,7 @@
+---@class FAnimNode_RotationOffsetBlendSpace
+---@field BasePose FPoseLink
+---@field LODThreshold int32
+---@field bIsLODEnabled bool
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field ActualAlpha float

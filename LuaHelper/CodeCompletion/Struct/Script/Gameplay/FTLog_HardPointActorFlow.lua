@@ -1,0 +1,5 @@
+---@class FTLog_HardPointActorFlow
+---@field HardPointID int32
+---@field ActivatedTime float
+---@field OccupiedTeamSequenceRecords ULuaArrayHelper
+---@field TeamScoreDataList ULuaArrayHelper

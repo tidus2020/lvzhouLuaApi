@@ -1,0 +1,5 @@
+---@class UUAESkillCondition_InFightModePlayerNum:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field NumComparasion int32
+---@field ShowPrompt bool
+---@field PromptID int32

@@ -1,0 +1,7 @@
+---@class EPawnActionEventType
+---@field Invalid int32
+---@field FailedToStart int32
+---@field InstantAbort int32
+---@field FinishedAborting int32
+---@field FinishedExecution int32
+---@field Push int32

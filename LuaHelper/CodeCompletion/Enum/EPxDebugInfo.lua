@@ -1,0 +1,3 @@
+---@class EPxDebugInfo
+---@field ShowMouse int32
+---@field Count int32

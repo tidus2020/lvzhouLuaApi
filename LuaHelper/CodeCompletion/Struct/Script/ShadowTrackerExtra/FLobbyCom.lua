@@ -1,0 +1,5 @@
+---@class FLobbyCom
+---@field RelatedAttrbute FString
+---@field RelatedComTag FName
+---@field Tag FName
+---@field RuntimeLobbyAction ULobbyBaseAction

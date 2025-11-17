@@ -1,0 +1,17 @@
+---@class BP_UGCMobilePortal_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field OverlapCheckArea UOverlapCheckAreaComponent
+---@field P_UGCMobile_Portal UParticleSystemComponent
+---@field OverlapBox UBoxComponent
+---@field Portal UStaticMeshComponent
+---@field bGameShow bool
+---@field TeleportCD int32
+---@field PortalState int32
+---@field RedMat UMaterialInstance
+---@field EnableEvent FUGCMobileObjectEvent
+---@field DisableEvent FUGCMobileObjectEvent
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field DeactivedAction FUGCMobileObjectAction
+---@field bRoundFightReset bool

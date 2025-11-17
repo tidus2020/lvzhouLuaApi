@@ -1,0 +1,81 @@
+---@class UMeleeAttackController:UObject
+---@field UnRegisterCameraShakeAnimNotify:fun(Montage:UAnimMontage,bStopImmediately:bool)
+---@field RegisterCameraShakeAnimNotify:fun(Montage:UAnimMontage,InCameraShakeTemplate:UClass,InShakeScale:float)
+---@field UnRegisterHitStopAnimNotify:fun(Montage:UAnimMontage)
+---@field RegisterHitStopAnimNotify:fun(Montage:UAnimMontage,InHitStopPlayRate:float,InHitStopTime:float)
+---@field GetChargeFinishPercent:fun(OriginPercent:float):float
+---@field QueryValidDashLocation:fun(StartLoc:FVector,DashDir:FVector,bShouldStopAtEdge:bool,OutLoc:FVector,TotalDistance:float,TraceUpper:float,TraceDown:float,IterCount:float):bool,FVector
+---@field QueryDebugActor:fun():AActor
+---@field TryGetScratchCreatorHandler:fun():UScratchCreatorHandler
+---@field ShouldLockControllerTouch:fun():bool
+---@field StopAbsorbServer:fun(StopReason:EMeleeAttackAbsorbStopReason)
+---@field StartAbsorbByLoc:fun(TargetLocation:FVector,AbsorbDataID:int32):bool
+---@field SetForbidAbsorbAdjacentActor:fun(bForbid:bool,ForbidKey:FName,bForceClearAllKeys:bool)
+---@field StartAbsorbByAdjacentActor:fun(AbsorbDataID:int32,MinVerticalSpeed:float,bOutHasFindTarget:bool):bool,bool
+---@field QueryCurAbsorbTargetData:fun(RetData:FMeleeAttackAbsorbRepData):bool,FMeleeAttackAbsorbRepData
+---@field IsCurAbsorbStarted:fun():bool
+---@field ClientIsCurComboAlreadyHitTarget:fun():bool
+---@field TryStopComboMontage:fun(bByEnterMove:bool)
+---@field IsCurComboRotAbsorbed:fun():bool
+---@field IsCurComboDistAbsorbed:fun():bool
+---@field IsCurComboAbsorbed:fun():bool
+---@field IsSkillKeyPressed:fun():bool
+---@field OnSwitchSkillKeyState:fun(bPressed:bool)
+---@field HasOldComboMontageData:fun():bool
+---@field IsCurComboMontageJumpTime:fun():bool
+---@field QueryCurComboJumpType:fun(ReturnValue:EMeleeAttackComboJumpType)
+---@field AbsorbStopEventStr FString
+---@field ScratchCreatorHandlerClass UClass
+---@field AbsorbTargetSelector UMeleeAttackAbsorbTargetSelector
+---@field TargetSelectScorer UMeleeAttackTargetSelectScorer
+---@field ScorerMaxCompareCount int32
+---@field bCanEditAbsorbCommonData_Mode bool
+---@field AbsorbCommonDataMap ULuaMapHelper
+---@field AbsorbCommonDataMap_Mode ULuaMapHelper
+---@field bPreCheckLastAbsorbTarget bool
+---@field CheckLastAbsorbTargetValidTime float
+---@field AbsorbMaxTimeoutOffset float
+---@field FocusCapsulePercentOptions ULuaArrayHelper
+---@field CurComboAbsorbedTimeBias float
+---@field bEnableStopIncorrectCheckInClient bool
+---@field MinValidLaunchVelocitySquared float
+---@field IncorrectLaunchDirThreshold float
+---@field StopIncorrectDirFrameCnt int32
+---@field StopIncorrectBlockFrameCnt int32
+---@field StopIncorrectVelocityFrameCnt int32
+---@field MinMoveBlockStopDistSquared float
+---@field CanBreakComboMontageStates ULuaArrayHelper
+---@field BreakComboMontageIntervalA float
+---@field BreakComboMontageIntervalS float
+---@field DashTraceObjChannels ULuaArrayHelper
+---@field DashTraceChannel ECollisionChannel
+---@field OnAbsorbChangeDelegate ULuaMulticastDelegateOnAbsorbChangeDelegate
+---@field CurAbsorbCommonData FMeleeAbsorbCommonData
+---@field LastLaunchedDistance float
+---@field AbsorbTotalDistance float
+---@field AbsorbTotalTime float
+---@field AbsorbTotalAngle float
+---@field bAbsorbLaunchFinished bool
+---@field bAbsorbRotateFinished bool
+---@field IgnoreAbsorbAngle float
+---@field bForbidMovement bool
+---@field CharacterOwner ASTExtraBaseCharacter
+---@field ScratchCreatorHandler UScratchCreatorHandler
+---@field AbsorbTargetActor AActor
+---@field ForbidAbsorbAdjacentActorKeys ULuaArrayHelper
+---@field ServerSkillKeyOpData FMeleeAttackKeyOpData
+---@field CurComboExtractSimpleData FMeleeAttackExtractData
+---@field CurComboExtractAsset UMeleeAttackExtractDataAsset
+---@field CurClientComboData FMeleeAttackClientComboData
+---@field bEnableHitStop bool
+---@field HitStopTime float
+---@field HitStopPlayRate float
+---@field HitStopTargetValidClass ULuaArrayHelper
+---@field CachedPlayRate float
+---@field CachedMontage UAnimMontage
+---@field HitStopRecoverTimer FTimerHandle
+---@field bEnableCameraShake bool
+---@field CameraShakeTargetValidClass ULuaArrayHelper
+---@field CameraShakeTemplate UClass
+---@field CameraShakeScale float
+---@field CachedCameraShakeMontage UAnimMontage

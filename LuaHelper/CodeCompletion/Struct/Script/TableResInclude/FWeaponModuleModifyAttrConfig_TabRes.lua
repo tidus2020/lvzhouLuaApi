@@ -1,0 +1,15 @@
+---@class FWeaponModuleModifyAttrConfig_TabRes
+---@field AttrID int32
+---@field AttrName FString
+---@field AttrType int32
+---@field EnableDefault bool
+---@field ModifyAttrName FString
+---@field ModifyOp int32
+---@field bRepClient bool
+---@field ModifyAttrFinalAddVal_f float
+---@field PositiveOrNegative int32
+---@field EnableAttrNeededPlayerStateList FString
+---@field EnableAttrFatalPlayerStateList FString
+---@field EnableAttrNoLessPlayerStateList FString
+---@field HasExtraEnableCondition bool
+---@field EnableAsWeaponExist bool

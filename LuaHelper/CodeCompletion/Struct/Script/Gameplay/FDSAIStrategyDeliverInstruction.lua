@@ -1,0 +1,7 @@
+---@class FDSAIStrategyDeliverInstruction
+---@field Uid uint64
+---@field TeamId int32
+---@field Priority uint8
+---@field Type uint8
+---@field Num uint8
+---@field Level uint8

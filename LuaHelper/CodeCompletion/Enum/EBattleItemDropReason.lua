@@ -1,0 +1,13 @@
+---@class EBattleItemDropReason
+---@field Manually int32
+---@field Associated int32
+---@field AutoEquipAndDrop int32
+---@field AutoEquipFailed int32
+---@field CapacityExceeded int32
+---@field UsedUp int32
+---@field Force int32
+---@field ReplacedAvatar int32
+---@field VehicleGroup int32
+---@field AdditionalBackpack int32
+---@field throwaway int32
+---@field EscapeForbidTeammatePickup int32

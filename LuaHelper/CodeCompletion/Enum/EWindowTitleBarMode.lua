@@ -1,0 +1,3 @@
+---@class EWindowTitleBarMode
+---@field Overlay int32
+---@field VerticalBox int32

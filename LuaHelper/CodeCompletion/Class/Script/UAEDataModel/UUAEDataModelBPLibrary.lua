@@ -1,0 +1,2 @@
+---@class UUAEDataModelBPLibrary:UBlueprintFunctionLibrary
+---@field UAEDataModelSampleFunction fun(param:float):float

@@ -1,0 +1,2 @@
+---@class FFloatDistribution
+---@field Table FDistributionLookupTable

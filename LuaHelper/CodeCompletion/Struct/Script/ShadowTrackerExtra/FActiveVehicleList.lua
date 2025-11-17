@@ -1,0 +1,2 @@
+---@class FActiveVehicleList
+---@field Vehicles ULuaArrayHelper

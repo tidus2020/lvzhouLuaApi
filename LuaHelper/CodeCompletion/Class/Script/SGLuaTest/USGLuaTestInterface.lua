@@ -1,0 +1,2 @@
+---@class USGLuaTestInterface:UInterface
+---@field TestFuncInInterface:fun(Value:int32):int32

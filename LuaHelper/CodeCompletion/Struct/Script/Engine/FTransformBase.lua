@@ -1,0 +1,3 @@
+---@class FTransformBase
+---@field Node FName
+---@field Constraints FTransformBaseConstraint

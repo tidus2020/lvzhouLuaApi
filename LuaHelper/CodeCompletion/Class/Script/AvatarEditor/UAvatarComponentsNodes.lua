@@ -1,0 +1,8 @@
+---@class UAvatarComponentsNodes:UObject
+---@field AttachingComponents FString
+---@field PendantComponents FString
+---@field BackPackDisplayMode EWeaponDisplayMode
+---@field BackpackHandle UClass
+---@field PendantHandle UClass
+---@field ComponentTransform FTransform
+---@field PendantIdx int32

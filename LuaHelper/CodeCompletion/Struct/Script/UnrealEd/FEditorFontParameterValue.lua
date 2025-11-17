@@ -1,0 +1,3 @@
+---@class FEditorFontParameterValue
+---@field FontValue UFont
+---@field FontPage int32

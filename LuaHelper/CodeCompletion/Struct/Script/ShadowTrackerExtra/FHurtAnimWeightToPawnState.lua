@@ -1,0 +1,5 @@
+---@class FHurtAnimWeightToPawnState
+---@field PawnStatePossess EPawnState
+---@field WeightValueInPawnstate_Neck float
+---@field WeightValueInPawnstate_Clavicle float
+---@field WeightValueInPawnstate_Thigh float

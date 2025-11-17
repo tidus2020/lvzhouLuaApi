@@ -1,0 +1,3 @@
+---@class UMaterialExpressionSphericalParticleOpacity:UMaterialExpression
+---@field Density FExpressionInput
+---@field ConstantDensity float

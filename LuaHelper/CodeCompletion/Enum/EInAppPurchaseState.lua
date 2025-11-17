@@ -1,0 +1,9 @@
+---@class EInAppPurchaseState
+---@field Unknown int32
+---@field Success int32
+---@field Failed int32
+---@field Cancelled int32
+---@field Invalid int32
+---@field NotAllowed int32
+---@field Restored int32
+---@field AlreadyOwned int32

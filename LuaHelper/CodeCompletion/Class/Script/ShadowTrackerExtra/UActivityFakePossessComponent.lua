@@ -1,0 +1,45 @@
+---@class UActivityFakePossessComponent:UActorComponent
+---@field UndoAction_DS:fun(ActionNames:ULuaArrayHelper)
+---@field ExecuteAction_DS:fun(ActionNames:ULuaArrayHelper)
+---@field HasAuthority:fun():bool
+---@field ExecuteCondition:fun(ConditionName:FName):bool
+---@field UndoAction:fun(ActionName:FName,RPCToClient:bool)
+---@field ExecuteAction:fun(ActionName:FName,RPCToClient:bool):bool
+---@field GetCurrentPossesser:fun():ASTExtraBaseCharacter
+---@field CanBePossess:fun(Character:ASTExtraBaseCharacter):bool @生效范围：S; 获取是否可以由这个Character控制当前Actor; @param Character 要检查的Character
+---@field SetDoNotSwitchWeaponWhenRecover:fun(Setup:bool)
+---@field FakeUnPossessWithDettach:fun(Reason:EUnPossessReason) @生效范围：S; 解除这个Actor上的PC的控制权，并将角色从这个Actor上Detach; @param Reason 解除控制权的原因
+---@field FakePossessWithAttach:fun(PC:AController,AttachScene:USceneComponent,SocketName:FName,bMulticastToClient:bool):bool @生效范围：S; 让一个PlayerController控制这个Actor，并将当前控制的角色Attach到这个Actor上; @param PC 获得控制权的PlayerController; @param AttachScene Attach到的组件; @param SocketName Attach到的Socket
+---@field FakeUnPossess:fun(Reason:EUnPossessReason) @生效范围：S; 解除这个Actor上的PC的控制权; @param Reason 解除控制权的原因
+---@field FakePossess:fun(PC:AController):bool @生效范围：S; 让一个PlayerController控制这个Actor; @param PC 获得控制权的PlayerController
+---@field InitActionContainer:fun()
+---@field InitFakePossessContainer:fun()
+---@field PreUnPossess ULuaMulticastDelegatePreUnPossess
+---@field OnPossess ULuaMulticastDelegateOnPossess @ 获取控制权事件事件委托;@param PC 获取到这个Actor控制权的PC
+---@field OnUnPossess ULuaMulticastDelegateOnUnPossess @ 解除控制权事件委托;@param PC 解除这个Actor控制权的PC
+---@field OnUnPossessWithReason ULuaMulticastDelegateOnUnPossessWithReason @ 解除控制权事件委托;@param PC 解除这个Actor控制权的PC;@param Reason 解除控制权的原因
+---@field OnPossessIncludingAI ULuaMulticastDelegateOnPossessIncludingAI
+---@field OnUnPossessIncludingAI ULuaMulticastDelegateOnUnPossessIncludingAI
+---@field OnRepCurrentPossesser ULuaMulticastDelegateOnRepCurrentPossesser
+---@field DetachSpareOffsetZ float
+---@field Iterations int32
+---@field bDettachSetMovementMode bool
+---@field bOnDettachedRecoverMovement bool
+---@field CurrentPossessCharacter ASTExtraBaseCharacter
+---@field DisablePawnState ULuaArrayHelper
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field RejectPawnState ULuaArrayHelper
+---@field RejectDynamicPawnState ULuaArrayHelper
+---@field ClearPawnState ULuaArrayHelper
+---@field CantPossessState ULuaArrayHelper
+---@field CantPossessDynamicState ULuaArrayHelper
+---@field RejectEvent ULuaArrayHelper
+---@field PawnStateValueType ERegistPossessValueType
+---@field bAllowEditPawnStateProperty bool
+---@field bSetOwnerToPC bool
+---@field bOpenAfterResult bool
+---@field SubInstanceSlotName FName
+---@field SubInstanceClass UClass
+---@field FakepossessCore UActivityFakePossessCore
+---@field ActionConditionContainer UActionConditionContainer
+---@field bIsInitActionContainer bool

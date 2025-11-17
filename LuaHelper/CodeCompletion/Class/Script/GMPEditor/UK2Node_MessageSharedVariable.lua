@@ -1,0 +1,2 @@
+---@class UK2Node_MessageSharedVariable:UK2Node
+---@field PinType FEdGraphPinType

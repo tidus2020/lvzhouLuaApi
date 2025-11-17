@@ -1,0 +1,5 @@
+---@class ECallingVehicleResult
+---@field CanntBeCalled int32
+---@field OnTheWay int32
+---@field OutOfDistance int32
+---@field OtherCalled int32

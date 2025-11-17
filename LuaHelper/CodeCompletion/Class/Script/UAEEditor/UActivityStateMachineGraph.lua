@@ -1,0 +1,2 @@
+---@class UActivityStateMachineGraph:UEdGraph
+---@field EntryNode UActivityStateEntryNode

@@ -1,0 +1,2 @@
+---@class UParticleModulePivotOffset:UParticleModuleLocationBase
+---@field PivotOffset FVector2D

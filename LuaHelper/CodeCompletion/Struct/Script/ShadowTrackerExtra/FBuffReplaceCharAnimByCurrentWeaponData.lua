@@ -1,0 +1,3 @@
+---@class FBuffReplaceCharAnimByCurrentWeaponData
+---@field WeaponIDs ULuaArrayHelper
+---@field AnimDataList ULuaArrayHelper

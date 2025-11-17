@@ -1,0 +1,6 @@
+---@class FWeatherParameterCurves_DirectionalLight
+---@field DirectionalLightColor UCurveLinearColor
+---@field DirectionalLightIntensity UCurveFloat
+---@field DirectionalLightTemperature UCurveFloat
+---@field DirectionalLightBloomScale UCurveFloat
+---@field DynamicShadowDistanceMovableLight UCurveFloat

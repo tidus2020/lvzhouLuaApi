@@ -1,0 +1,2 @@
+---@class FActivityState_Editor
+---@field ShadowActivityState FActivityState
